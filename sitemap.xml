@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://devluce.github.io/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
 
   <!-- SwipeClean Official Landing (EN / KO) -->
@@ -54,7 +54,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/swipeclean/vs/swipewipe/" />
   </url>
 
-  <!-- Privacy Policy (EN / KO) -->
+  <!-- SwipeClean Privacy Policy (EN / KO) -->
   <url>
     <loc>https://devluce.github.io/swipeclean/privacy/</loc>
     <lastmod>2026-12-01</lastmod>
@@ -70,7 +70,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/swipeclean/privacy/" />
   </url>
 
-  <!-- Support & FAQ (EN / KO) -->
+  <!-- SwipeClean Support & FAQ (EN / KO) -->
   <url>
     <loc>https://devluce.github.io/swipeclean/support/</loc>
     <lastmod>2026-12-01</lastmod>
@@ -84,5 +84,85 @@
     <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/swipeclean/support/" />
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/swipeclean/ko/support/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/swipeclean/support/" />
+  </url>
+
+  <!-- CrownGrid Official Landing (EN / KO) -->
+  <url>
+    <loc>https://devluce.github.io/crowngrid/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/crowngrid/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/crowngrid/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/crowngrid/" />
+  </url>
+  <url>
+    <loc>https://devluce.github.io/crowngrid/ko/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/crowngrid/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/crowngrid/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/crowngrid/" />
+  </url>
+
+  <!-- Comparison #1: CrownGrid vs Meowdoku (EN / KO) -->
+  <url>
+    <loc>https://devluce.github.io/crowngrid/vs/meowdoku/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/crowngrid/vs/meowdoku/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/crowngrid/ko/vs/meowdoku/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/crowngrid/vs/meowdoku/" />
+  </url>
+  <url>
+    <loc>https://devluce.github.io/crowngrid/ko/vs/meowdoku/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/crowngrid/vs/meowdoku/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/crowngrid/ko/vs/meowdoku/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/crowngrid/vs/meowdoku/" />
+  </url>
+
+  <!-- Comparison #2: CrownGrid vs LinkedIn Queens (EN / KO) -->
+  <url>
+    <loc>https://devluce.github.io/crowngrid/vs/queens/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/crowngrid/vs/queens/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/crowngrid/ko/vs/queens/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/crowngrid/vs/queens/" />
+  </url>
+  <url>
+    <loc>https://devluce.github.io/crowngrid/ko/vs/queens/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/crowngrid/vs/queens/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/crowngrid/ko/vs/queens/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/crowngrid/vs/queens/" />
+  </url>
+
+  <!-- CrownGrid Privacy Policy (EN / KO) -->
+  <url>
+    <loc>https://devluce.github.io/crowngrid/privacy/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/crowngrid/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/crowngrid/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/crowngrid/privacy/" />
+  </url>
+  <url>
+    <loc>https://devluce.github.io/crowngrid/ko/privacy/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/crowngrid/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/crowngrid/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/crowngrid/privacy/" />
+  </url>
+
+  <!-- CrownGrid Support & FAQ (EN / KO) -->
+  <url>
+    <loc>https://devluce.github.io/crowngrid/support/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/crowngrid/support/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/crowngrid/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/crowngrid/support/" />
+  </url>
+  <url>
+    <loc>https://devluce.github.io/crowngrid/ko/support/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/crowngrid/support/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/crowngrid/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/crowngrid/support/" />
   </url>
 </urlset>

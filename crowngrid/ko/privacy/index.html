@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>개인정보처리방침 — CrownGrid 데일리 왕관 로직 퍼즐</title>
+  <meta name="description" content="회원가입 없이 기기 로컬에 퍼즐 기록을 저장합니다. AdMob·Firebase·일회성 광고 제거 결제 처리 범위를 투명하게 공개합니다." />
+  <meta name="theme-color" content="#FBF8F3" />
+  <link rel="canonical" href="https://devluce.github.io/crowngrid/ko/privacy/" />
+  <link rel="alternate" hreflang="en-US" href="https://devluce.github.io/crowngrid/privacy/" />
+  <link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/crowngrid/ko/privacy/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce.github.io/crowngrid/privacy/" />
+  <link rel="icon" type="image/png" href="/crowngrid/images/favicon.png" />
+  <link rel="apple-touch-icon" href="/crowngrid/images/icon-192.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CrownGrid by DevLuce" />
+  <meta property="og:title" content="개인정보처리방침 — CrownGrid 데일리 왕관 로직 퍼즐" />
+  <meta property="og:description" content="회원가입 없이 기기 로컬에 퍼즐 기록을 저장합니다. AdMob·Firebase·일회성 광고 제거 결제 처리 범위를 투명하게 공개합니다." />
+  <meta property="og:url" content="https://devluce.github.io/crowngrid/ko/privacy/" />
+  <meta property="og:image" content="https://devluce.github.io/crowngrid/images/og-ko.png" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="500" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="개인정보처리방침 — CrownGrid 데일리 왕관 로직 퍼즐" />
+  <meta name="twitter:description" content="비로그인 100% 로컬 SQLite 저장 및 AdMob·Firebase·일회성 IAP 처리 투명 고지." />
+  <meta name="twitter:image" content="https://devluce.github.io/crowngrid/images/og-ko.png" />
+  <link rel="stylesheet" href="/crowngrid/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://devluce.github.io/#organization",
+        "name": "DevLuce",
+        "url": "https://devluce.github.io/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://devluce.github.io/crowngrid/images/icon-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "privacy and support",
+          "email": "whchoi000@gmail.com",
+          "availableLanguage": ["ko", "en"]
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://devluce.github.io/crowngrid/ko/privacy/#webpage",
+        "url": "https://devluce.github.io/crowngrid/ko/privacy/",
+        "name": "개인정보처리방침 — CrownGrid",
+        "inLanguage": "ko-KR",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-02",
+        "publisher": {
+          "@id": "https://devluce.github.io/#organization"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://devluce.github.io/crowngrid/ko/privacy/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "홈",
+            "item": "https://devluce.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "CrownGrid",
+            "item": "https://devluce.github.io/crowngrid/ko/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "개인정보처리방침",
+            "item": "https://devluce.github.io/crowngrid/ko/privacy/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 바로가기</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/crowngrid/ko/">
+        <img class="brand__icon" src="/crowngrid/images/favicon.png" alt="" width="32" height="32" />
+        <span>CrownGrid</span>
+      </a>
+      <nav class="nav-links" aria-label="CrownGrid 메뉴">
+        <a href="/crowngrid/ko/">개요</a>
+        <a href="/crowngrid/ko/vs/meowdoku/">vs 미야우도쿠</a>
+        <a href="/crowngrid/ko/vs/queens/">vs 퀸즈</a>
+        <a href="/crowngrid/ko/privacy/" aria-current="page">개인정보</a>
+        <a href="/crowngrid/ko/support/">고객지원</a>
+        <div class="lang-switch" aria-label="언어 전환">
+          <a href="/crowngrid/privacy/" hreflang="en-US" lang="en">EN</a>
+          <span class="is-active" aria-current="true">KR</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container container--prose">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <ol>
+          <li><a href="/">홈</a></li>
+          <li><a href="/crowngrid/ko/">CrownGrid</a></li>
+          <li><span aria-current="page">개인정보처리방침</span></li>
+        </ol>
+      </nav>
+
+      <article class="section section--tight">
+        <h1>개인정보처리방침 — CrownGrid</h1>
+        <p class="lead">
+          CrownGrid는 회원가입이나 로그인 없이 바로 즐길 수 있는 로직 퍼즐 앱입니다. 본 방침은 퍼즐 기록의 기기 로컬 저장 방식, 광고·분석·어트리뷰션·일회성 인앱 결제 SDK의 처리 범위, 그리고 사용자의 개인정보 통제 방법을 투명하게 안내합니다.
+        </p>
+        <div class="meta-line">
+          <span>시행일: 2026년 12월 2일</span>
+          <span>&middot;</span>
+          <span>개발사: DevLuce</span>
+          <span>&middot;</span>
+          <span>앱 식별자: <code>com.devluce.crowngrid</code></span>
+        </div>
+
+        <div class="callout callout--disclosure">
+          <strong>핵심 프라이버시 약속:</strong> CrownGrid는 회원가입, 로그인 서버, 클라우드 계정이 없으며 사용자의 연락처·사진·카메라·마이크·정밀 위치 정보에 일절 접근하지 않습니다. 모든 퍼즐 진행 상태·스트릭·기록·설정은 기기 내부 로컬 SQLite 데이터베이스(<code>crowngrid.db</code>)에만 저장됩니다.
+        </div>
+
+        <div class="prose">
+          <h2>1. 비로그인 100% 기기 로컬 저장 (<code>crowngrid.db</code>)</h2>
+          <p>
+            CrownGrid는 DevLuce 자체 회원 서버 없이 기기 내부에서 완전하게 동작합니다.
+          </p>
+          <ul>
+            <li><strong>로컬 퍼즐 기록 저장:</strong> 데일리 클리어 기록, 진행 중인 보드 상태, 타이머, 연속 스트릭, 테마 및 색맹 패턴 설정은 모두 사용자 기기의 로컬 SQLite(<code>crowngrid.db</code>)에만 저장됩니다.</li>
+            <li><strong>비로그인 친구 도전 링크:</strong> 공유 링크(예: <code>https://devluce.github.io/crowngrid/ko/?d=42&amp;t=48</code>)에는 퍼즐 번호(<code>d</code>)와 클리어 시간 초(<code>t</code>)만 포함되며, 이름·이메일·기기 식별자는 일절 포함되지 않습니다.</li>
+            <li><strong>민감 권한 미요청:</strong> 연락처, 사진첩, 위치, 카메라, 마이크 등의 민감 권한을 요청하지 않습니다.</li>
+          </ul>
+
+          <h2>2. 제3자 SDK · 광고 · 분석 · 일회성 인앱 결제 투명 고지</h2>
+          <p>
+            구독 없는 무료 플레이와 선택형 <strong>₩5,500($3.99) 1회성 광고 제거</strong>(<code>com.devluce.crowngrid.remove_ads</code>) 제공을 위해 아래 표준 SDK를 사용하며, 개인 신원 정보는 수집하지 않습니다.
+          </p>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">SDK / 서비스</th>
+                  <th scope="col">사용 목적</th>
+                  <th scope="col">처리 항목</th>
+                  <th scope="col">개인 신원 수집</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Google AdMob</th>
+                  <td>배너, 간격 제한 전면 광고(첫 3판 0회), 선택형 보상형 힌트/아카이브 광고 제공. 일회성 광고 제거 구매 시 배너·전면 광고 100% 영구 중단.</td>
+                  <td>광고 식별자(iOS ATT 허용 시 IDFA, Android AD_ID), 대략적 IP·기기 신호, 광고 상호작용 및 오류 진단</td>
+                  <td class="cell-gold"><span class="badge-yes">수집 안 함</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Google UMP (사용자 메시징 플랫폼)</th>
+                  <td>광고 초기화 전 GDPR·EEA·영국·미국 주별 개인정보 동의 수집 및 관리</td>
+                  <td>로컬 저장 동의 상태 문자열 및 법령상 필요한 광고 파트너 전달</td>
+                  <td class="cell-gold"><span class="badge-yes">수집 안 함</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Firebase Analytics &amp; 진단</th>
+                  <td>앱 안정성, 크래시 진단, 익명 집계 퍼즐 완료·공유 통계 분석 및 밸런스 개선</td>
+                  <td>Zero-PII 필터가 적용된 익명 집계 이벤트 카운트 및 비정상 종료 진단 로그</td>
+                  <td class="cell-gold"><span class="badge-yes">수집 안 함</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">조건부 Meta SDK (AEM) · Apple AdServices / SKAdNetwork 4.0 · Play Install Referrer</th>
+                  <td>익명 앱 설치 캠페인 성과 측정. 특히 <strong>Meta SDK 추적 기능은 UMP 동의와 iOS ATT 승인이 모두 완료된 경우에만 조건부로 활성화</strong>됩니다.</td>
+                  <td>프라이버시 보호 어트리뷰션 토큰, SKAdNetwork 4.0 포스트백, 설치 리퍼러, 동의된 광고 식별자</td>
+                  <td class="cell-gold"><span class="badge-yes">수집 안 함</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Apple StoreKit 2 &amp; Google Play Billing</th>
+                  <td>선택형 1회성 비소모품 <code>com.devluce.crowngrid.remove_ads</code>(₩5,500 / $3.99) 결제 검증 및 구매 복원</td>
+                  <td>스토어 결제 영수증·권한 토큰만 확인. 카드 번호·결제 수단·청구 주소는 Apple/Google이 직접 처리하며 DevLuce는 열람할 수 없습니다.</td>
+                  <td class="cell-gold"><span class="badge-yes">결제 정보 미보유</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>
+            각 서비스 제공사의 상세 개인정보 처리 기준은 <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google 개인정보처리방침</a>, <a href="https://www.facebook.com/privacy/policy/" rel="noopener noreferrer">Meta 개인정보처리방침</a>, <a href="https://www.apple.com/kr/legal/privacy/" rel="noopener noreferrer">Apple 개인정보처리방침</a>에서 확인하실 수 있습니다.
+          </p>
+
+          <h2>3. 사용자의 개인정보 통제 및 광고 식별자 거부 방법</h2>
+          <p>사용자는 언제든지 추적 권한, 광고 식별자, 동의 상태, 로컬 퍼즐 데이터를 직접 제어하거나 삭제할 수 있습니다.</p>
+          <ul>
+            <li><strong>iOS 추적 거부 (ATT):</strong> CrownGrid는 앱 최초 실행(콜드 스타트) 시 추적 팝업을 띄우지 않으며 첫 퍼즐 완료 후에만 중립 안내를 제공합니다. 언제든 <strong>iOS 설정 &gt; 개인정보 보호 및 보안 &gt; 추적</strong>에서 <strong>CrownGrid</strong>를 끄거나 "앱이 추적을 요청하도록 허용"을 해제할 수 있습니다.</li>
+            <li><strong>앱 내 UMP 개인정보 동의 변경:</strong> EEA·영국 등 해당 지역 사용자는 <strong>CrownGrid &gt; 설정 &gt; 개인정보 옵션</strong>에서 광고 동의를 언제든 재설정하거나 철회할 수 있습니다.</li>
+            <li><strong>Android 광고 ID (AD_ID) 재설정·삭제:</strong> <strong>Android 설정 &gt; 개인정보 보호 &gt; 광고</strong>(또는 <strong>설정 &gt; Google &gt; 광고</strong>)에서 <strong>광고 ID 재설정</strong> 또는 <strong>광고 ID 삭제</strong>를 선택할 수 있습니다.</li>
+            <li><strong>로컬 퍼즐 기록 삭제:</strong> 앱 설정의 진행 초기화 기능이나 앱 삭제를 통해 기기의 <code>crowngrid.db</code>를 즉시 영구 삭제할 수 있습니다. (₩5,500 광고 제거 구매 권한은 Apple ID / Google Play 계정에 보관되어 재설치 후 복원 가능합니다.)</li>
+          </ul>
+
+          <h2>4. 데이터 보유 기간 및 보안</h2>
+          <p>
+            DevLuce는 CrownGrid 사용자 계정을 운영하지 않으며 이름·전화번호·주소 등을 서버에 저장하지 않습니다. 로컬 <code>crowngrid.db</code>는 사용자가 초기화하거나 앱을 삭제할 때까지 기기에만 보관됩니다. 고객지원 이메일로 문의하신 경우 답변 처리를 위해서만 이메일 주소를 사용하며 요청 시 지체 없이 삭제합니다.
+          </p>
+
+          <h2>5. 아동의 개인정보 보호</h2>
+          <p>
+            CrownGrid는 일반 사용자 대상 퍼즐 앱이며 만 13세 미만(또는 거주 국가의 디지털 동의 연령 미만) 아동으로부터 고의로 개인정보를 수집하지 않습니다. 아동의 개인정보가 이메일 등으로 전달된 사실이 확인되면 문의처를 통해 연락해 주시기 바라며 즉시 삭제하겠습니다.
+          </p>
+
+          <h2>6. 개인정보처리방침 변경</h2>
+          <p>
+            기능 추가나 Apple App Store·Google Play 정책 및 관련 법령 변경에 따라 본 방침이 갱신될 수 있으며, 중요한 변경 사항은 시행일과 함께 본 페이지에 공지합니다.
+          </p>
+
+          <h2>7. 개발사 및 개인정보 문의처</h2>
+          <p>
+            CrownGrid 개인정보처리방침 또는 데이터 삭제 관련 문의는 아래 연락처로 보내 주세요.
+          </p>
+          <ul>
+            <li><strong>개발사:</strong> DevLuce</li>
+            <li><strong>이메일:</strong> <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></li>
+            <li><strong>공식 웹사이트:</strong> <a href="https://devluce.github.io/crowngrid/ko/">https://devluce.github.io/crowngrid/ko/</a></li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <span class="site-footer__brand">CrownGrid by DevLuce</span>
+          <p style="margin-top: 6px; margin-bottom: 0;">하루 1분 데일리 왕관 로직 퍼즐 &middot; 100% 로컬 SQLite 저장 &middot; 구독 0원.</p>
+        </div>
+        <div class="site-footer__links">
+          <a href="/">DevLuce 스튜디오</a>
+          <a href="/crowngrid/ko/">CrownGrid (KR)</a>
+          <a href="/crowngrid/privacy/">English Privacy Policy</a>
+          <a href="/crowngrid/ko/support/">고객지원 &amp; FAQ</a>
+          <a href="/crowngrid/ko/vs/meowdoku/">vs 미야우도쿠</a>
+          <a href="/crowngrid/ko/vs/queens/">vs 링크드인 퀸즈</a>
+        </div>
+      </div>
+      <div class="site-footer__copy">
+        <span>&copy; 2026 DevLuce. All rights reserved.</span>
+        <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,14 +1,18 @@
 #!/usr/bin/env node
 /**
- * Local static site verification for DevLuce App Studio & SwipeClean Web Hub.
+ * Local static site verification for DevLuce App Studio, SwipeClean & CrownGrid Web Hubs.
  * Checks:
- * 1. Zero legacy placeholder domain matches
- * 2. All <script type="application/ld+json"> parse cleanly, zero aggregateRating, valid canonical domain URLs
- * 3. Every internal href and src resolves to an existing file in the repo
- * 4. Bidirectional hreflang and trailing-slash canonical consistency on all /swipeclean/ pages
- * 5. Required root files (.nojekyll, app-ads.txt, robots.txt, sitemap.xml)
- * 6. sitemap.xml URLs all resolve to real files
- * 7. Explicit width/height on all <img> tags (CLS = 0) and screenshot WebP size < 100 KB
+ * 1. Zero unowned/placeholder domain matches across all site files
+ * 2. All required root files (.nojekyll, app-ads.txt, robots.txt, sitemap.xml, index.html)
+ *    and required 10 /swipeclean/ + 10 /crowngrid/ pages exist
+ * 3. All <script type="application/ld+json"> parse cleanly, zero aggregateRating, zero HowTo,
+ *    valid canonical domain URLs that resolve locally
+ * 4. Every internal href and src resolves to an existing file in the repo
+ * 5. Bidirectional hreflang and query-less trailing-slash canonical consistency on all
+ *    /swipeclean/ and /crowngrid/ pages
+ * 6. sitemap.xml URLs all resolve to real files and cover all 21 hub/app pages
+ * 7. Explicit width/height on all <img> tags (CLS = 0) and WebP screenshot size < 100 KB
+ * 8. XSS safety audit on crowngrid/challenge.js (zero innerHTML / outerHTML / insertAdjacentHTML)
  */
 
 import fs from "node:fs";
@@ -16,9 +20,33 @@ import path from "node:path";
 
 const ROOT = process.cwd();
 const SITE_ORIGIN = "https://devluce.github.io";
-const FORBIDDEN_RE = new RegExp("swipeclean" + "\\.app", "i");
+const FORBIDDEN_RE = new RegExp("(swipeclean|crowngrid)" + "\\.app", "i");
 const errors = [];
 const warnings = [];
+
+const REQUIRED_PAGES = [
+  "index.html",
+  "swipeclean/index.html",
+  "swipeclean/ko/index.html",
+  "swipeclean/vs/cleanup/index.html",
+  "swipeclean/ko/vs/cleanup/index.html",
+  "swipeclean/vs/swipewipe/index.html",
+  "swipeclean/ko/vs/swipewipe/index.html",
+  "swipeclean/privacy/index.html",
+  "swipeclean/ko/privacy/index.html",
+  "swipeclean/support/index.html",
+  "swipeclean/ko/support/index.html",
+  "crowngrid/index.html",
+  "crowngrid/ko/index.html",
+  "crowngrid/vs/meowdoku/index.html",
+  "crowngrid/ko/vs/meowdoku/index.html",
+  "crowngrid/vs/queens/index.html",
+  "crowngrid/ko/vs/queens/index.html",
+  "crowngrid/privacy/index.html",
+  "crowngrid/ko/privacy/index.html",
+  "crowngrid/support/index.html",
+  "crowngrid/ko/support/index.html",
+];
 
 function walk(dir, out = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -39,14 +67,23 @@ for (const f of textFiles) {
   const rel = path.relative(ROOT, f);
   const content = fs.readFileSync(f, "utf8");
   if (FORBIDDEN_RE.test(content)) {
-    errors.push(`Forbidden placeholder domain found in ${rel}`);
+    errors.push(`Forbidden unowned domain found in ${rel}`);
   }
 }
 
-// 2. Root files check
+// 2. Root files & required pages check
 for (const reqFile of [".nojekyll", "app-ads.txt", "robots.txt", "sitemap.xml", "index.html"]) {
-  if (!fs.existsSync(path.join(ROOT, reqFile))) {
+  const fp = path.join(ROOT, reqFile);
+  if (!fs.existsSync(fp)) {
     errors.push(`Missing required root file: ${reqFile}`);
+  } else if (reqFile !== ".nojekyll" && fs.statSync(fp).size === 0) {
+    errors.push(`Required root file is empty: ${reqFile}`);
+  }
+}
+
+for (const reqPage of REQUIRED_PAGES) {
+  if (!fs.existsSync(path.join(ROOT, reqPage))) {
+    errors.push(`Missing required HTML page: ${reqPage}`);
   }
 }
 
@@ -63,6 +100,29 @@ function resolveInternalPath(urlPath, fromFile) {
   if (fs.existsSync(target) && fs.statSync(target).isFile()) return true;
   if (fs.existsSync(path.join(target, "index.html"))) return true;
   return false;
+}
+
+// Collect strings inside parsed JSON-LD to verify site-local URLs resolve
+function checkJsonLdUrls(node, rel, file) {
+  if (typeof node === "string") {
+    if (node.startsWith(SITE_ORIGIN)) {
+      const localPath = node.slice(SITE_ORIGIN.length) || "/";
+      if (!resolveInternalPath(localPath, file)) {
+        errors.push(`${rel}: JSON-LD site URL does not resolve locally: ${node}`);
+      }
+    }
+    return;
+  }
+  if (Array.isArray(node)) {
+    for (const item of node) checkJsonLdUrls(item, rel, file);
+    return;
+  }
+  if (node && typeof node === "object") {
+    for (const [k, v] of Object.entries(node)) {
+      if (k === "@id") continue; // fragment identifiers like #app are entity IDs
+      checkJsonLdUrls(v, rel, file);
+    }
+  }
 }
 
 // 3. HTML checks: JSON-LD, href/src, canonical, hreflang, img width/height, meta length
@@ -95,19 +155,19 @@ for (const file of htmlFiles) {
     }
   }
 
-  // Canonical trailing slash check
+  // Canonical trailing slash & query-less check
   const canonMatch = html.match(/<link\s+rel="canonical"\s+href="([^"]+)"/i);
   if (!canonMatch) {
     errors.push(`${rel}: missing canonical link`);
   } else {
     const canon = canonMatch[1];
-    if (!canon.startsWith(SITE_ORIGIN) || !canon.endsWith("/")) {
-      errors.push(`${rel}: canonical must start with ${SITE_ORIGIN} and end with '/': ${canon}`);
+    if (!canon.startsWith(SITE_ORIGIN) || !canon.endsWith("/") || canon.includes("?")) {
+      errors.push(`${rel}: canonical must start with ${SITE_ORIGIN}, have no query, and end with '/': ${canon}`);
     }
   }
 
-  // Bidirectional hreflang check on all /swipeclean/ pages
-  if (rel.startsWith("swipeclean/")) {
+  // Bidirectional hreflang check on all /swipeclean/ and /crowngrid/ pages
+  if (rel.startsWith("swipeclean/") || rel.startsWith("crowngrid/")) {
     for (const lang of ["en-US", "ko-KR", "x-default"]) {
       const re = new RegExp(`<link\\s+rel="alternate"\\s+hreflang="${lang}"\\s+href="([^"]+)"`, "i");
       const m = html.match(re);
@@ -144,8 +204,22 @@ for (const file of htmlFiles) {
       if (FORBIDDEN_RE.test(serialized)) {
         errors.push(`${rel}: JSON-LD contains forbidden domain`);
       }
+      checkJsonLdUrls(parsed, rel, file);
     } catch (e) {
       errors.push(`${rel}: invalid JSON-LD block: ${e.message}`);
+    }
+  }
+
+  // OpenGraph / Twitter image resolution check
+  const ogImgRegex = /<meta\s+(?:property="og:image"|name="twitter:image")\s+content="([^"]+)"/gi;
+  let ogMatch;
+  while ((ogMatch = ogImgRegex.exec(html)) !== null) {
+    const imgUrl = ogMatch[1];
+    if (imgUrl.startsWith(SITE_ORIGIN)) {
+      const localPath = imgUrl.slice(SITE_ORIGIN.length);
+      if (!resolveInternalPath(localPath, file)) {
+        errors.push(`${rel}: meta image does not exist locally: ${imgUrl}`);
+      }
     }
   }
 
@@ -157,6 +231,7 @@ for (const file of htmlFiles) {
     if (
       val.startsWith("mailto:") ||
       val.startsWith("tel:") ||
+      val.startsWith("crowngrid://") ||
       val.startsWith("#")
     ) {
       continue;
@@ -187,17 +262,17 @@ for (const file of htmlFiles) {
   }
 }
 
-// 4. Verify sitemap.xml URLs exist locally
+// 4. Verify sitemap.xml URLs exist locally & cover all required pages
 const sitemap = fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8");
 const locRegex = /<loc>([^<]+)<\/loc>/g;
 const xhtmlHrefRegex = /xhtml:link[^>]*href="([^"]+)"/g;
-let sitemapUrls = 0;
+const locSet = new Set();
 
 for (const re of [locRegex, xhtmlHrefRegex]) {
   let m;
   while ((m = re.exec(sitemap)) !== null) {
     const url = m[1].trim();
-    if (re === locRegex) sitemapUrls++;
+    if (re === locRegex) locSet.add(url);
     if (!url.startsWith(SITE_ORIGIN) || !url.endsWith("/")) {
       errors.push(`sitemap.xml URL invalid or missing trailing slash: ${url}`);
       continue;
@@ -206,6 +281,16 @@ for (const re of [locRegex, xhtmlHrefRegex]) {
     if (!resolveInternalPath(localPath, path.join(ROOT, "sitemap.xml"))) {
       errors.push(`sitemap.xml URL does not map to local file: ${url}`);
     }
+  }
+}
+
+for (const reqPage of REQUIRED_PAGES) {
+  const expectedUrl =
+    reqPage === "index.html"
+      ? `${SITE_ORIGIN}/`
+      : `${SITE_ORIGIN}/${reqPage.replace(/index\.html$/, "")}`;
+  if (!locSet.has(expectedUrl)) {
+    errors.push(`sitemap.xml missing required <loc>: ${expectedUrl}`);
   }
 }
 
@@ -218,7 +303,21 @@ for (const wf of webpFiles) {
   }
 }
 
-console.log(`Checked ${htmlFiles.length} HTML pages, ${jsonLdCount} JSON-LD blocks, ${imgCount} <img> tags, ${sitemapUrls} sitemap <loc> entries, ${webpFiles.length} WebP screenshots.`);
+// 6. XSS safety check on crowngrid/challenge.js
+const challengeJsPath = path.join(ROOT, "crowngrid/challenge.js");
+if (!fs.existsSync(challengeJsPath)) {
+  errors.push("Missing crowngrid/challenge.js");
+} else {
+  const js = fs.readFileSync(challengeJsPath, "utf8");
+  if (/innerHTML|outerHTML|insertAdjacentHTML|document\.write/i.test(js)) {
+    errors.push("crowngrid/challenge.js uses unsafe HTML injection API");
+  }
+  if (!js.includes("textContent") || !js.includes("URLSearchParams")) {
+    errors.push("crowngrid/challenge.js missing URLSearchParams or safe textContent rendering");
+  }
+}
+
+console.log(`Checked ${htmlFiles.length} HTML pages, ${jsonLdCount} JSON-LD blocks, ${imgCount} <img> tags, ${locSet.size} sitemap <loc> entries, ${webpFiles.length} WebP screenshots.`);
 if (warnings.length) {
   console.warn("Warnings:\n- " + warnings.join("\n- "));
 }
