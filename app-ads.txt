@@ -1,4 +1,3 @@
 # DevLuce App Studio - Authorized Digital Sellers (app-ads.txt)
 # SwipeClean (com.devluce.swipeclean / Apple ID 6841495548)
-# Production Google AdMob Publisher ID pending Gate 3 production key provisioning:
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-2052076226310474, DIRECT, f08c47fec0942fa0
