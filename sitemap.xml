@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://devluce.github.io/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+
+  <!-- SwipeClean Official Landing (EN / KO) -->
+  <url>
+    <loc>https://devluce.github.io/swipeclean/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/swipeclean/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/swipeclean/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/swipeclean/" />
+  </url>
+  <url>
+    <loc>https://devluce.github.io/swipeclean/ko/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/swipeclean/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/swipeclean/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/swipeclean/" />
+  </url>
+
+  <!-- Comparison #1: SwipeClean vs Cleanup (EN / KO) -->
+  <url>
+    <loc>https://devluce.github.io/swipeclean/vs/cleanup/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/swipeclean/vs/cleanup/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/swipeclean/ko/vs/cleanup/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/swipeclean/vs/cleanup/" />
+  </url>
+  <url>
+    <loc>https://devluce.github.io/swipeclean/ko/vs/cleanup/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/swipeclean/vs/cleanup/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/swipeclean/ko/vs/cleanup/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/swipeclean/vs/cleanup/" />
+  </url>
+
+  <!-- Comparison #2: SwipeClean vs Swipewipe (EN / KO) -->
+  <url>
+    <loc>https://devluce.github.io/swipeclean/vs/swipewipe/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/swipeclean/vs/swipewipe/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/swipeclean/ko/vs/swipewipe/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/swipeclean/vs/swipewipe/" />
+  </url>
+  <url>
+    <loc>https://devluce.github.io/swipeclean/ko/vs/swipewipe/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/swipeclean/vs/swipewipe/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/swipeclean/ko/vs/swipewipe/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/swipeclean/vs/swipewipe/" />
+  </url>
+
+  <!-- Privacy Policy (EN / KO) -->
+  <url>
+    <loc>https://devluce.github.io/swipeclean/privacy/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/swipeclean/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/swipeclean/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/swipeclean/privacy/" />
+  </url>
+  <url>
+    <loc>https://devluce.github.io/swipeclean/ko/privacy/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/swipeclean/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/swipeclean/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/swipeclean/privacy/" />
+  </url>
+
+  <!-- Support & FAQ (EN / KO) -->
+  <url>
+    <loc>https://devluce.github.io/swipeclean/support/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/swipeclean/support/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/swipeclean/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/swipeclean/support/" />
+  </url>
+  <url>
+    <loc>https://devluce.github.io/swipeclean/ko/support/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/swipeclean/support/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/swipeclean/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/swipeclean/support/" />
+  </url>
+</urlset>

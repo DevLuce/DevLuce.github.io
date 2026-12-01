@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SwipeClean — 구독 없는 100% 무료 스와이프 사진 정리 앱</title>
+  <meta name="description" content="주간 구독·스와이프 중 방해 광고 0%. 매일 100장 무료 정리, 온디바이스 유사 사진·대용량 동영상·스크린샷 정리를 안전하게 시작하세요." />
+  <meta name="theme-color" content="#0B0D10" />
+  <link rel="canonical" href="https://devluce.github.io/swipeclean/ko/" />
+  <link rel="alternate" hreflang="en-US" href="https://devluce.github.io/swipeclean/" />
+  <link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/swipeclean/ko/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce.github.io/swipeclean/" />
+  <link rel="icon" type="image/png" href="/swipeclean/assets/favicon.png" />
+  <link rel="apple-touch-icon" href="/swipeclean/assets/icon-192.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SwipeClean · DevLuce" />
+  <meta property="og:title" content="SwipeClean — 구독 없는 100% 무료 스와이프 사진 정리 앱" />
+  <meta property="og:description" content="주간 구독·스와이프 중 방해 광고 0%. 매일 100장 무료 정리, 온디바이스 유사 사진·대용량 동영상·스크린샷 정리를 안전하게 시작하세요." />
+  <meta property="og:url" content="https://devluce.github.io/swipeclean/ko/" />
+  <meta property="og:image" content="https://devluce.github.io/swipeclean/assets/og-ko.jpg" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="500" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SwipeClean — 구독 없는 100% 무료 스와이프 사진 정리 앱" />
+  <meta name="twitter:description" content="주간 구독·스와이프 중 방해 광고 0%. 매일 100장 무료 정리, 100% 온디바이스 iOS·Android 사진 용량 클리너." />
+  <meta name="twitter:image" content="https://devluce.github.io/swipeclean/assets/og-ko.jpg" />
+  <link rel="stylesheet" href="/swipeclean/assets/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://devluce.github.io/#organization",
+        "name": "DevLuce",
+        "url": "https://devluce.github.io/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://devluce.github.io/swipeclean/assets/icon-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "sameAs": [
+          "https://github.com/DevLuce"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "whchoi000@gmail.com",
+          "availableLanguage": ["ko", "en"]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://devluce.github.io/swipeclean/ko/#website",
+        "url": "https://devluce.github.io/swipeclean/ko/",
+        "name": "SwipeClean",
+        "inLanguage": "ko-KR",
+        "publisher": {
+          "@id": "https://devluce.github.io/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://devluce.github.io/swipeclean/ko/#app",
+        "name": "SwipeClean - 무료 스와이프 사진 정리",
+        "alternateName": ["SwipeClean", "스와이프클린"],
+        "applicationCategory": "UtilitiesApplication",
+        "applicationSubCategory": "사진 정리 및 용량 클리너",
+        "operatingSystem": "iOS 15.1+, Android 10+",
+        "softwareVersion": "1.0.0",
+        "inLanguage": "ko-KR",
+        "url": "https://devluce.github.io/swipeclean/ko/",
+        "downloadUrl": [
+          "https://apps.apple.com/app/id6841495548",
+          "https://play.google.com/store/apps/details?id=com.devluce.swipeclean"
+        ],
+        "installUrl": [
+          "https://apps.apple.com/app/id6841495548",
+          "https://play.google.com/store/apps/details?id=com.devluce.swipeclean"
+        ],
+        "screenshot": [
+          "https://devluce.github.io/swipeclean/assets/screenshots/ko/01.webp",
+          "https://devluce.github.io/swipeclean/assets/screenshots/ko/02.webp",
+          "https://devluce.github.io/swipeclean/assets/screenshots/ko/03.webp",
+          "https://devluce.github.io/swipeclean/assets/screenshots/ko/04.webp",
+          "https://devluce.github.io/swipeclean/assets/screenshots/ko/05.webp"
+        ],
+        "featureList": [
+          "주간·월간 구독 및 앱 내 결제 0원, 100% 무료 스와이프 사진 정리",
+          "스와이프 정리 화면·휴지통 화면 방해 광고 0개",
+          "100% 온디바이스 64-bit dHash 기반 유사·연사 사진 자동 묶음 및 베스트 샷 추천",
+          "정확한 파일 크기순 대용량 동영상 정리 및 카드 내 인라인 시크바 탐색(스크러빙)",
+          "매 스와이프 로컬 SQLite 즉시 자동 저장 및 휴지통 최종 검토·30일 OS 복구"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "availability": "https://schema.org/InStock"
+        },
+        "publisher": {
+          "@id": "https://devluce.github.io/#organization"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://devluce.github.io/swipeclean/ko/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "DevLuce 홈",
+            "item": "https://devluce.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "SwipeClean",
+            "item": "https://devluce.github.io/swipeclean/ko/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- 참고 (2026-05-07 Google 검색 정책): Google은 2026년 5월 7일부로 모든 사이트의 FAQ 리치 결과를 폐지했습니다. 이 FAQPage JSON-LD는 아래 가시적 HTML Q&A 구조를 보완하는 보조 기계 판독 메타데이터로 유지됩니다. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "SwipeClean은 정말 무료인가요? 숨겨진 구독 결제가 없나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "네, SwipeClean v1.0은 주간·월간 구독과 앱 내 결제가 아예 없는 100% 무료 앱입니다. 매일 100장 기본 무료 정리가 제공되고 첫 정리 세션은 완전 무광고이며, 추가 정리가 필요할 때만 선택적으로 짧은 보상형 광고 1회를 보고 30분 무제한 패스(+100장 보장)를 열 수 있습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "내 사진이 외부 서버로 업로드되거나 광고에 사용되나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "아니요. 모든 사진 스캔, 64-bit dHash 유사 사진 묶음, 대용량 동영상 용량 정렬은 외부 서버 전송 없이 100% 내 휴대폰 안에서만 처리됩니다. 스토어 개인정보 보호 라벨의 광고 식별자 표기는 Google AdMob 및 광고 성과 측정 SDK 항목일 뿐이며 사진·동영상·파일명에는 절대 접근하지 않습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "실수로 왼쪽으로 스와이프해 소중한 사진을 지웠다면 복구할 수 있나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "네. 왼쪽 스와이프는 즉시 영구 삭제가 아니라 앱 내 휴지통에 임시 보관되며, 최종 삭제 전 썸네일 그리드에서 한 번 더 확인하고 탭 한 번으로 복구할 수 있습니다. 최종 삭제 후에도 아이폰 '최근 삭제된 항목' 또는 Android 휴지통에서 30일간 복구 가능합니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "한참 정리하다가 앱이 닫히면 처음부터 다시 정리해야 하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "아닙니다. 한 장을 스와이프할 때마다 기기 내부 로컬 SQLite DB에 즉시 저장되므로 앱을 닫거나 다른 작업을 다녀와도 정확히 멈춘 사진부터 그대로 이어서 정리할 수 있습니다."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 바로가기</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/swipeclean/ko/">
+        <img class="brand__icon" src="/swipeclean/assets/favicon.png" alt="" width="32" height="32" />
+        <span>SwipeClean</span>
+      </a>
+      <nav class="nav-links" aria-label="SwipeClean 주요 메뉴">
+        <a href="#features">핵심 기능</a>
+        <a href="#screenshots">화면 미리보기</a>
+        <a href="#comparisons">앱 비교</a>
+        <a href="#faq">FAQ</a>
+        <a href="/swipeclean/ko/privacy/">개인정보처리방침</a>
+        <a href="/swipeclean/ko/support/">고객지원</a>
+        <div class="lang-switch" aria-label="언어 전환">
+          <a href="/swipeclean/" hreflang="en-US" lang="en">EN</a>
+          <span class="is-active" aria-current="true">KR</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <div class="hero__app-lockup">
+            <img
+              class="hero__icon"
+              src="/swipeclean/assets/icon-192.png"
+              alt="SwipeClean 무료 스와이프 사진 정리 앱 아이콘"
+              width="192"
+              height="192"
+              fetchpriority="high"
+            />
+            <div>
+              <div class="hero__meta-title">SwipeClean - 무료 스와이프 사진 정리</div>
+              <div class="hero__meta-sub">DevLuce 제작 &middot; iOS 15.1+ &amp; Android 10+ &middot; v1.0.0</div>
+            </div>
+          </div>
+
+          <h1>구독료 없이 평생 무료, 스와이프 한 번으로 사진 용량 비우기.</h1>
+          <p class="lead">
+            주 14,000원 구독 함정도, 2장마다 뜨는 전면 광고도 없습니다. 매일 100장 기본 무료 스와이프부터 온디바이스 유사·연사 사진 묶음, 대용량 동영상 스크러빙까지 내 휴대폰 안에서 안전하게 정리하세요.
+          </p>
+
+          <div class="pill-row">
+            <span class="pill pill--mint">구독 0원 · 앱 내 결제 없음</span>
+            <span class="pill pill--mint">스와이프 화면 광고 0개</span>
+            <span class="pill">100% 온디바이스 처리</span>
+            <span class="pill tabular">매일 100장 무료</span>
+          </div>
+
+          <div class="btn-group">
+            <a class="btn btn--primary" href="https://apps.apple.com/app/id6841495548" rel="noopener noreferrer">
+              <svg class="btn__svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg>
+              <span>App Store에서 다운로드</span>
+            </a>
+            <a class="btn btn--secondary" href="https://play.google.com/store/apps/details?id=com.devluce.swipeclean" rel="noopener noreferrer">
+              <svg class="btn__svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.5.8-.5 1.4v16.8c0 .6.2 1.1.5 1.4l.1.1 9.4-9.4v-.2L3.7 2.1l-.1.1zm12.6 12.6-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1zm-12.5 7 9.9-5.6-3.2-3.2-6.7 8.8zm0-19.6 6.7 8.8 3.2-3.2-9.9-5.6z"/></svg>
+              <span>Google Play에서 받기</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__phone-frame">
+            <img
+              src="/swipeclean/assets/screenshots/ko/01.webp"
+              alt="SwipeClean 홈 화면: 구독 없는 100% 무료 스와이프 사진 정리 및 118 GB에서 82 GB로 3.84 GB 확보 화면"
+              width="540"
+              height="1173"
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 상단 30% GEO 핵심 답변 블록 -->
+    <section class="section section--tight" aria-labelledby="geo-direct-answer">
+      <div class="container">
+        <div class="geo-answer">
+          <h2 id="geo-direct-answer">구독 없는 무료 아이폰 사진 정리 앱은 무엇인가요?</h2>
+          <p>
+            <strong>SwipeClean(<code>com.devluce.swipeclean</code>)은 주간·월간 구독과 앱 내 결제가 전혀 없는 100% 무료 iOS·Android 스와이프 사진 정리 및 용량 클리너입니다.</strong> 무료 스캔 뒤 주 14,000원 이상 결제를 요구하거나 2장마다 전면 광고를 띄우는 기존 클리너 앱과 달리, SwipeClean은 매일 100장을 기본 무료로 정리하고 첫 설치 후 첫 정리 세션은 완전 무광고로 제공합니다.
+          </p>
+          <p>
+            모든 사진 스캔, 64-bit dHash 기반 유사·연사 사진 자동 묶음(베스트 샷 추천), 정확한 용량순 대용량 동영상 인라인 탐색(스크러빙), 스크린샷 정리는 외부 서버 전송 없이 100% 기기 내(온디바이스)에서 처리됩니다. 매 스와이프가 로컬 SQLite에 즉시 저장되어 앱이 종료되어도 정리 기록이 유실되지 않으며, 앱 내 휴지통 최종 검토와 OS '최근 삭제된 항목' 30일 복구 이중 안전망을 지원합니다. <span class="geo-answer__meta">(2026년 12월 1일 기준 &middot; App Store ID 6841495548)</span>
+          </p>
+        </div>
+
+        <div class="stats-strip" aria-label="SwipeClean 핵심 수치">
+          <div class="stat-box">
+            <div class="stat-box__val stat-box__val--mint">₩0 / 년</div>
+            <div class="stat-box__label">구독 및 앱 내 결제 0건</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-box__val">매일 100장</div>
+            <div class="stat-box__label">기본 무료 + 첫 정리 완전 무광고</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-box__val">0 바이트</div>
+            <div class="stat-box__label">사진·동영상 외부 서버 전송량</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-box__val">30일 복구</div>
+            <div class="stat-box__label">휴지통 검토 + OS 최근 삭제된 항목</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4대 핵심 차별화 -->
+    <section id="features" class="section section--border" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="features-heading">기존 사진 정리 앱의 4가지 불편을 구조적으로 해결했습니다</h2>
+          <p>삭제 직전 주간 결제 팝업, 끊기는 전면 광고, 앱 강제 종료 시 작업 초기화 걱정을 없앴습니다.</p>
+        </div>
+
+        <div class="card-grid card-grid--4">
+          <article class="card">
+            <span class="card__tag">구독 트랩 0%</span>
+            <h3>신용카드·무료 체험 함정 없는 진짜 무료</h3>
+            <p>
+              매일 100장까지 별도 결제 없이 바로 정리할 수 있고, 첫 설치 후 첫 번째 정리 세션은 완전 무광고입니다. 더 정리하고 싶을 때만 원할 때 짧은 보상형 광고 1회를 보고 30분 무제한 패스(+100장 보장)를 열거나 내일 무료 리셋을 기다리면 됩니다.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card__tag card__tag--trash">스와이프 화면 광고 0개</span>
+            <h3>끊김 없는 월별 120fps 스와이프 정리</h3>
+            <p>
+              왼쪽은 휴지통, 오른쪽은 보관, 실수하면 즉시 되돌리기(Undo). 스와이프 정리 화면과 휴지통 최종 검토 화면에는 배너나 전면 팝업 광고가 단 1개도 뜨지 않아 정리 리듬이 끊기지 않습니다.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card__tag card__tag--similar">100% 온디바이스 64-bit dHash</span>
+            <h3>유사·연사 사진, 대용량 동영상, 캡처 스마트 정리</h3>
+            <p>
+              기기 내에서 비슷한 연사 사진을 자동으로 묶고 가장 선명한 베스트 샷을 추천합니다. 대용량 동영상은 정확한 파일 크기순으로 정렬해 카드 안에서 바로 시크바로 구간을 탐색(스크러빙)한 뒤 삭제할 수 있으며, 사진은 단 1바이트도 서버로 나가지 않습니다.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card__tag card__tag--gold">크래시 방어 · 이중 안전망</span>
+            <h3>로컬 SQLite 즉시 저장 &amp; 30일 OS 복구</h3>
+            <p>
+              매 스와이프마다 기기 내부 SQLite DB에 즉시 기록되어 정리 중 앱이 닫혀도 진행 상황이 100% 보존됩니다. 삭제 전 3열 휴지통 그리드에서 최종 확인하고, 원본만 깔끔하게 삭제해 앨범 '최근 항목' 순서가 뒤섞이지 않으며, 삭제 후에도 30일간 OS 휴지통에서 복구할 수 있습니다.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 스토어 스크린샷 5장 -->
+    <section id="screenshots" class="section section--border" aria-labelledby="screenshots-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="screenshots-heading">SwipeClean 화면 미리보기</h2>
+          <p>사진 색감이 가장 정확하게 보이는 Obsidian Dark 배경과 Electric Mint 포인트로 장시간 정리해도 눈이 편안합니다.</p>
+        </div>
+
+        <div class="gallery">
+          <figure class="shot-card">
+            <img
+              src="/swipeclean/assets/screenshots/ko/01.webp"
+              alt="SwipeClean 홈 대시보드: 구독 없는 100% 무료 사진 정리 및 용량 확보 카드"
+              width="540"
+              height="1173"
+              loading="lazy"
+            />
+            <figcaption><strong>1. 무료 용량 대시보드:</strong> 구독료·카드 등록 없이 현재 저장공간과 확보 용량을 한눈에 확인합니다.</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img
+              src="/swipeclean/assets/screenshots/ko/02.webp"
+              alt="SwipeClean 스와이프 화면: 빨간 DELETE 스탬프, 휴지통 알약, 스와이프 화면 광고 0개"
+              width="540"
+              height="1173"
+              loading="lazy"
+            />
+            <figcaption><strong>2. 무광고 스와이프:</strong> 왼쪽은 휴지통, 오른쪽은 보관. 스와이프 화면에는 팝업·배너 광고가 0개입니다.</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img
+              src="/swipeclean/assets/screenshots/ko/03.webp"
+              alt="SwipeClean 스마트 정리: 유사 연사 사진 베스트 샷 추천 및 4K 대용량 영상 인라인 스크러빙"
+              width="540"
+              height="1173"
+              loading="lazy"
+            />
+            <figcaption><strong>3. 유사 사진·대용량 영상:</strong> 베스트 샷 자동 추천과 카드 내 영상 시크바 탐색을 지원합니다.</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img
+              src="/swipeclean/assets/screenshots/ko/04.webp"
+              alt="SwipeClean 휴지통 최종 검토 그리드와 매 스와이프 자동 저장, 30일 OS 복구 안전망"
+              width="540"
+              height="1173"
+              loading="lazy"
+            />
+            <figcaption><strong>4. 이중 안전망:</strong> 삭제 전 휴지통 최종 검토, 즉시 자동 저장, 30일 OS 복구를 제공합니다.</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img
+              src="/swipeclean/assets/screenshots/ko/05.webp"
+              alt="SwipeClean 월별 완료 취소선 목록과 100% 온디바이스 사진 외부 전송 0% 배지"
+              width="540"
+              height="1173"
+              loading="lazy"
+            />
+            <figcaption><strong>5. 월별 완료 &amp; 프라이버시:</strong> 정리한 달은 취소선으로 체크하고, 모든 사진은 기기 안에서만 처리합니다.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 경쟁 비교 카드 -->
+    <section id="comparisons" class="section section--border" aria-labelledby="compare-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="compare-heading">인기 사진 정리 앱 공정 비교</h2>
+          <p>구독 요금, 스와이프 중 광고 빈도, 온디바이스 프라이버시, 유사 사진·동영상 필터까지 장단점을 투명하게 비교했습니다.</p>
+        </div>
+
+        <div class="card-grid card-grid--2">
+          <a class="card card--interactive" href="/swipeclean/ko/vs/cleanup/">
+            <span class="card__tag">가격 · 무료 한도 비교</span>
+            <h3>SwipeClean vs Cleanup 비교 (2026)</h3>
+            <p>
+              주 ₩14,000+ 구독의 Cleanup과 구독 0원·매일 100장 무료 SwipeClean을 가격, 올인원 기능, 온디바이스 프라이버시 기준으로 비교했습니다.
+            </p>
+            <strong style="color: var(--brand-mint); margin-top: auto;">SwipeClean vs Cleanup 비교 보기 &rarr;</strong>
+          </a>
+
+          <a class="card card--interactive" href="/swipeclean/ko/vs/swipewipe/">
+            <span class="card__tag card__tag--video">광고 피로 · 스와이프 기능 비교</span>
+            <h3>SwipeClean vs Swipewipe 비교 (2026)</h3>
+            <p>
+              스와이프 중 광고 빈도, 대기 타이머, 유사 사진·대용량 영상 필터, 가격 구조를 SwipeClean과 Swipewipe 기준으로 공정하게 비교했습니다.
+            </p>
+            <strong style="color: var(--brand-mint); margin-top: auto;">SwipeClean vs Swipewipe 비교 보기 &rarr;</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visible HTML FAQ -->
+    <section id="faq" class="section section--border" aria-labelledby="faq-heading">
+      <div class="container container--prose">
+        <div class="section-header">
+          <h2 id="faq-heading">자주 묻는 질문 (FAQ)</h2>
+          <p>무료 정책, 개인정보 보호 라벨, 오삭제 복구 등 자주 묻는 내용을 정리했습니다. 더 자세한 안내는 <a href="/swipeclean/ko/support/">고객지원 페이지</a>에서 확인하세요.</p>
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3>SwipeClean은 정말 무료인가요? 숨겨진 구독 결제가 없나요?</h3>
+            <p>
+              네, SwipeClean v1.0은 주간·월간 구독과 앱 내 결제가 아예 없는 100% 무료 앱입니다. 매일 100장 기본 무료 정리가 제공되고 첫 정리 세션은 완전 무광고이며, 추가 정리가 필요할 때만 선택적으로 짧은 보상형 광고 1회를 보고 30분 무제한 패스(+100장 보장)를 열 수 있습니다.
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3>내 사진이 외부 서버로 업로드되거나 광고에 사용되나요?</h3>
+            <p>
+              아니요. 모든 사진 스캔, 64-bit dHash 유사 사진 묶음, 대용량 동영상 용량 정렬은 외부 서버 전송 없이 100% 내 휴대폰 안에서만 처리됩니다. 스토어 개인정보 보호 라벨의 광고 식별자 표기는 Google AdMob 및 광고 성과 측정 SDK 항목일 뿐이며 사진·동영상·파일명에는 절대 접근하지 않습니다. 자세한 내용은 <a href="/swipeclean/ko/privacy/">개인정보처리방침</a>을 확인하세요.
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3>실수로 왼쪽으로 스와이프해 소중한 사진을 지웠다면 복구할 수 있나요?</h3>
+            <p>
+              네. 왼쪽 스와이프는 즉시 영구 삭제가 아니라 앱 내 휴지통에 임시 보관되며, 최종 삭제 전 썸네일 그리드에서 한 번 더 확인하고 탭 한 번으로 복구할 수 있습니다. 최종 삭제 후에도 아이폰 '최근 삭제된 항목' 또는 Android 휴지통에서 30일간 복구 가능합니다.
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3>한참 정리하다가 앱이 닫히면 처음부터 다시 정리해야 하나요?</h3>
+            <p>
+              아닙니다. 한 장을 스와이프할 때마다 기기 내부 로컬 SQLite DB에 즉시 저장되므로 앱을 닫거나 다른 작업을 다녀와도 정확히 멈춘 사진부터 그대로 이어서 정리할 수 있습니다.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 하단 CTA -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h2>매주 빠져나가는 구독료 없이 가볍게 비우세요.</h2>
+            <p style="margin-bottom: 0;">iOS · Android 100% 무료 다운로드. 회원가입과 카드 등록이 필요 없습니다.</p>
+          </div>
+          <div class="btn-group">
+            <a class="btn btn--primary" href="https://apps.apple.com/app/id6841495548" rel="noopener noreferrer">App Store</a>
+            <a class="btn btn--secondary" href="https://play.google.com/store/apps/details?id=com.devluce.swipeclean" rel="noopener noreferrer">Google Play</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <strong style="color: var(--text-primary);">SwipeClean · DevLuce</strong>
+          <p style="margin-top: 6px; margin-bottom: 0;">구독 없는 100% 무료 스와이프 사진 정리 앱 &middot; 100% 온디바이스</p>
+        </div>
+        <div class="site-footer__links">
+          <a href="/">DevLuce 스튜디오</a>
+          <a href="/swipeclean/">English (EN)</a>
+          <a href="/swipeclean/ko/vs/cleanup/">vs Cleanup</a>
+          <a href="/swipeclean/ko/vs/swipewipe/">vs Swipewipe</a>
+          <a href="/swipeclean/ko/privacy/">개인정보처리방침</a>
+          <a href="/swipeclean/ko/support/">고객지원</a>
+        </div>
+      </div>
+      <div class="site-footer__copy">
+        <span>&copy; 2026 DevLuce. 패키지명: <code>com.devluce.swipeclean</code> &middot; Apple ID: <code>6841495548</code></span>
+        <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
