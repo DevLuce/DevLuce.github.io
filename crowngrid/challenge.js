@@ -34,6 +34,7 @@
   var formattedTime = formatDuration(sec);
   var isKo = (document.documentElement.lang || "").toLowerCase().indexOf("ko") === 0;
   var deepLink = "crowngrid://challenge?d=" + String(day) + "&t=" + String(sec);
+  var appStoreUrl = "https://apps.apple.com/app/id6841664173";
 
   var section = document.createElement("section");
   section.className = "challenge-wrap";
@@ -60,8 +61,8 @@
   var sub = document.createElement("p");
   sub.className = "challenge-banner__sub";
   sub.textContent = isKo
-    ? "회원가입 없이 동일한 보드로 바로 대결합니다. 앱이 아직 없다면 출시 안내를 확인하세요 (com.devluce.crowngrid)."
-    : "Race the exact same verified board with zero account required. App launching soon on iOS & Android (com.devluce.crowngrid).";
+    ? "회원가입 없이 동일한 보드로 바로 대결합니다. 앱이 없다면 App Store에서 다운로드하세요 (Google Play 출시 예정 · com.devluce.crowngrid)."
+    : "Race the exact same verified board with zero account required. Get CrownGrid on the App Store (Google Play coming soon · com.devluce.crowngrid).";
 
   copyWrap.appendChild(eyebrow);
   copyWrap.appendChild(title);
@@ -75,13 +76,14 @@
   openBtn.setAttribute("href", deepLink);
   openBtn.textContent = isKo ? "CrownGrid 앱에서 도전하기" : "Open in CrownGrid App";
 
-  var infoBtn = document.createElement("a");
-  infoBtn.className = "btn btn--slate-ghost";
-  infoBtn.setAttribute("href", isKo ? "/crowngrid/ko/support/#launch" : "/crowngrid/support/#launch");
-  infoBtn.textContent = isKo ? "출시 예정 안내 (iOS · Android)" : "Coming Soon (iOS & Android)";
+  var storeBtn = document.createElement("a");
+  storeBtn.className = "btn btn--slate-ghost";
+  storeBtn.setAttribute("href", appStoreUrl);
+  storeBtn.setAttribute("rel", "noopener noreferrer");
+  storeBtn.textContent = isKo ? "App Store에서 다운로드" : "Download on App Store";
 
   actions.appendChild(openBtn);
-  actions.appendChild(infoBtn);
+  actions.appendChild(storeBtn);
 
   banner.appendChild(copyWrap);
   banner.appendChild(actions);

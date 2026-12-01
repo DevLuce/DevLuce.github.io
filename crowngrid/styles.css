@@ -379,6 +379,12 @@ code {
   transform: scale(0.98);
 }
 
+.btn__svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
 .btn--primary {
   background: var(--bg-slate);
   color: var(--text-on-slate);
