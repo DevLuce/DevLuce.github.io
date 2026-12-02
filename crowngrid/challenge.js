@@ -31,6 +31,20 @@
     return pad2(mins) + ":" + pad2(remSec);
   }
 
+  function createCrownSvg() {
+    var ns = "http://www.w3.org/2000/svg";
+    var svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("width", "16");
+    svg.setAttribute("height", "16");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("fill", "currentColor");
+    svg.setAttribute("aria-hidden", "true");
+    var path = document.createElementNS(ns, "path");
+    path.setAttribute("d", "M3 18h18v2H3v-2zm0-2 2-9 5 4 2-6 2 6 5-4 2 9H3z");
+    svg.appendChild(path);
+    return svg;
+  }
+
   var formattedTime = formatDuration(sec);
   var isKo = (document.documentElement.lang || "").toLowerCase().indexOf("ko") === 0;
   var deepLink = "crowngrid://challenge?d=" + String(day) + "&t=" + String(sec);
@@ -49,9 +63,22 @@
 
   var copyWrap = document.createElement("div");
 
-  var eyebrow = document.createElement("div");
+  var metaRow = document.createElement("div");
+  metaRow.className = "challenge-banner__meta";
+
+  var eyebrow = document.createElement("span");
   eyebrow.className = "challenge-banner__eyebrow";
-  eyebrow.textContent = isKo ? "👑 친구 도전장 도착" : "👑 Friend Challenge Link";
+  eyebrow.appendChild(createCrownSvg());
+  var eyebrowText = document.createElement("span");
+  eyebrowText.textContent = isKo ? "친구 도전장 도착" : "Friend Time Duel";
+  eyebrow.appendChild(eyebrowText);
+
+  var timePill = document.createElement("span");
+  timePill.className = "challenge-banner__time tabular";
+  timePill.textContent = (isKo ? "데일리 #" : "DAILY #") + String(day) + " · " + formattedTime;
+
+  metaRow.appendChild(eyebrow);
+  metaRow.appendChild(timePill);
 
   var title = document.createElement("p");
   title.className = "challenge-banner__title tabular";
@@ -62,10 +89,10 @@
   var sub = document.createElement("p");
   sub.className = "challenge-banner__sub";
   sub.textContent = isKo
-    ? "회원가입 없이 동일한 보드로 바로 대결합니다. 앱이 없다면 App Store 또는 Google Play에서 다운로드하세요 (com.devluce.crowngrid)."
-    : "Race the exact same verified board with zero account required. Get CrownGrid on the App Store or Google Play (com.devluce.crowngrid).";
+    ? "회원가입 없이 동일한 보드로 바로 대결합니다. 앱이 없다면 App Store 또는 Google Play에서 다운로드하세요."
+    : "Race the exact same verified board with zero account required. Get CrownGrid on the App Store or Google Play.";
 
-  copyWrap.appendChild(eyebrow);
+  copyWrap.appendChild(metaRow);
   copyWrap.appendChild(title);
   copyWrap.appendChild(sub);
 

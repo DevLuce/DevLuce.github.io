@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>DevLuce App Studio — Privacy-First Apps &amp; Logic Puzzles</title>
   <meta name="description" content="DevLuce App Studio builds honest, privacy-first iOS and Android apps with zero subscriptions: SwipeClean, CrownGrid logic puzzle &amp; ZeroSlip receipt." />
-  <meta name="theme-color" content="#0B0D10" />
+  <meta name="theme-color" content="#F7F8FA" />
   <meta name="google-site-verification" content="q7UaKq9YNbIY6PAWJCSX1yqnPh4crTgOBEl8P8Lsk4E" />
   <link rel="canonical" href="https://devluce.github.io/" />
   <link rel="icon" type="image/png" href="/swipeclean/assets/favicon.png" />
@@ -22,43 +22,11 @@
   <meta name="twitter:title" content="DevLuce App Studio — Privacy-First Apps &amp; Logic Puzzles" />
   <meta name="twitter:description" content="Fast, honest, privacy-first iOS and Android apps with zero subscriptions: SwipeClean, CrownGrid daily logic puzzle, and ZeroSlip no-buy receipt." />
   <meta name="twitter:image" content="https://devluce.github.io/swipeclean/assets/og-en.jpg" />
-  <link rel="stylesheet" href="/swipeclean/assets/styles.css" />
-  <style>
-    .app-stack {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 24px;
-    }
-    .app-feature-card--crowngrid {
-      border-color: rgba(198, 138, 18, 0.34);
-      background: linear-gradient(135deg, rgba(198, 138, 18, 0.08), var(--bg-surface) 58%);
-    }
-    .btn--crowngrid {
-      background: #F5C85B;
-      color: #121418;
-    }
-    .btn--crowngrid:hover {
-      background: #F9D679;
-      color: #121418;
-    }
-    .app-feature-card--zeroslip {
-      border-color: rgba(22, 128, 83, 0.38);
-      background: linear-gradient(135deg, rgba(22, 128, 83, 0.10), var(--bg-surface) 58%);
-    }
-    .btn--zeroslip {
-      background: #22C57E;
-      color: #111315;
-    }
-    .btn--zeroslip:hover {
-      background: #38D691;
-      color: #111315;
-    }
-    .pill--sage {
-      border-color: rgba(34, 197, 126, 0.38);
-      background: rgba(34, 197, 126, 0.12);
-      color: #7CF2BC;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="/studio.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -185,136 +153,276 @@
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="/">
-        <span class="brand__mark" aria-hidden="true">DL</span>
-        <span>DevLuce App Studio</span>
+        <span class="brand__monogram" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h6a7 7 0 0 1 0 14H5V5z"/><path d="M16 5v14h4"/></svg>
+        </span>
+        <span>DevLuce</span>
+        <span class="brand__sub">App Studio</span>
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="/swipeclean/">SwipeClean (EN)</a>
-        <a href="/swipeclean/ko/">SwipeClean (KR)</a>
-        <a href="/crowngrid/">CrownGrid (EN)</a>
-        <a href="/crowngrid/ko/">CrownGrid (KR)</a>
-        <a href="/zeroslip/">ZeroSlip (EN)</a>
-        <a href="/zeroslip/ko/">ZeroSlip (KR)</a>
+        <a href="/swipeclean/">SwipeClean</a>
+        <a href="/crowngrid/">CrownGrid</a>
+        <a href="/zeroslip/">ZeroSlip</a>
         <a href="/swipeclean/support/">Support</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hub-hero">
-      <div class="container">
-        <h1>DevLuce App Studio</h1>
-        <p class="lead">
-          Independent mobile studio crafting fast, honest, privacy-first apps and daily logic puzzles for iOS and Android—built with zero dark patterns, zero subscription traps, and transparent on-device engineering.
-        </p>
+    <section class="studio-hero">
+      <div class="container studio-hero__grid">
+        <div>
+          <h1>Honest mobile craft. Zero subscriptions.</h1>
+          <p class="lead">
+            Independent iOS and Android studio crafting fast, privacy-first utilities and daily logic puzzles—engineered with local SQLite persistence, zero dark patterns, and zero paywall traps.
+          </p>
+          <div class="studio-dossier" aria-label="Studio standards">
+            <div class="studio-dossier__item">
+              <span class="studio-dossier__val">3 Apps</span>
+              <span class="studio-dossier__label">iOS 15.1+ &amp; Android 10+</span>
+            </div>
+            <div class="studio-dossier__item">
+              <span class="studio-dossier__val">$0</span>
+              <span class="studio-dossier__label">Subscriptions &amp; Paywalls</span>
+            </div>
+            <div class="studio-dossier__item">
+              <span class="studio-dossier__val">100%</span>
+              <span class="studio-dossier__label">On-Device Local Data</span>
+            </div>
+            <div class="studio-dossier__item">
+              <span class="studio-dossier__val">EN / KO</span>
+              <span class="studio-dossier__label">Bilingual Native UX</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="specimen-panel" aria-label="Studio app catalog">
+          <div class="specimen-panel__head">
+            <span>Portfolio Index</span>
+            <span class="tabular">2026</span>
+          </div>
+          <div class="specimen-list">
+            <a class="specimen-row" href="#app-swipeclean">
+              <img class="specimen-row__icon" src="/swipeclean/assets/icon-192.png" alt="SwipeClean icon" width="192" height="192" fetchpriority="high" />
+              <div>
+                <div class="specimen-row__name">SwipeClean</div>
+                <div class="specimen-row__desc">Porcelain-Aqua swipe photo cleaner</div>
+              </div>
+              <span class="specimen-row__arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </span>
+            </a>
+            <a class="specimen-row" href="#app-crowngrid">
+              <img class="specimen-row__icon" src="/crowngrid/images/icon-192.png" alt="CrownGrid icon" width="192" height="192" fetchpriority="high" />
+              <div>
+                <div class="specimen-row__name">CrownGrid</div>
+                <div class="specimen-row__desc">Daily 1-minute Queens logic puzzle</div>
+              </div>
+              <span class="specimen-row__arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </span>
+            </a>
+            <a class="specimen-row" href="#app-zeroslip">
+              <img class="specimen-row__icon" src="/zeroslip/images/icon-192.png" alt="ZeroSlip icon" width="192" height="192" fetchpriority="high" />
+              <div>
+                <div class="specimen-row__name">ZeroSlip</div>
+                <div class="specimen-row__desc">Tactile thermal no-buy savings ledger</div>
+              </div>
+              <span class="specimen-row__arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </span>
+            </a>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <section class="section section--tight" aria-labelledby="featured-apps">
+    <section class="section section--border" aria-labelledby="featured-apps">
       <div class="container">
-        <h2 id="featured-apps">Our Apps</h2>
-        <div class="app-stack">
-          <article class="app-feature-card">
-            <img
-              class="app-feature-card__icon"
-              src="/swipeclean/assets/icon-512.png"
-              alt="SwipeClean app icon"
-              width="512"
-              height="512"
-              fetchpriority="high"
-            />
-            <div>
+        <div class="section-bar">
+          <h2 id="featured-apps">Curated Apps</h2>
+          <p>Three focused mobile experiences—each with its own visual world, crafted for calm everyday use.</p>
+        </div>
+
+        <div class="spread-list">
+          <!-- 01 SwipeClean -->
+          <article id="app-swipeclean" class="app-spread">
+            <div class="app-spread__body">
+              <div class="app-spread__meta">
+                <img
+                  class="app-spread__icon"
+                  src="/swipeclean/assets/icon-512.png"
+                  alt="SwipeClean app icon"
+                  width="512"
+                  height="512"
+                />
+                <div>
+                  <div class="app-spread__cat">Utilities &middot; Photo &amp; Storage Cleaner</div>
+                  <div class="app-spread__status">Live on App Store &amp; Google Play</div>
+                </div>
+              </div>
               <h3>SwipeClean: Free Photo Cleaner</h3>
-              <p>
+              <p class="app-spread__copy">
                 Reclaim gigabytes of iPhone and Android storage with effortless month-by-month swipes, on-device 64-bit dHash similar-photo grouping, large video scrubbing, and crash-safe instant SQLite auto-save.
               </p>
-              <div class="pill-row">
-                <span class="pill pill--mint">100% Free</span>
-                <span class="pill pill--mint">Zero Subscriptions</span>
-                <span class="pill">100% On-Device</span>
-                <span class="pill">iOS 15.1+ &amp; Android 10+</span>
-              </div>
+              <ul class="spec-line">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>100% Free &middot; Zero Subscriptions</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>100% On-Device Privacy</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span class="tabular">100 Free Swipes / Day</span>
+                </li>
+              </ul>
               <div class="btn-group">
-                <a class="btn btn--primary" href="/swipeclean/">Explore SwipeClean (English)</a>
-                <a class="btn btn--secondary" href="/swipeclean/ko/">한국어 공식 페이지 보기</a>
+                <a class="btn btn--swipeclean" href="/swipeclean/">Explore SwipeClean (EN)</a>
+                <a class="btn btn--secondary" href="/swipeclean/ko/">한국어 공식 페이지</a>
               </div>
-              <div class="app-feature-card__links">
+              <div class="app-spread__links">
                 <a href="https://apps.apple.com/app/id6841495548" rel="noopener noreferrer">App Store (iOS)</a>
                 <a href="https://play.google.com/store/apps/details?id=com.devluce.swipeclean" rel="noopener noreferrer">Google Play (Android)</a>
-                <a href="/swipeclean/vs/cleanup/">SwipeClean vs Cleanup</a>
-                <a href="/swipeclean/vs/swipewipe/">SwipeClean vs Swipewipe</a>
-                <a href="/swipeclean/privacy/">Privacy Policy</a>
-                <a href="/swipeclean/support/">Support &amp; FAQ</a>
+                <a href="/swipeclean/vs/cleanup/">vs Cleanup</a>
+                <a href="/swipeclean/vs/swipewipe/">vs Swipewipe</a>
+                <a href="/swipeclean/privacy/">Privacy</a>
+                <a href="/swipeclean/support/">Support</a>
+              </div>
+            </div>
+            <div class="app-spread__stage app-spread__stage--swipeclean">
+              <div class="stage-shot">
+                <img
+                  src="/swipeclean/assets/screenshots/en/01.webp"
+                  alt="SwipeClean photo cleaner storage dashboard preview"
+                  width="540"
+                  height="1173"
+                  loading="lazy"
+                />
               </div>
             </div>
           </article>
 
-          <article class="app-feature-card app-feature-card--crowngrid">
-            <img
-              class="app-feature-card__icon"
-              src="/crowngrid/images/icon-512.png"
-              alt="CrownGrid app icon"
-              width="512"
-              height="512"
-              loading="lazy"
-            />
-            <div>
+          <!-- 02 CrownGrid -->
+          <article id="app-crowngrid" class="app-spread app-spread--reverse app-spread--crowngrid">
+            <div class="app-spread__body">
+              <div class="app-spread__meta">
+                <img
+                  class="app-spread__icon"
+                  src="/crowngrid/images/icon-512.png"
+                  alt="CrownGrid app icon"
+                  width="512"
+                  height="512"
+                  loading="lazy"
+                />
+                <div>
+                  <div class="app-spread__cat">Games &middot; Daily Logic Puzzle</div>
+                  <div class="app-spread__status">Live on App Store &amp; Google Play</div>
+                </div>
+              </div>
               <h3>CrownGrid: Daily Logic Puzzle</h3>
-              <p>
-                <strong>Daily 1-Minute Logic Puzzle &middot; 100% Free.</strong> Place one crown per row, column, and color region with zero diagonal neighbors. Verified unique solutions, 6-step logical deduction hints, spoiler-free share cards, zero-account friend time duels, and zero paywalls or subscriptions.
+              <p class="app-spread__copy">
+                <strong>Daily 1-Minute Logic Puzzle &middot; 100% Free.</strong> Place one crown per row, column, and color region with zero diagonal neighbors. Verified unique solutions, 6-step logical deduction hints, spoiler-free share cards, and zero-account friend time duels.
               </p>
-              <div class="pill-row">
-                <span class="pill pill--gold">Daily 1-Minute Logic Puzzle</span>
-                <span class="pill pill--gold">100% Free &middot; Zero Subscriptions</span>
-                <span class="pill">100% Offline Ready</span>
-                <span class="pill">iOS 15.1+ &amp; Android 10+</span>
-              </div>
+              <ul class="spec-line">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>Verified Unique Solutions</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>100% Offline Ready</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>Zero Paywalls</span>
+                </li>
+              </ul>
               <div class="btn-group">
-                <a class="btn btn--crowngrid" href="/crowngrid/">Explore CrownGrid (English)</a>
-                <a class="btn btn--secondary" href="/crowngrid/ko/">한국어 공식 페이지 보기</a>
+                <a class="btn btn--crowngrid" href="/crowngrid/">Explore CrownGrid (EN)</a>
+                <a class="btn btn--secondary" href="/crowngrid/ko/">한국어 공식 페이지</a>
               </div>
-              <div class="app-feature-card__links">
+              <div class="app-spread__links">
                 <a href="https://apps.apple.com/app/id6841664173" rel="noopener noreferrer">App Store (iOS)</a>
                 <a href="https://play.google.com/store/apps/details?id=com.devluce.crowngrid" rel="noopener noreferrer">Google Play (Android)</a>
-                <a href="/crowngrid/vs/meowdoku/">CrownGrid vs Meowdoku!</a>
-                <a href="/crowngrid/vs/queens/">CrownGrid vs LinkedIn Queens</a>
-                <a href="/crowngrid/privacy/">Privacy Policy</a>
-                <a href="/crowngrid/support/">Support &amp; FAQ</a>
+                <a href="/crowngrid/vs/meowdoku/">vs Meowdoku!</a>
+                <a href="/crowngrid/vs/queens/">vs LinkedIn Queens</a>
+                <a href="/crowngrid/privacy/">Privacy</a>
+                <a href="/crowngrid/support/">Support</a>
+              </div>
+            </div>
+            <div class="app-spread__stage app-spread__stage--crowngrid">
+              <div class="stage-shot">
+                <img
+                  src="/crowngrid/images/shot-en-01.webp"
+                  alt="CrownGrid Warm Parchment 7x7 daily logic puzzle board preview"
+                  width="540"
+                  height="1174"
+                  loading="lazy"
+                />
               </div>
             </div>
           </article>
 
-          <article class="app-feature-card app-feature-card--zeroslip">
-            <img
-              class="app-feature-card__icon"
-              src="/zeroslip/images/icon-512.png"
-              alt="ZeroSlip app icon"
-              width="512"
-              height="512"
-              loading="lazy"
-            />
-            <div>
+          <!-- 03 ZeroSlip -->
+          <article id="app-zeroslip" class="app-spread app-spread--zeroslip">
+            <div class="app-spread__body">
+              <div class="app-spread__meta">
+                <img
+                  class="app-spread__icon"
+                  src="/zeroslip/images/icon-512.png"
+                  alt="ZeroSlip app icon"
+                  width="512"
+                  height="512"
+                  loading="lazy"
+                />
+                <div>
+                  <div class="app-spread__cat">Finance &middot; No-Buy Challenge Ledger</div>
+                  <div class="app-spread__status">Coming Soon &middot; TestFlight, iOS &amp; Android</div>
+                </div>
+              </div>
               <h3>ZeroSlip — No-Buy Receipt</h3>
-              <p>
-                <strong>Print a tactile thermal receipt of everything you didn't buy.</strong> Log skipped purchases in 10 seconds with 1-tap presets, cool down temptations in the 24-Hour Impulse Pause Vault, track progress on a 7-row Anti-Streak heatmap (4 free monthly Grace Passes), and enjoy 100% free access with zero bank links, zero paywalls, and zero subscriptions.
+              <p class="app-spread__copy">
+                <strong>Print a tactile thermal receipt of everything you didn't buy.</strong> Log skipped purchases in 10 seconds with 1-tap presets, cool down temptations in the 24-Hour Impulse Pause Vault, and track consistency on a 7-row Anti-Streak heatmap with 4 free monthly Grace Passes.
               </p>
-              <div class="pill-row">
-                <span class="pill pill--sage">No Bank Link &middot; 100% Local</span>
-                <span class="pill pill--sage">100% Free &middot; Zero Paywalls</span>
-                <span class="pill">24h Impulse Pause Vault</span>
-                <span class="pill">Coming Soon &middot; TestFlight &amp; iOS / Android</span>
-              </div>
+              <ul class="spec-line">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>Zero Bank Links &middot; 100% Local</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>24h Impulse Pause Vault</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>100% Free &middot; Zero Paywalls</span>
+                </li>
+              </ul>
               <div class="btn-group">
-                <a class="btn btn--zeroslip" href="/zeroslip/">Explore ZeroSlip (English)</a>
-                <a class="btn btn--secondary" href="/zeroslip/ko/">한국어 공식 페이지 보기</a>
+                <a class="btn btn--zeroslip" href="/zeroslip/">Explore ZeroSlip (EN)</a>
+                <a class="btn btn--secondary" href="/zeroslip/ko/">한국어 공식 페이지</a>
               </div>
-              <div class="app-feature-card__links">
-                <a href="/zeroslip/support/#launch">App Store (TestFlight &middot; Coming Soon)</a>
+              <div class="app-spread__links">
+                <a href="/zeroslip/support/#launch">App Store (Coming Soon)</a>
                 <a href="/zeroslip/support/#launch">Google Play (Coming Soon)</a>
-                <a href="/zeroslip/vs/cartless/">ZeroSlip vs Cartless</a>
-                <a href="/zeroslip/vs/habitkit/">ZeroSlip vs HabitKit</a>
-                <a href="/zeroslip/privacy/">Privacy Policy</a>
-                <a href="/zeroslip/support/">Support &amp; Launch Status</a>
+                <a href="/zeroslip/vs/cartless/">vs Cartless</a>
+                <a href="/zeroslip/vs/habitkit/">vs HabitKit</a>
+                <a href="/zeroslip/privacy/">Privacy</a>
+                <a href="/zeroslip/support/">Support</a>
+              </div>
+            </div>
+            <div class="app-spread__stage app-spread__stage--zeroslip">
+              <div class="stage-shot">
+                <img
+                  src="/zeroslip/images/shot-en-01.webp"
+                  alt="ZeroSlip Classic Thermal no-buy savings receipt preview"
+                  width="540"
+                  height="1174"
+                  loading="lazy"
+                />
               </div>
             </div>
           </article>
@@ -324,25 +432,37 @@
 
     <section class="section section--border" aria-labelledby="principles">
       <div class="container">
-        <div class="section-header">
+        <div class="section-bar">
           <h2 id="principles">Studio Engineering Principles</h2>
-          <p>Every app we ship follows three non-negotiable standards.</p>
+          <p>Every app we ship is held to three non-negotiable engineering and ethics standards.</p>
         </div>
-        <div class="card-grid card-grid--3">
-          <div class="card">
-            <span class="card__tag">Privacy First</span>
-            <h3>100% On-Device Persistence</h3>
-            <p>Your personal photos and daily puzzle progress stay locally on your phone with zero cloud accounts, zero logins, and transparent SDK disclosures.</p>
+        <div class="principles-ledger">
+          <div class="principle-col">
+            <div class="principle-col__head">
+              <span class="principle-col__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </span>
+              <h3>100% On-Device Persistence</h3>
+            </div>
+            <p>Your personal photos, daily puzzle progress, and savings logs stay locally on your phone with zero cloud accounts, zero logins, and transparent SDK disclosures.</p>
           </div>
-          <div class="card">
-            <span class="card__tag card__tag--gold">Honest Monetization</span>
-            <h3>100% Free &middot; Zero Paywalls</h3>
-            <p>We never lock core functionality behind $12/week surprise trials or hidden paywalls. Every app is 100% free with zero subscriptions and zero in-app paywalls—supported transparently by low-fatigue ads.</p>
+          <div class="principle-col">
+            <div class="principle-col__head">
+              <span class="principle-col__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5c0-1.1 1.1-2 2.5-2s2.5.9 2.5 2-1.1 2-2.5 2-2.5.9-2.5 2 1.1 2 2.5 2 2.5-.9 2.5-2"/><path d="M12 5.5v13"/><path d="m4.5 4.5 15 15"/></svg>
+              </span>
+              <h3>100% Free &middot; Zero Paywalls</h3>
+            </div>
+            <p>We never lock core functionality behind $12/week surprise trials or hidden paywalls. Every app is 100% free with zero subscriptions—supported transparently by low-fatigue ads.</p>
           </div>
-          <div class="card">
-            <span class="card__tag card__tag--video">Crash-Safe UX</span>
-            <h3>Respect Your Time &amp; Data</h3>
-            <p>Instant local SQLite auto-save, tactile controls, and thoughtful accessibility ensure every session feels calm, fast, and dependable.</p>
+          <div class="principle-col">
+            <div class="principle-col__head">
+              <span class="principle-col__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+              </span>
+              <h3>Crash-Safe Local Engineering</h3>
+            </div>
+            <p>Instant local SQLite auto-save, tactile controls, colorblind accessibility, and zero-CLS layouts ensure every session feels calm, immediate, and dependable.</p>
           </div>
         </div>
       </div>
@@ -353,21 +473,29 @@
     <div class="container">
       <div class="site-footer__grid">
         <div>
-          <strong style="color: var(--text-primary);">DevLuce App Studio</strong>
-          <p style="margin-top: 6px; margin-bottom: 0;">Official app hub, privacy disclosures, and support documentation.</p>
+          <div class="site-footer__brand">DevLuce App Studio</div>
+          <p class="site-footer__tagline">Official app portfolio, transparent privacy disclosures, and direct support documentation for iOS and Android.</p>
         </div>
-        <div class="site-footer__links">
-          <a href="/swipeclean/">SwipeClean (EN)</a>
-          <a href="/swipeclean/ko/">SwipeClean (KR)</a>
-          <a href="/crowngrid/">CrownGrid (EN)</a>
-          <a href="/crowngrid/ko/">CrownGrid (KR)</a>
-          <a href="/zeroslip/">ZeroSlip (EN)</a>
-          <a href="/zeroslip/ko/">ZeroSlip (KR)</a>
-          <a href="/swipeclean/privacy/">SwipeClean Privacy</a>
-          <a href="/crowngrid/privacy/">CrownGrid Privacy</a>
-          <a href="/zeroslip/privacy/">ZeroSlip Privacy</a>
-          <a href="https://github.com/DevLuce" rel="noopener noreferrer">GitHub</a>
-          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        <div>
+          <div class="site-footer__col-title">Apps</div>
+          <div class="site-footer__links">
+            <a href="/swipeclean/">SwipeClean (English)</a>
+            <a href="/swipeclean/ko/">SwipeClean (한국어)</a>
+            <a href="/crowngrid/">CrownGrid (English)</a>
+            <a href="/crowngrid/ko/">CrownGrid (한국어)</a>
+            <a href="/zeroslip/">ZeroSlip (English)</a>
+            <a href="/zeroslip/ko/">ZeroSlip (한국어)</a>
+          </div>
+        </div>
+        <div>
+          <div class="site-footer__col-title">Privacy &amp; Contact</div>
+          <div class="site-footer__links">
+            <a href="/swipeclean/privacy/">SwipeClean Privacy Policy</a>
+            <a href="/crowngrid/privacy/">CrownGrid Privacy Policy</a>
+            <a href="/zeroslip/privacy/">ZeroSlip Privacy Policy</a>
+            <a href="https://github.com/DevLuce" rel="noopener noreferrer">GitHub (@DevLuce)</a>
+            <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+          </div>
         </div>
       </div>
       <div class="site-footer__copy">

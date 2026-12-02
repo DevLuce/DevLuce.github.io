@@ -26,6 +26,10 @@
   <meta name="twitter:title" content="CrownGrid — 100% Free Daily Queens Logic Puzzle &amp; Share" />
   <meta name="twitter:description" content="100% free daily 1-minute Queens-style logic puzzle with verified unique solutions, spoiler-free share cards, friend time links &amp; zero paywalls." />
   <meta name="twitter:image" content="https://devluce.github.io/crowngrid/images/og-en.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Literata:opsz,wght@7..72,600;7..72,700&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="/crowngrid/styles.css" />
   <script type="application/ld+json">
   {
@@ -216,7 +220,7 @@
             />
             <div>
               <div class="hero__meta-title">CrownGrid: Daily Logic Puzzle</div>
-              <div class="hero__meta-sub">By DevLuce &middot; iOS 15.1+ &amp; Android 10+ &middot; <code>com.devluce.crowngrid</code></div>
+              <div class="hero__meta-sub">By DevLuce &middot; iOS 15.1+ &amp; Android 10+</div>
             </div>
           </div>
 
@@ -225,12 +229,20 @@
             Place one crown in every row, column, and colored region with zero diagonal neighbors. Solve the same global daily board, share spoiler-free result cards, challenge friends without an account, and enjoy pure deduction with zero subscriptions.
           </p>
 
-          <div class="pill-row">
-            <span class="pill pill--slate">iOS App Store &middot; Google Play</span>
-            <span class="pill pill--gold">Zero Subscriptions</span>
-            <span class="pill">Verified Unique Solutions</span>
-            <span class="pill">100% Offline Ready</span>
-          </div>
+          <ul class="spec-checks" aria-label="Core guarantees">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span>100% Free &middot; Zero Subscriptions</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span>Verified Unique Solutions</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span>100% Offline Ready</span>
+            </li>
+          </ul>
 
           <div id="download" class="btn-group">
             <a class="btn btn--primary" href="https://apps.apple.com/app/id6841664173" rel="noopener noreferrer">
@@ -249,14 +261,16 @@
         </div>
 
         <div class="hero__visual">
-          <div class="hero__phone-frame">
-            <img
-              src="/crowngrid/images/shot-en-01.webp"
-              alt="CrownGrid 7x7 daily logic puzzle board in Warm Parchment theme with gold crowns and 00:48 timer"
-              width="540"
-              height="1174"
-              fetchpriority="high"
-            />
+          <div class="hero__showcase">
+            <div class="hero__phone-frame">
+              <img
+                src="/crowngrid/images/shot-en-01.webp"
+                alt="CrownGrid 7x7 daily logic puzzle board in Warm Parchment theme with gold crowns and 00:48 timer"
+                width="540"
+                height="1174"
+                fetchpriority="high"
+              />
+            </div>
           </div>
         </div>
       </div>
@@ -273,24 +287,24 @@
           <p>
             Unlike ad-heavy clones that interrupt every round and omit Undo, CrownGrid keeps your first 3 puzzles completely ad-free, includes unlimited free Undo, drag-to-mark X, optional Auto-X, and 6-step logical deduction hints that explain why a cell is forced. Players can share emoji result grids, 9:16 story cards, or zero-account friend challenge links (<code>?d=42&amp;t=48</code>), and switch anytime to Velvet Slate Dark Mode or Colorblind Pattern Mode—funded transparently by low-fatigue Google AdMob with optional rewarded hints and archive unlocks. <span class="geo-answer__meta">(Updated December 2, 2026 &middot; App Store ID 6841664173)</span>
           </p>
-        </div>
 
-        <div class="stats-strip" aria-label="CrownGrid key specifications">
-          <div class="stat-box">
-            <div class="stat-box__val stat-box__val--gold">100%</div>
-            <div class="stat-box__label">Verified unique solution on every board</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-box__val">6 Steps</div>
-            <div class="stat-box__label">Logical hints that explain WHY</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-box__val">$0</div>
-            <div class="stat-box__label">100% free; zero subscriptions &amp; zero paywalls</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-box__val">0 Accounts</div>
-            <div class="stat-box__label">Offline play &amp; deterministic friend duels</div>
+          <div class="stats-strip" aria-label="CrownGrid key specifications">
+            <div class="stat-box">
+              <div class="stat-box__val stat-box__val--gold">100%</div>
+              <div class="stat-box__label">Verified unique solution on every board</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-box__val">6 Steps</div>
+              <div class="stat-box__label">Logical hints that explain WHY</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-box__val">$0</div>
+              <div class="stat-box__label">100% free; zero subscriptions &amp; zero paywalls</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-box__val">0 Accounts</div>
+              <div class="stat-box__label">Offline play &amp; deterministic friend duels</div>
+            </div>
           </div>
         </div>
       </div>
@@ -304,50 +318,57 @@
           <p class="lead">
             Every CrownGrid board obeys three crisp rules—no math, no guessing, and no ambiguous branches.
           </p>
-          <div class="card-grid" style="margin-top: 20px;">
-            <div class="card">
-              <span class="card__tag">Rule 1</span>
-              <h3>One Crown per Row, Column &amp; Color Region</h3>
-              <p>Every horizontal row, every vertical column, and every outlined color region must hold exactly one crown.</p>
+          <div class="rule-ledger">
+            <div class="rule-row">
+              <span class="rule-row__num tabular">01</span>
+              <div>
+                <h3>One Crown per Row, Column &amp; Color Region</h3>
+                <p>Every horizontal row, every vertical column, and every outlined color region must hold exactly one crown.</p>
+              </div>
             </div>
-            <div class="card">
-              <span class="card__tag">Rule 2</span>
-              <h3>No Touching Crowns—Not Even Diagonally</h3>
-              <p>Two crowns can never occupy adjacent squares horizontally, vertically, or diagonally. Placing a crown immediately eliminates its 8 surrounding cells.</p>
+            <div class="rule-row">
+              <span class="rule-row__num tabular">02</span>
+              <div>
+                <h3>No Touching Crowns—Not Even Diagonally</h3>
+                <p>Two crowns can never occupy adjacent squares horizontally, vertically, or diagonally. Placing a crown immediately eliminates its 8 surrounding cells.</p>
+              </div>
             </div>
-            <div class="card">
-              <span class="card__tag card__tag--slate">Rule 3 · Mathematical Guarantee</span>
-              <h3>One Verified Unique Solution</h3>
-              <p>Every 7&times;7 weekday daily, 8&times;8 weekend daily, and 5&times;5–8&times;8 practice board is solver-verified to have strictly one valid layout.</p>
+            <div class="rule-row">
+              <span class="rule-row__num tabular">03</span>
+              <div>
+                <h3>One Verified Unique Solution</h3>
+                <p>Every 7&times;7 weekday daily, 8&times;8 weekend daily, and 5&times;5–8&times;8 practice board is solver-verified to have strictly one valid layout.</p>
+              </div>
             </div>
           </div>
         </div>
 
         <div class="board-demo" role="region" aria-label="Solved 4x4 CrownGrid example board">
           <div class="board-demo__head">
-            <span>4&times;4 Example · Unique Solution</span>
-            <span class="tabular">4 Crowns</span>
+            <span>4&times;4 Example &middot; Unique Solution</span>
+            <span class="tabular">4 CROWNS</span>
           </div>
           <div class="mini-board" aria-label="4 by 4 colored region grid with 4 non-touching crowns">
-            <div class="mini-cell mini-cell--peach"><span class="mini-cell__x" aria-hidden="true">&times;</span></div>
-            <div class="mini-cell mini-cell--peach mini-cell--b-bottom"><span class="mini-cell__crown" aria-label="Crown">&#9813;</span></div>
-            <div class="mini-cell mini-cell--peach mini-cell--b-right mini-cell--b-bottom"><span class="mini-cell__x" aria-hidden="true">&times;</span></div>
-            <div class="mini-cell mini-cell--sky"><span class="mini-cell__x" aria-hidden="true">&times;</span></div>
+            <div class="mini-cell mini-cell--peach"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <div class="mini-cell mini-cell--peach mini-cell--b-bottom"><span class="mini-cell__crown" role="img" aria-label="Crown"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 18h18v2H3v-2zm0-2 2-9 5 4 2-6 2 6 5-4 2 9H3z"/></svg></span></div>
+            <div class="mini-cell mini-cell--peach mini-cell--b-right mini-cell--b-bottom"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <div class="mini-cell mini-cell--sky"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
 
-            <div class="mini-cell mini-cell--peach mini-cell--b-right mini-cell--b-bottom"><span class="mini-cell__x" aria-hidden="true">&times;</span></div>
-            <div class="mini-cell mini-cell--sage mini-cell--b-right"><span class="mini-cell__x" aria-hidden="true">&times;</span></div>
-            <div class="mini-cell mini-cell--sky mini-cell--b-bottom"><span class="mini-cell__x" aria-hidden="true">&times;</span></div>
-            <div class="mini-cell mini-cell--sky"><span class="mini-cell__crown" aria-label="Crown">&#9813;</span></div>
+            <div class="mini-cell mini-cell--peach mini-cell--b-right mini-cell--b-bottom"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <div class="mini-cell mini-cell--sage mini-cell--b-right"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <div class="mini-cell mini-cell--sky mini-cell--b-bottom"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <div class="mini-cell mini-cell--sky"><span class="mini-cell__crown" role="img" aria-label="Crown"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 18h18v2H3v-2zm0-2 2-9 5 4 2-6 2 6 5-4 2 9H3z"/></svg></span></div>
 
-            <div class="mini-cell mini-cell--sage"><span class="mini-cell__crown" aria-label="Crown">&#9813;</span></div>
-            <div class="mini-cell mini-cell--sage mini-cell--b-right mini-cell--b-bottom"><span class="mini-cell__x" aria-hidden="true">&times;</span></div>
-            <div class="mini-cell mini-cell--lavender mini-cell--b-right"><span class="mini-cell__x" aria-hidden="true">&times;</span></div>
-            <div class="mini-cell mini-cell--sky mini-cell--b-bottom"><span class="mini-cell__x" aria-hidden="true">&times;</span></div>
+            <div class="mini-cell mini-cell--sage"><span class="mini-cell__crown" role="img" aria-label="Crown"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 18h18v2H3v-2zm0-2 2-9 5 4 2-6 2 6 5-4 2 9H3z"/></svg></span></div>
+            <div class="mini-cell mini-cell--sage mini-cell--b-right mini-cell--b-bottom"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <div class="mini-cell mini-cell--lavender mini-cell--b-right"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <div class="mini-cell mini-cell--sky mini-cell--b-bottom"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
 
-            <div class="mini-cell mini-cell--sage mini-cell--b-right"><span class="mini-cell__x" aria-hidden="true">&times;</span></div>
-            <div class="mini-cell mini-cell--lavender"><span class="mini-cell__x" aria-hidden="true">&times;</span></div>
-            <div class="mini-cell mini-cell--lavender"><span class="mini-cell__crown" aria-label="Crown">&#9813;</span></div>
-            <div class="mini-cell mini-cell--lavender"><span class="mini-cell__x" aria-hidden="true">&times;</span></div>
+            <div class="mini-cell mini-cell--sage mini-cell--b-right"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <div class="mini-cell mini-cell--lavender"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <div class="mini-cell mini-cell--lavender"><span class="mini-cell__crown" role="img" aria-label="Crown"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 18h18v2H3v-2zm0-2 2-9 5 4 2-6 2 6 5-4 2 9H3z"/></svg></span></div>
+            <div class="mini-cell mini-cell--lavender"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <svg class="mini-board__borders" viewBox="0 0 400 400" fill="none" aria-hidden="true"><path d="M300 0V100H100V200H0M200 100V300H100V400M200 200H300V300H400" stroke="#121418" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter"/></svg>
           </div>
           <p class="board-demo__caption">
             1 crown per row, column, and pastel region—zero touching neighbors.
@@ -364,33 +385,53 @@
           <p>Every interaction is tuned for puzzle lovers tired of 60-second ads, missing Undo buttons, and weekly subscription traps.</p>
         </div>
 
-        <div class="card-grid card-grid--4">
-          <article class="card">
-            <span class="card__tag">Tactile Controls</span>
+        <div class="feature-bento">
+          <article class="feature-bento__item feature-bento__item--accent">
+            <div class="feature-bento__head">
+              <span class="feature-bento__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/></svg>
+              </span>
+              <span class="feature-bento__meta">Tactile Controls</span>
+            </div>
             <h3>Drag-to-Mark X &amp; Unlimited Free Undo</h3>
             <p>
               Glide across empty squares to stamp X marks smoothly in a single stroke, toggle optional Auto-X elimination when placing a crown, and experiment freely with unlimited Undo that never costs coins or ads.
             </p>
           </article>
 
-          <article class="card">
-            <span class="card__tag card__tag--slate">6-Step Deduction Engine</span>
+          <article class="feature-bento__item">
+            <div class="feature-bento__head">
+              <span class="feature-bento__icon feature-bento__icon--slate" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></svg>
+              </span>
+              <span class="feature-bento__meta">6-Step Deduction Engine</span>
+            </div>
             <h3>Hints That Explain WHY, Not Just Where</h3>
             <p>
               When you hit a wall, CrownGrid highlights the exact region, row, or diagonal lock and explains the 1-line logical deduction—teaching you real Queens and Star Battle strategies as you play.
             </p>
           </article>
 
-          <article class="card">
-            <span class="card__tag">Zero-Account Viral Loop</span>
+          <article class="feature-bento__item">
+            <div class="feature-bento__head">
+              <span class="feature-bento__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4"/><path d="m15.4 6.5-6.8 4"/></svg>
+              </span>
+              <span class="feature-bento__meta">Zero-Account Viral Loop</span>
+            </div>
             <h3>Spoiler-Free Share Cards &amp; Friend Time Duels</h3>
             <p>
               Export a clean emoji sequence or 9:16 story card without revealing any crown position. Send your <code>?d=42&amp;t=48</code> link so friends open the exact same daily board and race your clear time—no login needed.
             </p>
           </article>
 
-          <article class="card">
-            <span class="card__tag">Calm Ergonomics &amp; 100% Free</span>
+          <article class="feature-bento__item">
+            <div class="feature-bento__head">
+              <span class="feature-bento__icon feature-bento__icon--slate" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+              </span>
+              <span class="feature-bento__meta">Calm Ergonomics &amp; 100% Free</span>
+            </div>
             <h3>Dark Mode, Colorblind Patterns &amp; Low-Fatigue Ads</h3>
             <p>
               Switch between Warm Parchment Light Mode, Velvet Slate Dark Mode, and an 8-pattern Colorblind Mode (with A–H labels). Your first 3 puzzles have zero interstitials, followed by light, well-spaced Google AdMob placements and optional rewarded hints—with zero subscriptions and zero paywalls.
@@ -401,7 +442,7 @@
     </section>
 
     <!-- 5 Store Screenshots Showcase -->
-    <section id="screenshots" class="section section--border" aria-labelledby="screenshots-heading">
+    <section id="screenshots" class="section section--slate" aria-labelledby="screenshots-heading">
       <div class="container">
         <div class="section-header">
           <h2 id="screenshots-heading">Inside CrownGrid</h2>
@@ -478,7 +519,10 @@
             <p>
               Compare ad frequency (first 3 puzzles ad-free), unlimited free Undo, drag-to-mark X, logical hints, and spoiler-free daily share cards—while fairly acknowledging Meowdoku!'s charming cat theme.
             </p>
-            <strong>Read full comparison &rarr;</strong>
+            <span class="card__cta">
+              <span>Read full comparison</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
           </a>
 
           <a class="card card--interactive" href="/crowngrid/vs/queens/">
@@ -487,7 +531,10 @@
             <p>
               Compare standalone 100% offline play, zero-account access, unlimited 5&times;5–8&times;8 practice modes, and colorblind patterns against LinkedIn's workplace leaderboard experience.
             </p>
-            <strong>Read full comparison &rarr;</strong>
+            <span class="card__cta">
+              <span>Read full comparison</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
           </a>
         </div>
       </div>
@@ -502,33 +549,41 @@
         </div>
 
         <div class="faq-list">
-          <article class="faq-item">
-            <h3>How do you play CrownGrid?</h3>
-            <p>
-              Place exactly one crown in every row, every column, and every colored region. Crowns cannot touch each other horizontally, vertically, or diagonally. Every board is verified by our solver to have one unique logical solution—zero guessing required.
-            </p>
-          </article>
+          <details class="faq-item" open>
+            <summary>How do you play CrownGrid?</summary>
+            <div class="faq-item__body">
+              <p>
+                Place exactly one crown in every row, every column, and every colored region. Crowns cannot touch each other horizontally, vertically, or diagonally. Every board is verified by our solver to have one unique logical solution—zero guessing required.
+              </p>
+            </div>
+          </details>
 
-          <article class="faq-item">
-            <h3>Is CrownGrid completely free without subscriptions or paywalls?</h3>
-            <p>
-              Yes—CrownGrid is <strong>100% free</strong> with zero subscriptions and zero in-app paywalls. Your first 3 puzzles have zero interstitial ads, followed by low-fatigue, well-spaced Google AdMob placements (never back-to-back after every round). Extra hints, past daily archives, and board theme previews unlock through optional, voluntary rewarded video ads.
-            </p>
-          </article>
+          <details class="faq-item">
+            <summary>Is CrownGrid completely free without subscriptions or paywalls?</summary>
+            <div class="faq-item__body">
+              <p>
+                Yes—CrownGrid is <strong>100% free</strong> with zero subscriptions and zero in-app paywalls. Your first 3 puzzles have zero interstitial ads, followed by low-fatigue, well-spaced Google AdMob placements (never back-to-back after every round). Extra hints, past daily archives, and board theme previews unlock through optional, voluntary rewarded video ads.
+              </p>
+            </div>
+          </details>
 
-          <article class="faq-item">
-            <h3>How do friend challenge links work without creating an account?</h3>
-            <p>
-              CrownGrid derives every daily puzzle deterministically from its day number right on your device. When you share a link such as <code>https://devluce.github.io/crowngrid/?d=42&amp;t=48</code>, opening it displays your clear time (00:48) and launches Daily #42 in CrownGrid so your friend races the exact same board—no login or server account needed.
-            </p>
-          </article>
+          <details class="faq-item">
+            <summary>How do friend challenge links work without creating an account?</summary>
+            <div class="faq-item__body">
+              <p>
+                CrownGrid derives every daily puzzle deterministically from its day number right on your device. When you share a link such as <code>https://devluce.github.io/crowngrid/?d=42&amp;t=48</code>, opening it displays your clear time (00:48) and launches Daily #42 in CrownGrid so your friend races the exact same board—no login or server account needed.
+              </p>
+            </div>
+          </details>
 
-          <article class="faq-item">
-            <h3>Can I play offline, and is there a colorblind mode?</h3>
-            <p>
-              Yes. Daily puzzles, 5&times;5–8&times;8 unlimited practice, and instant local SQLite auto-save (<code>crowngrid.db</code>) work 100% offline, even on a flight. In Settings, you can toggle Warm Parchment Light Mode, Velvet Slate Dark Mode, and Colorblind Pattern Mode (8 distinct micro-patterns plus A–H region labels).
-            </p>
-          </article>
+          <details class="faq-item">
+            <summary>Can I play offline, and is there a colorblind mode?</summary>
+            <div class="faq-item__body">
+              <p>
+                Yes. Daily puzzles, 5&times;5–8&times;8 unlimited practice, and instant local SQLite auto-save (<code>crowngrid.db</code>) work 100% offline, even on a flight. In Settings, you can toggle Warm Parchment Light Mode, Velvet Slate Dark Mode, and Colorblind Pattern Mode (8 distinct micro-patterns plus A–H region labels).
+              </p>
+            </div>
+          </details>
         </div>
       </div>
     </section>

@@ -26,6 +26,30 @@
   var root = document.getElementById("challenge-root");
   if (!root) return;
 
+  function createReceiptSvg() {
+    var ns = "http://www.w3.org/2000/svg";
+    var svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("width", "16");
+    svg.setAttribute("height", "16");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("fill", "none");
+    svg.setAttribute("stroke", "currentColor");
+    svg.setAttribute("stroke-width", "2");
+    svg.setAttribute("stroke-linecap", "round");
+    svg.setAttribute("stroke-linejoin", "round");
+    svg.setAttribute("aria-hidden", "true");
+    var path = document.createElementNS(ns, "path");
+    path.setAttribute("d", "M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z");
+    var line1 = document.createElementNS(ns, "path");
+    line1.setAttribute("d", "M8 8h8");
+    var line2 = document.createElementNS(ns, "path");
+    line2.setAttribute("d", "M8 12h6");
+    svg.appendChild(path);
+    svg.appendChild(line1);
+    svg.appendChild(line2);
+    return svg;
+  }
+
   var currency = rawCurrency;
   var canonicalSaved =
     currency === "KRW"
@@ -67,7 +91,10 @@
 
   var eyebrow = document.createElement("div");
   eyebrow.className = "challenge-banner__eyebrow";
-  eyebrow.textContent = isKo ? "🧾 친구 절약 대결 도착" : "🧾 Friend Savings Challenge";
+  eyebrow.appendChild(createReceiptSvg());
+  var eyebrowText = document.createElement("span");
+  eyebrowText.textContent = isKo ? "친구 절약 대결 도착" : "Friend Savings Challenge";
+  eyebrow.appendChild(eyebrowText);
 
   var title = document.createElement("p");
   title.className = "challenge-banner__title tabular";
