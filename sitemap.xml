@@ -22,38 +22,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/swipeclean/" />
   </url>
 
-  <!-- Comparison #1: SwipeClean vs Cleanup (EN / KO) -->
-  <url>
-    <loc>https://devluce.github.io/swipeclean/vs/cleanup/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/swipeclean/vs/cleanup/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/swipeclean/ko/vs/cleanup/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/swipeclean/vs/cleanup/" />
-  </url>
-  <url>
-    <loc>https://devluce.github.io/swipeclean/ko/vs/cleanup/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/swipeclean/vs/cleanup/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/swipeclean/ko/vs/cleanup/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/swipeclean/vs/cleanup/" />
-  </url>
-
-  <!-- Comparison #2: SwipeClean vs Swipewipe (EN / KO) -->
-  <url>
-    <loc>https://devluce.github.io/swipeclean/vs/swipewipe/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/swipeclean/vs/swipewipe/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/swipeclean/ko/vs/swipewipe/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/swipeclean/vs/swipewipe/" />
-  </url>
-  <url>
-    <loc>https://devluce.github.io/swipeclean/ko/vs/swipewipe/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/swipeclean/vs/swipewipe/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/swipeclean/ko/vs/swipewipe/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/swipeclean/vs/swipewipe/" />
-  </url>
-
   <!-- SwipeClean Privacy Policy (EN / KO) -->
   <url>
     <loc>https://devluce.github.io/swipeclean/privacy/</loc>
@@ -102,38 +70,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/crowngrid/" />
   </url>
 
-  <!-- Comparison #1: CrownGrid vs Meowdoku (EN / KO) -->
-  <url>
-    <loc>https://devluce.github.io/crowngrid/vs/meowdoku/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/crowngrid/vs/meowdoku/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/crowngrid/ko/vs/meowdoku/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/crowngrid/vs/meowdoku/" />
-  </url>
-  <url>
-    <loc>https://devluce.github.io/crowngrid/ko/vs/meowdoku/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/crowngrid/vs/meowdoku/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/crowngrid/ko/vs/meowdoku/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/crowngrid/vs/meowdoku/" />
-  </url>
-
-  <!-- Comparison #2: CrownGrid vs LinkedIn Queens (EN / KO) -->
-  <url>
-    <loc>https://devluce.github.io/crowngrid/vs/queens/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/crowngrid/vs/queens/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/crowngrid/ko/vs/queens/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/crowngrid/vs/queens/" />
-  </url>
-  <url>
-    <loc>https://devluce.github.io/crowngrid/ko/vs/queens/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/crowngrid/vs/queens/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/crowngrid/ko/vs/queens/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/crowngrid/vs/queens/" />
-  </url>
-
   <!-- CrownGrid Privacy Policy (EN / KO) -->
   <url>
     <loc>https://devluce.github.io/crowngrid/privacy/</loc>
@@ -180,38 +116,6 @@
     <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/zeroslip/" />
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/zeroslip/ko/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/zeroslip/" />
-  </url>
-
-  <!-- Comparison #1: ZeroSlip vs Cartless (EN / KO) -->
-  <url>
-    <loc>https://devluce.github.io/zeroslip/vs/cartless/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/zeroslip/vs/cartless/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/zeroslip/ko/vs/cartless/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/zeroslip/vs/cartless/" />
-  </url>
-  <url>
-    <loc>https://devluce.github.io/zeroslip/ko/vs/cartless/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/zeroslip/vs/cartless/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/zeroslip/ko/vs/cartless/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/zeroslip/vs/cartless/" />
-  </url>
-
-  <!-- Comparison #2: ZeroSlip vs HabitKit (EN / KO) -->
-  <url>
-    <loc>https://devluce.github.io/zeroslip/vs/habitkit/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/zeroslip/vs/habitkit/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/zeroslip/ko/vs/habitkit/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/zeroslip/vs/habitkit/" />
-  </url>
-  <url>
-    <loc>https://devluce.github.io/zeroslip/ko/vs/habitkit/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/zeroslip/vs/habitkit/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/zeroslip/ko/vs/habitkit/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/zeroslip/vs/habitkit/" />
   </url>
 
   <!-- ZeroSlip Privacy Policy (EN / KO) -->

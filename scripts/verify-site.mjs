@@ -4,13 +4,13 @@
  * Checks:
  * 1. Zero unowned/placeholder domain matches across all site files
  * 2. All required root files (.nojekyll, app-ads.txt, robots.txt, sitemap.xml, index.html)
- *    and required 10 /swipeclean/ + 10 /crowngrid/ + 10 /zeroslip/ pages exist
+ *    and required 6 /swipeclean/ + 6 /crowngrid/ + 6 /zeroslip/ pages exist (19 total)
  * 3. All <script type="application/ld+json"> parse cleanly, zero aggregateRating, zero HowTo,
  *    valid canonical domain URLs that resolve locally
- * 4. Every internal href and src resolves to an existing file in the repo
+ * 4. Every internal href and src resolves to an existing file in the repo, and zero /vs/ links remain
  * 5. Bidirectional hreflang and query-less trailing-slash canonical consistency on all
  *    /swipeclean/, /crowngrid/, and /zeroslip/ pages
- * 6. sitemap.xml URLs all resolve to real files and cover all 31 hub/app pages
+ * 6. sitemap.xml URLs all resolve to real files and cover all 19 hub/app pages
  * 7. Explicit width/height on all <img> tags (CLS = 0) and WebP screenshot size < 100 KB
  * 8. XSS safety audit on crowngrid/challenge.js & zeroslip/challenge.js
  *    (zero innerHTML / outerHTML / insertAdjacentHTML / document.write)
@@ -31,30 +31,18 @@ const REQUIRED_PAGES = [
   "index.html",
   "swipeclean/index.html",
   "swipeclean/ko/index.html",
-  "swipeclean/vs/cleanup/index.html",
-  "swipeclean/ko/vs/cleanup/index.html",
-  "swipeclean/vs/swipewipe/index.html",
-  "swipeclean/ko/vs/swipewipe/index.html",
   "swipeclean/privacy/index.html",
   "swipeclean/ko/privacy/index.html",
   "swipeclean/support/index.html",
   "swipeclean/ko/support/index.html",
   "crowngrid/index.html",
   "crowngrid/ko/index.html",
-  "crowngrid/vs/meowdoku/index.html",
-  "crowngrid/ko/vs/meowdoku/index.html",
-  "crowngrid/vs/queens/index.html",
-  "crowngrid/ko/vs/queens/index.html",
   "crowngrid/privacy/index.html",
   "crowngrid/ko/privacy/index.html",
   "crowngrid/support/index.html",
   "crowngrid/ko/support/index.html",
   "zeroslip/index.html",
   "zeroslip/ko/index.html",
-  "zeroslip/vs/cartless/index.html",
-  "zeroslip/ko/vs/cartless/index.html",
-  "zeroslip/vs/habitkit/index.html",
-  "zeroslip/ko/vs/habitkit/index.html",
   "zeroslip/privacy/index.html",
   "zeroslip/ko/privacy/index.html",
   "zeroslip/support/index.html",
@@ -197,6 +185,10 @@ for (const file of htmlFiles) {
         }
       }
     }
+  }
+
+  if (rel.includes("/vs/") || /href="[^"]*\/vs\//i.test(html)) {
+    errors.push(`${rel}: contains forbidden /vs/ competitor comparison path or link`);
   }
 
   if (rel.startsWith("zeroslip/") && ZEROSLIP_UNIMPLEMENTED_RE.test(html)) {
