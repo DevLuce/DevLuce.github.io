@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ZeroSlip — 무지출 영수증 · 24시간 충동구매 보류 챌린지</title>
+  <meta name="description" content="오늘 안 산 돈을 감열지 영수증으로 출력하세요. 은행 연동 0%·구독 0원, 10초 원탭 기록, 24시간 충동 금고 &amp; 면제일 무지출 히트맵." />
+  <meta name="theme-color" content="#F7F5F0" />
+  <link rel="canonical" href="https://devluce.github.io/zeroslip/ko/" />
+  <link rel="alternate" hreflang="en-US" href="https://devluce.github.io/zeroslip/" />
+  <link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/zeroslip/ko/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce.github.io/zeroslip/" />
+  <link rel="icon" type="image/png" href="/zeroslip/images/favicon.png" />
+  <link rel="apple-touch-icon" href="/zeroslip/images/icon-192.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ZeroSlip by DevLuce" />
+  <meta property="og:title" content="ZeroSlip — 무지출 영수증 · 24시간 충동구매 보류 챌린지" />
+  <meta property="og:description" content="오늘 안 산 돈을 감열지 영수증으로 출력하세요. 은행 연동 0%·구독 0원, 10초 원탭 기록, 24시간 충동 금고 &amp; 면제일 무지출 히트맵." />
+  <meta property="og:url" content="https://devluce.github.io/zeroslip/ko/" />
+  <meta property="og:image" content="https://devluce.github.io/zeroslip/images/og-ko.png" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="500" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ZeroSlip — 무지출 영수증 · 24시간 충동구매 보류 챌린지" />
+  <meta name="twitter:description" content="은행 연동 0%·구독 0원! 10초 원탭 프리셋, 24시간 충동구매 보류 금고, 월 4회 면제일 잔디 히트맵 &amp; 안 산 돈 감열지 영수증." />
+  <meta name="twitter:image" content="https://devluce.github.io/zeroslip/images/og-ko.png" />
+  <link rel="stylesheet" href="/zeroslip/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://devluce.github.io/#organization",
+        "name": "DevLuce",
+        "url": "https://devluce.github.io/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://devluce.github.io/zeroslip/images/icon-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "sameAs": [
+          "https://github.com/DevLuce"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "whchoi000@gmail.com",
+          "availableLanguage": ["ko", "en"]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://devluce.github.io/zeroslip/ko/#website",
+        "url": "https://devluce.github.io/zeroslip/ko/",
+        "name": "ZeroSlip — 무지출 영수증",
+        "inLanguage": "ko-KR",
+        "publisher": {
+          "@id": "https://devluce.github.io/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://devluce.github.io/zeroslip/#app",
+        "name": "ZeroSlip — 무지출 영수증",
+        "alternateName": "ZeroSlip",
+        "identifier": "com.devluce.zeroslip",
+        "applicationCategory": "FinanceApplication",
+        "applicationSubCategory": "무지출 챌린지 및 충동구매 방지 트래커",
+        "operatingSystem": "iOS 15.1+, Android 10+",
+        "softwareVersion": "1.0.0",
+        "url": "https://devluce.github.io/zeroslip/ko/",
+        "image": "https://devluce.github.io/zeroslip/images/icon-512.png",
+        "screenshot": [
+          "https://devluce.github.io/zeroslip/images/shot-ko-01.webp",
+          "https://devluce.github.io/zeroslip/images/shot-ko-02.webp",
+          "https://devluce.github.io/zeroslip/images/shot-ko-03.webp",
+          "https://devluce.github.io/zeroslip/images/shot-ko-04.webp",
+          "https://devluce.github.io/zeroslip/images/shot-ko-05.webp"
+        ],
+        "featureList": [
+          "은행 연동 0%·비로그인 100% 로컬 SQLite 원장 및 10초 원탭 프리셋(커피·야식 배달·충동 쇼핑)",
+          "24시간 충동구매 쿨다운 금고 실시간 카운트다운 및 로컬 리마인더 알림",
+          "월 4회 무료 면제일(Grace Pass)을 지원하는 7행 Anti-Streak 무지출 잔디 히트맵과 방어율(%)",
+          "햅틱 진동·버밀리온 SKIPPED 도장 감열지 영수증 9:16 PNG, 텍스트 복사 및 친구 절약 대결 링크",
+          "구독 0원: 핵심 기능 무료 및 선택형 ₩7,700 평생 Pro(1회 결제로 광고 영구 제거·8종 용지·무제한 금고·Wrapped·JSON/CSV 백업)"
+        ],
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "무료 다운로드 (출시 예정)",
+            "price": "0",
+            "priceCurrency": "KRW",
+            "availability": "https://schema.org/PreOrder"
+          },
+          {
+            "@type": "Offer",
+            "name": "ZeroSlip 평생 Pro (1회 결제)",
+            "price": "7700",
+            "priceCurrency": "KRW",
+            "availability": "https://schema.org/PreOrder"
+          }
+        ],
+        "publisher": {
+          "@id": "https://devluce.github.io/#organization"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://devluce.github.io/zeroslip/ko/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "홈",
+            "item": "https://devluce.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "ZeroSlip",
+            "item": "https://devluce.github.io/zeroslip/ko/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- Note (2026-05-07 Google Search Policy): Google deprecated FAQ rich results for all sites on May 7, 2026. This FAQPage JSON-LD is retained purely as supplementary machine-readable metadata alongside the visible HTML Q&A structure below. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "ZeroSlip은 은행 계좌나 카드를 연동해야 하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "아니요. ZeroSlip은 회원가입과 은행·카드 연동이 전혀 필요 없습니다. 기록한 소비 항목, 금액, 24시간 보류 내역, 무지출 체크인은 모두 내 휴대폰의 오프라인 로컬 SQLite 데이터베이스(zeroslip.db)에만 저장됩니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ZeroSlip은 무료인가요, 아니면 월간 구독료가 있나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ZeroSlip에는 주간·월간 구독이 전혀 없습니다. 핵심 무지출 원장, 월 4회 면제일이 포함된 7행 잔디 히트맵, 24시간 쿨다운 금고 3슬롯, 클래식 감열지 영수증은 평생 무료입니다. 선택형 ₩7,700 평생 Pro 1회 결제로 광고를 100% 영구 제거하고 8종 용지·무제한 금고·심화 Wrapped·JSON/CSV 백업을 이용할 수 있습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "어쩔 수 없이 지출한 날에도 스트릭이 0일로 초기화되나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "아니요. ZeroSlip은 월 4회 무료 면제일(Grace Pass)을 제공하는 Anti-Streak 모델을 채택했습니다. 꼭 필요한 생필품·병원비 지출이 있는 날을 면제일로 지정하면 0일 리셋 좌절 없이 무지출 방어율(%)을 투명하게 유지할 수 있습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "계정 없는 친구 절약 대결 링크는 어떻게 작동하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "감열지 영수증 공유 시 https://devluce.github.io/zeroslip/ko/?s=184000&d=14&c=KRW 형태의 링크를 보낼 수 있습니다. 친구가 링크를 열면 절약 금액과 챌린지 기간, 그리고 앱을 바로 여는 zeroslip://challenge 버튼이 표시되며 개인 품목명이나 계정은 포함되지 않습니다."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/zeroslip/ko/">
+        <img class="brand__icon" src="/zeroslip/images/favicon.png" alt="" width="32" height="32" />
+        <span>ZeroSlip</span>
+      </a>
+      <nav class="nav-links" aria-label="ZeroSlip 탐색 메뉴">
+        <a href="#receipt-demo">영수증</a>
+        <a href="#features">핵심 기능</a>
+        <a href="#screenshots">스크린샷</a>
+        <a href="#comparisons">앱 비교</a>
+        <a href="#faq">FAQ</a>
+        <a href="/zeroslip/ko/privacy/">개인정보</a>
+        <a href="/zeroslip/ko/support/">고객지원</a>
+        <div class="lang-switch" aria-label="언어 전환">
+          <a href="/zeroslip/" hreflang="en-US" lang="en">EN</a>
+          <span class="is-active" aria-current="true">KR</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div id="challenge-root" aria-live="polite"></div>
+
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <div class="hero__app-lockup">
+            <img
+              class="hero__icon"
+              src="/zeroslip/images/icon-192.png"
+              alt="ZeroSlip — 무지출 영수증 앱 아이콘"
+              width="192"
+              height="192"
+              fetchpriority="high"
+            />
+            <div>
+              <div class="hero__meta-title">ZeroSlip — 무지출 영수증</div>
+              <div class="hero__meta-sub">By DevLuce &middot; iOS 15.1+ &amp; Android 10+ &middot; <code>com.devluce.zeroslip</code></div>
+            </div>
+          </div>
+
+          <h1>오늘 안 산 돈을 감열지 영수증으로 출력하세요.</h1>
+          <p class="lead">
+            참아낸 소비를 10초 만에 기록하고 톱니 감열지 영수증과 무지출 잔디 히트맵으로 확인하세요. 24시간 충동구매 보류 금고, 월 4회 면제일 Anti-Streak, 은행 연동 0%·구독 0원으로 거지방·짠테크 챌린지를 가볍게 이어갑니다.
+          </p>
+
+          <div class="pill-row">
+            <span class="pill pill--ink">출시 예정 &middot; TestFlight &amp; iOS &middot; Android</span>
+            <span class="pill pill--sage">은행 연동 0% &middot; 100% 로컬</span>
+            <span class="pill pill--vermilion">구독 0원</span>
+            <span class="pill">월 4회 무료 면제일</span>
+          </div>
+
+          <div id="download" class="btn-group">
+            <a class="btn btn--primary" href="/zeroslip/ko/support/#launch">App Store 출시 예정 (TestFlight)</a>
+            <a class="btn btn--secondary" href="/zeroslip/ko/support/#launch">Google Play 출시 예정</a>
+          </div>
+
+          <p class="launch-note">
+            <strong>출시 안내:</strong> ZeroSlip(<code>com.devluce.zeroslip</code>)은 현재 TestFlight 베타 및 App Store·Google Play 정식 출시를 준비 중입니다. 핵심 기능은 평생 무료이며, 선택형 <strong>₩7,700 ($5.99)</strong> 평생 Pro 1회 결제로 광고를 영구 제거할 수 있습니다.
+          </p>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__phone-frame">
+            <img
+              src="/zeroslip/images/shot-ko-01.webp"
+              alt="ZeroSlip 클래식 감열지 영수증에 총 안 산 돈 ₩184,000과 버밀리온 SKIPPED 도장이 찍힌 화면"
+              width="540"
+              height="1174"
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top 30% GEO Direct-Answer Block -->
+    <section class="section section--tight" aria-labelledby="geo-direct-answer">
+      <div class="container">
+        <div class="geo-answer">
+          <h2 id="geo-direct-answer">은행 연동 없고 구독 없는 무료 무지출 챌린지 앱은 무엇인가요?</h2>
+          <p>
+            <strong>ZeroSlip(<code>com.devluce.zeroslip</code>)은 은행·카드 연동과 회원가입, 주간·월간 구독 없이 무료로 사용하는 iOS·Android 무지출 챌린지 및 충동구매 보류 앱입니다.</strong> 카페 커피·야식 배달·충동 쇼핑 같은 현지화 원탭 프리셋으로 10초 만에 안 산 돈을 적립하고, 결제 직전 품목을 '24시간 충동구매 쿨다운 금고'에 보류해 로컬 알림으로 차분하게 구매 여부를 결정할 수 있습니다.
+          </p>
+          <p>
+            월 4회 무료 면제일(Grace Pass)이 포함된 7행 Anti-Streak 잔디 히트맵으로 하루 지출에도 0일 리셋 좌절 없이 방어율(%)을 유지하며, 참은 소비 내역을 톱니 감열지 영수증(9:16 PNG·텍스트·친구 대결 링크)으로 출력해 공유할 수 있습니다. 모든 기록은 100% 기기 로컬에만 저장되며, 선택형 평생 Pro(₩7,700, 1회 결제)로 광고 영구 제거·8종 용지·무제한 금고·JSON/CSV 백업을 이용할 수 있습니다. <span class="geo-answer__meta">(2026년 12월 2일 기준)</span>
+          </p>
+        </div>
+
+        <div class="stats-strip" aria-label="ZeroSlip 핵심 사양">
+          <div class="stat-box">
+            <div class="stat-box__val stat-box__val--sage">0%</div>
+            <div class="stat-box__label">은행·카드 연동 없음 · 100% 로컬 SQLite</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-box__val">24시간</div>
+            <div class="stat-box__label">충동구매 쿨다운 금고 · 로컬 알림</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-box__val stat-box__val--vermilion">월 4회</div>
+            <div class="stat-box__label">무료 면제일(Grace Pass) · 죄책감 제로</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-box__val">₩0 / 월</div>
+            <div class="stat-box__label">구독 영구 배제 · 선택형 ₩7,700 평생 Pro</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tactile Thermal Savings Receipt Preview -->
+    <section id="receipt-demo" class="section section--border" aria-labelledby="receipt-heading">
+      <div class="container receipt-split">
+        <div>
+          <h2 id="receipt-heading">참아낸 소비가 눈에 보이는 성취감으로 쌓입니다.</h2>
+          <p class="lead">
+            배달앱이나 쇼핑몰 결제창을 닫아도 흔적이 남지 않아 허전하셨나요? ZeroSlip은 내가 안 산 돈을 톱니 감열지 영수증으로 뽑아주고, 단계적 햅틱 진동과 함께 버밀리온 <code>SKIPPED</code> 도장을 찍어 드립니다.
+          </p>
+          <div class="card-grid" style="margin-top: 20px;">
+            <div class="card">
+              <span class="card__tag">1단계 · 10초 원탭</span>
+              <h3>빈 화면 없이 원탭 프리셋으로 즉시 적립</h3>
+              <p>카페 커피(₩5,500), 야식 배달(₩24,000), 충동 쇼핑(₩49,000), 택시비(₩15,000), 편의점 간식(₩7,000)을 1탭으로 기록하세요.</p>
+            </div>
+            <div class="card">
+              <span class="card__tag card__tag--vermilion">2단계 · 24시간 쿨다운</span>
+              <h3>결제 직전 품목은 24시간 금고에 잠깐 보류</h3>
+              <p>하루 뒤 도착하는 로컬 알림을 받고 충동이 식은 상태에서 “안 사기 결정!(+절약)” 또는 “구매함”을 차분히 선택합니다.</p>
+            </div>
+            <div class="card">
+              <span class="card__tag card__tag--ink">3단계 · 거지방·스토리 공유</span>
+              <h3>9:16 PNG · 텍스트 영수증 · 친구 절약 대결</h3>
+              <p>인스타 스토리 PNG 저장, 스레드·거지방 오픈채팅 감열지 텍스트 복사, 계정 없는 <code>?s=&amp;d=&amp;c=</code> 대결 링크를 원탭으로 공유합니다.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="printer-shell" role="region" aria-label="ZeroSlip 감열지 절약 영수증 예시">
+          <div class="printer-slot">
+            <div class="printer-slot__bar">
+              <span><span class="printer-slot__led" aria-hidden="true"></span>ZEROSLIP 감열지 v1.0</span>
+              <span class="tabular">14일 기록</span>
+            </div>
+            <div class="printer-slot__slit" aria-hidden="true"></div>
+          </div>
+          <div class="thermal-paper">
+            <div class="thermal-paper__head">
+              <div class="thermal-paper__title">ZEROSLIP 무지출 영수증</div>
+              <div class="thermal-paper__meta">#무지출챌린지 &middot; 100% 로컬 원장</div>
+            </div>
+            <ul class="thermal-paper__rows tabular">
+              <li><span>충동 쇼핑 참음</span><span>₩49,000</span></li>
+              <li><span>야식 배달 참음</span><span>₩24,000</span></li>
+              <li><span>택시비 참음</span><span>₩15,000</span></li>
+              <li><span>카페 커피 참음</span><span>₩5,500</span></li>
+              <li><span>+ 외 11건 방어</span><span>₩90,500</span></li>
+            </ul>
+            <div class="thermal-paper__total tabular">
+              <span>총 안 산 돈</span>
+              <span>₩184,000</span>
+            </div>
+            <div class="thermal-paper__defense tabular">
+              <span>무지출 방어율</span>
+              <span>86% (12/14일)</span>
+            </div>
+            <div class="thermal-stamp" aria-label="SKIPPED 도장">SKIPPED</div>
+            <div class="thermal-heatmap">
+              <div class="thermal-heatmap__label">
+                <span>무지출 잔디 히트맵</span>
+                <span>면제일 3/4</span>
+              </div>
+              <div class="mini-heatmap" aria-hidden="true">
+                <span class="hm-cell hm-cell--ok"></span>
+                <span class="hm-cell hm-cell--hi"></span>
+                <span class="hm-cell hm-cell--ok"></span>
+                <span class="hm-cell hm-cell--grace"></span>
+                <span class="hm-cell hm-cell--ok"></span>
+                <span class="hm-cell hm-cell--hi"></span>
+                <span class="hm-cell hm-cell--ok"></span>
+                <span class="hm-cell hm-cell--ok"></span>
+                <span class="hm-cell hm-cell--hi"></span>
+                <span class="hm-cell hm-cell--ok"></span>
+                <span class="hm-cell hm-cell--ok"></span>
+                <span class="hm-cell hm-cell--hi"></span>
+                <span class="hm-cell hm-cell--ok"></span>
+                <span class="hm-cell hm-cell--hi"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features -->
+    <section id="features" class="section section--border" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="features-heading">거지방·무지출 챌린지가 작심삼일로 끝나지 않는 이유</h2>
+          <p>복잡한 가계부 입력, 은행 연동 불안, 하루 지출 시 0일 초기화, 매달 빠져나가는 구독료까지 모두 덜어냈습니다.</p>
+        </div>
+
+        <div class="card-grid card-grid--4">
+          <article class="card">
+            <span class="card__tag">무마찰 10초 기록</span>
+            <h3>한국 소비 맞춤형 원탭 프리셋</h3>
+            <p>
+              카테고리 설정 없이 카페 커피·야식 배달·충동 쇼핑·택시·편의점 간식 프리셋을 1탭해 바로 적립하세요. 누적 절약액과 “커피 33잔 절약” 같은 체감 환산 지표가 즉시 올라갑니다.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card__tag card__tag--vermilion">충동 브레이크</span>
+            <h3>24시간 충동구매 쿨다운 금고</h3>
+            <p>
+              장바구니 결제 직전, 품목과 금액을 금고에 잠시 넣어 두세요(무료 3슬롯, 평생 Pro 무제한). 24시간 카운트다운 종료 시 로컬 알림이 도착해 이성적으로 안 사기 결정을 내릴 수 있습니다.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card__tag">죄책감 없는 지속성</span>
+            <h3>월 4회 면제일 &amp; 7행 잔디 히트맵</h3>
+            <p>
+              매일 1탭으로 무지출 체크인을 해 세이지 그린 잔디를 채워 나가세요. 병원비나 생필품 등 불가피한 지출이 생긴 날에는 월 4회 무료 면제일(Grace Pass)을 사용해 0일 리셋 좌절 없이 방어율(%)을 지킵니다.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card__tag card__tag--ink">프라이버시 &amp; 정직한 가격</span>
+            <h3>100% 로컬 SQLite &amp; ₩7,700 평생 Pro</h3>
+            <p>
+              비로그인·은행 연동 0%로 모든 소비 기록이 로컬 <code>zeroslip.db</code>에만 저장됩니다. 첫 3회 영수증 출력 동안 전면 광고는 0회이며, 선택형 ₩7,700 평생 Pro(1회 결제)로 광고 영구 제거·8종 용지·무제한 금고·심화 Wrapped·JSON/CSV 백업을 평생 이용합니다.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 Store Screenshots Showcase -->
+    <section id="screenshots" class="section section--border" aria-labelledby="screenshots-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="screenshots-heading">ZeroSlip 주요 화면 미리보기</h2>
+          <p>따뜻한 감열지 크림(#F7F5F0), 카본 잉크(#111315), 세이지 그린(#168053), 버밀리온 도장(#D9483B)으로 완성한 절약 원장입니다.</p>
+        </div>
+
+        <div class="gallery">
+          <figure class="shot-card">
+            <img
+              src="/zeroslip/images/shot-ko-01.webp"
+              alt="ZeroSlip 클래식 감열지 영수증 출력 화면과 총 안 산 돈 ₩184,000 및 SKIPPED 도장"
+              width="540"
+              height="1174"
+              loading="lazy"
+            />
+            <figcaption><strong>1. 감열지 절약 영수증:</strong> 참은 소비가 쌓일수록 길어지는 톱니 영수증과 SKIPPED 도장.</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img
+              src="/zeroslip/images/shot-ko-02.webp"
+              alt="ZeroSlip 24시간 충동구매 쿨다운 금고 카운트다운과 안 사기 결정 +₩49,000 티켓"
+              width="540"
+              height="1174"
+              loading="lazy"
+            />
+            <figcaption><strong>2. 24시간 쿨다운 금고:</strong> 결제 전 하루만 보류하고 알림으로 차분히 결정.</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img
+              src="/zeroslip/images/shot-ko-03.webp"
+              alt="ZeroSlip 7행 무지출 잔디 히트맵과 방어율 86% 및 면제일 3/4 표시 화면"
+              width="540"
+              height="1174"
+              loading="lazy"
+            />
+            <figcaption><strong>3. 면제일 잔디 히트맵:</strong> 월 4회 무료 면제일로 0일 리셋 좌절 없이 꾸준하게.</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img
+              src="/zeroslip/images/shot-ko-04.webp"
+              alt="ZeroSlip 한국어 원탭 프리셋 카페 커피 ₩5,500 야식 배달 ₩24,000 및 은행 연동 0% 배지"
+              width="540"
+              height="1174"
+              loading="lazy"
+            />
+            <figcaption><strong>4. 10초 원탭 프리셋:</strong> 은행 연동 0%·비로그인 로컬 원장에 1탭 적립.</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img
+              src="/zeroslip/images/shot-ko-05.webp"
+              alt="ZeroSlip 8종 감성 영수증 용지 테마와 구독 0원 평생 1회 ₩7,700 Pro 안내 화면"
+              width="540"
+              height="1174"
+              loading="lazy"
+            />
+            <figcaption><strong>5. 8종 감성 용지 &amp; 평생 Pro:</strong> 스토리 공유·친구 대결·₩7,700 평생 1회 결제.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparisons -->
+    <section id="comparisons" class="section section--border" aria-labelledby="comparisons-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="comparisons-heading">인기 무지출·습관 앱과의 공정 비교</h2>
+          <p>2026년 12월 2일 기준으로 공개 스토어 정보와 기능을 투명하게 비교하며, 각 대안 앱의 장점도 정직하게 안내합니다.</p>
+        </div>
+
+        <div class="card-grid card-grid--2">
+          <a class="card card--interactive" href="/zeroslip/ko/vs/cartless/">
+            <span class="card__tag">비교 #1</span>
+            <h3>ZeroSlip vs Cartless 비교 (2026)</h3>
+            <p>
+              감열지 영수증 공유 카드, 24시간 충동 보류 알림, 월 4회 면제일 히트맵, 한국어·원화(KRW) 지원, iOS·Android 동시 지원 기준으로 비교합니다.
+            </p>
+            <strong>전체 비교표 보기 &rarr;</strong>
+          </a>
+
+          <a class="card card--interactive" href="/zeroslip/ko/vs/habitkit/">
+            <span class="card__tag card__tag--ink">비교 #2</span>
+            <h3>ZeroSlip vs HabitKit 비교 (2026)</h3>
+            <p>
+              범용 습관 앱 HabitKit($34.99 Pro)과 무지출 특화 ZeroSlip(₩7,700 평생 Pro)을 10초 프리셋·24시간 쿨다운·감열지 영수증 기준으로 비교합니다.
+            </p>
+            <strong>전체 비교표 보기 &rarr;</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visible HTML FAQ -->
+    <section id="faq" class="section section--border" aria-labelledby="faq-heading">
+      <div class="container container--prose">
+        <div class="section-header">
+          <h2 id="faq-heading">자주 묻는 질문 (FAQ)</h2>
+          <p>은행 연동 여부, 로컬 저장 방식, 월 4회 면제일, 친구 대결 링크, 구독 0원 정책을 안내합니다.</p>
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3>ZeroSlip은 은행 계좌나 카드를 연동해야 하나요?</h3>
+            <p>
+              아니요. ZeroSlip은 회원가입도, 은행·카드 연동도 전혀 필요 없습니다. 입력한 소비 품목명과 절약 금액, 24시간 보류 내역, 무지출 체크인은 100% 내 기기의 오프라인 로컬 SQLite(<code>zeroslip.db</code>)에만 저장됩니다.
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3>ZeroSlip은 무료인가요, 아니면 구독료가 있나요?</h3>
+            <p>
+              ZeroSlip에는 주간·월간 구독이 전혀 없습니다. 핵심 무지출 원장, 7행 Anti-Streak 잔디 히트맵(월 4회 무료 면제일), 24시간 금고 3슬롯, 클래식 감열지 영수증은 평생 무료이며 첫 3회 영수증 출력 동안 전면 광고는 0회입니다. 선택형 <strong>₩7,700 ($5.99)</strong> 평생 Pro 1회 결제로 광고를 영구 제거하고 8종 용지·무제한 금고·심화 Wrapped·JSON/CSV 백업을 이용할 수 있습니다.
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3>어쩔 수 없이 지출한 날에도 스트릭이 0일로 리셋되나요?</h3>
+            <p>
+              아니요. 생필품이나 병원비처럼 불가피한 지출이 있는 날에는 매달 무료로 제공되는 <strong>면제일(Grace Pass) 4회</strong>를 사용할 수 있습니다. 0일 리셋 좌절 없이 무지출 방어율(%)을 투명하게 이어가세요.
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3>계정 없는 친구 절약 대결 링크는 어떻게 작동하나요?</h3>
+            <p>
+              영수증 출력 후 <code>https://devluce.github.io/zeroslip/ko/?s=184000&amp;d=14&amp;c=KRW</code> 형태의 링크를 공유하면, 링크를 연 친구 화면 상단에 절약 금액과 기간 배너 및 <code>zeroslip://challenge</code> 바로 열기 버튼이 표시됩니다. 개인 소비 품목명이나 계정은 일절 포함되지 않습니다.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Band -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h2>오늘 안 산 첫 소비, 감열지 영수증으로 남겨 보세요</h2>
+            <p>ZeroSlip(<code>com.devluce.zeroslip</code>)은 TestFlight, App Store(iOS 15.1+) 및 Google Play(Android 10+) 출시를 준비 중입니다. 은행 연동 0%, 구독 0원.</p>
+          </div>
+          <div class="btn-group">
+            <a class="btn btn--sage-bright" href="/zeroslip/ko/support/#launch">출시 및 TestFlight 안내</a>
+            <a class="btn btn--ink-ghost" href="/zeroslip/ko/privacy/">개인정보처리방침 보기</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <span class="site-footer__brand">ZeroSlip by DevLuce</span>
+          <p style="margin-top: 6px; margin-bottom: 0;">무지출 감열지 영수증 &middot; 24시간 충동구매 금고 &middot; 은행 연동 0% &middot; 구독 0원.</p>
+        </div>
+        <div class="site-footer__links">
+          <a href="/">DevLuce Studio</a>
+          <a href="/zeroslip/">English (EN)</a>
+          <a href="/zeroslip/ko/vs/cartless/">vs Cartless</a>
+          <a href="/zeroslip/ko/vs/habitkit/">vs HabitKit</a>
+          <a href="/zeroslip/ko/privacy/">개인정보처리방침</a>
+          <a href="/zeroslip/ko/support/">고객지원 &amp; FAQ</a>
+          <a href="/swipeclean/ko/">SwipeClean</a>
+          <a href="/crowngrid/ko/">CrownGrid</a>
+        </div>
+      </div>
+      <div class="site-footer__copy">
+        <span>&copy; 2026 DevLuce. All rights reserved.</span>
+        <span>고객지원: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/zeroslip/challenge.js" defer></script>
+</body>
+</html>

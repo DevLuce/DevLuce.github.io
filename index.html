@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>DevLuce App Studio — Privacy-First Apps &amp; Logic Puzzles</title>
-  <meta name="description" content="DevLuce App Studio builds fast, honest iOS and Android apps with zero subscriptions: SwipeClean photo cleaner and CrownGrid daily logic puzzle." />
+  <meta name="description" content="DevLuce App Studio builds honest, privacy-first iOS and Android apps with zero subscriptions: SwipeClean, CrownGrid logic puzzle &amp; ZeroSlip receipt." />
   <meta name="theme-color" content="#0B0D10" />
   <link rel="canonical" href="https://devluce.github.io/" />
   <link rel="icon" type="image/png" href="/swipeclean/assets/favicon.png" />
@@ -12,14 +12,14 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="DevLuce App Studio" />
   <meta property="og:title" content="DevLuce App Studio — Privacy-First Apps &amp; Logic Puzzles" />
-  <meta property="og:description" content="Fast, honest, privacy-first iOS and Android apps with zero subscriptions: SwipeClean photo cleaner and CrownGrid daily logic puzzle." />
+  <meta property="og:description" content="Fast, honest, privacy-first iOS and Android apps with zero subscriptions: SwipeClean photo cleaner, CrownGrid daily logic puzzle, and ZeroSlip no-buy receipt." />
   <meta property="og:url" content="https://devluce.github.io/" />
   <meta property="og:image" content="https://devluce.github.io/swipeclean/assets/og-en.jpg" />
   <meta property="og:image:width" content="1024" />
   <meta property="og:image:height" content="500" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="DevLuce App Studio — Privacy-First Apps &amp; Logic Puzzles" />
-  <meta name="twitter:description" content="Fast, honest iOS and Android apps with zero subscriptions: SwipeClean photo cleaner and CrownGrid daily logic puzzle." />
+  <meta name="twitter:description" content="Fast, honest, privacy-first iOS and Android apps with zero subscriptions: SwipeClean, CrownGrid daily logic puzzle, and ZeroSlip no-buy receipt." />
   <meta name="twitter:image" content="https://devluce.github.io/swipeclean/assets/og-en.jpg" />
   <link rel="stylesheet" href="/swipeclean/assets/styles.css" />
   <style>
@@ -39,6 +39,23 @@
     .btn--crowngrid:hover {
       background: #F9D679;
       color: #121418;
+    }
+    .app-feature-card--zeroslip {
+      border-color: rgba(22, 128, 83, 0.38);
+      background: linear-gradient(135deg, rgba(22, 128, 83, 0.10), var(--bg-surface) 58%);
+    }
+    .btn--zeroslip {
+      background: #22C57E;
+      color: #111315;
+    }
+    .btn--zeroslip:hover {
+      background: #38D691;
+      color: #111315;
+    }
+    .pill--sage {
+      border-color: rgba(34, 197, 126, 0.38);
+      background: rgba(34, 197, 126, 0.12);
+      color: #7CF2BC;
     }
   </style>
   <script type="application/ld+json">
@@ -80,7 +97,7 @@
         "@type": "ItemList",
         "@id": "https://devluce.github.io/#apps",
         "name": "DevLuce App Studio Portfolio",
-        "numberOfItems": 2,
+        "numberOfItems": 3,
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -137,6 +154,36 @@
                 }
               ]
             }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://devluce.github.io/zeroslip/#app",
+              "name": "ZeroSlip — No-Buy Receipt",
+              "applicationCategory": "FinanceApplication",
+              "applicationSubCategory": "No-Buy Challenge & Impulse Spending Tracker",
+              "operatingSystem": "iOS 15.1+, Android 10+",
+              "url": "https://devluce.github.io/zeroslip/",
+              "image": "https://devluce.github.io/zeroslip/images/icon-512.png",
+              "offers": [
+                {
+                  "@type": "Offer",
+                  "name": "Free Download (Coming Soon)",
+                  "price": "0",
+                  "priceCurrency": "USD",
+                  "availability": "https://schema.org/PreOrder"
+                },
+                {
+                  "@type": "Offer",
+                  "name": "ZeroSlip Lifetime Pro (One-Time IAP)",
+                  "price": "5.99",
+                  "priceCurrency": "USD",
+                  "availability": "https://schema.org/PreOrder"
+                }
+              ]
+            }
           }
         ]
       }
@@ -158,6 +205,8 @@
         <a href="/swipeclean/ko/">SwipeClean (KR)</a>
         <a href="/crowngrid/">CrownGrid (EN)</a>
         <a href="/crowngrid/ko/">CrownGrid (KR)</a>
+        <a href="/zeroslip/">ZeroSlip (EN)</a>
+        <a href="/zeroslip/ko/">ZeroSlip (KR)</a>
         <a href="/swipeclean/support/">Support</a>
       </nav>
     </div>
@@ -246,6 +295,41 @@
               </div>
             </div>
           </article>
+
+          <article class="app-feature-card app-feature-card--zeroslip">
+            <img
+              class="app-feature-card__icon"
+              src="/zeroslip/images/icon-512.png"
+              alt="ZeroSlip app icon"
+              width="512"
+              height="512"
+              loading="lazy"
+            />
+            <div>
+              <h3>ZeroSlip — No-Buy Receipt</h3>
+              <p>
+                <strong>Print a tactile thermal receipt of everything you didn't buy.</strong> Log skipped purchases in 10 seconds with 1-tap presets, cool down temptations in the 24-Hour Impulse Pause Vault, track progress on a 7-row Anti-Streak heatmap (4 free monthly Grace Passes), and skip bank links and subscriptions forever.
+              </p>
+              <div class="pill-row">
+                <span class="pill pill--sage">No Bank Link &middot; 100% Local</span>
+                <span class="pill pill--sage">Zero Subscriptions</span>
+                <span class="pill">24h Impulse Pause Vault</span>
+                <span class="pill">Coming Soon &middot; TestFlight &amp; iOS / Android</span>
+              </div>
+              <div class="btn-group">
+                <a class="btn btn--zeroslip" href="/zeroslip/">Explore ZeroSlip (English)</a>
+                <a class="btn btn--secondary" href="/zeroslip/ko/">한국어 공식 페이지 보기</a>
+              </div>
+              <div class="app-feature-card__links">
+                <a href="/zeroslip/support/#launch">App Store (TestFlight &middot; Coming Soon)</a>
+                <a href="/zeroslip/support/#launch">Google Play (Coming Soon)</a>
+                <a href="/zeroslip/vs/cartless/">ZeroSlip vs Cartless</a>
+                <a href="/zeroslip/vs/habitkit/">ZeroSlip vs HabitKit</a>
+                <a href="/zeroslip/privacy/">Privacy Policy</a>
+                <a href="/zeroslip/support/">Support &amp; Launch Status</a>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -289,8 +373,11 @@
           <a href="/swipeclean/ko/">SwipeClean (KR)</a>
           <a href="/crowngrid/">CrownGrid (EN)</a>
           <a href="/crowngrid/ko/">CrownGrid (KR)</a>
+          <a href="/zeroslip/">ZeroSlip (EN)</a>
+          <a href="/zeroslip/ko/">ZeroSlip (KR)</a>
           <a href="/swipeclean/privacy/">SwipeClean Privacy</a>
           <a href="/crowngrid/privacy/">CrownGrid Privacy</a>
+          <a href="/zeroslip/privacy/">ZeroSlip Privacy</a>
           <a href="https://github.com/DevLuce" rel="noopener noreferrer">GitHub</a>
           <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>

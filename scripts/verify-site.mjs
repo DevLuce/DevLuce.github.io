@@ -1,18 +1,20 @@
 #!/usr/bin/env node
 /**
- * Local static site verification for DevLuce App Studio, SwipeClean & CrownGrid Web Hubs.
+ * Local static site verification for DevLuce App Studio, SwipeClean, CrownGrid & ZeroSlip Web Hubs.
  * Checks:
  * 1. Zero unowned/placeholder domain matches across all site files
  * 2. All required root files (.nojekyll, app-ads.txt, robots.txt, sitemap.xml, index.html)
- *    and required 10 /swipeclean/ + 10 /crowngrid/ pages exist
+ *    and required 10 /swipeclean/ + 10 /crowngrid/ + 10 /zeroslip/ pages exist
  * 3. All <script type="application/ld+json"> parse cleanly, zero aggregateRating, zero HowTo,
  *    valid canonical domain URLs that resolve locally
  * 4. Every internal href and src resolves to an existing file in the repo
  * 5. Bidirectional hreflang and query-less trailing-slash canonical consistency on all
- *    /swipeclean/ and /crowngrid/ pages
- * 6. sitemap.xml URLs all resolve to real files and cover all 21 hub/app pages
+ *    /swipeclean/, /crowngrid/, and /zeroslip/ pages
+ * 6. sitemap.xml URLs all resolve to real files and cover all 31 hub/app pages
  * 7. Explicit width/height on all <img> tags (CLS = 0) and WebP screenshot size < 100 KB
- * 8. XSS safety audit on crowngrid/challenge.js (zero innerHTML / outerHTML / insertAdjacentHTML)
+ * 8. XSS safety audit on crowngrid/challenge.js & zeroslip/challenge.js
+ *    (zero innerHTML / outerHTML / insertAdjacentHTML / document.write)
+ * 9. Zero v1.0 unimplemented feature claims in zeroslip/ pages
  */
 
 import fs from "node:fs";
@@ -20,7 +22,8 @@ import path from "node:path";
 
 const ROOT = process.cwd();
 const SITE_ORIGIN = "https://devluce.github.io";
-const FORBIDDEN_RE = new RegExp("(swipeclean|crowngrid)" + "\\.app", "i");
+const FORBIDDEN_RE = new RegExp("(swipeclean|crowngrid|zeroslip)" + "\\.app", "i");
+const ZEROSLIP_UNIMPLEMENTED_RE = /(home\s+screen\s+widget|홈\s*화면\s*위젯|홈\s*위젯|효과음|sound\s+effects)/i;
 const errors = [];
 const warnings = [];
 
@@ -46,6 +49,16 @@ const REQUIRED_PAGES = [
   "crowngrid/ko/privacy/index.html",
   "crowngrid/support/index.html",
   "crowngrid/ko/support/index.html",
+  "zeroslip/index.html",
+  "zeroslip/ko/index.html",
+  "zeroslip/vs/cartless/index.html",
+  "zeroslip/ko/vs/cartless/index.html",
+  "zeroslip/vs/habitkit/index.html",
+  "zeroslip/ko/vs/habitkit/index.html",
+  "zeroslip/privacy/index.html",
+  "zeroslip/ko/privacy/index.html",
+  "zeroslip/support/index.html",
+  "zeroslip/ko/support/index.html",
 ];
 
 function walk(dir, out = []) {
@@ -166,8 +179,8 @@ for (const file of htmlFiles) {
     }
   }
 
-  // Bidirectional hreflang check on all /swipeclean/ and /crowngrid/ pages
-  if (rel.startsWith("swipeclean/") || rel.startsWith("crowngrid/")) {
+  // Bidirectional hreflang check on all /swipeclean/, /crowngrid/, and /zeroslip/ pages
+  if (rel.startsWith("swipeclean/") || rel.startsWith("crowngrid/") || rel.startsWith("zeroslip/")) {
     for (const lang of ["en-US", "ko-KR", "x-default"]) {
       const re = new RegExp(`<link\\s+rel="alternate"\\s+hreflang="${lang}"\\s+href="([^"]+)"`, "i");
       const m = html.match(re);
@@ -184,6 +197,10 @@ for (const file of htmlFiles) {
         }
       }
     }
+  }
+
+  if (rel.startsWith("zeroslip/") && ZEROSLIP_UNIMPLEMENTED_RE.test(html)) {
+    errors.push(`${rel}: contains forbidden v1.0 unimplemented feature reference`);
   }
 
   // JSON-LD parsing & schema guardrails
@@ -232,6 +249,7 @@ for (const file of htmlFiles) {
       val.startsWith("mailto:") ||
       val.startsWith("tel:") ||
       val.startsWith("crowngrid://") ||
+      val.startsWith("zeroslip://") ||
       val.startsWith("#")
     ) {
       continue;
@@ -303,17 +321,22 @@ for (const wf of webpFiles) {
   }
 }
 
-// 6. XSS safety check on crowngrid/challenge.js
-const challengeJsPath = path.join(ROOT, "crowngrid/challenge.js");
-if (!fs.existsSync(challengeJsPath)) {
-  errors.push("Missing crowngrid/challenge.js");
-} else {
-  const js = fs.readFileSync(challengeJsPath, "utf8");
-  if (/innerHTML|outerHTML|insertAdjacentHTML|document\.write/i.test(js)) {
-    errors.push("crowngrid/challenge.js uses unsafe HTML injection API");
-  }
-  if (!js.includes("textContent") || !js.includes("URLSearchParams")) {
-    errors.push("crowngrid/challenge.js missing URLSearchParams or safe textContent rendering");
+// 6. XSS safety check on crowngrid/challenge.js & zeroslip/challenge.js
+for (const relJs of ["crowngrid/challenge.js", "zeroslip/challenge.js"]) {
+  const challengeJsPath = path.join(ROOT, relJs);
+  if (!fs.existsSync(challengeJsPath)) {
+    errors.push(`Missing ${relJs}`);
+  } else {
+    const js = fs.readFileSync(challengeJsPath, "utf8");
+    if (/innerHTML|outerHTML|insertAdjacentHTML|document\.write/i.test(js)) {
+      errors.push(`${relJs} uses unsafe HTML injection API`);
+    }
+    if (!js.includes("textContent") || !js.includes("URLSearchParams")) {
+      errors.push(`${relJs} missing URLSearchParams or safe textContent rendering`);
+    }
+    if (relJs === "zeroslip/challenge.js" && (!js.includes('"USD"') || !js.includes('"KRW"'))) {
+      errors.push(`${relJs} missing strict USD/KRW currency whitelist`);
+    }
   }
 }
 

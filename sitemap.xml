@@ -165,4 +165,84 @@
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/crowngrid/ko/support/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/crowngrid/support/" />
   </url>
+
+  <!-- ZeroSlip Official Landing (EN / KO) -->
+  <url>
+    <loc>https://devluce.github.io/zeroslip/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/zeroslip/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/zeroslip/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/zeroslip/" />
+  </url>
+  <url>
+    <loc>https://devluce.github.io/zeroslip/ko/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/zeroslip/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/zeroslip/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/zeroslip/" />
+  </url>
+
+  <!-- Comparison #1: ZeroSlip vs Cartless (EN / KO) -->
+  <url>
+    <loc>https://devluce.github.io/zeroslip/vs/cartless/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/zeroslip/vs/cartless/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/zeroslip/ko/vs/cartless/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/zeroslip/vs/cartless/" />
+  </url>
+  <url>
+    <loc>https://devluce.github.io/zeroslip/ko/vs/cartless/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/zeroslip/vs/cartless/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/zeroslip/ko/vs/cartless/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/zeroslip/vs/cartless/" />
+  </url>
+
+  <!-- Comparison #2: ZeroSlip vs HabitKit (EN / KO) -->
+  <url>
+    <loc>https://devluce.github.io/zeroslip/vs/habitkit/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/zeroslip/vs/habitkit/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/zeroslip/ko/vs/habitkit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/zeroslip/vs/habitkit/" />
+  </url>
+  <url>
+    <loc>https://devluce.github.io/zeroslip/ko/vs/habitkit/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/zeroslip/vs/habitkit/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/zeroslip/ko/vs/habitkit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/zeroslip/vs/habitkit/" />
+  </url>
+
+  <!-- ZeroSlip Privacy Policy (EN / KO) -->
+  <url>
+    <loc>https://devluce.github.io/zeroslip/privacy/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/zeroslip/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/zeroslip/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/zeroslip/privacy/" />
+  </url>
+  <url>
+    <loc>https://devluce.github.io/zeroslip/ko/privacy/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/zeroslip/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/zeroslip/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/zeroslip/privacy/" />
+  </url>
+
+  <!-- ZeroSlip Support & FAQ (EN / KO) -->
+  <url>
+    <loc>https://devluce.github.io/zeroslip/support/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/zeroslip/support/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/zeroslip/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/zeroslip/support/" />
+  </url>
+  <url>
+    <loc>https://devluce.github.io/zeroslip/ko/support/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce.github.io/zeroslip/support/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/zeroslip/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce.github.io/zeroslip/support/" />
+  </url>
 </urlset>
