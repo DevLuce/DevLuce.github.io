@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>SwipeClean — 구독 없는 100% 무료 스와이프 사진 정리 앱</title>
   <meta name="description" content="주간 구독·스와이프 중 방해 광고 0%. 매일 100장 무료 정리, 온디바이스 유사 사진·대용량 동영상·스크린샷 정리를 안전하게 시작하세요." />
-  <meta name="theme-color" content="#0B0D10" />
+  <meta name="theme-color" content="#EBF9F6" />
   <link rel="canonical" href="https://devluce.github.io/swipeclean/ko/" />
   <link rel="alternate" hreflang="en-US" href="https://devluce.github.io/swipeclean/" />
   <link rel="alternate" hreflang="ko-KR" href="https://devluce.github.io/swipeclean/ko/" />
@@ -26,6 +26,10 @@
   <meta name="twitter:title" content="SwipeClean — 구독 없는 100% 무료 스와이프 사진 정리 앱" />
   <meta name="twitter:description" content="주간 구독·스와이프 중 방해 광고 0%. 매일 100장 무료 정리, 100% 온디바이스 iOS·Android 사진 용량 클리너." />
   <meta name="twitter:image" content="https://devluce.github.io/swipeclean/assets/og-ko.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="/swipeclean/assets/styles.css" />
   <script type="application/ld+json">
   {
@@ -216,12 +220,24 @@
             주 14,000원 구독 함정도, 2장마다 뜨는 전면 광고도 없습니다. 매일 100장 기본 무료 스와이프부터 온디바이스 유사·연사 사진 묶음, 대용량 동영상 스크러빙까지 내 휴대폰 안에서 안전하게 정리하세요.
           </p>
 
-          <div class="pill-row">
-            <span class="pill pill--mint">구독 0원 · 앱 내 결제 없음</span>
-            <span class="pill pill--mint">스와이프 화면 광고 0개</span>
-            <span class="pill">100% 온디바이스 처리</span>
-            <span class="pill tabular">매일 100장 무료</span>
-          </div>
+          <ul class="spec-checks" aria-label="핵심 보장">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span>구독 0원 · 앱 내 결제 없음</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span>스와이프 화면 광고 0개</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span>100% 온디바이스 처리</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span class="tabular">매일 100장 무료</span>
+            </li>
+          </ul>
 
           <div class="btn-group">
             <a class="btn btn--primary" href="https://apps.apple.com/app/id6841495548" rel="noopener noreferrer">
@@ -236,14 +252,16 @@
         </div>
 
         <div class="hero__visual">
-          <div class="hero__phone-frame">
-            <img
-              src="/swipeclean/assets/screenshots/ko/01.webp"
-              alt="SwipeClean 홈 화면: 구독 없는 100% 무료 스와이프 사진 정리 및 118 GB에서 82 GB로 3.84 GB 확보 화면"
-              width="540"
-              height="1173"
-              fetchpriority="high"
-            />
+          <div class="hero__showcase">
+            <div class="hero__phone-frame">
+              <img
+                src="/swipeclean/assets/screenshots/ko/01.webp"
+                alt="SwipeClean 홈 화면: 구독 없는 100% 무료 스와이프 사진 정리 및 118 GB에서 82 GB로 3.84 GB 확보 화면"
+                width="540"
+                height="1173"
+                fetchpriority="high"
+              />
+            </div>
           </div>
         </div>
       </div>
@@ -260,24 +278,24 @@
           <p>
             모든 사진 스캔, 64-bit dHash 기반 유사·연사 사진 자동 묶음(베스트 샷 추천), 정확한 용량순 대용량 동영상 인라인 탐색(스크러빙), 스크린샷 정리는 외부 서버 전송 없이 100% 기기 내(온디바이스)에서 처리됩니다. 매 스와이프가 로컬 SQLite에 즉시 저장되어 앱이 종료되어도 정리 기록이 유실되지 않으며, 앱 내 휴지통 최종 검토와 OS '최근 삭제된 항목' 30일 복구 이중 안전망을 지원합니다. <span class="geo-answer__meta">(2026년 12월 1일 기준 &middot; App Store ID 6841495548)</span>
           </p>
-        </div>
 
-        <div class="stats-strip" aria-label="SwipeClean 핵심 수치">
-          <div class="stat-box">
-            <div class="stat-box__val stat-box__val--mint">₩0 / 년</div>
-            <div class="stat-box__label">구독 및 앱 내 결제 0건</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-box__val">매일 100장</div>
-            <div class="stat-box__label">기본 무료 + 첫 정리 완전 무광고</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-box__val">0 바이트</div>
-            <div class="stat-box__label">사진·동영상 외부 서버 전송량</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-box__val">30일 복구</div>
-            <div class="stat-box__label">휴지통 검토 + OS 최근 삭제된 항목</div>
+          <div class="stats-strip" aria-label="SwipeClean 핵심 수치">
+            <div class="stat-box">
+              <div class="stat-box__val stat-box__val--mint">₩0 / 년</div>
+              <div class="stat-box__label">구독 및 앱 내 결제 0건</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-box__val">매일 100장</div>
+              <div class="stat-box__label">기본 무료 + 첫 정리 완전 무광고</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-box__val">0 바이트</div>
+              <div class="stat-box__label">사진·동영상 외부 서버 전송량</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-box__val">30일 복구</div>
+              <div class="stat-box__label">휴지통 검토 + OS 최근 삭제된 항목</div>
+            </div>
           </div>
         </div>
       </div>
@@ -291,33 +309,53 @@
           <p>삭제 직전 주간 결제 팝업, 끊기는 전면 광고, 앱 강제 종료 시 작업 초기화 걱정을 없앴습니다.</p>
         </div>
 
-        <div class="card-grid card-grid--4">
-          <article class="card">
-            <span class="card__tag">구독 트랩 0%</span>
+        <div class="feature-bento">
+          <article class="feature-bento__item feature-bento__item--accent">
+            <div class="feature-bento__head">
+              <span class="feature-bento__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5c0-1.1 1.1-2 2.5-2s2.5.9 2.5 2-1.1 2-2.5 2-2.5.9-2.5 2 1.1 2 2.5 2 2.5-.9 2.5-2"/><path d="M12 5.5v13"/><path d="m4.5 4.5 15 15"/></svg>
+              </span>
+              <span class="feature-bento__meta">구독 트랩 0%</span>
+            </div>
             <h3>신용카드·무료 체험 함정 없는 진짜 무료</h3>
             <p>
               매일 100장까지 별도 결제 없이 바로 정리할 수 있고, 첫 설치 후 첫 번째 정리 세션은 완전 무광고입니다. 더 정리하고 싶을 때만 원할 때 짧은 보상형 광고 1회를 보고 30분 무제한 패스(+100장 보장)를 열거나 내일 무료 리셋을 기다리면 됩니다.
             </p>
           </article>
 
-          <article class="card">
-            <span class="card__tag card__tag--trash">스와이프 화면 광고 0개</span>
+          <article class="feature-bento__item">
+            <div class="feature-bento__head">
+              <span class="feature-bento__icon feature-bento__icon--trash" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m9 10 3 2-3 2"/><path d="M14 14h2"/></svg>
+              </span>
+              <span class="feature-bento__meta">스와이프 화면 광고 0개</span>
+            </div>
             <h3>끊김 없는 월별 120fps 스와이프 정리</h3>
             <p>
               왼쪽은 휴지통, 오른쪽은 보관, 실수하면 즉시 되돌리기(Undo). 스와이프 정리 화면과 휴지통 최종 검토 화면에는 배너나 전면 팝업 광고가 단 1개도 뜨지 않아 정리 리듬이 끊기지 않습니다.
             </p>
           </article>
 
-          <article class="card">
-            <span class="card__tag card__tag--similar">100% 온디바이스 64-bit dHash</span>
+          <article class="feature-bento__item">
+            <div class="feature-bento__head">
+              <span class="feature-bento__icon feature-bento__icon--similar" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="13" height="13" rx="2.5"/><path d="M8 21h11a2 2 0 0 0 2-2V8"/></svg>
+              </span>
+              <span class="feature-bento__meta">100% 온디바이스 64-bit dHash</span>
+            </div>
             <h3>유사·연사 사진, 대용량 동영상, 캡처 스마트 정리</h3>
             <p>
               기기 내에서 비슷한 연사 사진을 자동으로 묶고 가장 선명한 베스트 샷을 추천합니다. 대용량 동영상은 정확한 파일 크기순으로 정렬해 카드 안에서 바로 시크바로 구간을 탐색(스크러빙)한 뒤 삭제할 수 있으며, 사진은 단 1바이트도 서버로 나가지 않습니다.
             </p>
           </article>
 
-          <article class="card">
-            <span class="card__tag card__tag--gold">크래시 방어 · 이중 안전망</span>
+          <article class="feature-bento__item">
+            <div class="feature-bento__head">
+              <span class="feature-bento__icon feature-bento__icon--gold" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <span class="feature-bento__meta">크래시 방어 · 이중 안전망</span>
+            </div>
             <h3>로컬 SQLite 즉시 저장 &amp; 30일 OS 복구</h3>
             <p>
               매 스와이프마다 기기 내부 SQLite DB에 즉시 기록되어 정리 중 앱이 닫혀도 진행 상황이 100% 보존됩니다. 삭제 전 3열 휴지통 그리드에서 최종 확인하고, 원본만 깔끔하게 삭제해 앨범 '최근 항목' 순서가 뒤섞이지 않으며, 삭제 후에도 30일간 OS 휴지통에서 복구할 수 있습니다.
@@ -328,11 +366,11 @@
     </section>
 
     <!-- 스토어 스크린샷 5장 -->
-    <section id="screenshots" class="section section--border" aria-labelledby="screenshots-heading">
+    <section id="screenshots" class="section section--studio" aria-labelledby="screenshots-heading">
       <div class="container">
         <div class="section-header">
           <h2 id="screenshots-heading">SwipeClean 화면 미리보기</h2>
-          <p>사진 색감이 가장 정확하게 보이는 Obsidian Dark 배경과 Electric Mint 포인트로 장시간 정리해도 눈이 편안합니다.</p>
+          <p>포슬린-아쿠아의 청량한 화면 구성과 사진 원본 색 정확도를 지키는 중립 스튜디오 스와이프 스테이지.</p>
         </div>
 
         <div class="gallery">
@@ -405,7 +443,10 @@
             <p>
               주 ₩14,000+ 구독의 Cleanup과 구독 0원·매일 100장 무료 SwipeClean을 가격, 올인원 기능, 온디바이스 프라이버시 기준으로 비교했습니다.
             </p>
-            <strong style="color: var(--brand-mint); margin-top: auto;">SwipeClean vs Cleanup 비교 보기 &rarr;</strong>
+            <span class="card__cta">
+              <span>SwipeClean vs Cleanup 비교 보기</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
           </a>
 
           <a class="card card--interactive" href="/swipeclean/ko/vs/swipewipe/">
@@ -414,7 +455,10 @@
             <p>
               스와이프 중 광고 빈도, 대기 타이머, 유사 사진·대용량 영상 필터, 가격 구조를 SwipeClean과 Swipewipe 기준으로 공정하게 비교했습니다.
             </p>
-            <strong style="color: var(--brand-mint); margin-top: auto;">SwipeClean vs Swipewipe 비교 보기 &rarr;</strong>
+            <span class="card__cta">
+              <span>SwipeClean vs Swipewipe 비교 보기</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
           </a>
         </div>
       </div>
@@ -429,33 +473,41 @@
         </div>
 
         <div class="faq-list">
-          <article class="faq-item">
-            <h3>SwipeClean은 정말 무료인가요? 숨겨진 구독 결제가 없나요?</h3>
-            <p>
-              네, SwipeClean v1.0은 주간·월간 구독과 앱 내 결제가 아예 없는 100% 무료 앱입니다. 매일 100장 기본 무료 정리가 제공되고 첫 정리 세션은 완전 무광고이며, 추가 정리가 필요할 때만 선택적으로 짧은 보상형 광고 1회를 보고 30분 무제한 패스(+100장 보장)를 열 수 있습니다.
-            </p>
-          </article>
+          <details class="faq-item" open>
+            <summary>SwipeClean은 정말 무료인가요? 숨겨진 구독 결제가 없나요?</summary>
+            <div class="faq-item__body">
+              <p>
+                네, SwipeClean v1.0은 주간·월간 구독과 앱 내 결제가 아예 없는 100% 무료 앱입니다. 매일 100장 기본 무료 정리가 제공되고 첫 정리 세션은 완전 무광고이며, 추가 정리가 필요할 때만 선택적으로 짧은 보상형 광고 1회를 보고 30분 무제한 패스(+100장 보장)를 열 수 있습니다.
+              </p>
+            </div>
+          </details>
 
-          <article class="faq-item">
-            <h3>내 사진이 외부 서버로 업로드되거나 광고에 사용되나요?</h3>
-            <p>
-              아니요. 모든 사진 스캔, 64-bit dHash 유사 사진 묶음, 대용량 동영상 용량 정렬은 외부 서버 전송 없이 100% 내 휴대폰 안에서만 처리됩니다. 스토어 개인정보 보호 라벨의 광고 식별자 표기는 Google AdMob 및 광고 성과 측정 SDK 항목일 뿐이며 사진·동영상·파일명에는 절대 접근하지 않습니다. 자세한 내용은 <a href="/swipeclean/ko/privacy/">개인정보처리방침</a>을 확인하세요.
-            </p>
-          </article>
+          <details class="faq-item">
+            <summary>내 사진이 외부 서버로 업로드되거나 광고에 사용되나요?</summary>
+            <div class="faq-item__body">
+              <p>
+                아니요. 모든 사진 스캔, 64-bit dHash 유사 사진 묶음, 대용량 동영상 용량 정렬은 외부 서버 전송 없이 100% 내 휴대폰 안에서만 처리됩니다. 스토어 개인정보 보호 라벨의 광고 식별자 표기는 Google AdMob 및 광고 성과 측정 SDK 항목일 뿐이며 사진·동영상·파일명에는 절대 접근하지 않습니다. 자세한 내용은 <a href="/swipeclean/ko/privacy/">개인정보처리방침</a>을 확인하세요.
+              </p>
+            </div>
+          </details>
 
-          <article class="faq-item">
-            <h3>실수로 왼쪽으로 스와이프해 소중한 사진을 지웠다면 복구할 수 있나요?</h3>
-            <p>
-              네. 왼쪽 스와이프는 즉시 영구 삭제가 아니라 앱 내 휴지통에 임시 보관되며, 최종 삭제 전 썸네일 그리드에서 한 번 더 확인하고 탭 한 번으로 복구할 수 있습니다. 최종 삭제 후에도 아이폰 '최근 삭제된 항목' 또는 Android 휴지통에서 30일간 복구 가능합니다.
-            </p>
-          </article>
+          <details class="faq-item">
+            <summary>실수로 왼쪽으로 스와이프해 소중한 사진을 지웠다면 복구할 수 있나요?</summary>
+            <div class="faq-item__body">
+              <p>
+                네. 왼쪽 스와이프는 즉시 영구 삭제가 아니라 앱 내 휴지통에 임시 보관되며, 최종 삭제 전 썸네일 그리드에서 한 번 더 확인하고 탭 한 번으로 복구할 수 있습니다. 최종 삭제 후에도 아이폰 '최근 삭제된 항목' 또는 Android 휴지통에서 30일간 복구 가능합니다.
+              </p>
+            </div>
+          </details>
 
-          <article class="faq-item">
-            <h3>한참 정리하다가 앱이 닫히면 처음부터 다시 정리해야 하나요?</h3>
-            <p>
-              아닙니다. 한 장을 스와이프할 때마다 기기 내부 로컬 SQLite DB에 즉시 저장되므로 앱을 닫거나 다른 작업을 다녀와도 정확히 멈춘 사진부터 그대로 이어서 정리할 수 있습니다.
-            </p>
-          </article>
+          <details class="faq-item">
+            <summary>한참 정리하다가 앱이 닫히면 처음부터 다시 정리해야 하나요?</summary>
+            <div class="faq-item__body">
+              <p>
+                아닙니다. 한 장을 스와이프할 때마다 기기 내부 로컬 SQLite DB에 즉시 저장되므로 앱을 닫거나 다른 작업을 다녀와도 정확히 멈춘 사진부터 그대로 이어서 정리할 수 있습니다.
+              </p>
+            </div>
+          </details>
         </div>
       </div>
     </section>
