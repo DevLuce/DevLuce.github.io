@@ -5,201 +5,587 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>DevLuce App Studio — Official App Hub</title>
   <meta name="description" content="Official developer hub for DevLuce App Studio: SwipeClean, CrownGrid, and ZeroSlip. Privacy-first, 100% free iOS and Android apps." />
-  <meta name="theme-color" content="#0B0D10" />
+  <meta name="theme-color" content="#F7F8FA" />
   <link rel="canonical" href="https://devluce.github.io/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <style>
     :root {
-      --bg: #0B0D10;
-      --surface: #13171E;
-      --surface-alt: #181E27;
-      --border: rgba(255, 255, 255, 0.10);
-      --text: #F2F5F9;
-      --muted: #9BA7B8;
-      --mint: #34D399;
-      --gold: #F5C85B;
-      --sage: #22C57E;
-      --accent: #60A5FA;
+      --bg-canvas: #F7F8FA;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #EFF2F5;
+      --bg-ink: #0D1217;
+      --border-hairline: rgba(11, 17, 23, 0.09);
+      --border-strong: rgba(11, 17, 23, 0.18);
+      --border-on-ink: rgba(244, 247, 250, 0.14);
+      --text-primary: #0B1117;
+      --text-secondary: #434E59;
+      --text-muted: #5A6572;
+      --text-on-ink: #F5F7FA;
+      --text-on-ink-secondary: #BCC6D2;
+      --sc-accent: #087D6B;
+      --sc-stage: #E6F6F3;
+      --cg-accent: #8F5F04;
+      --cg-stage: #F4EDE0;
+      --zs-accent: #14754B;
+      --zs-stage: #EAEFE9;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-pill: 9999px;
+      --font-display: "Bricolage Grotesque", "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      --font-sans: "Figtree", "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
     }
-    * { box-sizing: border-box; }
-    html, body {
-      margin: 0;
-      padding: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.6;
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      background-color: var(--bg-canvas);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.62;
       -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+      scroll-behavior: smooth;
     }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
+
+    ::selection {
+      background: rgba(8, 125, 107, 0.18);
+      color: var(--text-primary);
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--bg-canvas);
+      color: var(--text-primary);
+      display: flex;
+      flex-direction: column;
+    }
+
+    main {
+      flex: 1 0 auto;
+    }
+
+    a {
+      color: var(--text-primary);
+      text-decoration: none;
+      text-underline-offset: 0.2em;
+      transition: color 0.16s var(--ease-out), background-color 0.16s var(--ease-out), border-color 0.16s var(--ease-out), transform 0.2s var(--ease-out);
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--sc-accent);
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--bg-ink);
+      color: var(--text-on-ink);
+      font-weight: 600;
+      padding: 10px 18px;
+      z-index: 100;
+      border-radius: var(--radius-sm);
+    }
+
+    .skip-link:focus,
+    .skip-link:hover {
+      color: var(--text-on-ink);
+    }
+
+    .skip-link:focus {
+      left: 16px;
+      top: 12px;
+    }
+
     .container {
-      max-width: 960px;
+      width: 100%;
+      max-width: 1120px;
       margin: 0 auto;
-      padding: 0 20px;
+      padding: 0 24px;
     }
-    header {
-      border-bottom: 1px solid var(--border);
-      background: rgba(11, 13, 16, 0.92);
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 0 20px;
+      }
+    }
+
+    /* Header */
+    .site-header {
       position: sticky;
       top: 0;
-      backdrop-filter: blur(10px);
+      z-index: 40;
+      background: rgba(247, 248, 250, 0.90);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-hairline);
     }
-    .header-inner {
+
+    .site-header__inner {
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      padding: 16px 0;
+      gap: 14px;
+      min-height: 66px;
+      padding: 10px 0;
+      flex-wrap: wrap;
     }
+
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 11px;
+      color: var(--text-primary);
+      font-family: var(--font-display);
       font-weight: 700;
-      color: var(--text);
-      font-size: 1.05rem;
+      font-size: 1.06rem;
+      letter-spacing: -0.02em;
     }
-    .brand:hover { text-decoration: none; }
-    .brand-mark {
+
+    .brand__monogram {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 32px;
-      height: 32px;
-      border-radius: 8px;
-      background: linear-gradient(135deg, #34D399, #3B82F6);
-      color: #0B0D10;
-      font-weight: 800;
-      font-size: 0.85rem;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--bg-ink);
+      color: var(--text-on-ink);
+      flex-shrink: 0;
     }
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
+
+    .brand__sub {
+      font-family: var(--font-sans);
+      font-weight: 500;
+      color: var(--text-muted);
       font-size: 0.92rem;
     }
-    nav a { color: var(--muted); }
-    nav a:hover { color: var(--text); }
-    .hero {
-      padding: 56px 0 36px;
+
+    @media (max-width: 520px) {
+      .brand__sub {
+        display: none;
+      }
     }
-    .hero h1 {
-      margin: 0 0 12px;
-      font-size: clamp(1.9rem, 4vw, 2.75rem);
-      letter-spacing: -0.02em;
-      line-height: 1.15;
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
     }
-    .hero p {
-      margin: 0 0 24px;
-      max-width: 680px;
-      color: var(--muted);
-      font-size: 1.05rem;
+
+    .nav-links a {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: var(--radius-pill);
     }
-    .hero-actions {
+
+    .nav-links a:hover {
+      color: var(--text-primary);
+      background: var(--bg-subtle);
+    }
+
+    @media (max-width: 640px) {
+      .nav-links {
+        width: 100%;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scrollbar-width: none;
+        gap: 2px;
+      }
+      .nav-links::-webkit-scrollbar {
+        display: none;
+      }
+      .nav-links a {
+        white-space: nowrap;
+        font-size: 0.84rem;
+        padding: 6px 9px;
+      }
+    }
+
+    /* Hero */
+    .studio-hero {
+      padding: 64px 0 52px;
+    }
+
+    @media (min-width: 900px) {
+      .studio-hero {
+        padding: 84px 0 64px;
+      }
+    }
+
+    .studio-hero__grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: end;
+    }
+
+    @media (min-width: 900px) {
+      .studio-hero__grid {
+        grid-template-columns: minmax(0, 1.3fr) minmax(300px, 0.8fr);
+        gap: 52px;
+      }
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-display);
+      color: var(--text-primary);
+      letter-spacing: -0.028em;
+      line-height: 1.12;
+      margin-top: 0;
+      text-wrap: balance;
+    }
+
+    .studio-hero h1 {
+      font-size: clamp(2.35rem, 5vw, 3.85rem);
+      font-weight: 800;
+      margin-bottom: 18px;
+    }
+
+    .lead {
+      font-size: clamp(1.04rem, 1.5vw, 1.18rem);
+      color: var(--text-secondary);
+      line-height: 1.66;
+      max-width: 58ch;
+      margin: 0 0 28px;
+      text-wrap: pretty;
+    }
+
+    .btn-group {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
+      align-items: center;
     }
+
     .btn {
-      display: inline-block;
-      padding: 11px 18px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 11px 20px;
+      border-radius: var(--radius-pill);
+      font-size: 0.94rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
       border: 1px solid transparent;
     }
-    .btn:hover { text-decoration: none; opacity: 0.92; }
-    .btn-primary {
-      background: #34D399;
-      color: #0B0D10;
+
+    .btn:active {
+      transform: scale(0.98);
     }
-    .btn-secondary {
-      background: var(--surface-alt);
-      color: var(--text);
-      border-color: var(--border);
+
+    .btn--primary {
+      background: var(--bg-ink);
+      color: var(--text-on-ink);
     }
-    .section {
-      padding: 20px 0 48px;
+
+    .btn--primary:hover {
+      background: #1C232B;
+      color: var(--text-on-ink);
     }
-    .section h2 {
-      margin: 0 0 18px;
-      font-size: 1.35rem;
+
+    .btn--secondary {
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border-color: var(--border-strong);
     }
-    .grid {
+
+    .btn--secondary:hover {
+      background: var(--bg-subtle);
+      border-color: var(--text-primary);
+    }
+
+    .studio-dossier {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      padding: 24px 26px;
       display: grid;
-      grid-template-columns: 1fr;
-      gap: 18px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
     }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 24px;
-    }
-    .card--crowngrid { border-color: rgba(245, 200, 91, 0.30); }
-    .card--zeroslip { border-color: rgba(34, 197, 126, 0.30); }
-    .card h3 {
-      margin: 0 0 8px;
-      font-size: 1.2rem;
-    }
-    .card p {
-      margin: 0 0 14px;
-      color: var(--muted);
-      font-size: 0.97rem;
-    }
-    .pills {
+
+    .studio-dossier__item {
       display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 16px;
+      flex-direction: column;
+      gap: 2px;
     }
-    .pill {
-      display: inline-block;
-      padding: 4px 10px;
-      border-radius: 999px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid var(--border);
-      color: var(--text);
+
+    .studio-dossier__val {
+      font-family: var(--font-display);
+      font-size: 1.24rem;
+      font-weight: 800;
+      color: var(--text-primary);
     }
-    .pill--mint { border-color: rgba(52, 211, 153, 0.35); color: #6EE7B7; background: rgba(52, 211, 153, 0.10); }
-    .pill--gold { border-color: rgba(245, 200, 91, 0.35); color: #FDE68A; background: rgba(245, 200, 91, 0.10); }
-    .pill--sage { border-color: rgba(34, 197, 126, 0.35); color: #7CF2BC; background: rgba(34, 197, 126, 0.10); }
-    .links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px 18px;
-      font-size: 0.92rem;
+
+    .studio-dossier__label {
+      font-size: 0.84rem;
+      color: var(--text-muted);
     }
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 28px 0 40px;
-      color: var(--muted);
-      font-size: 0.88rem;
+
+    /* Apps Section */
+    .section {
+      padding: 56px 0 68px;
+      border-top: 1px solid var(--border-hairline);
     }
-    .footer-inner {
+
+    .section-bar {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
-      gap: 12px 24px;
+      align-items: baseline;
+      gap: 10px 24px;
+      margin-bottom: 32px;
     }
-    .footer-links {
+
+    .section-bar h2 {
+      font-size: clamp(1.6rem, 2.8vw, 2.15rem);
+      font-weight: 800;
+      margin: 0;
+    }
+
+    .section-bar p {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+    }
+
+    .app-list {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .app-row {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      padding: 28px 30px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 820px) {
+      .app-row {
+        grid-template-columns: minmax(0, 1.35fr) minmax(240px, 0.65fr);
+        align-items: center;
+        padding: 32px 36px;
+        gap: 32px;
+      }
+    }
+
+    .app-row__meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--sc-accent);
+      margin-bottom: 8px;
+    }
+
+    .app-row--crowngrid .app-row__meta {
+      color: var(--cg-accent);
+    }
+
+    .app-row--zeroslip .app-row__meta {
+      color: var(--zs-accent);
+    }
+
+    .app-row h3 {
+      font-size: 1.42rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .app-row p {
+      margin: 0 0 18px;
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+      line-height: 1.66;
+      max-width: 60ch;
+    }
+
+    .spec-line {
+      list-style: none;
+      margin: 0;
+      padding: 0;
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
+      gap: 8px 18px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .spec-line li {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .spec-line svg {
+      width: 15px;
+      height: 15px;
+      color: var(--sc-accent);
+      flex-shrink: 0;
+    }
+
+    .app-row--crowngrid .spec-line svg {
+      color: var(--cg-accent);
+    }
+
+    .app-row--zeroslip .spec-line svg {
+      color: var(--zs-accent);
+    }
+
+    .app-row__actions {
+      background: var(--sc-stage);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .app-row--crowngrid .app-row__actions {
+      background: var(--cg-stage);
+    }
+
+    .app-row--zeroslip .app-row__actions {
+      background: var(--zs-stage);
+    }
+
+    .app-row__links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      margin-top: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .app-row__links a {
+      color: var(--text-secondary);
+    }
+
+    .app-row__links a:hover {
+      color: var(--text-primary);
+      text-decoration: underline;
+    }
+
+    .btn--sc {
+      background: linear-gradient(135deg, #087D6B, #066677);
+      color: #FFFFFF;
+    }
+
+    .btn--sc:hover {
+      background: linear-gradient(135deg, #066A5B, #055564);
+      color: #FFFFFF;
+    }
+
+    .btn--cg {
+      background: var(--bg-ink);
+      color: #FBF8F3;
+    }
+
+    .btn--cg:hover {
+      background: #1C232B;
+      color: #F2C554;
+    }
+
+    .btn--zs {
+      background: var(--zs-accent);
+      color: #FFFFFF;
+    }
+
+    .btn--zs:hover {
+      background: #0E5B39;
+      color: #FFFFFF;
+    }
+
+    /* Footer */
+    .site-footer {
+      margin-top: auto;
+      background: var(--bg-ink);
+      color: var(--text-on-ink-secondary);
+      padding: 40px 0 32px;
+      font-size: 0.9rem;
+    }
+
+    .site-footer__inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px 24px;
+    }
+
+    .site-footer__brand {
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: var(--text-on-ink);
+    }
+
+    .site-footer__links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+    }
+
+    .site-footer__links a {
+      color: var(--text-on-ink-secondary);
+    }
+
+    .site-footer__links a:hover {
+      color: var(--text-on-ink);
+      text-decoration: underline;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="container header-inner">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
       <a class="brand" href="https://devluce.github.io/">
-        <span class="brand-mark" aria-hidden="true">DL</span>
-        <span>DevLuce App Studio</span>
+        <span class="brand__monogram" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h6a7 7 0 0 1 0 14H5V5z"/><path d="M16 5v14h4"/></svg>
+        </span>
+        <span>DevLuce</span>
+        <span class="brand__sub">App Studio</span>
       </a>
-      <nav aria-label="Primary navigation">
+      <nav class="nav-links" aria-label="Primary navigation">
         <a href="https://devluce.github.io/">Official Hub</a>
         <a href="https://devluce.github.io/swipeclean/">SwipeClean</a>
         <a href="https://devluce.github.io/crowngrid/">CrownGrid</a>
@@ -209,87 +595,169 @@
     </div>
   </header>
 
-  <main class="container">
-    <section class="hero">
-      <h1>DevLuce App Studio</h1>
-      <p>
-        Independent mobile studio crafting fast, honest, privacy-first iOS and Android apps.
-        Every app is 100% free with local on-device storage and transparent documentation.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="https://devluce.github.io/">Visit Full DevLuce Web Hub</a>
-        <a class="btn btn-secondary" href="/app-ads.txt">View Authorized Digital Sellers (app-ads.txt)</a>
+  <main id="main">
+    <section class="studio-hero">
+      <div class="container studio-hero__grid">
+        <div>
+          <h1>Honest mobile craft. 100% free.</h1>
+          <p class="lead">
+            Independent iOS and Android studio crafting fast, privacy-first utilities and daily logic puzzles—built with local on-device storage, transparent documentation, and zero dark patterns.
+          </p>
+          <div class="btn-group">
+            <a class="btn btn--primary" href="https://devluce.github.io/">
+              <span>Visit Full DevLuce Web Hub</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+            <a class="btn btn--secondary" href="/app-ads.txt">Authorized Digital Sellers (app-ads.txt)</a>
+          </div>
+        </div>
+
+        <aside class="studio-dossier" aria-label="Studio standards">
+          <div class="studio-dossier__item">
+            <span class="studio-dossier__val tabular">3 Apps</span>
+            <span class="studio-dossier__label">iOS 15.1+ &amp; Android 10+</span>
+          </div>
+          <div class="studio-dossier__item">
+            <span class="studio-dossier__val">100% Free</span>
+            <span class="studio-dossier__label">Open access for all users</span>
+          </div>
+          <div class="studio-dossier__item">
+            <span class="studio-dossier__val tabular">100%</span>
+            <span class="studio-dossier__label">On-Device Local Data</span>
+          </div>
+          <div class="studio-dossier__item">
+            <span class="studio-dossier__val">EN / KO</span>
+            <span class="studio-dossier__label">Bilingual Native UX</span>
+          </div>
+        </aside>
       </div>
     </section>
 
     <section class="section" aria-labelledby="apps-heading">
-      <h2 id="apps-heading">Our Apps</h2>
-      <div class="grid">
-        <article class="card">
-          <h3>SwipeClean: Free Photo Cleaner</h3>
-          <p>
-            Reclaim iPhone and Android storage with effortless month-by-month swipes, on-device similar-photo grouping, large video scrubbing, and instant local SQLite auto-save.
-          </p>
-          <div class="pills">
-            <span class="pill pill--mint">100% Free</span>
-            <span class="pill">100% On-Device</span>
-            <span class="pill">iOS 15.1+ &amp; Android 10+</span>
-          </div>
-          <div class="links">
-            <a href="https://devluce.github.io/swipeclean/">Official Page (EN)</a>
-            <a href="https://devluce.github.io/swipeclean/ko/">한국어 페이지</a>
-            <a href="https://apps.apple.com/app/id6841495548" rel="noopener noreferrer">App Store</a>
-            <a href="https://play.google.com/store/apps/details?id=com.devluce.swipeclean" rel="noopener noreferrer">Google Play</a>
-            <a href="https://devluce.github.io/swipeclean/privacy/">Privacy Policy</a>
-            <a href="https://devluce.github.io/swipeclean/support/">Support</a>
-          </div>
-        </article>
+      <div class="container">
+        <div class="section-bar">
+          <h2 id="apps-heading">Curated Apps</h2>
+          <p>Official pages, store links, privacy policies, and support documentation.</p>
+        </div>
 
-        <article class="card card--crowngrid">
-          <h3>CrownGrid: Daily Logic Puzzle</h3>
-          <p>
-            Daily 1-minute logic puzzle: place one crown per row, column, and color region with zero diagonal neighbors. Verified unique solutions, step-by-step hints, and offline play.
-          </p>
-          <div class="pills">
-            <span class="pill pill--gold">100% Free</span>
-            <span class="pill">100% Offline Ready</span>
-            <span class="pill">iOS 15.1+ &amp; Android 10+</span>
-          </div>
-          <div class="links">
-            <a href="https://devluce.github.io/crowngrid/">Official Page (EN)</a>
-            <a href="https://devluce.github.io/crowngrid/ko/">한국어 페이지</a>
-            <a href="https://apps.apple.com/app/id6841664173" rel="noopener noreferrer">App Store</a>
-            <a href="https://play.google.com/store/apps/details?id=com.devluce.crowngrid" rel="noopener noreferrer">Google Play</a>
-            <a href="https://devluce.github.io/crowngrid/privacy/">Privacy Policy</a>
-            <a href="https://devluce.github.io/crowngrid/support/">Support</a>
-          </div>
-        </article>
+        <div class="app-list">
+          <article class="app-row">
+            <div>
+              <div class="app-row__meta">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="13" height="13" rx="2.5"/><path d="M8 21h11a2 2 0 0 0 2-2V8"/></svg>
+                <span>Utilities &middot; Photo &amp; Storage Cleaner</span>
+              </div>
+              <h3>SwipeClean: Free Photo Cleaner</h3>
+              <p>
+                Reclaim iPhone and Android storage with effortless month-by-month swipes, on-device similar-photo grouping, large video scrubbing, and instant local SQLite auto-save.
+              </p>
+              <ul class="spec-line">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>100% Free</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>100% On-Device</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>iOS 15.1+ &amp; Android 10+</span>
+                </li>
+              </ul>
+            </div>
+            <div class="app-row__actions">
+              <a class="btn btn--sc" href="https://devluce.github.io/swipeclean/">Official Page (EN)</a>
+              <a class="btn btn--secondary" href="https://devluce.github.io/swipeclean/ko/">한국어 공식 페이지</a>
+              <div class="app-row__links">
+                <a href="https://apps.apple.com/app/id6841495548" rel="noopener noreferrer">App Store</a>
+                <a href="https://play.google.com/store/apps/details?id=com.devluce.swipeclean" rel="noopener noreferrer">Google Play</a>
+                <a href="https://devluce.github.io/swipeclean/privacy/">Privacy</a>
+                <a href="https://devluce.github.io/swipeclean/support/">Support</a>
+              </div>
+            </div>
+          </article>
 
-        <article class="card card--zeroslip">
-          <h3>ZeroSlip: Impulse Pause &amp; Habit Tracker</h3>
-          <p>
-            Log skipped impulse moments in seconds with 1-tap presets, cool down urges in the 24-hour Impulse Pause Vault, and track daily streaks locally with zero bank links.
-          </p>
-          <div class="pills">
-            <span class="pill pill--sage">100% Free</span>
-            <span class="pill">100% Local &middot; No Bank Link</span>
-            <span class="pill">iOS &amp; Android</span>
-          </div>
-          <div class="links">
-            <a href="https://devluce.github.io/zeroslip/">Official Page (EN)</a>
-            <a href="https://devluce.github.io/zeroslip/ko/">한국어 페이지</a>
-            <a href="https://devluce.github.io/zeroslip/privacy/">Privacy Policy</a>
-            <a href="https://devluce.github.io/zeroslip/support/">Support</a>
-          </div>
-        </article>
+          <article class="app-row app-row--crowngrid">
+            <div>
+              <div class="app-row__meta">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 18h18v2H3v-2zm0-2 2-9 5 4 2-6 2 6 5-4 2 9H3z"/></svg>
+                <span>Games &middot; Daily Logic Puzzle</span>
+              </div>
+              <h3>CrownGrid: Daily Logic Puzzle</h3>
+              <p>
+                Daily 1-minute logic puzzle: place one crown per row, column, and color region with zero diagonal neighbors. Verified unique solutions, logical step-by-step hints, and offline play.
+              </p>
+              <ul class="spec-line">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>100% Free</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>100% Offline Ready</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>iOS 15.1+ &amp; Android 10+</span>
+                </li>
+              </ul>
+            </div>
+            <div class="app-row__actions">
+              <a class="btn btn--cg" href="https://devluce.github.io/crowngrid/">Official Page (EN)</a>
+              <a class="btn btn--secondary" href="https://devluce.github.io/crowngrid/ko/">한국어 공식 페이지</a>
+              <div class="app-row__links">
+                <a href="https://apps.apple.com/app/id6841664173" rel="noopener noreferrer">App Store</a>
+                <a href="https://play.google.com/store/apps/details?id=com.devluce.crowngrid" rel="noopener noreferrer">Google Play</a>
+                <a href="https://devluce.github.io/crowngrid/privacy/">Privacy</a>
+                <a href="https://devluce.github.io/crowngrid/support/">Support</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="app-row app-row--zeroslip">
+            <div>
+              <div class="app-row__meta">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 8h8"/><path d="M8 12h6"/></svg>
+                <span>Finance &middot; No-Buy Challenge Ledger</span>
+              </div>
+              <h3>ZeroSlip: Impulse Pause &amp; Habit Tracker</h3>
+              <p>
+                Log skipped impulse moments in seconds with 1-tap presets, cool down urges in the 24-hour Impulse Pause Vault, and track daily restraint locally with zero bank links.
+              </p>
+              <ul class="spec-line">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>100% Free</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>100% Local &middot; No Bank Link</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span>iOS &amp; Android</span>
+                </li>
+              </ul>
+            </div>
+            <div class="app-row__actions">
+              <a class="btn btn--zs" href="https://devluce.github.io/zeroslip/">Official Page (EN)</a>
+              <a class="btn btn--secondary" href="https://devluce.github.io/zeroslip/ko/">한국어 공식 페이지</a>
+              <div class="app-row__links">
+                <a href="https://devluce.github.io/zeroslip/privacy/">Privacy</a>
+                <a href="https://devluce.github.io/zeroslip/support/">Support</a>
+              </div>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="container footer-inner">
-      <span>&copy; 2026 DevLuce App Studio. All rights reserved.</span>
-      <div class="footer-links">
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span class="site-footer__brand">&copy; 2026 DevLuce App Studio. All rights reserved.</span>
+      <div class="site-footer__links">
         <a href="https://devluce.github.io/">devluce.github.io</a>
         <a href="/app-ads.txt">app-ads.txt</a>
         <a href="https://github.com/DevLuce" rel="noopener noreferrer">GitHub</a>
