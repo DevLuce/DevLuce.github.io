@@ -20,9 +20,11 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const ROOT = process.cwd();
-const SITE_ORIGIN = "https://devluce.github.io";
+const REPO_ROOT = process.cwd();
+const ROOT = path.join(REPO_ROOT, "firebase-hosting", "public");
+const SITE_ORIGIN = "https://devluce-studio.web.app";
 const FORBIDDEN_RE = new RegExp("(swipeclean|crowngrid|zeroslip)" + "\\.app", "i");
+const LEGACY_DOMAIN_RE = /devluce\.github\.io/i;
 const ZEROSLIP_UNIMPLEMENTED_RE = /(home\s+screen\s+widget|홈\s*화면\s*위젯|홈\s*위젯|효과음|sound\s+effects)/i;
 const errors = [];
 const warnings = [];
@@ -63,23 +65,36 @@ const allFiles = walk(ROOT);
 const htmlFiles = allFiles.filter((f) => f.endsWith(".html")).sort();
 const textFiles = allFiles.filter((f) => /\.(html|css|xml|txt|md|mjs|js|json)$/i.test(f));
 
-// 1. Forbidden domain check
+// 1. Forbidden domain & legacy devluce.github.io check in Firebase Hosting public/
 for (const f of textFiles) {
   const rel = path.relative(ROOT, f);
   const content = fs.readFileSync(f, "utf8");
   if (FORBIDDEN_RE.test(content)) {
     errors.push(`Forbidden unowned domain found in ${rel}`);
   }
+  if (LEGACY_DOMAIN_RE.test(content)) {
+    errors.push(`Legacy devluce.github.io reference found in firebase-hosting/public/${rel}`);
+  }
 }
 
 // 2. Root files & required pages check
-for (const reqFile of [".nojekyll", "app-ads.txt", "robots.txt", "sitemap.xml", "index.html"]) {
+for (const reqFile of ["app-ads.txt", "robots.txt", "sitemap.xml", "index.html", "studio.css"]) {
   const fp = path.join(ROOT, reqFile);
   if (!fs.existsSync(fp)) {
-    errors.push(`Missing required root file: ${reqFile}`);
-  } else if (reqFile !== ".nojekyll" && fs.statSync(fp).size === 0) {
-    errors.push(`Required root file is empty: ${reqFile}`);
+    errors.push(`Missing required Firebase Hosting file: ${reqFile}`);
+  } else if (fs.statSync(fp).size === 0) {
+    errors.push(`Required Firebase Hosting file is empty: ${reqFile}`);
   }
+}
+
+const appAds = fs.readFileSync(path.join(ROOT, "app-ads.txt"), "utf8");
+if (!appAds.includes("google.com, pub-2052076226310474, DIRECT, f08c47fec0942fa0")) {
+  errors.push("firebase-hosting/public/app-ads.txt missing AdMob publisher line");
+}
+
+const fbRobots = fs.readFileSync(path.join(ROOT, "robots.txt"), "utf8");
+if (!fbRobots.includes(`Sitemap: ${SITE_ORIGIN}/sitemap.xml`)) {
+  errors.push("firebase-hosting/public/robots.txt missing Firebase Hosting sitemap URL");
 }
 
 for (const reqPage of REQUIRED_PAGES) {
@@ -328,6 +343,44 @@ for (const relJs of ["crowngrid/challenge.js", "zeroslip/challenge.js"]) {
     }
     if (relJs === "zeroslip/challenge.js" && (!js.includes('"USD"') || !js.includes('"KRW"'))) {
       errors.push(`${relJs} missing strict USD/KRW currency whitelist`);
+    }
+  }
+}
+
+// 7. GitHub Pages root guard checks (blank root + Disallow + 1·2호 zero-downtime HTTP 200 preservation)
+const ghIndex = fs.readFileSync(path.join(REPO_ROOT, "index.html"), "utf8").trim();
+if (!ghIndex.includes('name="robots" content="noindex, nofollow"') || !ghIndex.includes("<body></body>")) {
+  errors.push("Root index.html must be an empty page with noindex, nofollow");
+}
+const ghRobots = fs.readFileSync(path.join(REPO_ROOT, "robots.txt"), "utf8").trim();
+if (ghRobots !== "User-agent: *\nDisallow: /") {
+  errors.push("Root robots.txt must be 'User-agent: *\\nDisallow: /'");
+}
+if (fs.existsSync(path.join(REPO_ROOT, "sitemap.xml"))) {
+  errors.push("Root sitemap.xml should be removed");
+}
+for (const legacyPage of [
+  "swipeclean/index.html",
+  "swipeclean/ko/index.html",
+  "swipeclean/privacy/index.html",
+  "swipeclean/ko/privacy/index.html",
+  "swipeclean/support/index.html",
+  "swipeclean/ko/support/index.html",
+  "crowngrid/index.html",
+  "crowngrid/ko/index.html",
+  "crowngrid/privacy/index.html",
+  "crowngrid/ko/privacy/index.html",
+  "crowngrid/support/index.html",
+  "crowngrid/ko/support/index.html",
+]) {
+  const lp = path.join(REPO_ROOT, legacyPage);
+  if (!fs.existsSync(lp)) {
+    errors.push(`Missing preserved GitHub Pages guard file: ${legacyPage}`);
+  } else {
+    const content = fs.readFileSync(lp, "utf8");
+    const expectedCanon = `${SITE_ORIGIN}/${legacyPage.replace(/index\.html$/, "")}`;
+    if (!content.includes(`<link rel="canonical" href="${expectedCanon}"`)) {
+      errors.push(`Preserved page ${legacyPage} missing canonical -> ${expectedCanon}`);
     }
   }
 }
