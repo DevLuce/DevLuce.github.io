@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — StudyBlock (Zero Login, 100% Local)</title>
+  <meta name="description" content="StudyBlock requires zero account, zero cloud upload, and zero paid subscriptions. Read how local SQLite storage, G-rated AdMob, UMP &amp; Zero-PII work." />
+  <meta name="theme-color" content="#FAF7F0" />
+  <link rel="canonical" href="https://devluce-studio.web.app/studyblock/privacy/" />
+  <link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/studyblock/privacy/" />
+  <link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/studyblock/ko/privacy/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/privacy/" />
+  <link rel="icon" type="image/png" href="/assets/icons/studyblock-192.png" />
+  <link rel="apple-touch-icon" href="/assets/icons/studyblock-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="/studyblock/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/studyblock/">
+        <img class="brand__icon" src="/assets/icons/studyblock-192.png" alt="StudyBlock icon" width="192" height="192" />
+        <span>StudyBlock</span>
+      </a>
+      <nav class="nav-links" aria-label="StudyBlock navigation">
+        <a href="/">Studio Hub</a>
+        <a href="/studyblock/">Overview</a>
+        <a href="/studyblock/privacy/" aria-current="page">Privacy</a>
+        <a href="/studyblock/support/">Support</a>
+        <div class="lang-switch" aria-label="Language switcher">
+          <span class="is-active" aria-current="true">EN</span>
+          <a href="/studyblock/ko/privacy/" hreflang="ko-KR" lang="ko">KR</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container container--prose">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li><a href="/studyblock/">StudyBlock</a></li>
+          <li><span aria-current="page">Privacy Policy</span></li>
+        </ol>
+      </nav>
+
+      <article class="section section--tight">
+        <h1>Privacy Policy — StudyBlock</h1>
+        <p class="lead">
+          StudyBlock operates completely offline with zero account registration, zero cloud uploads, and zero in-app purchases. This policy explains what stays on your device, how G-rated Google AdMob and UMP consent operate, and how to export or erase your data anytime.
+        </p>
+        <div class="meta-line">
+          <span>Effective Date: December 4, 2026</span>
+          <span>&middot;</span>
+          <span>Developer: DevLuce</span>
+          <span>&middot;</span>
+          <span>App ID: <code>com.devluce.studyblock</code></span>
+        </div>
+
+        <div class="callout callout--brand">
+          <strong>Zero-Cloud &amp; Zero-PII Guarantee:</strong> Your subject names, exam D-Day titles, study notes, 10-minute timetable history, and Study Shelf records are stored exclusively in local SQLite (<code>studyblock.db</code>) on your phone. DevLuce operates no user-account server and never receives a single byte of your study notes.
+        </div>
+
+        <div class="prose">
+          <h2>1. Local On-Device Storage</h2>
+          <ul>
+            <li><strong>100% local study logs:</strong> All subjects, focus sessions, D-Day targets, card skins, and preferences remain on your device.</li>
+            <li><strong>No invasive permissions:</strong> StudyBlock does not access contacts, microphone, camera, GPS location, or screen-time accessibility APIs. Optional local notifications are scheduled strictly on-device for Pomodoro completions or Strict Desk Mode grace reminders.</li>
+            <li><strong>Free JSON &amp; CSV portability:</strong> Export or restore your entire local database free anytime under Settings &gt; Backup &amp; Export.</li>
+          </ul>
+
+          <h2>2. Advertising, Consent &amp; Diagnostics</h2>
+          <p>StudyBlock is 100% free with zero subscriptions and zero in-app purchases. To keep all core features free, StudyBlock uses the following SDKs with strict family-safe guardrails:</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">SDK / Service</th>
+                  <th scope="col">Purpose</th>
+                  <th scope="col">Study Logs Sent</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Google AdMob (<code>MaxAdContentRating.G</code>)</th>
+                  <td>Family-safe banners on idle tabs only (zero ads on active timer screen), rate-limited post-session breaks after 3 honeymoon sessions, and voluntary rewarded unlocks.</td>
+                  <td>None (0 bytes)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Google UMP (User Messaging Platform)</th>
+                  <td>Collects and enforces GDPR / EEA / UK / US state privacy consent before any ad request initializes.</td>
+                  <td>None (0 bytes)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Firebase Analytics (Zero-PII)</th>
+                  <td>Measures anonymous crash health and aggregated session stability with all custom subject names, goals, and notes stripped.</td>
+                  <td>None (0 bytes)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2>3. Your Privacy Controls</h2>
+          <ul>
+            <li><strong>iOS ATT:</strong> Never requested on cold start; if prompted later, change anytime in iOS Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+            <li><strong>Google UMP Privacy Options:</strong> Update or withdraw ad consent anytime in StudyBlock &gt; Settings &gt; Privacy Options.</li>
+            <li><strong>Delete Local Data:</strong> Reset your study log inside Settings or uninstall StudyBlock to erase <code>studyblock.db</code> permanently.</li>
+          </ul>
+
+          <h2>4. Contact</h2>
+          <p>Questions about privacy or data removal? Email DevLuce directly at <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div><div class="site-footer__brand">StudyBlock by DevLuce</div></div>
+        <div class="site-footer__links">
+          <a href="/">DevLuce Studio</a>
+          <a href="/studyblock/">Overview</a>
+          <a href="/studyblock/ko/privacy/">한국어 개인정보처리방침</a>
+          <a href="/studyblock/support/">Support</a>
+        </div>
+      </div>
+      <div class="site-footer__copy">
+        <span>&copy; 2026 DevLuce. All rights reserved.</span>
+        <span>Contact: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StudyBlock 고객지원 — 타이머, 순공표 &amp; 로컬 백업</title>
+  <meta name="description" content="StudyBlock 백그라운드 타이머, 10분 타임테이블 보정, 스터디 책장, 무료 JSON/CSV 백업 안내 및 이메일 지원(whchoi000@gmail.com)." />
+  <meta name="theme-color" content="#FAF7F0" />
+  <link rel="canonical" href="https://devluce-studio.web.app/studyblock/ko/support/" />
+  <link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/studyblock/support/" />
+  <link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/studyblock/ko/support/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/support/" />
+  <link rel="icon" type="image/png" href="/assets/icons/studyblock-192.png" />
+  <link rel="apple-touch-icon" href="/assets/icons/studyblock-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="/studyblock/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/studyblock/ko/">
+        <img class="brand__icon" src="/assets/icons/studyblock-192.png" alt="StudyBlock 아이콘" width="192" height="192" />
+        <span>StudyBlock</span>
+      </a>
+      <nav class="nav-links" aria-label="StudyBlock 메뉴">
+        <a href="/">스튜디오 홈</a>
+        <a href="/studyblock/ko/">소개</a>
+        <a href="/studyblock/ko/privacy/">개인정보처리방침</a>
+        <a href="/studyblock/ko/support/" aria-current="page">고객지원</a>
+        <div class="lang-switch" aria-label="언어 전환">
+          <a href="/studyblock/support/" hreflang="en-US" lang="en">EN</a>
+          <span class="is-active" aria-current="true">KR</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container container--prose">
+      <nav class="breadcrumb" aria-label="경로">
+        <ol>
+          <li><a href="/">홈</a></li>
+          <li><a href="/studyblock/ko/">StudyBlock</a></li>
+          <li><span aria-current="page">고객지원</span></li>
+        </ol>
+      </nav>
+
+      <section class="section section--tight">
+        <h1>StudyBlock 고객지원</h1>
+        <p class="lead">화면 잠금 타이머, 10분 타임테이블 보정, 스터디 책장 적립 규칙, 무료 JSON/CSV 백업 안내입니다.</p>
+
+        <div id="launch" class="callout callout--brand">
+          <strong>출시 현황 (TestFlight 베타):</strong> StudyBlock(<code>com.devluce.studyblock</code>)은 현재 TestFlight 내부 검증 단계이며, 정식 App Store 및 Google Play 출시 즉시 <a href="/studyblock/ko/">공식 페이지</a>에 스토어 링크가 공개됩니다.
+        </div>
+
+        <div class="callout">
+          <strong>직접 문의:</strong> <a href="mailto:whchoi000@gmail.com?subject=StudyBlock%20%EB%AC%B8%EC%9D%98"><strong>whchoi000@gmail.com</strong></a> (한국어·영어 지원, 영업일 기준 1~2일 내 회신)
+          <div class="btn-group" style="margin-top:14px;">
+            <a class="btn btn--primary" href="mailto:whchoi000@gmail.com?subject=StudyBlock%20%EB%AC%B8%EC%9D%98">이메일 문의하기</a>
+            <a class="btn btn--secondary" href="/studyblock/ko/privacy/">개인정보처리방침</a>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3>화면을 꺼도 공부 시간이 정상 기록되나요?</h3>
+            <p>네. StudyBlock은 절대 시작 시각(timestamp)을 로컬 SQLite에 기록하므로 화면을 잠그거나 앱을 닫아도 공부 시간이 정확히 유지됩니다. Android는 상단 알림바 지속 타이머를 함께 지원합니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3>스터디 책장에 책은 어떻게 쌓이나요?</h3>
+            <p>15분 이상 정상 완료한 세션마다 해당 과목 색상의 책 1권이 쌓입니다. 15~29분은 문고판, 30~49분은 단행본, 50분 이상은 양장본으로 꽂힙니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3>기기를 바꿀 때 공부 기록을 옮길 수 있나요?</h3>
+            <p>설정 &gt; 백업 및 내보내기에서 전체 기록을 JSON으로 무료 내보내기 한 뒤 새 기기에서 복원(병합/덮어쓰기)할 수 있으며 CSV 파일 내보내기도 지원합니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3>집중 중에 광고가 뜨거나 유료 결제가 필요한가요?</h3>
+            <p>아니요. 구독과 인앱 결제가 전혀 없는 100% 무료 앱이며 타이머 구동 화면에는 광고가 0건입니다.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div><div class="site-footer__brand">StudyBlock by DevLuce</div></div>
+        <div class="site-footer__links">
+          <a href="/">DevLuce Studio</a>
+          <a href="/studyblock/ko/">소개</a>
+          <a href="/studyblock/support/">English Support</a>
+          <a href="/studyblock/ko/privacy/">개인정보처리방침</a>
+        </div>
+      </div>
+      <div class="site-footer__copy">
+        <span>&copy; 2026 DevLuce. All rights reserved.</span>
+        <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

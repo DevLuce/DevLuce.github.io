@@ -149,4 +149,224 @@
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/zeroslip/ko/support/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/zeroslip/support/" />
   </url>
+
+  <!-- StudyBlock (EN / KO · Overview, Privacy, Support) -->
+  <url>
+    <loc>https://devluce-studio.web.app/studyblock/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/studyblock/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/studyblock/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/studyblock/ko/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/studyblock/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/studyblock/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/studyblock/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/studyblock/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/studyblock/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/privacy/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/studyblock/ko/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/studyblock/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/studyblock/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/privacy/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/studyblock/support/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/studyblock/support/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/studyblock/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/support/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/studyblock/ko/support/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/studyblock/support/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/studyblock/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/support/" />
+  </url>
+
+  <!-- PipRelic (EN / KO · Overview, Privacy, Support) -->
+  <url>
+    <loc>https://devluce-studio.web.app/piprelic/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/piprelic/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/piprelic/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/piprelic/ko/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/piprelic/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/piprelic/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/piprelic/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/piprelic/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/piprelic/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/privacy/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/piprelic/ko/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/piprelic/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/piprelic/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/privacy/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/piprelic/support/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/piprelic/support/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/piprelic/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/support/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/piprelic/ko/support/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/piprelic/support/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/piprelic/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/support/" />
+  </url>
+
+  <!-- RicoFlux (EN / KO · Overview, Privacy, Support) -->
+  <url>
+    <loc>https://devluce-studio.web.app/ricoflux/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/ricoflux/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/ricoflux/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/ricoflux/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/ricoflux/ko/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/ricoflux/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/ricoflux/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/ricoflux/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/ricoflux/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/ricoflux/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/ricoflux/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/ricoflux/privacy/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/ricoflux/ko/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/ricoflux/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/ricoflux/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/ricoflux/privacy/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/ricoflux/support/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/ricoflux/support/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/ricoflux/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/ricoflux/support/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/ricoflux/ko/support/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/ricoflux/support/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/ricoflux/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/ricoflux/support/" />
+  </url>
+
+  <!-- LoadRack (EN / KO · Interactive Barbell & 1RM Calculator, Privacy, Support) -->
+  <url>
+    <loc>https://devluce-studio.web.app/loadrack/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/loadrack/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/loadrack/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/loadrack/ko/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/loadrack/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/loadrack/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/loadrack/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/loadrack/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/loadrack/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/privacy/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/loadrack/ko/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/loadrack/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/loadrack/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/privacy/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/loadrack/support/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/loadrack/support/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/loadrack/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/support/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/loadrack/ko/support/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/loadrack/support/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/loadrack/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/support/" />
+  </url>
+
+  <!-- PeakDeck (EN / KO · Interactive Today's Fair TriPeaks Demo, Privacy, Support) -->
+  <url>
+    <loc>https://devluce-studio.web.app/peakdeck/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/peakdeck/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/peakdeck/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/peakdeck/ko/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/peakdeck/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/peakdeck/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/peakdeck/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/peakdeck/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/peakdeck/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/privacy/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/peakdeck/ko/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/peakdeck/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/peakdeck/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/privacy/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/peakdeck/support/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/peakdeck/support/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/peakdeck/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/support/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/peakdeck/ko/support/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/peakdeck/support/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/peakdeck/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/support/" />
+  </url>
 </urlset>

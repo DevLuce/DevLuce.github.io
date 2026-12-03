@@ -23,32 +23,33 @@ import path from "node:path";
 const REPO_ROOT = process.cwd();
 const ROOT = path.join(REPO_ROOT, "firebase-hosting", "public");
 const SITE_ORIGIN = "https://devluce-studio.web.app";
-const FORBIDDEN_RE = new RegExp("(swipeclean|crowngrid|zeroslip)" + "\\.app", "i");
+const APP_SLUGS = [
+  "swipeclean",
+  "crowngrid",
+  "zeroslip",
+  "studyblock",
+  "piprelic",
+  "ricoflux",
+  "loadrack",
+  "peakdeck",
+];
+const FORBIDDEN_RE = new RegExp("(" + APP_SLUGS.join("|") + ")\\.app", "i");
 const LEGACY_DOMAIN_RE = /devluce\.github\.io/i;
+const FORBIDDEN_CONTENT_RE = /(FAQPage|tabletin)/i;
 const ZEROSLIP_UNIMPLEMENTED_RE = /(home\s+screen\s+widget|홈\s*화면\s*위젯|홈\s*위젯|효과음|sound\s+effects)/i;
 const errors = [];
 const warnings = [];
 
 const REQUIRED_PAGES = [
   "index.html",
-  "swipeclean/index.html",
-  "swipeclean/ko/index.html",
-  "swipeclean/privacy/index.html",
-  "swipeclean/ko/privacy/index.html",
-  "swipeclean/support/index.html",
-  "swipeclean/ko/support/index.html",
-  "crowngrid/index.html",
-  "crowngrid/ko/index.html",
-  "crowngrid/privacy/index.html",
-  "crowngrid/ko/privacy/index.html",
-  "crowngrid/support/index.html",
-  "crowngrid/ko/support/index.html",
-  "zeroslip/index.html",
-  "zeroslip/ko/index.html",
-  "zeroslip/privacy/index.html",
-  "zeroslip/ko/privacy/index.html",
-  "zeroslip/support/index.html",
-  "zeroslip/ko/support/index.html",
+  ...APP_SLUGS.flatMap((slug) => [
+    `${slug}/index.html`,
+    `${slug}/ko/index.html`,
+    `${slug}/privacy/index.html`,
+    `${slug}/ko/privacy/index.html`,
+    `${slug}/support/index.html`,
+    `${slug}/ko/support/index.html`,
+  ]),
 ];
 
 function walk(dir, out = []) {
@@ -74,6 +75,9 @@ for (const f of textFiles) {
   }
   if (LEGACY_DOMAIN_RE.test(content)) {
     errors.push(`Legacy devluce.github.io reference found in firebase-hosting/public/${rel}`);
+  }
+  if (FORBIDDEN_CONTENT_RE.test(content)) {
+    errors.push(`Forbidden FAQPage or TableTin reference found in firebase-hosting/public/${rel}`);
   }
 }
 
@@ -182,8 +186,8 @@ for (const file of htmlFiles) {
     }
   }
 
-  // Bidirectional hreflang check on all /swipeclean/, /crowngrid/, and /zeroslip/ pages
-  if (rel.startsWith("swipeclean/") || rel.startsWith("crowngrid/") || rel.startsWith("zeroslip/")) {
+  // Bidirectional hreflang check on all 8 app pages
+  if (APP_SLUGS.some((slug) => rel.startsWith(`${slug}/`))) {
     for (const lang of ["en-US", "ko-KR", "x-default"]) {
       const re = new RegExp(`<link\\s+rel="alternate"\\s+hreflang="${lang}"\\s+href="([^"]+)"`, "i");
       const m = html.match(re);
@@ -328,23 +332,31 @@ for (const wf of webpFiles) {
   }
 }
 
-// 6. XSS safety check on crowngrid/challenge.js & zeroslip/challenge.js
-for (const relJs of ["crowngrid/challenge.js", "zeroslip/challenge.js"]) {
-  const challengeJsPath = path.join(ROOT, relJs);
-  if (!fs.existsSync(challengeJsPath)) {
+// 6. XSS safety check on interactive scripts
+for (const relJs of [
+  "crowngrid/challenge.js",
+  "zeroslip/challenge.js",
+  "loadrack/plate-calc.js",
+  "peakdeck/peakdeck-ui.js",
+]) {
+  const jsPath = path.join(ROOT, relJs);
+  if (!fs.existsSync(jsPath)) {
     errors.push(`Missing ${relJs}`);
   } else {
-    const js = fs.readFileSync(challengeJsPath, "utf8");
+    const js = fs.readFileSync(jsPath, "utf8");
     if (/innerHTML|outerHTML|insertAdjacentHTML|document\.write/i.test(js)) {
       errors.push(`${relJs} uses unsafe HTML injection API`);
     }
-    if (!js.includes("textContent") || !js.includes("URLSearchParams")) {
+    if (relJs.endsWith("challenge.js") && (!js.includes("textContent") || !js.includes("URLSearchParams"))) {
       errors.push(`${relJs} missing URLSearchParams or safe textContent rendering`);
     }
     if (relJs === "zeroslip/challenge.js" && (!js.includes('"USD"') || !js.includes('"KRW"'))) {
       errors.push(`${relJs} missing strict USD/KRW currency whitelist`);
     }
   }
+}
+if (!fs.existsSync(path.join(ROOT, "peakdeck/peakdeck-engine.js"))) {
+  errors.push("Missing peakdeck/peakdeck-engine.js");
 }
 
 // 7. GitHub Pages root guard checks (blank root + Disallow + 1·2호 zero-downtime HTTP 200 preservation)

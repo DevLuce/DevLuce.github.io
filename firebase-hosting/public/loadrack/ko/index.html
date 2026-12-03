@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LoadRack — 무료 바벨 원판 &amp; 1RM 계산기 · 헬스 기록</title>
+  <meta name="description" content="브라우저에서 바로 쓰는 IWF 7색 바벨 원판 계산기(kg/lb) &amp; Epley 1/3/5/8/10RM 추정기. 무계정·무제한 오프라인 헬스 기록 앱 LoadRack." />
+  <meta name="theme-color" content="#121214" />
+  <link rel="canonical" href="https://devluce-studio.web.app/loadrack/ko/" />
+  <link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/loadrack/" />
+  <link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/loadrack/ko/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/" />
+  <link rel="icon" type="image/png" href="/assets/icons/loadrack-192.png" />
+  <link rel="apple-touch-icon" href="/assets/icons/loadrack-192.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce App Studio" />
+  <meta property="og:title" content="LoadRack — 무료 바벨 원판 &amp; 1RM 계산기 · 헬스 기록" />
+  <meta property="og:description" content="IWF 7색 컬러 바벨 원판 조합과 Epley 1RM 계산기를 웹에서 바로 무료 체험하세요." />
+  <meta property="og:url" content="https://devluce-studio.web.app/loadrack/ko/" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/loadrack.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="LoadRack — 무료 바벨 원판 &amp; 1RM 계산기" />
+  <meta name="twitter:description" content="목표 중량만 입력하면 편측 IWF 컬러 원판 조합과 1/3/5/8/10RM을 즉시 계산합니다." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/loadrack.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="/loadrack/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://devluce-studio.web.app/#organization",
+        "name": "DevLuce",
+        "url": "https://devluce-studio.web.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://devluce-studio.web.app/assets/icons/loadrack.png",
+          "width": 512,
+          "height": 512
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "whchoi000@gmail.com",
+          "availableLanguage": ["ko", "en"]
+        }
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://devluce-studio.web.app/loadrack/ko/#webtool",
+        "name": "LoadRack 무료 IWF 바벨 원판 & Epley 1RM 계산기",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires JavaScript",
+        "url": "https://devluce-studio.web.app/loadrack/ko/",
+        "offers": {
+          "@type": "Offer",
+          "name": "100% 무료 인터랙티브 웹 계산기",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "kg/lb 전환, 20/15/10kg 및 45/35/25lb 바벨 선택, IWF 7색 컬러 원판 SVG 시각화 및 Epley 1/3/5/8/10RM 실시간 계산기."
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://devluce-studio.web.app/loadrack/ko/#app",
+        "name": "LoadRack — 헬스 기록 & 원판 계산기",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "iOS 15.1+, Android 10+",
+        "inLanguage": ["ko", "en", "ja", "es", "de", "zh-Hant"],
+        "url": "https://devluce-studio.web.app/loadrack/ko/",
+        "image": "https://devluce-studio.web.app/assets/icons/loadrack.png",
+        "description": "로그인 0초, 무제한 분할 루틴, IWF 컬러 바벨 원판 계산기, 덤벨 ×2 양손 합산, 지하 헬스장 오프라인 휴식 타이머와 근육 히트맵을 제공하는 100% 무료 헬스 기록 앱.",
+        "offers": {
+          "@type": "Offer",
+          "name": "100% 무료 광고 지원 (인앱 결제 0건)",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/PreOrder"
+        },
+        "publisher": { "@id": "https://devluce-studio.web.app/#organization" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/loadrack/ko/">
+        <img class="brand__icon" src="/assets/icons/loadrack-192.png" alt="LoadRack 아이콘" width="192" height="192" />
+        <span>LoadRack</span>
+      </a>
+      <nav class="nav-links" aria-label="LoadRack 메뉴">
+        <a href="/">스튜디오 홈</a>
+        <a href="/loadrack/ko/" aria-current="page">계산기 &amp; 앱</a>
+        <a href="/loadrack/ko/privacy/">개인정보처리방침</a>
+        <a href="/loadrack/ko/support/">고객지원</a>
+        <div class="lang-switch" aria-label="언어 전환">
+          <a href="/loadrack/" hreflang="en-US" lang="en">EN</a>
+          <span class="is-active" aria-current="true">KR</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <div class="hero__intro">
+          <div class="status-row">
+            <span class="badge badge--red">TestFlight 베타</span>
+            <span class="badge badge--gold">인터랙티브 무료 웹 도구</span>
+            <span class="badge">무계정 &middot; 100% 무료 &middot; 구독 0원</span>
+          </div>
+          <h1>IWF 바벨 원판 &amp; 1RM 계산기 &mdash; 무계정 100% 무료.</h1>
+          <p class="lead">
+            <strong>LoadRack</strong>은 DevLuce가 만든 무계정·무제한 오프라인 헬스 기록 및 인터랙티브 IWF 컬러 바벨 원판 계산기 앱입니다. 아래 웹 계산기에서 <code>kg &harr; lb</code> 단위와 바 중량(<code>20/15/10kg</code> &middot; <code>45/35/25lb</code>)을 선택하고 목표 중량을 입력하거나 원판을 직접 탭해 보세요. 편측 IWF 7색 컬러 원판 조합과 Epley 공식 기반 <code>1 / 3 / 5 / 8 / 10RM</code> 중량을 즉시 확인할 수 있습니다.
+          </p>
+        </div>
+
+        <div id="loadrack-calc" class="calc-grid" data-lang="ko">
+          <section class="rack-card" aria-label="인터랙티브 IWF 7색 바벨 원판 계산기">
+            <div class="rack-topbar">
+              <div class="seg-group" role="group" aria-label="무게 단위">
+                <button type="button" class="seg-btn is-active" data-unit="kg">kg</button>
+                <button type="button" class="seg-btn" data-unit="lb">lb</button>
+              </div>
+              <div id="lr-bar-row" class="seg-group" role="group" aria-label="바벨 중량 선택"></div>
+            </div>
+
+            <div class="weight-control">
+              <div class="weight-stepper">
+                <button type="button" id="lr-step-minus" class="step-btn">-2.5</button>
+                <div class="weight-input-wrap">
+                  <label for="lr-weight-input" class="skip-link">목표 바벨 중량</label>
+                  <input id="lr-weight-input" class="weight-input" type="number" step="0.5" min="0" max="1200" value="100" inputmode="decimal" />
+                  <span id="lr-unit-label" class="weight-unit">kg</span>
+                </div>
+                <button type="button" id="lr-step-plus" class="step-btn">+2.5</button>
+              </div>
+              <div id="lr-presets" class="preset-row" aria-label="빠른 중량 프리셋"></div>
+            </div>
+
+            <div class="barbell-well">
+              <svg id="lr-barbell-svg" class="barbell-svg" viewBox="0 0 640 156" width="640" height="156" role="img" aria-label="좌우 대칭 IWF 컬러 바벨 원판 시각화"></svg>
+            </div>
+
+            <div class="breakdown-bar tabular">
+              <span id="lr-breakdown">편측 원판: 20kg &times; 2</span>
+              <strong id="lr-loaded">적재 합계: 100 kg</strong>
+            </div>
+
+            <div id="lr-snap" class="snap-note" role="status">
+              <span id="lr-snap-text"></span>
+              <button type="button" id="lr-snap-btn" class="snap-btn"></button>
+            </div>
+
+            <div class="plate-palette-head">
+              <span>원판을 탭해 양쪽 1쌍(+2편측)을 바로 꽂아 보세요</span>
+            </div>
+            <div id="lr-plate-chips" class="plate-chips"></div>
+
+            <div class="rack-actions">
+              <button type="button" id="lr-strip-last" class="rack-action-btn">바깥 원판 1쌍 빼기</button>
+              <button type="button" id="lr-clear-bar" class="rack-action-btn">빈 바로 초기화</button>
+            </div>
+          </section>
+
+          <section class="rm-card" aria-label="Epley 1RM 및 반복 중량 추정표">
+            <h2 style="font-size:1.3rem;margin-bottom:12px;">Epley 1RM 추정 계산기</h2>
+            <div class="rm-hero">
+              <span class="rm-hero__label">추정 1RM</span>
+              <span id="lr-1rm-val" class="rm-hero__val tabular">116.7 kg</span>
+            </div>
+            <div style="font-size:0.86rem;color:var(--text-secondary);font-weight:600;">현재 적재 중량으로 수행한 반복 횟수:</div>
+            <div id="lr-reps-row" class="reps-row" role="group" aria-label="수행 반복 횟수"></div>
+            <table class="rm-table">
+              <thead>
+                <tr>
+                  <th scope="col">구간</th>
+                  <th scope="col">1RM 비율</th>
+                  <th scope="col">추정 중량</th>
+                  <th scope="col">바벨 적용</th>
+                </tr>
+              </thead>
+              <tbody id="lr-rm-tbody"></tbody>
+            </table>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="loadrack-features-ko">
+      <div class="container">
+        <h2 id="loadrack-features-ko">지하 헬스장에서도 끊김 없는 100% 오프라인 기록</h2>
+        <div class="feature-ledger">
+          <div class="feature-row">
+            <h3>로그인 0초 &amp; 무제한 루틴·종목</h3>
+            <p>Push·Pull·Legs·상하체·3대 운동 5종 프리셋과 6개 언어 96종목 기본 탑재, 커스텀 루틴과 커스텀 종목을 개수 제한 없이 무제한 생성할 수 있습니다.</p>
+          </div>
+          <div class="feature-row">
+            <h3>세트 행 1탭 원판 랙 &amp; 덤벨 &times;2 합산</h3>
+            <p>운동 기록 중 바벨 종목에서 1탭으로 원판 계산기를 열어 계산 중량을 즉시 반영하고, 덤벨 종목은 한 손 중량 입력 후 <code>&times;2</code> 토글로 양손 합산 볼륨을 자동 계산합니다.</p>
+          </div>
+          <div class="feature-row">
+            <h3>오프라인 휴식 타이머 &amp; 무료 1RM·근육 히트맵</h3>
+            <p>화면 잠금 후에도 오차 없는 타임스탬프 기반 휴식 타이머(60/90/120/180초), 3대 합계(S+B+D), 30일 볼륨, 7일 전면/후면 SVG 근육 히트맵을 모두 무료로 제공합니다.</p>
+          </div>
+          <div class="feature-row">
+            <h3>9:16 PR 카드 &middot; 루틴 공유 코드 &middot; 무료 JSON 백업</h3>
+            <p>운동 완료 9:16 PR 카드 PNG 공유, 오프라인 루틴 공유 코드, 과거 날짜 소급 기록, 무료 JSON 전체 백업 및 복원(병합/덮어쓰기)을 지원합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="loadrack-honest-ko">
+      <div class="container container--prose">
+        <h2 id="loadrack-honest-ko">키패드 배너 0건 &middot; 구독 0원</h2>
+        <div class="callout callout--red">
+          <strong>인앱 결제 0건 &middot; G등급 클린 광고:</strong> 세트 숫자 입력 화면에서는 하단 배너를 완전히 숨겨 오클릭을 원천 차단합니다. LoadRack은 일반 피트니스 기록 전용 앱이며 의학적 진단이나 처방을 제공하지 않습니다.
+        </div>
+        <div class="btn-group">
+          <a class="btn btn--primary" href="/loadrack/ko/support/#launch">TestFlight &amp; 출시 안내</a>
+          <a class="btn btn--secondary" href="/loadrack/ko/privacy/">개인정보처리방침</a>
+          <a class="btn btn--secondary" href="/loadrack/">English Calculator</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <div class="site-footer__brand">LoadRack by DevLuce</div>
+          <p style="margin:6px 0 0;">오프라인 헬스 기록 &middot; IWF 바벨 원판 &amp; 1RM 계산기 &middot; 완전 무료.</p>
+        </div>
+        <div class="site-footer__links">
+          <a href="/">DevLuce Studio</a>
+          <a href="/loadrack/">English</a>
+          <a href="/loadrack/ko/privacy/">개인정보처리방침</a>
+          <a href="/loadrack/ko/support/">고객지원</a>
+        </div>
+      </div>
+      <div class="site-footer__copy">
+        <span>&copy; 2026 DevLuce. All rights reserved.</span>
+        <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="/loadrack/plate-calc.js" defer></script>
+</body>
+</html>
