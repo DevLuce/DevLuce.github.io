@@ -359,17 +359,47 @@ if (!fs.existsSync(path.join(ROOT, "peakdeck/peakdeck-engine.js"))) {
   errors.push("Missing peakdeck/peakdeck-engine.js");
 }
 
-// 7. GitHub Pages root guard checks (blank root + Disallow + 1·2호 zero-downtime HTTP 200 preservation)
-const ghIndex = fs.readFileSync(path.join(REPO_ROOT, "index.html"), "utf8").trim();
-if (!ghIndex.includes('name="robots" content="noindex, nofollow"') || !ghIndex.includes("<body></body>")) {
-  errors.push("Root index.html must be an empty page with noindex, nofollow");
+// 7. GitHub Pages root portfolio & 1·2호 zero-downtime HTTP 200 preservation checks
+const ghIndex = fs.readFileSync(path.join(REPO_ROOT, "index.html"), "utf8");
+if (/noindex/i.test(ghIndex)) {
+  errors.push("Root index.html must not contain noindex");
+}
+if (!ghIndex.includes('<link rel="canonical" href="https://devluce.github.io/">')) {
+  errors.push("Root index.html missing canonical https://devluce.github.io/");
+}
+if (!ghIndex.includes("https://apps.apple.com/kr/app/id6799967025")) {
+  errors.push("Root index.html missing Today Mound App Store URL");
+}
+if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|FAQPage)/i.test(ghIndex)) {
+  errors.push("Root index.html must not expose factory/legacy app slugs or FAQPage");
 }
 const ghRobots = fs.readFileSync(path.join(REPO_ROOT, "robots.txt"), "utf8").trim();
-if (ghRobots !== "User-agent: *\nDisallow: /") {
-  errors.push("Root robots.txt must be 'User-agent: *\\nDisallow: /'");
+for (const reqLine of [
+  "Allow: /",
+  "Disallow: /swipeclean/",
+  "Disallow: /crowngrid/",
+  "Disallow: /zeroslip/",
+  "Sitemap: https://devluce.github.io/sitemap.xml",
+]) {
+  if (!ghRobots.includes(reqLine)) {
+    errors.push(`Root robots.txt missing required directive: ${reqLine}`);
+  }
 }
-if (fs.existsSync(path.join(REPO_ROOT, "sitemap.xml"))) {
-  errors.push("Root sitemap.xml should be removed");
+const ghSitemapPath = path.join(REPO_ROOT, "sitemap.xml");
+if (!fs.existsSync(ghSitemapPath)) {
+  errors.push("Root sitemap.xml is missing");
+} else {
+  const ghSitemap = fs.readFileSync(ghSitemapPath, "utf8");
+  if (!ghSitemap.includes("<loc>https://devluce.github.io/</loc>")) {
+    errors.push("Root sitemap.xml missing https://devluce.github.io/");
+  }
+  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck)/i.test(ghSitemap)) {
+    errors.push("Root sitemap.xml must not include legacy or factory app paths");
+  }
+}
+const ghJs = fs.readFileSync(path.join(REPO_ROOT, "portfolio.js"), "utf8");
+if (/innerHTML|outerHTML|insertAdjacentHTML|document\.write/i.test(ghJs)) {
+  errors.push("Root portfolio.js uses unsafe HTML injection API");
 }
 for (const legacyPage of [
   "swipeclean/index.html",

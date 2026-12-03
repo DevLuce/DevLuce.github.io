@@ -1,2 +1,6 @@
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /swipeclean/
+Disallow: /crowngrid/
+Disallow: /zeroslip/
+Sitemap: https://devluce.github.io/sitemap.xml
