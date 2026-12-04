@@ -32,6 +32,7 @@ const APP_SLUGS = [
   "ricoflux",
   "loadrack",
   "peakdeck",
+  "neatloop",
 ];
 const FORBIDDEN_RE = new RegExp("(" + APP_SLUGS.join("|") + ")\\.app", "i");
 const LEGACY_DOMAIN_RE = /devluce\.github\.io/i;
@@ -261,6 +262,7 @@ for (const file of htmlFiles) {
       val.startsWith("tel:") ||
       val.startsWith("crowngrid://") ||
       val.startsWith("zeroslip://") ||
+      val.startsWith("neatloop://") ||
       val.startsWith("#")
     ) {
       continue;
@@ -338,6 +340,8 @@ for (const relJs of [
   "zeroslip/challenge.js",
   "loadrack/plate-calc.js",
   "peakdeck/peakdeck-ui.js",
+  "neatloop/neatloop-ui.js",
+  "neatloop/neatloop-nl1.js",
 ]) {
   const jsPath = path.join(ROOT, relJs);
   if (!fs.existsSync(jsPath)) {
@@ -358,6 +362,9 @@ for (const relJs of [
 if (!fs.existsSync(path.join(ROOT, "peakdeck/peakdeck-engine.js"))) {
   errors.push("Missing peakdeck/peakdeck-engine.js");
 }
+if (!fs.existsSync(path.join(ROOT, "neatloop/neatloop-nl1.js"))) {
+  errors.push("Missing neatloop/neatloop-nl1.js");
+}
 
 // 7. GitHub Pages root portfolio & 1·2호 zero-downtime HTTP 200 preservation checks
 const ghIndex = fs.readFileSync(path.join(REPO_ROOT, "index.html"), "utf8");
@@ -370,7 +377,7 @@ if (!ghIndex.includes('<link rel="canonical" href="https://devluce.github.io/">'
 if (!ghIndex.includes("https://apps.apple.com/kr/app/id6799967025")) {
   errors.push("Root index.html missing Today Mound App Store URL");
 }
-if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|FAQPage)/i.test(ghIndex)) {
+if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|FAQPage)/i.test(ghIndex)) {
   errors.push("Root index.html must not expose factory/legacy app slugs or FAQPage");
 }
 const ghRobots = fs.readFileSync(path.join(REPO_ROOT, "robots.txt"), "utf8").trim();
@@ -393,7 +400,7 @@ if (!fs.existsSync(ghSitemapPath)) {
   if (!ghSitemap.includes("<loc>https://devluce.github.io/</loc>")) {
     errors.push("Root sitemap.xml missing https://devluce.github.io/");
   }
-  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck)/i.test(ghSitemap)) {
+  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop)/i.test(ghSitemap)) {
     errors.push("Root sitemap.xml must not include legacy or factory app paths");
   }
 }

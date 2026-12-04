@@ -369,4 +369,48 @@
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/peakdeck/ko/support/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/support/" />
   </url>
+
+  <!-- NeatLoop (EN / KO · Interactive Room Cleaning Schedule Generator, Privacy, Support) -->
+  <url>
+    <loc>https://devluce-studio.web.app/neatloop/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/neatloop/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/neatloop/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/neatloop/ko/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/neatloop/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/neatloop/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/neatloop/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/neatloop/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/neatloop/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/privacy/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/neatloop/ko/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/neatloop/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/neatloop/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/privacy/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/neatloop/support/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/neatloop/support/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/neatloop/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/support/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/neatloop/ko/support/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/neatloop/support/" />
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/neatloop/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/support/" />
+  </url>
 </urlset>
