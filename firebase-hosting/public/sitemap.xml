@@ -413,4 +413,106 @@
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/neatloop/ko/support/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/support/" />
   </url>
+
+  <!-- TwinSpool (6 Languages · 2 Free HTML5 Canvas Tools · Privacy · Support) -->
+  <url>
+    <loc>https://devluce-studio.web.app/twinspool/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/twinspool/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/twinspool/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/twinspool/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/twinspool/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/twinspool/diptych/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/diptych/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/diptych/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/twinspool/ko/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/twinspool/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/twinspool/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/twinspool/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/twinspool/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/twinspool/ja/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/twinspool/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/twinspool/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/twinspool/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/twinspool/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/twinspool/es/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/twinspool/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/twinspool/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/twinspool/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/twinspool/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/twinspool/de/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/twinspool/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/twinspool/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/twinspool/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/twinspool/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/twinspool/zh-hant/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/twinspool/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/twinspool/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/twinspool/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/twinspool/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/twinspool/privacy/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/privacy/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/twinspool/ko/privacy/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/privacy/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/twinspool/support/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/support/" />
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/twinspool/ko/support/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/support/" />
+  </url>
 </urlset>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TwinSpool — Free 35mm Film Look &amp; Date Stamp Tool</title>
+  <meta name="description" content="Preview 35mm film tones, 7-segment quartz date stamps &amp; half-frame diptychs free in your browser (0 uploads). Get the 100% free TwinSpool app." />
+  <meta name="theme-color" content="#0D0E10" />
+  <link rel="canonical" href="https://devluce-studio.web.app/twinspool/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/twinspool/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/twinspool/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/twinspool/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/twinspool/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/" />
+  <link rel="icon" type="image/png" href="/assets/icons/twinspool-192.png" />
+  <link rel="apple-touch-icon" href="/assets/icons/twinspool-192.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce App Studio" />
+  <meta property="og:title" content="TwinSpool — Free 35mm Film Look &amp; Date Stamp Tool" />
+  <meta property="og:description" content="100% free browser HTML5 Canvas 35mm film color previewer with 6 original cartridges, grain, and 7-segment quartz date stamps. Zero uploads, zero watermarks." />
+  <meta property="og:url" content="https://devluce-studio.web.app/twinspool/" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/twinspool.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="TwinSpool — Free 35mm Film Look &amp; Date Stamp Tool" />
+  <meta name="twitter:description" content="Preview 6 original 35mm &amp; CCD '04 film looks and quartz date stamps locally in your browser with zero uploads and zero watermarks." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/twinspool.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Syne:wght@700;800&display=swap" />
+  <link rel="stylesheet" href="/twinspool/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://devluce-studio.web.app/#organization",
+        "name": "DevLuce Studio",
+        "url": "https://devluce-studio.web.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://devluce-studio.web.app/assets/icons/twinspool.png",
+          "width": 512,
+          "height": 512
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "whchoi000@gmail.com",
+          "availableLanguage": ["en", "ko", "ja", "es", "de", "zh-Hant"]
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://devluce-studio.web.app/twinspool/#app",
+        "name": "TwinSpool: 35mm & CCD Film Cam",
+        "operatingSystem": "iOS, Android",
+        "applicationCategory": "PhotographyApplication",
+        "url": "https://devluce-studio.web.app/twinspool/",
+        "image": "https://devluce-studio.web.app/assets/icons/twinspool.png",
+        "inLanguage": ["en", "ko", "ja", "es", "de", "zh-Hant"],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": { "@id": "https://devluce-studio.web.app/#organization" },
+        "description": "100% free, zero-watermark offline 35mm film, half-frame 2-cut diptych, and Y2K CCD rangefinder camera with instant 3D Hald CLUT GPU developing, 6 original cartridges, gallery import, and 9:16 darkroom contact sheets."
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://devluce-studio.web.app/twinspool/#webtool",
+        "name": "TwinSpool 35mm Film Look & Quartz Date Stamp Previewer",
+        "applicationCategory": "PhotographyApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires HTML5 Canvas & JavaScript",
+        "url": "https://devluce-studio.web.app/twinspool/",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "100% browser-local HTML5 Canvas tool to preview 6 original 35mm and CCD '04 film looks with grain and glowing 7-segment quartz date stamps with zero uploads and zero watermarks."
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/twinspool/">
+        <img class="brand__icon" src="/assets/icons/twinspool-192.png" alt="TwinSpool icon" width="192" height="192" />
+        <span>TwinSpool</span>
+        <span class="brand__spec">35MM</span>
+      </a>
+      <nav class="nav-links" aria-label="TwinSpool navigation">
+        <a href="/">Studio Hub</a>
+        <a href="/twinspool/" aria-current="page">Film Previewer</a>
+        <a href="/twinspool/diptych/">Half-Frame Diptych</a>
+        <a href="/twinspool/privacy/">Privacy</a>
+        <a href="/twinspool/support/">Support</a>
+        <div class="lang-switch" aria-label="Language switcher">
+          <span class="is-active" aria-current="true">EN</span>
+          <a href="/twinspool/ko/" hreflang="ko" lang="ko">KO</a>
+          <a href="/twinspool/ja/" hreflang="ja" lang="ja">JA</a>
+          <a href="/twinspool/es/" hreflang="es" lang="es">ES</a>
+          <a href="/twinspool/de/" hreflang="de" lang="de">DE</a>
+          <a href="/twinspool/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="tool-switch-bar">
+    <div class="container tool-switch-bar__inner">
+      <div class="tool-tabs" role="navigation" aria-label="Free HTML5 Canvas Tools">
+        <a class="tool-tab is-active" href="/twinspool/" aria-current="page">Tool 1 · 35mm Film &amp; Quartz Date</a>
+        <a class="tool-tab" href="/twinspool/diptych/">Tool 2 · 9:16 Half-Frame Diptych (1080×1920)</a>
+      </div>
+      <div class="privacy-meter" aria-label="Browser local privacy guarantee">
+        <span class="led-dot" aria-hidden="true"></span>
+        <span>0 BYTES UPLOADED · 100% LOCAL CANVAS</span>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <h1>Free 35mm Film Look &amp; Quartz Date Stamp Previewer</h1>
+          <p class="lead">
+            Develop any local photo in your browser using TwinSpool&rsquo;s 6 original 35mm and CCD &rsquo;04 color pipelines, organic grain, physical highlight halation, and glowing 7-segment quartz date stamps—with zero server uploads and zero URL watermarks.
+          </p>
+        </div>
+        <div class="spec-ledger" aria-label="TwinSpool highlights">
+          <div class="spec-cell">
+            <span class="spec-cell__val">6 ROLLS</span>
+            <span class="spec-cell__key">Original 35mm &amp; CCD &rsquo;04</span>
+          </div>
+          <div class="spec-cell">
+            <span class="spec-cell__val">0 BYTES</span>
+            <span class="spec-cell__key">Server Upload · Offline</span>
+          </div>
+          <div class="spec-cell">
+            <span class="spec-cell__val">100% FREE</span>
+            <span class="spec-cell__key">Zero Watermarks</span>
+          </div>
+          <div class="spec-cell">
+            <span class="spec-cell__val">TestFlight</span>
+            <span class="spec-cell__key">iOS &amp; Android App</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="workbench-section" data-workbench="film" aria-label="35mm Film Look and Date Stamp HTML5 Canvas Tool">
+      <div class="container">
+        <div class="workbench">
+          <div class="viewfinder-shell">
+            <div class="viewfinder-bar">
+              <div class="viewfinder-readout">
+                <span class="led-dot led-dot--red" aria-hidden="true"></span>
+                <strong data-role="film-readout">DAYLIGHT 200 · ISO 200</strong>
+              </div>
+              <button type="button" class="hw-btn hw-btn--subtle" data-role="film-compare">Hold for Original</button>
+            </div>
+
+            <div class="viewfinder-stage" data-role="film-stage">
+              <span class="reticle reticle--tl" aria-hidden="true"></span>
+              <span class="reticle reticle--tr" aria-hidden="true"></span>
+              <span class="reticle reticle--bl" aria-hidden="true"></span>
+              <span class="reticle reticle--br" aria-hidden="true"></span>
+              <canvas data-role="film-canvas" aria-label="Developed 35mm film preview"></canvas>
+            </div>
+
+            <div class="viewfinder-actions">
+              <span class="drop-hint">Drag &amp; drop a photo onto the viewfinder or use a 1-click sample.</span>
+              <p class="status-line" data-role="film-status" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <aside class="deck-panel" aria-label="Film development controls">
+            <div class="deck-group">
+              <div class="deck-label">
+                <span>Source Negative</span>
+                <span class="deck-label__val">LOCAL ONLY</span>
+              </div>
+              <input type="file" accept="image/*" class="sr-only-input" data-role="film-file" aria-label="Select local image file" />
+              <div class="upload-row upload-row--single">
+                <button type="button" class="hw-btn hw-btn--brass" data-role="film-upload-btn">Select Local Photo (0 Uploads)</button>
+              </div>
+              <div class="upload-row">
+                <button type="button" class="hw-btn hw-btn--subtle" data-role="film-sample-day">Daylight Sample</button>
+                <button type="button" class="hw-btn hw-btn--subtle" data-role="film-sample-night">Night Neon Sample</button>
+              </div>
+            </div>
+
+            <div class="deck-group">
+              <div class="deck-label">
+                <span>6 Original Cartridges</span>
+                <span class="deck-label__val">3D LUT</span>
+              </div>
+              <div class="stock-grid" data-role="film-stocks" role="group" aria-label="Select film cartridge"></div>
+            </div>
+
+            <div class="deck-group">
+              <div class="deck-label">
+                <label for="grain-range">Silver Grain Intensity</label>
+                <span class="deck-label__val" data-role="film-grain-val">22%</span>
+              </div>
+              <input id="grain-range" type="range" min="0" max="100" value="22" class="range-slider" data-role="film-grain" />
+            </div>
+
+            <div class="deck-group">
+              <div class="deck-label">
+                <span>7-Segment Quartz Date</span>
+                <span class="quartz-preview" data-role="film-stamp-preview">'26 12 04</span>
+              </div>
+              <div class="date-controls">
+                <button type="button" class="toggle-switch" data-role="film-stamp-toggle" aria-pressed="true">STAMP ON</button>
+                <input type="date" class="date-input" value="2026-12-04" data-role="film-date-input" aria-label="Custom stamp date" />
+              </div>
+              <select class="select-input" data-role="film-date-format" aria-label="Date stamp format">
+                <option value="yy_mm_dd">'YY MM DD (Classic Quartz)</option>
+                <option value="mm_dd_yy">MM DD 'YY</option>
+                <option value="dd_mm_yy">DD MM 'YY</option>
+              </select>
+            </div>
+
+            <div class="deck-group">
+              <div class="deck-label">
+                <span>Clean Export</span>
+                <span class="deck-label__val">0 WATERMARK</span>
+              </div>
+              <div class="upload-row">
+                <button type="button" class="hw-btn hw-btn--brass" data-role="film-dl-jpg">Download JPEG</button>
+                <button type="button" class="hw-btn" data-role="film-dl-png">Download PNG</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="app-bridge">
+          <p class="app-bridge__copy">
+            <strong>Want the full 64&sup3; 3D Hald CLUT GPU engine offline?</strong> Shoot 12/24-exposure rolls, compose locked 1/2 half-frame diptychs in the rangefinder, and print 9:16 Darkroom Contact Sheets in <strong>TwinSpool</strong>—100% free on iOS &amp; Android.
+          </p>
+          <div class="app-bridge__actions">
+            <a class="hw-btn hw-btn--brass" href="/twinspool/diptych/">Try Half-Frame Diptych Tool</a>
+            <a class="hw-btn" data-role="film-deeplink" href="twinspool://stock/daylight_200">Open in TwinSpool App</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="geo-heading">
+      <div class="container">
+        <h2 id="geo-heading">What is TwinSpool?</h2>
+        <div class="geo-block">
+          <p>
+            <strong>What is TwinSpool?</strong> TwinSpool (<code>com.devluce.twinspool</code>) is a 100% free, zero-watermark offline 35mm film, half-frame 2-cut, and Y2K CCD camera app for iOS and Android. Opening straight into a tactile rangefinder body with zero onboarding and zero viewfinder banners, TwinSpool develops every shot locally on your GPU in under 350ms using a 64-cubed 3D Hald CLUT pipeline with physical halation bloom, organic silver grain, and optional 7-segment quartz date stamps. Shoot 6 original cartridges (<code>DAYLIGHT 200</code>, <code>NIGHT 800T</code>, <code>MONO 400</code> free permanently; <code>VELVET 100</code>, <code>AMBER 400</code>, <code>CCD '04</code> free per 24-shot roll via 1 optional short ad), compose 2-cut half-frame diptychs with a locked frame-1 viewfinder preview, develop existing gallery photos offline, and automatically print 9:16 Darkroom Contact Sheets.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="stocks-heading">
+      <div class="container">
+        <h2 id="stocks-heading">6 Original Film &amp; CCD Cartridges</h2>
+        <div class="cartridge-ledger">
+          <article class="cartridge-item">
+            <div class="cartridge-item__head">
+              <h3 class="cartridge-item__title"><span class="cartridge-dot" style="background:#E5B44D" aria-hidden="true"></span>DAYLIGHT 200</h3>
+              <span class="cartridge-badge">ISO 200 · FREE</span>
+            </div>
+            <p>Warm natural daytime 35mm tones with soft shadow toe lift, true skin-tone balance, creamy highlight shoulder, and fine organic grain.</p>
+          </article>
+          <article class="cartridge-item">
+            <div class="cartridge-item__head">
+              <h3 class="cartridge-item__title"><span class="cartridge-dot" style="background:#FF4F38" aria-hidden="true"></span>NIGHT 800T</h3>
+              <span class="cartridge-badge">ISO 800 · FREE</span>
+            </div>
+            <p>Cool tungsten night cinema shadows paired with crimson-orange physical halation blooming naturally around bright lamps and storefront neons.</p>
+          </article>
+          <article class="cartridge-item">
+            <div class="cartridge-item__head">
+              <h3 class="cartridge-item__title"><span class="cartridge-dot" style="background:#D6D4CE" aria-hidden="true"></span>MONO 400</h3>
+              <span class="cartridge-badge">ISO 400 · FREE</span>
+            </div>
+            <p>High-contrast panchromatic silver-gelatin monochrome anchored in deep blacks with crisp midtone separation and rich monochromatic grain.</p>
+          </article>
+          <article class="cartridge-item">
+            <div class="cartridge-item__head">
+              <h3 class="cartridge-item__title"><span class="cartridge-dot" style="background:#2EB872" aria-hidden="true"></span>VELVET 100</h3>
+              <span class="cartridge-badge">ISO 100 · 24-ROLL</span>
+            </div>
+            <p>Airy cool jade-pastel daylight stock with clean luminous highlights, translucent green foliage, and gentle shadow lift.</p>
+          </article>
+          <article class="cartridge-item">
+            <div class="cartridge-item__head">
+              <h3 class="cartridge-item__title"><span class="cartridge-dot" style="background:#F08C3A" aria-hidden="true"></span>AMBER 400</h3>
+              <span class="cartridge-badge">ISO 400 · 24-ROLL</span>
+            </div>
+            <p>Warm terracotta sunset midtones with lifted espresso shadow toe, soft golden highlight bloom, and subtle analog edge light leak.</p>
+          </article>
+          <article class="cartridge-item">
+            <div class="cartridge-item__head">
+              <h3 class="cartridge-item__title"><span class="cartridge-dot" style="background:#7DD3FC" aria-hidden="true"></span>CCD &rsquo;04</h3>
+              <span class="cartridge-badge">Y2K CCD · 24-ROLL</span>
+            </div>
+            <p>2004 pocket digital sensor look featuring cool cyan shadows, punchy flash contrast, crisp highlight bloom, and classic quartz date stamp.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">TwinSpool by DevLuce Studio</div>
+        <div class="site-footer__links">
+          <a href="/">DevLuce Studio</a>
+          <a href="/twinspool/diptych/">Half-Frame Diptych</a>
+          <a href="/twinspool/ko/">한국어</a>
+          <a href="/twinspool/ja/">日本語</a>
+          <a href="/twinspool/es/">Español</a>
+          <a href="/twinspool/de/">Deutsch</a>
+          <a href="/twinspool/zh-hant/">繁體中文</a>
+          <a href="/twinspool/privacy/">Privacy</a>
+          <a href="/twinspool/support/">Support</a>
+        </div>
+      </div>
+      <div class="site-footer__copy">
+        <span>&copy; 2026 DevLuce Studio. 100% Free &amp; On-Device.</span>
+        <span>Contact: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/twinspool/twinspool-engine.js"></script>
+  <script src="/twinspool/twinspool-ui.js"></script>
+</body>
+</html>

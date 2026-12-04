@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TwinSpool — 免費 35mm 底片色調・日期印記與半格拼圖</title>
+  <meta name="description" content="伺服器上傳 0 位元組！在瀏覽器免費體驗 6 款 35mm 與 CCD '04 底片色調、石英日期印記與 1080×1920 半格雙聯拼圖，零浮水印下載。" />
+  <meta name="theme-color" content="#0D0E10" />
+  <link rel="canonical" href="https://devluce-studio.web.app/twinspool/zh-hant/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/twinspool/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/twinspool/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/twinspool/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/twinspool/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/" />
+  <link rel="icon" type="image/png" href="/assets/icons/twinspool-192.png" />
+  <link rel="apple-touch-icon" href="/assets/icons/twinspool-192.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce App Studio" />
+  <meta property="og:title" content="TwinSpool — 免費 35mm 底片色調・日期印記與半格拼圖" />
+  <meta property="og:description" content="100% 瀏覽器本機 HTML5 Canvas 35mm 底片顯影與 9:16 半格雙聯合成工具，0 上傳、無浮水印。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/twinspool/zh-hant/" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/twinspool.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Syne:wght@700;800&display=swap" />
+  <link rel="stylesheet" href="/twinspool/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://devluce-studio.web.app/twinspool/#app",
+        "name": "TwinSpool — 35mm 半格與 CCD 相機",
+        "operatingSystem": "iOS, Android",
+        "applicationCategory": "PhotographyApplication",
+        "url": "https://devluce-studio.web.app/twinspool/zh-hant/",
+        "image": "https://devluce-studio.web.app/assets/icons/twinspool.png",
+        "inLanguage": ["en", "ko", "ja", "es", "de", "zh-Hant"],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "DevLuce Studio",
+          "url": "https://devluce-studio.web.app/"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/twinspool/zh-hant/">
+        <img class="brand__icon" src="/assets/icons/twinspool-192.png" alt="TwinSpool 圖示" width="192" height="192" />
+        <span>TwinSpool</span>
+        <span class="brand__spec">35MM</span>
+      </a>
+      <nav class="nav-links" aria-label="TwinSpool 導覽">
+        <a href="/">工作室</a>
+        <a href="/twinspool/zh-hant/" aria-current="page">線上工具</a>
+        <a href="/twinspool/privacy/">隱私政策</a>
+        <a href="/twinspool/support/">支援</a>
+        <div class="lang-switch" aria-label="切換語言">
+          <a href="/twinspool/" hreflang="en" lang="en">EN</a>
+          <a href="/twinspool/ko/" hreflang="ko" lang="ko">KO</a>
+          <a href="/twinspool/ja/" hreflang="ja" lang="ja">JA</a>
+          <a href="/twinspool/es/" hreflang="es" lang="es">ES</a>
+          <a href="/twinspool/de/" hreflang="de" lang="de">DE</a>
+          <span class="is-active" aria-current="true">繁</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="tool-switch-bar">
+    <div class="container tool-switch-bar__inner">
+      <div class="tool-tabs" role="tablist" aria-label="免費 HTML5 Canvas 工具">
+        <button type="button" class="tool-tab is-active" role="tab" aria-selected="true" data-tool-tab="film">工具 1 · 35mm 底片色調與日期印記</button>
+        <button type="button" class="tool-tab" role="tab" aria-selected="false" data-tool-tab="diptych">工具 2 · 半格雙聯拼圖 (1080×1920)</button>
+      </div>
+      <div class="privacy-meter">
+        <span class="led-dot" aria-hidden="true"></span>
+        <span>0 位元組上傳 · 100% 瀏覽器本機運算</span>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <h1>免費 35mm 底片色調、日期印記與半格雙聯拼圖</h1>
+          <p class="lead">
+            無需上傳伺服器，直接在瀏覽器套用 6 款原創 35mm 與 CCD &rsquo;04 底片色調、七段琥珀石英日期印記，或合成 1080×1920 35mm 齒孔半格雙聯照，零浮水印下載。
+          </p>
+        </div>
+        <div class="spec-ledger">
+          <div class="spec-cell"><span class="spec-cell__val">6 款底片</span><span class="spec-cell__key">35mm 與 CCD &rsquo;04</span></div>
+          <div class="spec-cell"><span class="spec-cell__val">0 上傳</span><span class="spec-cell__key">純本機 Canvas</span></div>
+          <div class="spec-cell"><span class="spec-cell__val">100% 免費</span><span class="spec-cell__key">無網址浮水印</span></div>
+          <div class="spec-cell"><span class="spec-cell__val">TestFlight</span><span class="spec-cell__key">iOS 與 Android</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="workbench-section tool-pane" data-tool-pane="film" data-workbench="film" aria-label="35mm 底片色調預覽器">
+      <div class="container">
+        <div class="workbench">
+          <div class="viewfinder-shell">
+            <div class="viewfinder-bar">
+              <div class="viewfinder-readout"><span class="led-dot led-dot--red" aria-hidden="true"></span><strong data-role="film-readout">DAYLIGHT 200 · ISO 200</strong></div>
+              <button type="button" class="hw-btn hw-btn--subtle" data-role="film-compare">按住比對原圖</button>
+            </div>
+            <div class="viewfinder-stage" data-role="film-stage">
+              <span class="reticle reticle--tl" aria-hidden="true"></span>
+              <span class="reticle reticle--tr" aria-hidden="true"></span>
+              <span class="reticle reticle--bl" aria-hidden="true"></span>
+              <span class="reticle reticle--br" aria-hidden="true"></span>
+              <canvas data-role="film-canvas" aria-label="35mm 底片預覽"></canvas>
+            </div>
+            <div class="viewfinder-actions">
+              <span class="drop-hint">拖曳本機相片至此，或點選一鍵範例立即體驗。</span>
+              <p class="status-line" data-role="film-status" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+          <aside class="deck-panel">
+            <div class="deck-group">
+              <div class="deck-label"><span>本機相片</span><span class="deck-label__val">0 上傳</span></div>
+              <input type="file" accept="image/*" class="sr-only-input" data-role="film-file" aria-label="選擇本機相片" />
+              <div class="upload-row upload-row--single"><button type="button" class="hw-btn hw-btn--brass" data-role="film-upload-btn">選擇本機相片</button></div>
+              <div class="upload-row">
+                <button type="button" class="hw-btn hw-btn--subtle" data-role="film-sample-day">日光範例</button>
+                <button type="button" class="hw-btn hw-btn--subtle" data-role="film-sample-night">夜景光暈範例</button>
+              </div>
+            </div>
+            <div class="deck-group">
+              <div class="deck-label"><span>6 款原創底片</span><span class="deck-label__val">3D LUT</span></div>
+              <div class="stock-grid" data-role="film-stocks" role="group" aria-label="選擇底片卡匣"></div>
+            </div>
+            <div class="deck-group">
+              <div class="deck-label"><label for="zh-grain">銀鹽顆粒強度</label><span class="deck-label__val" data-role="film-grain-val">22%</span></div>
+              <input id="zh-grain" type="range" min="0" max="100" value="22" class="range-slider" data-role="film-grain" />
+            </div>
+            <div class="deck-group">
+              <div class="deck-label"><span>七段石英日期</span><span class="quartz-preview" data-role="film-stamp-preview">'26 12 04</span></div>
+              <div class="date-controls">
+                <button type="button" class="toggle-switch" data-role="film-stamp-toggle" aria-pressed="true">日期 開</button>
+                <input type="date" class="date-input" value="2026-12-04" data-role="film-date-input" aria-label="自訂日期" />
+              </div>
+              <select class="select-input" data-role="film-date-format" aria-label="日期格式">
+                <option value="yy_mm_dd">'YY MM DD</option>
+                <option value="mm_dd_yy">MM DD 'YY</option>
+                <option value="dd_mm_yy">DD MM 'YY</option>
+              </select>
+            </div>
+            <div class="deck-group">
+              <div class="deck-label"><span>零浮水印下載</span><span class="deck-label__val">無網址</span></div>
+              <div class="upload-row">
+                <button type="button" class="hw-btn hw-btn--brass" data-role="film-dl-jpg">下載 JPEG</button>
+                <button type="button" class="hw-btn" data-role="film-dl-png">下載 PNG</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="workbench-section tool-pane" data-tool-pane="diptych" data-workbench="diptych" hidden aria-label="半格雙聯拼圖工具">
+      <div class="container">
+        <div class="workbench">
+          <div class="viewfinder-shell">
+            <div class="viewfinder-bar">
+              <div class="viewfinder-readout"><span class="led-dot led-dot--red" aria-hidden="true"></span><strong data-role="dip-readout">TWINSPOOL 200 · 01A / 02A · 1080×1920</strong></div>
+              <button type="button" class="hw-btn hw-btn--subtle" data-role="dip-swap">交換 1/2 與 2/2</button>
+            </div>
+            <div class="viewfinder-stage viewfinder-stage--diptych">
+              <span class="reticle reticle--tl" aria-hidden="true"></span>
+              <span class="reticle reticle--tr" aria-hidden="true"></span>
+              <span class="reticle reticle--bl" aria-hidden="true"></span>
+              <span class="reticle reticle--br" aria-hidden="true"></span>
+              <canvas data-role="dip-canvas" aria-label="1080×1920 半格雙聯照預覽"></canvas>
+            </div>
+            <div class="viewfinder-actions">
+              <span class="drop-hint">35mm 齒孔邊框 + 中央黑色分隔線 + 1080×1920 高解析輸出。</span>
+              <p class="status-line" data-role="dip-status" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+          <aside class="deck-panel">
+            <div class="deck-group">
+              <div class="deck-label"><span>選擇兩張相片</span><span class="deck-label__val">本機運算</span></div>
+              <input type="file" accept="image/*" class="sr-only-input" data-role="dip-file-top" aria-label="選擇上格 1/2" />
+              <input type="file" accept="image/*" class="sr-only-input" data-role="dip-file-bot" aria-label="選擇下格 2/2" />
+              <div class="upload-row">
+                <button type="button" class="hw-btn hw-btn--brass" data-role="dip-btn-top">上格 1/2 相片</button>
+                <button type="button" class="hw-btn hw-btn--brass" data-role="dip-btn-bot">下格 2/2 相片</button>
+              </div>
+              <div class="upload-row">
+                <button type="button" class="hw-btn hw-btn--subtle" data-role="dip-swap">上下交換</button>
+                <button type="button" class="hw-btn hw-btn--subtle" data-role="dip-sample">載入範例對照</button>
+              </div>
+            </div>
+            <div class="deck-group">
+              <div class="deck-label"><span>6 款底片</span><span class="deck-label__val">3D LUT</span></div>
+              <div class="stock-grid" data-role="dip-stocks" role="group" aria-label="選擇底片"></div>
+            </div>
+            <div class="deck-group">
+              <div class="deck-label"><label for="zh-dip-grain">顆粒強度</label><span class="deck-label__val" data-role="dip-grain-val">22%</span></div>
+              <input id="zh-dip-grain" type="range" min="0" max="100" value="22" class="range-slider" data-role="dip-grain" />
+            </div>
+            <div class="deck-group">
+              <div class="deck-label"><span>石英日期印記</span><span class="quartz-preview">'26 12 04</span></div>
+              <div class="date-controls">
+                <button type="button" class="toggle-switch" data-role="dip-stamp-toggle" aria-pressed="true">日期 開</button>
+                <input type="date" class="date-input" value="2026-12-04" data-role="dip-date-input" aria-label="日期" />
+              </div>
+            </div>
+            <div class="deck-group">
+              <div class="deck-label"><span>儲存 1080×1920</span><span class="deck-label__val">零浮水印</span></div>
+              <div class="upload-row">
+                <button type="button" class="hw-btn hw-btn--brass" data-role="dip-dl-png">儲存 PNG</button>
+                <button type="button" class="hw-btn" data-role="dip-dl-jpg">儲存 JPEG</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="zh-geo">
+      <div class="container">
+        <h2 id="zh-geo">什麼是 TwinSpool？</h2>
+        <div class="geo-block">
+          <p>
+            <strong>TwinSpool</strong>（<code>com.devluce.twinspool</code>）是一款免註冊、零浮水印的 100% 免費離線 35mm 底片捲、半格雙聯連拍與 Y2K CCD 旁軸相機 App（iOS・Android）。開啟即進入槍灰金屬機身且觀景窗全程零廣告，快門後 0.35 秒內於手機 GPU 離線完成 64&sup3; 3D Hald CLUT 沖洗、高光物理光暈、銀鹽顆粒與可選七段石英日期印記。提供永久免費 3 款（<code>DAYLIGHT 200</code>、<code>NIGHT 800T</code>、<code>MONO 400</code>）與自願觀看 1 次短廣告解鎖整捲 24 張 3 款（<code>VELVET 100</code>、<code>AMBER 400</code>、<code>CCD '04</code>），並支援左半鎖定預覽、相簿照片離線沖洗與 9:16 暗房接觸印樣。
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">TwinSpool by DevLuce Studio</div>
+        <div class="site-footer__links">
+          <a href="/">DevLuce Studio</a>
+          <a href="/twinspool/">English</a>
+          <a href="/twinspool/privacy/">Privacy</a>
+          <a href="/twinspool/support/">Support</a>
+        </div>
+      </div>
+      <div class="site-footer__copy">
+        <span>&copy; 2026 DevLuce Studio. 100% 免費離線。</span>
+        <span>聯絡信箱: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/twinspool/twinspool-engine.js"></script>
+  <script src="/twinspool/twinspool-ui.js"></script>
+</body>
+</html>

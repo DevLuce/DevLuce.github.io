@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TwinSpool 고객지원 — 하프프레임 · 롤 · JSON 백업</title>
+  <meta name="description" content="TwinSpool 고객지원 및 자주 묻는 질문: 하프프레임 2컷 촬영, 5초 실행 취소(Undo), 무료 JSON 백업, 9:16 컨택트 시트, 이메일 문의." />
+  <meta name="theme-color" content="#0D0E10" />
+  <link rel="canonical" href="https://devluce-studio.web.app/twinspool/ko/support/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/support/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/support/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/support/" />
+  <link rel="icon" type="image/png" href="/assets/icons/twinspool-192.png" />
+  <link rel="apple-touch-icon" href="/assets/icons/twinspool-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Syne:wght@700;800&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="/twinspool/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/twinspool/ko/">
+        <img class="brand__icon" src="/assets/icons/twinspool-192.png" alt="TwinSpool 아이콘" width="192" height="192" />
+        <span>TwinSpool</span>
+        <span class="brand__spec">35MM</span>
+      </a>
+      <nav class="nav-links" aria-label="TwinSpool 탐색">
+        <a href="/">스튜디오 허브</a>
+        <a href="/twinspool/ko/">필름·딥티크 도구</a>
+        <a href="/twinspool/ko/privacy/">개인정보처리방침</a>
+        <a href="/twinspool/ko/support/" aria-current="page">고객지원</a>
+        <div class="lang-switch" aria-label="언어 전환">
+          <a href="/twinspool/support/" hreflang="en" lang="en">EN</a>
+          <span class="is-active" aria-current="true">KO</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container container--prose">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <ol>
+          <li><a href="/">홈</a></li>
+          <li><a href="/twinspool/ko/">TwinSpool</a></li>
+          <li><span aria-current="page">고객지원</span></li>
+        </ol>
+      </nav>
+
+      <section class="section">
+        <h1>TwinSpool 고객지원 &amp; 사용 안내</h1>
+        <p class="lead">버전 1.0.0 &middot; 100% 무료 · 온디바이스 로컬 처리 &middot; DevLuce Studio</p>
+
+        <div class="callout callout--brass">
+          <strong>출시 현황 (TestFlight):</strong> TwinSpool은 현재 iOS 및 Android 출시를 위한 TestFlight 테스트 중입니다. 브라우저에서 바로 <a href="/twinspool/ko/">무료 35mm 필름 &amp; 하프프레임 딥티크 웹 도구</a>를 체험해 보세요.
+        </div>
+
+        <div class="callout">
+          <strong>직접 문의 이메일:</strong> <a href="mailto:whchoi000@gmail.com?subject=TwinSpool%20%EB%AC%B8%EC%9D%98"><strong>whchoi000@gmail.com</strong></a>
+          <div class="app-bridge__actions" style="margin-top:14px;">
+            <a class="hw-btn hw-btn--brass" href="mailto:whchoi000@gmail.com?subject=TwinSpool%20%EB%AC%B8%EC%9D%98">이메일 문의하기</a>
+            <a class="hw-btn" href="/twinspool/ko/privacy/">개인정보처리방침</a>
+          </div>
+        </div>
+
+        <h2>자주 묻는 질문</h2>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3>하프프레임 2컷 촬영은 어떻게 사용하나요?</h3>
+            <p>카메라 데크의 물리 스위치를 <strong>FULL</strong>에서 <strong>HALF</strong>로 전환하세요. 1컷째를 촬영하면 0.35초 이내에 로컬 GPU로 현상된 좌측 절반이 뷰파인더에 부드럽게 잠기며(<code>LOCKED 1/2</code> · 원탭 다시 찍기 지원), 우측 라이브 화면으로 2컷째 구도를 맞춰 바로 35mm 블랙 분할선이 들어간 <code>1080×1920</code> 딥티크를 완성할 수 있습니다. 1컷 후 앱이 종료되어도 재실행 시 안전하게 복구됩니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3>사진을 실수로 삭제했을 때 5초 실행 취소(Undo)는 어떻게 쓰나요?</h3>
+            <p>암실 라이트테이블에서 현상된 컷을 삭제하면 화면 하단에 5초간 <strong>실행 취소(Undo)</strong> 안내가 표시됩니다. 5초 안에 버튼을 누르면 해당 노출 컷과 롤 번호가 즉시 복원됩니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3>무료 JSON 백업과 복원은 어떻게 이용하나요?</h3>
+            <p><strong>설정 &rarr; 무료 로컬 JSON 백업</strong>에서 필름 롤 기록과 메타데이터를 JSON 파일로 내보내 보관하고, 새 기기나 재설치 후 <strong>JSON 복원</strong> 메뉴로 간편하게 불러올 수 있습니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3>사진첩의 기존 사진도 필름으로 현상할 수 있나요?</h3>
+            <p>네. <strong>암실 라이트테이블</strong> 상단의 <strong>+ 갤러리 현상</strong>을 눌러 사진 1장(35mm) 또는 2장(하프프레임 2컷)을 선택하면 원본 EXIF 촬영일을 유지한 채 동일한 64&sup3; 3D Hald CLUT 엔진으로 오프라인 현상할 수 있습니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3>6종 오리지널 카트리지는 모두 무료인가요?</h3>
+            <p><code>DAYLIGHT 200</code>, <code>NIGHT 800T</code>, <code>MONO 400</code>은 영구 무료로 무제한 촬영할 수 있으며, <code>VELVET 100</code>, <code>AMBER 400</code>, <code>CCD '04</code>는 짧은 보상형 광고 1회 시청으로 24컷 1롤을 무료 장착할 수 있습니다. 모든 사진에 URL 워터마크는 일절 들어가지 않습니다.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">TwinSpool by DevLuce Studio</div>
+        <div class="site-footer__links">
+          <a href="/">DevLuce 스튜디오</a>
+          <a href="/twinspool/ko/">필름·딥티크 도구</a>
+          <a href="/twinspool/support/">English Support</a>
+          <a href="/twinspool/ko/privacy/">개인정보처리방침</a>
+        </div>
+      </div>
+      <div class="site-footer__copy">
+        <span>&copy; 2026 DevLuce Studio. All rights reserved.</span>
+        <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

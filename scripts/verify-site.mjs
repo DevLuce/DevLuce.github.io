@@ -33,10 +33,13 @@ const APP_SLUGS = [
   "loadrack",
   "peakdeck",
   "neatloop",
+  "twinspool",
 ];
 const FORBIDDEN_RE = new RegExp("(" + APP_SLUGS.join("|") + ")\\.app", "i");
 const LEGACY_DOMAIN_RE = /devluce\.github\.io/i;
 const FORBIDDEN_CONTENT_RE = /(FAQPage|tabletin)/i;
+const TWINSPOOL_TRADEMARK_RE = /\b(kodak|fujifilm|fuji|portra|cinestill|ilford|pentax|leica|contax|olympus|ricoh|nikon|canon|agfa|polaroid|instax|kodachrome|tri-x|superia|velvia|provia|ektar|gold\s+200|lomography|lomo|hasselblad|minolta|yashica|mamiya)\b/i;
+const TWINSPOOL_IAP_RE = /(\biap\b|\bpro\b|구독|유료|subscription|in-app\s+purchase|paid\s+tier)/i;
 const ZEROSLIP_UNIMPLEMENTED_RE = /(home\s+screen\s+widget|홈\s*화면\s*위젯|홈\s*위젯|효과음|sound\s+effects)/i;
 const errors = [];
 const warnings = [];
@@ -51,6 +54,11 @@ const REQUIRED_PAGES = [
     `${slug}/support/index.html`,
     `${slug}/ko/support/index.html`,
   ]),
+  "twinspool/diptych/index.html",
+  "twinspool/ja/index.html",
+  "twinspool/es/index.html",
+  "twinspool/de/index.html",
+  "twinspool/zh-hant/index.html",
 ];
 
 function walk(dir, out = []) {
@@ -187,8 +195,37 @@ for (const file of htmlFiles) {
     }
   }
 
-  // Bidirectional hreflang check on all 8 app pages
-  if (APP_SLUGS.some((slug) => rel.startsWith(`${slug}/`))) {
+  // Bidirectional hreflang check on all 10 app pages
+  if (rel.startsWith("twinspool/")) {
+    let requiredLangs = ["en", "ko", "ja", "es", "de", "zh-Hant", "x-default"];
+    if (rel === "twinspool/diptych/index.html") {
+      requiredLangs = ["en", "x-default"];
+    } else if (rel.includes("/privacy/") || rel.includes("/support/")) {
+      requiredLangs = ["en", "ko", "x-default"];
+    }
+    for (const lang of requiredLangs) {
+      const re = new RegExp(`<link\\s+rel="alternate"\\s+hreflang="${lang}"\\s+href="([^"]+)"`, "i");
+      const m = html.match(re);
+      if (!m) {
+        errors.push(`${rel}: missing hreflang="${lang}"`);
+      } else {
+        const u = m[1];
+        if (!u.startsWith(SITE_ORIGIN) || !u.endsWith("/")) {
+          errors.push(`${rel}: hreflang="${lang}" URL invalid: ${u}`);
+        }
+        const pathPart = u.slice(SITE_ORIGIN.length);
+        if (!resolveInternalPath(pathPart, file)) {
+          errors.push(`${rel}: hreflang="${lang}" target does not exist locally: ${u}`);
+        }
+      }
+    }
+    if (TWINSPOOL_TRADEMARK_RE.test(html)) {
+      errors.push(`${rel}: contains forbidden third-party film/camera trademark`);
+    }
+    if (TWINSPOOL_IAP_RE.test(html)) {
+      errors.push(`${rel}: contains forbidden IAP/Pro/subscription/paid phrase`);
+    }
+  } else if (APP_SLUGS.some((slug) => rel.startsWith(`${slug}/`))) {
     for (const lang of ["en-US", "ko-KR", "x-default"]) {
       const re = new RegExp(`<link\\s+rel="alternate"\\s+hreflang="${lang}"\\s+href="([^"]+)"`, "i");
       const m = html.match(re);
@@ -263,6 +300,7 @@ for (const file of htmlFiles) {
       val.startsWith("crowngrid://") ||
       val.startsWith("zeroslip://") ||
       val.startsWith("neatloop://") ||
+      val.startsWith("twinspool://") ||
       val.startsWith("#")
     ) {
       continue;
@@ -342,6 +380,8 @@ for (const relJs of [
   "peakdeck/peakdeck-ui.js",
   "neatloop/neatloop-ui.js",
   "neatloop/neatloop-nl1.js",
+  "twinspool/twinspool-engine.js",
+  "twinspool/twinspool-ui.js",
 ]) {
   const jsPath = path.join(ROOT, relJs);
   if (!fs.existsSync(jsPath)) {
@@ -377,7 +417,7 @@ if (!ghIndex.includes('<link rel="canonical" href="https://devluce.github.io/">'
 if (!ghIndex.includes("https://apps.apple.com/kr/app/id6799967025")) {
   errors.push("Root index.html missing Today Mound App Store URL");
 }
-if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|FAQPage)/i.test(ghIndex)) {
+if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|FAQPage)/i.test(ghIndex)) {
   errors.push("Root index.html must not expose factory/legacy app slugs or FAQPage");
 }
 const ghRobots = fs.readFileSync(path.join(REPO_ROOT, "robots.txt"), "utf8").trim();
@@ -400,7 +440,7 @@ if (!fs.existsSync(ghSitemapPath)) {
   if (!ghSitemap.includes("<loc>https://devluce.github.io/</loc>")) {
     errors.push("Root sitemap.xml missing https://devluce.github.io/");
   }
-  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop)/i.test(ghSitemap)) {
+  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool)/i.test(ghSitemap)) {
     errors.push("Root sitemap.xml must not include legacy or factory app paths");
   }
 }
