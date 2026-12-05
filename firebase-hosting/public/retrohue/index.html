@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RetroHue — Live Retro Filter Camera &amp; 1-Tap Photo Editor</title>
+  <meta name="description" content="Try retro film filters, grain, light leaks &amp; '98 date stamps free in your browser (0 uploads). Download RetroHue for 60fps live retro camera offline." />
+  <meta name="theme-color" content="#14110F" />
+  <link rel="canonical" href="https://devluce-studio.web.app/retrohue/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/retrohue/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/retrohue/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/retrohue/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/retrohue/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/" />
+  <link rel="icon" type="image/png" href="/assets/icons/retrohue-192.png" />
+  <link rel="apple-touch-icon" href="/assets/icons/retrohue-192.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce App Studio" />
+  <meta property="og:title" content="RetroHue — Live Retro Filter Camera &amp; 1-Tap Photo Editor" />
+  <meta property="og:description" content="100% free in-browser HTML5 Canvas retro photo editor with 10 original film moods, grain, warm/prism light leaks &amp; '98 quartz date stamps. Zero uploads, zero watermarks." />
+  <meta property="og:url" content="https://devluce-studio.web.app/retrohue/" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/retrohue.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="RetroHue — Live Retro Filter Camera &amp; 1-Tap Photo Editor" />
+  <meta name="twitter:description" content="Try 10 curated retro film filters, light leaks, grain &amp; quartz date stamps locally in your browser with zero uploads and zero watermarks." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/retrohue.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="/retrohue/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://devluce-studio.web.app/#organization",
+        "name": "DevLuce Studio",
+        "url": "https://devluce-studio.web.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://devluce-studio.web.app/assets/icons/retrohue.png",
+          "width": 512,
+          "height": 512
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "whchoi000@gmail.com",
+          "availableLanguage": ["en", "ko", "ja", "es", "de", "zh-Hant"]
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://devluce-studio.web.app/retrohue/#app",
+        "name": "RetroHue: Film & Filter Camera",
+        "operatingSystem": "iOS, Android",
+        "applicationCategory": "PhotographyApplication",
+        "url": "https://devluce-studio.web.app/retrohue/",
+        "image": "https://devluce-studio.web.app/assets/icons/retrohue.png",
+        "inLanguage": ["en", "ko", "ja", "es", "de", "zh-Hant"],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": { "@id": "https://devluce-studio.web.app/#organization" },
+        "description": "100% free, zero-watermark 60fps live retro filter camera and 1-tap vintage photo editor with 10 curated moods, live intensity slider, grain, light leaks, '98 date stamps, and offline on-device GPU processing."
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://devluce-studio.web.app/retrohue/#webtool",
+        "name": "RetroHue Free Online Retro Filter & Light Leak Photo Editor",
+        "url": "https://devluce-studio.web.app/retrohue/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires HTML5 Canvas & JavaScript",
+        "inLanguage": ["en", "ko", "ja", "es", "de", "zh-Hant"],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "100% client-side HTML5 Canvas retro photo filter preview with zero uploads",
+          "10 original analog moods with live intensity slider (0-100%)",
+          "Grain (Off/Soft/Strong), warm and prism light leaks, and glowing quartz date stamp",
+          "Watermark-free high-resolution JPEG export in Original, 3:4, 1:1, or 9:16"
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/retrohue/">
+        <img class="brand__icon" src="/assets/icons/retrohue-192.png" alt="RetroHue app icon" width="192" height="192" />
+        <span>RetroHue</span>
+      </a>
+      <nav class="nav-links" aria-label="RetroHue navigation">
+        <a href="/">Studio Hub</a>
+        <a href="/retrohue/" aria-current="page">1-Tap Editor</a>
+        <a href="/retrohue/privacy/">Privacy</a>
+        <a href="/retrohue/support/">Support</a>
+        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="Toggle color theme" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+        <div class="lang-switch" aria-label="Language switcher">
+          <span class="is-active" aria-current="true">EN</span>
+          <a href="/retrohue/ko/" hreflang="ko" lang="ko">KO</a>
+          <a href="/retrohue/ja/" hreflang="ja" lang="ja">JA</a>
+          <a href="/retrohue/es/" hreflang="es" lang="es">ES</a>
+          <a href="/retrohue/de/" hreflang="de" lang="de">DE</a>
+          <a href="/retrohue/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="atelier-bar">
+    <div class="container atelier-bar__inner">
+      <div class="privacy-badge" aria-label="Browser local privacy guarantee">
+        <span class="privacy-badge__dot" aria-hidden="true"></span>
+        <span>0 Bytes Uploaded &middot; 100% Local HTML5 Canvas</span>
+      </div>
+      <div class="atelier-facts">
+        <span>10 Original Retro Moods</span>
+        <span>&middot;</span>
+        <span>Zero Watermarks</span>
+        <span>&middot;</span>
+        <span>TestFlight (iOS &amp; Android)</span>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <div class="hero__head">
+          <h1>1-Tap Retro Film Filter &amp; Light Leak Studio</h1>
+          <p class="lead">
+            Grade any photo directly inside your browser with RetroHue&rsquo;s 10 original analog color pipelines, live intensity control, grain, warm or prism light leaks, and glowing quartz date stamps—100% free with zero uploads and zero watermarks.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="editor-section" data-workbench="retrohue" aria-label="RetroHue 1-Tap HTML5 Canvas Retro Photo Editor">
+      <div class="container">
+        <div class="editor-layout">
+          <div class="viewfinder-card">
+            <div class="viewfinder-top">
+              <div class="viewfinder-meta">
+                <span class="viewfinder-meta__name" data-role="active-name">Golden Film</span>
+                <span class="viewfinder-meta__dims" data-role="canvas-dims">640&times;960</span>
+              </div>
+              <div class="viewfinder-top-actions">
+                <button type="button" class="vf-btn" data-role="compare-btn" aria-pressed="false">Before / After</button>
+              </div>
+            </div>
+
+            <div class="viewfinder-stage" data-role="editor-stage">
+              <canvas data-role="editor-canvas" aria-label="Filtered retro photo preview"></canvas>
+              <span class="compare-pill" data-role="compare-pill" aria-hidden="true">Showing Original</span>
+              <span class="filter-hud" data-role="filter-hud" aria-hidden="true">Golden Film</span>
+            </div>
+
+            <div class="thumb-strip-wrap">
+              <div class="thumb-strip-head">
+                <strong>10 Curated Retro Moods</strong>
+                <span>5 Free &middot; 5 Signature (All Free to Try Here)</span>
+              </div>
+              <div class="filter-strip" data-role="filter-strip" role="group" aria-label="Select retro filter"></div>
+            </div>
+
+            <div class="viewfinder-footer">
+              <span class="drop-hint">Drag &amp; drop a local photo onto the viewfinder or try the editorial sample.</span>
+              <p class="status-line" data-role="editor-status" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <aside class="control-tray" aria-label="Retro filter and FX controls">
+            <div class="tray-group">
+              <div class="tray-label">
+                <span>Photo Source</span>
+                <span class="tray-label__val">LOCAL ONLY</span>
+              </div>
+              <input type="file" accept="image/*" class="sr-only-input" data-role="photo-file" aria-label="Choose a photo from your device" />
+              <div class="btn-row btn-row--single">
+                <button type="button" class="btn btn--amber" data-role="upload-btn">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                  <span>Select Local Photo (0 Uploads)</span>
+                </button>
+              </div>
+              <div class="btn-row btn-row--single">
+                <button type="button" class="btn btn--subtle" data-role="sample-btn">Load Editorial Cafe Sample</button>
+              </div>
+            </div>
+
+            <div class="tray-group">
+              <div class="tray-label">
+                <label for="rh-intensity">Filter Intensity</label>
+                <span class="tray-label__val tabular" data-role="intensity-val">85%</span>
+              </div>
+              <input id="rh-intensity" type="range" min="0" max="100" value="85" class="range-slider" data-role="intensity-slider" />
+            </div>
+
+            <div class="tray-group">
+              <div class="tray-label">
+                <span>Aspect Ratio</span>
+                <span class="tray-label__val">LIVE CROP</span>
+              </div>
+              <div class="seg-row" role="group" aria-label="Aspect ratio crop">
+                <button type="button" class="seg-btn is-active" data-ratio="original" aria-pressed="true">Original</button>
+                <button type="button" class="seg-btn" data-ratio="3:4" aria-pressed="false">3:4</button>
+                <button type="button" class="seg-btn" data-ratio="1:1" aria-pressed="false">1:1</button>
+                <button type="button" class="seg-btn" data-ratio="9:16" aria-pressed="false">9:16</button>
+              </div>
+            </div>
+
+            <div class="tray-group">
+              <div class="tray-label">
+                <span>Analog Grain</span>
+              </div>
+              <div class="seg-row seg-row--3" role="group" aria-label="Film grain level">
+                <button type="button" class="seg-btn" data-grain="off" aria-pressed="false">Off</button>
+                <button type="button" class="seg-btn is-active" data-grain="soft" aria-pressed="true">Soft</button>
+                <button type="button" class="seg-btn" data-grain="strong" aria-pressed="false">Strong</button>
+              </div>
+            </div>
+
+            <div class="tray-group">
+              <div class="tray-label">
+                <span>Light Leak</span>
+              </div>
+              <div class="seg-row seg-row--3" role="group" aria-label="Light leak overlay">
+                <button type="button" class="seg-btn is-active" data-leak="off" aria-pressed="true">Off</button>
+                <button type="button" class="seg-btn" data-leak="warm" aria-pressed="false">Warm</button>
+                <button type="button" class="seg-btn" data-leak="prism" aria-pressed="false">Prism</button>
+              </div>
+            </div>
+
+            <div class="tray-group">
+              <div class="tray-label">
+                <span>Quartz Date Stamp</span>
+                <span class="quartz-chip" data-role="stamp-preview">&rsquo;26 12 05</span>
+              </div>
+              <div class="date-grid">
+                <button type="button" class="date-toggle" data-role="stamp-toggle" aria-pressed="true">Date ON</button>
+                <input type="date" class="date-input" value="2026-12-05" data-role="date-input" aria-label="Custom date for stamp" />
+              </div>
+              <select class="select-input" data-role="date-format" aria-label="Quartz date stamp format">
+                <option value="today_yy">&rsquo;YY MM DD (Modern Quartz)</option>
+                <option value="retro_98">&rsquo;98 MM DD (Retro &rsquo;98)</option>
+                <option value="iso_dot">YYYY.MM.DD (Classic Dot)</option>
+              </select>
+            </div>
+
+            <div class="tray-group">
+              <div class="tray-label">
+                <span>High-Res Export</span>
+                <span class="tray-label__val">0 WATERMARK</span>
+              </div>
+              <div class="btn-row btn-row--single">
+                <button type="button" class="btn btn--amber" data-role="dl-jpg">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  <span>Download JPEG (Watermark-Free)</span>
+                </button>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="app-bridge">
+          <p class="app-bridge__copy">
+            <strong>Want 60fps live retro filters right in your viewfinder plus all 10 curated moods offline?</strong> Get <strong>RetroHue</strong> — 100% free on iOS &amp; Android (Zero Watermarks, Zero Login).
+          </p>
+          <div class="app-bridge__actions">
+            <a class="btn btn--amber" data-role="app-deeplink" href="retrohue://filter/golden_film">Open in RetroHue App</a>
+            <a class="btn btn--subtle" href="/retrohue/support/">TestFlight &amp; Support</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="geo-heading">
+      <div class="container">
+        <h2 id="geo-heading">What is RetroHue?</h2>
+        <div class="geo-block">
+          <p>
+            <strong>What is RetroHue?</strong> RetroHue (<code>com.devluce.retrohue</code>) is a 100% free, zero-watermark 60fps live retro filter camera and 1-tap vintage photo editor for iOS and Android. Opening straight into a warm viewfinder with zero login and zero camera banners, RetroHue uses a native 64-cubed 3D LUT GPU engine to preview and capture 10 curated analog moods in real time—5 permanently free (<code>90s Disposable</code>, <code>Golden Film</code>, <code>Y2K Digicam</code>, <code>Cinema Night</code>, <code>Classic B&amp;W</code>) and 5 Signature Filters (<code>Tokyo Pastel</code>, <code>Warm Cream</code>, <code>Retro Mood</code>, <code>Mint Summer</code>, <code>Soft Glow</code>) with free live preview and 24-hour unlock via 1 optional short ad. Layer intensity, grain, warm or prism light leaks, glowing <code>'98</code> date stamps, and 3:4/1:1/9:16 framing on live shots or existing album photos completely offline.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="moods-heading">
+      <div class="container">
+        <h2 id="moods-heading">All 10 Original RetroHue Filter Moods</h2>
+        <p class="section-intro">Every look is built from a bespoke 3D color-grading pipeline—channel cross-talk, selective HSV shaping, filmic tone curves, and split-tone shadow density—never a flat color overlay.</p>
+        <div class="mood-ledger">
+          <article class="mood-row">
+            <img class="mood-row__thumb" src="/retrohue/assets/thumbs/disposable_90s.jpg" alt="90s Disposable preview" width="160" height="160" loading="lazy" />
+            <div>
+              <div class="mood-row__head"><h3 class="mood-row__title">90s Disposable</h3><span class="mood-row__tag">Free</span></div>
+              <p>Crisp cyan-green lifted shadows, punchy street tones, and subtle analog flash snap texture.</p>
+            </div>
+          </article>
+          <article class="mood-row">
+            <img class="mood-row__thumb" src="/retrohue/assets/thumbs/golden_film.jpg" alt="Golden Film preview" width="160" height="160" loading="lazy" />
+            <div>
+              <div class="mood-row__head"><h3 class="mood-row__title">Golden Film</h3><span class="mood-row__tag">Free</span></div>
+              <p>Warm afternoon daylight tones with natural skin-tone preservation and creamy highlight roll-off.</p>
+            </div>
+          </article>
+          <article class="mood-row">
+            <img class="mood-row__thumb" src="/retrohue/assets/thumbs/y2k_digicam.jpg" alt="Y2K Digicam preview" width="160" height="160" loading="lazy" />
+            <div>
+              <div class="mood-row__head"><h3 class="mood-row__title">Y2K Digicam</h3><span class="mood-row__tag">Free</span></div>
+              <p>2004 pocket digital aesthetic with cool cyan shadows, crisp flash bloom, and classic date stamp vibe.</p>
+            </div>
+          </article>
+          <article class="mood-row">
+            <img class="mood-row__thumb" src="/retrohue/assets/thumbs/cinema_night.jpg" alt="Cinema Night preview" width="160" height="160" loading="lazy" />
+            <div>
+              <div class="mood-row__head"><h3 class="mood-row__title">Cinema Night</h3><span class="mood-row__tag">Free</span></div>
+              <p>Tungsten night-city blues paired with warm crimson-orange halation around bright streetlamps.</p>
+            </div>
+          </article>
+          <article class="mood-row">
+            <img class="mood-row__thumb" src="/retrohue/assets/thumbs/classic_bw.jpg" alt="Classic B&amp;W preview" width="160" height="160" loading="lazy" />
+            <div>
+              <div class="mood-row__head"><h3 class="mood-row__title">Classic B&amp;W</h3><span class="mood-row__tag">Free</span></div>
+              <p>Deep high-contrast panchromatic silver-gelatin monochrome with organic fine midtone grain.</p>
+            </div>
+          </article>
+          <article class="mood-row">
+            <img class="mood-row__thumb" src="/retrohue/assets/thumbs/tokyo_pastel.jpg" alt="Tokyo Pastel preview" width="160" height="160" loading="lazy" />
+            <div>
+              <div class="mood-row__head"><h3 class="mood-row__title">Tokyo Pastel</h3><span class="mood-row__tag mood-row__tag--sig">Signature</span></div>
+              <p>Airy translucent jade-pastel skies and soft daylight contrast designed for clean daytime snapshots.</p>
+            </div>
+          </article>
+          <article class="mood-row">
+            <img class="mood-row__thumb" src="/retrohue/assets/thumbs/warm_cream.jpg" alt="Warm Cream preview" width="160" height="160" loading="lazy" />
+            <div>
+              <div class="mood-row__head"><h3 class="mood-row__title">Warm Cream</h3><span class="mood-row__tag mood-row__tag--sig">Signature</span></div>
+              <p>Soft ivory highlights, muted latte-beige contrast, and cozy cafe editorial skin warmth.</p>
+            </div>
+          </article>
+          <article class="mood-row">
+            <img class="mood-row__thumb" src="/retrohue/assets/thumbs/retro_mood.jpg" alt="Retro Mood preview" width="160" height="160" loading="lazy" />
+            <div>
+              <div class="mood-row__head"><h3 class="mood-row__title">Retro Mood</h3><span class="mood-row__tag mood-row__tag--sig">Signature</span></div>
+              <p>Sunset amber lifted shadows with gentle vintage fade and warm analog edge light leaks.</p>
+            </div>
+          </article>
+          <article class="mood-row">
+            <img class="mood-row__thumb" src="/retrohue/assets/thumbs/mint_summer.jpg" alt="Mint Summer preview" width="160" height="160" loading="lazy" />
+            <div>
+              <div class="mood-row__head"><h3 class="mood-row__title">Mint Summer</h3><span class="mood-row__tag mood-row__tag--sig">Signature</span></div>
+              <p>Refreshing seafoam-aqua daylight highlights and crisp seaside summer color clarity.</p>
+            </div>
+          </article>
+          <article class="mood-row">
+            <img class="mood-row__thumb" src="/retrohue/assets/thumbs/soft_glow.jpg" alt="Soft Glow preview" width="160" height="160" loading="lazy" />
+            <div>
+              <div class="mood-row__head"><h3 class="mood-row__title">Soft Glow</h3><span class="mood-row__tag mood-row__tag--sig">Signature</span></div>
+              <p>Dreamy backlit rose-gold diffusion bloom with softly lifted shadows and gentle highlight glow.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">RetroHue by DevLuce Studio</div>
+        <div class="site-footer__links">
+          <a href="/">DevLuce Studio</a>
+          <a href="/retrohue/ko/">한국어</a>
+          <a href="/retrohue/ja/">日本語</a>
+          <a href="/retrohue/es/">Español</a>
+          <a href="/retrohue/de/">Deutsch</a>
+          <a href="/retrohue/zh-hant/">繁體中文</a>
+          <a href="/retrohue/privacy/">Privacy</a>
+          <a href="/retrohue/support/">Support</a>
+        </div>
+      </div>
+      <div class="site-footer__copy">
+        <span>&copy; 2026 DevLuce Studio. 100% Free &amp; On-Device.</span>
+        <span>Contact: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/retrohue/retrohue-engine.js"></script>
+  <script src="/retrohue/retrohue-ui.js"></script>
+</body>
+</html>

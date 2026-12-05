@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RetroHue — Cámara Filtro Retro y Editor Vintage Gratis</title>
+  <meta name="description" content="Prueba 10 filtros retro, grano, fugas de luz y fecha '98 gratis en tu navegador (0 subidas). Descarga RetroHue para cámara en vivo a 60fps sin marcas." />
+  <meta name="theme-color" content="#14110F" />
+  <link rel="canonical" href="https://devluce-studio.web.app/retrohue/es/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/retrohue/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/retrohue/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/retrohue/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/retrohue/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/" />
+  <link rel="icon" type="image/png" href="/assets/icons/retrohue-192.png" />
+  <link rel="apple-touch-icon" href="/assets/icons/retrohue-192.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce App Studio" />
+  <meta property="og:title" content="RetroHue — Cámara Filtro Retro y Editor Vintage Gratis" />
+  <meta property="og:description" content="Editor de fotos retro 100% gratis en HTML5 Canvas con 10 filtros originales, grano, fugas de luz y fecha luminosa '98 sin subidas ni marcas de agua." />
+  <meta property="og:url" content="https://devluce-studio.web.app/retrohue/es/" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/retrohue.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="/retrohue/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://devluce-studio.web.app/retrohue/#app",
+        "name": "RetroHue: Cámara Filtro Retro",
+        "operatingSystem": "iOS, Android",
+        "applicationCategory": "PhotographyApplication",
+        "url": "https://devluce-studio.web.app/retrohue/es/",
+        "image": "https://devluce-studio.web.app/assets/icons/retrohue.png",
+        "inLanguage": ["en", "ko", "ja", "es", "de", "zh-Hant"],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "publisher": { "@type": "Organization", "name": "DevLuce Studio", "url": "https://devluce-studio.web.app/" }
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://devluce-studio.web.app/retrohue/es/#webtool",
+        "name": "RetroHue Editor de Fotos Retro Online Gratis",
+        "url": "https://devluce-studio.web.app/retrohue/es/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "All",
+        "inLanguage": ["en", "ko", "ja", "es", "de", "zh-Hant"],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Ir al contenido</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/retrohue/es/">
+        <img class="brand__icon" src="/assets/icons/retrohue-192.png" alt="Icono de RetroHue" width="192" height="192" />
+        <span>RetroHue</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación RetroHue">
+        <a href="/">Studio Hub</a>
+        <a href="/retrohue/es/" aria-current="page">Editor 1 Toque</a>
+        <a href="/retrohue/privacy/">Privacy</a>
+        <a href="/retrohue/support/">Support</a>
+        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="Cambiar tema" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+        <div class="lang-switch" aria-label="Idioma">
+          <a href="/retrohue/" hreflang="en" lang="en">EN</a>
+          <a href="/retrohue/ko/" hreflang="ko" lang="ko">KO</a>
+          <a href="/retrohue/ja/" hreflang="ja" lang="ja">JA</a>
+          <span class="is-active" aria-current="true">ES</span>
+          <a href="/retrohue/de/" hreflang="de" lang="de">DE</a>
+          <a href="/retrohue/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="atelier-bar">
+    <div class="container atelier-bar__inner">
+      <div class="privacy-badge">
+        <span class="privacy-badge__dot" aria-hidden="true"></span>
+        <span>0 Bytes Subidos &middot; 100% HTML5 Canvas Local</span>
+      </div>
+      <div class="atelier-facts">
+        <span>10 Filtros Retro Originales</span>
+        <span>&middot;</span>
+        <span>Sin Marca de Agua</span>
+        <span>&middot;</span>
+        <span>TestFlight (iOS &amp; Android)</span>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <div class="hero__head">
+          <h1>Editor Retro en 1 Toque con Fugas de Luz y Fecha &rsquo;98</h1>
+          <p class="lead">
+            Aplica los 10 filtros originales de RetroHue, intensidad en vivo, grano, fugas de luz cálidas o prisma y sello de fecha luminoso directamente en tu navegador—100 % gratis, sin subir tus fotos y sin marcas de agua.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="editor-section" data-workbench="retrohue" aria-label="Editor Retro HTML5 Canvas RetroHue">
+      <div class="container">
+        <div class="editor-layout">
+          <div class="viewfinder-card">
+            <div class="viewfinder-top">
+              <div class="viewfinder-meta">
+                <span class="viewfinder-meta__name" data-role="active-name">Golden Film</span>
+                <span class="viewfinder-meta__dims" data-role="canvas-dims">640&times;960</span>
+              </div>
+              <div class="viewfinder-top-actions">
+                <button type="button" class="vf-btn" data-role="compare-btn" aria-pressed="false">Antes / Después</button>
+              </div>
+            </div>
+
+            <div class="viewfinder-stage" data-role="editor-stage">
+              <canvas data-role="editor-canvas" aria-label="Vista previa de foto retro"></canvas>
+              <span class="compare-pill" data-role="compare-pill" aria-hidden="true">Original</span>
+              <span class="filter-hud" data-role="filter-hud" aria-hidden="true">Golden Film</span>
+            </div>
+
+            <div class="thumb-strip-wrap">
+              <div class="thumb-strip-head">
+                <strong>10 Estilos Retro Seleccionados</strong>
+                <span>5 Gratis + 5 de Autor (Prueba Gratis Aquí)</span>
+              </div>
+              <div class="filter-strip" data-role="filter-strip" role="group" aria-label="Seleccionar filtro retro"></div>
+            </div>
+
+            <div class="viewfinder-footer">
+              <span class="drop-hint">Arrastra una foto local aquí o prueba la muestra editorial en 1 clic.</span>
+              <p class="status-line" data-role="editor-status" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <aside class="control-tray" aria-label="Controles de filtros y efectos">
+            <div class="tray-group">
+              <div class="tray-label"><span>Imagen Local</span><span class="tray-label__val">0 SUBIDAS</span></div>
+              <input type="file" accept="image/*" class="sr-only-input" data-role="photo-file" aria-label="Elegir foto local" />
+              <div class="btn-row btn-row--single">
+                <button type="button" class="btn btn--amber" data-role="upload-btn">Elegir Foto Local (0 Subidas)</button>
+              </div>
+              <div class="btn-row btn-row--single">
+                <button type="button" class="btn btn--subtle" data-role="sample-btn">Cargar Foto de Muestra</button>
+              </div>
+            </div>
+
+            <div class="tray-group">
+              <div class="tray-label">
+                <label for="rh-intensity-es">Intensidad</label>
+                <span class="tray-label__val tabular" data-role="intensity-val">85%</span>
+              </div>
+              <input id="rh-intensity-es" type="range" min="0" max="100" value="85" class="range-slider" data-role="intensity-slider" />
+            </div>
+
+            <div class="tray-group">
+              <div class="tray-label"><span>Formato</span><span class="tray-label__val">RECORTE VIVO</span></div>
+              <div class="seg-row" role="group" aria-label="Formato">
+                <button type="button" class="seg-btn is-active" data-ratio="original" aria-pressed="true">Original</button>
+                <button type="button" class="seg-btn" data-ratio="3:4" aria-pressed="false">3:4</button>
+                <button type="button" class="seg-btn" data-ratio="1:1" aria-pressed="false">1:1</button>
+                <button type="button" class="seg-btn" data-ratio="9:16" aria-pressed="false">9:16</button>
+              </div>
+            </div>
+
+            <div class="tray-group">
+              <div class="tray-label"><span>Grano</span></div>
+              <div class="seg-row seg-row--3" role="group" aria-label="Grano">
+                <button type="button" class="seg-btn" data-grain="off" aria-pressed="false">No</button>
+                <button type="button" class="seg-btn is-active" data-grain="soft" aria-pressed="true">Suave</button>
+                <button type="button" class="seg-btn" data-grain="strong" aria-pressed="false">Fuerte</button>
+              </div>
+            </div>
+
+            <div class="tray-group">
+              <div class="tray-label"><span>Fugas de Luz</span></div>
+              <div class="seg-row seg-row--3" role="group" aria-label="Fugas de luz">
+                <button type="button" class="seg-btn is-active" data-leak="off" aria-pressed="true">No</button>
+                <button type="button" class="seg-btn" data-leak="warm" aria-pressed="false">Cálido</button>
+                <button type="button" class="seg-btn" data-leak="prism" aria-pressed="false">Prisma</button>
+              </div>
+            </div>
+
+            <div class="tray-group">
+              <div class="tray-label">
+                <span>Sello de Fecha</span>
+                <span class="quartz-chip" data-role="stamp-preview">&rsquo;26 12 05</span>
+              </div>
+              <div class="date-grid">
+                <button type="button" class="date-toggle" data-role="stamp-toggle" aria-pressed="true">Fecha ON</button>
+                <input type="date" class="date-input" value="2026-12-05" data-role="date-input" aria-label="Fecha personalizada" />
+              </div>
+              <select class="select-input" data-role="date-format" aria-label="Formato de fecha">
+                <option value="today_yy">&rsquo;YY MM DD (Hoy)</option>
+                <option value="retro_98">&rsquo;98 MM DD (Retro &rsquo;98)</option>
+                <option value="iso_dot">YYYY.MM.DD</option>
+              </select>
+            </div>
+
+            <div class="tray-group">
+              <div class="tray-label"><span>Exportar JPEG</span><span class="tray-label__val">SIN MARCA</span></div>
+              <div class="btn-row btn-row--single">
+                <button type="button" class="btn btn--amber" data-role="dl-jpg">Descargar JPEG Limpio</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="app-bridge">
+          <p class="app-bridge__copy">
+            <strong>¿Quieres ver los 10 filtros retro en vivo a 60fps antes de disparar?</strong> Consigue <strong>RetroHue</strong> 100 % gratis en iOS y Android (sin registro ni marcas de agua).
+          </p>
+          <div class="app-bridge__actions">
+            <a class="btn btn--amber" data-role="app-deeplink" href="retrohue://filter/golden_film">Abrir en RetroHue App</a>
+            <a class="btn btn--subtle" href="/retrohue/support/">Soporte</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="geo-heading-es">
+      <div class="container">
+        <h2 id="geo-heading-es">¿Qué es RetroHue?</h2>
+        <div class="geo-block">
+          <p>
+            <strong>¿Qué es RetroHue?</strong> RetroHue (<code>com.devluce.retrohue</code>) es una cámara de filtros retro en vivo a 60fps y editor vintage en 1 toque 100 % gratis para iOS y Android, sin registro, sin marcas de agua y con cero banners en el visor. Su motor nativo GPU 3D LUT 64&sup3; ofrece 5 filtros gratis para siempre (<code>90s Disposable</code>, <code>Golden Film</code>, <code>Y2K Digicam</code>, <code>Cinema Night</code>, <code>Classic B&amp;W</code>) y 5 filtros de autor (<code>Tokyo Pastel</code>, <code>Warm Cream</code>, <code>Retro Mood</code>, <code>Mint Summer</code>, <code>Soft Glow</code>) con vista previa gratuita y desbloqueo de 24 horas con un anuncio corto opcional.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">RetroHue by DevLuce Studio</div>
+        <div class="site-footer__links">
+          <a href="/">DevLuce Studio</a>
+          <a href="/retrohue/">English</a>
+          <a href="/retrohue/ko/">한국어</a>
+          <a href="/retrohue/ja/">日本語</a>
+          <a href="/retrohue/de/">Deutsch</a>
+          <a href="/retrohue/zh-hant/">繁體中文</a>
+          <a href="/retrohue/privacy/">Privacy</a>
+          <a href="/retrohue/support/">Support</a>
+        </div>
+      </div>
+      <div class="site-footer__copy">
+        <span>&copy; 2026 DevLuce Studio. 100% Free &amp; On-Device.</span>
+        <span>Contact: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/retrohue/retrohue-engine.js"></script>
+  <script src="/retrohue/retrohue-ui.js"></script>
+</body>
+</html>

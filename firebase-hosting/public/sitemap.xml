@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://devluce-studio.web.app/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
 
   <!-- SwipeClean Official Landing (EN / KO) -->
@@ -414,105 +414,99 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/support/" />
   </url>
 
-  <!-- TwinSpool (6 Languages · 2 Free HTML5 Canvas Tools · Privacy · Support) -->
+  <!-- RetroHue (6 Languages · 1-Tap HTML5 Canvas Retro Editor · Privacy · Support) -->
   <url>
-    <loc>https://devluce-studio.web.app/twinspool/</loc>
+    <loc>https://devluce-studio.web.app/retrohue/</loc>
     <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/twinspool/ja/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/twinspool/es/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/twinspool/de/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/twinspool/zh-hant/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/retrohue/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/retrohue/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/retrohue/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/retrohue/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/" />
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/twinspool/diptych/</loc>
+    <loc>https://devluce-studio.web.app/retrohue/ko/</loc>
     <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/diptych/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/diptych/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/retrohue/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/retrohue/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/retrohue/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/retrohue/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/" />
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/twinspool/ko/</loc>
+    <loc>https://devluce-studio.web.app/retrohue/ja/</loc>
     <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/twinspool/ja/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/twinspool/es/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/twinspool/de/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/twinspool/zh-hant/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/retrohue/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/retrohue/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/retrohue/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/retrohue/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/" />
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/twinspool/ja/</loc>
+    <loc>https://devluce-studio.web.app/retrohue/es/</loc>
     <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/twinspool/ja/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/twinspool/es/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/twinspool/de/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/twinspool/zh-hant/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/retrohue/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/retrohue/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/retrohue/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/retrohue/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/" />
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/twinspool/es/</loc>
+    <loc>https://devluce-studio.web.app/retrohue/de/</loc>
     <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/twinspool/ja/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/twinspool/es/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/twinspool/de/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/twinspool/zh-hant/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/retrohue/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/retrohue/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/retrohue/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/retrohue/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/" />
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/twinspool/de/</loc>
+    <loc>https://devluce-studio.web.app/retrohue/zh-hant/</loc>
     <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/twinspool/ja/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/twinspool/es/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/twinspool/de/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/twinspool/zh-hant/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/retrohue/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/retrohue/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/retrohue/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/retrohue/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/" />
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/twinspool/zh-hant/</loc>
+    <loc>https://devluce-studio.web.app/retrohue/privacy/</loc>
     <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/twinspool/ja/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/twinspool/es/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/twinspool/de/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/twinspool/zh-hant/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/privacy/" />
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/twinspool/privacy/</loc>
+    <loc>https://devluce-studio.web.app/retrohue/ko/privacy/</loc>
     <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/privacy/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/privacy/" />
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/twinspool/ko/privacy/</loc>
+    <loc>https://devluce-studio.web.app/retrohue/support/</loc>
     <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/privacy/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/support/" />
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/twinspool/support/</loc>
+    <loc>https://devluce-studio.web.app/retrohue/ko/support/</loc>
     <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/support/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/support/" />
-  </url>
-  <url>
-    <loc>https://devluce-studio.web.app/twinspool/ko/support/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/twinspool/support/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/twinspool/ko/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/twinspool/support/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/support/" />
   </url>
 </urlset>
