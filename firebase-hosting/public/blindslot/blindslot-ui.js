@@ -97,10 +97,18 @@
       customError: "Enter at least 4 non-empty lines (up to 16 items).",
       newBracket: "Shuffle Bracket",
       emptyTier: "\u2014",
-      championLabel: "CHAMPION"
+      championLabel: "CHAMPION",
+      slotsUnit: "{count} SLOTS",
+      customDefaultTitle: "Custom Bracket",
+      posterDailyTag: "DAILY BLIND 5 // #{num}",
+      posterBlindRankTag: "BLIND {count} // RANKING",
+      posterBlindTierTag: "BLIND {count} // S\u2013D TIERS",
+      posterBracketRankTag: "{size}-BRACKET // CHAMPION",
+      posterBracketTierTag: "{size}-BRACKET // S\u2013D TIERS",
+      posterFooterNote: "100% FREE OFFLINE RANKING"
     },
     ko: {
-      dailyPrefix: "DAILY",
+      dailyPrefix: "오늘의",
       dailyOption: "오늘의 Daily Blind 5",
       localGroup: "한국 특화 덱",
       globalGroup: "글로벌 40덱",
@@ -155,10 +163,18 @@
       customError: "최소 4개 이상의 항목을 줄바꿈으로 입력해 주세요 (최대 16개).",
       newBracket: "새 대진표",
       emptyTier: "\u2014",
-      championLabel: "우승"
+      championLabel: "우승",
+      slotsUnit: "{count}칸",
+      customDefaultTitle: "커스텀 월드컵",
+      posterDailyTag: "오늘의 블라인드 5 // #{num}",
+      posterBlindRankTag: "블라인드 {count} // 순위표",
+      posterBlindTierTag: "블라인드 {count} // S\u2013D 티어표",
+      posterBracketRankTag: "{size}강 토너먼트 // 우승",
+      posterBracketTierTag: "{size}강 토너먼트 // S\u2013D 티어표",
+      posterFooterNote: "100% 무료 \u00b7 오프라인 블라인드 랭킹"
     },
     ja: {
-      dailyPrefix: "DAILY",
+      dailyPrefix: "今日の",
       dailyOption: "今日の Daily Blind 5",
       localGroup: "日本ローカルデッキ",
       globalGroup: "グローバル40デッキ",
@@ -168,7 +184,7 @@
       swapHint1: "入替モード：確定済みの枠を2つタップして入れ替えます。",
       swapHint2: "入れ替える2つ目の枠をタップしてください。",
       swapCancel: "キャンセル",
-      cardCounter: "CARD",
+      cardCounter: "カード",
       rolling: "ブラインド抽選",
       doneTag: "完了",
       tapSlotHint: "下の空いているスロットをタップして順位を確定してください。",
@@ -213,10 +229,18 @@
       customError: "4行以上の項目を入力してください（最大16項目）。",
       newBracket: "シャッフル",
       emptyTier: "\u2014",
-      championLabel: "優勝"
+      championLabel: "優勝",
+      slotsUnit: "{count}枠",
+      customDefaultTitle: "カスタム大会",
+      posterDailyTag: "今日のブラインド5 // #{num}",
+      posterBlindRankTag: "ブラインド{count} // 順位表",
+      posterBlindTierTag: "ブラインド{count} // S\u301cDティア表",
+      posterBracketRankTag: "{size}強大会 // 優勝",
+      posterBracketTierTag: "{size}強大会 // S\u301cDティア表",
+      posterFooterNote: "完全無料 \u00b7 オフラインランキング"
     },
     es: {
-      dailyPrefix: "DAILY",
+      dailyPrefix: "DIARIO",
       dailyOption: "Daily Blind 5 de hoy",
       localGroup: "Mazos locales",
       globalGroup: "40 mazos globales",
@@ -271,10 +295,18 @@
       customError: "Escribe al menos 4 l\u00edneas (m\u00e1ximo 16).",
       newBracket: "Nuevo cuadro",
       emptyTier: "\u2014",
-      championLabel: "CAMPE\u00d3N"
+      championLabel: "CAMPE\u00d3N",
+      slotsUnit: "{count} PUESTOS",
+      customDefaultTitle: "Torneo Propio",
+      posterDailyTag: "BLIND 5 DEL D\u00cdA // #{num}",
+      posterBlindRankTag: "CIEGO {count} // RANKING",
+      posterBlindTierTag: "CIEGO {count} // TIERS S\u2013D",
+      posterBracketRankTag: "TORNEO {size} // CAMPE\u00d3N",
+      posterBracketTierTag: "TORNEO {size} // TIERS S\u2013D",
+      posterFooterNote: "100 % GRATIS \u00b7 RANKING OFFLINE"
     },
     de: {
-      dailyPrefix: "DAILY",
+      dailyPrefix: "TAGES",
       dailyOption: "Heutiges Daily Blind 5",
       localGroup: "Regionale Decks",
       globalGroup: "40 Globale Decks",
@@ -298,7 +330,7 @@
       codeLoaded: "Freunde-Code geladen — gleiches Deck & gleiche Reihenfolge!",
       challengeBanner: "FREUNDE-DUELL — Exakt dieselbe Reihenfolge!",
       challengeClear: "Duell beenden",
-      matchHeading: "MATCH",
+      matchHeading: "TREFFER",
       matchStats: "{exact} exakt \u00b7 {near} nah dran",
       myTop: "MEINE #1",
       friendTop: "FREUND #1",
@@ -329,10 +361,18 @@
       customError: "Bitte mindestens 4 Zeilen eingeben (max. 16).",
       newBracket: "Neu mischen",
       emptyTier: "\u2014",
-      championLabel: "SIEGER"
+      championLabel: "SIEGER",
+      slotsUnit: "{count} PL\u00c4TZE",
+      customDefaultTitle: "Eigenes Turnier",
+      posterDailyTag: "TAGES-BLIND 5 // #{num}",
+      posterBlindRankTag: "BLIND {count} // RANGLISTE",
+      posterBlindTierTag: "BLIND {count} // S\u2013D TIERS",
+      posterBracketRankTag: "{size}ER-TURNIER // SIEGER",
+      posterBracketTierTag: "{size}ER-TURNIER // S\u2013D TIERS",
+      posterFooterNote: "100 % GRATIS \u00b7 OFFLINE-RANGLISTE"
     },
     "zh-hant": {
-      dailyPrefix: "DAILY",
+      dailyPrefix: "每日",
       dailyOption: "今日 Daily Blind 5",
       localGroup: "在地精選牌組",
       globalGroup: "40 款全球牌組",
@@ -387,7 +427,15 @@
       customError: "請輸入至少 4 個項目（最多 16 項）。",
       newBracket: "重新洗牌",
       emptyTier: "\u2014",
-      championLabel: "冠軍"
+      championLabel: "冠軍",
+      slotsUnit: "{count} 格",
+      customDefaultTitle: "自訂錦標賽",
+      posterDailyTag: "每日盲排 5 // #{num}",
+      posterBlindRankTag: "盲排 {count} // 排行榜",
+      posterBlindTierTag: "盲排 {count} // S\u2013D 層級表",
+      posterBracketRankTag: "{size} 強錦標賽 // 冠軍",
+      posterBracketTierTag: "{size} 強錦標賽 // S\u2013D 層級表",
+      posterFooterNote: "100% 免費 \u00b7 離線盲排排行榜"
     }
   };
 
@@ -517,9 +565,11 @@
     ctx.lineWidth = 3;
     ctx.strokeRect(108, 114, 460, 44);
     ctx.fillStyle = onAccent;
-    ctx.font = "700 24px " + monoFont;
+    var kickerText = String(opts.kicker || "");
+    var kickerSize = fitText(kickerText, 424, 24, "700", displayFont);
+    ctx.font = "700 " + kickerSize + "px " + displayFont;
     ctx.textBaseline = "middle";
-    ctx.fillText(opts.kicker.slice(0, 32), 126, 137);
+    ctx.fillText(kickerText, 126, 137);
 
     ctx.fillStyle = ink;
     var titleSize = fitText(opts.deckTitle, W - 220, 56, "800", displayFont);
@@ -620,8 +670,10 @@
 
     // Sub-note outside frame
     ctx.fillStyle = subText;
-    ctx.font = "700 20px " + monoFont;
-    ctx.fillText("100% FREE OFFLINE RANKING", 84, 1862);
+    var footerNoteText = opts.footerNote || "100% FREE OFFLINE RANKING";
+    var footerNoteSize = fitText(footerNoteText, W - 168, 20, "700", displayFont);
+    ctx.font = "700 " + footerNoteSize + "px " + displayFont;
+    ctx.fillText(footerNoteText, 84, 1862);
 
     var filename = "blindslot-" + (opts.viewMode === "tier" ? "tier" : "rank") + ".png";
     if (canvas.toBlob) {
@@ -977,10 +1029,10 @@
       dlBtn.type = "button";
       dlBtn.addEventListener("click", function () {
         var kicker = session.isDaily
-          ? "DAILY BLIND 5 // #" + String(session.dailyNumber || dailyPick.dailyNumber).padStart(3, "0")
+          ? formatTemplate(S.posterDailyTag, { num: String(session.dailyNumber || dailyPick.dailyNumber).padStart(3, "0") })
           : session.kind === "bracket"
-            ? session.bracketSize + "-BRACKET // " + (viewMode === "tier" ? "S-D TIER LIST" : "CHAMPION")
-            : "BLIND " + session.slotCount + " // " + (viewMode === "tier" ? "S-D TIER LIST" : "RANKING");
+            ? formatTemplate(viewMode === "tier" ? S.posterBracketTierTag : S.posterBracketRankTag, { size: session.bracketSize })
+            : formatTemplate(viewMode === "tier" ? S.posterBlindTierTag : S.posterBlindRankTag, { count: session.slotCount });
         var myFirstText = rankedItems[0] ? ((rankedItems[0].emoji ? rankedItems[0].emoji + " " : "") + rankedItems[0].label) : "\u2014";
         renderPosterPng({
           skin: state.posterSkin,
@@ -990,6 +1042,7 @@
           rankedItems: rankedItems,
           tierMap: tierMap,
           hotTake: S.hotTake,
+          footerNote: S.posterFooterNote,
           matchInfo: matchInfo,
           matchHeading: S.matchHeading,
           myTopLabel: S.myTop,
@@ -1035,7 +1088,7 @@
       if (blindEditionPill) {
         blindEditionPill.textContent = sess.isDaily
           ? S.dailyPrefix + " #" + String(sess.dailyNumber || dailyPick.dailyNumber).padStart(3, "0") + " \u00b7 " + dailyPick.dateKey
-          : sess.deckTitle + " \u00b7 " + sess.slotCount + " SLOTS";
+          : sess.deckTitle + " \u00b7 " + formatTemplate(S.slotsUnit, { count: sess.slotCount });
       }
 
       if (blindSwapBtn) {
@@ -1398,7 +1451,7 @@
           return;
         }
         if (brkCustomError) brkCustomError.textContent = "";
-        var title = (brkCustomTitle && brkCustomTitle.value.trim()) || "Custom Bracket";
+        var title = (brkCustomTitle && brkCustomTitle.value.trim()) || S.customDefaultTitle;
         var customSeed = (Date.now() ^ Math.floor(Math.random() * 0xffffffff)) >>> 0;
         var items = lines.map(function (label, idx) {
           return { id: "c" + idx, emoji: "\uD83C\uDFB4", label: label.slice(0, 48) };
