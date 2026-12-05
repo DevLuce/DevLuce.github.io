@@ -6,8 +6,8 @@
  *     - Zero unowned *.app domains, devluce.github.io, /vs/*, FAQPage, TableTin, TwinSpool
  *     - Zero IAP/Pro/subscription/paid/premium phrases
  *     - Zero third-party film/camera trademarks
- *  2. Exact app-ads.txt SHA-256 preservation + required root files + all 106 HTML pages
- *     (6 hub + 10 apps x 6 landing pages + 10 apps x 4 EN/KO privacy & support pages)
+ *  2. Exact app-ads.txt SHA-256 preservation + required root files + all 116 HTML pages
+ *     (6 hub + 11 apps x 6 landing pages + 11 apps x 4 EN/KO privacy & support pages)
  *  3. Exact <html lang="...">, canonical URL match, meta title (<=60) & description (<=155),
  *     Open Graph (og:title, og:description, og:url, og:locale) on all 66 hub/app pages
  *  4. True bidirectional hreflang symmetry across all 106 HTML pages
@@ -41,6 +41,7 @@ const APP_SLUGS = [
   "peakdeck",
   "neatloop",
   "retrohue",
+  "blindslot",
 ];
 
 const LANG_SEGS = [
@@ -55,7 +56,7 @@ const LANG_SEGS = [
 const FORBIDDEN_RE = new RegExp("(" + APP_SLUGS.join("|") + ")\\.app", "i");
 const LEGACY_DOMAIN_RE = /devluce\.github\.io/i;
 const FORBIDDEN_CONTENT_RE = /(FAQPage|tabletin|twinspool)/i;
-const TRADEMARK_RE = /\b(kodak|fujifilm|fuji|portra|cinestill|ilford|pentax|leica|contax|olympus|ricoh|nikon|canon|agfa|polaroid|instax|kodachrome|tri-x|superia|velvia|provia|ektar|gold\s+200|lomography|lomo|hasselblad|minolta|yashica|mamiya)\b/i;
+const TRADEMARK_RE = /\b(kodak|fujifilm|fuji|portra|cinestill|ilford|pentax|leica|contax|olympus|ricoh|nikon|canon|agfa|polaroid|instax|kodachrome|tri-x|superia|velvia|provia|ektar|gold\s+200|lomography|lomo|hasselblad|minolta|yashica|mamiya|tiktok|instagram|tiermaker|wavelength)\b/i;
 const GLOBAL_IAP_RE = /(\biap\b|구독|유료|프리미엄|subscription|in-app\s+purchase|paid\s+tier|\bpremium\b|앱 내 결제|인앱 결제|인앱결제|\bpro\s+(tier|plan|version|edition|upgrade|pass|membership)\b)/i;
 const STRICT_PRO_RE = /\bpro\b/i;
 const ZEROSLIP_UNIMPLEMENTED_RE = /(home\s+screen\s+widget|홈\s*화면\s*위젯|홈\s*위젯|효과음|sound\s+effects)/i;
@@ -364,6 +365,7 @@ for (const file of htmlFiles) {
       val.startsWith("zeroslip://") ||
       val.startsWith("neatloop://") ||
       val.startsWith("retrohue://") ||
+      val.startsWith("blindslot://") ||
       val.startsWith("#")
     ) {
       continue;
@@ -479,6 +481,9 @@ for (const relJs of [
   "neatloop/neatloop-ui.js",
   "retrohue/retrohue-engine.js",
   "retrohue/retrohue-ui.js",
+  "blindslot/blindslot-decks.js",
+  "blindslot/blindslot-engine.js",
+  "blindslot/blindslot-ui.js",
 ]) {
   const jsPath = path.join(ROOT, relJs);
   if (!fs.existsSync(jsPath)) {
@@ -505,7 +510,7 @@ if (!ghIndex.includes('<link rel="canonical" href="https://devluce.github.io/">'
 if (!ghIndex.includes("https://apps.apple.com/kr/app/id6799967025")) {
   errors.push("Root index.html missing Today Mound App Store URL");
 }
-if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|FAQPage)/i.test(ghIndex)) {
+if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|FAQPage)/i.test(ghIndex)) {
   errors.push("Root index.html must not expose factory/legacy app slugs or FAQPage");
 }
 const ghRobots = fs.readFileSync(path.join(REPO_ROOT, "robots.txt"), "utf8").trim();
@@ -528,7 +533,7 @@ if (!fs.existsSync(ghSitemapPath)) {
   if (!ghSitemap.includes("<loc>https://devluce.github.io/</loc>")) {
     errors.push("Root sitemap.xml missing https://devluce.github.io/");
   }
-  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue)/i.test(ghSitemap)) {
+  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot)/i.test(ghSitemap)) {
     errors.push("Root sitemap.xml must not include legacy or factory app paths");
   }
 }

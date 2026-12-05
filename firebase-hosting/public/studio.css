@@ -43,6 +43,7 @@
   --pd-accent: #B84323;
   --nl-accent: #1B6B58;
   --rh-accent: #E89B4C;
+  --bs-accent: #1D4ED8;
 
   --radius-sm: 10px;
   --radius-md: 16px;
@@ -860,6 +861,7 @@ h1, h2, h3 {
 }
 @media (min-width: 820px) {
   .spotlight-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .spotlight-grid .spotlight-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 .spotlight-card {
   border-radius: var(--radius-lg);
@@ -904,6 +906,14 @@ h1, h2, h3 {
   padding: 1px 5px;
   border-radius: 4px;
 }
+.spotlight-card--blindslot {
+  background: #F7F3EA;
+  color: #161822;
+  border: 2px solid #161822;
+  box-shadow: 4px 4px 0 #161822;
+}
+.spotlight-card--blindslot h3 { color: #161822; }
+.spotlight-card--blindslot p { color: #474B5E; }
 .spotlight-head {
   display: flex;
   align-items: center;
@@ -928,6 +938,7 @@ h1, h2, h3 {
 .spotlight-badge--pd { background: #E2F0E9; color: #2A6B4F; }
 .spotlight-badge--nl { background: #E3F2EC; color: #165747; }
 .spotlight-badge--rh { background: rgba(232, 155, 76, 0.16); color: #E89B4C; }
+.spotlight-badge--bs { background: #D93829; color: #FFFFFF; }
 
 /* 8-App Portfolio Grid */
 .catalog-grid {
@@ -1018,6 +1029,8 @@ h1, h2, h3 {
 .btn--neatloop:hover { background: #145344; color: #FFFFFF; }
 .btn--retrohue { background: #E89B4C; color: #14110F; font-weight: 700; }
 .btn--retrohue:hover { background: #F2AD66; color: #14110F; }
+.btn--blindslot { background: #1D4ED8; color: #FFFFFF; font-weight: 700; }
+.btn--blindslot:hover { background: #1E40AF; color: #FFFFFF; }
 .btn--light-outline { background: transparent; color: #F7F7FA; border-color: rgba(255, 255, 255, 0.28); }
 .btn--light-outline:hover { background: rgba(255, 255, 255, 0.10); color: #FFFFFF; }
 
