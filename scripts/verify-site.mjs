@@ -1,28 +1,35 @@
 #!/usr/bin/env node
 /**
- * Local static site verification for DevLuce App Studio, SwipeClean, CrownGrid & ZeroSlip Web Hubs.
+ * Local static site verification for DevLuce App Studio (https://devluce-studio.web.app)
  * Checks:
- * 1. Zero unowned/placeholder domain matches across all site files
- * 2. All required root files (.nojekyll, app-ads.txt, robots.txt, sitemap.xml, index.html)
- *    and required 6 /swipeclean/ + 6 /crowngrid/ + 6 /zeroslip/ pages exist (19 total)
- * 3. All <script type="application/ld+json"> parse cleanly, zero aggregateRating, zero HowTo,
- *    valid canonical domain URLs that resolve locally
- * 4. Every internal href and src resolves to an existing file in the repo, and zero /vs/ links remain
- * 5. Bidirectional hreflang and query-less trailing-slash canonical consistency on all
- *    /swipeclean/, /crowngrid/, and /zeroslip/ pages
- * 6. sitemap.xml URLs all resolve to real files and cover all 19 hub/app pages
- * 7. Explicit width/height on all <img> tags (CLS = 0) and WebP screenshot size < 100 KB
- * 8. XSS safety audit on crowngrid/challenge.js & zeroslip/challenge.js
- *    (zero innerHTML / outerHTML / insertAdjacentHTML / document.write)
- * 9. Zero v1.0 unimplemented feature claims in zeroslip/ pages
+ *  1. SOP v3.1/v3.2 policy audit across ALL firebase-hosting/public/ files:
+ *     - Zero unowned *.app domains, devluce.github.io, /vs/*, FAQPage, TableTin, TwinSpool
+ *     - Zero IAP/Pro/subscription/paid/premium phrases
+ *     - Zero third-party film/camera trademarks
+ *  2. Exact app-ads.txt SHA-256 preservation + required root files + all 106 HTML pages
+ *     (6 hub + 10 apps x 6 landing pages + 10 apps x 4 EN/KO privacy & support pages)
+ *  3. Exact <html lang="...">, canonical URL match, meta title (<=60) & description (<=155),
+ *     Open Graph (og:title, og:description, og:url, og:locale) on all 66 hub/app pages
+ *  4. True bidirectional hreflang symmetry across all 106 HTML pages
+ *     (6 langs + x-default on 66 hub/app pages; en + ko + x-default on 40 privacy/support pages)
+ *  5. 6-language .lang-switch with aria-current="page" and same-context switching on all 66 hub/app pages
+ *  6. Valid JSON-LD (zero aggregateRating/HowTo/FAQPage, $0 USD Offer, local URL resolution)
+ *  7. Zero broken internal href/src links, explicit img width/height, WebP < 100 KB
+ *  8. sitemap.xml exact 106 unique <loc> entries + valid xhtml:link targets
+ *  9. Syntax check (node --check) & zero-XSS audit on every .js file in firebase-hosting/public/
+ * 10. GitHub Pages root portfolio & preserved guard checks (0-byte root untouched verification)
  */
 
+import crypto from "node:crypto";
+import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 
 const REPO_ROOT = process.cwd();
 const ROOT = path.join(REPO_ROOT, "firebase-hosting", "public");
 const SITE_ORIGIN = "https://devluce-studio.web.app";
+const EXPECTED_APP_ADS_SHA256 = "d8ec45bf618c94d97c00c738bacc94a91a1797cb1c6929f506105b0e0e2dafa4";
+
 const APP_SLUGS = [
   "swipeclean",
   "crowngrid",
@@ -35,30 +42,41 @@ const APP_SLUGS = [
   "neatloop",
   "retrohue",
 ];
+
+const LANG_SEGS = [
+  { seg: "", htmlLang: "en", hreflang: "en" },
+  { seg: "ko", htmlLang: "ko", hreflang: "ko" },
+  { seg: "ja", htmlLang: "ja", hreflang: "ja" },
+  { seg: "es", htmlLang: "es", hreflang: "es" },
+  { seg: "de", htmlLang: "de", hreflang: "de" },
+  { seg: "zh-hant", htmlLang: "zh-Hant", hreflang: "zh-Hant" },
+];
+
 const FORBIDDEN_RE = new RegExp("(" + APP_SLUGS.join("|") + ")\\.app", "i");
 const LEGACY_DOMAIN_RE = /devluce\.github\.io/i;
-const FORBIDDEN_CONTENT_RE = /(FAQPage|tabletin)/i;
-const RETROHUE_TRADEMARK_RE = /\b(kodak|fujifilm|fuji|portra|cinestill|ilford|pentax|leica|contax|olympus|ricoh|nikon|canon|agfa|polaroid|instax|kodachrome|tri-x|superia|velvia|provia|ektar|gold\s+200|lomography|lomo|hasselblad|minolta|yashica|mamiya)\b/i;
-const RETROHUE_IAP_RE = /(\biap\b|\bpro\b|구독|유료|프리미엄|subscription|in-app\s+purchase|paid\s+tier|\bpremium\b)/i;
+const FORBIDDEN_CONTENT_RE = /(FAQPage|tabletin|twinspool)/i;
+const TRADEMARK_RE = /\b(kodak|fujifilm|fuji|portra|cinestill|ilford|pentax|leica|contax|olympus|ricoh|nikon|canon|agfa|polaroid|instax|kodachrome|tri-x|superia|velvia|provia|ektar|gold\s+200|lomography|lomo|hasselblad|minolta|yashica|mamiya)\b/i;
+const GLOBAL_IAP_RE = /(\biap\b|구독|유료|프리미엄|subscription|in-app\s+purchase|paid\s+tier|\bpremium\b|앱 내 결제|인앱 결제|인앱결제|\bpro\s+(tier|plan|version|edition|upgrade|pass|membership)\b)/i;
+const STRICT_PRO_RE = /\bpro\b/i;
 const ZEROSLIP_UNIMPLEMENTED_RE = /(home\s+screen\s+widget|홈\s*화면\s*위젯|홈\s*위젯|효과음|sound\s+effects)/i;
+const XSS_RE = /innerHTML|outerHTML|insertAdjacentHTML|document\.write/i;
+
 const errors = [];
 const warnings = [];
 
-const REQUIRED_PAGES = [
-  "index.html",
-  ...APP_SLUGS.flatMap((slug) => [
-    `${slug}/index.html`,
-    `${slug}/ko/index.html`,
-    `${slug}/privacy/index.html`,
-    `${slug}/ko/privacy/index.html`,
-    `${slug}/support/index.html`,
-    `${slug}/ko/support/index.html`,
-  ]),
-  "retrohue/ja/index.html",
-  "retrohue/es/index.html",
-  "retrohue/de/index.html",
-  "retrohue/zh-hant/index.html",
-];
+const HUB_PAGES = LANG_SEGS.map((l) => (l.seg ? `${l.seg}/index.html` : "index.html"));
+const APP_LANDING_PAGES = APP_SLUGS.flatMap((slug) =>
+  LANG_SEGS.map((l) => (l.seg ? `${slug}/${l.seg}/index.html` : `${slug}/index.html`))
+);
+const PRIVACY_SUPPORT_PAGES = APP_SLUGS.flatMap((slug) => [
+  `${slug}/privacy/index.html`,
+  `${slug}/ko/privacy/index.html`,
+  `${slug}/support/index.html`,
+  `${slug}/ko/support/index.html`,
+]);
+
+const REQUIRED_PAGES = [...HUB_PAGES, ...APP_LANDING_PAGES, ...PRIVACY_SUPPORT_PAGES];
+const SIX_LANG_PAGE_SET = new Set([...HUB_PAGES, ...APP_LANDING_PAGES]);
 
 function walk(dir, out = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -72,9 +90,10 @@ function walk(dir, out = []) {
 
 const allFiles = walk(ROOT);
 const htmlFiles = allFiles.filter((f) => f.endsWith(".html")).sort();
+const jsFiles = allFiles.filter((f) => f.endsWith(".js")).sort();
 const textFiles = allFiles.filter((f) => /\.(html|css|xml|txt|md|mjs|js|json)$/i.test(f));
 
-// 1. Forbidden domain & legacy devluce.github.io check in Firebase Hosting public/
+// 1. Global SOP policy audit across Firebase Hosting public/
 for (const f of textFiles) {
   const rel = path.relative(ROOT, f);
   const content = fs.readFileSync(f, "utf8");
@@ -85,11 +104,24 @@ for (const f of textFiles) {
     errors.push(`Legacy devluce.github.io reference found in firebase-hosting/public/${rel}`);
   }
   if (FORBIDDEN_CONTENT_RE.test(content)) {
-    errors.push(`Forbidden FAQPage or TableTin reference found in firebase-hosting/public/${rel}`);
+    errors.push(`Forbidden FAQPage/TableTin/TwinSpool reference found in firebase-hosting/public/${rel}`);
+  }
+  if (TRADEMARK_RE.test(content)) {
+    errors.push(`Forbidden third-party film/camera trademark found in firebase-hosting/public/${rel}`);
+  }
+  if (GLOBAL_IAP_RE.test(content)) {
+    errors.push(`Forbidden IAP/subscription/paid/premium phrase found in firebase-hosting/public/${rel}`);
+  }
+  // Strict standalone "pro" check on non-German HTML pages (German "pro" = preposition "per")
+  if (f.endsWith(".html") && !rel.startsWith("de/") && !rel.includes("/de/")) {
+    const stripped = content.replace(/<script[\s\S]*?<\/script>/gi, "");
+    if (STRICT_PRO_RE.test(stripped)) {
+      errors.push(`Forbidden standalone "Pro" term found in non-DE page ${rel}`);
+    }
   }
 }
 
-// 2. Root files & required pages check
+// 2. Root files, exact app-ads.txt SHA-256 & required 106 HTML pages check
 for (const reqFile of ["app-ads.txt", "robots.txt", "sitemap.xml", "index.html", "studio.css"]) {
   const fp = path.join(ROOT, reqFile);
   if (!fs.existsSync(fp)) {
@@ -99,8 +131,12 @@ for (const reqFile of ["app-ads.txt", "robots.txt", "sitemap.xml", "index.html",
   }
 }
 
-const appAds = fs.readFileSync(path.join(ROOT, "app-ads.txt"), "utf8");
-if (!appAds.includes("google.com, pub-2052076226310474, DIRECT, f08c47fec0942fa0")) {
+const appAdsBuf = fs.readFileSync(path.join(ROOT, "app-ads.txt"));
+const appAdsSha = crypto.createHash("sha256").update(appAdsBuf).digest("hex");
+if (appAdsSha !== EXPECTED_APP_ADS_SHA256) {
+  errors.push(`app-ads.txt SHA-256 mismatch: expected ${EXPECTED_APP_ADS_SHA256}, got ${appAdsSha}`);
+}
+if (!appAdsBuf.toString("utf8").includes("google.com, pub-2052076226310474, DIRECT, f08c47fec0942fa0")) {
   errors.push("firebase-hosting/public/app-ads.txt missing AdMob publisher line");
 }
 
@@ -115,22 +151,32 @@ for (const reqPage of REQUIRED_PAGES) {
   }
 }
 
-// Helper to resolve internal URL path to repo file
 function resolveInternalPath(urlPath, fromFile) {
   const clean = urlPath.split("#")[0].split("?")[0];
-  if (!clean) return true; // pure fragment like #features
-  let target;
-  if (clean.startsWith("/")) {
-    target = path.join(ROOT, clean.slice(1));
-  } else {
-    target = path.resolve(path.dirname(fromFile), clean);
-  }
+  if (!clean) return true;
+  const target = clean.startsWith("/")
+    ? path.join(ROOT, clean.slice(1))
+    : path.resolve(path.dirname(fromFile), clean);
   if (fs.existsSync(target) && fs.statSync(target).isFile()) return true;
   if (fs.existsSync(path.join(target, "index.html"))) return true;
   return false;
 }
 
-// Collect strings inside parsed JSON-LD to verify site-local URLs resolve
+function expectedCanonicalFor(rel) {
+  return rel === "index.html"
+    ? `${SITE_ORIGIN}/`
+    : `${SITE_ORIGIN}/${rel.replace(/index\.html$/, "")}`;
+}
+
+function expectedHtmlLangFor(rel) {
+  if (rel.startsWith("ko/") || rel.includes("/ko/")) return "ko";
+  if (rel.startsWith("ja/") || rel.includes("/ja/")) return "ja";
+  if (rel.startsWith("es/") || rel.includes("/es/")) return "es";
+  if (rel.startsWith("de/") || rel.includes("/de/")) return "de";
+  if (rel.startsWith("zh-hant/") || rel.includes("/zh-hant/")) return "zh-Hant";
+  return "en";
+}
+
 function checkJsonLdUrls(node, rel, file) {
   if (typeof node === "string") {
     if (node.startsWith(SITE_ORIGIN)) {
@@ -147,19 +193,29 @@ function checkJsonLdUrls(node, rel, file) {
   }
   if (node && typeof node === "object") {
     for (const [k, v] of Object.entries(node)) {
-      if (k === "@id") continue; // fragment identifiers like #app are entity IDs
+      if (k === "@id") continue;
       checkJsonLdUrls(v, rel, file);
     }
   }
 }
 
-// 3. HTML checks: JSON-LD, href/src, canonical, hreflang, img width/height, meta length
+// 3. HTML checks & hreflang graph collection
 let jsonLdCount = 0;
 let imgCount = 0;
+const hreflangGraph = new Map(); // canonicalUrl -> Map(hreflang -> targetUrl)
 
 for (const file of htmlFiles) {
   const rel = path.relative(ROOT, file);
   const html = fs.readFileSync(file, "utf8");
+  const isSixLang = SIX_LANG_PAGE_SET.has(rel);
+  const expectedCanon = expectedCanonicalFor(rel);
+
+  // <html lang="..."> exact check
+  const expectedLang = expectedHtmlLangFor(rel);
+  const htmlLangMatch = html.match(/<html\s+lang="([^"]+)"/i);
+  if (!htmlLangMatch || htmlLangMatch[1] !== expectedLang) {
+    errors.push(`${rel}: expected <html lang="${expectedLang}">, got ${htmlLangMatch ? htmlLangMatch[1] : "missing"}`);
+  }
 
   // Meta title length check
   const titleMatch = html.match(/<title>([\s\S]*?)<\/title>/i);
@@ -179,63 +235,70 @@ for (const file of htmlFiles) {
   } else {
     const descText = descMatch[1].replace(/&amp;/g, "&").trim();
     if (descText.length > 155) {
-      errors.push(`${rel}: meta description exceeds 155 chars (${descText.length})`);
+      errors.push(`${rel}: meta description exceeds 155 chars (${descText.length}): ${descText}`);
     }
   }
 
-  // Canonical trailing slash & query-less check
+  // Canonical exact check
   const canonMatch = html.match(/<link\s+rel="canonical"\s+href="([^"]+)"/i);
   if (!canonMatch) {
     errors.push(`${rel}: missing canonical link`);
-  } else {
-    const canon = canonMatch[1];
-    if (!canon.startsWith(SITE_ORIGIN) || !canon.endsWith("/") || canon.includes("?")) {
-      errors.push(`${rel}: canonical must start with ${SITE_ORIGIN}, have no query, and end with '/': ${canon}`);
+  } else if (canonMatch[1] !== expectedCanon) {
+    errors.push(`${rel}: canonical mismatch: expected ${expectedCanon}, got ${canonMatch[1]}`);
+  }
+
+  // Open Graph checks on all 66 hub & app landing pages
+  if (isSixLang) {
+    for (const ogProp of ["og:title", "og:description", "og:url", "og:locale"]) {
+      if (!new RegExp(`<meta\\s+property="${ogProp}"\\s+content="[^"]+"`, "i").test(html)) {
+        errors.push(`${rel}: missing ${ogProp}`);
+      }
     }
   }
 
-  // Bidirectional hreflang check on all 10 app pages
-  if (rel.startsWith("retrohue/")) {
-    let requiredLangs = ["en", "ko", "ja", "es", "de", "zh-Hant", "x-default"];
-    if (rel.includes("/privacy/") || rel.includes("/support/")) {
-      requiredLangs = ["en", "ko", "x-default"];
-    }
-    for (const lang of requiredLangs) {
-      const re = new RegExp(`<link\\s+rel="alternate"\\s+hreflang="${lang}"\\s+href="([^"]+)"`, "i");
-      const m = html.match(re);
-      if (!m) {
-        errors.push(`${rel}: missing hreflang="${lang}"`);
+  // hreflang declarations
+  const requiredHreflangs = isSixLang
+    ? ["en", "ko", "ja", "es", "de", "zh-Hant", "x-default"]
+    : ["en", "ko", "x-default"];
+  const pageAlts = new Map();
+  for (const lang of requiredHreflangs) {
+    const re = new RegExp(`<link\\s+rel="alternate"\\s+hreflang="${lang}"\\s+href="([^"]+)"`, "i");
+    const m = html.match(re);
+    if (!m) {
+      errors.push(`${rel}: missing hreflang="${lang}"`);
+    } else {
+      const u = m[1];
+      if (!u.startsWith(SITE_ORIGIN) || !u.endsWith("/")) {
+        errors.push(`${rel}: hreflang="${lang}" URL invalid: ${u}`);
       } else {
-        const u = m[1];
-        if (!u.startsWith(SITE_ORIGIN) || !u.endsWith("/")) {
-          errors.push(`${rel}: hreflang="${lang}" URL invalid: ${u}`);
-        }
         const pathPart = u.slice(SITE_ORIGIN.length);
         if (!resolveInternalPath(pathPart, file)) {
           errors.push(`${rel}: hreflang="${lang}" target does not exist locally: ${u}`);
         }
+        pageAlts.set(lang, u);
       }
     }
-    if (RETROHUE_TRADEMARK_RE.test(html)) {
-      errors.push(`${rel}: contains forbidden third-party film/camera trademark`);
-    }
-    if (RETROHUE_IAP_RE.test(html)) {
-      errors.push(`${rel}: contains forbidden IAP/Pro/subscription/paid phrase`);
-    }
-  } else if (APP_SLUGS.some((slug) => rel.startsWith(`${slug}/`))) {
-    for (const lang of ["en-US", "ko-KR", "x-default"]) {
-      const re = new RegExp(`<link\\s+rel="alternate"\\s+hreflang="${lang}"\\s+href="([^"]+)"`, "i");
-      const m = html.match(re);
-      if (!m) {
-        errors.push(`${rel}: missing hreflang="${lang}"`);
-      } else {
-        const u = m[1];
-        if (!u.startsWith(SITE_ORIGIN) || !u.endsWith("/")) {
-          errors.push(`${rel}: hreflang="${lang}" URL invalid: ${u}`);
-        }
-        const pathPart = u.slice(SITE_ORIGIN.length);
-        if (!resolveInternalPath(pathPart, file)) {
-          errors.push(`${rel}: hreflang="${lang}" target does not exist locally: ${u}`);
+  }
+  hreflangGraph.set(expectedCanon, pageAlts);
+
+  // 6-language switcher check on all 66 hub & app landing pages
+  if (isSixLang) {
+    const swMatch = html.match(/<div\s+class="lang-switch"[^>]*>([\s\S]*?)<\/div>/i);
+    if (!swMatch) {
+      errors.push(`${rel}: missing .lang-switch`);
+    } else {
+      const swBody = swMatch[1];
+      if (!/aria-current="page"/.test(swBody)) {
+        errors.push(`${rel}: .lang-switch missing aria-current="page"`);
+      }
+      const linkMatches = [...swBody.matchAll(/<a\s+href="([^"]+)"/gi)].map((m) => m[1]);
+      if (linkMatches.length !== 5) {
+        errors.push(`${rel}: .lang-switch expected 5 alternate links, found ${linkMatches.length}`);
+      }
+      // Verify all 6 labels appear (EN, KO, JA, ES, DE, 繁中)
+      for (const lbl of ["EN", "KO", "JA", "ES", "DE", "繁中"]) {
+        if (!swBody.includes(`>${lbl}<`)) {
+          errors.push(`${rel}: .lang-switch missing label ${lbl}`);
         }
       }
     }
@@ -263,6 +326,9 @@ for (const file of htmlFiles) {
       }
       if (/"@type"\s*:\s*"HowTo"/i.test(serialized)) {
         errors.push(`${rel}: JSON-LD contains deprecated HowTo schema`);
+      }
+      if (/"@type"\s*:\s*"FAQPage"/i.test(serialized)) {
+        errors.push(`${rel}: JSON-LD contains forbidden FAQPage schema`);
       }
       if (FORBIDDEN_RE.test(serialized)) {
         errors.push(`${rel}: JSON-LD contains forbidden domain`);
@@ -328,17 +394,40 @@ for (const file of htmlFiles) {
   }
 }
 
-// 4. Verify sitemap.xml URLs exist locally & cover all required pages
+// 3.5. True bidirectional hreflang symmetry check
+for (const [srcUrl, alts] of hreflangGraph.entries()) {
+  for (const [lang, targetUrl] of alts.entries()) {
+    if (lang === "x-default") continue;
+    const targetAlts = hreflangGraph.get(targetUrl);
+    if (!targetAlts) {
+      errors.push(`hreflang symmetry: ${srcUrl} -> ${lang} (${targetUrl}) not indexed`);
+      continue;
+    }
+    const backLinks = new Set(targetAlts.values());
+    if (!backLinks.has(srcUrl)) {
+      errors.push(`hreflang symmetry broken: ${targetUrl} does not link back to ${srcUrl}`);
+    }
+  }
+}
+
+// 4. Verify sitemap.xml URLs exist locally, zero duplicates, cover all 106 required pages
 const sitemap = fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8");
 const locRegex = /<loc>([^<]+)<\/loc>/g;
 const xhtmlHrefRegex = /xhtml:link[^>]*href="([^"]+)"/g;
 const locSet = new Set();
+let locTotal = 0;
 
 for (const re of [locRegex, xhtmlHrefRegex]) {
   let m;
   while ((m = re.exec(sitemap)) !== null) {
     const url = m[1].trim();
-    if (re === locRegex) locSet.add(url);
+    if (re === locRegex) {
+      locTotal++;
+      if (locSet.has(url)) {
+        errors.push(`sitemap.xml duplicate <loc>: ${url}`);
+      }
+      locSet.add(url);
+    }
     if (!url.startsWith(SITE_ORIGIN) || !url.endsWith("/")) {
       errors.push(`sitemap.xml URL invalid or missing trailing slash: ${url}`);
       continue;
@@ -351,10 +440,7 @@ for (const re of [locRegex, xhtmlHrefRegex]) {
 }
 
 for (const reqPage of REQUIRED_PAGES) {
-  const expectedUrl =
-    reqPage === "index.html"
-      ? `${SITE_ORIGIN}/`
-      : `${SITE_ORIGIN}/${reqPage.replace(/index\.html$/, "")}`;
+  const expectedUrl = expectedCanonicalFor(reqPage);
   if (!locSet.has(expectedUrl)) {
     errors.push(`sitemap.xml missing required <loc>: ${expectedUrl}`);
   }
@@ -369,14 +455,28 @@ for (const wf of webpFiles) {
   }
 }
 
-// 6. XSS safety check on interactive scripts
+// 6. JS syntax (node --check) & XSS safety audit on EVERY .js file in firebase-hosting/public/
+for (const jsPath of jsFiles) {
+  const relJs = path.relative(ROOT, jsPath);
+  const js = fs.readFileSync(jsPath, "utf8");
+  if (XSS_RE.test(js)) {
+    errors.push(`${relJs} uses unsafe HTML injection API`);
+  }
+  try {
+    execFileSync(process.execPath, ["--check", jsPath], { stdio: "pipe" });
+  } catch (e) {
+    errors.push(`${relJs} failed node --check: ${e.message}`);
+  }
+}
+
 for (const relJs of [
   "crowngrid/challenge.js",
   "zeroslip/challenge.js",
   "loadrack/plate-calc.js",
+  "peakdeck/peakdeck-engine.js",
   "peakdeck/peakdeck-ui.js",
-  "neatloop/neatloop-ui.js",
   "neatloop/neatloop-nl1.js",
+  "neatloop/neatloop-ui.js",
   "retrohue/retrohue-engine.js",
   "retrohue/retrohue-ui.js",
 ]) {
@@ -385,9 +485,6 @@ for (const relJs of [
     errors.push(`Missing ${relJs}`);
   } else {
     const js = fs.readFileSync(jsPath, "utf8");
-    if (/innerHTML|outerHTML|insertAdjacentHTML|document\.write/i.test(js)) {
-      errors.push(`${relJs} uses unsafe HTML injection API`);
-    }
     if (relJs.endsWith("challenge.js") && (!js.includes("textContent") || !js.includes("URLSearchParams"))) {
       errors.push(`${relJs} missing URLSearchParams or safe textContent rendering`);
     }
@@ -395,12 +492,6 @@ for (const relJs of [
       errors.push(`${relJs} missing strict USD/KRW currency whitelist`);
     }
   }
-}
-if (!fs.existsSync(path.join(ROOT, "peakdeck/peakdeck-engine.js"))) {
-  errors.push("Missing peakdeck/peakdeck-engine.js");
-}
-if (!fs.existsSync(path.join(ROOT, "neatloop/neatloop-nl1.js"))) {
-  errors.push("Missing neatloop/neatloop-nl1.js");
 }
 
 // 7. GitHub Pages root portfolio & 1·2호 zero-downtime HTTP 200 preservation checks
@@ -442,7 +533,7 @@ if (!fs.existsSync(ghSitemapPath)) {
   }
 }
 const ghJs = fs.readFileSync(path.join(REPO_ROOT, "portfolio.js"), "utf8");
-if (/innerHTML|outerHTML|insertAdjacentHTML|document\.write/i.test(ghJs)) {
+if (XSS_RE.test(ghJs)) {
   errors.push("Root portfolio.js uses unsafe HTML injection API");
 }
 for (const legacyPage of [
@@ -471,12 +562,14 @@ for (const legacyPage of [
   }
 }
 
-console.log(`Checked ${htmlFiles.length} HTML pages, ${jsonLdCount} JSON-LD blocks, ${imgCount} <img> tags, ${locSet.size} sitemap <loc> entries, ${webpFiles.length} WebP screenshots.`);
+console.log(
+  `Checked ${htmlFiles.length} HTML pages, ${jsonLdCount} JSON-LD blocks, ${imgCount} <img> tags, ${locSet.size}/${locTotal} sitemap <loc> entries, ${jsFiles.length} JS files, ${webpFiles.length} WebP screenshots, app-ads.txt SHA-256 OK.`
+);
 if (warnings.length) {
   console.warn("Warnings:\n- " + warnings.join("\n- "));
 }
 if (errors.length) {
-  console.error("ERRORS:\n- " + errors.join("\n- "));
+  console.error(`ERRORS (${errors.length}):\n- ` + errors.join("\n- "));
   process.exit(1);
 }
 console.log("ALL STATIC VERIFICATION CHECKS PASSED.");

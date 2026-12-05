@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CrownGrid — 100% 免費每日皇冠皇后邏輯謎題</title>
+  <meta name="description" content="每行、每列與每個色塊放 1 頂皇冠！全球每日同步謎題、無劇透分享卡、好友計時對戰與邏輯提示—100% 免費離線。" />
+  <meta name="theme-color" content="#FBF8F3" />
+  <link rel="canonical" href="https://devluce-studio.web.app/crowngrid/zh-hant/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/crowngrid/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/crowngrid/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/crowngrid/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/crowngrid/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/crowngrid/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/crowngrid/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/crowngrid/" />
+  <link rel="icon" type="image/png" href="/crowngrid/images/favicon.png" />
+  <link rel="apple-touch-icon" href="/crowngrid/images/icon-192.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CrownGrid by DevLuce" />
+  <meta property="og:title" content="CrownGrid — 100% 免費每日皇冠皇后邏輯謎題" />
+  <meta property="og:description" content="每行、每列與每個色塊放 1 頂皇冠！全球每日同步謎題、無劇透分享卡、好友計時對戰與邏輯提示—100% 免費離線。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/crowngrid/zh-hant/" />
+  <meta property="og:image" content="https://devluce-studio.web.app/crowngrid/images/og-en.png" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="500" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CrownGrid — 100% 免費每日皇冠皇后邏輯謎題" />
+  <meta name="twitter:description" content="每行、每列與每個色塊放 1 頂皇冠！全球每日同步謎題、無劇透分享卡、好友計時對戰與邏輯提示—100% 免費離線。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/crowngrid/images/og-en.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Literata:opsz,wght@7..72,600;7..72,700&display=swap" />
+  <link rel="stylesheet" href="/crowngrid/styles.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/crowngrid/images/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/DevLuce"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/crowngrid/#app",
+      "name": "CrownGrid — 每日皇冠邏輯謎題",
+      "alternateName": "CrownGrid",
+      "identifier": "com.devluce.crowngrid",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "iOS 15.1+, Android 10+",
+      "softwareVersion": "1.0.0",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "url": "https://devluce-studio.web.app/crowngrid/zh-hant/",
+      "downloadUrl": [
+        "https://apps.apple.com/app/id6841664173",
+        "https://play.google.com/store/apps/details?id=com.devluce.crowngrid"
+      ],
+      "image": "https://devluce-studio.web.app/crowngrid/images/icon-512.png",
+      "screenshot": [
+        "https://devluce-studio.web.app/crowngrid/images/shot-en-01.webp",
+        "https://devluce-studio.web.app/crowngrid/images/shot-en-02.webp",
+        "https://devluce-studio.web.app/crowngrid/images/shot-en-03.webp",
+        "https://devluce-studio.web.app/crowngrid/images/shot-en-04.webp",
+        "https://devluce-studio.web.app/crowngrid/images/shot-en-05.webp"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/crowngrid/zh-hant/">
+        <img class="brand__icon" src="/crowngrid/images/favicon.png" alt="" width="32" height="32" />
+        <span>CrownGrid</span>
+      </a>
+      <nav class="nav-links" aria-label="CrownGrid navigation">
+        <a href="/zh-hant/">工作室首頁</a>
+        <a href="#rules">規則</a>
+        <a href="#features">特色</a>
+        <a href="#screenshots">預覽</a>
+        <a href="#faq">常見問題</a>
+        <a href="/crowngrid/privacy/">隱私權</a>
+        <a href="/crowngrid/support/">支援</a>
+        <div class="lang-switch" aria-label="切換語言">
+          <a href="/crowngrid/" hreflang="en" lang="en">EN</a>
+          <a href="/crowngrid/ko/" hreflang="ko" lang="ko">KO</a>
+          <a href="/crowngrid/ja/" hreflang="ja" lang="ja">JA</a>
+          <a href="/crowngrid/es/" hreflang="es" lang="es">ES</a>
+          <a href="/crowngrid/de/" hreflang="de" lang="de">DE</a>
+          <span class="is-active" aria-current="page">繁中</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div id="challenge-root" aria-live="polite"></div>
+
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <div class="hero__app-lockup">
+            <img class="hero__icon" src="/crowngrid/images/icon-192.png" alt="CrownGrid — 每日皇冠邏輯謎題" width="192" height="192" fetchpriority="high" />
+            <div>
+              <div class="hero__meta-title">CrownGrid — 每日皇冠邏輯謎題</div>
+              <div class="hero__meta-sub">DevLuce · iOS 15.1+ 與 Android 10+</div>
+            </div>
+          </div>
+
+          <h1>每個色塊一頂皇冠。每天 1 分鐘純粹邏輯謎題。</h1>
+          <p class="lead">在每一橫列、直行與色塊中恰好放入 1 頂皇冠，且彼此不可相鄰（包含對角線）。挑戰全球同步每日盤面，分享無劇透成績卡並與好友計時對戰——100% 免費離線。</p>
+
+          <ul class="spec-checks">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>100% 免費 ($0)</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>保證唯一解數學驗證</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>100% 離線暢玩</span></li>
+          </ul>
+
+          <div id="download" class="btn-group">
+            <a class="btn btn--primary" href="https://apps.apple.com/app/id6841664173" rel="noopener noreferrer"><svg class="btn__svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg><span>前往 App Store 下載</span></a>
+            <a class="btn btn--secondary" href="https://play.google.com/store/apps/details?id=com.devluce.crowngrid" rel="noopener noreferrer"><svg class="btn__svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.5.8-.5 1.4v16.8c0 .6.2 1.1.5 1.4l.1.1 9.4-9.4v-.2L3.7 2.1l-.1.1zm12.6 12.6-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1zm-12.5 7 9.9-5.6-3.2-3.2-6.7 8.8zm0-19.6 6.7 8.8 3.2-3.2-9.9-5.6z"/></svg><span>前往 Google Play 下載</span></a>
+          </div>
+
+          <p class="launch-note">CrownGrid（com.devluce.crowngrid）已於 Apple App Store（iOS 15.1+）與 Google Play（Android 10+）正式上架。100% 免費零付費牆，前 3 局完全無插頁廣告。</p>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__showcase">
+            <div class="hero__phone-frame">
+              <img src="/crowngrid/images/shot-en-01.webp" alt="CrownGrid screenshot 1" width="540" height="1174" fetchpriority="high" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="geo-direct-answer">
+      <div class="container">
+        <div class="geo-answer">
+          <h2 id="geo-direct-answer">什麼是 CrownGrid？</h2>
+          <p>CrownGrid（com.devluce.crowngrid）是一款 100% 免費的 iOS 與 Android 每日皇后邏輯謎題 App，支援無劇透成績分享卡、免帳號好友計時挑戰連結與離線遊玩。平日 7×7、週末 8×8 每一盤面皆經過數學驗證保證唯一解。</p>
+          <p>前 3 局完全無插頁廣告，標配無限次免費復原（Undo）、拖曳批次標記 X、可選自動 X 排除與 6 步驟邏輯解說提示。另提供暖羊皮紙淺色、絲絨石板深色與 8 種色盲輔助花紋（A–H 標記）。</p>
+
+          <div class="stats-strip">
+            <div class="stat-box"><div class="stat-box__val stat-box__val--gold">100%</div><div class="stat-box__label">每盤面保證唯一解</div></div>
+            <div class="stat-box"><div class="stat-box__val">6 步驟</div><div class="stat-box__label">說明理由的邏輯提示</div></div>
+            <div class="stat-box"><div class="stat-box__val">$0</div><div class="stat-box__label">100% 免費・零付費牆</div></div>
+            <div class="stat-box"><div class="stat-box__val">免帳號</div><div class="stat-box__label">離線暢玩與好友對戰</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="rules" class="section section--border" aria-labelledby="rules-heading">
+      <div class="container rules-split">
+        <div>
+          <h2 id="rules-heading">3 秒學會規則，全憑純邏輯解開。</h2>
+          <p class="lead">不靠猜測、不必計算，只要三個直覺規則即可解開每一盤。</p>
+          <div class="rule-ledger">
+            <div class="rule-row">
+              <span class="rule-row__num tabular">01</span>
+              <div><h3>每行、每列與每個色塊 1 頂皇冠</h3><p>每一橫列、每一直行與每一個粗框色塊中，都恰好放置 1 頂皇冠。</p></div>
+            </div>
+            <div class="rule-row">
+              <span class="rule-row__num tabular">02</span>
+              <div><h3>皇冠不可相鄰（含對角線）</h3><p>兩頂皇冠不能上下左右或斜角相鄰；放上皇冠即排除周圍 8 格。</p></div>
+            </div>
+            <div class="rule-row">
+              <span class="rule-row__num tabular">03</span>
+              <div><h3>數學驗證唯一解</h3><p>平日 7×7、週末 8×8 每日題與 5×5–8×8 練習題全數確保只有唯一正解。</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="board-demo" role="region" aria-label="4×4 範例 · 唯一正解">
+          <div class="board-demo__head">
+            <span>4×4 範例 · 唯一正解</span>
+            <span class="tabular">4 頂皇冠</span>
+          </div>
+          <div class="mini-board" aria-label="4x4 CrownGrid">
+            <div class="mini-cell mini-cell--peach"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <div class="mini-cell mini-cell--peach mini-cell--b-bottom"><span class="mini-cell__crown" role="img" aria-label="Crown"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 18h18v2H3v-2zm0-2 2-9 5 4 2-6 2 6 5-4 2 9H3z"/></svg></span></div>
+            <div class="mini-cell mini-cell--peach mini-cell--b-right mini-cell--b-bottom"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <div class="mini-cell mini-cell--sky"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <div class="mini-cell mini-cell--peach mini-cell--b-right mini-cell--b-bottom"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <div class="mini-cell mini-cell--sage mini-cell--b-right"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <div class="mini-cell mini-cell--sky mini-cell--b-bottom"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <div class="mini-cell mini-cell--sky"><span class="mini-cell__crown" role="img" aria-label="Crown"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 18h18v2H3v-2zm0-2 2-9 5 4 2-6 2 6 5-4 2 9H3z"/></svg></span></div>
+            <div class="mini-cell mini-cell--sage"><span class="mini-cell__crown" role="img" aria-label="Crown"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 18h18v2H3v-2zm0-2 2-9 5 4 2-6 2 6 5-4 2 9H3z"/></svg></span></div>
+            <div class="mini-cell mini-cell--sage mini-cell--b-right mini-cell--b-bottom"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <div class="mini-cell mini-cell--lavender mini-cell--b-right"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <div class="mini-cell mini-cell--sky mini-cell--b-bottom"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <div class="mini-cell mini-cell--sage mini-cell--b-right"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <div class="mini-cell mini-cell--lavender"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <div class="mini-cell mini-cell--lavender"><span class="mini-cell__crown" role="img" aria-label="Crown"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 18h18v2H3v-2zm0-2 2-9 5 4 2-6 2 6 5-4 2 9H3z"/></svg></span></div>
+            <div class="mini-cell mini-cell--lavender"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
+            <svg class="mini-board__borders" viewBox="0 0 400 400" fill="none" aria-hidden="true"><path d="M300 0V100H100V200H0M200 100V300H100V400M200 200H300V300H400" stroke="#121418" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter"/></svg>
+          </div>
+          <p class="board-demo__caption">每行、每列與柔和色塊各 1 頂皇冠，彼此零接觸。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section section--border" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="features-heading">專為順暢日常推理打造</h2>
+          <p>細緻觸控手感、會教學的提示與護眼配色，讓每天 1 分鐘動腦更享受。</p>
+        </div>
+
+        <div class="feature-bento">
+          <article class="feature-bento__item feature-bento__item--accent">
+            <div class="feature-bento__head"><span class="feature-bento__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/></svg></span><span class="feature-bento__meta">流暢觸控</span></div>
+            <h3>拖曳批次標記 X 與無限次免費復原</h3>
+            <p>單指滑過空格一次標記多個 X，自由切換自動 X 排除，並隨時使用永遠免費的無限復原（Undo）。</p>
+          </article>
+          <article class="feature-bento__item">
+            <div class="feature-bento__head"><span class="feature-bento__icon feature-bento__icon--slate" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></svg></span><span class="feature-bento__meta">6 步驟推理引擎</span></div>
+            <h3>不只給位置，更說明「為什麼」</h3>
+            <p>卡關時高光關鍵色塊或行列，用一句清晰的推理說明為何此格必然成立，越玩越上手。</p>
+          </article>
+          <article class="feature-bento__item">
+            <div class="feature-bento__head"><span class="feature-bento__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4"/><path d="m15.4 6.5-6.8 4"/></svg></span><span class="feature-bento__meta">免帳號分享循環</span></div>
+            <h3>無劇透分享卡與好友計時對戰</h3>
+            <p>一鍵匯出表情符號或 9:16 成績卡而不洩露答案，寄出 ?d=42&amp;t=48 連結即可邀好友挑戰同一盤面與紀錄。</p>
+          </article>
+          <article class="feature-bento__item">
+            <div class="feature-bento__head"><span class="feature-bento__icon feature-bento__icon--slate" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="feature-bento__meta">護眼舒適 · 100% 免費</span></div>
+            <h3>深色模式・色盲花紋・低干擾廣告</h3>
+            <p>自由切換暖羊皮紙淺色、絲絨石板深色與 8 種色盲輔助花紋（A–H）。前 3 局無插頁廣告。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="screenshots" class="section section--slate" aria-labelledby="screenshots-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="screenshots-heading">CrownGrid 介面預覽</h2>
+          <p>清晰 2.5pt 色塊邊框、滑順拖曳標記與無劇透 9:16 成績卡。</p>
+        </div>
+
+        <div class="gallery">
+          <figure class="shot-card">
+            <img src="/crowngrid/images/shot-en-01.webp" alt="CrownGrid screenshot 1" width="540" height="1174" loading="lazy" />
+            <figcaption>1. 全球每日盤面：平日 7×7、週末 8×8 同步挑戰。</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="/crowngrid/images/shot-en-02.webp" alt="CrownGrid screenshot 2" width="540" height="1174" loading="lazy" />
+            <figcaption>2. 順手操作：拖曳批次 X、自動 X 與無限免費復原。</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="/crowngrid/images/shot-en-03.webp" alt="CrownGrid screenshot 3" width="540" height="1174" loading="lazy" />
+            <figcaption>3. 分享與對戰：一鍵無劇透 9:16 卡片與好友計時連結。</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="/crowngrid/images/shot-en-04.webp" alt="CrownGrid screenshot 4" width="540" height="1174" loading="lazy" />
+            <figcaption>4. 邏輯解說提示：高光關鍵色塊與行列並解釋推論。</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="/crowngrid/images/shot-en-05.webp" alt="CrownGrid screenshot 5" width="540" height="1174" loading="lazy" />
+            <figcaption>5. 護眼 100% 免費：絲絨深色、色盲花紋、完全離線。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section--border" aria-labelledby="faq-heading">
+      <div class="container container--prose">
+        <div class="section-header">
+          <h2 id="faq-heading">常見問題</h2>
+          <p>關於規則、好友挑戰、離線模式與 100% 免費營運的完整解答。</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>CrownGrid 怎麼玩？</summary>
+            <div class="faq-item__body"><p>在每一橫列、每一直行與每個色塊放置恰好 1 頂皇冠，且皇冠之間不可在上下左右或斜角相鄰。每道題皆經唯一解驗證。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>CrownGrid 是完全免費的嗎？</summary>
+            <div class="faq-item__body"><p>是的，100% 免費且零付費牆。前 3 局無插頁廣告，額外提示、歷史題庫與棋盤主題皆可自願觀看短廣告免費解鎖。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>免帳號好友計時挑戰連結如何運作？</summary>
+            <div class="faq-item__body"><p>每日謎題會依日期編號在手機本機決定性生成。打開 ?d=42&amp;t=48 連結即可查看好友通關秒數並開啟完全相同的每日 #42 盤面。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>可以離線遊玩並支援色盲輔助嗎？</summary>
+            <div class="faq-item__body"><p>可以。每日題、5×5–8×8 練習與本機 SQLite 自動存檔皆 100% 離線運作，設定中可開啟深色模式與 8 種花紋（A–H）。</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h2>準備好開始每天 1 分鐘的邏輯儀式了嗎？</h2>
+            <p>立即至 App Store 與 Google Play 100% 免費下載 CrownGrid（com.devluce.crowngrid）。</p>
+          </div>
+          <div class="btn-group">
+            <a class="btn btn--gold" href="https://apps.apple.com/app/id6841664173" rel="noopener noreferrer">前往 App Store 下載</a>
+            <a class="btn btn--slate-ghost" href="https://play.google.com/store/apps/details?id=com.devluce.crowngrid" rel="noopener noreferrer">前往 Google Play 下載</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <span class="site-footer__brand">CrownGrid by DevLuce</span>
+          <p style="margin-top: 6px; margin-bottom: 0;">每日 1 分鐘皇冠邏輯謎題 · 唯一解驗證 · 100% 免費。</p>
+        </div>
+        <div class="site-footer__links">
+          <a href="/zh-hant/">工作室首頁</a>
+          <a href="/crowngrid/" hreflang="en" lang="en">English</a>
+          <a href="/crowngrid/ko/" hreflang="ko" lang="ko">한국어</a>
+          <a href="/crowngrid/ja/" hreflang="ja" lang="ja">日本語</a>
+          <a href="/crowngrid/es/" hreflang="es" lang="es">Español</a>
+          <a href="/crowngrid/de/" hreflang="de" lang="de">Deutsch</a>
+          <a href="https://apps.apple.com/app/id6841664173" rel="noopener noreferrer">App Store</a>
+          <a href="https://play.google.com/store/apps/details?id=com.devluce.crowngrid" rel="noopener noreferrer">Google Play</a>
+          <a href="/crowngrid/privacy/">隱私權政策</a>
+          <a href="/crowngrid/support/">支援與常見問題</a>
+        </div>
+      </div>
+      <div class="site-footer__copy">
+        <span>© 2026 DevLuce Studio. 保留所有權利。</span>
+        <span>聯絡支援: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/crowngrid/challenge.js" defer></script>
+</body>
+</html>

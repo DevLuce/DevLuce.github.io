@@ -8,7 +8,17 @@
 
   var root = document.getElementById("peakdeck-demo");
   if (!root) return;
-  var lang = root.getAttribute("data-lang") === "ko" ? "ko" : "en";
+  function resolveLang(raw) {
+    var l = String(raw || "en").toLowerCase();
+    if (l.indexOf("ko") === 0) return "ko";
+    if (l.indexOf("ja") === 0) return "ja";
+    if (l.indexOf("es") === 0) return "es";
+    if (l.indexOf("de") === 0) return "de";
+    if (l.indexOf("zh") === 0) return "zh-hant";
+    return "en";
+  }
+
+  var lang = resolveLang(root.getAttribute("data-lang") || document.documentElement.lang);
 
   var COPY = {
     en: {
@@ -33,8 +43,52 @@
       },
       stuck: "이동할 카드가 없습니다 — '데일리 다시 풀기'를 눌러 100% 해답 보장 공정 덱에 재도전하세요!",
     },
+    ja: {
+      dailyPrefix: "デイリー #",
+      scorePrefix: "スコア ",
+      chainSuffix: " 連鎖",
+      undoLabel: "やり直し",
+      wildLabel: "ワイルド",
+      win: function (score, streak, stock) {
+        return "ピーククリア！スコア " + score + " · 最大連鎖 " + streak + " · 残りストック " + stock;
+      },
+      stuck: "動かせるカードがありません — 「デイリー再挑戦」で100%解法保証デッキに再挑戦しよう！",
+    },
+    es: {
+      dailyPrefix: "Diario #",
+      scorePrefix: "Puntos ",
+      chainSuffix: " Racha",
+      undoLabel: "Deshacer",
+      wildLabel: "Comodín",
+      win: function (score, streak, stock) {
+        return "¡Picos despejados! Puntos " + score + " · Racha máx. " + streak + " · Mazo " + stock;
+      },
+      stuck: "Sin movimientos — toca Reiniciar Reto Diario para reintentar esta baraja 100 % resoluble.",
+    },
+    de: {
+      dailyPrefix: "Tages-Seed #",
+      scorePrefix: "Punkte ",
+      chainSuffix: " Kombo",
+      undoLabel: "Zurück",
+      wildLabel: "Joker",
+      win: function (score, streak, stock) {
+        return "Gipfel geräumt! Punkte " + score + " · Max-Kombo " + streak + " · Stapel " + stock;
+      },
+      stuck: "Keine Züge mehr — tippe auf Tages-Seed neu starten für einen neuen Versuch dieses 100 % lösbaren Decks!",
+    },
+    "zh-hant": {
+      dailyPrefix: "每日 #",
+      scorePrefix: "分數 ",
+      chainSuffix: " 連擊",
+      undoLabel: "復原",
+      wildLabel: "萬用牌",
+      win: function (score, streak, stock) {
+        return "三峰全清！分數 " + score + " · 最高連擊 " + streak + " · 剩餘底牌 " + stock;
+      },
+      stuck: "已無可出卡牌 — 點擊「重玩每日種子」再次挑戰這副 100% 必有解的公平牌局！",
+    },
   };
-  var t = COPY[lang];
+  var t = COPY[lang] || COPY.en;
 
   function rankLabel(r) {
     return r === 1 ? "A" : r === 11 ? "J" : r === 12 ? "Q" : r === 13 ? "K" : String(r);

@@ -3,26 +3,36 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>NeatLoop — 무료 방별 맞춤 청소 주기 생성기</title>
-  <meta name="description" content="원룸·신혼·패밀리 맞춤 방별 청소 주기를 무료로 생성하고 오프라인 NL1 코드로 NeatLoop 앱에 바로 가져오세요. 방 무제한·구독 0원." />
+  <title>NeatLoop — 무료 방별 맞춤 청소 주기 생성기 &amp; 15분 청소 루틴</title>
+  <meta name="description" content="원룸·신혼·패밀리 방별 청소 주기표를 무료로 만들고 NL1: 코드로 앱에 1탭 가져오기 하세요. 죄책감 없는 15분 자동 청소 스프린트 오프라인 앱." />
   <meta name="theme-color" content="#F6F4EE" />
   <link rel="canonical" href="https://devluce-studio.web.app/neatloop/ko/" />
-  <link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/neatloop/" />
-  <link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/neatloop/ko/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/neatloop/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/neatloop/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/neatloop/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/neatloop/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/neatloop/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/neatloop/zh-hant/" />
   <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/" />
   <link rel="icon" type="image/png" href="/assets/icons/neatloop-192.png" />
   <link rel="apple-touch-icon" href="/assets/icons/neatloop-192.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="DevLuce App Studio" />
-  <meta property="og:title" content="NeatLoop — 무료 방별 맞춤 청소 주기 생성기" />
-  <meta property="og:description" content="방 무제한·구독 0원·5·15·30분 자동 청소 스프린트·무료 휴가 일시정지·오프라인 NL1 코드 즉시 생성." />
+  <meta property="og:title" content="NeatLoop — 무료 방별 맞춤 청소 주기 생성기 &amp; 15분 청소 루틴" />
+  <meta property="og:description" content="원룸·신혼·패밀리 방별 청소 주기표를 무료로 만들고 NL1: 코드로 앱에 1탭 가져오기 하세요. 죄책감 없는 15분 자동 청소 스프린트 오프라인 앱." />
   <meta property="og:url" content="https://devluce-studio.web.app/neatloop/ko/" />
   <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/neatloop.png" />
   <meta property="og:image:width" content="512" />
   <meta property="og:image:height" content="512" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="NeatLoop — 무료 방별 맞춤 청소 주기 생성기" />
-  <meta name="twitter:description" content="원룸·신혼·패밀리 방별 청소 주기를 브라우저에서 바로 만들고 오프라인 NL1 코드로 가져오세요." />
+  <meta name="twitter:title" content="NeatLoop — 무료 방별 맞춤 청소 주기 생성기 &amp; 15분 청소 루틴" />
+  <meta name="twitter:description" content="원룸·신혼·패밀리 방별 청소 주기표를 무료로 만들고 NL1: 코드로 앱에 1탭 가져오기 하세요. 죄책감 없는 15분 자동 청소 스프린트 오프라인 앱." />
   <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/neatloop.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -30,63 +40,85 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="/neatloop/styles.css" />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://devluce-studio.web.app/#organization",
-        "name": "DevLuce",
-        "url": "https://devluce-studio.web.app/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://devluce-studio.web.app/assets/icons/neatloop.png",
-          "width": 512,
-          "height": 512
-        },
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "contactType": "customer support",
-          "email": "whchoi000@gmail.com",
-          "availableLanguage": ["ko", "en"]
-        }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/assets/icons/neatloop.png",
+        "width": 512,
+        "height": 512
       },
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://devluce-studio.web.app/neatloop/#app",
-        "name": "NeatLoop",
-        "applicationCategory": "LifestyleApplication",
-        "operatingSystem": "iOS 15.1+, Android 10+",
-        "url": "https://devluce-studio.web.app/neatloop/ko/",
-        "image": "https://devluce-studio.web.app/assets/icons/neatloop.png",
-        "inLanguage": ["ko", "en", "ja", "es", "de", "zh-Hant"],
-        "offers": {
-          "@type": "Offer",
-          "name": "100% 무료 (구독·인앱 결제 없음)",
-          "price": "0",
-          "priceCurrency": "KRW"
-        },
-        "description": "방 개수 무제한, 구독 0원, 5·15·30분 자동 청소 스프린트, 무료 휴가 일시정지, 오프라인 NL1 청소표 코드를 지원하는 6개 언어 청소 주기 트래커.",
-        "publisher": { "@id": "https://devluce-studio.web.app/#organization" }
-      },
-      {
-        "@type": "WebApplication",
-        "@id": "https://devluce-studio.web.app/neatloop/ko/#webtool",
-        "name": "NeatLoop 방별 맞춤 청소 주기 생성기",
-        "applicationCategory": "LifestyleApplication",
-        "operatingSystem": "All",
-        "browserRequirements": "Requires JavaScript",
-        "url": "https://devluce-studio.web.app/neatloop/ko/",
-        "offers": {
-          "@type": "Offer",
-          "name": "100% 무료 웹 청소 주기 생성기",
-          "price": "0",
-          "priceCurrency": "KRW"
-        },
-        "description": "원룸·신혼·패밀리 맞춤 방별 청소 주기를 생성하고 NeatLoop 앱과 비트 동일한 NL1 오프라인 코드를 출력하는 무료 웹 도구."
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
       }
-    ]
-  }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/neatloop/#app",
+      "name": "NeatLoop — 청소 루틴 & 집안일 관리",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "iOS 15.1+, Android 10+",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "url": "https://devluce-studio.web.app/neatloop/ko/",
+      "image": "https://devluce-studio.web.app/assets/icons/neatloop.png",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "원룸·신혼·패밀리 방별 청소 주기표를 무료로 만들고 NL1: 코드로 앱에 1탭 가져오기 하세요. 죄책감 없는 15분 자동 청소 스프린트 오프라인 앱.",
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/neatloop/ko/#webtool",
+      "name": "NeatLoop 무료 방별 청소 주기 생성기",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "url": "https://devluce-studio.web.app/neatloop/ko/",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "원룸·신혼·패밀리 방별 청소 주기표를 무료로 만들고 NL1: 코드로 앱에 1탭 가져오기 하세요. 죄책감 없는 15분 자동 청소 스프린트 오프라인 앱."
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -95,17 +127,21 @@
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="/neatloop/ko/">
-        <img class="brand__icon" src="/assets/icons/neatloop-192.png" alt="NeatLoop 아이콘" width="192" height="192" />
+        <img class="brand__icon" src="/assets/icons/neatloop-192.png" alt="NeatLoop icon" width="192" height="192" />
         <span>NeatLoop</span>
       </a>
-      <nav class="nav-links" aria-label="NeatLoop 메뉴">
-        <a href="/">스튜디오 홈</a>
-        <a href="/neatloop/ko/" aria-current="page">청소 주기 생성기</a>
+      <nav class="nav-links" aria-label="NeatLoop navigation">
+        <a href="/ko/">스튜디오 허브</a>
+        <a href="/neatloop/ko/" aria-current="page">청소표 생성기</a>
         <a href="/neatloop/ko/privacy/">개인정보처리방침</a>
         <a href="/neatloop/ko/support/">고객지원</a>
         <div class="lang-switch" aria-label="언어 전환">
-          <a href="/neatloop/" hreflang="en-US" lang="en">EN</a>
-          <span class="is-active" aria-current="true">KR</span>
+          <a href="/neatloop/" hreflang="en" lang="en">EN</a>
+          <span class="is-active" aria-current="page">KO</span>
+          <a href="/neatloop/ja/" hreflang="ja" lang="ja">JA</a>
+          <a href="/neatloop/es/" hreflang="es" lang="es">ES</a>
+          <a href="/neatloop/de/" hreflang="de" lang="de">DE</a>
+          <a href="/neatloop/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
         </div>
       </nav>
     </div>
@@ -116,57 +152,53 @@
       <div class="container">
         <div class="hero-card">
           <div class="status-row">
-            <span class="badge badge--tf">TestFlight &middot; iOS &amp; Android</span>
-            <span class="badge badge--euc">100% 무료 &middot; 오프라인</span>
+            <span class="badge badge--tf">TestFlight · iOS &amp; Android</span>
+            <span class="badge badge--euc">100% 무료 · 오프라인</span>
             <span class="badge">6개 언어 네이티브</span>
           </div>
-          <h1>원룸&middot;신혼&middot;패밀리 방별 맞춤 청소 주기 생성기</h1>
-          <p class="lead">
-            <strong>NeatLoop</strong>은 방 개수 무제한, 구독 0원, 5&middot;15&middot;30분 1탭 자동 청소 스프린트, 무료 휴가 일시정지, 6개 언어 네이티브를 지원하는 100% 오프라인 청소 주기 트래커입니다. 아래에서 원룸&middot;신혼&middot;패밀리 프리셋을 고르고 방별 청소 주기를 조정하면 앱과 비트 동일한 <code>NL1:</code> 오프라인 코드를 즉시 받아 바로 가져올 수 있습니다.
-          </p>
+          <h1>무료 방별 청소 주기 생성기 &amp; 죄책감 없는 집안일 트래커</h1>
+          <p class="lead">NeatLoop은 방 개수 무제한, 5·15·30분 1탭 자동 청소 스프린트, 무료 휴가 일시정지를 제공하는 100% 무료 오프라인 집안일 트래커입니다. 아래에서 원룸·신혼·패밀리 프리셋을 고르고 주기를 맞춘 뒤 오프라인 NL1: 코드를 앱으로 바로 가져오세요.</p>
           <ul class="pill-list">
-            <li>방 무제한 (0원)</li>
-            <li>5&middot;15&middot;30분 자동 스프린트</li>
+            <li>방·과제 무제한 ($0)</li>
+            <li>5·15·30분 자동 스프린트</li>
             <li>무료 휴가 일시정지</li>
-            <li>6개 언어 네이티브</li>
+            <li>6개 언어 지원</li>
             <li>오프라인 NL1 코드 연동</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section id="neatloop-generator" class="generator-section" data-lang="ko" aria-label="방별 맞춤 청소 주기 생성기">
+    <section id="neatloop-generator" class="generator-section" data-lang="ko" aria-label="NeatLoop 무료 방별 청소 주기 생성기">
       <div class="container">
         <div class="generator">
           <div class="panel">
-            <h2>1. 우리 집 방별 청소 주기 조정</h2>
-            <div class="preset-tabs" role="group" aria-label="주거 형태 프리셋">
+            <h2>1. 우리 집 청소 주기표 맞춤 설정</h2>
+            <div class="preset-tabs" role="group">
               <button type="button" class="preset-btn active" data-preset="studio" aria-pressed="true">
                 <strong>원룸 / 1인가구</strong>
-                <span>4개 방 &middot; 16개 과제</span>
+                <span>4개 방 · 16과제</span>
               </button>
               <button type="button" class="preset-btn" data-preset="couple" aria-pressed="false">
                 <strong>신혼 / 2인가구</strong>
-                <span>5개 방 &middot; 26개 과제</span>
+                <span>5개 방 · 26과제</span>
               </button>
               <button type="button" class="preset-btn" data-preset="family" aria-pressed="false">
-                <strong>패밀리 / 하우스</strong>
-                <span>7개 방 &middot; 40개 과제</span>
+                <strong>패밀리 / 아파트</strong>
+                <span>7개 방 · 40과제</span>
               </button>
             </div>
             <div id="rooms-container"></div>
           </div>
 
           <div class="panel panel--sticky">
-            <h2>2. 오프라인 NL1 청소표 코드</h2>
-            <p class="lead" style="font-size:0.9rem;margin-bottom:10px;">
-              NeatLoop 모바일 앱과 비트 동일하게 생성됩니다. 표준 과제 키는 가족&middot;룸메이트 기기의 언어로 자동 번역됩니다 (KO, EN, JA, ES, DE, ZH-Hant).
-            </p>
+            <h2>2. 오프라인 NL1 청소표 코드 발급</h2>
+            <p class="lead" style="font-size:0.9rem;margin-bottom:10px;">NeatLoop 모바일 앱과 비트 단위로 동일한 코드가 생성됩니다. 표준 과제 키는 기기 언어(EN·KO·JA·ES·DE·ZH-Hant)에 맞춰 자동 번역됩니다.</p>
             <p id="summary-line" class="summary-line"></p>
-            <textarea id="nl1-output" class="code-box" readonly aria-label="NL1 청소표 코드"></textarea>
+            <textarea id="nl1-output" class="code-box" readonly aria-label="NL1 schedule code"></textarea>
             <div class="actions">
-              <button type="button" id="copy-btn" class="btn btn--primary">NL1 코드 복사하기</button>
-              <a id="deeplink-btn" class="btn btn--sky" href="neatloop://import">NeatLoop 앱에서 바로 열기</a>
+              <button type="button" id="copy-btn" class="btn btn--primary">NL1 코드 복사</button>
+              <a id="deeplink-btn" class="btn btn--sky" href="neatloop://import">NeatLoop 앱에서 열기</a>
             </div>
             <p id="copy-status" class="status-note" role="status" aria-live="polite"></p>
           </div>
@@ -176,19 +208,19 @@
 
     <section class="section" aria-labelledby="features-heading">
       <div class="container">
-        <h2 id="features-heading">죄책감 없는 차분한 집안 관리</h2>
+        <h2 id="features-heading">빨간 경고 없는 차분한 집안일 관리</h2>
         <div class="feature-grid">
           <article class="feature-card">
-            <h3>죄책감 0% 세라믹 물결 탱크</h3>
-            <p>밀려도 빨간 경고 대신 부드러운 유칼립투스 민트에서 웜 앰버&middot;클레이 톤으로 차분하게 오늘 5분 리셋만 제안합니다.</p>
+            <h3>죄책감 제로 · 세라믹 물결 청결도</h3>
+            <p>유칼립투스 민트에서 웜 허니·소프트 클레이로 부드럽게 변하며 빨간 밀림 경고 대신 가벼운 리셋을 제안합니다.</p>
           </article>
           <article class="feature-card">
-            <h3>5&middot;15&middot;30분 1탭 자동 청소 스프린트</h3>
-            <p>가용 시간을 선택하면 같은 방 동선으로 가장 시급한 과제를 자동 묶어 왔다 갔다 없이 집중 정리할 수 있습니다.</p>
+            <h3>1탭 5 · 15 · 30분 자동 청소 스프린트</h3>
+            <p>남은 시간만 고르면 방별 동선을 최소화해 지금 가장 필요한 집안일을 자동으로 묶어 안내합니다.</p>
           </article>
           <article class="feature-card">
-            <h3>서버 0원 &middot; 100% 로컬 프라이버시</h3>
-            <p>로그인 없이 기기에만 저장되며 무료 JSON 백업과 NL1 공유 코드로 언제든 안전하게 옮길 수 있습니다.</p>
+            <h3>100% 로컬 프라이버시</h3>
+            <p>회원가입과 외부 서버 없이 기기 로컬에 저장되며 무료 JSON 백업과 오프라인 NL1 코드를 지원합니다.</p>
           </article>
         </div>
       </div>
@@ -200,14 +232,18 @@
       <div class="site-footer__grid">
         <div class="site-footer__brand">NeatLoop by DevLuce</div>
         <div class="site-footer__links">
-          <a href="/">DevLuce Studio</a>
-          <a href="/neatloop/">English Generator</a>
+          <a href="/ko/">스튜디오 허브</a>
+          <a href="/neatloop/" hreflang="en" lang="en">English</a>
+          <a href="/neatloop/ja/" hreflang="ja" lang="ja">日本語</a>
+          <a href="/neatloop/es/" hreflang="es" lang="es">Español</a>
+          <a href="/neatloop/de/" hreflang="de" lang="de">Deutsch</a>
+          <a href="/neatloop/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
           <a href="/neatloop/ko/privacy/">개인정보처리방침</a>
           <a href="/neatloop/ko/support/">고객지원</a>
         </div>
       </div>
       <div class="site-footer__copy">
-        <span>&copy; 2026 DevLuce. All rights reserved.</span>
+        <span>© 2026 DevLuce Studio. All rights reserved.</span>
         <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
       </div>
     </div>

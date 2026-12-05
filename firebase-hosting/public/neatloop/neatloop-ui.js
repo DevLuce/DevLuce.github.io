@@ -27,12 +27,54 @@
       minSuffix: '\ubd84',
       cycleAriaPrefix: '\uccad\uc18c \uc8fc\uae30(\uc77c) - ',
     },
+    ja: {
+      copiedMsg: 'NL1コードをコピーしました！NeatLoop → 設定 → NL1コード読み込みに貼り付けてください。',
+      copyFailMsg: 'コピーに失敗しました。上のNL1コード欄を選択して手動コピーしてください。',
+      summaryTpl: '{rooms}部屋 \u00b7 {tasks}タスク \u00b7 合計約{mins}分',
+      daysSuffix: '日周期',
+      minSuffix: '分',
+      cycleAriaPrefix: '掃除周期（日） - ',
+    },
+    es: {
+      copiedMsg: '¡Código NL1 copiado! Pégalo en NeatLoop -> Ajustes -> Importar código NL1.',
+      copyFailMsg: 'No se pudo copiar. Selecciona el cuadro NL1 de arriba y cópialo manualmente.',
+      summaryTpl: '{rooms} cuartos \u00b7 {tasks} tareas \u00b7 {mins} min estimados',
+      daysSuffix: 'd ciclo',
+      minSuffix: 'min',
+      cycleAriaPrefix: 'Días de ciclo para ',
+    },
+    de: {
+      copiedMsg: 'NL1-Code kopiert! In NeatLoop -> Einstellungen -> NL1-Code importieren einfügen.',
+      copyFailMsg: 'Kopieren fehlgeschlagen. Markiere das NL1-Feld oben und kopiere den Code manuell.',
+      summaryTpl: '{rooms} Räume \u00b7 {tasks} Aufgaben \u00b7 ca. {mins} Min gesamt',
+      daysSuffix: 'T Zyklus',
+      minSuffix: 'Min',
+      cycleAriaPrefix: 'Zyklustage für ',
+    },
+    'zh-hant': {
+      copiedMsg: '已複製 NL1 代碼！請開啟 NeatLoop → 設定 → 匯入 NL1 代碼貼上。',
+      copyFailMsg: '複製失敗，請手動選取上方 NL1 代碼欄位複製。',
+      summaryTpl: '{rooms} 個房間 \u00b7 {tasks} 項家事 \u00b7 預估共 {mins} 分鐘',
+      daysSuffix: '天週期',
+      minSuffix: '分',
+      cycleAriaPrefix: '清潔週期（天） - ',
+    },
   };
+
+  function resolveLang(raw) {
+    var l = String(raw || 'en').toLowerCase();
+    if (l.indexOf('ko') === 0) return 'ko';
+    if (l.indexOf('ja') === 0) return 'ja';
+    if (l.indexOf('es') === 0) return 'es';
+    if (l.indexOf('de') === 0) return 'de';
+    if (l.indexOf('zh') === 0) return 'zh-hant';
+    return 'en';
+  }
 
   var params = new URLSearchParams(window.location.search);
   var attrLang = root.getAttribute('data-lang');
   var queryLang = params.get('lang');
-  var lang = queryLang === 'ko' || (!queryLang && attrLang === 'ko') ? 'ko' : 'en';
+  var lang = resolveLang(queryLang || attrLang || document.documentElement.lang);
   var dict = I18N[lang] || I18N.en;
 
   var activePreset = 'studio';

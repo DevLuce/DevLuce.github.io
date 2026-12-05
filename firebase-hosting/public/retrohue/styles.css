@@ -1249,3 +1249,12 @@ html[data-theme="light"] .quartz-chip {
     animation-duration: 0.01ms !important;
   }
 }
+
+/* 6-Language Switcher 390px Responsive Overrides */
+.lang-switch { flex-wrap: wrap; max-width: 100%; }
+.lang-switch a, .lang-switch span { white-space: nowrap; line-height: 1.2; }
+.lang-switch [aria-current="page"] { background: var(--accent-amber); color: var(--accent-amber-ink); }
+@media (max-width: 640px) {
+  .lang-switch { margin-left: 0; padding: 2px; gap: 1px; }
+  .lang-switch a, .lang-switch span { font-size: 0.7rem; padding: 4px 6px; }
+}

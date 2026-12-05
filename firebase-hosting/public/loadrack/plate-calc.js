@@ -56,6 +56,7 @@
       stageBar: "BAR",
       stageWork: "WORK",
       repsUnit: (r) => `${r} reps`,
+      repBtn: (r) => `${r}R`,
       workingLabel: "Working Set Target",
       dbLabel: (on) => (on ? "Dumbbell ×2 ON" : "Dumbbell ×2 OFF"),
       rampEmpty: "Set a target load above the empty bar to generate a 3–4 step warm-up ramp.",
@@ -73,11 +74,94 @@
       stageBar: "빈 봉",
       stageWork: "본세트",
       repsUnit: (r) => `${r}회`,
+      repBtn: (r) => `${r}회`,
       workingLabel: "목표 본세트 중량",
       dbLabel: (on) => (on ? "덤벨 ×2 켜짐" : "덤벨 ×2 꺼짐"),
       rampEmpty: "빈 바벨보다 높은 목표 중량을 입력하면 3~4단계 워밍업 램프가 자동 산출됩니다.",
     },
+    ja: {
+      barOnly: "バーのみ — 下のプレートをタップするか目標重量を入力してください",
+      barOnlyShort: "バーのみ",
+      perSide: "片側プレート:",
+      totalLoad: "合計重量:",
+      snapMsg: (req, near, u) => `最小プレートでは ${req}${u} を正確に組めません — 最も近い重量は ${near}${u} です。`,
+      snapBtn: (near, u) => `${near}${u} に合わせる`,
+      loadBtn: "適用",
+      loadedBtn: "積載中",
+      barLabel: (b, u) => `${b}${u} バー`,
+      stageBar: "バー",
+      stageWork: "本番",
+      repsUnit: (r) => `${r}回`,
+      repBtn: (r) => `${r}回`,
+      workingLabel: "本番セット目標",
+      dbLabel: (on) => (on ? "ダンベル ×2 ON" : "ダンベル ×2 OFF"),
+      rampEmpty: "バー単体より重い目標重量を設定すると3〜4段階のウォームアップが自動算出されます。",
+    },
+    es: {
+      barOnly: "Solo barra vacía — toca un disco abajo o escribe un peso objetivo",
+      barOnlyShort: "Barra sola",
+      perSide: "Por lado:",
+      totalLoad: "Cargado:",
+      snapMsg: (req, near, u) => `No es posible cuadrar exactamente ${req} ${u} con el disco mínimo — lo más cercano es ${near} ${u}.`,
+      snapBtn: (near, u) => `Ajustar a ${near} ${u}`,
+      loadBtn: "Cargar",
+      loadedBtn: "En barra",
+      barLabel: (b, u) => `BARRA ${b}${u}`,
+      stageBar: "BARRA",
+      stageWork: "SERIE",
+      repsUnit: (r) => `${r} reps`,
+      repBtn: (r) => `${r}R`,
+      workingLabel: "Objetivo serie efectiva",
+      dbLabel: (on) => (on ? "Mancuernas ×2 SÍ" : "Mancuernas ×2 NO"),
+      rampEmpty: "Define un peso mayor que la barra vacía para generar una rampa de calentamiento de 3–4 pasos.",
+    },
+    de: {
+      barOnly: "Leere Stange — tippe unten eine Scheibe an oder gib dein Zielgewicht ein",
+      barOnlyShort: "Nur Stange",
+      perSide: "Je Seite:",
+      totalLoad: "Geladen:",
+      snapMsg: (req, near, u) => `${req} ${u} lässt sich mit der kleinsten Scheibe nicht exakt laden — nächster Wert ist ${near} ${u}.`,
+      snapBtn: (near, u) => `Auf ${near} ${u} runden`,
+      loadBtn: "Laden",
+      loadedBtn: "Auf Stange",
+      barLabel: (b, u) => `${b}${u} STANGE`,
+      stageBar: "STANGE",
+      stageWork: "ARBEIT",
+      repsUnit: (r) => `${r} Wdh.`,
+      repBtn: (r) => `${r}W`,
+      workingLabel: "Arbeitssatz-Ziel",
+      dbLabel: (on) => (on ? "Kurzhantel ×2 AN" : "Kurzhantel ×2 AUS"),
+      rampEmpty: "Wähle ein Zielgewicht über der leeren Stange für eine 3–4-stufige Aufwärmrampe.",
+    },
+    "zh-hant": {
+      barOnly: "空槓狀態 — 點擊下方槓片或輸入目標重量",
+      barOnlyShort: "空槓",
+      perSide: "單邊槓片：",
+      totalLoad: "已裝總重：",
+      snapMsg: (req, near, u) => `最小槓片無法精準湊出 ${req} ${u} — 最接近的可裝重量為 ${near} ${u}。`,
+      snapBtn: (near, u) => `對齊至 ${near} ${u}`,
+      loadBtn: "套用",
+      loadedBtn: "已裝上",
+      barLabel: (b, u) => `${b}${u} 槓鈴`,
+      stageBar: "空槓",
+      stageWork: "正式組",
+      repsUnit: (r) => `${r} 下`,
+      repBtn: (r) => `${r}下`,
+      workingLabel: "正式組目標重量",
+      dbLabel: (on) => (on ? "啞鈴 ×2 開啟" : "啞鈴 ×2 關閉"),
+      rampEmpty: "請設定高於空槓的目標重量，以自動計算 3–4 階段暖身組斜坡。",
+    },
   };
+
+  function resolveLang(raw) {
+    const l = String(raw || "en").toLowerCase();
+    if (l.indexOf("ko") === 0) return "ko";
+    if (l.indexOf("ja") === 0) return "ja";
+    if (l.indexOf("es") === 0) return "es";
+    if (l.indexOf("de") === 0) return "de";
+    if (l.indexOf("zh") === 0) return "zh-hant";
+    return "en";
+  }
 
   function fmt(num) {
     return Number.isInteger(num) ? String(num) : num.toFixed(2).replace(/\.?0+$/, "");
@@ -162,8 +246,8 @@
   function init() {
     const root = document.getElementById("loadrack-calc");
     if (!root) return;
-    const lang = root.getAttribute("data-lang") === "ko" ? "ko" : "en";
-    const t = COPY[lang];
+    const lang = resolveLang(root.getAttribute("data-lang") || document.documentElement.lang);
+    const t = COPY[lang] || COPY.en;
 
     const state = {
       unit: "kg",
@@ -273,7 +357,7 @@
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "rep-btn" + (state.reps === r ? " is-active" : "");
-        btn.textContent = lang === "ko" ? `${r}회` : `${r}R`;
+        btn.textContent = t.repBtn(r);
         btn.addEventListener("click", () => {
           state.reps = r;
           render();

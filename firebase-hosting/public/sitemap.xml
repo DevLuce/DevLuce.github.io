@@ -3,421 +3,786 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://devluce-studio.web.app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/" />
     <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
   </url>
-
-  <!-- SwipeClean Official Landing (EN / KO) -->
+  <url>
+    <loc>https://devluce-studio.web.app/ko/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/zh-hant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
   <url>
     <loc>https://devluce-studio.web.app/swipeclean/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/swipeclean/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/swipeclean/ko/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/swipeclean/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/swipeclean/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/swipeclean/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/swipeclean/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/swipeclean/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/swipeclean/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/swipeclean/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://devluce-studio.web.app/swipeclean/ko/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/swipeclean/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/swipeclean/ko/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/swipeclean/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/swipeclean/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/swipeclean/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/swipeclean/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/swipeclean/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/swipeclean/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/swipeclean/" />
-  </url>
-
-  <!-- SwipeClean Privacy Policy (EN / KO) -->
-  <url>
-    <loc>https://devluce-studio.web.app/swipeclean/privacy/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/swipeclean/privacy/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/swipeclean/ko/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/swipeclean/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/swipeclean/ko/privacy/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/swipeclean/privacy/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/swipeclean/ko/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/swipeclean/privacy/" />
-  </url>
-
-  <!-- SwipeClean Support & FAQ (EN / KO) -->
-  <url>
-    <loc>https://devluce-studio.web.app/swipeclean/support/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/swipeclean/support/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/swipeclean/ko/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/swipeclean/support/" />
+    <loc>https://devluce-studio.web.app/swipeclean/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/swipeclean/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/swipeclean/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/swipeclean/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/swipeclean/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/swipeclean/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/swipeclean/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/swipeclean/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/swipeclean/ko/support/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/swipeclean/support/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/swipeclean/ko/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/swipeclean/support/" />
+    <loc>https://devluce-studio.web.app/swipeclean/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/swipeclean/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/swipeclean/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/swipeclean/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/swipeclean/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/swipeclean/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/swipeclean/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/swipeclean/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
-
-  <!-- CrownGrid Official Landing (EN / KO) -->
+  <url>
+    <loc>https://devluce-studio.web.app/swipeclean/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/swipeclean/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/swipeclean/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/swipeclean/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/swipeclean/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/swipeclean/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/swipeclean/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/swipeclean/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/swipeclean/zh-hant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/swipeclean/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/swipeclean/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/swipeclean/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/swipeclean/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/swipeclean/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/swipeclean/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/swipeclean/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
   <url>
     <loc>https://devluce-studio.web.app/crowngrid/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/crowngrid/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/crowngrid/ko/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/crowngrid/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/crowngrid/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/crowngrid/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/crowngrid/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/crowngrid/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/crowngrid/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/crowngrid/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://devluce-studio.web.app/crowngrid/ko/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/crowngrid/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/crowngrid/ko/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/crowngrid/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/crowngrid/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/crowngrid/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/crowngrid/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/crowngrid/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/crowngrid/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/crowngrid/" />
-  </url>
-
-  <!-- CrownGrid Privacy Policy (EN / KO) -->
-  <url>
-    <loc>https://devluce-studio.web.app/crowngrid/privacy/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/crowngrid/privacy/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/crowngrid/ko/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/crowngrid/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/crowngrid/ko/privacy/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/crowngrid/privacy/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/crowngrid/ko/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/crowngrid/privacy/" />
-  </url>
-
-  <!-- CrownGrid Support & FAQ (EN / KO) -->
-  <url>
-    <loc>https://devluce-studio.web.app/crowngrid/support/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/crowngrid/support/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/crowngrid/ko/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/crowngrid/support/" />
+    <loc>https://devluce-studio.web.app/crowngrid/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/crowngrid/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/crowngrid/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/crowngrid/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/crowngrid/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/crowngrid/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/crowngrid/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/crowngrid/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/crowngrid/ko/support/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/crowngrid/support/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/crowngrid/ko/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/crowngrid/support/" />
+    <loc>https://devluce-studio.web.app/crowngrid/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/crowngrid/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/crowngrid/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/crowngrid/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/crowngrid/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/crowngrid/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/crowngrid/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/crowngrid/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
-
-  <!-- ZeroSlip Official Landing (EN / KO) -->
+  <url>
+    <loc>https://devluce-studio.web.app/crowngrid/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/crowngrid/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/crowngrid/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/crowngrid/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/crowngrid/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/crowngrid/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/crowngrid/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/crowngrid/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/crowngrid/zh-hant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/crowngrid/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/crowngrid/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/crowngrid/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/crowngrid/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/crowngrid/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/crowngrid/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/crowngrid/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
   <url>
     <loc>https://devluce-studio.web.app/zeroslip/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/zeroslip/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/zeroslip/ko/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/zeroslip/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/zeroslip/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/zeroslip/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/zeroslip/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/zeroslip/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/zeroslip/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/zeroslip/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://devluce-studio.web.app/zeroslip/ko/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/zeroslip/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/zeroslip/ko/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/zeroslip/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/zeroslip/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/zeroslip/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/zeroslip/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/zeroslip/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/zeroslip/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/zeroslip/" />
-  </url>
-
-  <!-- ZeroSlip Privacy Policy (EN / KO) -->
-  <url>
-    <loc>https://devluce-studio.web.app/zeroslip/privacy/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/zeroslip/privacy/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/zeroslip/ko/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/zeroslip/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/zeroslip/ko/privacy/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/zeroslip/privacy/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/zeroslip/ko/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/zeroslip/privacy/" />
-  </url>
-
-  <!-- ZeroSlip Support & FAQ (EN / KO) -->
-  <url>
-    <loc>https://devluce-studio.web.app/zeroslip/support/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/zeroslip/support/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/zeroslip/ko/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/zeroslip/support/" />
+    <loc>https://devluce-studio.web.app/zeroslip/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/zeroslip/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/zeroslip/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/zeroslip/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/zeroslip/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/zeroslip/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/zeroslip/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/zeroslip/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/zeroslip/ko/support/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/zeroslip/support/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/zeroslip/ko/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/zeroslip/support/" />
+    <loc>https://devluce-studio.web.app/zeroslip/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/zeroslip/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/zeroslip/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/zeroslip/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/zeroslip/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/zeroslip/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/zeroslip/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/zeroslip/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
-
-  <!-- StudyBlock (EN / KO · Overview, Privacy, Support) -->
+  <url>
+    <loc>https://devluce-studio.web.app/zeroslip/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/zeroslip/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/zeroslip/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/zeroslip/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/zeroslip/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/zeroslip/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/zeroslip/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/zeroslip/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/zeroslip/zh-hant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/zeroslip/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/zeroslip/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/zeroslip/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/zeroslip/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/zeroslip/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/zeroslip/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/zeroslip/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
   <url>
     <loc>https://devluce-studio.web.app/studyblock/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/studyblock/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/studyblock/ko/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/studyblock/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/studyblock/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/studyblock/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/studyblock/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/studyblock/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/studyblock/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://devluce-studio.web.app/studyblock/ko/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/studyblock/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/studyblock/ko/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/studyblock/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/studyblock/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/studyblock/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/studyblock/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/studyblock/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/studyblock/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/studyblock/privacy/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/studyblock/privacy/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/studyblock/ko/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/privacy/" />
+    <loc>https://devluce-studio.web.app/studyblock/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/studyblock/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/studyblock/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/studyblock/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/studyblock/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/studyblock/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/studyblock/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/studyblock/ko/privacy/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/studyblock/privacy/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/studyblock/ko/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/privacy/" />
+    <loc>https://devluce-studio.web.app/studyblock/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/studyblock/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/studyblock/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/studyblock/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/studyblock/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/studyblock/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/studyblock/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/studyblock/support/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/studyblock/support/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/studyblock/ko/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/support/" />
+    <loc>https://devluce-studio.web.app/studyblock/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/studyblock/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/studyblock/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/studyblock/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/studyblock/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/studyblock/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/studyblock/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/studyblock/ko/support/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/studyblock/support/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/studyblock/ko/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/support/" />
+    <loc>https://devluce-studio.web.app/studyblock/zh-hant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/studyblock/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/studyblock/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/studyblock/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/studyblock/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/studyblock/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/studyblock/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
-
-  <!-- PipRelic (EN / KO · Overview, Privacy, Support) -->
   <url>
     <loc>https://devluce-studio.web.app/piprelic/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/piprelic/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/piprelic/ko/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/piprelic/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/piprelic/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/piprelic/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/piprelic/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/piprelic/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/piprelic/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://devluce-studio.web.app/piprelic/ko/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/piprelic/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/piprelic/ko/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/piprelic/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/piprelic/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/piprelic/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/piprelic/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/piprelic/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/piprelic/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/piprelic/privacy/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/piprelic/privacy/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/piprelic/ko/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/privacy/" />
+    <loc>https://devluce-studio.web.app/piprelic/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/piprelic/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/piprelic/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/piprelic/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/piprelic/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/piprelic/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/piprelic/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/piprelic/ko/privacy/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/piprelic/privacy/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/piprelic/ko/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/privacy/" />
+    <loc>https://devluce-studio.web.app/piprelic/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/piprelic/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/piprelic/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/piprelic/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/piprelic/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/piprelic/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/piprelic/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/piprelic/support/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/piprelic/support/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/piprelic/ko/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/support/" />
+    <loc>https://devluce-studio.web.app/piprelic/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/piprelic/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/piprelic/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/piprelic/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/piprelic/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/piprelic/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/piprelic/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/piprelic/ko/support/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/piprelic/support/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/piprelic/ko/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/support/" />
+    <loc>https://devluce-studio.web.app/piprelic/zh-hant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/piprelic/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/piprelic/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/piprelic/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/piprelic/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/piprelic/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/piprelic/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
-
-  <!-- RicoFlux (EN / KO · Overview, Privacy, Support) -->
   <url>
     <loc>https://devluce-studio.web.app/ricoflux/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/ricoflux/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/ricoflux/ko/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/ricoflux/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/ricoflux/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/ricoflux/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/ricoflux/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/ricoflux/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/ricoflux/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/ricoflux/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://devluce-studio.web.app/ricoflux/ko/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/ricoflux/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/ricoflux/ko/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/ricoflux/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/ricoflux/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/ricoflux/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/ricoflux/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/ricoflux/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/ricoflux/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/ricoflux/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/ricoflux/privacy/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/ricoflux/privacy/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/ricoflux/ko/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/ricoflux/privacy/" />
+    <loc>https://devluce-studio.web.app/ricoflux/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/ricoflux/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/ricoflux/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/ricoflux/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/ricoflux/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/ricoflux/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/ricoflux/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/ricoflux/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/ricoflux/ko/privacy/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/ricoflux/privacy/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/ricoflux/ko/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/ricoflux/privacy/" />
+    <loc>https://devluce-studio.web.app/ricoflux/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/ricoflux/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/ricoflux/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/ricoflux/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/ricoflux/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/ricoflux/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/ricoflux/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/ricoflux/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/ricoflux/support/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/ricoflux/support/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/ricoflux/ko/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/ricoflux/support/" />
+    <loc>https://devluce-studio.web.app/ricoflux/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/ricoflux/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/ricoflux/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/ricoflux/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/ricoflux/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/ricoflux/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/ricoflux/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/ricoflux/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/ricoflux/ko/support/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/ricoflux/support/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/ricoflux/ko/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/ricoflux/support/" />
+    <loc>https://devluce-studio.web.app/ricoflux/zh-hant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/ricoflux/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/ricoflux/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/ricoflux/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/ricoflux/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/ricoflux/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/ricoflux/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/ricoflux/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
-
-  <!-- LoadRack (EN / KO · Interactive Barbell, Warm-Up Ramp & 1RM Calculator, Privacy, Support) -->
   <url>
     <loc>https://devluce-studio.web.app/loadrack/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/loadrack/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/loadrack/ko/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/loadrack/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/loadrack/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/loadrack/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/loadrack/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/loadrack/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/loadrack/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://devluce-studio.web.app/loadrack/ko/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/loadrack/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/loadrack/ko/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/loadrack/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/loadrack/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/loadrack/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/loadrack/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/loadrack/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/loadrack/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/loadrack/privacy/</loc>
+    <loc>https://devluce-studio.web.app/loadrack/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/loadrack/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/loadrack/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/loadrack/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/loadrack/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/loadrack/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/loadrack/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/" />
     <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/loadrack/privacy/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/loadrack/ko/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/privacy/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/loadrack/ko/privacy/</loc>
+    <loc>https://devluce-studio.web.app/loadrack/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/loadrack/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/loadrack/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/loadrack/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/loadrack/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/loadrack/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/loadrack/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/" />
     <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/loadrack/privacy/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/loadrack/ko/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/privacy/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/loadrack/support/</loc>
+    <loc>https://devluce-studio.web.app/loadrack/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/loadrack/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/loadrack/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/loadrack/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/loadrack/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/loadrack/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/loadrack/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/" />
     <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/loadrack/support/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/loadrack/ko/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/support/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/loadrack/ko/support/</loc>
+    <loc>https://devluce-studio.web.app/loadrack/zh-hant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/loadrack/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/loadrack/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/loadrack/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/loadrack/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/loadrack/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/loadrack/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/" />
     <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/loadrack/support/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/loadrack/ko/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/support/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
-
-  <!-- PeakDeck (EN / KO · Interactive Today's Fair TriPeaks Demo, Privacy, Support) -->
   <url>
     <loc>https://devluce-studio.web.app/peakdeck/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/peakdeck/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/peakdeck/ko/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/peakdeck/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/peakdeck/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/peakdeck/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/peakdeck/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/peakdeck/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/peakdeck/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://devluce-studio.web.app/peakdeck/ko/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/peakdeck/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/peakdeck/ko/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/peakdeck/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/peakdeck/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/peakdeck/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/peakdeck/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/peakdeck/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/peakdeck/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/peakdeck/privacy/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/peakdeck/privacy/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/peakdeck/ko/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/privacy/" />
+    <loc>https://devluce-studio.web.app/peakdeck/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/peakdeck/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/peakdeck/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/peakdeck/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/peakdeck/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/peakdeck/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/peakdeck/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/peakdeck/ko/privacy/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/peakdeck/privacy/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/peakdeck/ko/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/privacy/" />
+    <loc>https://devluce-studio.web.app/peakdeck/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/peakdeck/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/peakdeck/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/peakdeck/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/peakdeck/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/peakdeck/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/peakdeck/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/peakdeck/support/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/peakdeck/support/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/peakdeck/ko/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/support/" />
+    <loc>https://devluce-studio.web.app/peakdeck/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/peakdeck/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/peakdeck/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/peakdeck/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/peakdeck/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/peakdeck/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/peakdeck/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/peakdeck/ko/support/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/peakdeck/support/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/peakdeck/ko/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/support/" />
+    <loc>https://devluce-studio.web.app/peakdeck/zh-hant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/peakdeck/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/peakdeck/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/peakdeck/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/peakdeck/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/peakdeck/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/peakdeck/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
-
-  <!-- NeatLoop (EN / KO · Interactive Room Cleaning Schedule Generator, Privacy, Support) -->
   <url>
     <loc>https://devluce-studio.web.app/neatloop/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/neatloop/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/neatloop/ko/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/neatloop/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/neatloop/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/neatloop/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/neatloop/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/neatloop/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/neatloop/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://devluce-studio.web.app/neatloop/ko/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/neatloop/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/neatloop/ko/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/neatloop/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/neatloop/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/neatloop/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/neatloop/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/neatloop/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/neatloop/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/neatloop/privacy/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/neatloop/privacy/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/neatloop/ko/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/privacy/" />
+    <loc>https://devluce-studio.web.app/neatloop/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/neatloop/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/neatloop/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/neatloop/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/neatloop/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/neatloop/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/neatloop/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/neatloop/ko/privacy/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/neatloop/privacy/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/neatloop/ko/privacy/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/privacy/" />
+    <loc>https://devluce-studio.web.app/neatloop/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/neatloop/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/neatloop/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/neatloop/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/neatloop/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/neatloop/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/neatloop/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/neatloop/support/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/neatloop/support/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/neatloop/ko/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/support/" />
+    <loc>https://devluce-studio.web.app/neatloop/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/neatloop/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/neatloop/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/neatloop/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/neatloop/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/neatloop/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/neatloop/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://devluce-studio.web.app/neatloop/ko/support/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/neatloop/support/" />
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/neatloop/ko/support/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/support/" />
+    <loc>https://devluce-studio.web.app/neatloop/zh-hant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/neatloop/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/neatloop/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/neatloop/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/neatloop/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/neatloop/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/neatloop/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
-
-  <!-- RetroHue (6 Languages · 1-Tap HTML5 Canvas Retro Editor · Privacy · Support) -->
   <url>
     <loc>https://devluce-studio.web.app/retrohue/</loc>
-    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/retrohue/ja/" />
@@ -425,10 +790,12 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/retrohue/de/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/retrohue/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://devluce-studio.web.app/retrohue/ko/</loc>
-    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/retrohue/ja/" />
@@ -436,10 +803,12 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/retrohue/de/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/retrohue/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://devluce-studio.web.app/retrohue/ja/</loc>
-    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/retrohue/ja/" />
@@ -447,10 +816,12 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/retrohue/de/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/retrohue/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://devluce-studio.web.app/retrohue/es/</loc>
-    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/retrohue/ja/" />
@@ -458,10 +829,12 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/retrohue/de/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/retrohue/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://devluce-studio.web.app/retrohue/de/</loc>
-    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/retrohue/ja/" />
@@ -469,10 +842,12 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/retrohue/de/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/retrohue/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://devluce-studio.web.app/retrohue/zh-hant/</loc>
-    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/retrohue/ja/" />
@@ -480,33 +855,368 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/retrohue/de/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/retrohue/zh-hant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/swipeclean/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/swipeclean/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/swipeclean/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/swipeclean/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/swipeclean/ko/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/swipeclean/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/swipeclean/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/swipeclean/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/swipeclean/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/swipeclean/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/swipeclean/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/swipeclean/support/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/swipeclean/ko/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/swipeclean/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/swipeclean/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/swipeclean/support/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/crowngrid/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/crowngrid/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/crowngrid/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/crowngrid/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/crowngrid/ko/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/crowngrid/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/crowngrid/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/crowngrid/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/crowngrid/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/crowngrid/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/crowngrid/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/crowngrid/support/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/crowngrid/ko/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/crowngrid/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/crowngrid/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/crowngrid/support/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/zeroslip/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/zeroslip/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/zeroslip/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/zeroslip/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/zeroslip/ko/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/zeroslip/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/zeroslip/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/zeroslip/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/zeroslip/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/zeroslip/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/zeroslip/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/zeroslip/support/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/zeroslip/ko/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/zeroslip/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/zeroslip/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/zeroslip/support/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/studyblock/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/studyblock/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/studyblock/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/studyblock/ko/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/studyblock/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/studyblock/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/studyblock/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/studyblock/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/studyblock/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/support/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/studyblock/ko/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/studyblock/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/studyblock/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/studyblock/support/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/piprelic/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/piprelic/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/piprelic/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/piprelic/ko/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/piprelic/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/piprelic/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/piprelic/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/piprelic/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/piprelic/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/support/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/piprelic/ko/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/piprelic/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/piprelic/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/support/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/ricoflux/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/ricoflux/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/ricoflux/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/ricoflux/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/ricoflux/ko/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/ricoflux/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/ricoflux/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/ricoflux/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/ricoflux/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/ricoflux/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/ricoflux/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/ricoflux/support/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/ricoflux/ko/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/ricoflux/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/ricoflux/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/ricoflux/support/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/loadrack/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/loadrack/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/loadrack/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/loadrack/ko/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/loadrack/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/loadrack/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/loadrack/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/loadrack/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/loadrack/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/support/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/loadrack/ko/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/loadrack/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/loadrack/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/support/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/peakdeck/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/peakdeck/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/peakdeck/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/peakdeck/ko/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/peakdeck/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/peakdeck/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/peakdeck/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/peakdeck/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/peakdeck/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/support/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/peakdeck/ko/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/peakdeck/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/peakdeck/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/peakdeck/support/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/neatloop/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/neatloop/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/neatloop/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/neatloop/ko/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/neatloop/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/neatloop/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/neatloop/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/neatloop/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/neatloop/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/support/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/neatloop/ko/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/neatloop/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/neatloop/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/neatloop/support/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://devluce-studio.web.app/retrohue/privacy/</loc>
-    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/privacy/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/privacy/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://devluce-studio.web.app/retrohue/ko/privacy/</loc>
-    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/privacy/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/privacy/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/privacy/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://devluce-studio.web.app/retrohue/support/</loc>
-    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/support/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/support/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/support/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://devluce-studio.web.app/retrohue/ko/support/</loc>
-    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/support/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/support/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/retrohue/support/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>

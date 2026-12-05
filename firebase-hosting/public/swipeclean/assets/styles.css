@@ -1285,3 +1285,13 @@ article.faq-item p {
     animation-duration: 0.01ms !important;
   }
 }
+
+/* 6-Language Switcher 390px Responsive Overrides */
+body { overflow-x: clip; }
+.lang-switch { flex-wrap: wrap; max-width: 100%; }
+.lang-switch a, .lang-switch span { font-size: 0.75rem; padding: 4px 8px; white-space: nowrap; line-height: 1.2; }
+.lang-switch [aria-current="page"] { background: var(--bg-ink); color: #FFFFFF; }
+@media (max-width: 640px) {
+  .lang-switch { margin-left: 0; padding: 2px; gap: 1px; }
+  .lang-switch a, .lang-switch span { font-size: 0.7rem; padding: 4px 6px; }
+}

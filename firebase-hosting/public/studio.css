@@ -1057,3 +1057,54 @@ h1, h2, h3 {
     animation-duration: 0.01ms !important;
   }
 }
+
+/* 6-Language Switcher & 390px Mobile Header Safety */
+body {
+  overflow-x: clip;
+}
+.site-header__inner {
+  flex-wrap: wrap;
+}
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px;
+  padding: 3px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-pill);
+  max-width: 100%;
+  margin-left: 4px;
+}
+.lang-switch a,
+.lang-switch span {
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: var(--radius-pill);
+  color: var(--text-muted);
+  white-space: nowrap;
+  line-height: 1.2;
+}
+.lang-switch a:hover {
+  color: var(--text-primary);
+  background: var(--bg-subtle);
+}
+.lang-switch .is-active,
+.lang-switch [aria-current="page"] {
+  background: var(--bg-ink);
+  color: var(--text-on-ink);
+}
+@media (max-width: 640px) {
+  .lang-switch {
+    margin-left: 0;
+    padding: 2px;
+    gap: 1px;
+  }
+  .lang-switch a,
+  .lang-switch span {
+    font-size: 0.7rem;
+    padding: 4px 6px;
+  }
+}

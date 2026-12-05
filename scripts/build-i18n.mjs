@@ -1,0 +1,277 @@
+#!/usr/bin/env node
+/**
+ * 6-Language Static Site Generator for https://devluce-studio.web.app
+ * Generates:
+ *  - 6 Main Studio Hub pages (en, ko, ja, es, de, zh-Hant)
+ *  - 54 App landing pages (9 apps x 6 languages)
+ *  - Synchronizes 6 RetroHue landing pages (lang-switch aria-current="page" + 繁中 + localized Studio Hub link + og:locale)
+ *  - Regenerates firebase-hosting/public/sitemap.xml (106 total URLs with bidirectional hreflang)
+ */
+
+import fs from "node:fs";
+import path from "node:path";
+
+import {
+  APP_SLUGS,
+  LANGS,
+  SITE_ORIGIN,
+  TODAY,
+  UI_COMMON,
+  fullUrl,
+  hubPath,
+  pagePath,
+  renderLangSwitch,
+  renderOgLocales,
+} from "./i18n/common.mjs";
+import { renderHubPage } from "./i18n/hub-data.mjs";
+import { renderCrownGrid, renderSwipeClean, renderZeroSlip } from "./i18n/apps-1.mjs";
+import { renderPipRelic, renderRicoFlux, renderStudyBlock } from "./i18n/apps-2.mjs";
+import { renderLoadRack, renderNeatLoop, renderPeakDeck } from "./i18n/apps-3.mjs";
+
+const REPO_ROOT = process.cwd();
+const PUBLIC_ROOT = path.join(REPO_ROOT, "firebase-hosting", "public");
+
+const APP_RENDERERS = {
+  swipeclean: renderSwipeClean,
+  crowngrid: renderCrownGrid,
+  zeroslip: renderZeroSlip,
+  studyblock: renderStudyBlock,
+  piprelic: renderPipRelic,
+  ricoflux: renderRicoFlux,
+  loadrack: renderLoadRack,
+  peakdeck: renderPeakDeck,
+  neatloop: renderNeatLoop,
+};
+
+function writeHtml(relPath, html) {
+  const full = path.join(PUBLIC_ROOT, relPath);
+  fs.mkdirSync(path.dirname(full), { recursive: true });
+  fs.writeFileSync(full, html.endsWith("\n") ? html : `${html}\n`, "utf8");
+}
+
+function htmlRelPath(baseSlug, langKey) {
+  const p = pagePath(baseSlug, langKey); // e.g. "/" or "/ko/" or "/loadrack/ja/"
+  return p === "/" ? "index.html" : `${p.slice(1)}index.html`;
+}
+
+// 1. Emit 6 Main Hub pages
+let hubCount = 0;
+for (const lang of LANGS) {
+  const html = renderHubPage(lang.key);
+  writeHtml(htmlRelPath("", lang.key), html);
+  hubCount++;
+}
+
+// 2. Emit 9 x 6 = 54 App landing pages
+let appCount = 0;
+for (const [slug, renderer] of Object.entries(APP_RENDERERS)) {
+  for (const lang of LANGS) {
+    const html = renderer(lang.key);
+    writeHtml(htmlRelPath(slug, lang.key), html);
+    appCount++;
+  }
+}
+
+// 3. Synchronize RetroHue's 6 existing landing pages
+let retroCount = 0;
+for (const lang of LANGS) {
+  const rel = htmlRelPath("retrohue", lang.key);
+  const full = path.join(PUBLIC_ROOT, rel);
+  let html = fs.readFileSync(full, "utf8");
+
+  // 3a. Replace .lang-switch block with unified 6-lang switcher (aria-current="page", 繁中)
+  const switchBlock = renderLangSwitch("retrohue", lang.key);
+  const switchRe = /[ \t]*<div class="lang-switch"[\s\S]*?<\/div>/;
+  if (!switchRe.test(html)) {
+    throw new Error(`Missing .lang-switch in ${rel}`);
+  }
+  html = html.replace(switchRe, switchBlock);
+
+  // 3b. Localize Studio Hub header & footer backlinks to matching language hub
+  const targetHub = hubPath(lang.key);
+  const ui = UI_COMMON[lang.key];
+  // Header nav link: <a href="/">Studio Hub</a> or <a href="/ko/">스튜디오 허브</a> etc.
+  html = html.replace(
+    /(<nav class="nav-links"[^>]*>\s*\n\s*)<a href="[^"]*">[^<]*<\/a>/,
+    `$1<a href="${targetHub}">${ui.studioHub}</a>`
+  );
+  // Footer DevLuce Studio link
+  html = html.replace(
+    /(<div class="footer-links">\s*\n\s*)<a href="[^"]*">([^<]*)<\/a>/,
+    `$1<a href="${targetHub}">$2</a>`
+  );
+
+  // 3c. Ensure og:locale + og:locale:alternate exist cleanly
+  html = html.replace(/^[ \t]*<meta property="og:locale(?::alternate)?" content="[^"]*"\s*\/?>\r?\n/gm, "");
+  const ogLocales = renderOgLocales(lang.key);
+  html = html.replace(
+    /(<meta property="og:url" content="[^"]*"\s*\/?>)/,
+    `$1\n${ogLocales}`
+  );
+
+  fs.writeFileSync(full, html.endsWith("\n") ? html : `${html}\n`, "utf8");
+  retroCount++;
+}
+
+// 3.5. Normalize & SOP-scrub existing 40 EN/KO privacy & support pages
+const POLICY_REPLACEMENTS = [
+  // Specific phrases first (EN & KO)
+  [/회원가입·유료결제 없이/g, "회원가입 없이 100% 무료로"],
+  [/비로그인·유료결제 0원·/g, "비로그인·100% 무료·"],
+  [/회원가입이나 로그인, 인앱 유료결제 없이/g, "회원가입이나 로그인 없이"],
+  [/유료결제와 구독이 없는 100% 무료 앱/g, "100% 무료 앱"],
+  [/유료결제와 구독이 전혀 없는 100% 무료 앱/g, "결제 장벽 없는 100% 무료 앱"],
+  [/· 구독 0원\./g, "· 100% 무료."],
+  [/&middot; 구독 0원\./g, "&middot; 100% 무료."],
+  [/&middot; Zero Subscriptions\./g, "&middot; 100% Free."],
+  [/with zero subscriptions and zero in-app paywalls/g, "with zero paywalls"],
+  [/<strong>zero subscriptions and zero in-app paywalls<\/strong>/g, "<strong>zero paywalls</strong>"],
+  [/계정 가입, 서버 저장, 구독이 없는 100% 무료/g, "계정 가입과 서버 저장이 없는 100% 무료"],
+  [/계정 가입, 백엔드 서버, 구독 없이/g, "계정 가입과 백엔드 서버 없이"],
+  [/외부 저장소 전체 관리, 인앱 결제 권한을/g, "외부 저장소 전체 관리 권한을"],
+  [/구독과 인앱 결제가 없는 100% 무료 앱/g, "결제 장벽 없는 100% 무료 앱"],
+  [/with zero accounts, zero servers, and zero subscriptions\./g, "with zero accounts and zero servers."],
+  [/with zero account registration, zero backend servers, and zero subscriptions\./g, "with zero account registration and zero backend servers."],
+  [/with zero subscriptions or in-app purchases/g, "with zero paywalls"],
+  [/계정 가입, 서버 저장, 인앱 결제가 없는 100% 무료/g, "계정 가입과 서버 저장이 없는 100% 무료"],
+  [/계정 가입, 백엔드 서버, 인앱 결제 없이/g, "계정 가입과 백엔드 서버 없이"],
+  [/인앱 결제 0건의 100% 무료 앱/g, "결제 장벽 없는 100% 무료 앱"],
+  [/with zero account registration and zero in-app purchases\./g, "with zero account registration and zero paywalls."],
+  [/with zero account registration, zero backend servers, and zero in-app purchases\./g, "with zero account registration and zero backend servers."],
+  [/with zero in-app purchases/g, "with zero paywalls"],
+  [/회원가입, 서버 저장, 인앱 결제가 없는 100% 무료/g, "회원가입과 서버 저장이 없는 100% 무료"],
+  [/계정 가입·서버 저장·인앱 결제 없이/g, "계정 가입·서버 저장 없이"],
+  [/zero accounts, zero servers, and zero in-app purchases\./g, "zero accounts, zero servers, and zero paywalls."],
+  [/zero user accounts, zero cloud saves, and zero in-app purchases\./g, "zero user accounts and zero cloud saves."],
+  [/회원가입, 클라우드 전송, 인앱 결제가 없는 100% 무료/g, "회원가입과 클라우드 전송이 없는 100% 무료"],
+  [/zero account, zero cloud servers, and zero in-app purchases\./g, "zero accounts and zero cloud servers."],
+  [/zero account registration, zero cloud uploads, and zero in-app purchases\./g, "zero account registration and zero cloud uploads."],
+  [/회원가입, 클라우드 전송, 유료 결제가 없는 100% 로컬/g, "회원가입과 클라우드 전송이 없는 100% 무료 로컬"],
+  [/회원가입, 로그인, 클라우드 업로드, 유료 구독 없이/g, "회원가입, 로그인, 클라우드 업로드 없이"],
+  [/집중 중에 광고가 뜨거나 유료 결제가 필요한가요\?/g, "집중 중에 광고가 뜨거나 결제 장벽이 있나요?"],
+  [/구독과 인앱 결제가 전혀 없는 100% 무료 앱/g, "결제 장벽이 전혀 없는 100% 무료 앱"],
+  [/zero account, zero cloud upload, and zero paid subscriptions\./g, "zero accounts, zero cloud uploads, and zero paywalls."],
+  [/with zero subscriptions and zero in-app purchases\./g, "with zero paywalls."],
+  [/Are there any subscriptions or ads during study sessions\?/g, "Are there any paywalls or ads during study sessions?"],
+  [/StudyBlock has zero subscriptions, zero in-app purchases, and zero ads/g, "StudyBlock is 100% free with zero paywalls and zero ads"],
+  [/구독료와 앱 내 결제 없이 100% 무료로/g, "결제 장벽 없이 100% 무료로"],
+  [/구독료와 앱 내 결제 없이 100% 무료 앱/g, "결제 장벽 없이 100% 무료 앱"],
+  [/keep the app 100% free without subscriptions,/g, "keep the app 100% free with zero paywalls,"],
+  [/is 100% free with zero subscriptions and zero in-app purchases,/g, "is 100% free with zero paywalls,"],
+  [/and why no subscriptions are required\./g, "and why SwipeClean is 100% free."],
+  [/There are zero subscriptions and zero forced popups/g, "SwipeClean is 100% free with zero paywalls and zero forced popups"],
+  [/회원가입·은행 연동·유료결제 없이/g, "회원가입·은행 연동 없이 100% 무료로"],
+  [/은행 연동 0%·유료결제 0원·/g, "은행 연동 0%·100% 무료·"],
+  [/회원가입, 로그인, 은행·카드 연동, 인앱 유료결제를 일절 요구하지 않습니다\./g, "회원가입, 로그인, 은행·카드 연동을 일절 요구하지 않는 100% 무료 앱입니다."],
+  [/<strong>구독은 물론 인앱 유료결제도 전혀 없습니다<\/strong>/g, "<strong>결제 장벽이 전혀 없는 100% 무료 앱입니다</strong>"],
+  [/유료결제 없는 100% 무료 운영을 위한/g, "100% 무료 운영을 위한"],
+  [/iPhone 16 Pro/g, "iPhone 16"],
+];
+
+let psCount = 0;
+for (const slug of APP_SLUGS) {
+  for (const section of ["privacy", "support"]) {
+    for (const isKo of [false, true]) {
+      const rel = isKo ? `${slug}/ko/${section}/index.html` : `${slug}/${section}/index.html`;
+      const full = path.join(PUBLIC_ROOT, rel);
+      let html = fs.readFileSync(full, "utf8");
+
+      // Normalize hreflang attributes
+      html = html.replace(/hreflang="en-US"/g, 'hreflang="en"');
+      html = html.replace(/hreflang="ko-KR"/g, 'hreflang="ko"');
+
+      // Normalize aria-current and KR -> KO inside .lang-switch
+      html = html.replace(/<span class="is-active" aria-current="true">EN<\/span>/g, '<span class="is-active" aria-current="page">EN</span>');
+      html = html.replace(/<span class="is-active" aria-current="true">KR<\/span>/g, '<span class="is-active" aria-current="page">KO</span>');
+      html = html.replace(/<span class="is-active" aria-current="true">KO<\/span>/g, '<span class="is-active" aria-current="page">KO</span>');
+      html = html.replace(/(hreflang="ko"[^>]*>)KR(<\/a>)/g, "$1KO$2");
+
+      // Localize Studio Hub nav/breadcrumb links on /ko/ privacy & support pages
+      if (isKo) {
+        html = html.replace(/(<nav class="nav-links"[^>]*>[\s\S]*?)href="\/"(>[^<]*스튜디오[^<]*<\/a>)/, '$1href="/ko/"$2');
+        html = html.replace(/<li><a href="\/">홈<\/a><\/li>/g, '<li><a href="/ko/">홈</a></li>');
+      }
+
+      // Scrub legacy IAP/subscription phrases to SOP v3.1/v3.2 positive wording
+      for (const [re, rep] of POLICY_REPLACEMENTS) {
+        html = html.replace(re, rep);
+      }
+
+      fs.writeFileSync(full, html.endsWith("\n") ? html : `${html}\n`, "utf8");
+      psCount++;
+    }
+  }
+}
+
+// 4. Generate sitemap.xml (106 total URLs)
+function buildSitemapUrlBlock(loc, alternates, priority, changefreq = "weekly") {
+  const altLines = alternates
+    .map(
+      ({ hreflang, href }) =>
+        `    <xhtml:link rel="alternate" hreflang="${hreflang}" href="${href}" />`
+    )
+    .join("\n");
+  return [
+    "  <url>",
+    `    <loc>${loc}</loc>`,
+    altLines,
+    `    <lastmod>${TODAY}</lastmod>`,
+    `    <changefreq>${changefreq}</changefreq>`,
+    `    <priority>${priority}</priority>`,
+    "  </url>",
+  ].join("\n");
+}
+
+const urlBlocks = [];
+
+// 4a. 6 Hub URLs
+const hubAlts = [
+  ...LANGS.map((l) => ({ hreflang: l.hreflang, href: fullUrl("", l.key) })),
+  { hreflang: "x-default", href: fullUrl("", "en") },
+];
+for (const l of LANGS) {
+  urlBlocks.push(
+    buildSitemapUrlBlock(fullUrl("", l.key), hubAlts, l.key === "en" ? "1.0" : "0.95", "weekly")
+  );
+}
+
+// 4b. 10 Apps x 6 Landing URLs = 60 URLs
+for (const slug of APP_SLUGS) {
+  const appAlts = [
+    ...LANGS.map((l) => ({ hreflang: l.hreflang, href: fullUrl(slug, l.key) })),
+    { hreflang: "x-default", href: fullUrl(slug, "en") },
+  ];
+  for (const l of LANGS) {
+    urlBlocks.push(
+      buildSitemapUrlBlock(fullUrl(slug, l.key), appAlts, l.key === "en" ? "0.9" : "0.85", "weekly")
+    );
+  }
+}
+
+// 4c. 10 Apps x 4 Privacy & Support URLs = 40 URLs
+for (const slug of APP_SLUGS) {
+  for (const section of ["privacy", "support"]) {
+    const enUrl = `${SITE_ORIGIN}/${slug}/${section}/`;
+    const koUrl = `${SITE_ORIGIN}/${slug}/ko/${section}/`;
+    const alts = [
+      { hreflang: "en", href: enUrl },
+      { hreflang: "ko", href: koUrl },
+      { hreflang: "x-default", href: enUrl },
+    ];
+    urlBlocks.push(buildSitemapUrlBlock(enUrl, alts, "0.6", "monthly"));
+    urlBlocks.push(buildSitemapUrlBlock(koUrl, alts, "0.6", "monthly"));
+  }
+}
+
+const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${urlBlocks.join("\n")}
+</urlset>
+`;
+
+fs.writeFileSync(path.join(PUBLIC_ROOT, "sitemap.xml"), sitemapXml, "utf8");
+
+console.log(
+  `Built ${hubCount} hub pages, ${appCount} app pages, synced ${retroCount} RetroHue pages, and wrote sitemap.xml (${urlBlocks.length} URLs).`
+);
