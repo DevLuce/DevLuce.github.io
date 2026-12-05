@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>LoadRack Support &amp; FAQ — Plates, 1RM &amp; Backup</title>
-  <meta name="description" content="Get help with LoadRack: IWF plate calculator, Dumbbell x2 toggle, offline rest timer, JSON backup/restore, or email whchoi000@gmail.com." />
-  <meta name="theme-color" content="#121214" />
+  <title>LoadRack Support — Plates, Warm-Up, Timer &amp; Backup</title>
+  <meta name="description" content="Help for LoadRack: IWF plate rack, warm-up ramp, ghost prefill, -15s/+30s rest timer, 33-path muscle map &amp; JSON backup. Email whchoi000@gmail.com." />
+  <meta name="theme-color" content="#0F1012" />
   <link rel="canonical" href="https://devluce-studio.web.app/loadrack/support/" />
   <link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/loadrack/support/" />
   <link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/loadrack/ko/support/" />
@@ -14,11 +14,22 @@
   <link rel="apple-touch-icon" href="/assets/icons/loadrack-192.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" />
   <link rel="stylesheet" href="/loadrack/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "LoadRack Support & Help",
+    "url": "https://devluce-studio.web.app/loadrack/support/",
+    "inLanguage": "en",
+    "description": "Support guide for LoadRack IWF plate rack, warm-up ramp calculator, ghost prefill & step keys, -15s/+30s rest timer, 33-path muscle heatmap, offline routine codes, and JSON backup."
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="iwf-stripe" aria-hidden="true"></div>
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="/loadrack/">
@@ -50,14 +61,14 @@
 
       <section class="section section--tight">
         <h1>LoadRack Support &amp; Help</h1>
-        <p class="lead">Answers for the IWF plate rack, Epley 1RM formula, Dumbbell &times;2 toggle, offline rest timer, and JSON backups.</p>
+        <p class="lead">Guides for the IWF plate rack, 3-to-4-step warm-up ramp, ghost prefill &amp; step keys, auto-start <code>-15s / +30s</code> rest timer, 33-path muscle map, routine codes, and JSON backups.</p>
 
         <div id="launch" class="callout callout--red">
-          <strong>Launch Status (TestFlight Beta):</strong> LoadRack (<code>com.devluce.loadrack</code>) is currently in internal TestFlight testing ahead of App Store and Google Play release. Use the free web plate &amp; 1RM calculator anytime on <a href="/loadrack/">/loadrack/</a>!
+          <strong>Launch Status (TestFlight Beta &middot; 6 Languages):</strong> LoadRack (<code>com.devluce.loadrack</code>) is currently in internal TestFlight testing across English, Korean, Japanese, Spanish, German, and Traditional Chinese ahead of App Store and Google Play release. Try the free interactive web plate, warm-up ramp &amp; 1RM calculator anytime on <a href="/loadrack/">/loadrack/</a>.
         </div>
 
         <div class="callout">
-          <strong>Direct Support:</strong> Email <a href="mailto:whchoi000@gmail.com?subject=LoadRack%20Support"><strong>whchoi000@gmail.com</strong></a> (English or Korean, 1–2 business days).
+          <strong>Direct Support:</strong> Email <a href="mailto:whchoi000@gmail.com?subject=LoadRack%20Support"><strong>whchoi000@gmail.com</strong></a> (English or Korean, 1&ndash;2 business days).
           <div class="btn-group" style="margin-top:14px;">
             <a class="btn btn--primary" href="mailto:whchoi000@gmail.com?subject=LoadRack%20Support">Email Support</a>
             <a class="btn btn--secondary" href="/loadrack/privacy/">Privacy Policy</a>
@@ -66,16 +77,24 @@
 
         <div class="faq-list">
           <article class="faq-item">
-            <h3>Which formula does LoadRack use for 1RM estimation?</h3>
-            <p>LoadRack uses the Epley formula: <code>1RM = weight &times; (1 + reps / 30)</code> for sets of 2+ reps (and exact weight for 1-rep sets). Target rep-max loads (3RM, 5RM, 8RM, 10RM) invert the same equation.</p>
+            <h3>How does the Warm-Up Ramp calculator work inside LoadRack?</h3>
+            <p>Open the IWF Plate Rack from any barbell lift and switch to the Warm-Up tab. LoadRack auto-calculates 3 to 4 progressive warm-up steps (Bar, 50%, 75%, 90%) snapped to <code>2.5 kg / 5 lb</code> with exact per-side IWF plates, and inserts all warm-up sets at the top of your exercise in 1 tap (PR-safe with 5-second Undo).</p>
           </article>
           <article class="faq-item">
-            <h3>How does the Dumbbell &times;2 toggle work?</h3>
-            <p>Enter the weight of a single dumbbell (e.g., 20 kg) and enable <code>&times;2</code> on any dumbbell exercise card—LoadRack automatically calculates 40 kg total load for volume, PRs, and muscle heatmaps.</p>
+            <h3>How do ghost prefill and one-hand step keys speed up logging?</h3>
+            <p>Unlogged sets show your previous session load (<code>PREV 80&times;8</code>) as ghost values so 1 tap on the check button commits the set, evaluates PR badges, and auto-starts your rest timer. Use the docked inline step keys (<code>-5/-2.5/+2.5/+5 kg</code> or <code>-10/-5/+5/+10 lb</code>) below the active set without opening a full keypad.</p>
           </article>
           <article class="faq-item">
-            <h3>How do I transfer my workouts to a new phone?</h3>
-            <p>Open Settings &gt; Free Local Backup (JSON) to export your complete history and custom routines, then import on your new device using Merge or Replace mode.</p>
+            <h3>How does the offline rest timer stay accurate in background?</h3>
+            <p>LoadRack&rsquo;s auto-start rest timer (toggleable in Settings, 60/90/120/180s presets with <code>-15s / +30s / Skip</code>) tracks end timestamps instead of tick loops, keeping 0-second drift when your phone locks or switches apps, with finish haptics and optional local alerts.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Which formula is used for 1RM and Dumbbell &times;2?</h3>
+            <p>LoadRack uses the Epley formula: <code>1RM = weight &times; (1 + reps / 30)</code> for sets of 2+ reps (exact weight for 1-rep sets). On dumbbell exercises, enter one dumbbell weight and toggle <code>&times;2</code> so both hands count accurately in volume, 1RM, and the 33-path anatomical SVG muscle heatmap.</p>
+          </article>
+          <article class="faq-item">
+            <h3>How do I share routines or back up my workout log?</h3>
+            <p>Tap Share on any routine card to copy an offline Base64url routine code (<code>loadrack://routine?...</code>) that training partners can import instantly. For full backups, open Settings &gt; Free Local Backup (JSON) to export or restore (Merge or Replace) anytime.</p>
           </article>
         </div>
       </section>
@@ -85,7 +104,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="site-footer__grid">
-        <div><div class="site-footer__brand">LoadRack by DevLuce</div></div>
+        <div><div class="site-footer__brand">LoadRack by DevLuce Studio</div></div>
         <div class="site-footer__links">
           <a href="/">DevLuce Studio</a>
           <a href="/loadrack/">Calculator &amp; App</a>
@@ -94,7 +113,7 @@
         </div>
       </div>
       <div class="site-footer__copy">
-        <span>&copy; 2026 DevLuce. All rights reserved.</span>
+        <span>&copy; 2026 DevLuce Studio. All rights reserved.</span>
         <span>Support: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
       </div>
     </div>

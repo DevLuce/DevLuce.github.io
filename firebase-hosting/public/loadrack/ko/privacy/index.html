@@ -4,8 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>개인정보처리방침 — LoadRack (무계정 100% 로컬)</title>
-  <meta name="description" content="LoadRack은 로그인, 클라우드 업로드, 인앱 결제가 없는 100% 로컬 오프라인 헬스 기록 앱입니다. AdMob G등급·UMP·Zero-PII 정책 안내." />
-  <meta name="theme-color" content="#121214" />
+  <meta name="description" content="LoadRack은 로그인과 외부 서버 전송 없는 100% 무료·로컬 오프라인 헬스 기록 앱입니다. AdMob G등급·UMP·Zero-PII 정책 안내." />
+  <meta name="theme-color" content="#0F1012" />
   <link rel="canonical" href="https://devluce-studio.web.app/loadrack/ko/privacy/" />
   <link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/loadrack/privacy/" />
   <link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/loadrack/ko/privacy/" />
@@ -14,12 +14,23 @@
   <link rel="apple-touch-icon" href="/assets/icons/loadrack-192.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="/loadrack/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "LoadRack 개인정보처리방침",
+    "url": "https://devluce-studio.web.app/loadrack/ko/privacy/",
+    "inLanguage": "ko",
+    "description": "LoadRack 기기 로컬 SQLite 100% 저장, Google AdMob G등급·UMP·ATT·Zero-PII 개인정보처리방침."
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <div class="iwf-stripe" aria-hidden="true"></div>
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="/loadrack/ko/">
@@ -51,25 +62,25 @@
 
       <article class="section section--tight">
         <h1>LoadRack 개인정보처리방침</h1>
-        <p class="lead">LoadRack은 회원가입, 서버 저장, 인앱 결제 없이 100% 기기 내부 로컬 SQLite로 동작하는 오프라인 헬스 기록 앱입니다.</p>
+        <p class="lead">LoadRack은 회원가입과 외부 서버 전송 없이 100% 기기 내부 로컬 SQLite로 동작하는 100% 무료 오프라인 헬스 기록 앱입니다.</p>
         <div class="meta-line">
-          <span>시행일: 2026년 12월 4일</span>
+          <span>시행일: 2026년 12월 5일</span>
           <span>&middot;</span>
-          <span>개발사: DevLuce</span>
+          <span>개발사: DevLuce Studio</span>
           <span>&middot;</span>
           <span>앱 ID: <code>com.devluce.loadrack</code></span>
         </div>
 
         <div class="callout callout--red">
-          <strong>100% 온디바이스 운동 기록:</strong> 루틴명, 커스텀 종목, 중량·횟수 기록, PR 기록은 기기 내부에만 저장되며 DevLuce 외부 서버로 전송되지 않습니다.
+          <strong>100% 온디바이스 운동 기록:</strong> 루틴명, 커스텀 종목, 중량&middot;횟수 기록, PR 기록, JSON 백업은 기기 내부에만 저장되며 DevLuce 외부 서버로 전송되지 않습니다. Apple 건강, Google 헬스 커넥트, 위치, 카메라, 연락처에 접근하지 않습니다.
         </div>
 
         <div class="prose">
-          <h2>1. 광고·동의 및 익명 진단 SDK</h2>
+          <h2>1. 광고&middot;동의 및 익명 진단 SDK</h2>
           <ul>
-            <li><strong>Google AdMob (<code>MaxAdContentRating.G</code>):</strong> 전체 이용가 등급 광고만 사용하며, 활성 운동 세트 입력 화면과 키패드 오픈 상태에서는 배너를 표시하지 않습니다.</li>
-            <li><strong>Google UMP:</strong> 법령상 프라이버시 동의를 사전에 확인하며 설정에서 언제든 변경할 수 있습니다.</li>
-            <li><strong>Firebase Analytics (Zero-PII):</strong> 종목명·중량·메모를 제외한 익명 안정성 지표만 수집합니다.</li>
+            <li><strong>Google AdMob (<code>MaxAdContentRating.G</code>):</strong> 전체 이용가 등급 광고만 사용하며, 활성 운동 세트 입력 화면&middot;요약&middot;설정 및 키패드 오픈 상태에서는 배너를 표시하지 않습니다.</li>
+            <li><strong>Google UMP &amp; iOS ATT/AdServices:</strong> 법령상 프라이버시 동의를 사전에 확인하며(설정에서 언제든 변경 가능), iOS ATT는 첫 실행 시 요청하지 않고 첫 운동 완료 후 선택 안내합니다.</li>
+            <li><strong>Firebase Analytics (Zero-PII):</strong> 종목명&middot;중량&middot;메모 등 개인 데이터를 제외한 익명 안정성 지표만 수집합니다.</li>
           </ul>
           <h2>2. 문의처</h2>
           <p>개인정보 및 데이터 문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></p>
@@ -81,7 +92,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="site-footer__grid">
-        <div><div class="site-footer__brand">LoadRack by DevLuce</div></div>
+        <div><div class="site-footer__brand">LoadRack by DevLuce Studio</div></div>
         <div class="site-footer__links">
           <a href="/">DevLuce Studio</a>
           <a href="/loadrack/ko/">계산기 &amp; 앱</a>
@@ -90,7 +101,7 @@
         </div>
       </div>
       <div class="site-footer__copy">
-        <span>&copy; 2026 DevLuce. All rights reserved.</span>
+        <span>&copy; 2026 DevLuce Studio. All rights reserved.</span>
         <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
       </div>
     </div>

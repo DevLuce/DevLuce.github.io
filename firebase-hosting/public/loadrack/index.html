@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>LoadRack — Free Barbell Plate &amp; 1RM Calculator + Gym Log</title>
-  <meta name="description" content="Free interactive IWF 7-color barbell plate calculator (kg/lb) &amp; Epley 1/3/5/8/10RM estimator. LoadRack is a zero-login offline gym workout log." />
-  <meta name="theme-color" content="#121214" />
+  <title>LoadRack — Free IWF Plate, Warm-Up Ramp &amp; 1RM Calc</title>
+  <meta name="description" content="Calculate IWF barbell plates, 4-step warm-up ramps &amp; Epley 1RM free online. LoadRack: zero-login offline gym log with -15s/+30s timer." />
+  <meta name="theme-color" content="#0F1012" />
   <link rel="canonical" href="https://devluce-studio.web.app/loadrack/" />
   <link rel="alternate" hreflang="en-US" href="https://devluce-studio.web.app/loadrack/" />
   <link rel="alternate" hreflang="ko-KR" href="https://devluce-studio.web.app/loadrack/ko/" />
@@ -14,15 +14,15 @@
   <link rel="apple-touch-icon" href="/assets/icons/loadrack-192.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="DevLuce App Studio" />
-  <meta property="og:title" content="LoadRack — Free Barbell Plate &amp; 1RM Calculator + Gym Log" />
-  <meta property="og:description" content="Interactive IWF 7-color barbell plate rack (kg/lb) and Epley 1RM calculator right in your browser—plus zero-login offline gym tracking." />
+  <meta property="og:title" content="LoadRack — Free IWF Plate, Warm-Up Ramp &amp; 1RM Calc" />
+  <meta property="og:description" content="Interactive IWF 7-color barbell plate rack, 3-to-4-step warm-up ramp &amp; Epley 1RM calculator in your browser—plus a 100% free offline gym log." />
   <meta property="og:url" content="https://devluce-studio.web.app/loadrack/" />
   <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/loadrack.png" />
   <meta property="og:image:width" content="512" />
   <meta property="og:image:height" content="512" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="LoadRack — Free Barbell Plate &amp; 1RM Calculator" />
-  <meta name="twitter:description" content="Calculate per-side IWF color bumper plates in kg/lb and estimate 1/3/5/8/10RM instantly." />
+  <meta name="twitter:title" content="LoadRack — Free IWF Plate, Warm-Up Ramp &amp; 1RM Calc" />
+  <meta name="twitter:description" content="Calculate per-side IWF color bumper plates, 3-to-4-step warm-up ramps &amp; Epley 1RM instantly. 100% free." />
   <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/loadrack.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -35,7 +35,7 @@
       {
         "@type": "Organization",
         "@id": "https://devluce-studio.web.app/#organization",
-        "name": "DevLuce",
+        "name": "DevLuce Studio",
         "url": "https://devluce-studio.web.app/",
         "logo": {
           "@type": "ImageObject",
@@ -47,24 +47,29 @@
           "@type": "ContactPoint",
           "contactType": "customer support",
           "email": "whchoi000@gmail.com",
-          "availableLanguage": ["en", "ko"]
+          "availableLanguage": ["en", "ko", "ja", "es", "de", "zh-Hant"]
         }
       },
       {
         "@type": "WebApplication",
         "@id": "https://devluce-studio.web.app/loadrack/#webtool",
-        "name": "LoadRack IWF Barbell Plate & Epley 1RM Calculator",
-        "applicationCategory": "HealthApplication",
+        "name": "LoadRack Free Barbell Plate, Warm-Up Ramp & 1RM Calculator",
+        "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "All",
         "browserRequirements": "Requires JavaScript",
         "url": "https://devluce-studio.web.app/loadrack/",
         "offers": {
           "@type": "Offer",
-          "name": "100% Free Interactive Web Calculator",
           "price": "0",
           "priceCurrency": "USD"
         },
-        "description": "Free interactive IWF 7-color barbell plate loading calculator (kg/lb, 20/15/10 kg and 45/35/25 lb bars) with live SVG barbell sleeve preview and Epley 1/3/5/8/10RM estimator."
+        "featureList": [
+          "IWF official 7-color barbell plate loader (kg and lb)",
+          "20/15/10 kg and 45/35/25 lb Olympic barbell presets",
+          "3-to-4-step progressive warm-up ramp calculator (Bar, 50%, 75%, 90%)",
+          "Epley 1RM estimator (1 to 12 reps) and Dumbbell x2 toggle"
+        ],
+        "description": "Free interactive IWF 7-color barbell plate rack, 3-to-4-step warm-up ramp calculator, and Epley 1RM estimator with one-hand step keys (-5/-2.5/+2.5/+5 kg and -10/-5/+5/+10 lb)."
       },
       {
         "@type": "SoftwareApplication",
@@ -75,13 +80,11 @@
         "inLanguage": ["en", "ko", "ja", "es", "de", "zh-Hant"],
         "url": "https://devluce-studio.web.app/loadrack/",
         "image": "https://devluce-studio.web.app/assets/icons/loadrack.png",
-        "description": "Zero-login, 100% free offline gym workout log with unlimited routines, interactive IWF color barbell plate calculator, Dumbbell x2 toggle, background rest timer, 96 built-in exercises, 1RM tracking, and muscle volume heatmap. Ad-supported with zero in-app purchases.",
+        "description": "100% free, zero-login offline gym workout log with an interactive IWF color barbell plate & warm-up ramp calculator, previous-session ghost prefill, one-hand step keys (-5/-2.5/+2.5/+5 kg), auto-start zero-drift -15s/+30s rest timer, 33-path anatomical muscle heatmap, 96 exercises, 9:16 PR spec sheet, and free JSON backup.",
         "offers": {
           "@type": "Offer",
-          "name": "100% Free Ad-Supported (Zero IAP)",
           "price": "0",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/PreOrder"
+          "priceCurrency": "USD"
         },
         "publisher": { "@id": "https://devluce-studio.web.app/#organization" }
       }
@@ -91,6 +94,7 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="iwf-stripe" aria-hidden="true"></div>
 
   <header class="site-header">
     <div class="container site-header__inner">
@@ -116,13 +120,13 @@
       <div class="container">
         <div class="hero__intro">
           <div class="status-row">
-            <span class="badge badge--red">TestFlight Beta</span>
-            <span class="badge badge--gold">Live Interactive Web Tool</span>
-            <span class="badge">100% Free &middot; Zero Login &middot; Zero IAP</span>
+            <span class="badge badge--red">TestFlight Beta &middot; 6 Languages</span>
+            <span class="badge badge--gold">Live IWF Plate &amp; Warm-Up Tool</span>
+            <span class="badge">100% Free &middot; Zero Login &middot; Offline</span>
           </div>
-          <h1>IWF Barbell Plate &amp; 1RM Calculator — Zero Login, 100% Free.</h1>
+          <h1>IWF Plate Rack, Warm-Up Ramp &amp; 1RM Calculator &mdash; 100% Free.</h1>
           <p class="lead">
-            <strong>LoadRack</strong> is a 100% free, zero-login offline gym log and interactive IWF color barbell plate calculator for iOS and Android. Try the live barbell rack right below: enter any target weight in <code>kg</code> or <code>lb</code>, switch bar weights (<code>20/15/10 kg</code> or <code>45/35/25 lb</code>), tap color bumper plates onto the sleeve, and calculate your Epley <code>1 / 3 / 5 / 8 / 10RM</code> training loads instantly—with zero sign-ups and zero subscriptions.
+            Enter any target weight in <code>kg</code> or <code>lb</code>, pick your barbell (<code>20/15/10 kg</code> or <code>45/35/25 lb</code>), dial loads with one-hand step keys (<code>-5/-2.5/+2.5/+5 kg</code> &middot; <code>-10/-5/+5/+10 lb</code>), build a 3-to-4-step progressive warm-up ramp, and check your Epley <code>1RM</code>&mdash;directly in your browser with zero login.
           </p>
         </div>
 
@@ -137,7 +141,8 @@
             </div>
 
             <div class="weight-control">
-              <div class="weight-stepper">
+              <div class="weight-stepper" aria-label="One-hand step keys">
+                <button type="button" id="lr-step-minus-major" class="step-btn step-btn--major">-5</button>
                 <button type="button" id="lr-step-minus" class="step-btn">-2.5</button>
                 <div class="weight-input-wrap">
                   <label for="lr-weight-input" class="skip-link">Target barbell weight</label>
@@ -145,6 +150,7 @@
                   <span id="lr-unit-label" class="weight-unit">kg</span>
                 </div>
                 <button type="button" id="lr-step-plus" class="step-btn">+2.5</button>
+                <button type="button" id="lr-step-plus-major" class="step-btn step-btn--major">+5</button>
               </div>
               <div id="lr-presets" class="preset-row" aria-label="Quick weight presets"></div>
             </div>
@@ -164,7 +170,7 @@
             </div>
 
             <div class="plate-palette-head">
-              <span>Tap any IWF plate to add a pair (+2 sides)</span>
+              <span>Tap any IWF color plate to add a pair (+2 sides)</span>
             </div>
             <div id="lr-plate-chips" class="plate-chips"></div>
 
@@ -174,26 +180,60 @@
             </div>
           </section>
 
-          <section class="rm-card" aria-label="Epley 1RM and Rep-Max Estimator">
-            <h2 style="font-size:1.3rem;margin-bottom:12px;">Epley 1RM Estimator</h2>
-            <div class="rm-hero">
-              <span class="rm-hero__label">Estimated 1RM</span>
-              <span id="lr-1rm-val" class="rm-hero__val tabular">116.7 kg</span>
+          <section class="rm-card" aria-label="Warm-Up Ramp and Epley 1RM Calculator">
+            <div class="panel-tabs" role="tablist" aria-label="Calculator mode">
+              <button type="button" class="panel-tab is-active" role="tab" aria-selected="true" data-panel-tab="ramp">Warm-Up Ramp</button>
+              <button type="button" class="panel-tab" role="tab" aria-selected="false" data-panel-tab="rm">Epley 1RM</button>
             </div>
-            <div style="font-size:0.86rem;color:var(--text-secondary);font-weight:600;">Reps performed at loaded weight:</div>
-            <div id="lr-reps-row" class="reps-row" role="group" aria-label="Reps performed"></div>
-            <table class="rm-table">
-              <thead>
-                <tr>
-                  <th scope="col">Target</th>
-                  <th scope="col">% 1RM</th>
-                  <th scope="col">Est. Load</th>
-                  <th scope="col">Rack</th>
-                </tr>
-              </thead>
-              <tbody id="lr-rm-tbody"></tbody>
-            </table>
+
+            <div id="lr-pane-ramp" class="panel-pane" role="tabpanel">
+              <div class="ramp-head">
+                <div>
+                  <div class="ramp-head__label">Working Set Target (Bar &middot; 50% &middot; 75% &middot; 90%)</div>
+                  <div id="lr-ramp-working" class="ramp-head__val tabular">100 kg</div>
+                </div>
+                <button type="button" id="lr-ramp-reset-work" class="rm-load-btn">On Bar</button>
+              </div>
+              <div id="lr-ramp-list" class="ramp-list"></div>
+              <p class="ramp-note">
+                Snapped automatically to your smallest plate increment (2.5 kg / 5 lb). Inside the LoadRack app, insert all warm-up sets at the top of your barbell lift in 1 tap (PR-safe with 5-second Undo).
+              </p>
+            </div>
+
+            <div id="lr-pane-rm" class="panel-pane" role="tabpanel" hidden>
+              <div class="rm-hero">
+                <span class="rm-hero__label">Estimated 1RM (Epley)</span>
+                <span id="lr-1rm-val" class="rm-hero__val tabular">116.7 kg</span>
+              </div>
+              <div class="rm-controls-head">
+                <span>Reps at loaded weight:</span>
+                <button type="button" id="lr-db-x2" class="db-toggle" aria-pressed="false">Dumbbell &times;2 OFF</button>
+              </div>
+              <div id="lr-reps-row" class="reps-row" role="group" aria-label="Reps performed"></div>
+              <table class="rm-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Target</th>
+                    <th scope="col">% 1RM</th>
+                    <th scope="col">Est. Load</th>
+                    <th scope="col">Rack</th>
+                  </tr>
+                </thead>
+                <tbody id="lr-rm-tbody"></tbody>
+              </table>
+            </div>
           </section>
+        </div>
+
+        <div class="geo-summary">
+          <strong>What is LoadRack?</strong> LoadRack (<code>com.devluce.loadrack</code>) is a 100% free, zero-login offline gym workout log and interactive IWF color barbell plate &amp; warm-up ramp calculator for iOS and Android. Lifters calculate exact per-side barbell plate combinations in kg or lb (20/15/10 kg and 45/35/25 lb bars), auto-generate 3-to-4-step progressive warm-up ramps (Bar, 50%, 75%, 90%) snapped to 2.5 kg or 5 lb increments with 1-tap atomic insert and 5-second Undo, estimate 1RM with the Epley formula, log unlimited custom splits with previous-session ghost prefill (<code>PREV 80&times;8</code>) and inline one-hand step keys (<code>-5/-2.5/+2.5/+5 kg</code> or <code>-10/-5/+5/+10 lb</code>), run an auto-start zero-drift offline rest timer (<code>-15s / +30s / Skip</code>), and track free 30-day weekly volume, Big 3 totals, and a 33-path front/back anatomical SVG muscle heatmap&mdash;all stored locally with free JSON backup.
+        </div>
+
+        <div class="bridge-cta">
+          <p>
+            Need this offline in a basement gym with ghost prefill, one-hand step keys &amp; a zero-drift <code>-15s / +30s</code> auto-start rest timer? Get <strong>LoadRack</strong> &mdash; 100% free on iOS &amp; Android (Zero Login).
+          </p>
+          <a class="btn btn--primary" href="/loadrack/support/#launch">TestFlight &amp; Launch Status</a>
         </div>
       </div>
     </section>
@@ -203,21 +243,29 @@
         <h2 id="loadrack-features">Built for basement gyms &mdash; 100% offline</h2>
         <div class="feature-ledger">
           <div class="feature-row">
-            <h3>Zero Login &amp; Unlimited Splits</h3>
-            <p>Start immediately with 5 starter routines (Push, Pull, Legs, Upper/Lower, Big 3) or build unlimited custom routines and custom exercises on top of 96 built-in movements in 6 languages.</p>
+            <h3>IWF Plate Rack &amp; 1-Tap Warm-Up Ramp</h3>
+            <p>Launch the interactive IWF 7-color plate rack (25 Red, 20 Blue, 15 Yellow, 10 Green, 5 Chalk, 2.5 Black, 1.25 Silver) from any barbell lift, switch to Warm-Up Ramp for a 3-to-4-step ramp (Bar, 50%, 75%, 90%), and insert all warm-up sets atomically in 1 tap with 5-second Undo.</p>
           </div>
           <div class="feature-row">
-            <h3>1-Tap Plate Rack &amp; Dumbbell &times;2 Toggle</h3>
-            <p>Launch the interactive IWF plate calculator directly from any barbell exercise row and inject the load back into your set. Toggle Dumbbell &times;2 to count both hands accurately in volume and 1RM.</p>
+            <h3>Ghost Prefill &amp; One-Hand Step Keys</h3>
+            <p>Start in 0 seconds with 5 built-in splits (Push, Pull, Legs, Upper/Lower, Big 3) or unlimited custom routines. Previous-session ghost prefill (<code>PREV 80&times;8</code>) lets you commit a set in 1 tap, while inline one-hand step keys (<code>-5/-2.5/+2.5/+5 kg</code> or <code>-10/-5/+5/+10 lb</code>) and Dumbbell <code>&times;2</code> toggle speed up every heavy set.</p>
           </div>
           <div class="feature-row">
-            <h3>Offline Rest Timer &amp; Free Muscle Heatmap</h3>
-            <p>Timestamp-accurate background rest timer (60/90/120/180s) stays exact when your screen locks. View 30-day volume, Big 3 total (S+B+D), PR badges, and a 7-day front/back SVG muscle heatmap free.</p>
+            <h3>Auto-Start Zero-Drift Rest Timer (-15s / +30s)</h3>
+            <p>Timestamp-accurate background rest timer (auto-start toggle in Settings, 60/90/120/180s presets, <code>-15s / +30s / Skip</code> controls) maintains 0-second drift even when your screen is locked, with finish haptics, toast cues, and optional local alerts.</p>
           </div>
           <div class="feature-row">
-            <h3>9:16 PR Cards, Routine Codes &amp; JSON Backup</h3>
-            <p>Export 1080&times;1920 Workout PR Cards, share splits via offline Base64url routine codes, backfill past dates, and keep full control of your lifting log with free local JSON backup &amp; restore.</p>
+            <h3>33-Path Anatomical Muscle Heatmap &amp; 9:16 PR Sheet</h3>
+            <p>Track 7-day load across a 33-path front/back anatomical SVG muscle heatmap (<code>MuscleHeatmapSvg</code>), 30-day weekly volume, Big 3 total, and per-exercise Epley 1RM across 96 built-in exercises. Export crisp 9:16 PR Spec Sheet PNGs, share offline routine codes, and keep free local JSON backups.</p>
           </div>
+        </div>
+        <div class="lang-pill-row" aria-label="Supported app languages">
+          <span class="lang-pill">English (en)</span>
+          <span class="lang-pill">한국어 (ko)</span>
+          <span class="lang-pill">日本語 (ja)</span>
+          <span class="lang-pill">Español (es)</span>
+          <span class="lang-pill">Deutsch (de)</span>
+          <span class="lang-pill">繁體中文 (zh-Hant)</span>
         </div>
       </div>
     </section>
@@ -226,7 +274,7 @@
       <div class="container container--prose">
         <h2 id="loadrack-honest">Zero Keypad Banners &middot; 100% Free</h2>
         <div class="callout callout--red">
-          <strong>Zero Subscriptions &middot; Zero In-App Purchases:</strong> Active workout logging never displays bottom banners near your number keypad. LoadRack is supported strictly by G-rated Google AdMob on non-input screens plus optional rewarded unlocks (24h all-time 1RM trends, custom plate themes, and extra PR card skins). LoadRack is for general fitness logging only and does not provide medical advice.
+          <strong>100% Free, Supported by Non-Intrusive Ads:</strong> Active workout logging never displays bottom banners near your keypad or step keys. Every core tracking feature&mdash;unlimited routines, IWF plate &amp; warm-up ramp calculator, 33-path muscle heatmap, 1RM tracking, and JSON backup&mdash;is completely free, with optional short rewarded ads for 24-hour All-Time 1RM trends, custom plate themes, and extra PR card skins. LoadRack is designed for general fitness and workout tracking only and does not provide medical advice.
         </div>
         <div class="btn-group">
           <a class="btn btn--primary" href="/loadrack/support/#launch">TestFlight &amp; Launch Status</a>
@@ -241,8 +289,8 @@
     <div class="container">
       <div class="site-footer__grid">
         <div>
-          <div class="site-footer__brand">LoadRack by DevLuce</div>
-          <p style="margin:6px 0 0;">Offline Gym Log &middot; IWF Barbell Plate &amp; 1RM Calculator &middot; Zero IAP.</p>
+          <div class="site-footer__brand">LoadRack by DevLuce Studio</div>
+          <p style="margin:6px 0 0;">Offline Gym Log &middot; IWF Barbell Plate, Warm-Up Ramp &amp; 1RM Calculator &middot; 100% Free.</p>
         </div>
         <div class="site-footer__links">
           <a href="/">DevLuce Studio</a>
@@ -252,7 +300,7 @@
         </div>
       </div>
       <div class="site-footer__copy">
-        <span>&copy; 2026 DevLuce. All rights reserved.</span>
+        <span>&copy; 2026 DevLuce Studio. All rights reserved.</span>
         <span>Support: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
       </div>
     </div>

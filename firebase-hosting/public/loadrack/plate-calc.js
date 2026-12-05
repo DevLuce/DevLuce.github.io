@@ -1,5 +1,5 @@
-/* LoadRack Interactive IWF 7-Color Barbell Plate Rack & Epley 1RM Calculator
- * Pure vanilla JS · Strict DOM/SVG element creation · EN / KO bilingual
+/* LoadRack Interactive IWF 7-Color Barbell Plate Rack, Warm-Up Ramp & Epley 1RM Calculator
+ * Pure vanilla JS · Strict DOM/SVG element creation (zero HTML string injection) · EN / KO bilingual
  */
 (function () {
   "use strict";
@@ -37,24 +37,45 @@
     lb: [135, 225, 315, 405],
   };
 
+  const STEPS = {
+    kg: { minor: 2.5, major: 5 },
+    lb: { minor: 5, major: 10 },
+  };
+
   const COPY = {
     en: {
       barOnly: "Empty bar only — tap any plate below or enter a target weight",
+      barOnlyShort: "Empty bar",
       perSide: "Per side:",
       totalLoad: "Loaded:",
       snapMsg: (req, near, u) => `Cannot match ${req} ${u} exactly with smallest plate — nearest load is ${near} ${u}.`,
       snapBtn: (near, u) => `Snap to ${near} ${u}`,
       loadBtn: "Load",
+      loadedBtn: "On Bar",
       barLabel: (b, u) => `${b}${u} BAR`,
+      stageBar: "BAR",
+      stageWork: "WORK",
+      repsUnit: (r) => `${r} reps`,
+      workingLabel: "Working Set Target",
+      dbLabel: (on) => (on ? "Dumbbell ×2 ON" : "Dumbbell ×2 OFF"),
+      rampEmpty: "Set a target load above the empty bar to generate a 3–4 step warm-up ramp.",
     },
     ko: {
       barOnly: "빈 바벨 상태 — 아래 원판을 탭하거나 목표 중량을 입력하세요",
+      barOnlyShort: "빈 봉",
       perSide: "편측 원판:",
       totalLoad: "적재 합계:",
       snapMsg: (req, near, u) => `최소 원판으로 ${req}${u}을(를) 정확히 맞출 수 없습니다 — 가장 가까운 중량은 ${near}${u}입니다.`,
       snapBtn: (near, u) => `${near}${u} 보정`,
       loadBtn: "적용",
+      loadedBtn: "적재됨",
       barLabel: (b, u) => `${b}${u} 바벨`,
+      stageBar: "빈 봉",
+      stageWork: "본세트",
+      repsUnit: (r) => `${r}회`,
+      workingLabel: "목표 본세트 중량",
+      dbLabel: (on) => (on ? "덤벨 ×2 켜짐" : "덤벨 ×2 꺼짐"),
+      rampEmpty: "빈 바벨보다 높은 목표 중량을 입력하면 3~4단계 워밍업 램프가 자동 산출됩니다.",
     },
   };
 
@@ -72,7 +93,7 @@
 
   function solveGreedy(targetWeight, barWeight, plates) {
     if (targetWeight <= barWeight) {
-      return { sidePlates: [], loaded: barWeight, diff: targetWeight - barWeight };
+      return { sidePlates: [], loaded: barWeight, exact: Math.abs(targetWeight - barWeight) < 0.001, nearest: barWeight };
     }
     let rem = Math.round(((targetWeight - barWeight) / 2) * 100);
     const sidePlates = [];
@@ -95,6 +116,39 @@
     };
   }
 
+  function formatSideSummary(sidePlates, unit, emptyText) {
+    if (sidePlates.length === 0) return emptyText;
+    const counts = new Map();
+    sidePlates.forEach((p) => counts.set(p.w, (counts.get(p.w) || 0) + 1));
+    const parts = [];
+    counts.forEach((cnt, w) => parts.push(`${fmt(w)}${unit} × ${cnt}`));
+    return parts.join(" + ");
+  }
+
+  function buildWarmupRamp(workingWeight, barWeight, unit, stageBarLabel) {
+    const minInc = unit === "kg" ? 2.5 : 5;
+    const snap = (w) => Math.max(barWeight, Math.round((w - barWeight) / minInc) * minInc + barWeight);
+    const snappedWork = snap(workingWeight);
+    if (snappedWork <= barWeight) return [];
+
+    const raw = [
+      { stage: stageBarLabel, weight: barWeight, reps: 10 },
+      { stage: "50%", weight: snap(snappedWork * 0.5), reps: 8 },
+      { stage: "75%", weight: snap(snappedWork * 0.75), reps: 5 },
+      { stage: "90%", weight: snap(snappedWork * 0.9), reps: 2 },
+    ];
+
+    const steps = [];
+    let lastW = -1;
+    for (const item of raw) {
+      if (item.weight >= snappedWork) continue;
+      if (item.weight <= lastW) continue;
+      steps.push(item);
+      lastW = item.weight;
+    }
+    return steps;
+  }
+
   function epley1RM(weight, reps) {
     if (reps <= 1) return weight;
     return weight * (1 + reps / 30);
@@ -111,11 +165,14 @@
     const lang = root.getAttribute("data-lang") === "ko" ? "ko" : "en";
     const t = COPY[lang];
 
-    let state = {
+    const state = {
       unit: "kg",
       barWeight: 20,
       targetWeight: 100,
+      workingWeight: 100,
       reps: 5,
+      dumbbellX2: false,
+      activeTab: "ramp",
     };
 
     const unitBtns = root.querySelectorAll("[data-unit]");
@@ -123,8 +180,10 @@
     const presetRow = root.querySelector("#lr-presets");
     const weightInput = root.querySelector("#lr-weight-input");
     const unitLabel = root.querySelector("#lr-unit-label");
+    const minusMajorBtn = root.querySelector("#lr-step-minus-major");
     const minusBtn = root.querySelector("#lr-step-minus");
     const plusBtn = root.querySelector("#lr-step-plus");
+    const plusMajorBtn = root.querySelector("#lr-step-plus-major");
     const barbellSvg = root.querySelector("#lr-barbell-svg");
     const breakdownEl = root.querySelector("#lr-breakdown");
     const loadedEl = root.querySelector("#lr-loaded");
@@ -134,9 +193,23 @@
     const plateChips = root.querySelector("#lr-plate-chips");
     const stripBtn = root.querySelector("#lr-strip-last");
     const clearBtn = root.querySelector("#lr-clear-bar");
+
+    const tabBtns = root.querySelectorAll("[data-panel-tab]");
+    const rampPane = root.querySelector("#lr-pane-ramp");
+    const rmPane = root.querySelector("#lr-pane-rm");
+    const rampWorkingVal = root.querySelector("#lr-ramp-working");
+    const rampWorkingBtn = root.querySelector("#lr-ramp-reset-work");
+    const rampList = root.querySelector("#lr-ramp-list");
+
     const rmHeroVal = root.querySelector("#lr-1rm-val");
+    const dbToggleBtn = root.querySelector("#lr-db-x2");
     const repsRow = root.querySelector("#lr-reps-row");
     const rmBody = root.querySelector("#lr-rm-tbody");
+
+    function setWorkingAndTarget(weight) {
+      state.targetWeight = weight;
+      state.workingWeight = weight;
+    }
 
     function renderBarBtns() {
       barRow.textContent = "";
@@ -148,6 +221,7 @@
         btn.addEventListener("click", () => {
           state.barWeight = b;
           if (state.targetWeight < b) state.targetWeight = b;
+          if (state.workingWeight < b) state.workingWeight = b;
           render();
         });
         barRow.appendChild(btn);
@@ -162,7 +236,7 @@
         btn.className = "preset-btn";
         btn.textContent = `${val}${state.unit}`;
         btn.addEventListener("click", () => {
-          state.targetWeight = val;
+          setWorkingAndTarget(val);
           render();
         });
         presetRow.appendChild(btn);
@@ -186,7 +260,7 @@
         btn.appendChild(sub);
         btn.addEventListener("click", () => {
           const solved = solveGreedy(state.targetWeight, state.barWeight, PLATES[state.unit]);
-          state.targetWeight = Math.round((solved.loaded + p.w * 2) * 100) / 100;
+          setWorkingAndTarget(Math.round((solved.loaded + p.w * 2) * 100) / 100);
           render();
         });
         plateChips.appendChild(btn);
@@ -214,31 +288,26 @@
       const H = 156;
       const cy = H / 2;
 
-      // Bar shaft
-      barbellSvg.appendChild(svgEl("rect", { x: 26, y: cy - 6, width: W - 52, height: 12, rx: 6, fill: "#A1A1AA" }));
-      // Center knurling bands
+      barbellSvg.appendChild(svgEl("rect", { x: 26, y: cy - 6, width: W - 52, height: 12, rx: 2, fill: "#A1A1AA" }));
       barbellSvg.appendChild(svgEl("rect", { x: 222, y: cy - 6, width: 64, height: 12, fill: "#71717A" }));
       barbellSvg.appendChild(svgEl("rect", { x: 354, y: cy - 6, width: 64, height: 12, fill: "#71717A" }));
-      // Sleeves & inner collars
-      barbellSvg.appendChild(svgEl("rect", { x: 26, y: cy - 10, width: 158, height: 20, rx: 4, fill: "#D4D4DC" }));
-      barbellSvg.appendChild(svgEl("rect", { x: W - 184, y: cy - 10, width: 158, height: 20, rx: 4, fill: "#D4D4DC" }));
-      barbellSvg.appendChild(svgEl("rect", { x: 184, y: cy - 18, width: 12, height: 36, rx: 3, fill: "#E4E4EA" }));
-      barbellSvg.appendChild(svgEl("rect", { x: W - 196, y: cy - 18, width: 12, height: 36, rx: 3, fill: "#E4E4EA" }));
+      barbellSvg.appendChild(svgEl("rect", { x: 26, y: cy - 10, width: 158, height: 20, rx: 2, fill: "#D4D4DC" }));
+      barbellSvg.appendChild(svgEl("rect", { x: W - 184, y: cy - 10, width: 158, height: 20, rx: 2, fill: "#D4D4DC" }));
+      barbellSvg.appendChild(svgEl("rect", { x: 184, y: cy - 18, width: 12, height: 36, rx: 2, fill: "#E4E4EA" }));
+      barbellSvg.appendChild(svgEl("rect", { x: W - 196, y: cy - 18, width: 12, height: 36, rx: 2, fill: "#E4E4EA" }));
 
-      // Bar weight label in center
       const barTxt = svgEl("text", {
         x: W / 2,
         y: cy + 28,
         "text-anchor": "middle",
-        fill: "#9393A3",
+        fill: "#949BA8",
         "font-size": 12,
         "font-weight": 700,
-        "font-family": "Figtree, sans-serif",
+        "font-family": "JetBrains Mono, monospace",
       });
       barTxt.textContent = t.barLabel(state.barWeight, state.unit);
       barbellSvg.appendChild(barTxt);
 
-      // Symmetrical plates stacked outward from inner collars
       let leftCursor = 180;
       let rightCursor = W - 180;
       sidePlates.forEach((p) => {
@@ -246,9 +315,8 @@
         const h = p.h;
         const y = cy - h / 2;
 
-        // Left plate
         const lx = leftCursor - w;
-        barbellSvg.appendChild(svgEl("rect", { x: lx, y: y, width: w, height: h, rx: 3, fill: p.fill, stroke: p.bevel, "stroke-width": 1.5 }));
+        barbellSvg.appendChild(svgEl("rect", { x: lx, y: y, width: w, height: h, rx: 2, fill: p.fill, stroke: p.bevel, "stroke-width": 1.5 }));
         if (w >= 11) {
           const lt = svgEl("text", {
             x: lx + w / 2,
@@ -257,16 +325,15 @@
             fill: p.text,
             "font-size": w >= 15 ? 9.5 : 8,
             "font-weight": 800,
-            "font-family": "Figtree, sans-serif",
+            "font-family": "JetBrains Mono, monospace",
           });
           lt.textContent = fmt(p.w);
           barbellSvg.appendChild(lt);
         }
         leftCursor -= w + 2.5;
 
-        // Right plate
         const rx = rightCursor;
-        barbellSvg.appendChild(svgEl("rect", { x: rx, y: y, width: w, height: h, rx: 3, fill: p.fill, stroke: p.bevel, "stroke-width": 1.5 }));
+        barbellSvg.appendChild(svgEl("rect", { x: rx, y: y, width: w, height: h, rx: 2, fill: p.fill, stroke: p.bevel, "stroke-width": 1.5 }));
         if (w >= 11) {
           const rt = svgEl("text", {
             x: rx + w / 2,
@@ -275,13 +342,84 @@
             fill: p.text,
             "font-size": w >= 15 ? 9.5 : 8,
             "font-weight": 800,
-            "font-family": "Figtree, sans-serif",
+            "font-family": "JetBrains Mono, monospace",
           });
           rt.textContent = fmt(p.w);
           barbellSvg.appendChild(rt);
         }
         rightCursor += w + 2.5;
       });
+    }
+
+    function renderWarmupRamp(currentLoaded) {
+      if (!rampList || !rampWorkingVal) return;
+      const workSolved = solveGreedy(state.workingWeight, state.barWeight, PLATES[state.unit]);
+      rampWorkingVal.textContent = `${fmt(workSolved.loaded)} ${state.unit}`;
+      if (rampWorkingBtn) {
+        const isOnWork = Math.abs(currentLoaded - workSolved.loaded) < 0.01;
+        rampWorkingBtn.textContent = isOnWork ? t.loadedBtn : `${t.stageWork} ${fmt(workSolved.loaded)}`;
+      }
+
+      const steps = buildWarmupRamp(workSolved.loaded, state.barWeight, state.unit, t.stageBar);
+      rampList.textContent = "";
+      if (steps.length === 0) {
+        const msg = document.createElement("div");
+        msg.className = "ramp-note";
+        msg.textContent = t.rampEmpty;
+        rampList.appendChild(msg);
+        return;
+      }
+
+      steps.forEach((step) => {
+        const stepSolved = solveGreedy(step.weight, state.barWeight, PLATES[state.unit]);
+        const isLoaded = Math.abs(currentLoaded - stepSolved.loaded) < 0.01;
+
+        const row = document.createElement("div");
+        row.className = "ramp-row" + (isLoaded ? " is-loaded" : "");
+
+        const badge = document.createElement("span");
+        badge.className = "ramp-stage tabular";
+        badge.textContent = step.stage;
+
+        const detail = document.createElement("div");
+        detail.className = "ramp-detail";
+
+        const wLine = document.createElement("div");
+        wLine.className = "ramp-weight tabular";
+        wLine.textContent = `${fmt(stepSolved.loaded)} ${state.unit} × ${t.repsUnit(step.reps)}`;
+
+        const pLine = document.createElement("div");
+        pLine.className = "ramp-plates tabular";
+        pLine.textContent = formatSideSummary(stepSolved.sidePlates, state.unit, t.barOnlyShort);
+
+        detail.appendChild(wLine);
+        detail.appendChild(pLine);
+
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "rm-load-btn";
+        btn.textContent = isLoaded ? t.loadedBtn : t.loadBtn;
+        btn.addEventListener("click", () => {
+          state.targetWeight = stepSolved.loaded;
+          render();
+        });
+
+        row.appendChild(badge);
+        row.appendChild(detail);
+        row.appendChild(btn);
+        rampList.appendChild(row);
+      });
+    }
+
+    function renderTabs() {
+      tabBtns.forEach((btn) => {
+        const target = btn.getAttribute("data-panel-tab");
+        const active = target === state.activeTab;
+        btn.classList.toggle("is-active", active);
+        btn.setAttribute("aria-selected", active ? "true" : "false");
+      });
+      if (rampPane) rampPane.hidden = state.activeTab !== "ramp";
+      if (rmPane) rmPane.hidden = state.activeTab !== "rm";
     }
 
     function render() {
@@ -292,10 +430,13 @@
       renderPresetBtns();
       renderPlatePalette();
       renderRepsButtons();
+      renderTabs();
 
-      const step = state.unit === "kg" ? 2.5 : 5;
-      minusBtn.textContent = `-${step}`;
-      plusBtn.textContent = `+${step}`;
+      const steps = STEPS[state.unit];
+      if (minusMajorBtn) minusMajorBtn.textContent = `-${steps.major}`;
+      if (minusBtn) minusBtn.textContent = `-${steps.minor}`;
+      if (plusBtn) plusBtn.textContent = `+${steps.minor}`;
+      if (plusMajorBtn) plusMajorBtn.textContent = `+${steps.major}`;
       unitLabel.textContent = state.unit;
       if (document.activeElement !== weightInput) {
         weightInput.value = fmt(state.targetWeight);
@@ -307,11 +448,7 @@
       if (solved.sidePlates.length === 0) {
         breakdownEl.textContent = t.barOnly;
       } else {
-        const counts = new Map();
-        solved.sidePlates.forEach((p) => counts.set(p.w, (counts.get(p.w) || 0) + 1));
-        const parts = [];
-        counts.forEach((cnt, w) => parts.push(`${fmt(w)}${state.unit} × ${cnt}`));
-        breakdownEl.textContent = `${t.perSide} ${parts.join(" + ")}`;
+        breakdownEl.textContent = `${t.perSide} ${formatSideSummary(solved.sidePlates, state.unit, t.barOnlyShort)}`;
       }
       loadedEl.textContent = `${t.totalLoad} ${fmt(solved.loaded)} ${state.unit}`;
 
@@ -320,22 +457,31 @@
         snapText.textContent = t.snapMsg(fmt(state.targetWeight), fmt(solved.nearest), state.unit);
         snapBtn.textContent = t.snapBtn(fmt(solved.nearest), state.unit);
         snapBtn.onclick = () => {
-          state.targetWeight = solved.nearest;
+          setWorkingAndTarget(solved.nearest);
           render();
         };
       } else {
         snapWrap.classList.remove("is-visible");
       }
 
-      // Epley 1RM & 1/3/5/8/10RM table
-      const est1RM = epley1RM(solved.loaded, state.reps);
+      renderWarmupRamp(solved.loaded);
+
+      if (dbToggleBtn) {
+        dbToggleBtn.classList.toggle("is-active", state.dumbbellX2);
+        dbToggleBtn.setAttribute("aria-pressed", state.dumbbellX2 ? "true" : "false");
+        dbToggleBtn.textContent = t.dbLabel(state.dumbbellX2);
+      }
+
+      const effectiveLoad = state.dumbbellX2 ? solved.loaded * 2 : solved.loaded;
+      const est1RM = epley1RM(effectiveLoad, state.reps);
       rmHeroVal.textContent = `${fmt(Math.round(est1RM * 10) / 10)} ${state.unit}`;
 
       rmBody.textContent = "";
       [1, 3, 5, 8, 10].forEach((r) => {
         const rawW = weightForReps(est1RM, r);
         const minInc = state.unit === "kg" ? 2.5 : 5;
-        const snapped = Math.max(state.barWeight, Math.round(rawW / minInc) * minInc);
+        const loadTarget = state.dumbbellX2 ? rawW / 2 : rawW;
+        const snapped = Math.max(state.barWeight, Math.round(loadTarget / minInc) * minInc);
         const pct = Math.round((rawW / est1RM) * 100);
 
         const tr = document.createElement("tr");
@@ -346,7 +492,7 @@
 
         const tdPct = document.createElement("td");
         tdPct.className = "tabular";
-        tdPct.style.color = "#B8B8C4";
+        tdPct.style.color = "#C0C5D0";
         tdPct.textContent = `${pct}%`;
 
         const tdW = document.createElement("td");
@@ -360,7 +506,7 @@
         btn.className = "rm-load-btn";
         btn.textContent = `${t.loadBtn} ${fmt(snapped)}`;
         btn.addEventListener("click", () => {
-          state.targetWeight = snapped;
+          setWorkingAndTarget(snapped);
           render();
         });
         tdAct.appendChild(btn);
@@ -373,6 +519,13 @@
       });
     }
 
+    function nudgeWeight(delta) {
+      const maxW = state.unit === "kg" ? 500 : 1100;
+      const next = Math.min(maxW, Math.max(state.barWeight, Math.round((state.targetWeight + delta) * 100) / 100));
+      setWorkingAndTarget(next);
+      render();
+    }
+
     unitBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
         const nextUnit = btn.getAttribute("data-unit");
@@ -381,27 +534,45 @@
         const inc = nextUnit === "kg" ? 2.5 : 5;
         state.unit = nextUnit;
         state.barWeight = BARS[nextUnit][0];
-        state.targetWeight = Math.max(state.barWeight, Math.round((state.targetWeight * factor) / inc) * inc);
+        const nextTarget = Math.max(state.barWeight, Math.round((state.targetWeight * factor) / inc) * inc);
+        setWorkingAndTarget(nextTarget);
         render();
       });
     });
 
-    minusBtn.addEventListener("click", () => {
-      const step = state.unit === "kg" ? 2.5 : 5;
-      state.targetWeight = Math.max(state.barWeight, Math.round((state.targetWeight - step) * 100) / 100);
-      render();
+    tabBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const nextTab = btn.getAttribute("data-panel-tab");
+        if (nextTab === "ramp" || nextTab === "rm") {
+          state.activeTab = nextTab;
+          renderTabs();
+        }
+      });
     });
 
-    plusBtn.addEventListener("click", () => {
-      const step = state.unit === "kg" ? 2.5 : 5;
-      state.targetWeight = Math.min(state.unit === "kg" ? 500 : 1100, Math.round((state.targetWeight + step) * 100) / 100);
-      render();
-    });
+    if (rampWorkingBtn) {
+      rampWorkingBtn.addEventListener("click", () => {
+        state.targetWeight = state.workingWeight;
+        render();
+      });
+    }
+
+    if (dbToggleBtn) {
+      dbToggleBtn.addEventListener("click", () => {
+        state.dumbbellX2 = !state.dumbbellX2;
+        render();
+      });
+    }
+
+    if (minusMajorBtn) minusMajorBtn.addEventListener("click", () => nudgeWeight(-STEPS[state.unit].major));
+    if (minusBtn) minusBtn.addEventListener("click", () => nudgeWeight(-STEPS[state.unit].minor));
+    if (plusBtn) plusBtn.addEventListener("click", () => nudgeWeight(STEPS[state.unit].minor));
+    if (plusMajorBtn) plusMajorBtn.addEventListener("click", () => nudgeWeight(STEPS[state.unit].major));
 
     weightInput.addEventListener("input", () => {
       const parsed = parseFloat(weightInput.value);
       if (!Number.isNaN(parsed) && parsed >= 0 && parsed <= 1200) {
-        state.targetWeight = parsed;
+        setWorkingAndTarget(parsed);
         render();
       }
     });
@@ -410,12 +581,12 @@
       const solved = solveGreedy(state.targetWeight, state.barWeight, PLATES[state.unit]);
       if (solved.sidePlates.length === 0) return;
       const last = solved.sidePlates[solved.sidePlates.length - 1];
-      state.targetWeight = Math.max(state.barWeight, Math.round((solved.loaded - last.w * 2) * 100) / 100);
+      setWorkingAndTarget(Math.max(state.barWeight, Math.round((solved.loaded - last.w * 2) * 100) / 100));
       render();
     });
 
     clearBtn.addEventListener("click", () => {
-      state.targetWeight = state.barWeight;
+      setWorkingAndTarget(state.barWeight);
       render();
     });
 
