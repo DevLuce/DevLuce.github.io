@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AkeFuda Support — SHA-256 Fair Seed, Rules &amp; Backup</title>
+  <meta name="description" content="Help and support for AkeFuda: SHA-256 Fair Seed verification, Zero-Peeking AI, 10 Koi-Koi Yaku, 9:16 Ukiyo-e scrolls, JSON backup, and direct email." />
+  <meta name="theme-color" content="#DFDFC8" />
+  <link rel="canonical" href="https://devluce-studio.web.app/akefuda/support/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/akefuda/support/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/akefuda/ko/support/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/akefuda/support/" />
+  <link rel="icon" type="image/png" href="/assets/icons/akefuda-192.png" />
+  <link rel="apple-touch-icon" href="/assets/icons/akefuda-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans:wght@400;500;700&family=Shippori+Mincho:wght@600;800&display=swap" />
+  <link rel="stylesheet" href="/akefuda/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/akefuda/">
+        <img class="brand__icon" src="/assets/icons/akefuda-192.png" alt="AkeFuda icon" width="192" height="192" />
+        <span>AkeFuda</span>
+        <span class="brand__seal">朱札</span>
+      </a>
+      <nav class="nav-links" aria-label="AkeFuda navigation">
+        <a href="/">Studio Hub</a>
+        <a href="/akefuda/">1-Round Web Demo</a>
+        <a href="/akefuda/privacy/">Privacy</a>
+        <a href="/akefuda/support/" aria-current="page">Support</a>
+        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="Toggle color theme" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+        <div class="lang-switch" aria-label="Language switcher">
+          <span class="is-active" aria-current="page">EN</span>
+          <a href="/akefuda/ko/support/" hreflang="ko" lang="ko">KO</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container container--prose">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li><a href="/akefuda/">AkeFuda</a></li>
+          <li><span aria-current="page">Support</span></li>
+        </ol>
+      </nav>
+
+      <section class="section">
+        <h1>AkeFuda Help &amp; Support</h1>
+        <p class="lead">Version 1.0.0 &middot; 100% Free &amp; Offline &middot; DevLuce Studio</p>
+
+        <div class="callout callout--vermilion">
+          <strong>Release Status (Coming Soon · TestFlight):</strong> AkeFuda is preparing for iOS &amp; Android store launch. Play a full 1-round Hanafuda Koi-Koi match, inspect the live SHA-256 48-card verification proof, and download a 9:16 Ukiyo-e Scroll PNG right now in our <a href="/akefuda/">Free 1-Round Browser Demo</a>.
+        </div>
+
+        <div class="callout">
+          <strong>Direct Support Email:</strong> <a href="mailto:whchoi000@gmail.com?subject=AkeFuda%20Support"><strong>whchoi000@gmail.com</strong></a>
+          <div class="app-bridge__actions" style="margin-top:14px;">
+            <a class="btn btn--vermilion" href="mailto:whchoi000@gmail.com?subject=AkeFuda%20Support">Email Support</a>
+            <a class="btn" href="/akefuda/privacy/">Privacy Policy</a>
+          </div>
+        </div>
+
+        <h2>Quick Usage Guide</h2>
+        <div class="guide-list">
+          <article class="guide-item">
+            <h3>How does SHA-256 Fair Seed deck verification work?</h3>
+            <p>Before Turn 1 starts, AkeFuda shuffles all 48 Hanafuda cards deterministically using <code>mulberry32</code> and commits the SHA-256 digest of the canonical 48-card payload at the top of the mat. Once the round finishes, tap the SHA-256 button to reveal the seed and full 48-card deal order (8 player, 8 AI, 8 field, 24 draw pile) and recompute SHA-256 live offline.</p>
+          </article>
+          <article class="guide-item">
+            <h3>Does the 3-tier AI ever peek at my hand or draw pile?</h3>
+            <p>No. All three AI tiers (Plum, Bamboo, and Pine) receive a strictly public observation object that excludes your hand and the undealt draw pile—guaranteeing honest, zero-peeking play.</p>
+          </article>
+          <article class="guide-item">
+            <h3>Which Koi-Koi Yaku and multipliers are included?</h3>
+            <p>AkeFuda supports all 10 classic Koi-Koi Yaku: Five Brights (10), Four Brights (8), Rain Four Brights (7), Three Brights (5), Boar-Deer-Butterfly (5+), Blossom Viewing Cup (5), Moon Viewing Cup (5), Red Poetry Ribbons (5+), Blue Ribbons (5+), plus Animals (5+), Ribbons (5+), and Plains (10+). Base 7+ pts doubles (&times;2) and winning after an opponent calls Koi-Koi also doubles (&times;2).</p>
+          </article>
+          <article class="guide-item">
+            <h3>How do I back up my match history and Daily 12-Month calendar?</h3>
+            <p>Open Settings inside the AkeFuda mobile app and choose <strong>Export Local JSON Backup</strong> or <strong>Restore JSON Backup</strong> to transfer your stats, recent 50-match logs, and stamp calendar for free without creating an account.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">AkeFuda · DevLuce App Studio</div>
+        <div class="site-footer__links">
+          <a href="/">DevLuce Studio</a>
+          <a href="/akefuda/">1-Round Web Demo</a>
+          <a href="/akefuda/ko/support/">한국어 고객지원</a>
+          <a href="/akefuda/privacy/">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="site-footer__copy">
+        <span>&copy; 2026 DevLuce Studio. All rights reserved.</span>
+        <span>Contact: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/akefuda/akefuda-ui.js"></script>
+</body>
+</html>

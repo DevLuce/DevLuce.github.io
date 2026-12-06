@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AkeFuda — イカサマなし公正配札の花札こいこい無料ゲーム</title>
+  <meta name="description" content="ブラウザで今すぐ1局無料体験！SHA-256公正シードでイカサマなしを証明する江戸畳48枚浮世絵花札こいこい。役ガイド付・対局中広告ゼロで完全無料オフライン。" />
+  <meta name="theme-color" content="#DFDFC8" />
+  <link rel="canonical" href="https://devluce-studio.web.app/akefuda/ja/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/akefuda/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/akefuda/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/akefuda/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/akefuda/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/akefuda/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/akefuda/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/akefuda/" />
+  <link rel="icon" type="image/png" href="/assets/icons/akefuda-192.png" />
+  <link rel="apple-touch-icon" href="/assets/icons/akefuda-192.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce App Studio" />
+  <meta property="og:title" content="AkeFuda — イカサマなし公正配札の花札こいこい無料ゲーム" />
+  <meta property="og:description" content="登録不要で今すぐ1局無料体験！アプリ同一mulberry32＋WebCrypto SHA-256公正シード検証、48枚ネオ浮世絵花札、リアルタイム役レーダー＆9:16役絵巻PNG保存。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/akefuda/ja/" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/akefuda.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="AkeFuda — イカサマなし公正配札の花札こいこい無料ゲーム" />
+  <meta name="twitter:description" content="ブラウザで今すぐ1局無料体験！SHA-256公正シードでイカサマなしを証明する江戸畳48枚浮世絵花札こいこい。役ガイド付・対局中広告ゼロで完全無料オフライン。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/akefuda.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans:wght@400;500;700&family=Shippori+Mincho:wght@600;800&display=swap" />
+  <link rel="stylesheet" href="/akefuda/styles.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/assets/icons/akefuda.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/akefuda/#app",
+      "name": "AkeFuda — 花札こいこい・オフライン無料",
+      "alternateName": "AkeFuda: Hanafuda Koi-Koi",
+      "operatingSystem": "iOS, Android",
+      "applicationCategory": "GameApplication",
+      "genre": "Card",
+      "url": "https://devluce-studio.web.app/akefuda/ja/",
+      "image": "https://devluce-studio.web.app/assets/icons/akefuda.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "AkeFuda（com.devluce.akefuda）は、登録不要・完全オフラインで遊べる完全無料の正統派日本「花札こいこい」アプリ（iOS・Android）です。毎局の開始前に48枚すべての山札シャッフルシードをSHA-256ハッシュで事前固定し、終局後に全48枚の並び順を1タップで公開検証できるため、配札操作（イカサマ）ゼロを数学的に証明します。陽の差す江戸畳と朱漆の座敷に29種モジュール設計の48枚ネオ浮世絵花札を配し、梅・竹・松の3段階Zero-Peeking AI、リアルタイム役レーダー、1〜12月数字バッジ切替、毎日12月戦、48枚図鑑、9:16浮世絵役絵巻カードを搭載。対局中のバナー・強制広告ゼロ、純粋な伝統得点（文）のみで全年齢（4+）安心して楽しめます。"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/akefuda/#webdemo",
+      "name": "AkeFuda 30秒1局無料 HTML5 花札こいこい＆SHA-256公正シード検証デモ",
+      "url": "https://devluce-studio.web.app/akefuda/ja/",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "100% client-side HTML5/SVG 1-round Hanafuda Koi-Koi demo synced with app mulberry32 and WebCrypto SHA-256 Fair Seed",
+        "48 Neo-Ukiyo-e vector cards with optional 1-12 month number badges and gold-leaf match highlights",
+        "Instant offline 48-card SHA-256 deal verification modal and 1080x1920 9:16 Ukiyo-e scroll PNG export",
+        "6-language switcher (en, ko, ja, es, de, zh-Hant) with zero login"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/akefuda/ja/">
+        <img class="brand__icon" src="/assets/icons/akefuda-192.png" alt="AkeFuda icon" width="192" height="192" fetchpriority="high" />
+        <span>AkeFuda</span>
+        <span class="brand__seal">朱札</span>
+      </a>
+      <nav class="nav-links" aria-label="AkeFuda navigation">
+        <a href="/ja/">スタジオハブ</a>
+        <a href="/akefuda/ja/" aria-current="page">1局無料Webデモ</a>
+        <a href="/akefuda/privacy/">プライバシー</a>
+        <a href="/akefuda/support/">サポート</a>
+        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="い草畳ライト／黒漆ダークテーマ切替" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+        <div class="lang-switch" aria-label="言語切替">
+          <a href="/akefuda/" hreflang="en" lang="en">EN</a>
+          <a href="/akefuda/ko/" hreflang="ko" lang="ko">KO</a>
+          <span class="is-active" aria-current="page">JA</span>
+          <a href="/akefuda/es/" hreflang="es" lang="es">ES</a>
+          <a href="/akefuda/de/" hreflang="de" lang="de">DE</a>
+          <a href="/akefuda/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <div class="hero__badges">
+          <span class="badge badge--vermilion">まもなく配信 · TestFlight · 6言語</span>
+          <span class="badge badge--indigo">SHA-256 公正配札・Zero-Peeking AI</span>
+          <span class="badge badge--pine">完全無料・対局中広告ゼロ</span>
+        </div>
+        <h1>イカサマなしを数学証明。江戸畳の花札こいこい。</h1>
+        <p class="lead">登録不要・ブラウザで今すぐ本格「花札こいこい」を1局無料体験！アプリと完全同一のmulberry32＆SHA-256公正シードで対局前に全48枚の山札を事前コミットし、終局後にWebCrypto SHA-256で全48枚の並び順を1タップ検証＆9:16浮世絵役絵巻PNG保存まで体験できます。</p>
+      </div>
+    </section>
+
+    <section class="demo-section" aria-label="AkeFuda 30秒1局無料 HTML5 花札こいこい＆SHA-256公正シード検証デモ">
+      <div class="container">
+        <div id="akefuda-demo" class="parlor-shell" data-lang="ja">
+          <div class="parlor-topbar">
+            <div class="parlor-meta">
+              <span class="parlor-title">江戸畳・1局無料こいこい座敷</span>
+              <span class="pill pill--gold tabular" data-role="date-badge">2026-12-07</span>
+              <button type="button" class="pill pill--seed mono" data-role="seed-btn">SHA-256: …</button>
+            </div>
+            <div class="parlor-controls">
+              <div class="tier-group" role="group" aria-label="AI Difficulty">
+                <button type="button" class="tier-btn" data-tier="ume">梅</button>
+                <button type="button" class="tier-btn is-active" data-tier="take">竹</button>
+                <button type="button" class="tier-btn" data-tier="matsu">松</button>
+              </div>
+              <button type="button" class="btn btn--sm" data-role="badge-toggle">1-12</button>
+              <button type="button" class="btn btn--sm" data-role="new-seed-btn">New</button>
+            </div>
+          </div>
+
+          <!-- AI Status Strip -->
+          <div class="status-strip">
+            <div class="status-strip__left">
+              <span class="status-strip__actor" data-role="ai-label">AI</span>
+              <span class="status-strip__score tabular" data-role="ai-score">0</span>
+              <div class="captured-counts" data-role="ai-counts"></div>
+            </div>
+            <div class="ai-hand-fan" data-role="ai-fan" aria-hidden="true"></div>
+          </div>
+
+          <!-- Live Yaku Radar -->
+          <div class="radar-bar" data-role="radar-bar" aria-live="polite"></div>
+
+          <!-- Prompt Strip -->
+          <div class="prompt-bar" aria-live="polite">
+            <span data-role="prompt-text"></span>
+            <span class="prompt-bar__hint" data-role="prompt-hint"></span>
+          </div>
+
+          <!-- Tatami Field Recess -->
+          <div class="field-recess">
+            <div class="field-head">
+              <span class="field-title">場札（同じ月の札を合わせる）</span>
+              <div class="draw-pile-info">
+                <span class="draw-deck-badge tabular" data-role="draw-count">24</span>
+              </div>
+            </div>
+            <div class="field-grid" data-role="field-grid"></div>
+          </div>
+
+          <!-- Player Status & Hand -->
+          <div class="hand-area">
+            <div class="hand-head">
+              <div class="status-strip__left">
+                <span class="status-strip__actor">あなたの手札（タップして選択）</span>
+                <span class="status-strip__score tabular" data-role="player-score">0</span>
+              </div>
+              <div class="captured-counts" data-role="player-counts"></div>
+            </div>
+            <div class="hand-grid" data-role="hand-grid"></div>
+            <div class="captured-drawer">
+              <div class="field-title" style="margin-bottom:6px;">あなたの獲得札</div>
+              <div class="captured-row" data-role="player-captured-row"></div>
+            </div>
+          </div>
+
+          <!-- Koi-Koi / Agari Vermilion Seal Decision Panel -->
+          <div class="seal-panel" data-role="seal-panel" hidden aria-live="polite">
+            <div class="seal-panel__eyebrow">YAKU</div>
+            <h3>こいこい / あがり</h3>
+            <div class="yaku-pills" data-role="seal-yaku"></div>
+            <div class="seal-actions">
+              <button type="button" class="btn btn--vermilion seal-btn" data-role="koikoi-btn">Koi-Koi!</button>
+              <button type="button" class="btn btn--indigo seal-btn" data-role="agari-btn">Agari</button>
+            </div>
+          </div>
+
+          <!-- Round Result Panel -->
+          <div class="result-panel" data-role="result-panel" hidden aria-live="polite">
+            <div class="result-seal mono" data-role="result-seal"></div>
+            <h3 data-role="result-title"></h3>
+            <p class="result-panel__sub tabular" data-role="result-sub"></p>
+            <div class="yaku-pills" data-role="result-yaku"></div>
+            <div class="result-actions">
+              <button type="button" class="btn btn--pine" data-role="verify-btn">SHA-256 全48枚を1タップ検証</button>
+              <button type="button" class="btn btn--vermilion" data-role="scroll-btn">9:16 浮世絵役絵巻 PNG 保存</button>
+              <button type="button" class="btn btn--indigo" data-role="copy-link-btn">本日の公正シードURLコピー</button>
+              <button type="button" class="btn" data-role="replay-btn">もう1局打つ</button>
+            </div>
+            <p class="result-bridge">1局完走＆SHA-256公正検証完了！アプリ版 AkeFuda（朱札）なら、3/6/12月戦・毎日同シード12月戦・梅竹松3段階AI・48枚図鑑・AI棋譜分析まで完全無料オフライン＆対局中広告ゼロで遊べます。</p>
+          </div>
+
+          <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1-Tap SHA-256 Fair Seed Verification Modal -->
+    <div id="fair-seed-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="fair-seed-title">
+      <div class="modal-sheet">
+        <div class="modal-head">
+          <h3 id="fair-seed-title" data-role="modal-title">SHA-256 Fair Seed</h3>
+          <div style="display:flex;gap:8px;">
+            <button type="button" class="btn btn--sm btn--indigo" data-role="modal-copy">証明をコピー</button>
+            <button type="button" class="btn btn--sm" data-role="modal-close">閉じる</button>
+          </div>
+        </div>
+        <div data-role="modal-body"></div>
+      </div>
+    </div>
+
+    <section class="section section--border" aria-labelledby="geo-heading">
+      <div class="container">
+        <div class="geo-box">
+          <h2 id="geo-heading">AkeFuda（朱札・あけふだ）とは？</h2>
+          <p>AkeFuda（com.devluce.akefuda）は、登録不要・完全オフラインで遊べる完全無料の正統派日本「花札こいこい」アプリ（iOS・Android）です。毎局の開始前に48枚すべての山札シャッフルシードをSHA-256ハッシュで事前固定し、終局後に全48枚の並び順を1タップで公開検証できるため、配札操作（イカサマ）ゼロを数学的に証明します。陽の差す江戸畳と朱漆の座敷に29種モジュール設計の48枚ネオ浮世絵花札を配し、梅・竹・松の3段階Zero-Peeking AI、リアルタイム役レーダー、1〜12月数字バッジ切替、毎日12月戦、48枚図鑑、9:16浮世絵役絵巻カードを搭載。対局中のバナー・強制広告ゼロ、純粋な伝統得点（文）のみで全年齢（4+）安心して楽しめます。</p>
+        </div>
+
+        <div class="app-bridge">
+          <p>1局完走＆SHA-256公正検証完了！アプリ版 AkeFuda（朱札）なら、3/6/12月戦・毎日同シード12月戦・梅竹松3段階AI・48枚図鑑・AI棋譜分析まで完全無料オフライン＆対局中広告ゼロで遊べます。</p>
+          <div class="app-bridge__actions">
+            <a class="btn btn--vermilion" href="/akefuda/support/">TestFlight・サポート</a>
+            <a class="btn" href="/akefuda/privacy/">プライバシーポリシー</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--border" aria-labelledby="features-heading">
+      <div class="container">
+        <h2 id="features-heading">SHA-256公正配札証明・48枚ネオ浮世絵花札・初心者役レーダー</h2>
+        <div class="feat-grid">
+          <article class="feat-card">
+            <div class="feat-card__kicker">01 / SHA-256 公正シード</div>
+            <h3>全48枚の山札を事前コミット＆1タップ検証</h3>
+            <p>第1手の前に48枚すべての並び順から生成したSHA-256ハッシュを座敷上部に固定表示。終局後に1タップでシード値と全48枚（自手8・相手8・場8・山札24）を公開し、改ざんゼロを証明します。</p>
+          </article>
+          <article class="feat-card">
+            <div class="feat-card__kicker">02 / ZERO-PEEKING AI</div>
+            <h3>手札も山札も覗かない梅・竹・松3段階AI</h3>
+            <p>AIは盤面の公開情報と自分の手札のみを参照する完全公開情報設計。入門（梅）、中級（竹）、名人（松）まで誠実な手応えで楽しめます。</p>
+          </article>
+          <article class="feat-card">
+            <div class="feat-card__kicker">03 / 48枚ネオ浮世絵花札</div>
+            <h3>金箔一致発光＆10大役リアルタイムレーダー</h3>
+            <p>12ヶ月の草花を伝統6色木版画ベクターで精細に描画。一致札の金箔発光、1〜12月数字バッジ切替、五光・猪鹿蝶・花見で一杯・月見で一杯・赤短・青短の進行レーダーで初心者も30秒で打てます。</p>
+          </article>
+          <article class="feat-card">
+            <div class="feat-card__kicker">04 / 9:16 浮世絵役絵巻</div>
+            <h3>毎日12月戦・48枚図鑑・完全無料オフライン</h3>
+            <p>3分通勤の3月戦、6/12月戦、世界共通シードの毎日12月戦（朱印カレンダー）、48枚図鑑、9:16役絵巻PNG保存、無料JSONバックアップまで完備。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--border" aria-labelledby="honest-heading">
+      <div class="container">
+        <div class="geo-box">
+          <h2 id="honest-heading">対局中バナー・強制広告ゼロ・全年齢（4+）完全無料</h2>
+          <p>AkeFudaはアカウント登録不要・純粋な伝統得点（文）のみで楽しむ完全無料オフラインアプリです。座敷（対局画面）・結果・設定にはバナー広告も音が出る広告も1局ごとの強制広告も表示しません。図鑑・毎日カレンダー下部の独立安全エリアの静かなバナー（G指定AdMob）、3/6/12月戦の完走後クールダウン、勝敗の公正さを歪めない任意の選択報酬3種（AI棋譜分析・1局限定EVレーダー・毎日再挑戦＆24h畳スキン、オフライン無料フォールバック）のみで誠実に運営しています。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <div class="site-footer__brand">AkeFuda · DevLuce App Studio</div>
+          <p class="site-footer__tag">SHA-256公正配札証明・江戸畳48枚浮世絵花札こいこい・対局中広告ゼロで完全無料。</p>
+        </div>
+        <div class="site-footer__links">
+          <a href="/ja/">スタジオハブ</a>
+          <a href="/akefuda/privacy/">プライバシーポリシー</a>
+          <a href="/akefuda/support/">サポート・FAQ</a>
+          <a href="/akefuda/" hreflang="en" lang="en">English</a>
+          <a href="/akefuda/ko/" hreflang="ko" lang="ko">한국어</a>
+          <a href="/akefuda/es/" hreflang="es" lang="es">Español</a>
+          <a href="/akefuda/de/" hreflang="de" lang="de">Deutsch</a>
+          <a href="/akefuda/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+        </div>
+      </div>
+      <div class="site-footer__copy">
+        <span>© 2026 DevLuce Studio. All rights reserved.</span>
+        <span>お問い合わせ: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/akefuda/akefuda-engine.js"></script>
+  <script src="/akefuda/akefuda-ui.js"></script>
+</body>
+</html>

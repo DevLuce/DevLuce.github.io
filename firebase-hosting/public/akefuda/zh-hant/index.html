@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AkeFuda — SHA-256 公正配牌花札來來免費 1 局試玩</title>
+  <meta name="description" content="免登入 30 秒免費線上試玩 1 局江戶浮世繪花札來來！SHA-256 雜湊驗證零作弊配牌、即時役種雷達與 48 張花札圖鑑，對局中零廣告 100% 免費離線。" />
+  <meta name="theme-color" content="#DFDFC8" />
+  <link rel="canonical" href="https://devluce-studio.web.app/akefuda/zh-hant/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/akefuda/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/akefuda/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/akefuda/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/akefuda/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/akefuda/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/akefuda/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/akefuda/" />
+  <link rel="icon" type="image/png" href="/assets/icons/akefuda-192.png" />
+  <link rel="apple-touch-icon" href="/assets/icons/akefuda-192.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce App Studio" />
+  <meta property="og:title" content="AkeFuda — SHA-256 公正配牌花札來來免費 1 局試玩" />
+  <meta property="og:description" content="與手機 App 同步 mulberry32 與 WebCrypto SHA-256 公正種子，免登入在江戶榻榻米試玩 1 局 48 張新浮世繪花札來來並下載 9:16 浮世繪卷軸 PNG。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/akefuda/zh-hant/" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/akefuda.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="AkeFuda — SHA-256 公正配牌花札來來免費 1 局試玩" />
+  <meta name="twitter:description" content="免登入 30 秒免費線上試玩 1 局江戶浮世繪花札來來！SHA-256 雜湊驗證零作弊配牌、即時役種雷達與 48 張花札圖鑑，對局中零廣告 100% 免費離線。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/akefuda.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans:wght@400;500;700&family=Shippori+Mincho:wght@600;800&display=swap" />
+  <link rel="stylesheet" href="/akefuda/styles.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/assets/icons/akefuda.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/akefuda/#app",
+      "name": "AkeFuda — 花札來來・免費離線公正配牌",
+      "alternateName": "AkeFuda: Hanafuda Koi-Koi",
+      "operatingSystem": "iOS, Android",
+      "applicationCategory": "GameApplication",
+      "genre": "Card",
+      "url": "https://devluce-studio.web.app/akefuda/zh-hant/",
+      "image": "https://devluce-studio.web.app/assets/icons/akefuda.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "AkeFuda（com.devluce.akefuda）是一款零付費牆、免登入、100% 免費離線的正統日本「花札來來（Hanafuda Koi-Koi）」卡牌遊戲（iOS 與 Android）。鋪展於日光江戶榻榻米與朱漆座敷，每局開局前即以 SHA-256 雜湊鎖定全部 48 張洗牌種子，終局後一鍵於本機離線重算驗證全牌序，數學證明零作弊配牌。收錄 48 張模組化新浮世繪向量花札、1–12 月數字標記、即時 10 大役種雷達、梅竹松三階零偷看 AI、每日同種子 12 月戰、48 牌圖鑑與 9:16 浮世繪卷軸卡，對局中零橫幅零強制廣告，純以傳統點數（文）計分。"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/akefuda/#webdemo",
+      "name": "AkeFuda 免費 30 秒 1 局花札來來與 SHA-256 公正種子網頁試玩",
+      "url": "https://devluce-studio.web.app/akefuda/zh-hant/",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "100% client-side HTML5/SVG 1-round Hanafuda Koi-Koi demo synced with app mulberry32 and WebCrypto SHA-256 Fair Seed",
+        "48 Neo-Ukiyo-e vector cards with optional 1-12 month number badges and gold-leaf match highlights",
+        "Instant offline 48-card SHA-256 deal verification modal and 1080x1920 9:16 Ukiyo-e scroll PNG export",
+        "6-language switcher (en, ko, ja, es, de, zh-Hant) with zero login"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/akefuda/zh-hant/">
+        <img class="brand__icon" src="/assets/icons/akefuda-192.png" alt="AkeFuda icon" width="192" height="192" fetchpriority="high" />
+        <span>AkeFuda</span>
+        <span class="brand__seal">朱札</span>
+      </a>
+      <nav class="nav-links" aria-label="AkeFuda navigation">
+        <a href="/zh-hant/">工作室首頁</a>
+        <a href="/akefuda/zh-hant/" aria-current="page">1 局免費試玩</a>
+        <a href="/akefuda/privacy/">隱私權</a>
+        <a href="/akefuda/support/">支援</a>
+        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="切換日光榻榻米淺色或黑漆深色主題" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+        <div class="lang-switch" aria-label="切換語言">
+          <a href="/akefuda/" hreflang="en" lang="en">EN</a>
+          <a href="/akefuda/ko/" hreflang="ko" lang="ko">KO</a>
+          <a href="/akefuda/ja/" hreflang="ja" lang="ja">JA</a>
+          <a href="/akefuda/es/" hreflang="es" lang="es">ES</a>
+          <a href="/akefuda/de/" hreflang="de" lang="de">DE</a>
+          <span class="is-active" aria-current="page">繁中</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <div class="hero__badges">
+          <span class="badge badge--vermilion">即將推出 · TestFlight · 6 國語言</span>
+          <span class="badge badge--indigo">SHA-256 公正配牌・零偷看 AI</span>
+          <span class="badge badge--pine">100% 免費・對局中零廣告</span>
+        </div>
+        <h1>SHA-256 驗證零作弊。江戶榻榻米花札來來。</h1>
+        <p class="lead">免登入直接在瀏覽器免費體驗 1 局正統日本「花札來來（Hanafuda Koi-Koi）」——與手機 App 採用完全相同的 mulberry32 與 SHA-256 公正種子。體驗 48 張新浮世繪向量花札、金箔配對發光、即時役種雷達、WebCrypto SHA-256 一鍵驗牌與 9:16 浮世繪卷軸 PNG 下載。</p>
+      </div>
+    </section>
+
+    <section class="demo-section" aria-label="AkeFuda 免費 30 秒 1 局花札來來與 SHA-256 公正種子網頁試玩">
+      <div class="container">
+        <div id="akefuda-demo" class="parlor-shell" data-lang="zh-hant">
+          <div class="parlor-topbar">
+            <div class="parlor-meta">
+              <span class="parlor-title">江戶榻榻米・1 局免費來來對局</span>
+              <span class="pill pill--gold tabular" data-role="date-badge">2026-12-07</span>
+              <button type="button" class="pill pill--seed mono" data-role="seed-btn">SHA-256: …</button>
+            </div>
+            <div class="parlor-controls">
+              <div class="tier-group" role="group" aria-label="AI Difficulty">
+                <button type="button" class="tier-btn" data-tier="ume">梅</button>
+                <button type="button" class="tier-btn is-active" data-tier="take">竹</button>
+                <button type="button" class="tier-btn" data-tier="matsu">松</button>
+              </div>
+              <button type="button" class="btn btn--sm" data-role="badge-toggle">1-12</button>
+              <button type="button" class="btn btn--sm" data-role="new-seed-btn">New</button>
+            </div>
+          </div>
+
+          <!-- AI Status Strip -->
+          <div class="status-strip">
+            <div class="status-strip__left">
+              <span class="status-strip__actor" data-role="ai-label">AI</span>
+              <span class="status-strip__score tabular" data-role="ai-score">0</span>
+              <div class="captured-counts" data-role="ai-counts"></div>
+            </div>
+            <div class="ai-hand-fan" data-role="ai-fan" aria-hidden="true"></div>
+          </div>
+
+          <!-- Live Yaku Radar -->
+          <div class="radar-bar" data-role="radar-bar" aria-live="polite"></div>
+
+          <!-- Prompt Strip -->
+          <div class="prompt-bar" aria-live="polite">
+            <span data-role="prompt-text"></span>
+            <span class="prompt-bar__hint" data-role="prompt-hint"></span>
+          </div>
+
+          <!-- Tatami Field Recess -->
+          <div class="field-recess">
+            <div class="field-head">
+              <span class="field-title">場牌（配對同月份花札）</span>
+              <div class="draw-pile-info">
+                <span class="draw-deck-badge tabular" data-role="draw-count">24</span>
+              </div>
+            </div>
+            <div class="field-grid" data-role="field-grid"></div>
+          </div>
+
+          <!-- Player Status & Hand -->
+          <div class="hand-area">
+            <div class="hand-head">
+              <div class="status-strip__left">
+                <span class="status-strip__actor">你的手牌（點擊選牌）</span>
+                <span class="status-strip__score tabular" data-role="player-score">0</span>
+              </div>
+              <div class="captured-counts" data-role="player-counts"></div>
+            </div>
+            <div class="hand-grid" data-role="hand-grid"></div>
+            <div class="captured-drawer">
+              <div class="field-title" style="margin-bottom:6px;">你已吃進的牌</div>
+              <div class="captured-row" data-role="player-captured-row"></div>
+            </div>
+          </div>
+
+          <!-- Koi-Koi / Agari Vermilion Seal Decision Panel -->
+          <div class="seal-panel" data-role="seal-panel" hidden aria-live="polite">
+            <div class="seal-panel__eyebrow">YAKU</div>
+            <h3>こいこい / あがり</h3>
+            <div class="yaku-pills" data-role="seal-yaku"></div>
+            <div class="seal-actions">
+              <button type="button" class="btn btn--vermilion seal-btn" data-role="koikoi-btn">Koi-Koi!</button>
+              <button type="button" class="btn btn--indigo seal-btn" data-role="agari-btn">Agari</button>
+            </div>
+          </div>
+
+          <!-- Round Result Panel -->
+          <div class="result-panel" data-role="result-panel" hidden aria-live="polite">
+            <div class="result-seal mono" data-role="result-seal"></div>
+            <h3 data-role="result-title"></h3>
+            <p class="result-panel__sub tabular" data-role="result-sub"></p>
+            <div class="yaku-pills" data-role="result-yaku"></div>
+            <div class="result-actions">
+              <button type="button" class="btn btn--pine" data-role="verify-btn">一鍵驗證 SHA-256（全 48 張）</button>
+              <button type="button" class="btn btn--vermilion" data-role="scroll-btn">下載 9:16 浮世繪卷軸 PNG</button>
+              <button type="button" class="btn btn--indigo" data-role="copy-link-btn">複製今日公正種子連結</button>
+              <button type="button" class="btn" data-role="replay-btn">再來 1 局</button>
+            </div>
+            <p class="result-bridge">1 局完賽並通過 SHA-256 公正驗證！在 AkeFuda App 中暢玩 3/6/12 月戰、每日同種子 12 月戰、三階零偷看 AI、48 牌圖鑑與 AI 最佳手復盤——iOS 與 Android 100% 免費離線。</p>
+          </div>
+
+          <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1-Tap SHA-256 Fair Seed Verification Modal -->
+    <div id="fair-seed-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="fair-seed-title">
+      <div class="modal-sheet">
+        <div class="modal-head">
+          <h3 id="fair-seed-title" data-role="modal-title">SHA-256 Fair Seed</h3>
+          <div style="display:flex;gap:8px;">
+            <button type="button" class="btn btn--sm btn--indigo" data-role="modal-copy">複製驗證證明</button>
+            <button type="button" class="btn btn--sm" data-role="modal-close">關閉</button>
+          </div>
+        </div>
+        <div data-role="modal-body"></div>
+      </div>
+    </div>
+
+    <section class="section section--border" aria-labelledby="geo-heading">
+      <div class="container">
+        <div class="geo-box">
+          <h2 id="geo-heading">什麼是 AkeFuda（朱札）？</h2>
+          <p>AkeFuda（com.devluce.akefuda）是一款零付費牆、免登入、100% 免費離線的正統日本「花札來來（Hanafuda Koi-Koi）」卡牌遊戲（iOS 與 Android）。鋪展於日光江戶榻榻米與朱漆座敷，每局開局前即以 SHA-256 雜湊鎖定全部 48 張洗牌種子，終局後一鍵於本機離線重算驗證全牌序，數學證明零作弊配牌。收錄 48 張模組化新浮世繪向量花札、1–12 月數字標記、即時 10 大役種雷達、梅竹松三階零偷看 AI、每日同種子 12 月戰、48 牌圖鑑與 9:16 浮世繪卷軸卡，對局中零橫幅零強制廣告，純以傳統點數（文）計分。</p>
+        </div>
+
+        <div class="app-bridge">
+          <p>1 局完賽並通過 SHA-256 公正驗證！在 AkeFuda App 中暢玩 3/6/12 月戰、每日同種子 12 月戰、三階零偷看 AI、48 牌圖鑑與 AI 最佳手復盤——iOS 與 Android 100% 免費離線。</p>
+          <div class="app-bridge__actions">
+            <a class="btn btn--vermilion" href="/akefuda/support/">TestFlight 與支援</a>
+            <a class="btn" href="/akefuda/privacy/">隱私權政策</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--border" aria-labelledby="features-heading">
+      <div class="container">
+        <h2 id="features-heading">SHA-256 公正種子驗牌・48 張新浮世繪花札・即時役種雷達</h2>
+        <div class="feat-grid">
+          <article class="feat-card">
+            <div class="feat-card__kicker">01 / SHA-256 公正種子</div>
+            <h3>開局事前承諾・終局一鍵驗證全 48 張牌序</h3>
+            <p>第 1 手前即鎖定全部 48 張洗牌種子的 SHA-256 雜湊值；終局後一鍵揭露種子與完整牌序（自手 8、AI 8、場牌 8、山牌 24），離線即時驗證 100% 無竄改。</p>
+          </article>
+          <article class="feat-card">
+            <div class="feat-card__kicker">02 / 零偷看三階 AI</div>
+            <h3>梅・竹・松三階公平對弈</h3>
+            <p>Zero-Peeking AI 僅依據公開場牌與自身手牌決策，絕不偷看玩家手牌與未翻山牌，帶來純粹誠實的策略樂趣。</p>
+          </article>
+          <article class="feat-card">
+            <div class="feat-card__kicker">03 / 48 張新浮世繪花札</div>
+            <h3>金箔配對發光＆1–12 月數字標記</h3>
+            <p>傳統 6 色木版畫向量細緻繪製 12 月份花木，點選手牌即時亮起同月場牌金箔邊框，並透過即時雷達追蹤五光、豬鹿蝶、花見一杯、月見一杯、赤短、青短等 10 大役種。</p>
+          </article>
+          <article class="feat-card">
+            <div class="feat-card__kicker">04 / 9:16 浮世繪卷軸</div>
+            <h3>每日 12 月戰・48 牌圖鑑・免費本機備份</h3>
+            <p>內建 3 分鐘快速 3 月戰、6/12 月戰、全球同種子每日 12 月戰（朱印月曆）、48 牌圖鑑、1080×1920 卷軸 PNG 下載與免費 JSON 備份。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--border" aria-labelledby="honest-heading">
+      <div class="container">
+        <div class="geo-box">
+          <h2 id="honest-heading">對局中零廣告・純傳統點數（文）・100% 免費</h2>
+          <p>AkeFuda 免帳號、無任何付費牆，純以傳統點數（文）計分，適合全年齡（4+/G）安心遊玩。牌墊對局、結算與設定頁皆不放置橫幅或局間強制廣告；僅於每日與圖鑑頁底部安全區配置靜音全齡安全（G 級）AdMob 橫幅、整場結束後冷卻過場，以及絕不影響勝負公平性的 3 種自願獎勵（AI 棋譜復盤、單局期望值雷達、每日再挑戰與 24 小時牌墊外觀，離線自動免費替代）。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <div class="site-footer__brand">AkeFuda · DevLuce App Studio</div>
+          <p class="site-footer__tag">SHA-256 公正種子花札來來・48 張新浮世繪花札・對局中零廣告 100% 免費離線。</p>
+        </div>
+        <div class="site-footer__links">
+          <a href="/zh-hant/">工作室首頁</a>
+          <a href="/akefuda/privacy/">隱私權政策</a>
+          <a href="/akefuda/support/">支援與常見問題</a>
+          <a href="/akefuda/" hreflang="en" lang="en">English</a>
+          <a href="/akefuda/ko/" hreflang="ko" lang="ko">한국어</a>
+          <a href="/akefuda/ja/" hreflang="ja" lang="ja">日本語</a>
+          <a href="/akefuda/es/" hreflang="es" lang="es">Español</a>
+          <a href="/akefuda/de/" hreflang="de" lang="de">Deutsch</a>
+        </div>
+      </div>
+      <div class="site-footer__copy">
+        <span>© 2026 DevLuce Studio. 保留所有權利。</span>
+        <span>聯絡支援: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/akefuda/akefuda-engine.js"></script>
+  <script src="/akefuda/akefuda-ui.js"></script>
+</body>
+</html>

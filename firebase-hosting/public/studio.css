@@ -932,6 +932,15 @@ h1, h2, h3 {
 }
 .spotlight-card--foilclash h3 { color: #F8FAFC; }
 .spotlight-card--foilclash p { color: #B6C2D9; }
+.spotlight-card--akefuda {
+  background: #DFDFC8;
+  color: #1B1A17;
+  border: 2px solid #1E344D;
+  border-top: 6px solid #1E344D;
+  box-shadow: 0 14px 32px -14px rgba(30, 52, 77, 0.28);
+}
+.spotlight-card--akefuda h3 { color: #1B1A17; }
+.spotlight-card--akefuda p { color: #47463E; }
 .spotlight-head {
   display: flex;
   align-items: center;
@@ -959,6 +968,7 @@ h1, h2, h3 {
 .spotlight-badge--bs { background: #D93829; color: #FFFFFF; }
 .spotlight-badge--gs { background: rgba(31, 110, 92, 0.14); color: #1F6E5C; }
 .spotlight-badge--fc { background: rgba(245, 196, 81, 0.18); color: #F5C451; }
+.spotlight-badge--af { background: rgba(185, 43, 39, 0.14); color: #B92B27; }
 
 /* 8-App Portfolio Grid */
 .catalog-grid {
@@ -1055,6 +1065,8 @@ h1, h2, h3 {
 .btn--glazesort:hover { background: #175748; color: #FFFFFF; }
 .btn--foilclash { background: #F5C451; color: #0E131F; font-weight: 700; }
 .btn--foilclash:hover { background: #FAD373; color: #0E131F; }
+.btn--akefuda { background: #B92B27; color: #FFFFFF; font-weight: 700; }
+.btn--akefuda:hover { background: #99211E; color: #FFFFFF; }
 .btn--light-outline { background: transparent; color: #F7F7FA; border-color: rgba(255, 255, 255, 0.28); }
 .btn--light-outline:hover { background: rgba(255, 255, 255, 0.10); color: #FFFFFF; }
 

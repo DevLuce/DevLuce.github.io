@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AkeFuda — Fair-Seed Hanafuda Koi-Koi Free Card Game</title>
+  <meta name="description" content="Play a free 1-round Hanafuda Koi-Koi demo in 30s with verifiable SHA-256 Fair Seed deals! 48 Neo-Ukiyo-e cards, live yaku radar &amp; 1-12 badges—100% free." />
+  <meta name="theme-color" content="#DFDFC8" />
+  <link rel="canonical" href="https://devluce-studio.web.app/akefuda/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/akefuda/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/akefuda/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/akefuda/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/akefuda/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/akefuda/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/akefuda/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/akefuda/" />
+  <link rel="icon" type="image/png" href="/assets/icons/akefuda-192.png" />
+  <link rel="apple-touch-icon" href="/assets/icons/akefuda-192.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce App Studio" />
+  <meta property="og:title" content="AkeFuda — Fair-Seed Hanafuda Koi-Koi Free Card Game" />
+  <meta property="og:description" content="Play a 30-second 1-round Japanese Hanafuda Koi-Koi demo on sunlit Edo tatami with live WebCrypto SHA-256 Fair Seed verification, 48 Neo-Ukiyo-e cards, and 9:16 Ukiyo-e scroll PNG export." />
+  <meta property="og:url" content="https://devluce-studio.web.app/akefuda/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/akefuda.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="AkeFuda — Fair-Seed Hanafuda Koi-Koi Free Card Game" />
+  <meta name="twitter:description" content="Play a free 1-round Hanafuda Koi-Koi demo in 30s with verifiable SHA-256 Fair Seed deals! 48 Neo-Ukiyo-e cards, live yaku radar &amp; 1-12 badges—100% free." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/akefuda.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans:wght@400;500;700&family=Shippori+Mincho:wght@600;800&display=swap" />
+  <link rel="stylesheet" href="/akefuda/styles.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/assets/icons/akefuda.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/akefuda/#app",
+      "name": "AkeFuda: Hanafuda Koi-Koi",
+      "alternateName": "AkeFuda — 花札こいこい・オフライン無料",
+      "operatingSystem": "iOS, Android",
+      "applicationCategory": "GameApplication",
+      "genre": "Card",
+      "url": "https://devluce-studio.web.app/akefuda/",
+      "image": "https://devluce-studio.web.app/assets/icons/akefuda.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "AkeFuda (com.devluce.akefuda) is a 100% free, zero-purchase offline Japanese Hanafuda Koi-Koi card game for iOS and Android. Set on a sunlit Edo Igusa tatami mat with vermilion lacquer accents, AkeFuda commits a cryptographic SHA-256 hash of all 48 cards before every round and lets players verify the exact deal order offline after finishing—mathematically proving zero rigged deals. Featuring 48 layered Neo-Ukiyo-e vector cards, optional 1-12 month number badges, a live 10-yaku radar (including Five Brights, Boar-Deer-Butterfly, Blossom Viewing Cup, and Moon Viewing Cup), honest 3-tier Zero-Peeking AI, Daily 12-Month Seed Challenges, and 9:16 Ukiyo-e scroll cards, AkeFuda runs completely offline with zero mid-match ads and pure traditional points (pts)."
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/akefuda/#webdemo",
+      "name": "AkeFuda Free 1-Round Hanafuda Koi-Koi & SHA-256 Fair Seed Demo",
+      "url": "https://devluce-studio.web.app/akefuda/",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "100% client-side HTML5/SVG 1-round Hanafuda Koi-Koi demo synced with app mulberry32 and WebCrypto SHA-256 Fair Seed",
+        "48 Neo-Ukiyo-e vector cards with optional 1-12 month number badges and gold-leaf match highlights",
+        "Instant offline 48-card SHA-256 deal verification modal and 1080x1920 9:16 Ukiyo-e scroll PNG export",
+        "6-language switcher (en, ko, ja, es, de, zh-Hant) with zero login"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/akefuda/">
+        <img class="brand__icon" src="/assets/icons/akefuda-192.png" alt="AkeFuda icon" width="192" height="192" fetchpriority="high" />
+        <span>AkeFuda</span>
+        <span class="brand__seal">朱札</span>
+      </a>
+      <nav class="nav-links" aria-label="AkeFuda navigation">
+        <a href="/">Studio Hub</a>
+        <a href="/akefuda/" aria-current="page">1-Round Web Demo</a>
+        <a href="/akefuda/privacy/">Privacy</a>
+        <a href="/akefuda/support/">Support</a>
+        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="Toggle Sunlit Igusa Tatami light or Night Sumi-Urushi Lacquer dark theme" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+        <div class="lang-switch" aria-label="Language switcher">
+          <span class="is-active" aria-current="page">EN</span>
+          <a href="/akefuda/ko/" hreflang="ko" lang="ko">KO</a>
+          <a href="/akefuda/ja/" hreflang="ja" lang="ja">JA</a>
+          <a href="/akefuda/es/" hreflang="es" lang="es">ES</a>
+          <a href="/akefuda/de/" hreflang="de" lang="de">DE</a>
+          <a href="/akefuda/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <div class="hero__badges">
+          <span class="badge badge--vermilion">Coming Soon · TestFlight · 6 Languages</span>
+          <span class="badge badge--indigo">SHA-256 Fair Seed · Zero-Peeking AI</span>
+          <span class="badge badge--pine">100% Free · Zero Mid-Match Ads</span>
+        </div>
+        <h1>Sunlit Edo Tatami. Fair-Seed Hanafuda Koi-Koi.</h1>
+        <p class="lead">Play a full 1-round game of authentic Japanese Hanafuda Koi-Koi right in your browser—synced with the exact mulberry32 and SHA-256 Fair Seed engine of our mobile app. Match Neo-Ukiyo-e flower cards, call Koi-Koi or Agari, verify all 48 cards with WebCrypto SHA-256, and save a 9:16 Ukiyo-e scroll PNG.</p>
+      </div>
+    </section>
+
+    <section class="demo-section" aria-label="AkeFuda Free 1-Round Hanafuda Koi-Koi &amp; SHA-256 Fair Seed Demo">
+      <div class="container">
+        <div id="akefuda-demo" class="parlor-shell" data-lang="en">
+          <div class="parlor-topbar">
+            <div class="parlor-meta">
+              <span class="parlor-title">Edo Tatami 1-Round Koi-Koi Parlor</span>
+              <span class="pill pill--gold tabular" data-role="date-badge">2026-12-07</span>
+              <button type="button" class="pill pill--seed mono" data-role="seed-btn">SHA-256: …</button>
+            </div>
+            <div class="parlor-controls">
+              <div class="tier-group" role="group" aria-label="AI Difficulty">
+                <button type="button" class="tier-btn" data-tier="ume">梅</button>
+                <button type="button" class="tier-btn is-active" data-tier="take">竹</button>
+                <button type="button" class="tier-btn" data-tier="matsu">松</button>
+              </div>
+              <button type="button" class="btn btn--sm" data-role="badge-toggle">1-12</button>
+              <button type="button" class="btn btn--sm" data-role="new-seed-btn">New</button>
+            </div>
+          </div>
+
+          <!-- AI Status Strip -->
+          <div class="status-strip">
+            <div class="status-strip__left">
+              <span class="status-strip__actor" data-role="ai-label">AI</span>
+              <span class="status-strip__score tabular" data-role="ai-score">0</span>
+              <div class="captured-counts" data-role="ai-counts"></div>
+            </div>
+            <div class="ai-hand-fan" data-role="ai-fan" aria-hidden="true"></div>
+          </div>
+
+          <!-- Live Yaku Radar -->
+          <div class="radar-bar" data-role="radar-bar" aria-live="polite"></div>
+
+          <!-- Prompt Strip -->
+          <div class="prompt-bar" aria-live="polite">
+            <span data-role="prompt-text"></span>
+            <span class="prompt-bar__hint" data-role="prompt-hint"></span>
+          </div>
+
+          <!-- Tatami Field Recess -->
+          <div class="field-recess">
+            <div class="field-head">
+              <span class="field-title">Field Cards (Match Same Month)</span>
+              <div class="draw-pile-info">
+                <span class="draw-deck-badge tabular" data-role="draw-count">24</span>
+              </div>
+            </div>
+            <div class="field-grid" data-role="field-grid"></div>
+          </div>
+
+          <!-- Player Status & Hand -->
+          <div class="hand-area">
+            <div class="hand-head">
+              <div class="status-strip__left">
+                <span class="status-strip__actor">Your Hand (Tap to Select)</span>
+                <span class="status-strip__score tabular" data-role="player-score">0</span>
+              </div>
+              <div class="captured-counts" data-role="player-counts"></div>
+            </div>
+            <div class="hand-grid" data-role="hand-grid"></div>
+            <div class="captured-drawer">
+              <div class="field-title" style="margin-bottom:6px;">Your Captured Pile</div>
+              <div class="captured-row" data-role="player-captured-row"></div>
+            </div>
+          </div>
+
+          <!-- Koi-Koi / Agari Vermilion Seal Decision Panel -->
+          <div class="seal-panel" data-role="seal-panel" hidden aria-live="polite">
+            <div class="seal-panel__eyebrow">YAKU</div>
+            <h3>こいこい / あがり</h3>
+            <div class="yaku-pills" data-role="seal-yaku"></div>
+            <div class="seal-actions">
+              <button type="button" class="btn btn--vermilion seal-btn" data-role="koikoi-btn">Koi-Koi!</button>
+              <button type="button" class="btn btn--indigo seal-btn" data-role="agari-btn">Agari</button>
+            </div>
+          </div>
+
+          <!-- Round Result Panel -->
+          <div class="result-panel" data-role="result-panel" hidden aria-live="polite">
+            <div class="result-seal mono" data-role="result-seal"></div>
+            <h3 data-role="result-title"></h3>
+            <p class="result-panel__sub tabular" data-role="result-sub"></p>
+            <div class="yaku-pills" data-role="result-yaku"></div>
+            <div class="result-actions">
+              <button type="button" class="btn btn--pine" data-role="verify-btn">1-Tap Verify SHA-256 (48 Cards)</button>
+              <button type="button" class="btn btn--vermilion" data-role="scroll-btn">Save 9:16 Ukiyo-e Scroll PNG</button>
+              <button type="button" class="btn btn--indigo" data-role="copy-link-btn">Copy Daily Fair Seed Link</button>
+              <button type="button" class="btn" data-role="replay-btn">Play Another Round</button>
+            </div>
+            <p class="result-bridge">Round complete &amp; SHA-256 deck verified! Continue in AkeFuda for full 3/6/12-Month matches, Daily 12-Month Seed Challenges, 3-tier Zero-Peeking AI, the 48-card Codex, and AI Best-Move Review—100% free &amp; offline on iOS and Android.</p>
+          </div>
+
+          <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1-Tap SHA-256 Fair Seed Verification Modal -->
+    <div id="fair-seed-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="fair-seed-title">
+      <div class="modal-sheet">
+        <div class="modal-head">
+          <h3 id="fair-seed-title" data-role="modal-title">SHA-256 Fair Seed</h3>
+          <div style="display:flex;gap:8px;">
+            <button type="button" class="btn btn--sm btn--indigo" data-role="modal-copy">Copy Proof</button>
+            <button type="button" class="btn btn--sm" data-role="modal-close">Close</button>
+          </div>
+        </div>
+        <div data-role="modal-body"></div>
+      </div>
+    </div>
+
+    <section class="section section--border" aria-labelledby="geo-heading">
+      <div class="container">
+        <div class="geo-box">
+          <h2 id="geo-heading">What is AkeFuda?</h2>
+          <p>AkeFuda (com.devluce.akefuda) is a 100% free, zero-purchase offline Japanese Hanafuda Koi-Koi card game for iOS and Android. Set on a sunlit Edo Igusa tatami mat with vermilion lacquer accents, AkeFuda commits a cryptographic SHA-256 hash of all 48 cards before every round and lets players verify the exact deal order offline after finishing—mathematically proving zero rigged deals. Featuring 48 layered Neo-Ukiyo-e vector cards, optional 1-12 month number badges, a live 10-yaku radar (including Five Brights, Boar-Deer-Butterfly, Blossom Viewing Cup, and Moon Viewing Cup), honest 3-tier Zero-Peeking AI, Daily 12-Month Seed Challenges, and 9:16 Ukiyo-e scroll cards, AkeFuda runs completely offline with zero mid-match ads and pure traditional points (pts).</p>
+        </div>
+
+        <div class="app-bridge">
+          <p>Round complete &amp; SHA-256 deck verified! Continue in AkeFuda for full 3/6/12-Month matches, Daily 12-Month Seed Challenges, 3-tier Zero-Peeking AI, the 48-card Codex, and AI Best-Move Review—100% free &amp; offline on iOS and Android.</p>
+          <div class="app-bridge__actions">
+            <a class="btn btn--vermilion" href="/akefuda/support/">TestFlight &amp; Support</a>
+            <a class="btn" href="/akefuda/privacy/">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--border" aria-labelledby="features-heading">
+      <div class="container">
+        <h2 id="features-heading">SHA-256 Fair Seed Proof, 48 Neo-Ukiyo-e Cards &amp; 30-Second Yaku Radar</h2>
+        <div class="feat-grid">
+          <article class="feat-card">
+            <div class="feat-card__kicker">01 / SHA-256 FAIR SEED</div>
+            <h3>Pre-Committed 48-Card Shuffle Proof</h3>
+            <p>Before turn one begins, AkeFuda locks the SHA-256 digest of the entire 48-card mulberry32 shuffle at the top of the mat. After the round ends, tap once to inspect the seed and all 48 cards (your 8, AI 8, field 8, draw pile 24) and verify 100% match offline.</p>
+          </article>
+          <article class="feat-card">
+            <div class="feat-card__kicker">02 / ZERO-PEEKING AI</div>
+            <h3>3 Honest Tiers: Plum, Bamboo &amp; Pine</h3>
+            <p>Every AI decision reads strictly public board state and its own hand—never inspecting your hidden hand or undealt draw pile. Start relaxed against Plum, sharpen tactics with Bamboo, or test master play against Pine.</p>
+          </article>
+          <article class="feat-card">
+            <div class="feat-card__kicker">03 / 48 NEO-UKIYO-E CARDS</div>
+            <h3>Gold-Leaf Match Glow &amp; Optional 1-12 Badges</h3>
+            <p>All 12 floral months are crafted in crisp layered woodblock SVG with optional 1-12 month badges and live tracking for all 10 classic Yaku—including Five Brights, Boar-Deer-Butterfly, Blossom Viewing Cup, Moon Viewing Cup, and Red/Blue Ribbons.</p>
+          </article>
+          <article class="feat-card">
+            <div class="feat-card__kicker">04 / 9:16 UKIYO-E SCROLLS</div>
+            <h3>Daily 12-Month Seed · 48-Card Codex · Offline</h3>
+            <p>Play quick 3-Month commute games, classic 6/12-Month matches, or the global Daily 12-Month Seed with vermilion stamp calendar, export 1080×1920 9:16 Ukiyo-e scroll PNGs, and back up locally via free JSON.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--border" aria-labelledby="honest-heading">
+      <div class="container">
+        <div class="geo-box">
+          <h2 id="honest-heading">Zero Mid-Match Ads · Pure Seasonal Points · 100% Free</h2>
+          <p>AkeFuda is 100% free with zero accounts, zero paywalls, and pure traditional seasonal points (pts) for all ages (4+/G). Match tables, result screens, and settings display zero banner ads and zero forced interruptions between rounds. Supported transparently by G-rated Google AdMob banners isolated only to the Daily/Records and 48-Card Codex screens, spaced breaks after complete matches, and 3 fair voluntary rewards that never alter match outcomes (post-match AI Best-Move Review, 1-round public EV radar, and Daily retry / 24h Edo mat themes—with free offline fallback).</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <div class="site-footer__brand">AkeFuda · DevLuce App Studio</div>
+          <p class="site-footer__tag">Verifiable SHA-256 Fair Seed Hanafuda Koi-Koi · 48 Neo-Ukiyo-e Cards · 100% Free Offline.</p>
+        </div>
+        <div class="site-footer__links">
+          <a href="/">Studio Hub</a>
+          <a href="/akefuda/privacy/">Privacy Policy</a>
+          <a href="/akefuda/support/">Support &amp; FAQ</a>
+          <a href="/akefuda/ko/" hreflang="ko" lang="ko">한국어</a>
+          <a href="/akefuda/ja/" hreflang="ja" lang="ja">日本語</a>
+          <a href="/akefuda/es/" hreflang="es" lang="es">Español</a>
+          <a href="/akefuda/de/" hreflang="de" lang="de">Deutsch</a>
+          <a href="/akefuda/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+        </div>
+      </div>
+      <div class="site-footer__copy">
+        <span>© 2026 DevLuce Studio. All rights reserved.</span>
+        <span>Support: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/akefuda/akefuda-engine.js"></script>
+  <script src="/akefuda/akefuda-ui.js"></script>
+</body>
+</html>
