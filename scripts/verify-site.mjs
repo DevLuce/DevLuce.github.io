@@ -42,6 +42,7 @@ const APP_SLUGS = [
   "neatloop",
   "retrohue",
   "blindslot",
+  "glazesort",
 ];
 
 const LANG_SEGS = [
@@ -56,7 +57,9 @@ const LANG_SEGS = [
 const FORBIDDEN_RE = new RegExp("(" + APP_SLUGS.join("|") + ")\\.app", "i");
 const LEGACY_DOMAIN_RE = /devluce\.github\.io/i;
 const FORBIDDEN_CONTENT_RE = /(FAQPage|tabletin|twinspool)/i;
-const TRADEMARK_RE = /\b(kodak|fujifilm|fuji|portra|cinestill|ilford|pentax|leica|contax|olympus|ricoh|nikon|canon|agfa|polaroid|instax|kodachrome|tri-x|superia|velvia|provia|ektar|gold\s+200|lomography|lomo|hasselblad|minolta|yashica|mamiya|tiktok|instagram|tiermaker|wavelength)\b/i;
+const TRADEMARK_RE = /\b(kodak|fujifilm|fuji|portra|cinestill|ilford|pentax|leica|contax|olympus|ricoh|nikon|canon|agfa|polaroid|instax|kodachrome|tri-x|superia|velvia|provia|ektar|gold\s+200|lomography|lomo|hasselblad|minolta|yashica|mamiya|tiktok|instagram|tiermaker|wavelength|ball\s+sort\s+puzzle|water\s+sort(?:\s+puzzle)?)\b/i;
+const MEDICAL_141_RE = /(\bdementia\b|\balzheimer(?:'?s)?\b|\bcognitive\s+(?:decline|impairment)\b|\bcure\b|\btherap(?:y|eutic)\b|치매|알츠하이머|인지\s*장애|치료|認知症|Demenz|demencia|失智|阿茲海默)/i;
+const STRICT_MEDICAL_RE = /(\bmedical\b|의학|치매\s*예방)/i;
 const GLOBAL_IAP_RE = /(\biap\b|구독|유료|프리미엄|subscription|in-app\s+purchase|paid\s+tier|\bpremium\b|앱 내 결제|인앱 결제|인앱결제|\bpro\s+(tier|plan|version|edition|upgrade|pass|membership)\b)/i;
 const STRICT_PRO_RE = /\bpro\b/i;
 const ZEROSLIP_UNIMPLEMENTED_RE = /(home\s+screen\s+widget|홈\s*화면\s*위젯|홈\s*위젯|효과음|sound\s+effects)/i;
@@ -108,7 +111,13 @@ for (const f of textFiles) {
     errors.push(`Forbidden FAQPage/TableTin/TwinSpool reference found in firebase-hosting/public/${rel}`);
   }
   if (TRADEMARK_RE.test(content)) {
-    errors.push(`Forbidden third-party film/camera trademark found in firebase-hosting/public/${rel}`);
+    errors.push(`Forbidden third-party trademark found in firebase-hosting/public/${rel}`);
+  }
+  if (MEDICAL_141_RE.test(content)) {
+    errors.push(`Forbidden Apple 1.4.1 medical claim found in firebase-hosting/public/${rel}`);
+  }
+  if ((rel.startsWith("glazesort/") || HUB_PAGES.includes(rel)) && STRICT_MEDICAL_RE.test(content)) {
+    errors.push(`Forbidden strict Apple 1.4.1 medical term found in firebase-hosting/public/${rel}`);
   }
   if (GLOBAL_IAP_RE.test(content)) {
     errors.push(`Forbidden IAP/subscription/paid/premium phrase found in firebase-hosting/public/${rel}`);
@@ -366,6 +375,7 @@ for (const file of htmlFiles) {
       val.startsWith("neatloop://") ||
       val.startsWith("retrohue://") ||
       val.startsWith("blindslot://") ||
+      val.startsWith("glazesort://") ||
       val.startsWith("#")
     ) {
       continue;
@@ -484,6 +494,8 @@ for (const relJs of [
   "blindslot/blindslot-decks.js",
   "blindslot/blindslot-engine.js",
   "blindslot/blindslot-ui.js",
+  "glazesort/glazesort-engine.js",
+  "glazesort/glazesort-ui.js",
 ]) {
   const jsPath = path.join(ROOT, relJs);
   if (!fs.existsSync(jsPath)) {
@@ -510,7 +522,7 @@ if (!ghIndex.includes('<link rel="canonical" href="https://devluce.github.io/">'
 if (!ghIndex.includes("https://apps.apple.com/kr/app/id6799967025")) {
   errors.push("Root index.html missing Today Mound App Store URL");
 }
-if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|FAQPage)/i.test(ghIndex)) {
+if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|FAQPage)/i.test(ghIndex)) {
   errors.push("Root index.html must not expose factory/legacy app slugs or FAQPage");
 }
 const ghRobots = fs.readFileSync(path.join(REPO_ROOT, "robots.txt"), "utf8").trim();
@@ -533,7 +545,7 @@ if (!fs.existsSync(ghSitemapPath)) {
   if (!ghSitemap.includes("<loc>https://devluce.github.io/</loc>")) {
     errors.push("Root sitemap.xml missing https://devluce.github.io/");
   }
-  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot)/i.test(ghSitemap)) {
+  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort)/i.test(ghSitemap)) {
     errors.push("Root sitemap.xml must not include legacy or factory app paths");
   }
 }

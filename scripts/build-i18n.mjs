@@ -28,6 +28,7 @@ import { renderCrownGrid, renderSwipeClean, renderZeroSlip } from "./i18n/apps-1
 import { renderPipRelic, renderRicoFlux, renderStudyBlock } from "./i18n/apps-2.mjs";
 import { renderLoadRack, renderNeatLoop, renderPeakDeck } from "./i18n/apps-3.mjs";
 import { renderBlindSlot } from "./i18n/apps-4.mjs";
+import { renderGlazeSort } from "./i18n/apps-5.mjs";
 
 const REPO_ROOT = process.cwd();
 const PUBLIC_ROOT = path.join(REPO_ROOT, "firebase-hosting", "public");
@@ -43,6 +44,7 @@ const APP_RENDERERS = {
   peakdeck: renderPeakDeck,
   neatloop: renderNeatLoop,
   blindslot: renderBlindSlot,
+  glazesort: renderGlazeSort,
 };
 
 function writeHtml(relPath, html) {
