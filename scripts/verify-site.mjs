@@ -217,6 +217,13 @@ const hreflangGraph = new Map(); // canonicalUrl -> Map(hreflang -> targetUrl)
 for (const file of htmlFiles) {
   const rel = path.relative(ROOT, file);
   const html = fs.readFileSync(file, "utf8");
+  if (/^google[a-f0-9]+\.html$/i.test(rel)) {
+    const expectedLine = `google-site-verification: ${rel}`;
+    if (html.trim() !== expectedLine) {
+      errors.push(`${rel}: GSC verification file mismatch (expected "${expectedLine}")`);
+    }
+    continue;
+  }
   const isSixLang = SIX_LANG_PAGE_SET.has(rel);
   const expectedCanon = expectedCanonicalFor(rel);
 
