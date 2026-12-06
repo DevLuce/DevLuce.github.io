@@ -14,6 +14,7 @@ export const APP_SLUGS = [
   "retrohue",
   "blindslot",
   "glazesort",
+  "foilclash",
 ];
 
 export const LANGS = [

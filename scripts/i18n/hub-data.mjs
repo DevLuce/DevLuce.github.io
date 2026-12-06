@@ -17,24 +17,24 @@ import {
 
 const HUB_LOCALE = {
   en: {
-    title: "DevLuce App Studio — 12 Free Privacy-First Apps & Tools",
-    desc: "Explore all 12 privacy-first iOS & Android apps by DevLuce App Studio—plus 6 free web tools for GlazeSort, Blind Ranking, Retro Filters & more.",
-    ogDesc: "Honest, 100% free iOS and Android utilities, ceramic bead color sort puzzle, blind ranking & 16-bracket party game, live retro filter camera, home & study tools, fitness logs, and offline games.",
-    twDesc: "12 privacy-first iOS & Android apps plus 6 free interactive browser web tools.",
+    title: "DevLuce App Studio — 13 Free Privacy-First Apps & Tools",
+    desc: "Explore all 13 privacy-first iOS & Android apps by DevLuce App Studio—plus 7 free web tools for FoilClash, GlazeSort, Blind Ranking & more.",
+    ogDesc: "Honest, 100% free iOS and Android utilities, foil booster pack auto-battle RPG, ceramic bead color sort puzzle, blind ranking & 16-bracket party game, live retro filter camera, home & study tools, fitness logs, and offline games.",
+    twDesc: "13 privacy-first iOS & Android apps plus 7 free interactive browser web tools.",
     navAria: "Primary navigation",
     navTools: "Free Web Tools",
-    navApps: "All 12 Apps",
+    navApps: "All 13 Apps",
     navSupport: "Support",
     heroH1: "Honest mobile craft. 100% free forever.",
-    heroLead: "DevLuce App Studio builds 12 fast, privacy-first iOS and Android apps—a large-print ceramic bead sort puzzle, blind ranking & 16-bracket party game, live 60fps retro filter camera, utilities, home, study and gym trackers, and offline strategy games—all 100% free with local on-device persistence and zero forced sign-ups.",
+    heroLead: "DevLuce App Studio builds 13 fast, privacy-first iOS and Android apps—a foil booster pack & 2×3 squad auto-battle RPG, large-print ceramic bead sort puzzle, blind ranking & 16-bracket party game, live 60fps retro filter camera, utilities, home, study and gym trackers, and offline strategy games—all 100% free with local on-device persistence and zero forced sign-ups.",
     dossier: [
-      ["12 Apps", "iOS 15.1+ & Android 10+"],
+      ["13 Apps", "iOS 15.1+ & Android 10+"],
       ["$0", "100% Free Forever"],
       ["100%", "On-Device SQLite Data"],
-      ["6 Tools", "Sort, Rank, Filter, Play & Calc"],
+      ["7 Tools", "Packs, Sort, Rank, Filter & Calc"],
     ],
-    catalogHead: "Studio Catalog · 12 Active Apps",
-    toolsH2: "Try 6 Free Interactive Web Tools & Demos",
+    catalogHead: "Studio Catalog · 13 Active Apps",
+    toolsH2: "Try 7 Free Interactive Web Tools & Demos",
     toolsSub: "Run directly in your browser with zero login—powered by the exact same engines as our iOS and Android apps.",
     spotlights: {
       loadrack: {
@@ -73,8 +73,14 @@ const HUB_LOCALE = {
         desc: "Play today’s Morning Daily Warmup (5 kiln-glazed ceramic colors) synced via the exact same mulberry32 seed as the app—with embossed Okabe-Ito colorblind symbols, Safe Branch Rewind, and 9:16 Seal PNG export.",
         cta: "Play 30s Ceramic Sort Demo",
       },
+      foilclash: {
+        badge: "3-Pack Foil Opener · 2×3 Squad & 4v4 Battle",
+        title: "FoilClash — 3-Pack Foil & Auto-Battle Demo",
+        desc: "Swipe to rip 3 free foil booster packs (transparent 60/27/10/3% odds + Epic+ guarantee in demo), arrange your 2×3 faction synergy squad on a midnight velvet mat, watch a 4v4 mini battle, and export a 9:16 Prismatic PNG.",
+        cta: "Rip 3 Free Foil Packs",
+      },
     },
-    portfolioH2: "Complete Studio Portfolio (12 Active Apps)",
+    portfolioH2: "Complete Studio Portfolio (13 Active Apps)",
     portfolioSub: "Every app is 100% free with zero cloud accounts, local on-device persistence, and transparent Privacy & Support documentation.",
     statusLive: "LIVE · iOS & Android",
     statusReview: "Store Review",
@@ -85,6 +91,7 @@ const HUB_LOCALE = {
     statusTfEditor: "TestFlight · 1-Tap Web Editor",
     statusTfBlind: "TestFlight · 2-Mode Web Tool",
     statusTfGlaze: "TestFlight · 30s Web Demo",
+    statusTfFoil: "Coming Soon · 3-Pack Web Demo",
     openPage: "Official Page",
     tryTool: "Try Free Tool",
     playDemo: "Play Free Demo",
@@ -92,6 +99,7 @@ const HUB_LOCALE = {
     openEditor: "1-Tap Web Editor",
     openBlind: "Play Blind 5 & Bracket",
     openGlaze: "Play 30s Web Demo",
+    openFoil: "Rip 3 Free Foil Packs",
     apps: {
       swipeclean: {
         appName: "SwipeClean: Free Photo Cleaner",
@@ -165,6 +173,12 @@ const HUB_LOCALE = {
         cat: "Games · Large-Print Ceramic Bead Color Sort",
         desc: "Calm, eye-friendly ceramic bead color sorting with 10 Okabe-Ito glazes, crisp embossed symbols, Atkinson Hyperlegible Large Print, 100% solver-verified fair boards, Safe Branch Rewind, no timers, and zero mid-level ads.",
       },
+      foilclash: {
+        appName: "FoilClash: Pack & Squad RPG",
+        chip: "3-Pack Foil Demo",
+        cat: "Games · Foil Booster Pack & 2×3 Auto-Battle RPG",
+        desc: "Swipe to rip metallic foil booster packs on a midnight velvet mat, collect 96 prismatic enamel crests with transparent 60/27/10/3% odds & 5-pack Epic+ pity, build 2×3 faction synergy squads, and battle 50 waves—100% free offline.",
+      },
     },
     principlesH2: "Studio Engineering Principles",
     principlesSub: "Every app we ship is held to three non-negotiable engineering and ethics standards.",
@@ -173,29 +187,29 @@ const HUB_LOCALE = {
       ["100% Free · Zero Paywalls", "We never lock core features behind surprise paywalls. Every app is 100% free ($0)—supported transparently by family-safe G-rated Google AdMob."],
       ["Offline-First Craft", "Deterministic daily seeds, lossless background timers, high-contrast colorblind accessibility, and zero-CLS layouts keep every session immediate, calm, and dependable even in airplane mode."],
     ],
-    footerTagline: "Official 12-app hub, 6 free interactive web tools, transparent privacy policies, and direct support for iOS and Android.",
-    footerColApps: "All 12 Apps",
+    footerTagline: "Official 13-app hub, 7 free interactive web tools, transparent privacy policies, and direct support for iOS and Android.",
+    footerColApps: "All 13 Apps",
     footerColPrivacy: "Privacy & Contact",
   },
   ko: {
-    title: "DevLuce App Studio — 100% 무료 프라이버시 앱 12종 & 웹 도구",
-    desc: "DevLuce App Studio의 100% 무료 온디바이스 iOS·Android 앱 12종과 도자기 구슬 정렬·블라인드 랭킹·레트로 보정·원판 계산 등 6종 무료 웹 도구.",
-    ogDesc: "로그인·페이월 없는 100% 무료 iOS·Android 유틸리티, 도자기 구슬 색깔 정렬, 블라인드 랭킹·16강 월드컵, 60fps 레트로 카메라, 공부·헬스·집안일 트래커 및 오프라인 게임 12종.",
-    twDesc: "100% 무료 온디바이스 앱 12종과 브라우저에서 바로 쓰는 인터랙티브 웹 도구 6종.",
+    title: "DevLuce App Studio — 100% 무료 프라이버시 앱 13종 & 웹 도구",
+    desc: "DevLuce App Studio의 100% 무료 온디바이스 iOS·Android 앱 13종과 FoilClash 3팩·도자기 정렬·블라인드 랭킹 등 7종 무료 웹 도구.",
+    ogDesc: "로그인·페이월 없는 100% 무료 iOS·Android 유틸리티, 호일 부스터 팩 스쿼드 RPG, 도자기 구슬 색깔 정렬, 블라인드 랭킹·16강 월드컵, 60fps 레트로 카메라, 공부·헬스·집안일 트래커 및 오프라인 게임 13종.",
+    twDesc: "100% 무료 온디바이스 앱 13종과 브라우저에서 바로 쓰는 인터랙티브 웹 도구 7종.",
     navAria: "주요 탐색",
     navTools: "무료 웹 도구",
-    navApps: "전체 12개 앱",
+    navApps: "전체 13개 앱",
     navSupport: "고객지원",
     heroH1: "정직한 모바일 공예. 영구 100% 무료.",
-    heroLead: "DevLuce App Studio는 도자기 구슬 색깔 정렬, 블라인드 랭킹·16강 월드컵, 60fps 실시간 레트로 필터 카메라, 사진 정리·절약·공부·헬스·청소 트래커, 오프라인 전략 게임까지 총 12종의 프라이버시 중심 iOS·Android 앱을 만듭니다. 강제 회원가입 없이 100% 기기 로컬 저장과 100% 무료로 제공합니다.",
+    heroLead: "DevLuce App Studio는 호일 부스터 팩 오토배틀 RPG, 도자기 구슬 색깔 정렬, 블라인드 랭킹·16강 월드컵, 60fps 실시간 레트로 필터 카메라, 사진 정리·절약·공부·헬스·청소 트래커, 오프라인 전략 게임까지 총 13종의 프라이버시 중심 iOS·Android 앱을 만듭니다. 강제 회원가입 없이 100% 기기 로컬 저장과 100% 무료로 제공합니다.",
     dossier: [
-      ["12개 앱", "iOS 15.1+ · Android 10+"],
+      ["13개 앱", "iOS 15.1+ · Android 10+"],
       ["$0", "영구 100% 무료"],
       ["100%", "온디바이스 SQLite 로컬 저장"],
-      ["6종 도구", "정렬·랭킹·필터·게임·청소표·원판"],
+      ["7종 도구", "호일팩·정렬·랭킹·필터·게임·청소표·원판"],
     ],
-    catalogHead: "스튜디오 카탈로그 · 활성 12개 앱",
-    toolsH2: "로그인 없이 바로 쓰는 6종 무료 웹 도구 & 데모",
+    catalogHead: "스튜디오 카탈로그 · 활성 13개 앱",
+    toolsH2: "로그인 없이 바로 쓰는 7종 무료 웹 도구 & 데모",
     toolsSub: "iOS·Android 앱과 100% 동일한 엔진으로 브라우저에서 즉시 실행됩니다.",
     spotlights: {
       loadrack: {
@@ -234,8 +248,14 @@ const HUB_LOCALE = {
         desc: "앱과 100% 동일한 mulberry32 시드로 오늘의 아침 온열 5색 보드를 30초 무료 체험하세요. Okabe-Ito 양각 문양, 막힘 시 안전 분기 복귀, 9:16 도자기 인장 PNG 저장을 지원합니다.",
         cta: "30초 도자기 정렬 체험하기",
       },
+      foilclash: {
+        badge: "3팩 호일 개봉 · 2×3 스쿼드 · 4v4 오토배틀",
+        title: "FoilClash — 호일 팩 개봉 & 오토배틀 데모",
+        desc: "스와이프로 무료 호일 부스터 팩 3장을 찢고(60/27/10/3% 투명 확률 · 데모 Epic+ 1장 확정), 2×3 벨벳 매트 진영 시너지 배치와 4v4 미니 오토배틀, 9:16 프리즈매틱 인장 PNG 저장까지 바로 체험하세요.",
+        cta: "3팩 무료 호일 데모 체험",
+      },
     },
-    portfolioH2: "스튜디오 전체 포트폴리오 (활성 12개 앱)",
+    portfolioH2: "스튜디오 전체 포트폴리오 (활성 13개 앱)",
     portfolioSub: "모든 앱은 클라우드 계정 없이 100% 무료이며 기기 로컬 저장과 투명한 개인정보처리방침·고객지원을 제공합니다.",
     statusLive: "LIVE · iOS & Android",
     statusReview: "스토어 심사 중",
@@ -246,6 +266,7 @@ const HUB_LOCALE = {
     statusTfEditor: "TestFlight · 1탭 웹 보정기",
     statusTfBlind: "TestFlight · 2모드 웹 도구",
     statusTfGlaze: "TestFlight · 30초 무료 데모",
+    statusTfFoil: "출시 예정 · 3팩 무료 데모",
     openPage: "공식 페이지",
     tryTool: "무료 계산기",
     playDemo: "무료 데모",
@@ -253,6 +274,7 @@ const HUB_LOCALE = {
     openEditor: "1탭 웹 보정기",
     openBlind: "블라인드 5 & 월드컵",
     openGlaze: "30초 무료 데모",
+    openFoil: "3팩 무료 데모",
     apps: {
       swipeclean: {
         appName: "SwipeClean - 무료 스와이프 사진 정리",
@@ -326,6 +348,12 @@ const HUB_LOCALE = {
         cat: "게임 · 큰글씨·양각 문양 도자기 구슬 정렬",
         desc: "노안·색각을 배려한 48pt 도자기 유약 구슬과 10대 양각 문양 듀얼코딩, 100% 해답 보장 공정 보드, 막힘 시 안전 분기 복귀, 아침 3판 데일리 코스 & 판 중간 강제 광고 0회.",
       },
+      foilclash: {
+        appName: "FoilClash — 호일 팩 스쿼드 RPG",
+        chip: "3팩 호일 데모",
+        cat: "게임 · 호일 부스터 팩 · 2×3 오토배틀 RPG",
+        desc: "미드나잇 벨벳 매트 위 스와이프 호일 팩 개봉, 60/27/10/3% 투명 확률과 5팩 확정 Epic+ 천장의 96종 프리즘 도감, 4진영 2×3 스쿼드 4v4 오토배틀 50웨이브—전투 중 광고 0회 100% 무료.",
+      },
     },
     principlesH2: "스튜디오 엔지니어링 원칙",
     principlesSub: "DevLuce가 출시하는 모든 앱은 타협 없는 세 가지 엔지니어링·윤리 기준을 따릅니다.",
@@ -334,29 +362,29 @@ const HUB_LOCALE = {
       ["100% 무료 · 페이월 제로", "핵심 기능을 페이월 뒤에 숨기지 않습니다. 모든 앱은 100% 무료($0)이며 전체 이용가(G등급) Google AdMob으로 투명하게 운영됩니다."],
       ["오프라인 퍼스트 크래프트", "결정적 데일리 시드, 화면 잠금 무손실 타이머, 고대비 색맹 접근성, Zero-CLS 레이아웃으로 비행기 모드에서도 쾌적하고 안정적인 경험을 제공합니다."],
     ],
-    footerTagline: "공식 12개 앱 허브, 6종 무료 인터랙티브 웹 도구, 투명한 개인정보처리방침 및 iOS·Android 직접 고객지원.",
-    footerColApps: "전체 12개 앱",
+    footerTagline: "공식 13개 앱 허브, 7종 무료 인터랙티브 웹 도구, 투명한 개인정보처리방침 및 iOS·Android 직접 고객지원.",
+    footerColApps: "전체 13개 앱",
     footerColPrivacy: "개인정보 & 문의",
   },
   ja: {
-    title: "DevLuce App Studio — 完全無料プライバシー重視アプリ12選",
-    desc: "DevLuce App Studioの完全無料・端末内完結iOS/Androidアプリ12選と陶器ビーズ色分け・ブラインド順位・レトロ加工など無料Webツール6種。",
-    ogDesc: "登録不要・完全無料のiOS/Androidユーティリティ、陶器ビーズ色分けパズル、ブラインドランキング＆16強大会、60fpsレトロカメラ、学習・家事・筋トレ記録、オフライン戦略ゲーム12選。",
-    twDesc: "プライバシー重視の完全無料アプリ12選＋ブラウザで使える無料インタラクティブWebツール6種。",
+    title: "DevLuce App Studio — 完全無料プライバシー重視アプリ13選",
+    desc: "DevLuce App Studioの完全無料・端末内完結iOS/Androidアプリ13選とホイルパック開封・陶器ビーズ色分けなど無料Webツール7種。",
+    ogDesc: "登録不要・完全無料のiOS/Androidユーティリティ、ホイルパック開封自動バトルRPG、陶器ビーズ色分けパズル、ブラインドランキング＆16強大会、60fpsレトロカメラ、学習・家事・筋トレ記録、オフライン戦略ゲーム13選。",
+    twDesc: "プライバシー重視の完全無料アプリ13選＋ブラウザで使える無料インタラクティブWebツール7種。",
     navAria: "メインナビゲーション",
     navTools: "無料Webツール",
-    navApps: "全12アプリ",
+    navApps: "全13アプリ",
     navSupport: "サポート",
     heroH1: "誠実なモバイル設計。ずっと完全無料。",
-    heroLead: "DevLuce App Studioは、大きな文字の陶器ビーズ色分けパズル、ブラインドランキング＆16強大会、60fpsリアルタイムレトロカメラ、写真整理・節約・学習・筋トレ・掃除トラッカー、オフライン戦略ゲームまで12本のプライバシー重視iOS/Androidアプリを制作しています。強制登録ゼロ・端末内SQLite保存・100%無料です。",
+    heroLead: "DevLuce App Studioは、ホイルパック開封×2×3部隊自動バトルRPG、大きな文字の陶器ビーズ色分けパズル、ブラインドランキング＆16強大会、60fpsリアルタイムレトロカメラ、写真整理・節約・学習・筋トレ・掃除トラッカー、オフライン戦略ゲームまで13本のプライバシー重視iOS/Androidアプリを制作しています。強制登録ゼロ・端末内SQLite保存・100%無料です。",
     dossier: [
-      ["12アプリ", "iOS 15.1+ / Android 10+"],
+      ["13アプリ", "iOS 15.1+ / Android 10+"],
       ["$0", "ずっと100%無料"],
       ["100%", "端末内SQLite完結"],
-      ["6ツール", "色分け・順位・加工・体験・計画"],
+      ["7ツール", "開封・色分け・順位・加工・計算"],
     ],
-    catalogHead: "スタジオ一覧 · 全12アプリ",
-    toolsH2: "登録不要で試せる6種の無料インタラクティブWebツール",
+    catalogHead: "スタジオ一覧 · 全13アプリ",
+    toolsH2: "登録不要で試せる7種の無料インタラクティブWebツール",
     toolsSub: "iOS/Androidアプリと同一のエンジンをブラウザ上で今すぐ体験できます。",
     spotlights: {
       loadrack: {
@@ -395,8 +423,14 @@ const HUB_LOCALE = {
         desc: "アプリと完全同一のmulberry32シードで今日の朝ウォームアップ5色盤面を30秒無料体験。色覚配慮Okabe-Ito浮き彫り模様、安全分岐戻し、9:16陶器スタンプPNG保存に対応。",
         cta: "30秒無料デモを遊ぶ",
       },
+      foilclash: {
+        badge: "3パック無料開封 · 2×3部隊＆4v4バトル",
+        title: "FoilClash — ホイルパック＆自動バトルデモ",
+        desc: "スワイプで無料ホイルパック3連開封（60/27/10/3%透明確率・デモEpic+確定）、2×3ベルベットマットの陣営シナジー編成、4v4ミニ自動バトル＆9:16プリズムPNG保存を今すぐ体験。",
+        cta: "3パック無料デモを遊ぶ",
+      },
     },
-    portfolioH2: "スタジオ全ポートフォリオ（全12アプリ）",
+    portfolioH2: "スタジオ全ポートフォリオ（全13アプリ）",
     portfolioSub: "全アプリがアカウント不要・100%無料・端末内保存で、透明なプライバシーポリシーとサポートを提供します。",
     statusLive: "公開中 · iOS & Android",
     statusReview: "ストア審査中",
@@ -407,6 +441,7 @@ const HUB_LOCALE = {
     statusTfEditor: "TestFlight · 1タップWeb加工",
     statusTfBlind: "TestFlight · 2モードWebツール",
     statusTfGlaze: "TestFlight · 30秒無料Webデモ",
+    statusTfFoil: "まもなく配信 · 3パック無料デモ",
     openPage: "公式ページ",
     tryTool: "無料計算機",
     playDemo: "無料デモ",
@@ -414,6 +449,7 @@ const HUB_LOCALE = {
     openEditor: "1タップWeb加工",
     openBlind: "ブラインド5＆大会",
     openGlaze: "30秒無料デモ",
+    openFoil: "3パック無料デモ",
     apps: {
       swipeclean: {
         appName: "SwipeClean — 無料スワイプ写真整理",
@@ -487,6 +523,12 @@ const HUB_LOCALE = {
         cat: "ゲーム · 大きな文字・浮き彫り模様色分けパズル",
         desc: "大きな陶器ビーズ＆色覚安全10色・浮き彫り模様デュアルコーディング、100%解ける検証済みボード、安全分岐リワインド、朝の3問デイリー＆プレイ中強制広告ゼロ。",
       },
+      foilclash: {
+        appName: "FoilClash — ホイルパック自動バトル",
+        chip: "3パック無料デモ",
+        cat: "ゲーム · ホイルパック開封×2×3自動バトルRPG",
+        desc: "ベルベットマット上でホイルパックをスワイプ開封し96種プリズム図鑑（60/27/10/3%透明確率・5パック天井）を収集。4陣営2×3シナジー4v4自動バトル50ウェーブ、戦闘中広告ゼロで完全無料。",
+      },
     },
     principlesH2: "スタジオ開発原則",
     principlesSub: "私たちが届けるすべてのアプリは、妥協のない3つの設計基準を守ります。",
@@ -495,29 +537,29 @@ const HUB_LOCALE = {
       ["100% 無料・ペイウォールゼロ", "基本機能を制限壁の奥に隠しません。全アプリ完全無料（$0）で、全年齢向け（G指定）Google AdMobにより透明に運営します。"],
       ["オフラインファースト設計", "決定論的デイリーシード、画面ロック対応タイマー、高コントラスト色覚補助、Zero-CLSレイアウトで機内モードでも快適に動作します。"],
     ],
-    footerTagline: "公式12アプリハブ、6種の無料インタラクティブWebツール、透明なプライバシーポリシーとiOS/Androidサポート。",
-    footerColApps: "全12アプリ",
+    footerTagline: "公式13アプリハブ、7種の無料インタラクティブWebツール、透明なプライバシーポリシーとiOS/Androidサポート。",
+    footerColApps: "全13アプリ",
     footerColPrivacy: "プライバシー・お問い合わせ",
   },
   es: {
-    title: "DevLuce App Studio — 12 Apps Gratis y Herramientas Web",
-    desc: "Descubre las 12 apps 100 % gratis y locales de DevLuce App Studio para iOS y Android, más 6 herramientas web interactivas sin registro.",
-    ogDesc: "12 apps honestas y 100 % gratis para iOS y Android: puzzle de cuentas de cerámica, ranking ciego y torneo de 16, cámara retro 60fps, utilidades, hogar, estudio, gimnasio y juegos offline.",
-    twDesc: "12 apps 100 % gratis enfocadas en privacidad + 6 herramientas web interactivas en tu navegador.",
+    title: "DevLuce App Studio — 13 Apps Gratis y Herramientas Web",
+    desc: "Descubre las 13 apps 100 % gratis y locales de DevLuce App Studio para iOS y Android, más 7 herramientas web interactivas sin registro.",
+    ogDesc: "13 apps honestas y 100 % gratis para iOS y Android: RPG de sobres foil y escuadrón 2x3, puzzle de cuentas de cerámica, ranking ciego y torneo de 16, cámara retro 60fps, utilidades, hogar, estudio, gimnasio y juegos offline.",
+    twDesc: "13 apps 100 % gratis enfocadas en privacidad + 7 herramientas web interactivas en tu navegador.",
     navAria: "Navegación principal",
     navTools: "Herramientas Web",
-    navApps: "Las 12 Apps",
+    navApps: "Las 13 Apps",
     navSupport: "Soporte",
     heroH1: "Artesanía móvil honesta. 100 % gratis.",
-    heroLead: "DevLuce App Studio crea 12 apps rápidas y locales para iOS y Android: puzzle de cuentas de cerámica con letra grande, juego de ranking ciego y torneo de 16, cámara con filtros retro a 60fps, limpieza de fotos, ahorro, estudio, gimnasio, limpieza del hogar y juegos de estrategia offline—100 % gratis y sin cuentas obligatorias.",
+    heroLead: "DevLuce App Studio crea 13 apps rápidas y locales para iOS y Android: RPG de sobres foil y auto batalla 2×3, puzzle de cuentas de cerámica con letra grande, juego de ranking ciego y torneo de 16, cámara con filtros retro a 60fps, limpieza de fotos, ahorro, estudio, gimnasio, limpieza del hogar y juegos de estrategia offline—100 % gratis y sin cuentas obligatorias.",
     dossier: [
-      ["12 Apps", "iOS 15.1+ y Android 10+"],
+      ["13 Apps", "iOS 15.1+ y Android 10+"],
       ["$0", "100 % Gratis Siempre"],
       ["100%", "Datos Locales SQLite"],
-      ["6 Tools", "Ordenar, Rank, Filtro y Calc"],
+      ["7 Tools", "Sobres, Ordenar, Rank y Calc"],
     ],
-    catalogHead: "Catálogo del Estudio · 12 Apps Activas",
-    toolsH2: "Prueba 6 Herramientas Web Interactivas Gratis",
+    catalogHead: "Catálogo del Estudio · 13 Apps Activas",
+    toolsH2: "Prueba 7 Herramientas Web Interactivas Gratis",
     toolsSub: "Se ejecutan en tu navegador sin iniciar sesión, impulsadas por los mismos motores de nuestras apps iOS y Android.",
     spotlights: {
       loadrack: {
@@ -556,8 +598,14 @@ const HUB_LOCALE = {
         desc: "Juega el Calentamiento Matutino de hoy (5 esmaltes) con la misma semilla mulberry32 de la app, símbolos Okabe-Ito en relieve, Retroceso Seguro y sello PNG 9:16.",
         cta: "Jugar Demo Web 30 s",
       },
+      foilclash: {
+        badge: "3 Sobres Foil · Escuadrón 2×3 y Combate 4v4",
+        title: "FoilClash — Demo de 3 Sobres Foil y Auto Batalla",
+        desc: "Abre 3 sobres foil gratis (tasas 60/27/10/3 % + 1 Épica+ garantizada en demo), forma tu escuadrón 2×3 con sinergias, mira la batalla 4v4 y guarda tu tarjeta 9:16 PNG.",
+        cta: "Abrir 3 Sobres Gratis",
+      },
     },
-    portfolioH2: "Portafolio Completo del Estudio (12 Apps Activas)",
+    portfolioH2: "Portafolio Completo del Estudio (13 Apps Activas)",
     portfolioSub: "Cada app es 100 % gratis sin cuentas en la nube, con almacenamiento local en tu dispositivo y documentación transparente de privacidad y soporte.",
     statusLive: "DISPONIBLE · iOS y Android",
     statusReview: "En Revisión",
@@ -568,6 +616,7 @@ const HUB_LOCALE = {
     statusTfEditor: "TestFlight · Editor Web 1 Toque",
     statusTfBlind: "TestFlight · Herramienta 2 Modos",
     statusTfGlaze: "TestFlight · Demo Web 30 s",
+    statusTfFoil: "Próximamente · Demo 3 Sobres",
     openPage: "Página Oficial",
     tryTool: "Probar Herramienta",
     playDemo: "Jugar Demo Gratis",
@@ -575,6 +624,7 @@ const HUB_LOCALE = {
     openEditor: "Editor Web 1 Toque",
     openBlind: "Jugar Blind 5 y Torneo",
     openGlaze: "Jugar Demo 30 s",
+    openFoil: "Abrir 3 Sobres Gratis",
     apps: {
       swipeclean: {
         appName: "SwipeClean: Limpiar Fotos",
@@ -648,6 +698,12 @@ const HUB_LOCALE = {
         cat: "Juegos · Puzzle de Cuentas de Cerámica Letra Grande",
         desc: "Cuentas grandes de cerámica esmaltada en 10 tonos Okabe-Ito con símbolos en relieve, tableros 100 % resolubles verificados, Retroceso Seguro, sin reloj y cero anuncios a mitad de partida.",
       },
+      foilclash: {
+        appName: "FoilClash: Sobres y Escuadrón",
+        chip: "Demo 3 Sobres Foil",
+        cat: "Juegos · Sobres Foil y Auto Batalla 2×3",
+        desc: "Rasga sobres foil táctiles, reúne 96 emblemas con tasas 60/27/10/3 % y garantía Épica+ cada 5 sobres, arma escuadrones 2×3 con sinergias y supera 50 oleadas gratis offline.",
+      },
     },
     principlesH2: "Principios de Ingeniería del Estudio",
     principlesSub: "Cada app que lanzamos cumple tres estándares técnicos y éticos innegociables.",
@@ -656,29 +712,29 @@ const HUB_LOCALE = {
       ["100 % Gratis · Cero Muros", "Nunca bloqueamos funciones clave tras muros de pago. Todas las apps son 100 % gratis ($0), financiadas de forma transparente con Google AdMob apto para todo público (G)."],
       ["Diseño Offline Primero", "Semillas diarias deterministas, temporizadores precisos con pantalla bloqueada, modo daltónico de alto contraste y cero CLS incluso en modo avión."],
     ],
-    footerTagline: "Hub oficial de 12 apps, 6 herramientas web interactivas gratis, políticas de privacidad transparentes y soporte directo para iOS y Android.",
-    footerColApps: "Las 12 Apps",
+    footerTagline: "Hub oficial de 13 apps, 7 herramientas web interactivas gratis, políticas de privacidad transparentes y soporte directo para iOS y Android.",
+    footerColApps: "Las 13 Apps",
     footerColPrivacy: "Privacidad y Contacto",
   },
   de: {
-    title: "DevLuce App Studio — 12 Gratis-Apps & Web-Tools",
-    desc: "Entdecke alle 12 datenschutzfreundlichen iOS- & Android-Apps von DevLuce App Studio – plus 6 kostenlose interaktive Web-Tools ohne Login.",
-    ogDesc: "Ehrliche, 100 % kostenlose iOS- und Android-Tools: Keramik-Perlen-Farbsortierspiel, Blind Ranking & 16er-Turnier, 60fps Retro-Kamera, Lern-, Haushalts- & Fitness-Logs sowie Offline-Spiele.",
-    twDesc: "12 kostenlose Datenschutz-Apps für iOS & Android plus 6 interaktive Browser-Tools ohne Login.",
+    title: "DevLuce App Studio — 13 Gratis-Apps & Web-Tools",
+    desc: "Entdecke alle 13 datenschutzfreundlichen iOS- & Android-Apps von DevLuce App Studio – plus 7 kostenlose interaktive Web-Tools ohne Login.",
+    ogDesc: "Ehrliche, 100 % kostenlose iOS- und Android-Tools: Foil-Booster-Pack Auto-Kampf RPG, Keramik-Perlen-Farbsortierspiel, Blind Ranking & 16er-Turnier, 60fps Retro-Kamera, Lern-, Haushalts- & Fitness-Logs sowie Offline-Spiele.",
+    twDesc: "13 kostenlose Datenschutz-Apps für iOS & Android plus 7 interaktive Browser-Tools ohne Login.",
     navAria: "Hauptnavigation",
     navTools: "Gratis Web-Tools",
-    navApps: "Alle 12 Apps",
+    navApps: "Alle 13 Apps",
     navSupport: "Support",
     heroH1: "Ehrliches App-Handwerk. 100 % gratis.",
-    heroLead: "DevLuce App Studio baut 12 schnelle, datenschutzfreundliche iOS- und Android-Apps – vom Großschrift-Keramik-Perlen-Sortierspiel über Blind Ranking & 16er-Turnier und 60fps-Live-Retro-Kamera bis zu Foto-, Spar-, Lern-, Gym- & Putz-Tools sowie Offline-Spielen. 100 % kostenlos, lokal gespeichert und ohne Kontozwang.",
+    heroLead: "DevLuce App Studio baut 13 schnelle, datenschutzfreundliche iOS- und Android-Apps – vom Foil-Booster-Pack & 2×3-Squad-RPG über das Großschrift-Keramik-Perlen-Sortierspiel, Blind Ranking & 16er-Turnier und 60fps-Live-Retro-Kamera bis zu Foto-, Spar-, Lern-, Gym- & Putz-Tools sowie Offline-Spielen. 100 % kostenlos, lokal gespeichert und ohne Kontozwang.",
     dossier: [
-      ["12 Apps", "iOS 15.1+ & Android 10+"],
+      ["13 Apps", "iOS 15.1+ & Android 10+"],
       ["$0", "Dauerhaft 100 % Gratis"],
       ["100%", "Lokale SQLite-Daten"],
-      ["6 Tools", "Sortier, Ranking, Filter & Calc"],
+      ["7 Tools", "Packs, Sortier, Ranking & Calc"],
     ],
-    catalogHead: "Studio-Katalog · 12 Aktive Apps",
-    toolsH2: "6 Kostenlose Interaktive Web-Tools & Demos",
+    catalogHead: "Studio-Katalog · 13 Aktive Apps",
+    toolsH2: "7 Kostenlose Interaktive Web-Tools & Demos",
     toolsSub: "Laufen direkt im Browser ohne Anmeldung – mit exakt denselben Engines wie unsere iOS- und Android-Apps.",
     spotlights: {
       loadrack: {
@@ -717,8 +773,14 @@ const HUB_LOCALE = {
         desc: "Spiele das heutige Morgen-Aufwärmen (5 Farben) mit demselben mulberry32-Seed wie in der App – mit Okabe-Ito-Relief-Symbolen, Sicherem Rücksprung und 9:16-Porzellanstempel-PNG.",
         cta: "30-Sek.-Demo spielen",
       },
+      foilclash: {
+        badge: "3 Foil-Packs · 2×3-Squad & 4v4 Auto-Kampf",
+        title: "FoilClash — 3-Pack Foil & Auto-Kampf Demo",
+        desc: "Reiße 3 Gratis-Foil-Packs auf (60/27/10/3 %-Raten + Episch+-Garantie in der Demo), stelle dein 2×3-Synergie-Squad auf, starte den 4v4-Kampf und lade deine 9:16 Prism-Karte als PNG.",
+        cta: "3 Gratis-Foil-Packs öffnen",
+      },
     },
-    portfolioH2: "Gesamtes Studio-Portfolio (12 Aktive Apps)",
+    portfolioH2: "Gesamtes Studio-Portfolio (13 Aktive Apps)",
     portfolioSub: "Jede App ist 100 % kostenlos ohne Cloud-Konto, speichert lokal auf deinem Gerät und bietet klare Datenschutz- und Support-Seiten.",
     statusLive: "LIVE · iOS & Android",
     statusReview: "Store-Prüfung",
@@ -729,6 +791,7 @@ const HUB_LOCALE = {
     statusTfEditor: "TestFlight · 1-Tap Web-Editor",
     statusTfBlind: "TestFlight · 2-Modi Web-Tool",
     statusTfGlaze: "TestFlight · 30-Sek.-Demo",
+    statusTfFoil: "Bald verfügbar · 3-Pack-Demo",
     openPage: "Offizielle Seite",
     tryTool: "Gratis Tool testen",
     playDemo: "Gratis Demo spielen",
@@ -736,6 +799,7 @@ const HUB_LOCALE = {
     openEditor: "1-Tap Web-Editor",
     openBlind: "Blind 5 & 16er-Turnier",
     openGlaze: "30-Sek.-Demo spielen",
+    openFoil: "3 Gratis-Packs öffnen",
     apps: {
       swipeclean: {
         appName: "SwipeClean: Fotos Aufräumen",
@@ -809,6 +873,12 @@ const HUB_LOCALE = {
         cat: "Spiele · Großschrift Keramik-Perlen Sortierspiel",
         desc: "Große glasierte Keramik-Perlen in 10 Okabe-Ito-Farben mit Relief-Symbolen, 100 % lösbare Boards, Sicherer Rücksprung, 3-Stufen Morgen-Kurs, ohne Timer & null Werbung im Level.",
       },
+      foilclash: {
+        appName: "FoilClash: Pack & Squad RPG",
+        chip: "3-Pack Foil-Demo",
+        cat: "Spiele · Foil-Booster-Packs & 2×3 Auto-Kampf RPG",
+        desc: "Öffne Foil-Booster-Packs auf einer Samtmatte, sammle 96 Prism-Wappen mit 60/27/10/3 %-Raten & 5-Pack-Garantie, stelle 2×3-Synergie-Squads auf und meistere 50 Wellen – 100 % gratis offline.",
+      },
     },
     principlesH2: "Studio-Entwicklungsprinzipien",
     principlesSub: "Jede App, die wir veröffentlichen, folgt drei verbindlichen Technik- und Ethik-Standards.",
@@ -817,29 +887,29 @@ const HUB_LOCALE = {
       ["100 % Gratis · Keine Bezahlschranken", "Wir verstecken keine Kernfunktionen hinter Bezahlschranken. Jede App ist dauerhaft kostenlos ($0), transparent finanziert durch familienfreundliches Google AdMob (G)."],
       ["Offline-First-Handwerk", "Deterministische Tages-Seeds, präzise Hintergrund-Timer, farbenblindenfreundliche Kontraste und Zero-CLS-Layouts funktionieren selbst im Flugmodus zuverlässig."],
     ],
-    footerTagline: "Offizieller 12-Apps-Hub, 6 kostenlose interaktive Web-Tools, transparente Datenschutzerklärungen und direkter Support für iOS und Android.",
-    footerColApps: "Alle 12 Apps",
+    footerTagline: "Offizieller 13-Apps-Hub, 7 kostenlose interaktive Web-Tools, transparente Datenschutzerklärungen und direkter Support für iOS und Android.",
+    footerColApps: "Alle 13 Apps",
     footerColPrivacy: "Datenschutz & Kontakt",
   },
   "zh-hant": {
-    title: "DevLuce App Studio — 12 款免費本機隱私 App 與網頁工具",
-    desc: "探索 DevLuce App Studio 12 款 100% 免費本機 iOS 與 Android App，以及陶瓷珠分類、盲排 16 強、復古濾鏡與槓片計算等 6 款網頁工具。",
-    ogDesc: "誠實且 100% 免費的 iOS 與 Android 工具：大字體陶瓷珠分類拼圖、盲排與 16 強錦標賽、60fps 即時復古濾鏡相機、學習、居家、重訓紀錄與離線策略遊戲。",
-    twDesc: "12 款隱私優先免費 App ＋ 6 款免登入瀏覽器互動網頁工具。",
+    title: "DevLuce App Studio — 13 款免費本機隱私 App 與網頁工具",
+    desc: "探索 DevLuce App Studio 13 款 100% 免費本機 iOS 與 Android App，以及箔卡拆包、陶瓷珠分類、盲排 16 強與復古濾鏡等 7 款網頁工具。",
+    ogDesc: "誠實且 100% 免費的 iOS 與 Android 工具：箔卡拆包小隊自動戰鬥 RPG、大字體陶瓷珠分類拼圖、盲排與 16 強錦標賽、60fps 即時復古濾鏡相機、學習、居家、重訓紀錄與離線策略遊戲。",
+    twDesc: "13 款隱私優先免費 App ＋ 7 款免登入瀏覽器互動網頁工具。",
     navAria: "主要導覽",
     navTools: "免費網頁工具",
-    navApps: "全部 12 款 App",
+    navApps: "全部 13 款 App",
     navSupport: "支援",
     heroH1: "誠實的行動工藝。永久 100% 免費。",
-    heroLead: "DevLuce App Studio 打造 12 款快速、隱私優先的 iOS 與 Android App——涵蓋大字體陶瓷珠顏色分類拼圖、盲排與 16 強錦標賽、60fps 即時復古濾鏡相機、相片清理、省錢、學習、重訓、打掃與離線策略遊戲，全數 100% 免費、本機 SQLite 儲存且免強制登入。",
+    heroLead: "DevLuce App Studio 打造 13 款快速、隱私優先的 iOS 與 Android App——涵蓋箔卡補充包 2×3 自動戰鬥 RPG、大字體陶瓷珠顏色分類拼圖、盲排與 16 強錦標賽、60fps 即時復古濾鏡相機、相片清理、省錢、學習、重訓、打掃與離線策略遊戲，全數 100% 免費、本機 SQLite 儲存且免強制登入。",
     dossier: [
-      ["12 款 App", "iOS 15.1+ 與 Android 10+"],
+      ["13 款 App", "iOS 15.1+ 與 Android 10+"],
       ["$0", "永久 100% 免費"],
       ["100%", "本機 SQLite 隱私儲存"],
-      ["6 款工具", "陶瓷珠・盲排・濾鏡・試玩・計算"],
+      ["7 款工具", "箔卡・陶瓷珠・盲排・濾鏡・計算"],
     ],
-    catalogHead: "工作室目錄 · 12 款上架與測試 App",
-    toolsH2: "免登入立即體驗 6 款免費互動網頁工具",
+    catalogHead: "工作室目錄 · 13 款上架與測試 App",
+    toolsH2: "免登入立即體驗 7 款免費互動網頁工具",
     toolsSub: "與 iOS / Android App 採用相同核心引擎，打開瀏覽器即可零延遲使用。",
     spotlights: {
       loadrack: {
@@ -878,8 +948,14 @@ const HUB_LOCALE = {
         desc: "與手機 App 採用相同 mulberry32 種子，免登入 30 秒試玩今日晨間暖身 5 色盤面——內建 Okabe-Ito 浮雕紋樣、安全分歧回溯與 9:16 青瓷印章 PNG 下載。",
         cta: "開啟 30 秒免費試玩",
       },
+      foilclash: {
+        badge: "3 包箔卡拆包・2×3 小隊與 4v4 戰鬥",
+        title: "FoilClash — 3 包箔卡與自動戰鬥試玩",
+        desc: "滑動撕開 3 包免費箔卡（60/27/10/3% 透明機率與試玩 Epic+ 保底），在絲絨墊配置 2×3 陣營羈絆展開 4v4 自動戰鬥並下載 9:16 稜鏡收藏卡 PNG。",
+        cta: "立即撕開 3 包免費箔卡",
+      },
     },
-    portfolioH2: "工作室完整產品陣容（12 款 App）",
+    portfolioH2: "工作室完整產品陣容（13 款 App）",
     portfolioSub: "每一款皆為 100% 免費、免雲端帳號、本機儲存，並提供透明的隱私權政策與支援文件。",
     statusLive: "已上架 · iOS & Android",
     statusReview: "商店審核中",
@@ -890,6 +966,7 @@ const HUB_LOCALE = {
     statusTfEditor: "TestFlight · 一鍵網頁修圖",
     statusTfBlind: "TestFlight · 雙模式網頁工具",
     statusTfGlaze: "TestFlight · 30 秒免費試玩",
+    statusTfFoil: "即將推出 · 3 包免費試玩",
     openPage: "官方頁面",
     tryTool: "試用免費工具",
     playDemo: "免費網頁試玩",
@@ -897,6 +974,7 @@ const HUB_LOCALE = {
     openEditor: "一鍵網頁修圖",
     openBlind: "盲排 5 與 16 強",
     openGlaze: "30 秒免費試玩",
+    openFoil: "3 包免費試玩",
     apps: {
       swipeclean: {
         appName: "SwipeClean — 免費滑動照片清理",
@@ -970,6 +1048,12 @@ const HUB_LOCALE = {
         cat: "遊戲 · 大字體與浮雕紋樣陶瓷珠顏色分類",
         desc: "大顆窯燒陶瓷珠搭配 10 種 Okabe-Ito 釉色與立體浮雕紋樣、100% 必有解公平關卡、安全分歧回溯、晨間 3 關每日課程、不限時且中途零強制廣告。",
       },
+      foilclash: {
+        appName: "FoilClash — 箔卡拆包小隊自動戰鬥",
+        chip: "3 包箔卡試玩",
+        cat: "遊戲 · 箔卡補充包拆包・2×3 自動戰鬥 RPG",
+        desc: "在午夜絲絨墊上滑動撕開箔卡包，收集 96 種稜鏡徽章（60/27/10/3% 透明機率與每 5 包保底 Epic+），組建 2×3 陣營羈絆小隊突破 50 波次，戰鬥中途零廣告 100% 免費離線。",
+      },
     },
     principlesH2: "工作室工程原則",
     principlesSub: "我們打造的每一款 App 都嚴守三項絕不妥協的技術與誠信標準。",
@@ -978,8 +1062,8 @@ const HUB_LOCALE = {
       ["100% 免費・零付費牆", "絕不把核心功能鎖在付費牆後。每一款 App 皆 100% 免費（$0），僅由全齡安全（G 級）Google AdMob 透明支持營運。"],
       ["離線優先工藝", "決定論每日種子、鎖定螢幕零誤差計時器、高對比色盲輔助與 Zero-CLS 版面，讓飛航模式下也能即開即用。"],
     ],
-    footerTagline: "官方 12 款 App 總覽中心、6 款免費互動網頁工具、透明隱私權政策與 iOS / Android 直接支援。",
-    footerColApps: "全部 12 款 App",
+    footerTagline: "官方 13 款 App 總覽中心、7 款免費互動網頁工具、透明隱私權政策與 iOS / Android 直接支援。",
+    footerColApps: "全部 13 款 App",
     footerColPrivacy: "隱私權與聯絡",
   },
 };
@@ -997,6 +1081,7 @@ const APP_META = [
   { slug: "retrohue", name: "RetroHue", schemaCat: "PhotographyApplication", btnClass: "btn--retrohue", statusType: "tfEditor", ctaKey: "openEditor", hasStore: false },
   { slug: "blindslot", name: "BlindSlot", schemaCat: "EntertainmentApplication", btnClass: "btn--blindslot", statusType: "tfBlind", ctaKey: "openBlind", hasStore: false },
   { slug: "glazesort", name: "GlazeSort", schemaCat: "GameApplication", btnClass: "btn--glazesort", statusType: "tfGlaze", ctaKey: "openGlaze", hasStore: false },
+  { slug: "foilclash", name: "FoilClash", schemaCat: "GameApplication", btnClass: "btn--foilclash", statusType: "tfFoil", ctaKey: "openFoil", hasStore: false },
 ];
 
 export function renderHubPage(langKey) {
@@ -1015,6 +1100,7 @@ export function renderHubPage(langKey) {
     if (type === "tfEditor") return `<span class="status-pill status-pill--tf">${escHtml(L.statusTfEditor)}</span>`;
     if (type === "tfBlind") return `<span class="status-pill status-pill--tf">${escHtml(L.statusTfBlind)}</span>`;
     if (type === "tfGlaze") return `<span class="status-pill status-pill--tf">${escHtml(L.statusTfGlaze)}</span>`;
+    if (type === "tfFoil") return `<span class="status-pill status-pill--tf">${escHtml(L.statusTfFoil)}</span>`;
     return `<span class="status-pill status-pill--tf">${escHtml(L.statusTf)}</span>`;
   };
 
@@ -1194,8 +1280,8 @@ ${JSON.stringify(jsonLd, null, 2)}
       <nav class="nav-links" aria-label="${escHtml(L.navAria)}">
         <a href="#interactive-tools">${escHtml(L.navTools)}</a>
         <a href="#portfolio">${escHtml(L.navApps)}</a>
+        <a href="${pagePath("foilclash", langKey)}">FoilClash</a>
         <a href="${pagePath("glazesort", langKey)}">GlazeSort</a>
-        <a href="${pagePath("blindslot", langKey)}">BlindSlot</a>
         <a href="mailto:whchoi000@gmail.com">${escHtml(L.navSupport)}</a>
 ${renderLangSwitch("", langKey)}
       </nav>
@@ -1333,6 +1419,22 @@ ${quickChipsHtml}
             </div>
             <div class="btn-group">
               <a class="btn btn--glazesort" href="${pagePath("glazesort", langKey)}">${escHtml(L.spotlights.glazesort.cta)}</a>
+            </div>
+          </article>
+
+          <article class="spotlight-card spotlight-card--foilclash">
+            <div>
+              <div class="spotlight-head">
+                <img src="/assets/icons/foilclash-192.png" alt="FoilClash icon" width="192" height="192" />
+                <div>
+                  <span class="spotlight-badge spotlight-badge--fc">${escHtml(L.spotlights.foilclash.badge)}</span>
+                  <h3 style="margin:6px 0 0;font-size:1.45rem;">${escHtml(L.spotlights.foilclash.title)}</h3>
+                </div>
+              </div>
+              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">${escHtml(L.spotlights.foilclash.desc)}</p>
+            </div>
+            <div class="btn-group">
+              <a class="btn btn--foilclash" href="${pagePath("foilclash", langKey)}">${escHtml(L.spotlights.foilclash.cta)}</a>
             </div>
           </article>
         </div>
