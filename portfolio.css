@@ -615,7 +615,7 @@ html[lang="en"] .work-title {
 
 .gallery-section {
   padding-top: clamp(56px, 7vw, 92px);
-  padding-bottom: clamp(56px, 7vw, 92px);
+  padding-bottom: 7vw;
   border-bottom: 1px solid var(--line-subtle);
 }
 
@@ -764,7 +764,7 @@ html[lang="en"] .section-title {
 
 .craft-section {
   padding-top: clamp(56px, 7vw, 92px);
-  padding-bottom: clamp(56px, 7vw, 92px);
+  padding-bottom: 7vw;
   border-bottom: 1px solid var(--line-subtle);
 }
 
@@ -1036,6 +1036,21 @@ html[lang="en"] .section-title {
   text-align: center;
 }
 
+/* Bottom inset equals clamp(56px, 7vw, 92px), written as a vw base with px bounds */
+@media (max-width: 799.98px) {
+  .gallery-section,
+  .craft-section {
+    padding-bottom: 56px;
+  }
+}
+
+@media (min-width: 1315px) {
+  .gallery-section,
+  .craft-section {
+    padding-bottom: 92px;
+  }
+}
+
 /* =========================================================
    Responsive Adjustments
    ========================================================= */
@@ -1203,5 +1218,324 @@ html[lang="en"] .section-title {
   *::after {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
+  }
+}
+
+/* =========================================================
+   Selected Work Index — two-work contents strip
+   ========================================================= */
+
+.work,
+.hero-stage[id],
+.gallery-section[id],
+.craft-section[id],
+.spec-section[id] {
+  scroll-margin-top: 68px;
+}
+
+.work-index {
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.work-index-inner {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.work-index-item {
+  display: grid;
+  grid-template-columns: auto auto auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  text-decoration: none;
+  min-width: 0;
+  transition: color 180ms var(--ease-out-expo);
+}
+
+.work-index-item + .work-index-item {
+  padding-left: clamp(20px, 3vw, 36px);
+  border-left: 1px solid var(--line-subtle);
+}
+
+.work-index-num {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--ink-tertiary);
+  font-variant-numeric: tabular-nums;
+  transition: color 180ms var(--ease-out-expo);
+}
+
+.work-index-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  border: 1px solid var(--line-subtle);
+}
+
+.work-index-name {
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink-primary);
+  white-space: nowrap;
+}
+
+.work-index-desc {
+  font-size: 0.85rem;
+  color: var(--ink-tertiary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+.work-index-item:hover .work-index-name {
+  text-decoration: underline;
+  text-decoration-color: var(--line-strong);
+}
+
+.work-index-item[data-work-link="today-mound"][aria-current="true"] .work-index-num {
+  color: var(--accent-gold);
+}
+
+.work-index-item[data-work-link="typik"][aria-current="true"] .work-index-num {
+  color: #eeeef1;
+}
+
+.work-index-total {
+  color: var(--ink-tertiary);
+}
+
+/* =========================================================
+   Featured Work #02 — typik (monochrome graphite tint)
+   Source palette: typik design tokens (no hue; cool grey ramp)
+   ========================================================= */
+
+.work--typik {
+  --accent-gold: #eeeef1;
+  --accent-gold-hover: #ffffff;
+  --accent-gold-soft: rgba(238, 238, 241, 0.12);
+  --line-gold: rgba(238, 238, 241, 0.42);
+  --bg-ground: #111111;
+  --bg-surface: #1b1b1e;
+  --bg-elevated: #27272b;
+  --ink-primary: #f5f5f7;
+  --ink-secondary: #b6b8bf;
+  --ink-tertiary: #8a8a8e;
+  --line-subtle: rgba(245, 245, 247, 0.1);
+  --line-strong: rgba(245, 245, 247, 0.2);
+
+  position: relative;
+  background: linear-gradient(180deg, #161618 0%, #131315 42%, #111113 100%);
+  border-top: 1px solid rgba(245, 245, 247, 0.14);
+  color: var(--ink-primary);
+}
+
+.work--typik ::selection {
+  background: rgba(238, 238, 241, 0.24);
+}
+
+.work--typik .hero-stage {
+  padding-top: clamp(56px, 7vw, 96px);
+}
+
+.work--typik .app-icon-frame {
+  background: #cecfd4;
+  border-color: rgba(245, 245, 247, 0.22);
+  box-shadow: 0 12px 28px -10px rgba(0, 0, 0, 0.7);
+}
+
+.work--typik .work-title,
+html[lang="en"] .work--typik .work-title {
+  font-family: var(--font-sans);
+  font-size: clamp(2.6rem, 5vw, 4rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  text-transform: none;
+}
+
+/* Status and platform floor sit on separate lines so neither language wraps mid-row */
+.work--typik .app-meta-inline {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.work--typik .meta-sep {
+  display: none;
+}
+
+/* Content-sized ledger columns: "20 Languages" fits without truncation */
+.work--typik .hero-ledger {
+  grid-template-columns: repeat(4, auto);
+}
+
+.work--typik .store-btn-secondary:hover {
+  background: #333336;
+}
+
+.work--typik .gallery-shot {
+  aspect-ratio: 621 / 1349;
+  background: #f5f5f7;
+}
+
+.work--typik .gallery-trigger {
+  background: #0b0b0c;
+  box-shadow: 0 18px 36px -14px rgba(0, 0, 0, 0.7);
+}
+
+.hero-grid--reverse .hero-visual {
+  order: -1;
+}
+
+/* Preview stage — the app icon at room scale: grey ground, white keycaps */
+.typik-stage {
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 40px 24px 0;
+  border-radius: var(--radius-device);
+  background:
+    radial-gradient(ellipse 70% 52% at 50% 34%, rgba(255, 255, 255, 0.34) 0%, rgba(255, 255, 255, 0) 70%),
+    #cecfd4;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.typik-stage :focus-visible {
+  outline-color: #111111;
+}
+
+.typik-stage .device-triptych {
+  max-width: 480px;
+  height: 468px;
+}
+
+.typik-stage .triptych-btn {
+  background: #0b0b0c;
+  border-color: rgba(17, 17, 17, 0.5);
+  box-shadow: 0 26px 48px -18px rgba(17, 17, 17, 0.55), 0 8px 18px -8px rgba(17, 17, 17, 0.35);
+}
+
+.typik-stage .triptych-btn:hover {
+  border-color: #111111;
+}
+
+.typik-stage .triptych-center {
+  width: 212px;
+}
+
+.typik-stage .triptych-left,
+.typik-stage .triptych-right {
+  width: 170px;
+  top: 50px;
+  opacity: 1;
+}
+
+.keycap-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr) minmax(0, 1fr);
+  gap: 14px;
+  width: calc(100% + 96px);
+  height: 112px;
+  margin: 26px -48px -34px;
+  flex-shrink: 0;
+}
+
+.keycap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 28px;
+  background: #fdfdfd;
+  border-radius: 22px 22px 0 0;
+  box-shadow: 0 -1px 0 rgba(255, 255, 255, 0.6) inset, 0 10px 24px -14px rgba(17, 17, 17, 0.4);
+}
+
+.keycap svg {
+  width: 44%;
+  max-width: 132px;
+  height: auto;
+}
+
+/* Lightbox picks up the tint of the case study it was opened from */
+.lightbox[data-lightbox-work="typik"] {
+  --accent-gold: #eeeef1;
+  --line-gold: rgba(238, 238, 241, 0.42);
+  background: rgba(10, 10, 12, 0.92);
+}
+
+.lightbox[data-lightbox-work="typik"] .lightbox-frame {
+  background: #0b0b0c;
+  border-color: rgba(245, 245, 247, 0.2);
+}
+
+@media (max-width: 1040px) {
+  .hero-grid--reverse .hero-visual {
+    order: 0;
+  }
+
+  .typik-stage {
+    width: 100%;
+    max-width: 620px;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 720px) {
+  .work-index-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .work-index-item {
+    padding: 12px 0;
+  }
+
+  .work-index-item + .work-index-item {
+    padding-left: 0;
+    border-left: 0;
+    border-top: 1px solid var(--line-subtle);
+  }
+
+  .work--typik .hero-stage {
+    padding-top: 44px;
+  }
+
+  .work--typik .hero-ledger {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .typik-stage {
+    padding: 28px 12px 0;
+    border-radius: 22px;
+  }
+
+  .typik-stage .device-triptych {
+    max-width: 340px;
+    height: 352px;
+  }
+
+  .typik-stage .triptych-center {
+    width: 160px;
+  }
+
+  .typik-stage .triptych-left,
+  .typik-stage .triptych-right {
+    width: 128px;
+    top: 40px;
+  }
+
+  .keycap-row {
+    gap: 10px;
+    width: calc(100% + 56px);
+    height: 84px;
+    margin: 18px -28px -26px;
+  }
+
+  .keycap {
+    padding-bottom: 22px;
+    border-radius: 16px 16px 0 0;
   }
 }

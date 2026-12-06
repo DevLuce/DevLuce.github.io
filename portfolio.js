@@ -8,7 +8,7 @@
 
   /**
    * Extensible showcase registry.
-   * Append future selected works here when ready to feature Work #02, #03, etc.
+   * Each entry renders into the matching <article data-work="id"> case study.
    */
   const PORTFOLIO_WORKS = [
     {
@@ -169,16 +169,173 @@
         },
       },
     },
+    {
+      id: "typik",
+      index: "02",
+      bundleId: "com.roome.typik",
+      version: "0.1.4",
+      appStoreUrl: "https://apps.apple.com/kr/app/id6812770547",
+      playStoreUrl: "https://play.google.com/store/apps/details?id=com.roome.typik",
+      playStoreLive: true,
+      iconWebp: "assets/portfolio/typik/icon-512.webp",
+      iconPng: "assets/portfolio/typik/icon-512.png",
+      screenshots: {
+        ko: [
+          {
+            src: "assets/portfolio/typik/ko-01.webp",
+            alt: "ㄷ 키에 글 다듬기를 연결해 꾹 눌러 실행하는 typik 소개 화면",
+            caption: "꾹 눌러 부르는 나만의 AI 키보드",
+          },
+          {
+            src: "assets/portfolio/typik/ko-02.webp",
+            alt: "키마다 글 다듬기 · 3줄 요약 · 장소 찾기를 연결하는 기능 연결 화면",
+            caption: "원하는 키에 자주 쓰는 도구 연결",
+          },
+          {
+            src: "assets/portfolio/typik/ko-03.webp",
+            alt: "키를 꾹 눌러 문장을 정중한 톤으로 다듬는 typik 키보드 화면",
+            caption: "꾹 눌러 원하는 톤으로 글 다듬기",
+          },
+          {
+            src: "assets/portfolio/typik/ko-04.webp",
+            alt: "긴 공지를 키보드에서 3줄로 요약하는 화면",
+            caption: "쓰던 화면에서 바로 3줄 요약",
+          },
+          {
+            src: "assets/portfolio/typik/ko-05.webp",
+            alt: "키보드 안에서 카카오맵 장소를 검색해 메시지에 넣는 화면",
+            caption: "키보드 안에서 장소 찾기",
+          },
+        ],
+        en: [
+          {
+            src: "assets/portfolio/typik/en-01.webp",
+            alt: "typik intro screen: the P key linked to Polish, run with a long-press",
+            caption: "Just Press and Hold",
+          },
+          {
+            src: "assets/portfolio/typik/en-02.webp",
+            alt: "Key mappings screen linking Polish, 3-Line Summary and Find Places to keys",
+            caption: "Your Go-To Tools, on Any Key",
+          },
+          {
+            src: "assets/portfolio/typik/en-03.webp",
+            alt: "Holding a key to polish a rough draft into a clear, polite message",
+            caption: "Hold a Key. Nail the Tone.",
+          },
+          {
+            src: "assets/portfolio/typik/en-04.webp",
+            alt: "A long announcement summarized into three lines inside the keyboard",
+            caption: "Long Read? Get the Gist.",
+          },
+          {
+            src: "assets/portfolio/typik/en-05.webp",
+            alt: "Searching Kakao Map places in the keyboard and inserting one into a message",
+            caption: "Find a Place. Drop It in Chat.",
+          },
+        ],
+      },
+      copy: {
+        ko: {
+          tagline: "꾹 눌러 부르는, 나만의 AI 키보드.",
+          iconAlt: "typik 앱 아이콘",
+          title: "typik",
+          liveStatus: "App Store · Google Play 출시",
+          platformsInline: "iOS 17+ · Android 8.0+",
+          summary:
+            "매일 쓰는 키에 자주 쓰는 기능을 연결하는 AI 키보드입니다. 톡 누르면 글자를 입력하고, 꾹 누르면 내가 지정한 글 다듬기 · 페르소나 변환 · 3줄 요약 · 장소 찾기가 쓰던 입력창에서 바로 실행됩니다.",
+          ctaAppStore: "App Store에서 보기",
+          ctaPlayStore: "Google Play에서 보기",
+          ledgerVersionLabel: "최신 버전",
+          ledgerVersionValue: "v0.1.4",
+          ledgerRatingLabel: "카테고리",
+          ledgerRatingValue: "생산성",
+          ledgerLangLabel: "지원 언어",
+          ledgerLangValue: "20개 언어",
+          ledgerAccessLabel: "시작 방식",
+          ledgerAccessValue: "계정 없이 사용",
+          craftAside: "새 앱을 여는 대신, 이미 쓰고 있는 키보드에서 끝나도록 설계했습니다.",
+          pillars: [
+            {
+              title: "톡 누르면 입력, 꾹 누르면 실행",
+              body: "키마다 원하는 기능을 연결해 길게 누르는 순간 실행합니다. 글 다듬기는 톤과 강도를 고르고, 페르소나 변환은 상대에 맞는 말투로 바꾸며, 3줄 요약과 카카오맵 장소 찾기 결과를 쓰던 입력창에 바로 넣습니다.",
+            },
+            {
+              title: "입력은 기기에, 전송은 실행할 때만",
+              body: "평소 키 입력은 서버로 보내지 않습니다. AI 기능을 직접 실행할 때만 대상 글과 선택한 옵션을 전송하고, 빠른 입력 · 계산기 · 텍스트 변환 · 클립보드 기록은 기기 안에서 처리합니다. 마지막으로 전송한 내용은 앱 설정에서 확인할 수 있습니다.",
+            },
+            {
+              title: "네이티브 키보드와 엣지 백엔드",
+              body: "iOS는 SwiftUI 호스트 앱과 키보드 익스텐션, Android는 Kotlin · Jetpack Compose와 InputMethodService로 구현했습니다. Cloudflare Workers · Hono 백엔드가 프롬프트와 모델을 서버에서 관리하고, Durable Objects로 기기별 사용량을 집계합니다.",
+            },
+          ],
+          specs: {
+            appName: "typik",
+            platforms: "iOS 17.0+ (SwiftUI, 키보드 익스텐션) · Android 8.0+ (Kotlin, Jetpack Compose, InputMethodService)",
+            backend: "Cloudflare Workers · Hono · D1 · Durable Objects",
+            languages: "한국어 · English 포함 20개 언어",
+            privacy: "계정 없이 사용 · 평소 키 입력 미전송 · AI 기능 실행 시에만 대상 글 전송",
+            availability: "App Store (v0.1.4) · Google Play (v0.1.4) · 무료",
+          },
+        },
+        en: {
+          tagline: "Your own AI keyboard, one long-press away.",
+          iconAlt: "typik app icon",
+          title: "typik",
+          liveStatus: "Live on App Store & Google Play",
+          platformsInline: "iOS 17+ · Android 8.0+",
+          summary:
+            "An AI keyboard that links the tools you use most to the keys you already type on. Tap to type as usual; long-press to Polish, rewrite with a Persona, get a 3-Line Summary or Find Places — right inside the text field you're working in.",
+          ctaAppStore: "View on App Store",
+          ctaPlayStore: "View on Google Play",
+          ledgerVersionLabel: "VERSION",
+          ledgerVersionValue: "v0.1.4",
+          ledgerRatingLabel: "CATEGORY",
+          ledgerRatingValue: "Productivity",
+          ledgerLangLabel: "LANGUAGES",
+          ledgerLangValue: "20 Languages",
+          ledgerAccessLabel: "ONBOARDING",
+          ledgerAccessValue: "No Account",
+          craftAside: "Built so the job finishes in the keyboard you already use, not in another app.",
+          pillars: [
+            {
+              title: "Tap to Type, Hold to Run",
+              body: "Assign an action to any key and run it the moment you long-press. Polish lets you pick tone and strength, Persona Rewrite matches the voice to who you're writing to, and 3-Line Summary and Kakao Map place results drop straight into the field you're typing in.",
+            },
+            {
+              title: "Keystrokes Stay on Device",
+              body: "Everyday keystrokes are never sent to the server. Only the target text and chosen options leave the device, and only when you run an AI action. Quick Text, the calculator, text converters and clipboard history are handled on-device, and the last transmitted text is viewable in Settings.",
+            },
+            {
+              title: "Native Keyboards, Edge Backend",
+              body: "Built with a SwiftUI host app and keyboard extension on iOS, and Kotlin / Jetpack Compose with InputMethodService on Android. A Cloudflare Workers + Hono backend keeps prompts and models on the server, with Durable Objects metering per-device usage.",
+            },
+          ],
+          specs: {
+            appName: "typik",
+            platforms: "iOS 17.0+ (SwiftUI, Keyboard Extension) · Android 8.0+ (Kotlin, Jetpack Compose, InputMethodService)",
+            backend: "Cloudflare Workers · Hono · D1 · Durable Objects",
+            languages: "20 languages, including Korean and English",
+            privacy: "No account required · Everyday keystrokes never sent · Text leaves the device only when you run an AI action",
+            availability: "App Store (v0.1.4) · Google Play (v0.1.4) · Free",
+          },
+        },
+      },
+    },
   ];
 
   const UI_COPY = {
     ko: {
-      pageTitle: "DevLuce — 오늘의 마운드 · Selected Apps & Craft",
+      pageTitle: "DevLuce — 오늘의 마운드 · typik · Selected Apps & Craft",
       metaDescription:
-        "DevLuce 엄선 앱 포트폴리오. 1호 대표작 오늘의 마운드(Today Mound) — 매일 KBO 선발 투수 매치업을 잠금화면 배경화면으로 자동 생성·적용하는 네이티브 앱.",
+        "DevLuce 엄선 앱 포트폴리오. 1호 오늘의 마운드 — KBO 선발 매치업을 잠금화면 배경화면으로 자동 적용하는 앱. 2호 typik — 키를 꾹 눌러 글 다듬기·요약·장소 찾기를 실행하는 AI 키보드.",
       skipToMain: "본문으로 바로가기",
       brandSubtitle: "Selected Apps & Craft",
-      workIndex: "Selected Work · 01",
+      workIndex: "Selected Work",
+      index: [
+        { name: "오늘의 마운드", desc: "KBO 선발 매치업 잠금화면" },
+        { name: "typik", desc: "꾹 눌러 부르는 AI 키보드" },
+      ],
       contactLabel: "문의하기",
       philosophy: "Selected Apps & Craft — 네이티브의 정밀함으로 빚은 일상의 도구.",
       galleryTitle: "실기기 화면",
@@ -204,12 +361,16 @@
       lightboxNext: "다음 화면",
     },
     en: {
-      pageTitle: "DevLuce — Today Mound · Selected Apps & Craft",
+      pageTitle: "DevLuce — Today Mound · typik · Selected Apps & Craft",
       metaDescription:
-        "DevLuce selected apps portfolio. Featured Work #01: Today Mound — a native app that turns daily KBO starting pitcher matchups into Lock Screen wallpapers.",
+        "DevLuce selected apps portfolio. #01 Today Mound turns daily KBO starting pitcher matchups into Lock Screen wallpapers. #02 typik is an AI keyboard you run with a long-press.",
       skipToMain: "Skip to main content",
       brandSubtitle: "Selected Apps & Craft",
-      workIndex: "Selected Work · 01",
+      workIndex: "Selected Work",
+      index: [
+        { name: "Today Mound", desc: "KBO matchup Lock Screens" },
+        { name: "typik", desc: "The press-and-hold AI keyboard" },
+      ],
       contactLabel: "Contact",
       philosophy: "Selected Apps & Craft — Everyday utility built with native precision.",
       galleryTitle: "On-Device Screens",
@@ -238,8 +399,13 @@
 
   window.PORTFOLIO_WORKS = PORTFOLIO_WORKS;
 
-  const activeWork = PORTFOLIO_WORKS[0];
+  const WORKS_BY_ID = {};
+  PORTFOLIO_WORKS.forEach((work) => {
+    WORKS_BY_ID[work.id] = work;
+  });
+
   let currentLang = "ko";
+  let lightboxWork = PORTFOLIO_WORKS[0];
   let lightboxIndex = 0;
   let lastFocusedTrigger = null;
 
@@ -261,16 +427,93 @@
     }
   }
 
-  function setText(selector, value) {
-    const el = document.querySelector(selector);
-    if (el) el.textContent = value;
+  // Sets text on every match inside `scope` (document by default).
+  function setText(selector, value, scope) {
+    if (typeof value !== "string") return;
+    (scope || document).querySelectorAll(selector).forEach((el) => {
+      el.textContent = value;
+    });
+  }
+
+  function workRoot(workId) {
+    return document.querySelector('[data-work="' + workId + '"]');
+  }
+
+  function workOf(el) {
+    const root = el && el.closest ? el.closest("[data-work]") : null;
+    const id = root ? root.getAttribute("data-work") : null;
+    return (id && WORKS_BY_ID[id]) || PORTFOLIO_WORKS[0];
+  }
+
+  function applyWorkLanguage(work, ui) {
+    const root = workRoot(work.id);
+    if (!root) return;
+    const workCopy = work.copy[currentLang];
+    const shots = work.screenshots[currentLang];
+
+    setText('[data-i18n="work.tagline"]', workCopy.tagline, root);
+    setText('[data-i18n="work.title"]', workCopy.title, root);
+    setText('[data-i18n="work.liveStatus"]', workCopy.liveStatus, root);
+    setText('[data-i18n="work.platformsInline"]', workCopy.platformsInline, root);
+    setText('[data-i18n="work.summary"]', workCopy.summary, root);
+    setText('[data-i18n="work.ctaAppStore"]', workCopy.ctaAppStore, root);
+    setText('[data-i18n="work.ctaPlayStore"]', workCopy.ctaPlayStore, root);
+    setText('[data-i18n="work.craftAside"]', workCopy.craftAside, root);
+
+    if (workCopy.iconAlt) {
+      root.querySelectorAll('[data-i18n-alt="work.iconAlt"]').forEach((img) => {
+        img.setAttribute("alt", workCopy.iconAlt);
+      });
+    }
+
+    setText('[data-i18n="ledger.versionLabel"]', workCopy.ledgerVersionLabel, root);
+    setText('[data-i18n="ledger.versionValue"]', workCopy.ledgerVersionValue, root);
+    setText('[data-i18n="ledger.ratingLabel"]', workCopy.ledgerRatingLabel, root);
+    setText('[data-i18n="ledger.ratingValue"]', workCopy.ledgerRatingValue, root);
+    setText('[data-i18n="ledger.langLabel"]', workCopy.ledgerLangLabel, root);
+    setText('[data-i18n="ledger.langValue"]', workCopy.ledgerLangValue, root);
+    setText('[data-i18n="ledger.accessLabel"]', workCopy.ledgerAccessLabel, root);
+    setText('[data-i18n="ledger.accessValue"]', workCopy.ledgerAccessValue, root);
+
+    // Hero triptych + gallery triggers share data-shot-index
+    root.querySelectorAll("[data-shot-index]").forEach((el) => {
+      const idx = Number(el.getAttribute("data-shot-index"));
+      const shot = shots[idx];
+      if (!shot) return;
+      const img = el.querySelector("img");
+      if (img) {
+        img.setAttribute("src", shot.src);
+        img.setAttribute("alt", shot.alt);
+      }
+      el.setAttribute("aria-label", shot.caption);
+    });
+
+    root.querySelectorAll("[data-gallery-caption]").forEach((el) => {
+      const idx = Number(el.getAttribute("data-gallery-caption"));
+      const shot = shots[idx];
+      if (shot) el.textContent = shot.caption;
+    });
+
+    root.querySelectorAll("[data-gallery-prev]").forEach((btn) => {
+      btn.setAttribute("aria-label", ui.galleryPrevLabel);
+    });
+    root.querySelectorAll("[data-gallery-next]").forEach((btn) => {
+      btn.setAttribute("aria-label", ui.galleryNextLabel);
+    });
+
+    workCopy.pillars.forEach((pillar, idx) => {
+      setText('[data-i18n="pillar.' + idx + '.title"]', pillar.title, root);
+      setText('[data-i18n="pillar.' + idx + '.body"]', pillar.body, root);
+    });
+
+    Object.keys(workCopy.specs).forEach((key) => {
+      setText('[data-i18n="specVal.' + key + '"]', workCopy.specs[key], root);
+    });
   }
 
   function applyLanguage(lang) {
     currentLang = lang === "en" ? "en" : "ko";
     const ui = UI_COPY[currentLang];
-    const workCopy = activeWork.copy[currentLang];
-    const shots = activeWork.screenshots[currentLang];
 
     document.documentElement.lang = currentLang;
     document.title = ui.pageTitle;
@@ -289,67 +532,23 @@
     setText('[data-i18n="contactLabel"]', ui.contactLabel);
     setText('[data-i18n="philosophy"]', ui.philosophy);
 
-    setText('[data-i18n="work.title"]', workCopy.title);
-    setText('[data-i18n="work.liveStatus"]', workCopy.liveStatus);
-    setText('[data-i18n="work.platformsInline"]', workCopy.platformsInline);
-    setText('[data-i18n="work.summary"]', workCopy.summary);
-    setText('[data-i18n="work.ctaAppStore"]', workCopy.ctaAppStore);
-    setText('[data-i18n="work.ctaPlayStore"]', workCopy.ctaPlayStore);
+    ui.index.forEach((entry, idx) => {
+      setText('[data-i18n="index.' + idx + '.name"]', entry.name);
+      setText('[data-i18n="index.' + idx + '.desc"]', entry.desc);
+    });
 
-    setText('[data-i18n="ledger.versionLabel"]', workCopy.ledgerVersionLabel);
-    setText('[data-i18n="ledger.versionValue"]', workCopy.ledgerVersionValue);
-    setText('[data-i18n="ledger.ratingLabel"]', workCopy.ledgerRatingLabel);
-    setText('[data-i18n="ledger.ratingValue"]', workCopy.ledgerRatingValue);
-    setText('[data-i18n="ledger.langLabel"]', workCopy.ledgerLangLabel);
-    setText('[data-i18n="ledger.langValue"]', workCopy.ledgerLangValue);
-    setText('[data-i18n="ledger.accessLabel"]', workCopy.ledgerAccessLabel);
-    setText('[data-i18n="ledger.accessValue"]', workCopy.ledgerAccessValue);
-
+    // Section chrome shared by every case study
     setText('[data-i18n="galleryTitle"]', ui.galleryTitle);
     setText('[data-i18n="galleryHint"]', ui.galleryHint);
-
-    const prevScrollBtn = document.getElementById("gallery-prev");
-    const nextScrollBtn = document.getElementById("gallery-next");
-    if (prevScrollBtn) prevScrollBtn.setAttribute("aria-label", ui.galleryPrevLabel);
-    if (nextScrollBtn) nextScrollBtn.setAttribute("aria-label", ui.galleryNextLabel);
-
-    // Update hero triptych images (indices 2, 0, 5)
-    document.querySelectorAll("[data-shot-index]").forEach((el) => {
-      const idx = Number(el.getAttribute("data-shot-index"));
-      const shot = shots[idx];
-      if (!shot) return;
-      const img = el.querySelector("img");
-      if (img) {
-        img.setAttribute("src", shot.src);
-        img.setAttribute("alt", shot.alt);
-      }
-      el.setAttribute("aria-label", shot.caption);
-    });
-
-    // Update gallery captions
-    document.querySelectorAll("[data-gallery-caption]").forEach((el) => {
-      const idx = Number(el.getAttribute("data-gallery-caption"));
-      const shot = shots[idx];
-      if (shot) el.textContent = shot.caption;
-    });
-
-    // Update 3 craft pillars
     setText('[data-i18n="craftTitle"]', ui.craftTitle);
     setText('[data-i18n="craftAside"]', ui.craftAside);
-    workCopy.pillars.forEach((pillar, idx) => {
-      setText(`[data-i18n="pillar.${idx}.title"]`, pillar.title);
-      setText(`[data-i18n="pillar.${idx}.body"]`, pillar.body);
-    });
-
-    // Update specification colophon
     setText('[data-i18n="specTitle"]', ui.specTitle);
     setText('[data-i18n="specNote"]', ui.specNote);
     Object.keys(ui.specTerms).forEach((key) => {
-      setText(`[data-i18n="specTerm.${key}"]`, ui.specTerms[key]);
+      setText('[data-i18n="specTerm.' + key + '"]', ui.specTerms[key]);
     });
-    Object.keys(workCopy.specs).forEach((key) => {
-      setText(`[data-i18n="specVal.${key}"]`, workCopy.specs[key]);
-    });
+
+    PORTFOLIO_WORKS.forEach((work) => applyWorkLanguage(work, ui));
 
     setText('[data-i18n="footerCopy"]', ui.footerCopy);
 
@@ -368,14 +567,16 @@
   }
 
   function renderLightbox() {
-    const shots = activeWork.screenshots[currentLang];
+    const shots = lightboxWork.screenshots[currentLang];
     const shot = shots[lightboxIndex];
     if (!shot) return;
 
+    const lightbox = document.getElementById("lightbox");
     const img = document.getElementById("lightbox-img");
     const caption = document.getElementById("lightbox-caption");
     const counter = document.getElementById("lightbox-counter");
 
+    if (lightbox) lightbox.setAttribute("data-lightbox-work", lightboxWork.id);
     if (img) {
       img.setAttribute("src", shot.src);
       img.setAttribute("alt", shot.alt);
@@ -389,10 +590,11 @@
     }
   }
 
-  function openLightbox(index, triggerEl) {
+  function openLightbox(work, index, triggerEl) {
     const lightbox = document.getElementById("lightbox");
     if (!lightbox) return;
-    const total = activeWork.screenshots[currentLang].length;
+    lightboxWork = work;
+    const total = work.screenshots[currentLang].length;
     lightboxIndex = ((index % total) + total) % total;
     lastFocusedTrigger = triggerEl || document.activeElement;
     renderLightbox();
@@ -413,9 +615,40 @@
   }
 
   function stepLightbox(delta) {
-    const total = activeWork.screenshots[currentLang].length;
+    const total = lightboxWork.screenshots[currentLang].length;
     lightboxIndex = (lightboxIndex + delta + total) % total;
     renderLightbox();
+  }
+
+  // Masthead counter + index highlight follow the case study in view
+  function initWorkTracking() {
+    const counter = document.querySelector("[data-work-current]");
+    const links = document.querySelectorAll("[data-work-link]");
+    const roots = document.querySelectorAll("[data-work]");
+    if (!roots.length || !("IntersectionObserver" in window)) return;
+
+    const setActive = (workId) => {
+      const work = WORKS_BY_ID[workId];
+      if (!work) return;
+      if (counter) counter.textContent = work.index;
+      links.forEach((link) => {
+        if (link.getAttribute("data-work-link") === workId) {
+          link.setAttribute("aria-current", "true");
+        } else {
+          link.removeAttribute("aria-current");
+        }
+      });
+    };
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) setActive(entry.target.getAttribute("data-work"));
+        });
+      },
+      { rootMargin: "-45% 0px -50% 0px" }
+    );
+    roots.forEach((root) => observer.observe(root));
   }
 
   function init() {
@@ -430,11 +663,12 @@
       });
     });
 
-    // Gallery horizontal scroll buttons
-    const track = document.getElementById("gallery-track");
-    const prevBtn = document.getElementById("gallery-prev");
-    const nextBtn = document.getElementById("gallery-next");
-    if (track && prevBtn && nextBtn) {
+    // Gallery horizontal scroll buttons, one pair per case study
+    document.querySelectorAll("[data-work]").forEach((root) => {
+      const track = root.querySelector("[data-gallery-track]");
+      const prevBtn = root.querySelector("[data-gallery-prev]");
+      const nextBtn = root.querySelector("[data-gallery-next]");
+      if (!track || !prevBtn || !nextBtn) return;
       const scrollStep = () => Math.max(260, Math.round(track.clientWidth * 0.72));
       prevBtn.addEventListener("click", () => {
         track.scrollBy({ left: -scrollStep(), behavior: "smooth" });
@@ -442,13 +676,13 @@
       nextBtn.addEventListener("click", () => {
         track.scrollBy({ left: scrollStep(), behavior: "smooth" });
       });
-    }
+    });
 
     // Lightbox triggers (hero triptych + gallery)
     document.querySelectorAll("[data-shot-index]").forEach((trigger) => {
       trigger.addEventListener("click", () => {
         const idx = Number(trigger.getAttribute("data-shot-index")) || 0;
-        openLightbox(idx, trigger);
+        openLightbox(workOf(trigger), idx, trigger);
       });
     });
 
@@ -477,6 +711,8 @@
         stepLightbox(1);
       }
     });
+
+    initWorkTracking();
 
     const initialLang = readSavedLang();
     if (initialLang !== "ko") {
