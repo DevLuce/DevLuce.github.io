@@ -10,12 +10,14 @@
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/loadrack/privacy/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/loadrack/ko/privacy/" />
   <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/privacy/" />
+  <script src="/studio-lang.js"></script>
   <link rel="icon" type="image/png" href="/assets/icons/loadrack-192.png" />
   <link rel="apple-touch-icon" href="/assets/icons/loadrack-192.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" />
   <link rel="stylesheet" href="/loadrack/styles.css" />
+  <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -41,10 +43,6 @@
         <a href="/loadrack/">Calculator &amp; App</a>
         <a href="/loadrack/privacy/" aria-current="page">Privacy</a>
         <a href="/loadrack/support/">Support</a>
-        <div class="lang-switch" aria-label="Language switcher">
-          <span class="is-active" aria-current="page">EN</span>
-          <a href="/loadrack/ko/privacy/" hreflang="ko" lang="ko">KO</a>
-        </div>
       </nav>
     </div>
   </header>
@@ -99,6 +97,16 @@
           <a href="/loadrack/ko/privacy/">한국어 개인정보처리방침</a>
           <a href="/loadrack/support/">Support</a>
         </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Language</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="Language switcher">
+          <span class="is-active" aria-current="page" data-lang-current="en">English</span>
+          <a href="/loadrack/ko/privacy/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+        </nav>
       </div>
       <div class="site-footer__copy">
         <span>&copy; 2026 DevLuce Studio. All rights reserved.</span>

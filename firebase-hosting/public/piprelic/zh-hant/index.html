@@ -14,6 +14,7 @@
   <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/piprelic/de/" />
   <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/piprelic/zh-hant/" />
   <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/piprelic/" />
+  <script src="/studio-lang.js"></script>
   <link rel="icon" type="image/png" href="/assets/icons/piprelic-192.png" />
   <link rel="apple-touch-icon" href="/assets/icons/piprelic-192.png" />
   <meta property="og:type" content="website" />
@@ -38,6 +39,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" />
   <link rel="stylesheet" href="/piprelic/styles.css" />
+  <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -113,14 +115,6 @@
         <a href="/piprelic/zh-hant/" aria-current="page">總覽</a>
         <a href="/piprelic/privacy/">隱私權</a>
         <a href="/piprelic/support/">支援</a>
-        <div class="lang-switch" aria-label="切換語言">
-          <a href="/piprelic/" hreflang="en" lang="en">EN</a>
-          <a href="/piprelic/ko/" hreflang="ko" lang="ko">KO</a>
-          <a href="/piprelic/ja/" hreflang="ja" lang="ja">JA</a>
-          <a href="/piprelic/es/" hreflang="es" lang="es">ES</a>
-          <a href="/piprelic/de/" hreflang="de" lang="de">DE</a>
-          <span class="is-active" aria-current="page">繁中</span>
-        </div>
       </nav>
     </div>
   </header>
@@ -195,14 +189,23 @@
         </div>
         <div class="site-footer__links">
           <a href="/zh-hant/">工作室首頁</a>
-          <a href="/piprelic/" hreflang="en" lang="en">English</a>
-          <a href="/piprelic/ko/" hreflang="ko" lang="ko">한국어</a>
-          <a href="/piprelic/ja/" hreflang="ja" lang="ja">日本語</a>
-          <a href="/piprelic/es/" hreflang="es" lang="es">Español</a>
-          <a href="/piprelic/de/" hreflang="de" lang="de">Deutsch</a>
           <a href="/piprelic/privacy/">隱私權政策</a>
           <a href="/piprelic/support/">支援</a>
         </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>語言</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="切換語言">
+          <a href="/piprelic/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/piprelic/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/piprelic/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/piprelic/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/piprelic/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <span class="is-active" aria-current="page" data-lang-current="zh-hant">繁體中文</span>
+        </nav>
       </div>
       <div class="site-footer__copy">
         <span>© 2026 DevLuce Studio. 保留所有權利。</span>

@@ -14,6 +14,7 @@
   <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/swipeclean/de/" />
   <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/swipeclean/zh-hant/" />
   <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/swipeclean/" />
+  <script src="/studio-lang.js"></script>
   <link rel="icon" type="image/png" href="/swipeclean/assets/favicon.png" />
   <link rel="apple-touch-icon" href="/swipeclean/assets/icon-192.png" />
   <meta property="og:type" content="website" />
@@ -38,6 +39,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/swipeclean/assets/styles.css" />
+  <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -128,14 +130,6 @@
         <a href="#faq">FAQ</a>
         <a href="/swipeclean/privacy/">Privacidad</a>
         <a href="/swipeclean/support/">Soporte</a>
-        <div class="lang-switch" aria-label="Selector de idioma">
-          <a href="/swipeclean/" hreflang="en" lang="en">EN</a>
-          <a href="/swipeclean/ko/" hreflang="ko" lang="ko">KO</a>
-          <a href="/swipeclean/ja/" hreflang="ja" lang="ja">JA</a>
-          <span class="is-active" aria-current="page">ES</span>
-          <a href="/swipeclean/de/" hreflang="de" lang="de">DE</a>
-          <a href="/swipeclean/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
-        </div>
       </nav>
     </div>
   </header>
@@ -312,14 +306,23 @@
         </div>
         <div class="site-footer__links">
           <a href="/es/">Estudio</a>
-          <a href="/swipeclean/" hreflang="en" lang="en">English</a>
-          <a href="/swipeclean/ko/" hreflang="ko" lang="ko">한국어</a>
-          <a href="/swipeclean/ja/" hreflang="ja" lang="ja">日本語</a>
-          <a href="/swipeclean/de/" hreflang="de" lang="de">Deutsch</a>
-          <a href="/swipeclean/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
           <a href="/swipeclean/privacy/">Política de privacidad</a>
           <a href="/swipeclean/support/">Soporte</a>
         </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Idioma</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="Selector de idioma">
+          <a href="/swipeclean/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/swipeclean/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/swipeclean/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <span class="is-active" aria-current="page" data-lang-current="es">Español</span>
+          <a href="/swipeclean/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/swipeclean/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
       </div>
       <div class="site-footer__copy">
         <span>&copy; 2026 DevLuce. Bundle ID: <code>com.devluce.swipeclean</code> &middot; Apple ID: <code>6841495548</code></span>

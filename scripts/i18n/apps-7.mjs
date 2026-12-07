@@ -11,8 +11,9 @@ import {
   supportPath,
   renderHreflangTags,
   renderOgLocales,
-  renderLangSwitch,
-  renderFooterLangLinks,
+  renderFooterLangBar,
+  renderStudioLangScript,
+  renderStudioSharedCss,
   pretendardLink,
 } from "./common.mjs";
 
@@ -351,6 +352,7 @@ export function renderAkeFuda(langKey) {
   <meta name="theme-color" content="#DFDFC8" />
   <link rel="canonical" href="${canonUrl}" />
 ${renderHreflangTags("akefuda")}
+${renderStudioLangScript()}
   <link rel="icon" type="image/png" href="/assets/icons/akefuda-192.png" />
   <link rel="apple-touch-icon" href="/assets/icons/akefuda-192.png" />
   <meta property="og:type" content="website" />
@@ -370,6 +372,7 @@ ${renderOgLocales(langKey)}
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans:wght@400;500;700&family=Shippori+Mincho:wght@600;800&display=swap" />
 ${pretendardLink(langKey)}  <link rel="stylesheet" href="/akefuda/styles.css" />
+${renderStudioSharedCss()}
   <script type="application/ld+json">
 ${JSON.stringify(jsonLd, null, 2)}
   </script>
@@ -392,7 +395,6 @@ ${JSON.stringify(jsonLd, null, 2)}
         <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="${escHtml(D.themeAria)}" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
-${renderLangSwitch("akefuda", langKey)}
       </nav>
     </div>
   </header>
@@ -576,9 +578,9 @@ ${D.feats
           <a href="${hubPath(langKey)}">${escHtml(U.studioHub)}</a>
           <a href="${privHref}">${escHtml(U.privacyPolicy)}</a>
           <a href="${suppHref}">${escHtml(U.supportFaq)}</a>
-          ${renderFooterLangLinks("akefuda", langKey)}
         </div>
       </div>
+${renderFooterLangBar("akefuda", langKey)}
       <div class="site-footer__copy">
         <span>${escHtml(U.allRights)}</span>
         <span>${escHtml(U.contact)}: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>

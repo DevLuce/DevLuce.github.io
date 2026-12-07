@@ -11,9 +11,74 @@ import {
   supportPath,
   renderHreflangTags,
   renderOgLocales,
-  renderLangSwitch,
+  renderFooterLangBar,
+  renderStudioLangScript,
+  renderStudioSharedCss,
   pretendardLink,
 } from "./common.mjs";
+
+const HUB_FILTER_UI = {
+  en: {
+    aria: "Filter apps by category",
+    all: "All Apps (15)",
+    tools: "Free Web Tools (9)",
+    games: "Games (7)",
+    utilities: "Utilities & Study (8)",
+    count: "Showing {n} of 15 apps",
+    heroCtaTools: "Explore 9 Free Web Tools",
+    heroCtaApps: "Browse All 15 Apps",
+  },
+  ko: {
+    aria: "카테고리별 앱 필터",
+    all: "전체 앱 (15)",
+    tools: "무료 웹 도구 (9)",
+    games: "게임 (7)",
+    utilities: "유틸리티·학습 (8)",
+    count: "총 15개 중 {n}개 표시",
+    heroCtaTools: "9종 무료 웹 도구 바로가기",
+    heroCtaApps: "전체 15개 앱 보기",
+  },
+  ja: {
+    aria: "カテゴリー別アプリ絞り込み",
+    all: "すべて (15)",
+    tools: "無料Webツール (9)",
+    games: "ゲーム (7)",
+    utilities: "ユーティリティ・学習 (8)",
+    count: "全15アプリ中 {n}件表示",
+    heroCtaTools: "9種の無料Webツールを試す",
+    heroCtaApps: "全15アプリを見る",
+  },
+  es: {
+    aria: "Filtrar apps por categoría",
+    all: "Todas (15)",
+    tools: "Herramientas Web (9)",
+    games: "Juegos (7)",
+    utilities: "Utilidades y Estudio (8)",
+    count: "Mostrando {n} de 15 apps",
+    heroCtaTools: "Probar 9 Herramientas Web",
+    heroCtaApps: "Ver las 15 Apps",
+  },
+  de: {
+    aria: "Apps nach Kategorie filtern",
+    all: "Alle Apps (15)",
+    tools: "Gratis Web-Tools (9)",
+    games: "Spiele (7)",
+    utilities: "Tools & Lernen (8)",
+    count: "{n} von 15 Apps angezeigt",
+    heroCtaTools: "9 Gratis Web-Tools testen",
+    heroCtaApps: "Alle 15 Apps ansehen",
+  },
+  "zh-hant": {
+    aria: "依分類篩選 App",
+    all: "全部 App (15)",
+    tools: "免費網頁工具 (9)",
+    games: "遊戲 (7)",
+    utilities: "工具與學習 (8)",
+    count: "顯示 {n} / 15 款 App",
+    heroCtaTools: "立即體驗 9 款免費工具",
+    heroCtaApps: "瀏覽全部 15 款 App",
+  },
+};
 
 const HUB_LOCALE = {
   en: {
@@ -1237,26 +1302,27 @@ const HUB_LOCALE = {
 };
 
 const APP_META = [
-  { slug: "swipeclean", name: "SwipeClean", schemaCat: "UtilitiesApplication", btnClass: "btn--swipeclean", statusType: "review", ctaKey: "openPage", hasStore: false },
-  { slug: "crowngrid", name: "CrownGrid", schemaCat: "GameApplication", btnClass: "btn--crowngrid", statusType: "live", ctaKey: "openPage", hasStore: true },
-  { slug: "zeroslip", name: "ZeroSlip", schemaCat: "FinanceApplication", btnClass: "btn--zeroslip", statusType: "tf", ctaKey: "openPage", hasStore: false },
-  { slug: "studyblock", name: "StudyBlock", schemaCat: "EducationApplication", btnClass: "btn--studyblock", statusType: "tf", ctaKey: "openPage", hasStore: false },
-  { slug: "piprelic", name: "PipRelic", schemaCat: "GameApplication", btnClass: "btn--piprelic", statusType: "tf", ctaKey: "openPage", hasStore: false },
-  { slug: "ricoflux", name: "RicoFlux", schemaCat: "GameApplication", btnClass: "btn--ricoflux", statusType: "tf", ctaKey: "openPage", hasStore: false },
-  { slug: "loadrack", name: "LoadRack", schemaCat: "HealthApplication", btnClass: "btn--loadrack", statusType: "tfTool", ctaKey: "tryTool", hasStore: false },
-  { slug: "peakdeck", name: "PeakDeck", schemaCat: "GameApplication", btnClass: "btn--peakdeck", statusType: "tfDemo", ctaKey: "playDemo", hasStore: false },
-  { slug: "neatloop", name: "NeatLoop", schemaCat: "LifestyleApplication", btnClass: "btn--neatloop", statusType: "tfSched", ctaKey: "openSched", hasStore: false },
-  { slug: "retrohue", name: "RetroHue", schemaCat: "PhotographyApplication", btnClass: "btn--retrohue", statusType: "tfEditor", ctaKey: "openEditor", hasStore: false },
-  { slug: "blindslot", name: "BlindSlot", schemaCat: "EntertainmentApplication", btnClass: "btn--blindslot", statusType: "tfBlind", ctaKey: "openBlind", hasStore: false },
-  { slug: "glazesort", name: "GlazeSort", schemaCat: "GameApplication", btnClass: "btn--glazesort", statusType: "tfGlaze", ctaKey: "openGlaze", hasStore: false },
-  { slug: "foilclash", name: "FoilClash", schemaCat: "GameApplication", btnClass: "btn--foilclash", statusType: "tfFoil", ctaKey: "openFoil", hasStore: false },
-  { slug: "akefuda", name: "AkeFuda", schemaCat: "GameApplication", btnClass: "btn--akefuda", statusType: "tfAke", ctaKey: "openAke", hasStore: false },
-  { slug: "numdraft", name: "NumDraft", schemaCat: "EducationalApplication", btnClass: "btn--numdraft", statusType: "tfNum", ctaKey: "openNum", hasStore: false },
+  { slug: "swipeclean", name: "SwipeClean", schemaCat: "UtilitiesApplication", catGroup: "utilities", hasTool: false, btnClass: "btn--swipeclean", statusType: "review", ctaKey: "openPage", hasStore: false },
+  { slug: "crowngrid", name: "CrownGrid", schemaCat: "GameApplication", catGroup: "games", hasTool: false, btnClass: "btn--crowngrid", statusType: "live", ctaKey: "openPage", hasStore: true },
+  { slug: "zeroslip", name: "ZeroSlip", schemaCat: "FinanceApplication", catGroup: "utilities", hasTool: false, btnClass: "btn--zeroslip", statusType: "tf", ctaKey: "openPage", hasStore: false },
+  { slug: "studyblock", name: "StudyBlock", schemaCat: "EducationApplication", catGroup: "utilities", hasTool: false, btnClass: "btn--studyblock", statusType: "tf", ctaKey: "openPage", hasStore: false },
+  { slug: "piprelic", name: "PipRelic", schemaCat: "GameApplication", catGroup: "games", hasTool: false, btnClass: "btn--piprelic", statusType: "tf", ctaKey: "openPage", hasStore: false },
+  { slug: "ricoflux", name: "RicoFlux", schemaCat: "GameApplication", catGroup: "games", hasTool: false, btnClass: "btn--ricoflux", statusType: "tf", ctaKey: "openPage", hasStore: false },
+  { slug: "loadrack", name: "LoadRack", schemaCat: "HealthApplication", catGroup: "utilities", hasTool: true, btnClass: "btn--loadrack", statusType: "tfTool", ctaKey: "tryTool", hasStore: false },
+  { slug: "peakdeck", name: "PeakDeck", schemaCat: "GameApplication", catGroup: "games", hasTool: true, btnClass: "btn--peakdeck", statusType: "tfDemo", ctaKey: "playDemo", hasStore: false },
+  { slug: "neatloop", name: "NeatLoop", schemaCat: "LifestyleApplication", catGroup: "utilities", hasTool: true, btnClass: "btn--neatloop", statusType: "tfSched", ctaKey: "openSched", hasStore: false },
+  { slug: "retrohue", name: "RetroHue", schemaCat: "PhotographyApplication", catGroup: "utilities", hasTool: true, btnClass: "btn--retrohue", statusType: "tfEditor", ctaKey: "openEditor", hasStore: false },
+  { slug: "blindslot", name: "BlindSlot", schemaCat: "EntertainmentApplication", catGroup: "utilities", hasTool: true, btnClass: "btn--blindslot", statusType: "tfBlind", ctaKey: "openBlind", hasStore: false },
+  { slug: "glazesort", name: "GlazeSort", schemaCat: "GameApplication", catGroup: "games", hasTool: true, btnClass: "btn--glazesort", statusType: "tfGlaze", ctaKey: "openGlaze", hasStore: false },
+  { slug: "foilclash", name: "FoilClash", schemaCat: "GameApplication", catGroup: "games", hasTool: true, btnClass: "btn--foilclash", statusType: "tfFoil", ctaKey: "openFoil", hasStore: false },
+  { slug: "akefuda", name: "AkeFuda", schemaCat: "GameApplication", catGroup: "games", hasTool: true, btnClass: "btn--akefuda", statusType: "tfAke", ctaKey: "openAke", hasStore: false },
+  { slug: "numdraft", name: "NumDraft", schemaCat: "EducationalApplication", catGroup: "utilities", hasTool: true, btnClass: "btn--numdraft", statusType: "tfNum", ctaKey: "openNum", hasStore: false },
 ];
 
 export function renderHubPage(langKey) {
   const L = HUB_LOCALE[langKey];
   const U = UI_COMMON[langKey];
+  const F = HUB_FILTER_UI[langKey] || HUB_FILTER_UI.en;
   const langObj = LANG_MAP[langKey];
   const canonUrl = fullUrl("", langKey);
   const ogImg = langKey === "ko" ? `${SITE_ORIGIN}/swipeclean/assets/og-ko.jpg` : `${SITE_ORIGIN}/swipeclean/assets/og-en.jpg`;
@@ -1341,10 +1407,10 @@ export function renderHubPage(langKey) {
   };
 
   const quickChipsHtml = APP_META.map((a, idx) => {
-    const fetchAttr = idx < 2 ? ' fetchpriority="high"' : "";
+    const fetchAttr = idx < 3 ? ' fetchpriority="high"' : "";
     return `            <a class="specimen-chip" href="${pagePath(a.slug, langKey)}">
               <img class="specimen-chip__icon" src="/assets/icons/${a.slug}-192.png" alt="${a.name} icon" width="192" height="192"${fetchAttr} />
-              <div><div class="specimen-chip__name">${a.name}</div><div class="specimen-chip__tag">${escHtml(L.apps[a.slug].chip)}</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">${a.name}</div><div class="specimen-chip__tag">${escHtml(L.apps[a.slug].chip)}</div></div>
             </a>`;
   }).join("\n");
 
@@ -1357,10 +1423,10 @@ export function renderHubPage(langKey) {
       a.slug === "crowngrid"
         ? `              <a href="https://apps.apple.com/app/id6841664173" rel="noopener noreferrer">App Store</a>\n              <a href="https://play.google.com/store/apps/details?id=com.devluce.crowngrid" rel="noopener noreferrer">Google Play</a>\n`
         : "";
-    return `          <article id="app-${a.slug}" class="app-card">
+    return `          <article id="app-${a.slug}" class="app-card" data-app-cat="${a.catGroup}" data-has-tool="${a.hasTool ? "true" : "false"}">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/${a.slug}-192.png" alt="${a.name} icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">${a.name}</h3>
                 <div class="app-card__cat">${escHtml(info.cat)}</div>
                 ${statusPill(a.statusType)}
@@ -1414,6 +1480,7 @@ ${storeLinks}              <a href="${privHref}">${escHtml(U.privacy)}</a>
   <meta name="google-site-verification" content="q7UaKq9YNbIY6PAWJCSX1yqnPh4crTgOBEl8P8Lsk4E" />
   <link rel="canonical" href="${canonUrl}" />
 ${renderHreflangTags("")}
+${renderStudioLangScript()}
   <link rel="icon" type="image/png" href="/assets/icons/swipeclean-192.png" />
   <link rel="apple-touch-icon" href="/assets/icons/swipeclean-192.png" />
   <meta property="og:type" content="website" />
@@ -1433,6 +1500,7 @@ ${renderOgLocales(langKey)}
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
 ${pretendardLink(langKey)}  <link rel="stylesheet" href="/studio.css" />
+${renderStudioSharedCss()}
   <script type="application/ld+json">
 ${JSON.stringify(jsonLd, null, 2)}
   </script>
@@ -1455,7 +1523,6 @@ ${JSON.stringify(jsonLd, null, 2)}
         <a href="${pagePath("numdraft", langKey)}">NumDraft</a>
         <a href="${pagePath("akefuda", langKey)}">AkeFuda</a>
         <a href="mailto:whchoi000@gmail.com">${escHtml(L.navSupport)}</a>
-${renderLangSwitch("", langKey)}
       </nav>
     </div>
   </header>
@@ -1463,9 +1530,13 @@ ${renderLangSwitch("", langKey)}
   <main id="main">
     <section class="studio-hero">
       <div class="container studio-hero__grid">
-        <div>
+        <div class="studio-hero__copy">
           <h1>${escHtml(L.heroH1)}</h1>
           <p class="lead">${escHtml(L.heroLead)}</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#interactive-tools">${escHtml(F.heroCtaTools)}</a>
+            <a class="btn btn--secondary" href="#portfolio">${escHtml(F.heroCtaApps)}</a>
+          </div>
           <div class="studio-dossier" aria-label="${escHtml(L.principlesH2)}">
 ${L.dossier
   .map(
@@ -1499,15 +1570,15 @@ ${quickChipsHtml}
 
         <div class="spotlight-grid">
           <article class="spotlight-card spotlight-card--loadrack">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/loadrack-192.png" alt="LoadRack icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--lr">${escHtml(L.spotlights.loadrack.badge)}</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">${escHtml(L.spotlights.loadrack.title)}</h3>
+                  <h3 class="spotlight-card__title">${escHtml(L.spotlights.loadrack.title)}</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">${escHtml(L.spotlights.loadrack.desc)}</p>
+              <p class="spotlight-card__desc">${escHtml(L.spotlights.loadrack.desc)}</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--loadrack" href="${pagePath("loadrack", langKey)}">${escHtml(L.spotlights.loadrack.cta)}</a>
@@ -1515,15 +1586,15 @@ ${quickChipsHtml}
           </article>
 
           <article class="spotlight-card spotlight-card--peakdeck">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/peakdeck-192.png" alt="PeakDeck icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--pd">${escHtml(L.spotlights.peakdeck.badge)}</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">${escHtml(L.spotlights.peakdeck.title)}</h3>
+                  <h3 class="spotlight-card__title">${escHtml(L.spotlights.peakdeck.title)}</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">${escHtml(L.spotlights.peakdeck.desc)}</p>
+              <p class="spotlight-card__desc">${escHtml(L.spotlights.peakdeck.desc)}</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--peakdeck" href="${pagePath("peakdeck", langKey)}">${escHtml(L.spotlights.peakdeck.cta)}</a>
@@ -1531,15 +1602,15 @@ ${quickChipsHtml}
           </article>
 
           <article class="spotlight-card spotlight-card--neatloop">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/neatloop-192.png" alt="NeatLoop icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--nl">${escHtml(L.spotlights.neatloop.badge)}</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">${escHtml(L.spotlights.neatloop.title)}</h3>
+                  <h3 class="spotlight-card__title">${escHtml(L.spotlights.neatloop.title)}</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">${escHtml(L.spotlights.neatloop.desc)}</p>
+              <p class="spotlight-card__desc">${escHtml(L.spotlights.neatloop.desc)}</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--neatloop" href="${pagePath("neatloop", langKey)}">${escHtml(L.spotlights.neatloop.cta)}</a>
@@ -1547,15 +1618,15 @@ ${quickChipsHtml}
           </article>
 
           <article class="spotlight-card spotlight-card--retrohue">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/retrohue-192.png" alt="RetroHue icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--rh">${escHtml(L.spotlights.retrohue.badge)}</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">${escHtml(L.spotlights.retrohue.title)}</h3>
+                  <h3 class="spotlight-card__title">${escHtml(L.spotlights.retrohue.title)}</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">${escHtml(L.spotlights.retrohue.desc)}</p>
+              <p class="spotlight-card__desc">${escHtml(L.spotlights.retrohue.desc)}</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--retrohue" href="${pagePath("retrohue", langKey)}">${escHtml(L.spotlights.retrohue.cta)}</a>
@@ -1563,15 +1634,15 @@ ${quickChipsHtml}
           </article>
 
           <article class="spotlight-card spotlight-card--blindslot">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/blindslot-192.png" alt="BlindSlot icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--bs">${escHtml(L.spotlights.blindslot.badge)}</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">${escHtml(L.spotlights.blindslot.title)}</h3>
+                  <h3 class="spotlight-card__title">${escHtml(L.spotlights.blindslot.title)}</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">${escHtml(L.spotlights.blindslot.desc)}</p>
+              <p class="spotlight-card__desc">${escHtml(L.spotlights.blindslot.desc)}</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--blindslot" href="${pagePath("blindslot", langKey)}">${escHtml(L.spotlights.blindslot.cta)}</a>
@@ -1579,15 +1650,15 @@ ${quickChipsHtml}
           </article>
 
           <article class="spotlight-card spotlight-card--glazesort">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/glazesort-192.png" alt="GlazeSort icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--gs">${escHtml(L.spotlights.glazesort.badge)}</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">${escHtml(L.spotlights.glazesort.title)}</h3>
+                  <h3 class="spotlight-card__title">${escHtml(L.spotlights.glazesort.title)}</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">${escHtml(L.spotlights.glazesort.desc)}</p>
+              <p class="spotlight-card__desc">${escHtml(L.spotlights.glazesort.desc)}</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--glazesort" href="${pagePath("glazesort", langKey)}">${escHtml(L.spotlights.glazesort.cta)}</a>
@@ -1595,15 +1666,15 @@ ${quickChipsHtml}
           </article>
 
           <article class="spotlight-card spotlight-card--foilclash">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/foilclash-192.png" alt="FoilClash icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--fc">${escHtml(L.spotlights.foilclash.badge)}</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">${escHtml(L.spotlights.foilclash.title)}</h3>
+                  <h3 class="spotlight-card__title">${escHtml(L.spotlights.foilclash.title)}</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">${escHtml(L.spotlights.foilclash.desc)}</p>
+              <p class="spotlight-card__desc">${escHtml(L.spotlights.foilclash.desc)}</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--foilclash" href="${pagePath("foilclash", langKey)}">${escHtml(L.spotlights.foilclash.cta)}</a>
@@ -1611,15 +1682,15 @@ ${quickChipsHtml}
           </article>
 
           <article class="spotlight-card spotlight-card--akefuda">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/akefuda-192.png" alt="AkeFuda icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--af">${escHtml(L.spotlights.akefuda.badge)}</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">${escHtml(L.spotlights.akefuda.title)}</h3>
+                  <h3 class="spotlight-card__title">${escHtml(L.spotlights.akefuda.title)}</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">${escHtml(L.spotlights.akefuda.desc)}</p>
+              <p class="spotlight-card__desc">${escHtml(L.spotlights.akefuda.desc)}</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--akefuda" href="${pagePath("akefuda", langKey)}">${escHtml(L.spotlights.akefuda.cta)}</a>
@@ -1627,15 +1698,15 @@ ${quickChipsHtml}
           </article>
 
           <article class="spotlight-card spotlight-card--numdraft">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/numdraft-192.png" alt="NumDraft icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--nd">${escHtml(L.spotlights.numdraft.badge)}</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">${escHtml(L.spotlights.numdraft.title)}</h3>
+                  <h3 class="spotlight-card__title">${escHtml(L.spotlights.numdraft.title)}</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">${escHtml(L.spotlights.numdraft.desc)}</p>
+              <p class="spotlight-card__desc">${escHtml(L.spotlights.numdraft.desc)}</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--numdraft" href="${pagePath("numdraft", langKey)}">${escHtml(L.spotlights.numdraft.cta)}</a>
@@ -1652,7 +1723,17 @@ ${quickChipsHtml}
           <p>${escHtml(L.portfolioSub)}</p>
         </div>
 
-        <div class="catalog-grid">
+        <div class="filter-bar-wrap">
+          <div class="filter-bar" role="group" aria-label="${escHtml(F.aria)}" data-portfolio-filter>
+            <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">${escHtml(F.all)}</button>
+            <button type="button" class="filter-pill" data-filter="tools" aria-pressed="false">${escHtml(F.tools)}</button>
+            <button type="button" class="filter-pill" data-filter="games" aria-pressed="false">${escHtml(F.games)}</button>
+            <button type="button" class="filter-pill" data-filter="utilities" aria-pressed="false">${escHtml(F.utilities)}</button>
+          </div>
+          <span class="filter-count tabular" data-portfolio-count data-count-template="${escHtml(F.count)}" aria-live="polite">${escHtml(F.count.replace("{n}", "15"))}</span>
+        </div>
+
+        <div class="catalog-grid" data-portfolio-grid>
 ${cardsHtml}
         </div>
       </div>
@@ -1680,25 +1761,27 @@ ${principlesHtml}
         </div>
         <div>
           <div class="site-footer__col-title">${escHtml(L.footerColApps)}</div>
-          <div class="site-footer__links">
+          <div class="site-footer__links site-footer__links--cols">
 ${footerAppsHtml}
           </div>
         </div>
         <div>
           <div class="site-footer__col-title">${escHtml(L.footerColPrivacy)}</div>
-          <div class="site-footer__links">
+          <div class="site-footer__links site-footer__links--cols">
 ${footerPrivacyHtml}
             <a href="https://github.com/DevLuce" rel="noopener noreferrer">GitHub (@DevLuce)</a>
             <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
           </div>
         </div>
       </div>
+${renderFooterLangBar("", langKey)}
       <div class="site-footer__copy">
         <span>${escHtml(U.allRights)}</span>
         <span>${escHtml(U.contact)}: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
       </div>
     </div>
   </footer>
+  <script src="/studio-hub.js" defer></script>
 </body>
 </html>
 `;

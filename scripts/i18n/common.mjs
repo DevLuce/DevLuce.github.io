@@ -88,6 +88,7 @@ export const UI_COMMON = {
   en: {
     skip: "Skip to content",
     langAria: "Language switcher",
+    langLabel: "Language",
     studioHub: "Studio Hub",
     privacy: "Privacy",
     privacyPolicy: "Privacy Policy",
@@ -99,6 +100,7 @@ export const UI_COMMON = {
   ko: {
     skip: "본문으로 건너뛰기",
     langAria: "언어 전환",
+    langLabel: "언어",
     studioHub: "스튜디오 허브",
     privacy: "개인정보처리방침",
     privacyPolicy: "개인정보처리방침",
@@ -110,6 +112,7 @@ export const UI_COMMON = {
   ja: {
     skip: "本文へスキップ",
     langAria: "言語切替",
+    langLabel: "言語",
     studioHub: "スタジオハブ",
     privacy: "プライバシー",
     privacyPolicy: "プライバシーポリシー",
@@ -121,6 +124,7 @@ export const UI_COMMON = {
   es: {
     skip: "Saltar al contenido",
     langAria: "Selector de idioma",
+    langLabel: "Idioma",
     studioHub: "Estudio",
     privacy: "Privacidad",
     privacyPolicy: "Política de privacidad",
@@ -132,6 +136,7 @@ export const UI_COMMON = {
   de: {
     skip: "Zum Inhalt springen",
     langAria: "Sprachauswahl",
+    langLabel: "Sprache",
     studioHub: "Studio-Hub",
     privacy: "Datenschutz",
     privacyPolicy: "Datenschutzerklärung",
@@ -143,6 +148,7 @@ export const UI_COMMON = {
   "zh-hant": {
     skip: "跳至主要內容",
     langAria: "切換語言",
+    langLabel: "語言",
     studioHub: "工作室首頁",
     privacy: "隱私權",
     privacyPolicy: "隱私權政策",
@@ -153,21 +159,48 @@ export const UI_COMMON = {
   },
 };
 
-export function renderLangSwitch(baseSlug, currentLang) {
-  const aria = UI_COMMON[currentLang].langAria;
-  const items = LANGS.map((l) => {
-    if (l.key === currentLang) {
-      return `          <span class="is-active" aria-current="page">${l.label}</span>`;
-    }
-    return `          <a href="${pagePath(baseSlug, l.key)}" hreflang="${l.hreflang}" lang="${l.htmlLang}">${l.label}</a>`;
-  });
-  return `        <div class="lang-switch" aria-label="${escHtml(aria)}">\n${items.join("\n")}\n        </div>`;
+export function renderStudioLangScript() {
+  return `  <script src="/studio-lang.js"></script>`;
 }
 
-export function renderFooterLangLinks(baseSlug, currentLang) {
-  return LANGS.filter((l) => l.key !== currentLang)
-    .map((l) => `<a href="${pagePath(baseSlug, l.key)}" hreflang="${l.hreflang}" lang="${l.htmlLang}">${l.nativeName}</a>`)
-    .join("\n          ");
+export function renderStudioSharedCss() {
+  return `  <link rel="stylesheet" href="/studio-shared.css" />`;
+}
+
+export function renderFooterLangBar(baseSlug, currentLang, options = {}) {
+  const { koOnly = false, section = "" } = options;
+  const ui = UI_COMMON[currentLang] || UI_COMMON.en;
+  const list = koOnly ? LANGS.filter((l) => l.key === "en" || l.key === "ko") : LANGS;
+  const items = list.map((l) => {
+    const href = section
+      ? l.key === "ko"
+        ? `/${baseSlug}/ko/${section}/`
+        : `/${baseSlug}/${section}/`
+      : pagePath(baseSlug, l.key);
+    if (l.key === currentLang) {
+      return `          <span class="is-active" aria-current="page" data-lang-current="${l.key}">${l.nativeName}</span>`;
+    }
+    return `          <a href="${href}" hreflang="${l.hreflang}" lang="${l.htmlLang}" data-lang-choice="${l.key}">${l.nativeName}</a>`;
+  });
+  return [
+    `      <div class="site-footer__lang" data-lang-switcher>`,
+    `        <span class="site-footer__lang-label">`,
+    `          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>`,
+    `          <span>${escHtml(ui.langLabel)}</span>`,
+    `        </span>`,
+    `        <nav class="lang-switch lang-switch--footer" aria-label="${escHtml(ui.langAria)}">`,
+    items.join("\n"),
+    `        </nav>`,
+    `      </div>`,
+  ].join("\n");
+}
+
+export function renderLangSwitch(baseSlug, currentLang) {
+  return renderFooterLangBar(baseSlug, currentLang);
+}
+
+export function renderFooterLangLinks() {
+  return "";
 }
 
 export function pretendardLink(langKey) {

@@ -15,6 +15,7 @@
   <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/de/" />
   <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/zh-hant/" />
   <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/" />
+  <script src="/studio-lang.js"></script>
   <link rel="icon" type="image/png" href="/assets/icons/swipeclean-192.png" />
   <link rel="apple-touch-icon" href="/assets/icons/swipeclean-192.png" />
   <meta property="og:type" content="website" />
@@ -39,6 +40,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
   <link rel="stylesheet" href="/studio.css" />
+  <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -506,14 +508,6 @@
         <a href="/numdraft/ja/">NumDraft</a>
         <a href="/akefuda/ja/">AkeFuda</a>
         <a href="mailto:whchoi000@gmail.com">サポート</a>
-        <div class="lang-switch" aria-label="言語切替">
-          <a href="/" hreflang="en" lang="en">EN</a>
-          <a href="/ko/" hreflang="ko" lang="ko">KO</a>
-          <span class="is-active" aria-current="page">JA</span>
-          <a href="/es/" hreflang="es" lang="es">ES</a>
-          <a href="/de/" hreflang="de" lang="de">DE</a>
-          <a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
-        </div>
       </nav>
     </div>
   </header>
@@ -521,9 +515,13 @@
   <main id="main">
     <section class="studio-hero">
       <div class="container studio-hero__grid">
-        <div>
+        <div class="studio-hero__copy">
           <h1>誠実なモバイル設計。ずっと完全無料。</h1>
           <p class="lead">DevLuce App Studioは、登録不要・画面手書き計算メモ付の非言語適性検査ドリル、SHA-256公正配札の花札こいこい、ホイルパック開封×2×3部隊自動バトルRPG、大きな文字の陶器ビーズ色分けパズル、ブラインドランキング＆16強大会、60fpsリアルタイムレトロカメラ、写真整理・節約・学習・筋トレ・掃除トラッカー、オフライン戦略ゲームまで15本のプライバシー重視iOS/Androidアプリを制作しています。強制登録ゼロ・端末内SQLite保存・100%無料です。</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#interactive-tools">9種の無料Webツールを試す</a>
+            <a class="btn btn--secondary" href="#portfolio">全15アプリを見る</a>
+          </div>
           <div class="studio-dossier" aria-label="スタジオ開発原則">
             <div class="studio-dossier__item">
               <span class="studio-dossier__val">15アプリ</span>
@@ -552,63 +550,63 @@
           <div class="specimen-grid-8">
             <a class="specimen-chip" href="/swipeclean/ja/">
               <img class="specimen-chip__icon" src="/assets/icons/swipeclean-192.png" alt="SwipeClean icon" width="192" height="192" fetchpriority="high" />
-              <div><div class="specimen-chip__name">SwipeClean</div><div class="specimen-chip__tag">写真整理</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">SwipeClean</div><div class="specimen-chip__tag">写真整理</div></div>
             </a>
             <a class="specimen-chip" href="/crowngrid/ja/">
               <img class="specimen-chip__icon" src="/assets/icons/crowngrid-192.png" alt="CrownGrid icon" width="192" height="192" fetchpriority="high" />
-              <div><div class="specimen-chip__name">CrownGrid</div><div class="specimen-chip__tag">公開中 · ロジックパズル</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">CrownGrid</div><div class="specimen-chip__tag">公開中 · ロジックパズル</div></div>
             </a>
             <a class="specimen-chip" href="/zeroslip/ja/">
-              <img class="specimen-chip__icon" src="/assets/icons/zeroslip-192.png" alt="ZeroSlip icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">ZeroSlip</div><div class="specimen-chip__tag">無買レシート</div></div>
+              <img class="specimen-chip__icon" src="/assets/icons/zeroslip-192.png" alt="ZeroSlip icon" width="192" height="192" fetchpriority="high" />
+              <div class="specimen-chip__body"><div class="specimen-chip__name">ZeroSlip</div><div class="specimen-chip__tag">無買レシート</div></div>
             </a>
             <a class="specimen-chip" href="/studyblock/ja/">
               <img class="specimen-chip__icon" src="/assets/icons/studyblock-192.png" alt="StudyBlock icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">StudyBlock</div><div class="specimen-chip__tag">10分学習表</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">StudyBlock</div><div class="specimen-chip__tag">10分学習表</div></div>
             </a>
             <a class="specimen-chip" href="/piprelic/ja/">
               <img class="specimen-chip__icon" src="/assets/icons/piprelic-192.png" alt="PipRelic icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">PipRelic</div><div class="specimen-chip__tag">サイコロローグライク</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">PipRelic</div><div class="specimen-chip__tag">サイコロローグライク</div></div>
             </a>
             <a class="specimen-chip" href="/ricoflux/ja/">
               <img class="specimen-chip__icon" src="/assets/icons/ricoflux-192.png" alt="RicoFlux icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">RicoFlux</div><div class="specimen-chip__tag">ブロック崩し</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">RicoFlux</div><div class="specimen-chip__tag">ブロック崩し</div></div>
             </a>
             <a class="specimen-chip" href="/loadrack/ja/">
               <img class="specimen-chip__icon" src="/assets/icons/loadrack-192.png" alt="LoadRack icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">LoadRack</div><div class="specimen-chip__tag">Webプレート計算</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">LoadRack</div><div class="specimen-chip__tag">Webプレート計算</div></div>
             </a>
             <a class="specimen-chip" href="/peakdeck/ja/">
               <img class="specimen-chip__icon" src="/assets/icons/peakdeck-192.png" alt="PeakDeck icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">PeakDeck</div><div class="specimen-chip__tag">Webデイリーデモ</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">PeakDeck</div><div class="specimen-chip__tag">Webデイリーデモ</div></div>
             </a>
             <a class="specimen-chip" href="/neatloop/ja/">
               <img class="specimen-chip__icon" src="/assets/icons/neatloop-192.png" alt="NeatLoop icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">NeatLoop</div><div class="specimen-chip__tag">Web掃除表作成</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">NeatLoop</div><div class="specimen-chip__tag">Web掃除表作成</div></div>
             </a>
             <a class="specimen-chip" href="/retrohue/ja/">
               <img class="specimen-chip__icon" src="/assets/icons/retrohue-192.png" alt="RetroHue icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">RetroHue</div><div class="specimen-chip__tag">1タップWeb加工</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">RetroHue</div><div class="specimen-chip__tag">1タップWeb加工</div></div>
             </a>
             <a class="specimen-chip" href="/blindslot/ja/">
               <img class="specimen-chip__icon" src="/assets/icons/blindslot-192.png" alt="BlindSlot icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">BlindSlot</div><div class="specimen-chip__tag">ブラインド5＆16強</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">BlindSlot</div><div class="specimen-chip__tag">ブラインド5＆16強</div></div>
             </a>
             <a class="specimen-chip" href="/glazesort/ja/">
               <img class="specimen-chip__icon" src="/assets/icons/glazesort-192.png" alt="GlazeSort icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">GlazeSort</div><div class="specimen-chip__tag">30秒陶器ソート</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">GlazeSort</div><div class="specimen-chip__tag">30秒陶器ソート</div></div>
             </a>
             <a class="specimen-chip" href="/foilclash/ja/">
               <img class="specimen-chip__icon" src="/assets/icons/foilclash-192.png" alt="FoilClash icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">FoilClash</div><div class="specimen-chip__tag">3パック無料デモ</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">FoilClash</div><div class="specimen-chip__tag">3パック無料デモ</div></div>
             </a>
             <a class="specimen-chip" href="/akefuda/ja/">
               <img class="specimen-chip__icon" src="/assets/icons/akefuda-192.png" alt="AkeFuda icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">AkeFuda</div><div class="specimen-chip__tag">1局無料花札デモ</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">AkeFuda</div><div class="specimen-chip__tag">1局無料花札デモ</div></div>
             </a>
             <a class="specimen-chip" href="/numdraft/ja/">
               <img class="specimen-chip__icon" src="/assets/icons/numdraft-192.png" alt="NumDraft icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">NumDraft</div><div class="specimen-chip__tag">2分5問無料診断</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">NumDraft</div><div class="specimen-chip__tag">2分5問無料診断</div></div>
             </a>
           </div>
         </aside>
@@ -624,15 +622,15 @@
 
         <div class="spotlight-grid">
           <article class="spotlight-card spotlight-card--loadrack">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/loadrack-192.png" alt="LoadRack icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--lr">インタラクティブWeb計算機</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">LoadRack — IWFプレート・ウォームアップ・1RM</h3>
+                  <h3 class="spotlight-card__title">LoadRack — IWFプレート・ウォームアップ・1RM</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">kg/lbバーベル（20/15/10kg・45/35/25lb）の片側IWF 7色プレート構成、3〜4段階ウォームアップ自動算出、片手ステップキー、Epley 1RMを瞬時に計算します。</p>
+              <p class="spotlight-card__desc">kg/lbバーベル（20/15/10kg・45/35/25lb）の片側IWF 7色プレート構成、3〜4段階ウォームアップ自動算出、片手ステップキー、Epley 1RMを瞬時に計算します。</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--loadrack" href="/loadrack/ja/">無料プレート計算機を開く</a>
@@ -640,15 +638,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--peakdeck">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/peakdeck-192.png" alt="PeakDeck icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--pd">今日の公正デッキ無料体験</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">PeakDeck — 縦画面デイリー・トライピークス</h3>
+                  <h3 class="spotlight-card__title">PeakDeck — 縦画面デイリー・トライピークス</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">数学的に100%解法保証された今日の公正トライピークス・シードをブラウザで今すぐプレイ。5連鎖無料ワイルド・無料Undo3回・4色スート対応。</p>
+              <p class="spotlight-card__desc">数学的に100%解法保証された今日の公正トライピークス・シードをブラウザで今すぐプレイ。5連鎖無料ワイルド・無料Undo3回・4色スート対応。</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--peakdeck" href="/peakdeck/ja/">無料デイリーデモを遊ぶ</a>
@@ -656,15 +654,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--neatloop">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/neatloop-192.png" alt="NeatLoop icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--nl">掃除スケジュール自動作成</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">NeatLoop — 部屋別掃除周期＆NL1コード</h3>
+                  <h3 class="spotlight-card__title">NeatLoop — 部屋別掃除周期＆NL1コード</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">一人暮らし・二人暮らし・ファミリー向けの掃除スケジュールを数秒で作成し、アプリと完全互換のオフラインNL1:コードをそのまま取り込めます。</p>
+              <p class="spotlight-card__desc">一人暮らし・二人暮らし・ファミリー向けの掃除スケジュールを数秒で作成し、アプリと完全互換のオフラインNL1:コードをそのまま取り込めます。</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--neatloop" href="/neatloop/ja/">無料掃除表ツールを開く</a>
@@ -672,15 +670,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--retrohue">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/retrohue-192.png" alt="RetroHue icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--rh">1タップHTML5 Canvas加工 · 送信0バイト</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">RetroHue — 10種レトロフィルター＆光漏れ</h3>
+                  <h3 class="spotlight-card__title">RetroHue — 10種レトロフィルター＆光漏れ</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">画像をサーバー送信せずブラウザ内で10種のオリジナル色調、強度スライダー、粒子、ウォーム／プリズム光漏れ、’98日付スタンプを適用し透かしゼロで保存。</p>
+              <p class="spotlight-card__desc">画像をサーバー送信せずブラウザ内で10種のオリジナル色調、強度スライダー、粒子、ウォーム／プリズム光漏れ、’98日付スタンプを適用し透かしゼロで保存。</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--retrohue" href="/retrohue/ja/">1タップレトロ加工を開く</a>
@@ -688,15 +686,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--blindslot">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/blindslot-192.png" alt="BlindSlot icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--bs">Daily Blind 5 + 16強大会＆S–Dティア表PNG</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">BlindSlot — ブラインド順位＆16強トーナメント</h3>
+                  <h3 class="spotlight-card__title">BlindSlot — ブラインド順位＆16強トーナメント</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">今日のDaily Blind 5と1回入替、サーバー不要の?d=同一シード対戦リンク（一致率%比較）、16強トーナメント＆9:16 S–Dティア表PNG出力を登録不要で体験。</p>
+              <p class="spotlight-card__desc">今日のDaily Blind 5と1回入替、サーバー不要の?d=同一シード対戦リンク（一致率%比較）、16強トーナメント＆9:16 S–Dティア表PNG出力を登録不要で体験。</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--blindslot" href="/blindslot/ja/">無料ブラインド順位ツールを開く</a>
@@ -704,15 +702,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--glazesort">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/glazesort-192.png" alt="GlazeSort icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--gs">30秒デイリー5色 · 9:16陶器スタンプPNG</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">GlazeSort — 陶器ビーズ色分けWebデモ</h3>
+                  <h3 class="spotlight-card__title">GlazeSort — 陶器ビーズ色分けWebデモ</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">アプリと完全同一のmulberry32シードで今日の朝ウォームアップ5色盤面を30秒無料体験。色覚配慮Okabe-Ito浮き彫り模様、安全分岐戻し、9:16陶器スタンプPNG保存に対応。</p>
+              <p class="spotlight-card__desc">アプリと完全同一のmulberry32シードで今日の朝ウォームアップ5色盤面を30秒無料体験。色覚配慮Okabe-Ito浮き彫り模様、安全分岐戻し、9:16陶器スタンプPNG保存に対応。</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--glazesort" href="/glazesort/ja/">30秒無料デモを遊ぶ</a>
@@ -720,15 +718,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--foilclash">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/foilclash-192.png" alt="FoilClash icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--fc">3パック無料開封 · 2×3部隊＆4v4バトル</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">FoilClash — ホイルパック＆自動バトルデモ</h3>
+                  <h3 class="spotlight-card__title">FoilClash — ホイルパック＆自動バトルデモ</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">スワイプで無料ホイルパック3連開封（60/27/10/3%透明確率・デモEpic+確定）、2×3ベルベットマットの陣営シナジー編成、4v4ミニ自動バトル＆9:16プリズムPNG保存を今すぐ体験。</p>
+              <p class="spotlight-card__desc">スワイプで無料ホイルパック3連開封（60/27/10/3%透明確率・デモEpic+確定）、2×3ベルベットマットの陣営シナジー編成、4v4ミニ自動バトル＆9:16プリズムPNG保存を今すぐ体験。</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--foilclash" href="/foilclash/ja/">3パック無料デモを遊ぶ</a>
@@ -736,15 +734,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--akefuda">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/akefuda-192.png" alt="AkeFuda icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--af">1局無料こいこい · SHA-256全48枚検証</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">AkeFuda — 江戸畳・花札こいこい無料Webデモ</h3>
+                  <h3 class="spotlight-card__title">AkeFuda — 江戸畳・花札こいこい無料Webデモ</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">アプリと同一のmulberry32＋WebCrypto SHA-256公正シードで本格「花札こいこい」を今すぐ1局無料体験。金箔発光ガイド、リアルタイム10大役レーダー、9:16浮世絵役絵巻PNG保存に対応。</p>
+              <p class="spotlight-card__desc">アプリと同一のmulberry32＋WebCrypto SHA-256公正シードで本格「花札こいこい」を今すぐ1局無料体験。金箔発光ガイド、リアルタイム10大役レーダー、9:16浮世絵役絵巻PNG保存に対応。</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--akefuda" href="/akefuda/ja/">1局無料花札デモを遊ぶ</a>
@@ -752,15 +750,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--numdraft">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/numdraft-192.png" alt="NumDraft icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--nd">2分5問非言語診断 · 35%ゴースト計算メモ</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">NumDraft — 非言語・数的推理 2分無料診断</h3>
+                  <h3 class="spotlight-card__title">NumDraft — 非言語・数的推理 2分無料診断</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">アプリ同一のmulberry32数学エンジンで5分野（4×3資料解釈・割合・損益・速さ・数列）を2分無料体験。画面に書ける半透明計算メモ（35%ゴースト残存）、60秒ルーラー＆9:16成績カードPNG保存に対応。</p>
+              <p class="spotlight-card__desc">アプリ同一のmulberry32数学エンジンで5分野（4×3資料解釈・割合・損益・速さ・数列）を2分無料体験。画面に書ける半透明計算メモ（35%ゴースト残存）、60秒ルーラー＆9:16成績カードPNG保存に対応。</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--numdraft" href="/numdraft/ja/">2分5問無料診断を始める</a>
@@ -777,11 +775,21 @@
           <p>全アプリがアカウント不要・100%無料・端末内保存で、透明なプライバシーポリシーとサポートを提供します。</p>
         </div>
 
-        <div class="catalog-grid">
-          <article id="app-swipeclean" class="app-card">
+        <div class="filter-bar-wrap">
+          <div class="filter-bar" role="group" aria-label="カテゴリー別アプリ絞り込み" data-portfolio-filter>
+            <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">すべて (15)</button>
+            <button type="button" class="filter-pill" data-filter="tools" aria-pressed="false">無料Webツール (9)</button>
+            <button type="button" class="filter-pill" data-filter="games" aria-pressed="false">ゲーム (7)</button>
+            <button type="button" class="filter-pill" data-filter="utilities" aria-pressed="false">ユーティリティ・学習 (8)</button>
+          </div>
+          <span class="filter-count tabular" data-portfolio-count data-count-template="全15アプリ中 {n}件表示" aria-live="polite">全15アプリ中 15件表示</span>
+        </div>
+
+        <div class="catalog-grid" data-portfolio-grid>
+          <article id="app-swipeclean" class="app-card" data-app-cat="utilities" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/swipeclean-192.png" alt="SwipeClean icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">SwipeClean</h3>
                 <div class="app-card__cat">ユーティリティ · スワイプ写真整理</div>
                 <span class="status-pill status-pill--review">ストア審査中</span>
@@ -797,10 +805,10 @@
             </div>
           </article>
 
-          <article id="app-crowngrid" class="app-card">
+          <article id="app-crowngrid" class="app-card" data-app-cat="games" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/crowngrid-192.png" alt="CrownGrid icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">CrownGrid</h3>
                 <div class="app-card__cat">ゲーム · デイリー領域ロジックパズル</div>
                 <span class="status-pill status-pill--live">公開中 · iOS &amp; Android</span>
@@ -818,10 +826,10 @@
             </div>
           </article>
 
-          <article id="app-zeroslip" class="app-card">
+          <article id="app-zeroslip" class="app-card" data-app-cat="utilities" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/zeroslip-192.png" alt="ZeroSlip icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">ZeroSlip</h3>
                 <div class="app-card__cat">ファイナンス · つもり貯金レシート</div>
                 <span class="status-pill status-pill--tf">TestFlight</span>
@@ -837,10 +845,10 @@
             </div>
           </article>
 
-          <article id="app-studyblock" class="app-card">
+          <article id="app-studyblock" class="app-card" data-app-cat="utilities" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/studyblock-192.png" alt="StudyBlock icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">StudyBlock</h3>
                 <div class="app-card__cat">教育 · 3秒開始タイマー＆10分タイムテーブル</div>
                 <span class="status-pill status-pill--tf">TestFlight</span>
@@ -856,10 +864,10 @@
             </div>
           </article>
 
-          <article id="app-piprelic" class="app-card">
+          <article id="app-piprelic" class="app-card" data-app-cat="games" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/piprelic-192.png" alt="PipRelic icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">PipRelic</h3>
                 <div class="app-card__cat">ゲーム · オフライン遺物コンボ戦略</div>
                 <span class="status-pill status-pill--tf">TestFlight</span>
@@ -875,10 +883,10 @@
             </div>
           </article>
 
-          <article id="app-ricoflux" class="app-card">
+          <article id="app-ricoflux" class="app-card" data-app-cat="games" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/ricoflux-192.png" alt="RicoFlux icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">RicoFlux</h3>
                 <div class="app-card__cat">ゲーム · 角度反射ブロック崩しローグライク</div>
                 <span class="status-pill status-pill--tf">TestFlight</span>
@@ -894,10 +902,10 @@
             </div>
           </article>
 
-          <article id="app-loadrack" class="app-card">
+          <article id="app-loadrack" class="app-card" data-app-cat="utilities" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/loadrack-192.png" alt="LoadRack icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">LoadRack</h3>
                 <div class="app-card__cat">ヘルスケア · IWFプレート＆筋トレ記録</div>
                 <span class="status-pill status-pill--tf">TestFlight · 無料Web計算機</span>
@@ -913,10 +921,10 @@
             </div>
           </article>
 
-          <article id="app-peakdeck" class="app-card">
+          <article id="app-peakdeck" class="app-card" data-app-cat="games" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/peakdeck-192.png" alt="PeakDeck icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">PeakDeck</h3>
                 <div class="app-card__cat">ゲーム · 片手縦画面トライピークス</div>
                 <span class="status-pill status-pill--tf">TestFlight · 無料Webデモ</span>
@@ -932,10 +940,10 @@
             </div>
           </article>
 
-          <article id="app-neatloop" class="app-card">
+          <article id="app-neatloop" class="app-card" data-app-cat="utilities" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/neatloop-192.png" alt="NeatLoop icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">NeatLoop</h3>
                 <div class="app-card__cat">ライフスタイル · 罪悪感ゼロ掃除トラッカー</div>
                 <span class="status-pill status-pill--tf">TestFlight · 無料Web作成ツール</span>
@@ -951,10 +959,10 @@
             </div>
           </article>
 
-          <article id="app-retrohue" class="app-card">
+          <article id="app-retrohue" class="app-card" data-app-cat="utilities" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/retrohue-192.png" alt="RetroHue icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">RetroHue</h3>
                 <div class="app-card__cat">写真／ビデオ · 60fpsレトロフィルターカメラ</div>
                 <span class="status-pill status-pill--tf">TestFlight · 1タップWeb加工</span>
@@ -970,10 +978,10 @@
             </div>
           </article>
 
-          <article id="app-blindslot" class="app-card">
+          <article id="app-blindslot" class="app-card" data-app-cat="utilities" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/blindslot-192.png" alt="BlindSlot icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">BlindSlot</h3>
                 <div class="app-card__cat">エンターテインメント · ブラインド順位・16強・ティア表</div>
                 <span class="status-pill status-pill--tf">TestFlight · 2モードWebツール</span>
@@ -989,10 +997,10 @@
             </div>
           </article>
 
-          <article id="app-glazesort" class="app-card">
+          <article id="app-glazesort" class="app-card" data-app-cat="games" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/glazesort-192.png" alt="GlazeSort icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">GlazeSort</h3>
                 <div class="app-card__cat">ゲーム · 大きな文字・浮き彫り模様色分けパズル</div>
                 <span class="status-pill status-pill--tf">TestFlight · 30秒無料Webデモ</span>
@@ -1008,10 +1016,10 @@
             </div>
           </article>
 
-          <article id="app-foilclash" class="app-card">
+          <article id="app-foilclash" class="app-card" data-app-cat="games" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/foilclash-192.png" alt="FoilClash icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">FoilClash</h3>
                 <div class="app-card__cat">ゲーム · ホイルパック開封×2×3自動バトルRPG</div>
                 <span class="status-pill status-pill--tf">まもなく配信 · 3パック無料デモ</span>
@@ -1027,10 +1035,10 @@
             </div>
           </article>
 
-          <article id="app-akefuda" class="app-card">
+          <article id="app-akefuda" class="app-card" data-app-cat="games" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/akefuda-192.png" alt="AkeFuda icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">AkeFuda</h3>
                 <div class="app-card__cat">ゲーム · SHA-256公正配札・江戸畳花札こいこい</div>
                 <span class="status-pill status-pill--tf">まもなく配信 · 1局無料花札デモ</span>
@@ -1046,10 +1054,10 @@
             </div>
           </article>
 
-          <article id="app-numdraft" class="app-card">
+          <article id="app-numdraft" class="app-card" data-app-cat="utilities" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/numdraft-192.png" alt="NumDraft icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">NumDraft</h3>
                 <div class="app-card__cat">教育 · 登録不要・手書き計算メモ付適性検査</div>
                 <span class="status-pill status-pill--tf">まもなく配信 · 2分無料診断</span>
@@ -1110,7 +1118,7 @@
         </div>
         <div>
           <div class="site-footer__col-title">全15アプリ</div>
-          <div class="site-footer__links">
+          <div class="site-footer__links site-footer__links--cols">
             <a href="/swipeclean/ja/">SwipeClean</a>
             <a href="/crowngrid/ja/">CrownGrid</a>
             <a href="/zeroslip/ja/">ZeroSlip</a>
@@ -1130,7 +1138,7 @@
         </div>
         <div>
           <div class="site-footer__col-title">プライバシー・お問い合わせ</div>
-          <div class="site-footer__links">
+          <div class="site-footer__links site-footer__links--cols">
             <a href="/swipeclean/privacy/">SwipeClean プライバシー</a>
             <a href="/crowngrid/privacy/">CrownGrid プライバシー</a>
             <a href="/zeroslip/privacy/">ZeroSlip プライバシー</a>
@@ -1151,11 +1159,26 @@
           </div>
         </div>
       </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>言語</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="言語切替">
+          <a href="/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <span class="is-active" aria-current="page" data-lang-current="ja">日本語</span>
+          <a href="/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
       <div class="site-footer__copy">
         <span>© 2026 DevLuce Studio. All rights reserved.</span>
         <span>お問い合わせ: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
       </div>
     </div>
   </footer>
+  <script src="/studio-hub.js" defer></script>
 </body>
 </html>

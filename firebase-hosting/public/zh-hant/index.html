@@ -15,6 +15,7 @@
   <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/de/" />
   <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/zh-hant/" />
   <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/" />
+  <script src="/studio-lang.js"></script>
   <link rel="icon" type="image/png" href="/assets/icons/swipeclean-192.png" />
   <link rel="apple-touch-icon" href="/assets/icons/swipeclean-192.png" />
   <meta property="og:type" content="website" />
@@ -39,6 +40,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
   <link rel="stylesheet" href="/studio.css" />
+  <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -506,14 +508,6 @@
         <a href="/numdraft/zh-hant/">NumDraft</a>
         <a href="/akefuda/zh-hant/">AkeFuda</a>
         <a href="mailto:whchoi000@gmail.com">支援</a>
-        <div class="lang-switch" aria-label="切換語言">
-          <a href="/" hreflang="en" lang="en">EN</a>
-          <a href="/ko/" hreflang="ko" lang="ko">KO</a>
-          <a href="/ja/" hreflang="ja" lang="ja">JA</a>
-          <a href="/es/" hreflang="es" lang="es">ES</a>
-          <a href="/de/" hreflang="de" lang="de">DE</a>
-          <span class="is-active" aria-current="page">繁中</span>
-        </div>
       </nav>
     </div>
   </header>
@@ -521,9 +515,13 @@
   <main id="main">
     <section class="studio-hero">
       <div class="container studio-hero__grid">
-        <div>
+        <div class="studio-hero__copy">
           <h1>誠實的行動工藝。永久 100% 免費。</h1>
           <p class="lead">DevLuce App Studio 打造 15 款快速、隱私優先的 iOS 與 Android App——涵蓋內建螢幕手寫草稿紙的數理邏輯適性測驗、SHA-256 公正種子花札來來、箔卡補充包 2×3 自動戰鬥 RPG、大字體陶瓷珠顏色分類拼圖、盲排與 16 強錦標賽、60fps 即時復古濾鏡相機、相片清理、省錢、學習、重訓、打掃與離線策略遊戲，全數 100% 免費、本機 SQLite 儲存且免強制登入。</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#interactive-tools">立即體驗 9 款免費工具</a>
+            <a class="btn btn--secondary" href="#portfolio">瀏覽全部 15 款 App</a>
+          </div>
           <div class="studio-dossier" aria-label="工作室工程原則">
             <div class="studio-dossier__item">
               <span class="studio-dossier__val">15 款 App</span>
@@ -552,63 +550,63 @@
           <div class="specimen-grid-8">
             <a class="specimen-chip" href="/swipeclean/zh-hant/">
               <img class="specimen-chip__icon" src="/assets/icons/swipeclean-192.png" alt="SwipeClean icon" width="192" height="192" fetchpriority="high" />
-              <div><div class="specimen-chip__name">SwipeClean</div><div class="specimen-chip__tag">照片清理</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">SwipeClean</div><div class="specimen-chip__tag">照片清理</div></div>
             </a>
             <a class="specimen-chip" href="/crowngrid/zh-hant/">
               <img class="specimen-chip__icon" src="/assets/icons/crowngrid-192.png" alt="CrownGrid icon" width="192" height="192" fetchpriority="high" />
-              <div><div class="specimen-chip__name">CrownGrid</div><div class="specimen-chip__tag">已上架 · 邏輯謎題</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">CrownGrid</div><div class="specimen-chip__tag">已上架 · 邏輯謎題</div></div>
             </a>
             <a class="specimen-chip" href="/zeroslip/zh-hant/">
-              <img class="specimen-chip__icon" src="/assets/icons/zeroslip-192.png" alt="ZeroSlip icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">ZeroSlip</div><div class="specimen-chip__tag">無消費收據</div></div>
+              <img class="specimen-chip__icon" src="/assets/icons/zeroslip-192.png" alt="ZeroSlip icon" width="192" height="192" fetchpriority="high" />
+              <div class="specimen-chip__body"><div class="specimen-chip__name">ZeroSlip</div><div class="specimen-chip__tag">無消費收據</div></div>
             </a>
             <a class="specimen-chip" href="/studyblock/zh-hant/">
               <img class="specimen-chip__icon" src="/assets/icons/studyblock-192.png" alt="StudyBlock icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">StudyBlock</div><div class="specimen-chip__tag">10 分鐘課表</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">StudyBlock</div><div class="specimen-chip__tag">10 分鐘課表</div></div>
             </a>
             <a class="specimen-chip" href="/piprelic/zh-hant/">
               <img class="specimen-chip__icon" src="/assets/icons/piprelic-192.png" alt="PipRelic icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">PipRelic</div><div class="specimen-chip__tag">骰子肉鴿</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">PipRelic</div><div class="specimen-chip__tag">骰子肉鴿</div></div>
             </a>
             <a class="specimen-chip" href="/ricoflux/zh-hant/">
               <img class="specimen-chip__icon" src="/assets/icons/ricoflux-192.png" alt="RicoFlux icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">RicoFlux</div><div class="specimen-chip__tag">打磚塊肉鴿</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">RicoFlux</div><div class="specimen-chip__tag">打磚塊肉鴿</div></div>
             </a>
             <a class="specimen-chip" href="/loadrack/zh-hant/">
               <img class="specimen-chip__icon" src="/assets/icons/loadrack-192.png" alt="LoadRack icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">LoadRack</div><div class="specimen-chip__tag">網頁槓片計算</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">LoadRack</div><div class="specimen-chip__tag">網頁槓片計算</div></div>
             </a>
             <a class="specimen-chip" href="/peakdeck/zh-hant/">
               <img class="specimen-chip__icon" src="/assets/icons/peakdeck-192.png" alt="PeakDeck icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">PeakDeck</div><div class="specimen-chip__tag">網頁每日試玩</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">PeakDeck</div><div class="specimen-chip__tag">網頁每日試玩</div></div>
             </a>
             <a class="specimen-chip" href="/neatloop/zh-hant/">
               <img class="specimen-chip__icon" src="/assets/icons/neatloop-192.png" alt="NeatLoop icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">NeatLoop</div><div class="specimen-chip__tag">網頁打掃產生器</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">NeatLoop</div><div class="specimen-chip__tag">網頁打掃產生器</div></div>
             </a>
             <a class="specimen-chip" href="/retrohue/zh-hant/">
               <img class="specimen-chip__icon" src="/assets/icons/retrohue-192.png" alt="RetroHue icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">RetroHue</div><div class="specimen-chip__tag">一鍵網頁修圖</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">RetroHue</div><div class="specimen-chip__tag">一鍵網頁修圖</div></div>
             </a>
             <a class="specimen-chip" href="/blindslot/zh-hant/">
               <img class="specimen-chip__icon" src="/assets/icons/blindslot-192.png" alt="BlindSlot icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">BlindSlot</div><div class="specimen-chip__tag">盲排 5 與 16 強</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">BlindSlot</div><div class="specimen-chip__tag">盲排 5 與 16 強</div></div>
             </a>
             <a class="specimen-chip" href="/glazesort/zh-hant/">
               <img class="specimen-chip__icon" src="/assets/icons/glazesort-192.png" alt="GlazeSort icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">GlazeSort</div><div class="specimen-chip__tag">30 秒陶瓷珠試玩</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">GlazeSort</div><div class="specimen-chip__tag">30 秒陶瓷珠試玩</div></div>
             </a>
             <a class="specimen-chip" href="/foilclash/zh-hant/">
               <img class="specimen-chip__icon" src="/assets/icons/foilclash-192.png" alt="FoilClash icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">FoilClash</div><div class="specimen-chip__tag">3 包箔卡試玩</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">FoilClash</div><div class="specimen-chip__tag">3 包箔卡試玩</div></div>
             </a>
             <a class="specimen-chip" href="/akefuda/zh-hant/">
               <img class="specimen-chip__icon" src="/assets/icons/akefuda-192.png" alt="AkeFuda icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">AkeFuda</div><div class="specimen-chip__tag">1 局花札試玩</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">AkeFuda</div><div class="specimen-chip__tag">1 局花札試玩</div></div>
             </a>
             <a class="specimen-chip" href="/numdraft/zh-hant/">
               <img class="specimen-chip__icon" src="/assets/icons/numdraft-192.png" alt="NumDraft icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">NumDraft</div><div class="specimen-chip__tag">2 分鐘數理診斷</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">NumDraft</div><div class="specimen-chip__tag">2 分鐘數理診斷</div></div>
             </a>
           </div>
         </aside>
@@ -624,15 +622,15 @@
 
         <div class="spotlight-grid">
           <article class="spotlight-card spotlight-card--loadrack">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/loadrack-192.png" alt="LoadRack icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--lr">互動網頁計算機</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">LoadRack — IWF 槓片、暖身組與 1RM</h3>
+                  <h3 class="spotlight-card__title">LoadRack — IWF 槓片、暖身組與 1RM</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">即時視覺化單邊 IWF 7 色槓片（支援 kg/lb 與 20/15/10 kg、45/35/25 lb 槓鈴），自動算出 3–4 階段暖身斜坡與 Epley 1RM。</p>
+              <p class="spotlight-card__desc">即時視覺化單邊 IWF 7 色槓片（支援 kg/lb 與 20/15/10 kg、45/35/25 lb 槓鈴），自動算出 3–4 階段暖身斜坡與 Epley 1RM。</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--loadrack" href="/loadrack/zh-hant/">開啟免費槓片計算機</a>
@@ -640,15 +638,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--peakdeck">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/peakdeck-192.png" alt="PeakDeck icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--pd">今日必有解牌局免費試玩</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">PeakDeck — 直式每日三峰接龍</h3>
+                  <h3 class="spotlight-card__title">PeakDeck — 直式每日三峰接龍</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">立即在瀏覽器暢玩經數學驗證 100% 必有解的今日公平三峰接龍種子——內建 5 連擊免費萬用牌、3 次免費復原與四色花色輔助。</p>
+              <p class="spotlight-card__desc">立即在瀏覽器暢玩經數學驗證 100% 必有解的今日公平三峰接龍種子——內建 5 連擊免費萬用牌、3 次免費復原與四色花色輔助。</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--peakdeck" href="/peakdeck/zh-hant/">免費試玩每日牌局</a>
@@ -656,15 +654,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--neatloop">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/neatloop-192.png" alt="NeatLoop icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--nl">互動打掃排程產生器</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">NeatLoop — 房間清潔週期與 NL1</h3>
+                  <h3 class="spotlight-card__title">NeatLoop — 房間清潔週期與 NL1</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">幾秒內建立套房、雙人或家庭專屬打掃排程，並匯出與 NeatLoop App 位元一致的離線 NL1: 代碼一鍵匯入。</p>
+              <p class="spotlight-card__desc">幾秒內建立套房、雙人或家庭專屬打掃排程，並匯出與 NeatLoop App 位元一致的離線 NL1: 代碼一鍵匯入。</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--neatloop" href="/neatloop/zh-hant/">開啟打掃排程產生器</a>
@@ -672,15 +670,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--retrohue">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/retrohue-192.png" alt="RetroHue icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--rh">一鍵 HTML5 Canvas 修圖 · 零上傳</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">RetroHue — 10 款復古濾鏡與漏光</h3>
+                  <h3 class="spotlight-card__title">RetroHue — 10 款復古濾鏡與漏光</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">免上傳伺服器，在瀏覽器直接套用全部 10 款原創 RetroHue 色調、即時強度、顆粒、暖色／稜鏡漏光與發光 ’98 日期印記，零浮水印下載。</p>
+              <p class="spotlight-card__desc">免上傳伺服器，在瀏覽器直接套用全部 10 款原創 RetroHue 色調、即時強度、顆粒、暖色／稜鏡漏光與發光 ’98 日期印記，零浮水印下載。</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--retrohue" href="/retrohue/zh-hant/">開啟一鍵復古修圖器</a>
@@ -688,15 +686,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--blindslot">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/blindslot-192.png" alt="BlindSlot icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--bs">Daily Blind 5 + 16 強錦標賽與 S–D 層級表</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">BlindSlot — 盲排排行榜與 16 強錦標賽</h3>
+                  <h3 class="spotlight-card__title">BlindSlot — 盲排排行榜與 16 強錦標賽</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">免登入暢玩今日 Daily Blind 5 與 1 次交換、免伺服器 ?d= 好友同序反駁連結（一致率 % 比較），或進行 16 強淘汰賽並匯出 9:16 S–D 層級表 PNG。</p>
+              <p class="spotlight-card__desc">免登入暢玩今日 Daily Blind 5 與 1 次交換、免伺服器 ?d= 好友同序反駁連結（一致率 % 比較），或進行 16 強淘汰賽並匯出 9:16 S–D 層級表 PNG。</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--blindslot" href="/blindslot/zh-hant/">開啟盲排與 16 強網頁工具</a>
@@ -704,15 +702,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--glazesort">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/glazesort-192.png" alt="GlazeSort icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--gs">30 秒每日暖身 5 色・9:16 青瓷印章 PNG</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">GlazeSort — 陶瓷珠顏色分類免費試玩</h3>
+                  <h3 class="spotlight-card__title">GlazeSort — 陶瓷珠顏色分類免費試玩</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">與手機 App 採用相同 mulberry32 種子，免登入 30 秒試玩今日晨間暖身 5 色盤面——內建 Okabe-Ito 浮雕紋樣、安全分歧回溯與 9:16 青瓷印章 PNG 下載。</p>
+              <p class="spotlight-card__desc">與手機 App 採用相同 mulberry32 種子，免登入 30 秒試玩今日晨間暖身 5 色盤面——內建 Okabe-Ito 浮雕紋樣、安全分歧回溯與 9:16 青瓷印章 PNG 下載。</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--glazesort" href="/glazesort/zh-hant/">開啟 30 秒免費試玩</a>
@@ -720,15 +718,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--foilclash">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/foilclash-192.png" alt="FoilClash icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--fc">3 包箔卡拆包・2×3 小隊與 4v4 戰鬥</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">FoilClash — 3 包箔卡與自動戰鬥試玩</h3>
+                  <h3 class="spotlight-card__title">FoilClash — 3 包箔卡與自動戰鬥試玩</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">滑動撕開 3 包免費箔卡（60/27/10/3% 透明機率與試玩 Epic+ 保底），在絲絨墊配置 2×3 陣營羈絆展開 4v4 自動戰鬥並下載 9:16 稜鏡收藏卡 PNG。</p>
+              <p class="spotlight-card__desc">滑動撕開 3 包免費箔卡（60/27/10/3% 透明機率與試玩 Epic+ 保底），在絲絨墊配置 2×3 陣營羈絆展開 4v4 自動戰鬥並下載 9:16 稜鏡收藏卡 PNG。</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--foilclash" href="/foilclash/zh-hant/">立即撕開 3 包免費箔卡</a>
@@ -736,15 +734,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--akefuda">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/akefuda-192.png" alt="AkeFuda icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--af">1 局免費花札來來・SHA-256 48 牌驗證</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">AkeFuda — 江戶榻榻米花札來來免費試玩</h3>
+                  <h3 class="spotlight-card__title">AkeFuda — 江戶榻榻米花札來來免費試玩</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">與手機 App 同步 mulberry32 與 WebCrypto SHA-256 公正種子，免登入免費試玩 1 局 48 張新浮世繪花札來來，含金箔配對發光、即時 10 大役種雷達與 9:16 浮世繪卷軸 PNG。</p>
+              <p class="spotlight-card__desc">與手機 App 同步 mulberry32 與 WebCrypto SHA-256 公正種子，免登入免費試玩 1 局 48 張新浮世繪花札來來，含金箔配對發光、即時 10 大役種雷達與 9:16 浮世繪卷軸 PNG。</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--akefuda" href="/akefuda/zh-hant/">免費試玩 1 局花札來來</a>
@@ -752,15 +750,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--numdraft">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/numdraft-192.png" alt="NumDraft icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--nd">2 分鐘 5 題數理診斷・35% 柔和筆跡草稿紙</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">NumDraft — 數理邏輯適性測驗與手寫草稿紙</h3>
+                  <h3 class="spotlight-card__title">NumDraft — 數理邏輯適性測驗與手寫草稿紙</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">與手機 App 同步 mulberry32 數學引擎，免登入 2 分鐘試做 5 題數理與 4×3 數據表判讀，支援半透明螢幕手寫草稿紙（收合保留 35% 筆跡）、60 秒配速條與 9:16 成績單 PNG。</p>
+              <p class="spotlight-card__desc">與手機 App 同步 mulberry32 數學引擎，免登入 2 分鐘試做 5 題數理與 4×3 數據表判讀，支援半透明螢幕手寫草稿紙（收合保留 35% 筆跡）、60 秒配速條與 9:16 成績單 PNG。</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--numdraft" href="/numdraft/zh-hant/">立即開始 2 分鐘免費診斷</a>
@@ -777,11 +775,21 @@
           <p>每一款皆為 100% 免費、免雲端帳號、本機儲存，並提供透明的隱私權政策與支援文件。</p>
         </div>
 
-        <div class="catalog-grid">
-          <article id="app-swipeclean" class="app-card">
+        <div class="filter-bar-wrap">
+          <div class="filter-bar" role="group" aria-label="依分類篩選 App" data-portfolio-filter>
+            <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">全部 App (15)</button>
+            <button type="button" class="filter-pill" data-filter="tools" aria-pressed="false">免費網頁工具 (9)</button>
+            <button type="button" class="filter-pill" data-filter="games" aria-pressed="false">遊戲 (7)</button>
+            <button type="button" class="filter-pill" data-filter="utilities" aria-pressed="false">工具與學習 (8)</button>
+          </div>
+          <span class="filter-count tabular" data-portfolio-count data-count-template="顯示 {n} / 15 款 App" aria-live="polite">顯示 15 / 15 款 App</span>
+        </div>
+
+        <div class="catalog-grid" data-portfolio-grid>
+          <article id="app-swipeclean" class="app-card" data-app-cat="utilities" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/swipeclean-192.png" alt="SwipeClean icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">SwipeClean</h3>
                 <div class="app-card__cat">工具程式 · 滑動照片清理</div>
                 <span class="status-pill status-pill--review">商店審核中</span>
@@ -797,10 +805,10 @@
             </div>
           </article>
 
-          <article id="app-crowngrid" class="app-card">
+          <article id="app-crowngrid" class="app-card" data-app-cat="games" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/crowngrid-192.png" alt="CrownGrid icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">CrownGrid</h3>
                 <div class="app-card__cat">遊戲 · 每日色塊邏輯謎題</div>
                 <span class="status-pill status-pill--live">已上架 · iOS &amp; Android</span>
@@ -818,10 +826,10 @@
             </div>
           </article>
 
-          <article id="app-zeroslip" class="app-card">
+          <article id="app-zeroslip" class="app-card" data-app-cat="utilities" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/zeroslip-192.png" alt="ZeroSlip icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">ZeroSlip</h3>
                 <div class="app-card__cat">財經 · 無消費感熱紙收據挑戰</div>
                 <span class="status-pill status-pill--tf">TestFlight</span>
@@ -837,10 +845,10 @@
             </div>
           </article>
 
-          <article id="app-studyblock" class="app-card">
+          <article id="app-studyblock" class="app-card" data-app-cat="utilities" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/studyblock-192.png" alt="StudyBlock icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">StudyBlock</h3>
                 <div class="app-card__cat">教育 · 3 秒讀書計時器與 10 分鐘課表</div>
                 <span class="status-pill status-pill--tf">TestFlight</span>
@@ -856,10 +864,10 @@
             </div>
           </article>
 
-          <article id="app-piprelic" class="app-card">
+          <article id="app-piprelic" class="app-card" data-app-cat="games" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/piprelic-192.png" alt="PipRelic icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">PipRelic</h3>
                 <div class="app-card__cat">遊戲 · 離線骰子遺物連鎖構築</div>
                 <span class="status-pill status-pill--tf">TestFlight</span>
@@ -875,10 +883,10 @@
             </div>
           </article>
 
-          <article id="app-ricoflux" class="app-card">
+          <article id="app-ricoflux" class="app-card" data-app-cat="games" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/ricoflux-192.png" alt="RicoFlux icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">RicoFlux</h3>
                 <div class="app-card__cat">遊戲 · 角度反彈打磚塊肉鴿</div>
                 <span class="status-pill status-pill--tf">TestFlight</span>
@@ -894,10 +902,10 @@
             </div>
           </article>
 
-          <article id="app-loadrack" class="app-card">
+          <article id="app-loadrack" class="app-card" data-app-cat="utilities" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/loadrack-192.png" alt="LoadRack icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">LoadRack</h3>
                 <div class="app-card__cat">健康與健身 · IWF 槓片、暖身組與重訓紀錄</div>
                 <span class="status-pill status-pill--tf">TestFlight · 免費網頁計算機</span>
@@ -913,10 +921,10 @@
             </div>
           </article>
 
-          <article id="app-peakdeck" class="app-card">
+          <article id="app-peakdeck" class="app-card" data-app-cat="games" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/peakdeck-192.png" alt="PeakDeck icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">PeakDeck</h3>
                 <div class="app-card__cat">遊戲 · 單手直式三峰接龍紙牌</div>
                 <span class="status-pill status-pill--tf">TestFlight · 免費網頁試玩</span>
@@ -932,10 +940,10 @@
             </div>
           </article>
 
-          <article id="app-neatloop" class="app-card">
+          <article id="app-neatloop" class="app-card" data-app-cat="utilities" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/neatloop-192.png" alt="NeatLoop icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">NeatLoop</h3>
                 <div class="app-card__cat">生活風格 · 零罪惡感房間清潔追蹤</div>
                 <span class="status-pill status-pill--tf">TestFlight · 網頁排程工具</span>
@@ -951,10 +959,10 @@
             </div>
           </article>
 
-          <article id="app-retrohue" class="app-card">
+          <article id="app-retrohue" class="app-card" data-app-cat="utilities" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/retrohue-192.png" alt="RetroHue icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">RetroHue</h3>
                 <div class="app-card__cat">照片與影片 · 60fps 即時復古濾鏡相機</div>
                 <span class="status-pill status-pill--tf">TestFlight · 一鍵網頁修圖</span>
@@ -970,10 +978,10 @@
             </div>
           </article>
 
-          <article id="app-blindslot" class="app-card">
+          <article id="app-blindslot" class="app-card" data-app-cat="utilities" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/blindslot-192.png" alt="BlindSlot icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">BlindSlot</h3>
                 <div class="app-card__cat">娛樂 · 盲排排行榜・16 強淘汰賽・層級表</div>
                 <span class="status-pill status-pill--tf">TestFlight · 雙模式網頁工具</span>
@@ -989,10 +997,10 @@
             </div>
           </article>
 
-          <article id="app-glazesort" class="app-card">
+          <article id="app-glazesort" class="app-card" data-app-cat="games" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/glazesort-192.png" alt="GlazeSort icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">GlazeSort</h3>
                 <div class="app-card__cat">遊戲 · 大字體與浮雕紋樣陶瓷珠顏色分類</div>
                 <span class="status-pill status-pill--tf">TestFlight · 30 秒免費試玩</span>
@@ -1008,10 +1016,10 @@
             </div>
           </article>
 
-          <article id="app-foilclash" class="app-card">
+          <article id="app-foilclash" class="app-card" data-app-cat="games" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/foilclash-192.png" alt="FoilClash icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">FoilClash</h3>
                 <div class="app-card__cat">遊戲 · 箔卡補充包拆包・2×3 自動戰鬥 RPG</div>
                 <span class="status-pill status-pill--tf">即將推出 · 3 包免費試玩</span>
@@ -1027,10 +1035,10 @@
             </div>
           </article>
 
-          <article id="app-akefuda" class="app-card">
+          <article id="app-akefuda" class="app-card" data-app-cat="games" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/akefuda-192.png" alt="AkeFuda icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">AkeFuda</h3>
                 <div class="app-card__cat">遊戲 · SHA-256 公正配牌江戶花札來來</div>
                 <span class="status-pill status-pill--tf">即將推出 · 1 局免費花札試玩</span>
@@ -1046,10 +1054,10 @@
             </div>
           </article>
 
-          <article id="app-numdraft" class="app-card">
+          <article id="app-numdraft" class="app-card" data-app-cat="utilities" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/numdraft-192.png" alt="NumDraft icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">NumDraft</h3>
                 <div class="app-card__cat">教育 · 免註冊數理邏輯與 4×3 圖表判讀</div>
                 <span class="status-pill status-pill--tf">即將推出 · 2 分鐘免費診斷</span>
@@ -1110,7 +1118,7 @@
         </div>
         <div>
           <div class="site-footer__col-title">全部 15 款 App</div>
-          <div class="site-footer__links">
+          <div class="site-footer__links site-footer__links--cols">
             <a href="/swipeclean/zh-hant/">SwipeClean</a>
             <a href="/crowngrid/zh-hant/">CrownGrid</a>
             <a href="/zeroslip/zh-hant/">ZeroSlip</a>
@@ -1130,7 +1138,7 @@
         </div>
         <div>
           <div class="site-footer__col-title">隱私權與聯絡</div>
-          <div class="site-footer__links">
+          <div class="site-footer__links site-footer__links--cols">
             <a href="/swipeclean/privacy/">SwipeClean 隱私權</a>
             <a href="/crowngrid/privacy/">CrownGrid 隱私權</a>
             <a href="/zeroslip/privacy/">ZeroSlip 隱私權</a>
@@ -1151,11 +1159,26 @@
           </div>
         </div>
       </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>語言</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="切換語言">
+          <a href="/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <span class="is-active" aria-current="page" data-lang-current="zh-hant">繁體中文</span>
+        </nav>
+      </div>
       <div class="site-footer__copy">
         <span>© 2026 DevLuce Studio. 保留所有權利。</span>
         <span>聯絡支援: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
       </div>
     </div>
   </footer>
+  <script src="/studio-hub.js" defer></script>
 </body>
 </html>

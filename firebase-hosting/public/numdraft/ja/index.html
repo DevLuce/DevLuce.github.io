@@ -14,6 +14,7 @@
   <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/numdraft/de/" />
   <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/numdraft/zh-hant/" />
   <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/numdraft/" />
+  <script src="/studio-lang.js"></script>
   <link rel="icon" type="image/png" href="/assets/icons/numdraft-192.png" />
   <link rel="apple-touch-icon" href="/assets/icons/numdraft-192.png" />
   <meta property="og:type" content="website" />
@@ -38,6 +39,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" />
   <link rel="stylesheet" href="/numdraft/styles.css" />
+  <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -144,14 +146,6 @@
         <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="製図ライト／夜間青写真ダークテーマ切替" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
-        <div class="lang-switch" aria-label="言語切替">
-          <a href="/numdraft/" hreflang="en" lang="en">EN</a>
-          <a href="/numdraft/ko/" hreflang="ko" lang="ko">KO</a>
-          <span class="is-active" aria-current="page">JA</span>
-          <a href="/numdraft/es/" hreflang="es" lang="es">ES</a>
-          <a href="/numdraft/de/" hreflang="de" lang="de">DE</a>
-          <a href="/numdraft/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
-        </div>
       </nav>
     </div>
   </header>
@@ -335,12 +329,21 @@
           <a href="/ja/">DevLuce Studio</a>
           <a href="/numdraft/privacy/">プライバシーポリシー</a>
           <a href="/numdraft/support/">サポート・FAQ</a>
-          <a href="/numdraft/" hreflang="en" lang="en">English</a>
-          <a href="/numdraft/ko/" hreflang="ko" lang="ko">한국어</a>
-          <a href="/numdraft/es/" hreflang="es" lang="es">Español</a>
-          <a href="/numdraft/de/" hreflang="de" lang="de">Deutsch</a>
-          <a href="/numdraft/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
         </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>言語</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="言語切替">
+          <a href="/numdraft/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/numdraft/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <span class="is-active" aria-current="page" data-lang-current="ja">日本語</span>
+          <a href="/numdraft/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/numdraft/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/numdraft/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
       </div>
       <div class="site-footer__copy">
         <span>© 2026 DevLuce Studio. All rights reserved.</span>

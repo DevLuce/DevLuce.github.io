@@ -11,8 +11,9 @@ import {
   supportPath,
   renderHreflangTags,
   renderOgLocales,
-  renderLangSwitch,
-  renderFooterLangLinks,
+  renderFooterLangBar,
+  renderStudioLangScript,
+  renderStudioSharedCss,
   pretendardLink,
 } from "./common.mjs";
 
@@ -345,6 +346,7 @@ export function renderSwipeClean(langKey) {
   <meta name="theme-color" content="#EBF9F6" />
   <link rel="canonical" href="${canon}" />
 ${renderHreflangTags("swipeclean")}
+${renderStudioLangScript()}
   <link rel="icon" type="image/png" href="/swipeclean/assets/favicon.png" />
   <link rel="apple-touch-icon" href="/swipeclean/assets/icon-192.png" />
   <meta property="og:type" content="website" />
@@ -364,6 +366,7 @@ ${renderOgLocales(langKey)}
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
 ${pretendardLink(langKey)}  <link rel="stylesheet" href="/swipeclean/assets/styles.css" />
+${renderStudioSharedCss()}
   <script type="application/ld+json">
 ${JSON.stringify(jsonLd, null, 2)}
   </script>
@@ -384,7 +387,6 @@ ${JSON.stringify(jsonLd, null, 2)}
         <a href="#faq">${escHtml(d.nav[2])}</a>
         <a href="${privacyPath("swipeclean", langKey)}">${escHtml(U.privacy)}</a>
         <a href="${supportPath("swipeclean", langKey)}">${escHtml(U.support)}</a>
-${renderLangSwitch("swipeclean", langKey)}
       </nav>
     </div>
   </header>
@@ -524,11 +526,11 @@ ${d.faqs
         </div>
         <div class="site-footer__links">
           <a href="${hubPath(langKey)}">${escHtml(U.studioHub)}</a>
-          ${renderFooterLangLinks("swipeclean", langKey)}
           <a href="${privacyPath("swipeclean", langKey)}">${escHtml(U.privacyPolicy)}</a>
           <a href="${supportPath("swipeclean", langKey)}">${escHtml(U.support)}</a>
         </div>
       </div>
+${renderFooterLangBar("swipeclean", langKey)}
       <div class="site-footer__copy">
         <span>&copy; 2026 DevLuce. Bundle ID: <code>com.devluce.swipeclean</code> &middot; Apple ID: <code>6841495548</code></span>
         <span>${escHtml(U.contact)}: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
@@ -931,6 +933,7 @@ export function renderCrownGrid(langKey) {
   <meta name="theme-color" content="#FBF8F3" />
   <link rel="canonical" href="${canon}" />
 ${renderHreflangTags("crowngrid")}
+${renderStudioLangScript()}
   <link rel="icon" type="image/png" href="/crowngrid/images/favicon.png" />
   <link rel="apple-touch-icon" href="/crowngrid/images/icon-192.png" />
   <meta property="og:type" content="website" />
@@ -950,6 +953,7 @@ ${renderOgLocales(langKey)}
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Literata:opsz,wght@7..72,600;7..72,700&display=swap" />
 ${pretendardLink(langKey)}  <link rel="stylesheet" href="/crowngrid/styles.css" />
+${renderStudioSharedCss()}
   <script type="application/ld+json">
 ${JSON.stringify(jsonLd, null, 2)}
   </script>
@@ -971,7 +975,6 @@ ${JSON.stringify(jsonLd, null, 2)}
         <a href="#faq">${escHtml(d.nav[3])}</a>
         <a href="${privacyPath("crowngrid", langKey)}">${escHtml(U.privacy)}</a>
         <a href="${supportPath("crowngrid", langKey)}">${escHtml(U.support)}</a>
-${renderLangSwitch("crowngrid", langKey)}
       </nav>
     </div>
   </header>
@@ -1161,13 +1164,13 @@ ${d.faqs
         </div>
         <div class="site-footer__links">
           <a href="${hubPath(langKey)}">${escHtml(U.studioHub)}</a>
-          ${renderFooterLangLinks("crowngrid", langKey)}
           <a href="https://apps.apple.com/app/id6841664173" rel="noopener noreferrer">App Store</a>
           <a href="https://play.google.com/store/apps/details?id=com.devluce.crowngrid" rel="noopener noreferrer">Google Play</a>
           <a href="${privacyPath("crowngrid", langKey)}">${escHtml(U.privacyPolicy)}</a>
           <a href="${supportPath("crowngrid", langKey)}">${escHtml(U.supportFaq)}</a>
         </div>
       </div>
+${renderFooterLangBar("crowngrid", langKey)}
       <div class="site-footer__copy">
         <span>${escHtml(U.allRights)}</span>
         <span>${escHtml(U.contact)}: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
@@ -1636,6 +1639,7 @@ export function renderZeroSlip(langKey) {
   <meta name="theme-color" content="#F4F6F4" />
   <link rel="canonical" href="${canon}" />
 ${renderHreflangTags("zeroslip")}
+${renderStudioLangScript()}
   <link rel="icon" type="image/png" href="/zeroslip/images/favicon.png" />
   <link rel="apple-touch-icon" href="/zeroslip/images/icon-192.png" />
   <meta property="og:type" content="website" />
@@ -1655,6 +1659,7 @@ ${renderOgLocales(langKey)}
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
 ${pretendardLink(langKey)}  <link rel="stylesheet" href="/zeroslip/styles.css" />
+${renderStudioSharedCss()}
   <script type="application/ld+json">
 ${JSON.stringify(jsonLd, null, 2)}
   </script>
@@ -1676,7 +1681,6 @@ ${JSON.stringify(jsonLd, null, 2)}
         <a href="#faq">${escHtml(d.nav[3])}</a>
         <a href="${privacyPath("zeroslip", langKey)}">${escHtml(U.privacy)}</a>
         <a href="${supportPath("zeroslip", langKey)}">${escHtml(U.support)}</a>
-${renderLangSwitch("zeroslip", langKey)}
       </nav>
     </div>
   </header>
@@ -1871,11 +1875,11 @@ ${d.faqs.map(([q, a]) => `          <article class="faq-item"><h3>${escHtml(q)}<
         </div>
         <div class="site-footer__links">
           <a href="${hubPath(langKey)}">${escHtml(U.studioHub)}</a>
-          ${renderFooterLangLinks("zeroslip", langKey)}
           <a href="${privacyPath("zeroslip", langKey)}">${escHtml(U.privacyPolicy)}</a>
           <a href="${supportPath("zeroslip", langKey)}">${escHtml(U.supportFaq)}</a>
         </div>
       </div>
+${renderFooterLangBar("zeroslip", langKey)}
       <div class="site-footer__copy">
         <span>${escHtml(U.allRights)}</span>
         <span>${escHtml(U.contact)}: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>

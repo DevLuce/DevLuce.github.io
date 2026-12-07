@@ -14,6 +14,7 @@
   <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/loadrack/de/" />
   <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/loadrack/zh-hant/" />
   <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/loadrack/" />
+  <script src="/studio-lang.js"></script>
   <link rel="icon" type="image/png" href="/assets/icons/loadrack-192.png" />
   <link rel="apple-touch-icon" href="/assets/icons/loadrack-192.png" />
   <meta property="og:type" content="website" />
@@ -38,6 +39,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" />
   <link rel="stylesheet" href="/loadrack/styles.css" />
+  <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -135,14 +137,6 @@
         <a href="/loadrack/ja/" aria-current="page">計算機＆アプリ</a>
         <a href="/loadrack/privacy/">プライバシー</a>
         <a href="/loadrack/support/">サポート</a>
-        <div class="lang-switch" aria-label="言語切替">
-          <a href="/loadrack/" hreflang="en" lang="en">EN</a>
-          <a href="/loadrack/ko/" hreflang="ko" lang="ko">KO</a>
-          <span class="is-active" aria-current="page">JA</span>
-          <a href="/loadrack/es/" hreflang="es" lang="es">ES</a>
-          <a href="/loadrack/de/" hreflang="de" lang="de">DE</a>
-          <a href="/loadrack/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
-        </div>
       </nav>
     </div>
   </header>
@@ -305,14 +299,23 @@
         </div>
         <div class="site-footer__links">
           <a href="/ja/">スタジオハブ</a>
-          <a href="/loadrack/" hreflang="en" lang="en">English</a>
-          <a href="/loadrack/ko/" hreflang="ko" lang="ko">한국어</a>
-          <a href="/loadrack/es/" hreflang="es" lang="es">Español</a>
-          <a href="/loadrack/de/" hreflang="de" lang="de">Deutsch</a>
-          <a href="/loadrack/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
           <a href="/loadrack/privacy/">プライバシーポリシー</a>
           <a href="/loadrack/support/">サポート</a>
         </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>言語</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="言語切替">
+          <a href="/loadrack/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/loadrack/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <span class="is-active" aria-current="page" data-lang-current="ja">日本語</span>
+          <a href="/loadrack/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/loadrack/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/loadrack/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
       </div>
       <div class="site-footer__copy">
         <span>© 2026 DevLuce Studio. All rights reserved.</span>

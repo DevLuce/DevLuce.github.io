@@ -15,6 +15,7 @@
   <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/de/" />
   <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/zh-hant/" />
   <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/" />
+  <script src="/studio-lang.js"></script>
   <link rel="icon" type="image/png" href="/assets/icons/swipeclean-192.png" />
   <link rel="apple-touch-icon" href="/assets/icons/swipeclean-192.png" />
   <meta property="og:type" content="website" />
@@ -40,6 +41,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="/studio.css" />
+  <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -507,14 +509,6 @@
         <a href="/numdraft/ko/">NumDraft</a>
         <a href="/akefuda/ko/">AkeFuda</a>
         <a href="mailto:whchoi000@gmail.com">고객지원</a>
-        <div class="lang-switch" aria-label="언어 전환">
-          <a href="/" hreflang="en" lang="en">EN</a>
-          <span class="is-active" aria-current="page">KO</span>
-          <a href="/ja/" hreflang="ja" lang="ja">JA</a>
-          <a href="/es/" hreflang="es" lang="es">ES</a>
-          <a href="/de/" hreflang="de" lang="de">DE</a>
-          <a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
-        </div>
       </nav>
     </div>
   </header>
@@ -522,9 +516,13 @@
   <main id="main">
     <section class="studio-hero">
       <div class="container studio-hero__grid">
-        <div>
+        <div class="studio-hero__copy">
           <h1>정직한 모바일 공예. 영구 100% 무료.</h1>
           <p class="lead">DevLuce App Studio는 1탭 손가락 계산 연습장 탑재 수리·추리 인적성 무한 드릴, SHA-256 공정 시드 일본 화투 코이코이, 호일 부스터 팩 오토배틀 RPG, 도자기 구슬 색깔 정렬, 블라인드 랭킹·16강 월드컵, 60fps 실시간 레트로 필터 카메라, 사진 정리·절약·공부·헬스·청소 트래커, 오프라인 전략 게임까지 총 15종의 프라이버시 중심 iOS·Android 앱을 만듭니다. 강제 회원가입 없이 100% 기기 로컬 저장과 100% 무료로 제공합니다.</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#interactive-tools">9종 무료 웹 도구 바로가기</a>
+            <a class="btn btn--secondary" href="#portfolio">전체 15개 앱 보기</a>
+          </div>
           <div class="studio-dossier" aria-label="스튜디오 엔지니어링 원칙">
             <div class="studio-dossier__item">
               <span class="studio-dossier__val">15개 앱</span>
@@ -553,63 +551,63 @@
           <div class="specimen-grid-8">
             <a class="specimen-chip" href="/swipeclean/ko/">
               <img class="specimen-chip__icon" src="/assets/icons/swipeclean-192.png" alt="SwipeClean icon" width="192" height="192" fetchpriority="high" />
-              <div><div class="specimen-chip__name">SwipeClean</div><div class="specimen-chip__tag">사진 정리</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">SwipeClean</div><div class="specimen-chip__tag">사진 정리</div></div>
             </a>
             <a class="specimen-chip" href="/crowngrid/ko/">
               <img class="specimen-chip__icon" src="/assets/icons/crowngrid-192.png" alt="CrownGrid icon" width="192" height="192" fetchpriority="high" />
-              <div><div class="specimen-chip__name">CrownGrid</div><div class="specimen-chip__tag">LIVE · 로직 퍼즐</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">CrownGrid</div><div class="specimen-chip__tag">LIVE · 로직 퍼즐</div></div>
             </a>
             <a class="specimen-chip" href="/zeroslip/ko/">
-              <img class="specimen-chip__icon" src="/assets/icons/zeroslip-192.png" alt="ZeroSlip icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">ZeroSlip</div><div class="specimen-chip__tag">무지출 영수증</div></div>
+              <img class="specimen-chip__icon" src="/assets/icons/zeroslip-192.png" alt="ZeroSlip icon" width="192" height="192" fetchpriority="high" />
+              <div class="specimen-chip__body"><div class="specimen-chip__name">ZeroSlip</div><div class="specimen-chip__tag">무지출 영수증</div></div>
             </a>
             <a class="specimen-chip" href="/studyblock/ko/">
               <img class="specimen-chip__icon" src="/assets/icons/studyblock-192.png" alt="StudyBlock icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">StudyBlock</div><div class="specimen-chip__tag">10분 순공표</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">StudyBlock</div><div class="specimen-chip__tag">10분 순공표</div></div>
             </a>
             <a class="specimen-chip" href="/piprelic/ko/">
               <img class="specimen-chip__icon" src="/assets/icons/piprelic-192.png" alt="PipRelic icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">PipRelic</div><div class="specimen-chip__tag">주사위 로그라이크</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">PipRelic</div><div class="specimen-chip__tag">주사위 로그라이크</div></div>
             </a>
             <a class="specimen-chip" href="/ricoflux/ko/">
               <img class="specimen-chip__icon" src="/assets/icons/ricoflux-192.png" alt="RicoFlux icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">RicoFlux</div><div class="specimen-chip__tag">벽돌깨기 로그라이크</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">RicoFlux</div><div class="specimen-chip__tag">벽돌깨기 로그라이크</div></div>
             </a>
             <a class="specimen-chip" href="/loadrack/ko/">
               <img class="specimen-chip__icon" src="/assets/icons/loadrack-192.png" alt="LoadRack icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">LoadRack</div><div class="specimen-chip__tag">웹 원판 계산기</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">LoadRack</div><div class="specimen-chip__tag">웹 원판 계산기</div></div>
             </a>
             <a class="specimen-chip" href="/peakdeck/ko/">
               <img class="specimen-chip__icon" src="/assets/icons/peakdeck-192.png" alt="PeakDeck icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">PeakDeck</div><div class="specimen-chip__tag">웹 데일리 데모</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">PeakDeck</div><div class="specimen-chip__tag">웹 데일리 데모</div></div>
             </a>
             <a class="specimen-chip" href="/neatloop/ko/">
               <img class="specimen-chip__icon" src="/assets/icons/neatloop-192.png" alt="NeatLoop icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">NeatLoop</div><div class="specimen-chip__tag">웹 청소표 생성기</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">NeatLoop</div><div class="specimen-chip__tag">웹 청소표 생성기</div></div>
             </a>
             <a class="specimen-chip" href="/retrohue/ko/">
               <img class="specimen-chip__icon" src="/assets/icons/retrohue-192.png" alt="RetroHue icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">RetroHue</div><div class="specimen-chip__tag">1탭 레트로 보정기</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">RetroHue</div><div class="specimen-chip__tag">1탭 레트로 보정기</div></div>
             </a>
             <a class="specimen-chip" href="/blindslot/ko/">
               <img class="specimen-chip__icon" src="/assets/icons/blindslot-192.png" alt="BlindSlot icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">BlindSlot</div><div class="specimen-chip__tag">블라인드 5 &amp; 16강</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">BlindSlot</div><div class="specimen-chip__tag">블라인드 5 &amp; 16강</div></div>
             </a>
             <a class="specimen-chip" href="/glazesort/ko/">
               <img class="specimen-chip__icon" src="/assets/icons/glazesort-192.png" alt="GlazeSort icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">GlazeSort</div><div class="specimen-chip__tag">30초 도자기 정렬</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">GlazeSort</div><div class="specimen-chip__tag">30초 도자기 정렬</div></div>
             </a>
             <a class="specimen-chip" href="/foilclash/ko/">
               <img class="specimen-chip__icon" src="/assets/icons/foilclash-192.png" alt="FoilClash icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">FoilClash</div><div class="specimen-chip__tag">3팩 호일 데모</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">FoilClash</div><div class="specimen-chip__tag">3팩 호일 데모</div></div>
             </a>
             <a class="specimen-chip" href="/akefuda/ko/">
               <img class="specimen-chip__icon" src="/assets/icons/akefuda-192.png" alt="AkeFuda icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">AkeFuda</div><div class="specimen-chip__tag">1국 화투 데모</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">AkeFuda</div><div class="specimen-chip__tag">1국 화투 데모</div></div>
             </a>
             <a class="specimen-chip" href="/numdraft/ko/">
               <img class="specimen-chip__icon" src="/assets/icons/numdraft-192.png" alt="NumDraft icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">NumDraft</div><div class="specimen-chip__tag">2분 수리 진단</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">NumDraft</div><div class="specimen-chip__tag">2분 수리 진단</div></div>
             </a>
           </div>
         </aside>
@@ -625,15 +623,15 @@
 
         <div class="spotlight-grid">
           <article class="spotlight-card spotlight-card--loadrack">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/loadrack-192.png" alt="LoadRack icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--lr">인터랙티브 웹 계산기</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">LoadRack — IWF 원판·워밍업 램프·1RM</h3>
+                  <h3 class="spotlight-card__title">LoadRack — IWF 원판·워밍업 램프·1RM</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">kg/lb 바벨(20/15/10kg · 45/35/25lb)에 꽂을 IWF 7색 컬러 원판 조합, 3~4단계 워밍업 램프, 한 손 스텝 키, Epley 1RM을 즉시 계산하세요.</p>
+              <p class="spotlight-card__desc">kg/lb 바벨(20/15/10kg · 45/35/25lb)에 꽂을 IWF 7색 컬러 원판 조합, 3~4단계 워밍업 램프, 한 손 스텝 키, Epley 1RM을 즉시 계산하세요.</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--loadrack" href="/loadrack/ko/">무료 원판 계산기 열기</a>
@@ -641,15 +639,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--peakdeck">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/peakdeck-192.png" alt="PeakDeck icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--pd">오늘의 공정 덱 무료 플레이</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">PeakDeck — 세로 1핸드 데일리 트라이픽스</h3>
+                  <h3 class="spotlight-card__title">PeakDeck — 세로 1핸드 데일리 트라이픽스</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">수학적으로 100% 해답이 검증된 오늘의 공정 트라이픽스 시드를 브라우저에서 바로 플레이하세요. 5연쇄 무료 와일드카드·무료 Undo 3회·4색 무늬를 지원합니다.</p>
+              <p class="spotlight-card__desc">수학적으로 100% 해답이 검증된 오늘의 공정 트라이픽스 시드를 브라우저에서 바로 플레이하세요. 5연쇄 무료 와일드카드·무료 Undo 3회·4색 무늬를 지원합니다.</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--peakdeck" href="/peakdeck/ko/">무료 데일리 데모 플레이</a>
@@ -657,15 +655,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--neatloop">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/neatloop-192.png" alt="NeatLoop icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--nl">인터랙티브 청소표 생성기</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">NeatLoop — 방별 청소 주기 &amp; NL1 코드</h3>
+                  <h3 class="spotlight-card__title">NeatLoop — 방별 청소 주기 &amp; NL1 코드</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">원룸·신혼·패밀리 맞춤 방별 청소 주기표를 몇 초 만에 만들고, 앱과 비트 단위로 동일한 오프라인 NL1: 코드를 바로 복사해 가져오세요.</p>
+              <p class="spotlight-card__desc">원룸·신혼·패밀리 맞춤 방별 청소 주기표를 몇 초 만에 만들고, 앱과 비트 단위로 동일한 오프라인 NL1: 코드를 바로 복사해 가져오세요.</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--neatloop" href="/neatloop/ko/">무료 청소 주기 생성기 열기</a>
@@ -673,15 +671,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--retrohue">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/retrohue-192.png" alt="RetroHue icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--rh">1탭 HTML5 Canvas 보정기 · 업로드 0바이트</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">RetroHue — 10종 레트로 필터 &amp; 빛샘</h3>
+                  <h3 class="spotlight-card__title">RetroHue — 10종 레트로 필터 &amp; 빛샘</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">서버 전송 없이 브라우저에서 10종 오리지널 레트로 색감, 강도 슬라이더, 그레인, 웜/프리즘 빛샘, ’98 쿼츠 날짜 스탬프를 적용하고 워터마크 없이 저장하세요.</p>
+              <p class="spotlight-card__desc">서버 전송 없이 브라우저에서 10종 오리지널 레트로 색감, 강도 슬라이더, 그레인, 웜/프리즘 빛샘, ’98 쿼츠 날짜 스탬프를 적용하고 워터마크 없이 저장하세요.</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--retrohue" href="/retrohue/ko/">1탭 레트로 보정기 열기</a>
@@ -689,15 +687,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--blindslot">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/blindslot-192.png" alt="BlindSlot icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--bs">Daily Blind 5 + 16강 월드컵 · S–D 티어표</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">BlindSlot — 블라인드 랭킹 &amp; 16강 월드컵</h3>
+                  <h3 class="spotlight-card__title">BlindSlot — 블라인드 랭킹 &amp; 16강 월드컵</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">오늘의 Daily Blind 5와 1회 스왑, 서버 없는 ?d= 친구 반박 링크(일치율 % 비교), 16강 이상형 월드컵 및 9:16 S–D 티어표 PNG 저장을 로그인 없이 바로 즐기세요.</p>
+              <p class="spotlight-card__desc">오늘의 Daily Blind 5와 1회 스왑, 서버 없는 ?d= 친구 반박 링크(일치율 % 비교), 16강 이상형 월드컵 및 9:16 S–D 티어표 PNG 저장을 로그인 없이 바로 즐기세요.</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--blindslot" href="/blindslot/ko/">블라인드 랭킹 · 월드컵 열기</a>
@@ -705,15 +703,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--glazesort">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/glazesort-192.png" alt="GlazeSort icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--gs">30초 데일리 온열 5색 · 9:16 도자기 인장 PNG</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">GlazeSort — 도자기 구슬 색깔 정렬 데모</h3>
+                  <h3 class="spotlight-card__title">GlazeSort — 도자기 구슬 색깔 정렬 데모</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">앱과 100% 동일한 mulberry32 시드로 오늘의 아침 온열 5색 보드를 30초 무료 체험하세요. Okabe-Ito 양각 문양, 막힘 시 안전 분기 복귀, 9:16 도자기 인장 PNG 저장을 지원합니다.</p>
+              <p class="spotlight-card__desc">앱과 100% 동일한 mulberry32 시드로 오늘의 아침 온열 5색 보드를 30초 무료 체험하세요. Okabe-Ito 양각 문양, 막힘 시 안전 분기 복귀, 9:16 도자기 인장 PNG 저장을 지원합니다.</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--glazesort" href="/glazesort/ko/">30초 도자기 정렬 체험하기</a>
@@ -721,15 +719,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--foilclash">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/foilclash-192.png" alt="FoilClash icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--fc">3팩 호일 개봉 · 2×3 스쿼드 · 4v4 오토배틀</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">FoilClash — 호일 팩 개봉 &amp; 오토배틀 데모</h3>
+                  <h3 class="spotlight-card__title">FoilClash — 호일 팩 개봉 &amp; 오토배틀 데모</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">스와이프로 무료 호일 부스터 팩 3장을 찢고(60/27/10/3% 투명 확률 · 데모 Epic+ 1장 확정), 2×3 벨벳 매트 진영 시너지 배치와 4v4 미니 오토배틀, 9:16 프리즈매틱 인장 PNG 저장까지 바로 체험하세요.</p>
+              <p class="spotlight-card__desc">스와이프로 무료 호일 부스터 팩 3장을 찢고(60/27/10/3% 투명 확률 · 데모 Epic+ 1장 확정), 2×3 벨벳 매트 진영 시너지 배치와 4v4 미니 오토배틀, 9:16 프리즈매틱 인장 PNG 저장까지 바로 체험하세요.</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--foilclash" href="/foilclash/ko/">3팩 무료 호일 데모 체험</a>
@@ -737,15 +735,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--akefuda">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/akefuda-192.png" alt="AkeFuda icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--af">1국 무료 코이코이 · SHA-256 48패 검증</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">AkeFuda — 에도 다다미 화투 코이코이 웹 데모</h3>
+                  <h3 class="spotlight-card__title">AkeFuda — 에도 다다미 화투 코이코이 웹 데모</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">앱과 동일한 mulberry32 · WebCrypto SHA-256 공정 시드로 정통 일본 화투 코이코이 1국을 무료 체험하세요. 금박 매칭 발광, 실시간 10대 족보 레이더, 9:16 우키요에 두루마리 PNG 저장까지 지원합니다.</p>
+              <p class="spotlight-card__desc">앱과 동일한 mulberry32 · WebCrypto SHA-256 공정 시드로 정통 일본 화투 코이코이 1국을 무료 체험하세요. 금박 매칭 발광, 실시간 10대 족보 레이더, 9:16 우키요에 두루마리 PNG 저장까지 지원합니다.</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--akefuda" href="/akefuda/ko/">1국 화투 코이코이 무료 체험</a>
@@ -753,15 +751,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--numdraft">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/numdraft-192.png" alt="NumDraft icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--nd">2분 5문항 수리 진단 · 35% 고스트 연습장</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">NumDraft — 수리·추리 인적성 2분 무료 진단</h3>
+                  <h3 class="spotlight-card__title">NumDraft — 수리·추리 인적성 2분 무료 진단</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">앱과 동일한 mulberry32 수학 엔진으로 5대 핵심 수리·4×3 자료해석 문항을 2분간 무료 진단하세요. 문제 위 반투명 손가락 계산 연습장(35% 고스트 잉크), 60초 눈금자, 9:16 성적표 PNG 저장을 지원합니다.</p>
+              <p class="spotlight-card__desc">앱과 동일한 mulberry32 수학 엔진으로 5대 핵심 수리·4×3 자료해석 문항을 2분간 무료 진단하세요. 문제 위 반투명 손가락 계산 연습장(35% 고스트 잉크), 60초 눈금자, 9:16 성적표 PNG 저장을 지원합니다.</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--numdraft" href="/numdraft/ko/">2분 5문항 무료 진단 시작</a>
@@ -778,11 +776,21 @@
           <p>모든 앱은 클라우드 계정 없이 100% 무료이며 기기 로컬 저장과 투명한 개인정보처리방침·고객지원을 제공합니다.</p>
         </div>
 
-        <div class="catalog-grid">
-          <article id="app-swipeclean" class="app-card">
+        <div class="filter-bar-wrap">
+          <div class="filter-bar" role="group" aria-label="카테고리별 앱 필터" data-portfolio-filter>
+            <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">전체 앱 (15)</button>
+            <button type="button" class="filter-pill" data-filter="tools" aria-pressed="false">무료 웹 도구 (9)</button>
+            <button type="button" class="filter-pill" data-filter="games" aria-pressed="false">게임 (7)</button>
+            <button type="button" class="filter-pill" data-filter="utilities" aria-pressed="false">유틸리티·학습 (8)</button>
+          </div>
+          <span class="filter-count tabular" data-portfolio-count data-count-template="총 15개 중 {n}개 표시" aria-live="polite">총 15개 중 15개 표시</span>
+        </div>
+
+        <div class="catalog-grid" data-portfolio-grid>
+          <article id="app-swipeclean" class="app-card" data-app-cat="utilities" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/swipeclean-192.png" alt="SwipeClean icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">SwipeClean</h3>
                 <div class="app-card__cat">유틸리티 · 스와이프 사진 정리</div>
                 <span class="status-pill status-pill--review">스토어 심사 중</span>
@@ -798,10 +806,10 @@
             </div>
           </article>
 
-          <article id="app-crowngrid" class="app-card">
+          <article id="app-crowngrid" class="app-card" data-app-cat="games" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/crowngrid-192.png" alt="CrownGrid icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">CrownGrid</h3>
                 <div class="app-card__cat">게임 · 데일리 영역 로직 퍼즐</div>
                 <span class="status-pill status-pill--live">LIVE · iOS &amp; Android</span>
@@ -819,10 +827,10 @@
             </div>
           </article>
 
-          <article id="app-zeroslip" class="app-card">
+          <article id="app-zeroslip" class="app-card" data-app-cat="utilities" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/zeroslip-192.png" alt="ZeroSlip icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">ZeroSlip</h3>
                 <div class="app-card__cat">금융 · 무지출 감열지 영수증 챌린지</div>
                 <span class="status-pill status-pill--tf">TestFlight</span>
@@ -838,10 +846,10 @@
             </div>
           </article>
 
-          <article id="app-studyblock" class="app-card">
+          <article id="app-studyblock" class="app-card" data-app-cat="utilities" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/studyblock-192.png" alt="StudyBlock icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">StudyBlock</h3>
                 <div class="app-card__cat">교육 · 무계정 3초 공부 타이머 &amp; 순공표</div>
                 <span class="status-pill status-pill--tf">TestFlight</span>
@@ -857,10 +865,10 @@
             </div>
           </article>
 
-          <article id="app-piprelic" class="app-card">
+          <article id="app-piprelic" class="app-card" data-app-cat="games" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/piprelic-192.png" alt="PipRelic icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">PipRelic</h3>
                 <div class="app-card__cat">게임 · 오프라인 주사위 시너지 빌더</div>
                 <span class="status-pill status-pill--tf">TestFlight</span>
@@ -876,10 +884,10 @@
             </div>
           </article>
 
-          <article id="app-ricoflux" class="app-card">
+          <article id="app-ricoflux" class="app-card" data-app-cat="games" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/ricoflux-192.png" alt="RicoFlux icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">RicoFlux</h3>
                 <div class="app-card__cat">게임 · 각도 반사 벽돌깨기 로그라이크</div>
                 <span class="status-pill status-pill--tf">TestFlight</span>
@@ -895,10 +903,10 @@
             </div>
           </article>
 
-          <article id="app-loadrack" class="app-card">
+          <article id="app-loadrack" class="app-card" data-app-cat="utilities" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/loadrack-192.png" alt="LoadRack icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">LoadRack</h3>
                 <div class="app-card__cat">건강 및 피트니스 · IWF 원판·워밍업·헬스 기록</div>
                 <span class="status-pill status-pill--tf">TestFlight · 무료 웹 계산기</span>
@@ -914,10 +922,10 @@
             </div>
           </article>
 
-          <article id="app-peakdeck" class="app-card">
+          <article id="app-peakdeck" class="app-card" data-app-cat="games" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/peakdeck-192.png" alt="PeakDeck icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">PeakDeck</h3>
                 <div class="app-card__cat">게임 · 세로 1핸드 트라이픽스 솔리테어</div>
                 <span class="status-pill status-pill--tf">TestFlight · 무료 웹 데모</span>
@@ -933,10 +941,10 @@
             </div>
           </article>
 
-          <article id="app-neatloop" class="app-card">
+          <article id="app-neatloop" class="app-card" data-app-cat="utilities" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/neatloop-192.png" alt="NeatLoop icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">NeatLoop</h3>
                 <div class="app-card__cat">라이프스타일 · 죄책감 없는 방별 청소 트래커</div>
                 <span class="status-pill status-pill--tf">TestFlight · 무료 웹 생성기</span>
@@ -952,10 +960,10 @@
             </div>
           </article>
 
-          <article id="app-retrohue" class="app-card">
+          <article id="app-retrohue" class="app-card" data-app-cat="utilities" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/retrohue-192.png" alt="RetroHue icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">RetroHue</h3>
                 <div class="app-card__cat">사진 및 비디오 · 60fps 실시간 레트로 필터 카메라</div>
                 <span class="status-pill status-pill--tf">TestFlight · 1탭 웹 보정기</span>
@@ -971,10 +979,10 @@
             </div>
           </article>
 
-          <article id="app-blindslot" class="app-card">
+          <article id="app-blindslot" class="app-card" data-app-cat="utilities" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/blindslot-192.png" alt="BlindSlot icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">BlindSlot</h3>
                 <div class="app-card__cat">엔터테인먼트 · 블라인드 랭킹 · 16강 월드컵 · 티어표</div>
                 <span class="status-pill status-pill--tf">TestFlight · 2모드 웹 도구</span>
@@ -990,10 +998,10 @@
             </div>
           </article>
 
-          <article id="app-glazesort" class="app-card">
+          <article id="app-glazesort" class="app-card" data-app-cat="games" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/glazesort-192.png" alt="GlazeSort icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">GlazeSort</h3>
                 <div class="app-card__cat">게임 · 큰글씨·양각 문양 도자기 구슬 정렬</div>
                 <span class="status-pill status-pill--tf">TestFlight · 30초 무료 데모</span>
@@ -1009,10 +1017,10 @@
             </div>
           </article>
 
-          <article id="app-foilclash" class="app-card">
+          <article id="app-foilclash" class="app-card" data-app-cat="games" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/foilclash-192.png" alt="FoilClash icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">FoilClash</h3>
                 <div class="app-card__cat">게임 · 호일 부스터 팩 · 2×3 오토배틀 RPG</div>
                 <span class="status-pill status-pill--tf">출시 예정 · 3팩 무료 데모</span>
@@ -1028,10 +1036,10 @@
             </div>
           </article>
 
-          <article id="app-akefuda" class="app-card">
+          <article id="app-akefuda" class="app-card" data-app-cat="games" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/akefuda-192.png" alt="AkeFuda icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">AkeFuda</h3>
                 <div class="app-card__cat">게임 · SHA-256 공정 시드 에도 화투 코이코이</div>
                 <span class="status-pill status-pill--tf">출시 예정 · 1국 무료 데모</span>
@@ -1047,10 +1055,10 @@
             </div>
           </article>
 
-          <article id="app-numdraft" class="app-card">
+          <article id="app-numdraft" class="app-card" data-app-cat="utilities" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/numdraft-192.png" alt="NumDraft icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">NumDraft</h3>
                 <div class="app-card__cat">교육 · 무계정 수리·자료해석 적성 드릴</div>
                 <span class="status-pill status-pill--tf">출시 예정 · 2분 무료 진단</span>
@@ -1111,7 +1119,7 @@
         </div>
         <div>
           <div class="site-footer__col-title">전체 15개 앱</div>
-          <div class="site-footer__links">
+          <div class="site-footer__links site-footer__links--cols">
             <a href="/swipeclean/ko/">SwipeClean</a>
             <a href="/crowngrid/ko/">CrownGrid</a>
             <a href="/zeroslip/ko/">ZeroSlip</a>
@@ -1131,7 +1139,7 @@
         </div>
         <div>
           <div class="site-footer__col-title">개인정보 &amp; 문의</div>
-          <div class="site-footer__links">
+          <div class="site-footer__links site-footer__links--cols">
             <a href="/swipeclean/ko/privacy/">SwipeClean 개인정보처리방침</a>
             <a href="/crowngrid/ko/privacy/">CrownGrid 개인정보처리방침</a>
             <a href="/zeroslip/ko/privacy/">ZeroSlip 개인정보처리방침</a>
@@ -1152,11 +1160,26 @@
           </div>
         </div>
       </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>언어</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="언어 전환">
+          <a href="/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <span class="is-active" aria-current="page" data-lang-current="ko">한국어</span>
+          <a href="/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
       <div class="site-footer__copy">
         <span>© 2026 DevLuce Studio. All rights reserved.</span>
         <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
       </div>
     </div>
   </footer>
+  <script src="/studio-hub.js" defer></script>
 </body>
 </html>

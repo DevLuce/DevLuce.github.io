@@ -1,0 +1,172 @@
+/* DevLuce App Studio — Cross-Site Multilingual Typography & Footer Language Utility Bar
+ * Loaded across all 156 pages (Studio Hub, 15 App Landings, Privacy & Support).
+ */
+
+/* Multilingual word wrapping & optical line-height craft */
+html[lang="ko"] {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+html[lang="ko"] h1,
+html[lang="ko"] h2,
+html[lang="ko"] h3 {
+  line-height: 1.2;
+}
+
+html[lang="ja"],
+html[lang="zh-Hant"] {
+  line-break: strict;
+  overflow-wrap: anywhere;
+}
+
+html[lang="ja"] h1,
+html[lang="ja"] h2,
+html[lang="ja"] h3,
+html[lang="zh-Hant"] h1,
+html[lang="zh-Hant"] h2,
+html[lang="zh-Hant"] h3 {
+  line-height: 1.24;
+}
+
+html[lang="de"] {
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+/* Consistent accessible keyboard focus ring across all pages */
+.site-footer a:focus-visible,
+.site-footer__lang a:focus-visible,
+.nav-links a:focus-visible,
+.nav-links button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Quiet, theme-adaptive Footer Language Utility Bar */
+.site-footer .site-footer__lang {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(148, 163, 184, 0.22);
+  border-top-color: color-mix(in srgb, currentColor 16%, transparent);
+}
+
+.site-footer .site-footer__lang-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  opacity: 0.78;
+  white-space: nowrap;
+}
+
+.site-footer .site-footer__lang-icon {
+  flex-shrink: 0;
+  opacity: 0.85;
+}
+
+.site-footer .lang-switch.lang-switch--footer {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  max-width: 100%;
+  box-shadow: none;
+}
+
+.site-footer .lang-switch.lang-switch--footer a,
+.site-footer .lang-switch.lang-switch--footer span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 5px 11px;
+  border-radius: 9999px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  color: inherit;
+  text-decoration: none;
+  border: 1px solid transparent;
+  background: transparent;
+  transition: background-color 0.16s ease, border-color 0.16s ease, opacity 0.16s ease;
+}
+
+.site-footer .lang-switch.lang-switch--footer a {
+  opacity: 0.82;
+}
+
+.site-footer .lang-switch.lang-switch--footer a:hover {
+  opacity: 1;
+  text-decoration: none;
+  background: rgba(148, 163, 184, 0.16);
+  background: color-mix(in srgb, currentColor 11%, transparent);
+  border-color: rgba(148, 163, 184, 0.28);
+  border-color: color-mix(in srgb, currentColor 20%, transparent);
+}
+
+.site-footer .lang-switch.lang-switch--footer .is-active,
+.site-footer .lang-switch.lang-switch--footer [aria-current="page"] {
+  opacity: 1;
+  font-weight: 700;
+  color: inherit;
+  background: rgba(148, 163, 184, 0.2);
+  background: color-mix(in srgb, currentColor 14%, transparent);
+  border: 1px solid rgba(148, 163, 184, 0.42);
+  border-color: color-mix(in srgb, currentColor 34%, transparent);
+}
+
+/* Tighten spacing between footer lang bar and copyright strip */
+.site-footer .site-footer__lang + .site-footer__copy {
+  margin-top: 20px;
+}
+
+@media (max-width: 640px) {
+  .site-footer .site-footer__lang {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .site-footer .lang-switch.lang-switch--footer {
+    gap: 6px;
+  }
+
+  .site-footer .lang-switch.lang-switch--footer a,
+  .site-footer .lang-switch.lang-switch--footer span {
+    min-height: 36px;
+    padding: 6px 12px;
+    font-size: 0.84rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-footer .lang-switch.lang-switch--footer a,
+  .site-footer .lang-switch.lang-switch--footer span {
+    transition: none;
+  }
+}

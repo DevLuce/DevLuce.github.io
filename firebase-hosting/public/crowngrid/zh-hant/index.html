@@ -14,6 +14,7 @@
   <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/crowngrid/de/" />
   <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/crowngrid/zh-hant/" />
   <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/crowngrid/" />
+  <script src="/studio-lang.js"></script>
   <link rel="icon" type="image/png" href="/crowngrid/images/favicon.png" />
   <link rel="apple-touch-icon" href="/crowngrid/images/icon-192.png" />
   <meta property="og:type" content="website" />
@@ -38,6 +39,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Literata:opsz,wght@7..72,600;7..72,700&display=swap" />
   <link rel="stylesheet" href="/crowngrid/styles.css" />
+  <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -132,14 +134,6 @@
         <a href="#faq">常見問題</a>
         <a href="/crowngrid/privacy/">隱私權</a>
         <a href="/crowngrid/support/">支援</a>
-        <div class="lang-switch" aria-label="切換語言">
-          <a href="/crowngrid/" hreflang="en" lang="en">EN</a>
-          <a href="/crowngrid/ko/" hreflang="ko" lang="ko">KO</a>
-          <a href="/crowngrid/ja/" hreflang="ja" lang="ja">JA</a>
-          <a href="/crowngrid/es/" hreflang="es" lang="es">ES</a>
-          <a href="/crowngrid/de/" hreflang="de" lang="de">DE</a>
-          <span class="is-active" aria-current="page">繁中</span>
-        </div>
       </nav>
     </div>
   </header>
@@ -369,16 +363,25 @@
         </div>
         <div class="site-footer__links">
           <a href="/zh-hant/">工作室首頁</a>
-          <a href="/crowngrid/" hreflang="en" lang="en">English</a>
-          <a href="/crowngrid/ko/" hreflang="ko" lang="ko">한국어</a>
-          <a href="/crowngrid/ja/" hreflang="ja" lang="ja">日本語</a>
-          <a href="/crowngrid/es/" hreflang="es" lang="es">Español</a>
-          <a href="/crowngrid/de/" hreflang="de" lang="de">Deutsch</a>
           <a href="https://apps.apple.com/app/id6841664173" rel="noopener noreferrer">App Store</a>
           <a href="https://play.google.com/store/apps/details?id=com.devluce.crowngrid" rel="noopener noreferrer">Google Play</a>
           <a href="/crowngrid/privacy/">隱私權政策</a>
           <a href="/crowngrid/support/">支援與常見問題</a>
         </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>語言</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="切換語言">
+          <a href="/crowngrid/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/crowngrid/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/crowngrid/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/crowngrid/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/crowngrid/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <span class="is-active" aria-current="page" data-lang-current="zh-hant">繁體中文</span>
+        </nav>
       </div>
       <div class="site-footer__copy">
         <span>© 2026 DevLuce Studio. 保留所有權利。</span>

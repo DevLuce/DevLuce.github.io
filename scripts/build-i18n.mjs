@@ -20,8 +20,10 @@ import {
   fullUrl,
   hubPath,
   pagePath,
-  renderLangSwitch,
+  renderFooterLangBar,
   renderOgLocales,
+  renderStudioLangScript,
+  renderStudioSharedCss,
 } from "./i18n/common.mjs";
 import { renderHubPage } from "./i18n/hub-data.mjs";
 import { renderCrownGrid, renderSwipeClean, renderZeroSlip } from "./i18n/apps-1.mjs";
@@ -82,6 +84,54 @@ for (const [slug, renderer] of Object.entries(APP_RENDERERS)) {
   }
 }
 
+// Helper: idempotently ensure /studio-lang.js (after hreflang), /studio-shared.css (after page CSS),
+// zero header .lang-switch, and unified footer .site-footer__lang bar.
+function syncSharedChrome(html, { baseSlug, langKey, koOnly = false, section = "", stripFooterLangLinks = false }) {
+  // 1. Remove any existing /studio-lang.js and /studio-shared.css to keep idempotent
+  html = html.replace(/^[ \t]*<script src="\/studio-lang\.js"><\/script>\r?\n/gm, "");
+  html = html.replace(/^[ \t]*<link rel="stylesheet" href="\/studio-shared\.css" \/>\r?\n/gm, "");
+
+  // 2. Inject /studio-lang.js immediately after hreflang="x-default"
+  html = html.replace(
+    /([ \t]*<link rel="alternate" hreflang="x-default" href="[^"]*"\s*\/?>\r?\n)/,
+    `$1${renderStudioLangScript()}\n`
+  );
+
+  // 3. Inject /studio-shared.css immediately after the page's primary local stylesheet
+  html = html.replace(
+    /([ \t]*<link rel="stylesheet" href="\/[^"]+\.css"\s*\/?>\r?\n)/,
+    `$1${renderStudioSharedCss()}\n`
+  );
+
+  // 4. Strip any .lang-switch inside <header>...</header>
+  html = html.replace(
+    /(<header\b[\s\S]*?<\/header>)/,
+    (headerBlock) => headerBlock.replace(/\r?\n?[ \t]*<(?:div|nav) class="lang-switch"[\s\S]*?<\/(?:div|nav)>/g, "")
+  );
+
+  // 5. Optionally strip legacy duplicate language links inside .site-footer__links (e.g. RetroHue)
+  if (stripFooterLangLinks) {
+    html = html.replace(
+      /(<div class="site-footer__links">[\s\S]*?<\/div>)/,
+      (linksBlock) =>
+        linksBlock.replace(
+          /^[ \t]*<a href="\/retrohue\/(?:|ko\/|ja\/|es\/|de\/|zh-hant\/)">(?:English|한국어|日本語|Español|Deutsch|繁體中文)<\/a>\r?\n/gm,
+          ""
+        )
+    );
+  }
+
+  // 6. Replace or insert unified .site-footer__lang right before <div class="site-footer__copy">
+  html = html.replace(/[ \t]*<div class="site-footer__lang"[\s\S]*?<\/nav>\s*<\/div>\r?\n/g, "");
+  const footerLangBar = renderFooterLangBar(baseSlug, langKey, { koOnly, section });
+  html = html.replace(
+    /([ \t]*<div class="site-footer__copy">)/,
+    `${footerLangBar}\n$1`
+  );
+
+  return html;
+}
+
 // 3. Synchronize RetroHue's 6 existing landing pages
 let retroCount = 0;
 for (const lang of LANGS) {
@@ -89,35 +139,32 @@ for (const lang of LANGS) {
   const full = path.join(PUBLIC_ROOT, rel);
   let html = fs.readFileSync(full, "utf8");
 
-  // 3a. Replace .lang-switch block with unified 6-lang switcher (aria-current="page", 繁中)
-  const switchBlock = renderLangSwitch("retrohue", lang.key);
-  const switchRe = /[ \t]*<div class="lang-switch"[\s\S]*?<\/div>/;
-  if (!switchRe.test(html)) {
-    throw new Error(`Missing .lang-switch in ${rel}`);
-  }
-  html = html.replace(switchRe, switchBlock);
-
-  // 3b. Localize Studio Hub header & footer backlinks to matching language hub
+  // 3a. Localize Studio Hub header & footer backlinks to matching language hub
   const targetHub = hubPath(lang.key);
   const ui = UI_COMMON[lang.key];
-  // Header nav link: <a href="/">Studio Hub</a> or <a href="/ko/">스튜디오 허브</a> etc.
   html = html.replace(
     /(<nav class="nav-links"[^>]*>\s*\n\s*)<a href="[^"]*">[^<]*<\/a>/,
     `$1<a href="${targetHub}">${ui.studioHub}</a>`
   );
-  // Footer DevLuce Studio link
   html = html.replace(
-    /(<div class="footer-links">\s*\n\s*)<a href="[^"]*">([^<]*)<\/a>/,
+    /(<div class="site-footer__links">\s*\n\s*)<a href="[^"]*">([^<]*)<\/a>/,
     `$1<a href="${targetHub}">$2</a>`
   );
 
-  // 3c. Ensure og:locale + og:locale:alternate exist cleanly
+  // 3b. Ensure og:locale + og:locale:alternate exist cleanly
   html = html.replace(/^[ \t]*<meta property="og:locale(?::alternate)?" content="[^"]*"\s*\/?>\r?\n/gm, "");
   const ogLocales = renderOgLocales(lang.key);
   html = html.replace(
     /(<meta property="og:url" content="[^"]*"\s*\/?>)/,
     `$1\n${ogLocales}`
   );
+
+  // 3c. Inject shared language auto-detect, shared CSS, remove header switcher, add footer switcher
+  html = syncSharedChrome(html, {
+    baseSlug: "retrohue",
+    langKey: lang.key,
+    stripFooterLangLinks: true,
+  });
 
   fs.writeFileSync(full, html.endsWith("\n") ? html : `${html}\n`, "utf8");
   retroCount++;
@@ -206,6 +253,14 @@ for (const slug of APP_SLUGS) {
       for (const [re, rep] of POLICY_REPLACEMENTS) {
         html = html.replace(re, rep);
       }
+
+      // Sync shared lang auto-detect, shared CSS, remove header switcher, add footer EN/KO utility bar
+      html = syncSharedChrome(html, {
+        baseSlug: slug,
+        langKey: isKo ? "ko" : "en",
+        koOnly: true,
+        section,
+      });
 
       fs.writeFileSync(full, html.endsWith("\n") ? html : `${html}\n`, "utf8");
       psCount++;

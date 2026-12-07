@@ -11,8 +11,9 @@ import {
   supportPath,
   renderHreflangTags,
   renderOgLocales,
-  renderLangSwitch,
-  renderFooterLangLinks,
+  renderFooterLangBar,
+  renderStudioLangScript,
+  renderStudioSharedCss,
   pretendardLink,
 } from "./common.mjs";
 
@@ -299,6 +300,7 @@ export function renderLoadRack(langKey) {
   <meta name="theme-color" content="#0F1012" />
   <link rel="canonical" href="${canon}" />
 ${renderHreflangTags("loadrack")}
+${renderStudioLangScript()}
   <link rel="icon" type="image/png" href="/assets/icons/loadrack-192.png" />
   <link rel="apple-touch-icon" href="/assets/icons/loadrack-192.png" />
   <meta property="og:type" content="website" />
@@ -318,6 +320,7 @@ ${renderOgLocales(langKey)}
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" />
 ${pretendardLink(langKey)}  <link rel="stylesheet" href="/loadrack/styles.css" />
+${renderStudioSharedCss()}
   <script type="application/ld+json">
 ${JSON.stringify(jsonLd, null, 2)}
   </script>
@@ -337,7 +340,6 @@ ${JSON.stringify(jsonLd, null, 2)}
         <a href="${pagePath("loadrack", langKey)}" aria-current="page">${escHtml(d.navTool)}</a>
         <a href="${privacyPath("loadrack", langKey)}">${escHtml(U.privacy)}</a>
         <a href="${supportPath("loadrack", langKey)}">${escHtml(U.support)}</a>
-${renderLangSwitch("loadrack", langKey)}
       </nav>
     </div>
   </header>
@@ -494,11 +496,11 @@ ${d.feats.map(([ft, fb]) => `          <div class="feature-row"><h3>${escHtml(ft
         </div>
         <div class="site-footer__links">
           <a href="${hubPath(langKey)}">${escHtml(U.studioHub)}</a>
-          ${renderFooterLangLinks("loadrack", langKey)}
           <a href="${privacyPath("loadrack", langKey)}">${escHtml(U.privacyPolicy)}</a>
           <a href="${supportPath("loadrack", langKey)}">${escHtml(U.support)}</a>
         </div>
       </div>
+${renderFooterLangBar("loadrack", langKey)}
       <div class="site-footer__copy">
         <span>${escHtml(U.allRights)}</span>
         <span>${escHtml(U.contact)}: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
@@ -747,6 +749,7 @@ export function renderPeakDeck(langKey) {
   <meta name="theme-color" content="#F5EFE6" />
   <link rel="canonical" href="${canon}" />
 ${renderHreflangTags("peakdeck")}
+${renderStudioLangScript()}
   <link rel="icon" type="image/png" href="/assets/icons/peakdeck-192.png" />
   <link rel="apple-touch-icon" href="/assets/icons/peakdeck-192.png" />
   <meta property="og:type" content="website" />
@@ -766,6 +769,7 @@ ${renderOgLocales(langKey)}
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
 ${pretendardLink(langKey)}  <link rel="stylesheet" href="/peakdeck/styles.css" />
+${renderStudioSharedCss()}
   <script type="application/ld+json">
 ${JSON.stringify(jsonLd, null, 2)}
   </script>
@@ -784,7 +788,6 @@ ${JSON.stringify(jsonLd, null, 2)}
         <a href="${pagePath("peakdeck", langKey)}" aria-current="page">${escHtml(d.navDemo)}</a>
         <a href="${privacyPath("peakdeck", langKey)}">${escHtml(U.privacy)}</a>
         <a href="${supportPath("peakdeck", langKey)}">${escHtml(U.support)}</a>
-${renderLangSwitch("peakdeck", langKey)}
       </nav>
     </div>
   </header>
@@ -871,11 +874,11 @@ ${d.feats.map(([ft, fb]) => `          <div class="feature-row"><h3>${escHtml(ft
         </div>
         <div class="site-footer__links">
           <a href="${hubPath(langKey)}">${escHtml(U.studioHub)}</a>
-          ${renderFooterLangLinks("peakdeck", langKey)}
           <a href="${privacyPath("peakdeck", langKey)}">${escHtml(U.privacyPolicy)}</a>
           <a href="${supportPath("peakdeck", langKey)}">${escHtml(U.support)}</a>
         </div>
       </div>
+${renderFooterLangBar("peakdeck", langKey)}
       <div class="site-footer__copy">
         <span>${escHtml(U.allRights)}</span>
         <span>${escHtml(U.contact)}: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
@@ -1096,6 +1099,7 @@ export function renderNeatLoop(langKey) {
   <meta name="theme-color" content="#F6F4EE" />
   <link rel="canonical" href="${canon}" />
 ${renderHreflangTags("neatloop")}
+${renderStudioLangScript()}
   <link rel="icon" type="image/png" href="/assets/icons/neatloop-192.png" />
   <link rel="apple-touch-icon" href="/assets/icons/neatloop-192.png" />
   <meta property="og:type" content="website" />
@@ -1115,6 +1119,7 @@ ${renderOgLocales(langKey)}
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
 ${pretendardLink(langKey)}  <link rel="stylesheet" href="/neatloop/styles.css" />
+${renderStudioSharedCss()}
   <script type="application/ld+json">
 ${JSON.stringify(jsonLd, null, 2)}
   </script>
@@ -1133,7 +1138,6 @@ ${JSON.stringify(jsonLd, null, 2)}
         <a href="${pagePath("neatloop", langKey)}" aria-current="page">${escHtml(d.navTool)}</a>
         <a href="${privacyPath("neatloop", langKey)}">${escHtml(U.privacy)}</a>
         <a href="${supportPath("neatloop", langKey)}">${escHtml(U.support)}</a>
-${renderLangSwitch("neatloop", langKey)}
       </nav>
     </div>
   </header>
@@ -1212,11 +1216,11 @@ ${d.feats
         <div class="site-footer__brand">NeatLoop by DevLuce</div>
         <div class="site-footer__links">
           <a href="${hubPath(langKey)}">${escHtml(U.studioHub)}</a>
-          ${renderFooterLangLinks("neatloop", langKey)}
           <a href="${privacyPath("neatloop", langKey)}">${escHtml(U.privacyPolicy)}</a>
           <a href="${supportPath("neatloop", langKey)}">${escHtml(U.support)}</a>
         </div>
       </div>
+${renderFooterLangBar("neatloop", langKey)}
       <div class="site-footer__copy">
         <span>${escHtml(U.allRights)}</span>
         <span>${escHtml(U.contact)}: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>

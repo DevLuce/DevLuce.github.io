@@ -15,6 +15,7 @@
   <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/de/" />
   <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/zh-hant/" />
   <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/" />
+  <script src="/studio-lang.js"></script>
   <link rel="icon" type="image/png" href="/assets/icons/swipeclean-192.png" />
   <link rel="apple-touch-icon" href="/assets/icons/swipeclean-192.png" />
   <meta property="og:type" content="website" />
@@ -39,6 +40,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
   <link rel="stylesheet" href="/studio.css" />
+  <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -506,14 +508,6 @@
         <a href="/numdraft/es/">NumDraft</a>
         <a href="/akefuda/es/">AkeFuda</a>
         <a href="mailto:whchoi000@gmail.com">Soporte</a>
-        <div class="lang-switch" aria-label="Selector de idioma">
-          <a href="/" hreflang="en" lang="en">EN</a>
-          <a href="/ko/" hreflang="ko" lang="ko">KO</a>
-          <a href="/ja/" hreflang="ja" lang="ja">JA</a>
-          <span class="is-active" aria-current="page">ES</span>
-          <a href="/de/" hreflang="de" lang="de">DE</a>
-          <a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
-        </div>
       </nav>
     </div>
   </header>
@@ -521,9 +515,13 @@
   <main id="main">
     <section class="studio-hero">
       <div class="container studio-hero__grid">
-        <div>
+        <div class="studio-hero__copy">
           <h1>Artesanía móvil honesta. 100 % gratis.</h1>
           <p class="lead">DevLuce App Studio crea 15 apps rápidas y locales para iOS y Android: entrenador de test psicotécnicos con borrador táctil en pantalla, Hanafuda Koi-Koi japonés con verificación justa SHA-256, RPG de sobres foil y auto batalla 2×3, puzzle de cuentas de cerámica con letra grande, juego de ranking ciego y torneo de 16, cámara con filtros retro a 60fps, limpieza de fotos, ahorro, estudio, gimnasio, limpieza del hogar y juegos de estrategia offline—100 % gratis y sin cuentas obligatorias.</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#interactive-tools">Probar 9 Herramientas Web</a>
+            <a class="btn btn--secondary" href="#portfolio">Ver las 15 Apps</a>
+          </div>
           <div class="studio-dossier" aria-label="Principios de Ingeniería del Estudio">
             <div class="studio-dossier__item">
               <span class="studio-dossier__val">15 Apps</span>
@@ -552,63 +550,63 @@
           <div class="specimen-grid-8">
             <a class="specimen-chip" href="/swipeclean/es/">
               <img class="specimen-chip__icon" src="/assets/icons/swipeclean-192.png" alt="SwipeClean icon" width="192" height="192" fetchpriority="high" />
-              <div><div class="specimen-chip__name">SwipeClean</div><div class="specimen-chip__tag">Limpiar Fotos</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">SwipeClean</div><div class="specimen-chip__tag">Limpiar Fotos</div></div>
             </a>
             <a class="specimen-chip" href="/crowngrid/es/">
               <img class="specimen-chip__icon" src="/assets/icons/crowngrid-192.png" alt="CrownGrid icon" width="192" height="192" fetchpriority="high" />
-              <div><div class="specimen-chip__name">CrownGrid</div><div class="specimen-chip__tag">EN VIVO · Puzzle Lógica</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">CrownGrid</div><div class="specimen-chip__tag">EN VIVO · Puzzle Lógica</div></div>
             </a>
             <a class="specimen-chip" href="/zeroslip/es/">
-              <img class="specimen-chip__icon" src="/assets/icons/zeroslip-192.png" alt="ZeroSlip icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">ZeroSlip</div><div class="specimen-chip__tag">Recibo Sin Compras</div></div>
+              <img class="specimen-chip__icon" src="/assets/icons/zeroslip-192.png" alt="ZeroSlip icon" width="192" height="192" fetchpriority="high" />
+              <div class="specimen-chip__body"><div class="specimen-chip__name">ZeroSlip</div><div class="specimen-chip__tag">Recibo Sin Compras</div></div>
             </a>
             <a class="specimen-chip" href="/studyblock/es/">
               <img class="specimen-chip__icon" src="/assets/icons/studyblock-192.png" alt="StudyBlock icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">StudyBlock</div><div class="specimen-chip__tag">Horario 10 Min</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">StudyBlock</div><div class="specimen-chip__tag">Horario 10 Min</div></div>
             </a>
             <a class="specimen-chip" href="/piprelic/es/">
               <img class="specimen-chip__icon" src="/assets/icons/piprelic-192.png" alt="PipRelic icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">PipRelic</div><div class="specimen-chip__tag">Dados Roguelike</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">PipRelic</div><div class="specimen-chip__tag">Dados Roguelike</div></div>
             </a>
             <a class="specimen-chip" href="/ricoflux/es/">
               <img class="specimen-chip__icon" src="/assets/icons/ricoflux-192.png" alt="RicoFlux icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">RicoFlux</div><div class="specimen-chip__tag">Ladrillos Rogue</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">RicoFlux</div><div class="specimen-chip__tag">Ladrillos Rogue</div></div>
             </a>
             <a class="specimen-chip" href="/loadrack/es/">
               <img class="specimen-chip__icon" src="/assets/icons/loadrack-192.png" alt="LoadRack icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">LoadRack</div><div class="specimen-chip__tag">Calc. Discos Web</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">LoadRack</div><div class="specimen-chip__tag">Calc. Discos Web</div></div>
             </a>
             <a class="specimen-chip" href="/peakdeck/es/">
               <img class="specimen-chip__icon" src="/assets/icons/peakdeck-192.png" alt="PeakDeck icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">PeakDeck</div><div class="specimen-chip__tag">Demo Diaria Web</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">PeakDeck</div><div class="specimen-chip__tag">Demo Diaria Web</div></div>
             </a>
             <a class="specimen-chip" href="/neatloop/es/">
               <img class="specimen-chip__icon" src="/assets/icons/neatloop-192.png" alt="NeatLoop icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">NeatLoop</div><div class="specimen-chip__tag">Generador Web</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">NeatLoop</div><div class="specimen-chip__tag">Generador Web</div></div>
             </a>
             <a class="specimen-chip" href="/retrohue/es/">
               <img class="specimen-chip__icon" src="/assets/icons/retrohue-192.png" alt="RetroHue icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">RetroHue</div><div class="specimen-chip__tag">Editor Retro Web</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">RetroHue</div><div class="specimen-chip__tag">Editor Retro Web</div></div>
             </a>
             <a class="specimen-chip" href="/blindslot/es/">
               <img class="specimen-chip__icon" src="/assets/icons/blindslot-192.png" alt="BlindSlot icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">BlindSlot</div><div class="specimen-chip__tag">Blind 5 y Torneo 16</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">BlindSlot</div><div class="specimen-chip__tag">Blind 5 y Torneo 16</div></div>
             </a>
             <a class="specimen-chip" href="/glazesort/es/">
               <img class="specimen-chip__icon" src="/assets/icons/glazesort-192.png" alt="GlazeSort icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">GlazeSort</div><div class="specimen-chip__tag">Demo Cerámica 30 s</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">GlazeSort</div><div class="specimen-chip__tag">Demo Cerámica 30 s</div></div>
             </a>
             <a class="specimen-chip" href="/foilclash/es/">
               <img class="specimen-chip__icon" src="/assets/icons/foilclash-192.png" alt="FoilClash icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">FoilClash</div><div class="specimen-chip__tag">Demo 3 Sobres Foil</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">FoilClash</div><div class="specimen-chip__tag">Demo 3 Sobres Foil</div></div>
             </a>
             <a class="specimen-chip" href="/akefuda/es/">
               <img class="specimen-chip__icon" src="/assets/icons/akefuda-192.png" alt="AkeFuda icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">AkeFuda</div><div class="specimen-chip__tag">Demo Hanafuda 1 Ronda</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">AkeFuda</div><div class="specimen-chip__tag">Demo Hanafuda 1 Ronda</div></div>
             </a>
             <a class="specimen-chip" href="/numdraft/es/">
               <img class="specimen-chip__icon" src="/assets/icons/numdraft-192.png" alt="NumDraft icon" width="192" height="192" />
-              <div><div class="specimen-chip__name">NumDraft</div><div class="specimen-chip__tag">Test 2 Min y Borrador</div></div>
+              <div class="specimen-chip__body"><div class="specimen-chip__name">NumDraft</div><div class="specimen-chip__tag">Test 2 Min y Borrador</div></div>
             </a>
           </div>
         </aside>
@@ -624,15 +622,15 @@
 
         <div class="spotlight-grid">
           <article class="spotlight-card spotlight-card--loadrack">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/loadrack-192.png" alt="LoadRack icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--lr">Calculadora Web Interactiva</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">LoadRack — Discos IWF, Calentamiento y 1RM</h3>
+                  <h3 class="spotlight-card__title">LoadRack — Discos IWF, Calentamiento y 1RM</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">Visualiza discos IWF de 7 colores por lado en kg o lb (barras 20/15/10 kg y 45/35/25 lb), calcula rampas de calentamiento de 3–4 pasos y estima tu 1RM Epley al instante.</p>
+              <p class="spotlight-card__desc">Visualiza discos IWF de 7 colores por lado en kg o lb (barras 20/15/10 kg y 45/35/25 lb), calcula rampas de calentamiento de 3–4 pasos y estima tu 1RM Epley al instante.</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--loadrack" href="/loadrack/es/">Abrir Calculadora de Discos</a>
@@ -640,15 +638,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--peakdeck">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/peakdeck-192.png" alt="PeakDeck icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--pd">Mano Justa Diaria Jugable</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">PeakDeck — TriPeaks Vertical Diario</h3>
+                  <h3 class="spotlight-card__title">PeakDeck — TriPeaks Vertical Diario</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">Juega ahora mismo la semilla diaria 100 % resoluble de Solitario TriPeaks verificada matemáticamente, con comodines cada 5 en racha, 3 deshacer gratis y 4 colores.</p>
+              <p class="spotlight-card__desc">Juega ahora mismo la semilla diaria 100 % resoluble de Solitario TriPeaks verificada matemáticamente, con comodines cada 5 en racha, 3 deshacer gratis y 4 colores.</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--peakdeck" href="/peakdeck/es/">Jugar Demo Diaria Gratis</a>
@@ -656,15 +654,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--neatloop">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/neatloop-192.png" alt="NeatLoop icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--nl">Generador de Rutinas</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">NeatLoop — Limpieza del Hogar y NL1</h3>
+                  <h3 class="spotlight-card__title">NeatLoop — Limpieza del Hogar y NL1</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">Crea tu rutina de Estudio, Pareja o Familia en segundos y exporta un código offline NL1: idéntico bit a bit para importarlo directo en la app NeatLoop.</p>
+              <p class="spotlight-card__desc">Crea tu rutina de Estudio, Pareja o Familia en segundos y exporta un código offline NL1: idéntico bit a bit para importarlo directo en la app NeatLoop.</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--neatloop" href="/neatloop/es/">Abrir Generador de Limpieza</a>
@@ -672,15 +670,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--retrohue">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/retrohue-192.png" alt="RetroHue icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--rh">Editor HTML5 Canvas · 0 Subidas</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">RetroHue — 10 Filtros Retro y Fugas de Luz</h3>
+                  <h3 class="spotlight-card__title">RetroHue — 10 Filtros Retro y Fugas de Luz</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">Edita fotos locales en tu navegador con los 10 estilos originales de RetroHue, intensidad en vivo, grano, fugas cálidas o prisma y fecha de cuarzo ’98 sin marcas de agua.</p>
+              <p class="spotlight-card__desc">Edita fotos locales en tu navegador con los 10 estilos originales de RetroHue, intensidad en vivo, grano, fugas cálidas o prisma y fecha de cuarzo ’98 sin marcas de agua.</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--retrohue" href="/retrohue/es/">Abrir Editor Retro 1 Toque</a>
@@ -688,15 +686,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--blindslot">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/blindslot-192.png" alt="BlindSlot icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--bs">Daily Blind 5 + Torneo de 16 y Tier List PNG</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">BlindSlot — Ranking Ciego y Torneo de 16</h3>
+                  <h3 class="spotlight-card__title">BlindSlot — Ranking Ciego y Torneo de 16</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">Juega el Daily Blind 5 de hoy con cambio 1×, reta amigos con enlaces offline ?d= (con % de coincidencia) o disputa un torneo de 16 y exporta tu Tier List S–D en PNG.</p>
+              <p class="spotlight-card__desc">Juega el Daily Blind 5 de hoy con cambio 1×, reta amigos con enlaces offline ?d= (con % de coincidencia) o disputa un torneo de 16 y exporta tu Tier List S–D en PNG.</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--blindslot" href="/blindslot/es/">Abrir Ranking Ciego y Torneo</a>
@@ -704,15 +702,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--glazesort">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/glazesort-192.png" alt="GlazeSort icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--gs">Demo Diaria 30 s · Sello Cerámico 9:16 PNG</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">GlazeSort — Ordenar Cuentas de Cerámica</h3>
+                  <h3 class="spotlight-card__title">GlazeSort — Ordenar Cuentas de Cerámica</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">Juega el Calentamiento Matutino de hoy (5 esmaltes) con la misma semilla mulberry32 de la app, símbolos Okabe-Ito en relieve, Retroceso Seguro y sello PNG 9:16.</p>
+              <p class="spotlight-card__desc">Juega el Calentamiento Matutino de hoy (5 esmaltes) con la misma semilla mulberry32 de la app, símbolos Okabe-Ito en relieve, Retroceso Seguro y sello PNG 9:16.</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--glazesort" href="/glazesort/es/">Jugar Demo Web 30 s</a>
@@ -720,15 +718,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--foilclash">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/foilclash-192.png" alt="FoilClash icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--fc">3 Sobres Foil · Escuadrón 2×3 y Combate 4v4</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">FoilClash — Demo de 3 Sobres Foil y Auto Batalla</h3>
+                  <h3 class="spotlight-card__title">FoilClash — Demo de 3 Sobres Foil y Auto Batalla</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">Abre 3 sobres foil gratis (tasas 60/27/10/3 % + 1 Épica+ garantizada en demo), forma tu escuadrón 2×3 con sinergias, mira la batalla 4v4 y guarda tu tarjeta 9:16 PNG.</p>
+              <p class="spotlight-card__desc">Abre 3 sobres foil gratis (tasas 60/27/10/3 % + 1 Épica+ garantizada en demo), forma tu escuadrón 2×3 con sinergias, mira la batalla 4v4 y guarda tu tarjeta 9:16 PNG.</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--foilclash" href="/foilclash/es/">Abrir 3 Sobres Gratis</a>
@@ -736,15 +734,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--akefuda">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/akefuda-192.png" alt="AkeFuda icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--af">1 Ronda Koi-Koi · Prueba SHA-256 Fair Seed</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">AkeFuda — Demo Web Hanafuda Koi-Koi 48 Cartas</h3>
+                  <h3 class="spotlight-card__title">AkeFuda — Demo Web Hanafuda Koi-Koi 48 Cartas</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">Juega 1 ronda gratis de Hanafuda Koi-Koi sobre tatami Edo con semilla mulberry32 y verificación WebCrypto SHA-256 de las 48 cartas, radar de 10 yaku y pergamino 9:16 PNG.</p>
+              <p class="spotlight-card__desc">Juega 1 ronda gratis de Hanafuda Koi-Koi sobre tatami Edo con semilla mulberry32 y verificación WebCrypto SHA-256 de las 48 cartas, radar de 10 yaku y pergamino 9:16 PNG.</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--akefuda" href="/akefuda/es/">Jugar 1 Ronda de Hanafuda</a>
@@ -752,15 +750,15 @@
           </article>
 
           <article class="spotlight-card spotlight-card--numdraft">
-            <div>
+            <div class="spotlight-card__body">
               <div class="spotlight-head">
                 <img src="/assets/icons/numdraft-192.png" alt="NumDraft icon" width="192" height="192" />
-                <div>
+                <div class="spotlight-head__meta">
                   <span class="spotlight-badge spotlight-badge--nd">Test 2 Min (5 Preg.) · Borrador Tinta Fantasma 35 %</span>
-                  <h3 style="margin:6px 0 0;font-size:1.45rem;">NumDraft — Test Psicotécnico y Borrador Táctil</h3>
+                  <h3 class="spotlight-card__title">NumDraft — Test Psicotécnico y Borrador Táctil</h3>
                 </div>
               </div>
-              <p style="margin:16px 0 0;font-size:0.96rem;line-height:1.62;">Haz 5 preguntas de cálculo y tablas 4×3 con el motor determinista mulberry32, escribe directo sobre cada tabla con el borrador translúcido (35 % tinta fantasma), regla de 60 s y tarjeta 9:16 PNG.</p>
+              <p class="spotlight-card__desc">Haz 5 preguntas de cálculo y tablas 4×3 con el motor determinista mulberry32, escribe directo sobre cada tabla con el borrador translúcido (35 % tinta fantasma), regla de 60 s y tarjeta 9:16 PNG.</p>
             </div>
             <div class="btn-group">
               <a class="btn btn--numdraft" href="/numdraft/es/">Hacer Test Gratis en 2 Min</a>
@@ -777,11 +775,21 @@
           <p>Cada app es 100 % gratis sin cuentas en la nube, con almacenamiento local en tu dispositivo y documentación transparente de privacidad y soporte.</p>
         </div>
 
-        <div class="catalog-grid">
-          <article id="app-swipeclean" class="app-card">
+        <div class="filter-bar-wrap">
+          <div class="filter-bar" role="group" aria-label="Filtrar apps por categoría" data-portfolio-filter>
+            <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">Todas (15)</button>
+            <button type="button" class="filter-pill" data-filter="tools" aria-pressed="false">Herramientas Web (9)</button>
+            <button type="button" class="filter-pill" data-filter="games" aria-pressed="false">Juegos (7)</button>
+            <button type="button" class="filter-pill" data-filter="utilities" aria-pressed="false">Utilidades y Estudio (8)</button>
+          </div>
+          <span class="filter-count tabular" data-portfolio-count data-count-template="Mostrando {n} de 15 apps" aria-live="polite">Mostrando 15 de 15 apps</span>
+        </div>
+
+        <div class="catalog-grid" data-portfolio-grid>
+          <article id="app-swipeclean" class="app-card" data-app-cat="utilities" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/swipeclean-192.png" alt="SwipeClean icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">SwipeClean</h3>
                 <div class="app-card__cat">Utilidades · Limpiador de Fotos</div>
                 <span class="status-pill status-pill--review">En Revisión</span>
@@ -797,10 +805,10 @@
             </div>
           </article>
 
-          <article id="app-crowngrid" class="app-card">
+          <article id="app-crowngrid" class="app-card" data-app-cat="games" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/crowngrid-192.png" alt="CrownGrid icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">CrownGrid</h3>
                 <div class="app-card__cat">Juegos · Puzzle Diario de Regiones</div>
                 <span class="status-pill status-pill--live">DISPONIBLE · iOS y Android</span>
@@ -818,10 +826,10 @@
             </div>
           </article>
 
-          <article id="app-zeroslip" class="app-card">
+          <article id="app-zeroslip" class="app-card" data-app-cat="utilities" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/zeroslip-192.png" alt="ZeroSlip icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">ZeroSlip</h3>
                 <div class="app-card__cat">Finanzas · Reto Sin Compras</div>
                 <span class="status-pill status-pill--tf">TestFlight</span>
@@ -837,10 +845,10 @@
             </div>
           </article>
 
-          <article id="app-studyblock" class="app-card">
+          <article id="app-studyblock" class="app-card" data-app-cat="utilities" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/studyblock-192.png" alt="StudyBlock icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">StudyBlock</h3>
                 <div class="app-card__cat">Educación · Temporizador y Horario 10 Min</div>
                 <span class="status-pill status-pill--tf">TestFlight</span>
@@ -856,10 +864,10 @@
             </div>
           </article>
 
-          <article id="app-piprelic" class="app-card">
+          <article id="app-piprelic" class="app-card" data-app-cat="games" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/piprelic-192.png" alt="PipRelic icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">PipRelic</h3>
                 <div class="app-card__cat">Juegos · Sinergia de Dados Offline</div>
                 <span class="status-pill status-pill--tf">TestFlight</span>
@@ -875,10 +883,10 @@
             </div>
           </article>
 
-          <article id="app-ricoflux" class="app-card">
+          <article id="app-ricoflux" class="app-card" data-app-cat="games" data-has-tool="false">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/ricoflux-192.png" alt="RicoFlux icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">RicoFlux</h3>
                 <div class="app-card__cat">Juegos · Rompe Ladrillos Roguelike</div>
                 <span class="status-pill status-pill--tf">TestFlight</span>
@@ -894,10 +902,10 @@
             </div>
           </article>
 
-          <article id="app-loadrack" class="app-card">
+          <article id="app-loadrack" class="app-card" data-app-cat="utilities" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/loadrack-192.png" alt="LoadRack icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">LoadRack</h3>
                 <div class="app-card__cat">Salud y Fitness · Discos IWF y Diario Gym</div>
                 <span class="status-pill status-pill--tf">TestFlight · Herramienta Web</span>
@@ -913,10 +921,10 @@
             </div>
           </article>
 
-          <article id="app-peakdeck" class="app-card">
+          <article id="app-peakdeck" class="app-card" data-app-cat="games" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/peakdeck-192.png" alt="PeakDeck icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">PeakDeck</h3>
                 <div class="app-card__cat">Juegos · TriPeaks Vertical a Una Mano</div>
                 <span class="status-pill status-pill--tf">TestFlight · Demo Web Gratis</span>
@@ -932,10 +940,10 @@
             </div>
           </article>
 
-          <article id="app-neatloop" class="app-card">
+          <article id="app-neatloop" class="app-card" data-app-cat="utilities" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/neatloop-192.png" alt="NeatLoop icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">NeatLoop</h3>
                 <div class="app-card__cat">Estilo de vida · Limpieza Sin Culpa</div>
                 <span class="status-pill status-pill--tf">TestFlight · Generador Web</span>
@@ -951,10 +959,10 @@
             </div>
           </article>
 
-          <article id="app-retrohue" class="app-card">
+          <article id="app-retrohue" class="app-card" data-app-cat="utilities" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/retrohue-192.png" alt="RetroHue icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">RetroHue</h3>
                 <div class="app-card__cat">Foto y Video · Cámara Retro 60fps en Vivo</div>
                 <span class="status-pill status-pill--tf">TestFlight · Editor Web 1 Toque</span>
@@ -970,10 +978,10 @@
             </div>
           </article>
 
-          <article id="app-blindslot" class="app-card">
+          <article id="app-blindslot" class="app-card" data-app-cat="utilities" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/blindslot-192.png" alt="BlindSlot icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">BlindSlot</h3>
                 <div class="app-card__cat">Entretenimiento · Ranking Ciego, Torneo y Tier List</div>
                 <span class="status-pill status-pill--tf">TestFlight · Herramienta 2 Modos</span>
@@ -989,10 +997,10 @@
             </div>
           </article>
 
-          <article id="app-glazesort" class="app-card">
+          <article id="app-glazesort" class="app-card" data-app-cat="games" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/glazesort-192.png" alt="GlazeSort icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">GlazeSort</h3>
                 <div class="app-card__cat">Juegos · Puzzle de Cuentas de Cerámica Letra Grande</div>
                 <span class="status-pill status-pill--tf">TestFlight · Demo Web 30 s</span>
@@ -1008,10 +1016,10 @@
             </div>
           </article>
 
-          <article id="app-foilclash" class="app-card">
+          <article id="app-foilclash" class="app-card" data-app-cat="games" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/foilclash-192.png" alt="FoilClash icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">FoilClash</h3>
                 <div class="app-card__cat">Juegos · Sobres Foil y Auto Batalla 2×3</div>
                 <span class="status-pill status-pill--tf">Próximamente · Demo 3 Sobres</span>
@@ -1027,10 +1035,10 @@
             </div>
           </article>
 
-          <article id="app-akefuda" class="app-card">
+          <article id="app-akefuda" class="app-card" data-app-cat="games" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/akefuda-192.png" alt="AkeFuda icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">AkeFuda</h3>
                 <div class="app-card__cat">Juegos · Hanafuda Koi-Koi Con Prueba SHA-256</div>
                 <span class="status-pill status-pill--tf">Próximamente · Demo 1 Ronda</span>
@@ -1046,10 +1054,10 @@
             </div>
           </article>
 
-          <article id="app-numdraft" class="app-card">
+          <article id="app-numdraft" class="app-card" data-app-cat="utilities" data-has-tool="true">
             <div class="app-card__top">
               <img class="app-card__icon" src="/assets/icons/numdraft-192.png" alt="NumDraft icon" width="192" height="192" loading="lazy" />
-              <div>
+              <div class="app-card__meta">
                 <h3 class="app-card__title">NumDraft</h3>
                 <div class="app-card__cat">Educación · Cálculo Numérico y Tablas 4×3</div>
                 <span class="status-pill status-pill--tf">Próximamente · Test Web 2 Min</span>
@@ -1110,7 +1118,7 @@
         </div>
         <div>
           <div class="site-footer__col-title">Las 15 Apps</div>
-          <div class="site-footer__links">
+          <div class="site-footer__links site-footer__links--cols">
             <a href="/swipeclean/es/">SwipeClean</a>
             <a href="/crowngrid/es/">CrownGrid</a>
             <a href="/zeroslip/es/">ZeroSlip</a>
@@ -1130,7 +1138,7 @@
         </div>
         <div>
           <div class="site-footer__col-title">Privacidad y Contacto</div>
-          <div class="site-footer__links">
+          <div class="site-footer__links site-footer__links--cols">
             <a href="/swipeclean/privacy/">SwipeClean Privacidad</a>
             <a href="/crowngrid/privacy/">CrownGrid Privacidad</a>
             <a href="/zeroslip/privacy/">ZeroSlip Privacidad</a>
@@ -1151,11 +1159,26 @@
           </div>
         </div>
       </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Idioma</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="Selector de idioma">
+          <a href="/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <span class="is-active" aria-current="page" data-lang-current="es">Español</span>
+          <a href="/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
       <div class="site-footer__copy">
         <span>© 2026 DevLuce Studio. Todos los derechos reservados.</span>
         <span>Soporte: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
       </div>
     </div>
   </footer>
+  <script src="/studio-hub.js" defer></script>
 </body>
 </html>

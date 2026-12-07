@@ -10,12 +10,14 @@
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/foilclash/privacy/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/foilclash/ko/privacy/" />
   <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/foilclash/privacy/" />
+  <script src="/studio-lang.js"></script>
   <link rel="icon" type="image/png" href="/assets/icons/foilclash-192.png" />
   <link rel="apple-touch-icon" href="/assets/icons/foilclash-192.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" />
   <link rel="stylesheet" href="/foilclash/styles.css" />
+  <link rel="stylesheet" href="/studio-shared.css" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -33,10 +35,6 @@
         <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="Toggle color theme" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
-        <div class="lang-switch" aria-label="Language switcher">
-          <span class="is-active" aria-current="page">EN</span>
-          <a href="/foilclash/ko/privacy/" hreflang="ko" lang="ko">KO</a>
-        </div>
       </nav>
     </div>
   </header>
@@ -103,6 +101,16 @@
           <a href="/foilclash/ko/privacy/">한국어 개인정보처리방침</a>
           <a href="/foilclash/support/">Support</a>
         </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Language</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="Language switcher">
+          <span class="is-active" aria-current="page" data-lang-current="en">English</span>
+          <a href="/foilclash/ko/privacy/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+        </nav>
       </div>
       <div class="site-footer__copy">
         <span>&copy; 2026 DevLuce Studio. All rights reserved.</span>

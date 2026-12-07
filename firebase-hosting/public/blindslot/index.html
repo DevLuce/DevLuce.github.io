@@ -14,6 +14,7 @@
   <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/blindslot/de/" />
   <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/blindslot/zh-hant/" />
   <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/blindslot/" />
+  <script src="/studio-lang.js"></script>
   <link rel="icon" type="image/png" href="/assets/icons/blindslot-192.png" />
   <link rel="apple-touch-icon" href="/assets/icons/blindslot-192.png" />
   <meta property="og:type" content="website" />
@@ -38,6 +39,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Space+Mono:wght@400;700&display=swap" />
   <link rel="stylesheet" href="/blindslot/styles.css" />
+  <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -141,14 +143,6 @@
         <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="Toggle light or dark risograph theme" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
-        <div class="lang-switch" aria-label="Language switcher">
-          <span class="is-active" aria-current="page">EN</span>
-          <a href="/blindslot/ko/" hreflang="ko" lang="ko">KO</a>
-          <a href="/blindslot/ja/" hreflang="ja" lang="ja">JA</a>
-          <a href="/blindslot/es/" hreflang="es" lang="es">ES</a>
-          <a href="/blindslot/de/" hreflang="de" lang="de">DE</a>
-          <a href="/blindslot/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
-        </div>
       </nav>
     </div>
   </header>
@@ -336,12 +330,21 @@
           <a href="/">Studio Hub</a>
           <a href="/blindslot/privacy/">Privacy Policy</a>
           <a href="/blindslot/support/">Support &amp; FAQ</a>
-          <a href="/blindslot/ko/" hreflang="ko" lang="ko">한국어</a>
-          <a href="/blindslot/ja/" hreflang="ja" lang="ja">日本語</a>
-          <a href="/blindslot/es/" hreflang="es" lang="es">Español</a>
-          <a href="/blindslot/de/" hreflang="de" lang="de">Deutsch</a>
-          <a href="/blindslot/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
         </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Language</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="Language switcher">
+          <span class="is-active" aria-current="page" data-lang-current="en">English</span>
+          <a href="/blindslot/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/blindslot/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/blindslot/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/blindslot/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/blindslot/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
       </div>
       <div class="site-footer__copy">
         <span>© 2026 DevLuce Studio. All rights reserved.</span>

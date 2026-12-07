@@ -10,6 +10,7 @@
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/swipeclean/privacy/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/swipeclean/ko/privacy/" />
   <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/swipeclean/privacy/" />
+  <script src="/studio-lang.js"></script>
   <link rel="icon" type="image/png" href="/swipeclean/assets/favicon.png" />
   <link rel="apple-touch-icon" href="/swipeclean/assets/icon-192.png" />
   <meta property="og:type" content="website" />
@@ -31,6 +32,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="/swipeclean/assets/styles.css" />
+  <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -106,10 +108,6 @@
         <a href="/swipeclean/ko/">앱 소개</a>
         <a href="/swipeclean/ko/privacy/" aria-current="page">개인정보처리방침</a>
         <a href="/swipeclean/ko/support/">고객지원</a>
-        <div class="lang-switch" aria-label="언어 전환">
-          <a href="/swipeclean/privacy/" hreflang="en" lang="en">EN</a>
-          <span class="is-active" aria-current="page">KO</span>
-        </div>
       </nav>
     </div>
   </header>
@@ -256,6 +254,16 @@
           <a href="/swipeclean/privacy/">English Privacy Policy</a>
           <a href="/swipeclean/ko/support/">고객지원</a>
         </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>언어</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="언어 전환">
+          <a href="/swipeclean/privacy/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <span class="is-active" aria-current="page" data-lang-current="ko">한국어</span>
+        </nav>
       </div>
       <div class="site-footer__copy">
         <span>&copy; 2026 DevLuce. All rights reserved.</span>

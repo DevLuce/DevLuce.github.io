@@ -142,8 +142,17 @@ for (const f of textFiles) {
   }
 }
 
-// 2. Root files, exact app-ads.txt SHA-256 & required 106 HTML pages check
-for (const reqFile of ["app-ads.txt", "robots.txt", "sitemap.xml", "index.html", "studio.css"]) {
+// 2. Root files, exact app-ads.txt SHA-256 & required 156 HTML pages check
+for (const reqFile of [
+  "app-ads.txt",
+  "robots.txt",
+  "sitemap.xml",
+  "index.html",
+  "studio.css",
+  "studio-shared.css",
+  "studio-lang.js",
+  "studio-hub.js",
+]) {
   const fp = path.join(ROOT, reqFile);
   if (!fs.existsSync(fp)) {
     errors.push(`Missing required Firebase Hosting file: ${reqFile}`);
@@ -309,24 +318,45 @@ for (const file of htmlFiles) {
   }
   hreflangGraph.set(expectedCanon, pageAlts);
 
-  // 6-language switcher check on all 66 hub & app landing pages
-  if (isSixLang) {
-    const swMatch = html.match(/<div\s+class="lang-switch"[^>]*>([\s\S]*?)<\/div>/i);
+  // Shared language auto-detection script & shared stylesheet checks on ALL 156 pages
+  const headMatch = html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i);
+  if (!headMatch || !headMatch[1].includes('<script src="/studio-lang.js"></script>')) {
+    errors.push(`${rel}: missing <script src="/studio-lang.js"></script> in <head>`);
+  }
+  if (!headMatch || !headMatch[1].includes('<link rel="stylesheet" href="/studio-shared.css" />')) {
+    errors.push(`${rel}: missing <link rel="stylesheet" href="/studio-shared.css" /> in <head>`);
+  }
+
+  // Header must NOT contain .lang-switch (relocated to footer utility bar)
+  const headerMatch = html.match(/<header\b[^>]*>([\s\S]*?)<\/header>/i);
+  if (headerMatch && /class="[^"]*\blang-switch\b/i.test(headerMatch[1])) {
+    errors.push(`${rel}: <header> must not contain .lang-switch (must be in <footer>)`);
+  }
+
+  // Footer language switcher check on ALL 156 pages (6-lang on hub/app landings, EN/KO on privacy/support)
+  const footerMatch = html.match(/<footer\b[^>]*>([\s\S]*?)<\/footer>/i);
+  if (!footerMatch) {
+    errors.push(`${rel}: missing <footer>`);
+  } else {
+    const swMatch = footerMatch[1].match(/<nav\s+class="lang-switch lang-switch--footer"[^>]*>([\s\S]*?)<\/nav>/i);
     if (!swMatch) {
-      errors.push(`${rel}: missing .lang-switch`);
+      errors.push(`${rel}: missing footer .lang-switch--footer inside <footer>`);
     } else {
       const swBody = swMatch[1];
       if (!/aria-current="page"/.test(swBody)) {
-        errors.push(`${rel}: .lang-switch missing aria-current="page"`);
+        errors.push(`${rel}: footer .lang-switch missing aria-current="page"`);
       }
-      const linkMatches = [...swBody.matchAll(/<a\s+href="([^"]+)"/gi)].map((m) => m[1]);
-      if (linkMatches.length !== 5) {
-        errors.push(`${rel}: .lang-switch expected 5 alternate links, found ${linkMatches.length}`);
+      const linkMatches = [...swBody.matchAll(/<a\s+href="([^"]+)"[^>]*data-lang-choice="([^"]+)"/gi)];
+      const expectedAltCount = isSixLang ? 5 : 1;
+      if (linkMatches.length !== expectedAltCount) {
+        errors.push(`${rel}: footer .lang-switch expected ${expectedAltCount} alternate links with data-lang-choice, found ${linkMatches.length}`);
       }
-      // Verify all 6 labels appear (EN, KO, JA, ES, DE, 繁中)
-      for (const lbl of ["EN", "KO", "JA", "ES", "DE", "繁中"]) {
+      const expectedLabels = isSixLang
+        ? ["English", "한국어", "日本語", "Español", "Deutsch", "繁體中文"]
+        : ["English", "한국어"];
+      for (const lbl of expectedLabels) {
         if (!swBody.includes(`>${lbl}<`)) {
-          errors.push(`${rel}: .lang-switch missing label ${lbl}`);
+          errors.push(`${rel}: footer .lang-switch missing label ${lbl}`);
         }
       }
     }

@@ -11,8 +11,9 @@ import {
   supportPath,
   renderHreflangTags,
   renderOgLocales,
-  renderLangSwitch,
-  renderFooterLangLinks,
+  renderFooterLangBar,
+  renderStudioLangScript,
+  renderStudioSharedCss,
   pretendardLink,
 } from "./common.mjs";
 
@@ -223,6 +224,7 @@ export function renderStudyBlock(langKey) {
   <meta name="theme-color" content="#FAF7F0" />
   <link rel="canonical" href="${canon}" />
 ${renderHreflangTags("studyblock")}
+${renderStudioLangScript()}
   <link rel="icon" type="image/png" href="/assets/icons/studyblock-192.png" />
   <link rel="apple-touch-icon" href="/assets/icons/studyblock-192.png" />
   <meta property="og:type" content="website" />
@@ -242,6 +244,7 @@ ${renderOgLocales(langKey)}
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
 ${pretendardLink(langKey)}  <link rel="stylesheet" href="/studyblock/styles.css" />
+${renderStudioSharedCss()}
   <script type="application/ld+json">
 ${JSON.stringify(jsonLd, null, 2)}
   </script>
@@ -260,7 +263,6 @@ ${JSON.stringify(jsonLd, null, 2)}
         <a href="${pagePath("studyblock", langKey)}" aria-current="page">${escHtml(d.navOverview)}</a>
         <a href="${privacyPath("studyblock", langKey)}">${escHtml(U.privacy)}</a>
         <a href="${supportPath("studyblock", langKey)}">${escHtml(U.support)}</a>
-${renderLangSwitch("studyblock", langKey)}
       </nav>
     </div>
   </header>
@@ -352,11 +354,11 @@ ${d.feats.map(([ft, fb]) => `          <div class="feature-row"><h3>${escHtml(ft
         </div>
         <div class="site-footer__links">
           <a href="${hubPath(langKey)}">${escHtml(U.studioHub)}</a>
-          ${renderFooterLangLinks("studyblock", langKey)}
           <a href="${privacyPath("studyblock", langKey)}">${escHtml(U.privacyPolicy)}</a>
           <a href="${supportPath("studyblock", langKey)}">${escHtml(U.support)}</a>
         </div>
       </div>
+${renderFooterLangBar("studyblock", langKey)}
       <div class="site-footer__copy">
         <span>${escHtml(U.allRights)}</span>
         <span>${escHtml(U.contact)}: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
@@ -547,6 +549,7 @@ export function renderPipRelic(langKey) {
   <meta name="theme-color" content="#101526" />
   <link rel="canonical" href="${canon}" />
 ${renderHreflangTags("piprelic")}
+${renderStudioLangScript()}
   <link rel="icon" type="image/png" href="/assets/icons/piprelic-192.png" />
   <link rel="apple-touch-icon" href="/assets/icons/piprelic-192.png" />
   <meta property="og:type" content="website" />
@@ -566,6 +569,7 @@ ${renderOgLocales(langKey)}
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" />
 ${pretendardLink(langKey)}  <link rel="stylesheet" href="/piprelic/styles.css" />
+${renderStudioSharedCss()}
   <script type="application/ld+json">
 ${JSON.stringify(jsonLd, null, 2)}
   </script>
@@ -584,7 +588,6 @@ ${JSON.stringify(jsonLd, null, 2)}
         <a href="${pagePath("piprelic", langKey)}" aria-current="page">${escHtml(d.navOverview)}</a>
         <a href="${privacyPath("piprelic", langKey)}">${escHtml(U.privacy)}</a>
         <a href="${supportPath("piprelic", langKey)}">${escHtml(U.support)}</a>
-${renderLangSwitch("piprelic", langKey)}
       </nav>
     </div>
   </header>
@@ -656,11 +659,11 @@ ${d.feats.map(([ft, fb]) => `          <div class="feature-row"><h3>${escHtml(ft
         </div>
         <div class="site-footer__links">
           <a href="${hubPath(langKey)}">${escHtml(U.studioHub)}</a>
-          ${renderFooterLangLinks("piprelic", langKey)}
           <a href="${privacyPath("piprelic", langKey)}">${escHtml(U.privacyPolicy)}</a>
           <a href="${supportPath("piprelic", langKey)}">${escHtml(U.support)}</a>
         </div>
       </div>
+${renderFooterLangBar("piprelic", langKey)}
       <div class="site-footer__copy">
         <span>${escHtml(U.allRights)}</span>
         <span>${escHtml(U.contact)}: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
@@ -861,6 +864,7 @@ export function renderRicoFlux(langKey) {
   <meta name="theme-color" content="#0B1614" />
   <link rel="canonical" href="${canon}" />
 ${renderHreflangTags("ricoflux")}
+${renderStudioLangScript()}
   <link rel="icon" type="image/png" href="/assets/icons/ricoflux-192.png" />
   <link rel="apple-touch-icon" href="/assets/icons/ricoflux-192.png" />
   <meta property="og:type" content="website" />
@@ -880,6 +884,7 @@ ${renderOgLocales(langKey)}
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
 ${pretendardLink(langKey)}  <link rel="stylesheet" href="/ricoflux/styles.css" />
+${renderStudioSharedCss()}
   <script type="application/ld+json">
 ${JSON.stringify(jsonLd, null, 2)}
   </script>
@@ -897,7 +902,6 @@ ${JSON.stringify(jsonLd, null, 2)}
         <a href="${pagePath("ricoflux", langKey)}" aria-current="page">${escHtml(d.navOverview)}</a>
         <a href="${privacyPath("ricoflux", langKey)}">${escHtml(U.privacy)}</a>
         <a href="${supportPath("ricoflux", langKey)}">${escHtml(U.support)}</a>
-${renderLangSwitch("ricoflux", langKey)}
       </nav>
     </div>
   </header>
@@ -978,11 +982,11 @@ ${d.feats.map(([ft, fb]) => `          <div class="feature-row"><h3>${escHtml(ft
         </div>
         <div class="site-footer__links">
           <a href="${hubPath(langKey)}">${escHtml(U.studioHub)}</a>
-          ${renderFooterLangLinks("ricoflux", langKey)}
           <a href="${privacyPath("ricoflux", langKey)}">${escHtml(U.privacyPolicy)}</a>
           <a href="${supportPath("ricoflux", langKey)}">${escHtml(U.support)}</a>
         </div>
       </div>
+${renderFooterLangBar("ricoflux", langKey)}
       <div class="site-footer__copy">
         <span>${escHtml(U.allRights)}</span>
         <span>${escHtml(U.contact)}: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
