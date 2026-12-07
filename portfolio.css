@@ -195,12 +195,19 @@ button {
 .brand-link {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 9px;
+  color: var(--ink-primary);
   text-decoration: none;
   flex-shrink: 0;
+  transition: color 180ms var(--ease-out-expo);
+}
+
+.brand-link:hover {
+  color: #ffffff;
 }
 
 .brand-mark {
+  display: block;
   width: 24px;
   height: 24px;
   flex-shrink: 0;
@@ -212,7 +219,7 @@ button {
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: var(--ink-primary);
+  color: inherit;
   line-height: 1;
 }
 
@@ -276,6 +283,7 @@ button {
 
 .hero-stage {
   position: relative;
+  overflow-x: clip;
   padding-top: clamp(40px, 5.5vw, 72px);
   padding-bottom: clamp(56px, 7vw, 92px);
   border-bottom: 1px solid var(--line-subtle);
@@ -946,13 +954,28 @@ html[lang="en"] .section-title {
   gap: 10px 16px;
 }
 
+.footer-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--ink-primary);
+}
+
+.footer-mark {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
 .footer-wordmark {
   font-family: var(--font-display);
   font-size: 1.15rem;
   font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: var(--ink-primary);
+  color: inherit;
+  line-height: 1;
 }
 
 .footer-copy {
