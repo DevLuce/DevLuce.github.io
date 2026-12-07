@@ -90,6 +90,8 @@
       },
       copy: {
         ko: {
+          tagline: "네이티브의 정밀함으로 빚은 일상의 도구.",
+          iconAlt: "오늘의 마운드 앱 아이콘",
           title: "오늘의 마운드",
           liveStatus: "App Store · Google Play 출시",
           platformsInline: "iOS 17+ · Android",
@@ -129,6 +131,8 @@
           },
         },
         en: {
+          tagline: "Everyday utility built with native precision.",
+          iconAlt: "Today Mound app icon",
           title: "Today Mound",
           liveStatus: "Live on App Store & Google Play",
           platformsInline: "iOS 17+ · Android",
@@ -331,13 +335,11 @@
         "DevLuce 엄선 앱 포트폴리오. 1호 오늘의 마운드 — KBO 선발 매치업을 잠금화면 배경화면으로 자동 적용하는 앱. 2호 typik — 키를 꾹 눌러 글 다듬기·요약·장소 찾기를 실행하는 AI 키보드.",
       skipToMain: "본문으로 바로가기",
       brandSubtitle: "Selected Apps & Craft",
-      workIndex: "Selected Work",
       index: [
         { name: "오늘의 마운드", desc: "KBO 선발 매치업 잠금화면" },
         { name: "typik", desc: "꾹 눌러 부르는 AI 키보드" },
       ],
       contactLabel: "문의하기",
-      philosophy: "Selected Apps & Craft — 네이티브의 정밀함으로 빚은 일상의 도구.",
       galleryTitle: "실기기 화면",
       galleryHint: "클릭하여 크게 보기",
       galleryPrevLabel: "이전 스크린샷으로 스크롤",
@@ -356,6 +358,7 @@
         availability: "스토어",
       },
       footerCopy: "© 2026 Wonhyuk Choi · Selected Apps & Craft",
+      langSwitcherLabel: "언어 선택",
       lightboxClose: "닫기",
       lightboxPrev: "이전 화면",
       lightboxNext: "다음 화면",
@@ -366,13 +369,11 @@
         "DevLuce selected apps portfolio. #01 Today Mound turns daily KBO starting pitcher matchups into Lock Screen wallpapers. #02 typik is an AI keyboard you run with a long-press.",
       skipToMain: "Skip to main content",
       brandSubtitle: "Selected Apps & Craft",
-      workIndex: "Selected Work",
       index: [
         { name: "Today Mound", desc: "KBO matchup Lock Screens" },
         { name: "typik", desc: "The press-and-hold AI keyboard" },
       ],
       contactLabel: "Contact",
-      philosophy: "Selected Apps & Craft — Everyday utility built with native precision.",
       galleryTitle: "On-Device Screens",
       galleryHint: "Click any screen to inspect",
       galleryPrevLabel: "Scroll to previous screenshots",
@@ -391,6 +392,7 @@
         availability: "Availability",
       },
       footerCopy: "© 2026 Wonhyuk Choi · Selected Apps & Craft",
+      langSwitcherLabel: "Choose language",
       lightboxClose: "Close",
       lightboxPrev: "Previous screen",
       lightboxNext: "Next screen",
@@ -405,25 +407,73 @@
   });
 
   let currentLang = "ko";
+  let langSource = "auto";
   let lightboxWork = PORTFOLIO_WORKS[0];
   let lightboxIndex = 0;
   let lastFocusedTrigger = null;
 
-  function readSavedLang() {
+  function matchSupportedLang(tag) {
+    if (!tag || typeof tag !== "string") return null;
+    const lower = tag.trim().toLowerCase();
+    if (lower === "ko" || lower.startsWith("ko-")) return "ko";
+    if (lower === "en" || lower.startsWith("en-")) return "en";
+    return null;
+  }
+
+  function detectBrowserLang() {
+    const candidates =
+      Array.isArray(navigator.languages) && navigator.languages.length
+        ? navigator.languages
+        : navigator.language
+          ? [navigator.language]
+          : [];
+    for (let i = 0; i < candidates.length; i += 1) {
+      const hit = matchSupportedLang(candidates[i]);
+      if (hit) return hit;
+    }
+    return "en";
+  }
+
+  function resolveInitialLang() {
+    if (window.__DEVLUCE_LANG__ && matchSupportedLang(window.__DEVLUCE_LANG__.lang)) {
+      return {
+        lang: matchSupportedLang(window.__DEVLUCE_LANG__.lang),
+        source: window.__DEVLUCE_LANG__.source || "auto",
+      };
+    }
     try {
-      const saved = window.localStorage.getItem(STORAGE_KEY);
-      if (saved === "ko" || saved === "en") return saved;
+      const qp = new URLSearchParams(window.location.search).get("lang");
+      const fromQuery = matchSupportedLang(qp);
+      if (fromQuery) return { lang: fromQuery, source: "query" };
+    } catch (_) {
+      // Ignore invalid URL contexts
+    }
+    try {
+      const saved = matchSupportedLang(window.localStorage.getItem(STORAGE_KEY));
+      if (saved) return { lang: saved, source: "manual" };
     } catch (_) {
       // Ignore storage access errors in private browsing contexts
     }
-    return "ko";
+    return { lang: detectBrowserLang(), source: "auto" };
   }
 
-  function saveLang(lang) {
+  function saveManualLang(lang) {
     try {
       window.localStorage.setItem(STORAGE_KEY, lang);
     } catch (_) {
       // Ignore storage write errors
+    }
+  }
+
+  function clearLangQueryParam() {
+    try {
+      const url = new URL(window.location.href);
+      if (url.searchParams.has("lang")) {
+        url.searchParams.delete("lang");
+        window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+      }
+    } catch (_) {
+      // Ignore history API errors (e.g. file:// protocol)
     }
   }
 
@@ -511,26 +561,30 @@
     });
   }
 
-  function applyLanguage(lang) {
+  function applyLanguage(lang, source) {
     currentLang = lang === "en" ? "en" : "ko";
+    if (source) langSource = source;
     const ui = UI_COPY[currentLang];
 
     document.documentElement.lang = currentLang;
+    document.documentElement.dataset.lang = currentLang;
+    document.documentElement.dataset.langSource = langSource;
     document.title = ui.pageTitle;
 
     const descMeta = document.querySelector('meta[name="description"]');
     if (descMeta) descMeta.setAttribute("content", ui.metaDescription);
 
-    document.querySelectorAll(".lang-btn").forEach((btn) => {
+    document.querySelectorAll(".lang-option").forEach((btn) => {
       const isMatch = btn.getAttribute("data-lang") === currentLang;
       btn.setAttribute("aria-pressed", isMatch ? "true" : "false");
     });
 
+    const switcher = document.querySelector('[data-i18n-aria="langSwitcherLabel"]');
+    if (switcher) switcher.setAttribute("aria-label", ui.langSwitcherLabel);
+
     setText('[data-i18n="skipToMain"]', ui.skipToMain);
     setText('[data-i18n="brandSubtitle"]', ui.brandSubtitle);
-    setText('[data-i18n="workIndex"]', ui.workIndex);
     setText('[data-i18n="contactLabel"]', ui.contactLabel);
-    setText('[data-i18n="philosophy"]', ui.philosophy);
 
     ui.index.forEach((entry, idx) => {
       setText('[data-i18n="index.' + idx + '.name"]', entry.name);
@@ -652,30 +706,54 @@
   }
 
   function init() {
-    // Language switchers
-    document.querySelectorAll(".lang-btn").forEach((btn) => {
+    // Manual language switcher (footer utility area)
+    document.querySelectorAll(".lang-option").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const nextLang = btn.getAttribute("data-lang");
-        if (nextLang === "ko" || nextLang === "en") {
-          saveLang(nextLang);
-          applyLanguage(nextLang);
-        }
+        const nextLang = matchSupportedLang(btn.getAttribute("data-lang"));
+        if (!nextLang) return;
+        saveManualLang(nextLang);
+        clearLangQueryParam();
+        applyLanguage(nextLang, "manual");
       });
     });
 
-    // Gallery horizontal scroll buttons, one pair per case study
+    // Follow OS/browser language changes automatically when no manual override is saved
+    window.addEventListener("languagechange", () => {
+      if (langSource !== "auto") return;
+      const nextLang = detectBrowserLang();
+      if (nextLang !== currentLang) {
+        applyLanguage(nextLang, "auto");
+      }
+    });
+
+    // Gallery horizontal scroll buttons + boundary disabled states + edge masks
     document.querySelectorAll("[data-work]").forEach((root) => {
       const track = root.querySelector("[data-gallery-track]");
       const prevBtn = root.querySelector("[data-gallery-prev]");
       const nextBtn = root.querySelector("[data-gallery-next]");
       if (!track || !prevBtn || !nextBtn) return;
-      const scrollStep = () => Math.max(260, Math.round(track.clientWidth * 0.72));
+
+      const syncGalleryControls = () => {
+        const maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
+        const atStart = track.scrollLeft <= 2;
+        const atEnd = maxScroll <= 2 || track.scrollLeft >= maxScroll - 2;
+        prevBtn.disabled = atStart;
+        nextBtn.disabled = atEnd;
+        track.classList.toggle("is-scrollable-start", !atStart);
+        track.classList.toggle("is-scrollable-end", !atEnd);
+      };
+
+      const scrollStep = () => Math.max(240, Math.round(track.clientWidth * 0.72));
       prevBtn.addEventListener("click", () => {
         track.scrollBy({ left: -scrollStep(), behavior: "smooth" });
       });
       nextBtn.addEventListener("click", () => {
         track.scrollBy({ left: scrollStep(), behavior: "smooth" });
       });
+
+      track.addEventListener("scroll", syncGalleryControls, { passive: true });
+      window.addEventListener("resize", syncGalleryControls, { passive: true });
+      syncGalleryControls();
     });
 
     // Lightbox triggers (hero triptych + gallery)
@@ -690,6 +768,7 @@
     const lbClose = document.getElementById("lightbox-close");
     const lbPrev = document.getElementById("lightbox-prev");
     const lbNext = document.getElementById("lightbox-next");
+    const lbFocusables = [lbClose, lbPrev, lbNext].filter(Boolean);
 
     if (lbClose) lbClose.addEventListener("click", closeLightbox);
     if (lbPrev) lbPrev.addEventListener("click", () => stepLightbox(-1));
@@ -709,15 +788,31 @@
         stepLightbox(-1);
       } else if (event.key === "ArrowRight") {
         stepLightbox(1);
+      } else if (event.key === "Tab" && lbFocusables.length) {
+        const first = lbFocusables[0];
+        const last = lbFocusables[lbFocusables.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
       }
     });
 
     initWorkTracking();
 
-    const initialLang = readSavedLang();
-    if (initialLang !== "ko") {
-      applyLanguage(initialLang);
+    const resolved = resolveInitialLang();
+    langSource = resolved.source;
+    if (resolved.lang !== "ko") {
+      applyLanguage(resolved.lang, resolved.source);
+    } else {
+      document.documentElement.lang = "ko";
+      document.documentElement.dataset.lang = "ko";
+      document.documentElement.dataset.langSource = resolved.source;
     }
+    delete document.documentElement.dataset.i18nPending;
   }
 
   if (document.readyState === "loading") {

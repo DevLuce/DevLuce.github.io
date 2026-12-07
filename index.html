@@ -6,6 +6,66 @@
   <title>DevLuce — 오늘의 마운드 · typik · Selected Apps &amp; Craft</title>
   <meta name="description" content="DevLuce 엄선 앱 포트폴리오. 1호 오늘의 마운드 — KBO 선발 매치업을 잠금화면 배경화면으로 자동 적용하는 앱. 2호 typik — 키를 꾹 눌러 글 다듬기·요약·장소 찾기를 실행하는 AI 키보드.">
   <meta name="theme-color" content="#08101c">
+  <script>
+    (function () {
+      var key = "devluce_portfolio_lang";
+      function matchLang(tag) {
+        if (!tag || typeof tag !== "string") return null;
+        var lower = tag.trim().toLowerCase();
+        if (lower === "ko" || lower.indexOf("ko-") === 0) return "ko";
+        if (lower === "en" || lower.indexOf("en-") === 0) return "en";
+        return null;
+      }
+      var lang = null;
+      var source = "auto";
+      try {
+        var qp = new URLSearchParams(window.location.search).get("lang");
+        var fromQuery = matchLang(qp);
+        if (fromQuery) {
+          lang = fromQuery;
+          source = "query";
+        }
+      } catch (_) {}
+      if (!lang) {
+        try {
+          var saved = matchLang(window.localStorage.getItem(key));
+          if (saved) {
+            lang = saved;
+            source = "manual";
+          }
+        } catch (_) {}
+      }
+      if (!lang) {
+        var list = [];
+        if (Array.isArray(navigator.languages) && navigator.languages.length) {
+          list = navigator.languages;
+        } else if (navigator.language) {
+          list = [navigator.language];
+        }
+        for (var i = 0; i < list.length; i++) {
+          var hit = matchLang(list[i]);
+          if (hit) {
+            lang = hit;
+            break;
+          }
+        }
+        if (!lang) lang = "en";
+        source = "auto";
+      }
+      var root = document.documentElement;
+      root.lang = lang;
+      root.dataset.lang = lang;
+      root.dataset.langSource = source;
+      window.__DEVLUCE_LANG__ = { lang: lang, source: source };
+      if (lang !== "ko") {
+        root.dataset.i18nPending = "true";
+        window.setTimeout(function () {
+          delete root.dataset.i18nPending;
+        }, 700);
+      }
+    })();
+  </script>
+  <noscript><style>html[data-i18n-pending] body { opacity: 1 !important; }</style></noscript>
   <link rel="canonical" href="https://devluce.github.io/">
 
   <!-- Open Graph -->
@@ -149,11 +209,8 @@
       </div>
 
       <div class="masthead-controls">
-        <span class="work-index-pill" aria-hidden="true"><span data-i18n="workIndex">Selected Work</span> · <span data-work-current>01</span><span class="work-index-total"> / 02</span></span>
-        <div class="lang-toggle" role="group" aria-label="Language switcher">
-          <button type="button" class="lang-btn" data-lang="ko" aria-pressed="true">KR</button>
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
-        </div>
+        <span class="work-folio" aria-hidden="true"><span data-work-current>01</span><span class="work-index-total"> / 02</span></span>
+        <span class="controls-divider" aria-hidden="true"></span>
         <a class="contact-link" href="mailto:whchoi000@gmail.com" data-i18n="contactLabel">문의하기</a>
       </div>
     </div>
@@ -163,7 +220,7 @@
     <!-- Selected Work Index -->
     <nav class="work-index" aria-label="Selected work">
       <div class="container work-index-inner">
-        <a class="work-index-item" href="#top" data-work-link="today-mound">
+        <a class="work-index-item" href="#top" data-work-link="today-mound" aria-current="true">
           <span class="work-index-num">01</span>
           <img class="work-index-icon" src="assets/portfolio/today-mound/icon-192.png" alt="" width="192" height="192" decoding="async">
           <span class="work-index-name" data-i18n="index.0.name">오늘의 마운드</span>
@@ -186,8 +243,6 @@
     <section class="hero-stage" id="top" aria-labelledby="work-title">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="philosophy-line" data-i18n="philosophy">Selected Apps &amp; Craft — 네이티브의 정밀함으로 빚은 일상의 도구.</p>
-
           <div class="app-identity">
             <div class="app-icon-frame">
               <picture>
@@ -199,6 +254,7 @@
                   width="512"
                   height="512"
                   decoding="async"
+                  data-i18n-alt="work.iconAlt"
                 >
               </picture>
             </div>
@@ -214,6 +270,8 @@
               </div>
             </div>
           </div>
+
+          <p class="work-tagline" data-i18n="work.tagline">네이티브의 정밀함으로 빚은 일상의 도구.</p>
 
           <p class="work-summary" data-i18n="work.summary">매일 달라지는 KBO 정규시즌 선발 투수 매치업을 잠금화면과 홈화면 배경화면으로 자동 생성·적용하는 네이티브 앱입니다. 로그인 없이 즉시 미리보고, Apple 단축어 자동화로 매일 아침 새로운 마운드를 맞이하세요.</p>
 
@@ -401,41 +459,19 @@
 
         <div class="craft-grid">
           <article class="craft-column">
-            <div class="craft-header">
-              <span class="craft-index">01</span>
-              <svg class="craft-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="6" y="2.5" width="12" height="19" rx="3"/>
-                <path d="M10 6h4"/>
-                <circle cx="12" cy="14" r="2.5"/>
-              </svg>
-            </div>
+            <span class="craft-index" aria-hidden="true">01</span>
             <h3 class="craft-title" data-i18n="pillar.0.title">매일 자동 선발 매치업 잠금화면</h3>
             <p class="craft-body" data-i18n="pillar.0.body">KBO 정규시즌 경기 일정과 양 팀 선발 투수 매치업을 매일 자동 반영합니다. 구단별 홈·원정 유니폼 스타일, 상대 선발 와펜, 선발 미정·우천 취소·휴식일 최애 선수 순환까지 빠짐없이 설계했습니다.</p>
           </article>
 
           <article class="craft-column">
-            <div class="craft-header">
-              <span class="craft-index">02</span>
-              <svg class="craft-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 3l8 4.5-8 4.5-8-4.5L12 3z"/>
-                <path d="M4 12l8 4.5 8-4.5"/>
-                <path d="M4 16.5L12 21l8-4.5"/>
-              </svg>
-            </div>
+            <span class="craft-index" aria-hidden="true">02</span>
             <h3 class="craft-title" data-i18n="pillar.1.title">Apple 단축어 · App Intents 원탭 자동화</h3>
             <p class="craft-body" data-i18n="pillar.1.body">회원가입이나 로그인 없이 기본 배경화면 생성과 미리보기를 즉시 사용할 수 있습니다. App Intents와 Apple 단축어를 연결해 매일 아침 원하는 시각에 잠금화면이 자동으로 갱신됩니다.</p>
           </article>
 
           <article class="craft-column">
-            <div class="craft-header">
-              <span class="craft-index">03</span>
-              <svg class="craft-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M4 7h16"/>
-                <path d="M4 12h16"/>
-                <path d="M4 17h10"/>
-                <circle cx="18" cy="17" r="2"/>
-              </svg>
-            </div>
+            <span class="craft-index" aria-hidden="true">03</span>
             <h3 class="craft-title" data-i18n="pillar.2.title">네이티브 크래프트와 실시간 백엔드</h3>
             <p class="craft-body" data-i18n="pillar.2.body">iOS SwiftUI와 Android Kotlin · Jetpack Compose 네이티브로 구현하고, Firebase Cloud Functions와 Firestore로 실시간 선발 데이터와 오늘의 응원 운세·선수 배경 해금을 안정적으로 뒷받침합니다.</p>
           </article>
@@ -490,8 +526,6 @@
       <section class="hero-stage" aria-labelledby="typik-title">
         <div class="container hero-grid hero-grid--reverse">
           <div class="hero-copy">
-            <p class="philosophy-line" data-i18n="work.tagline">꾹 눌러 부르는, 나만의 AI 키보드.</p>
-
             <div class="app-identity">
               <div class="app-icon-frame">
                 <picture>
@@ -520,6 +554,8 @@
                 </div>
               </div>
             </div>
+
+            <p class="work-tagline" data-i18n="work.tagline">꾹 눌러 부르는, 나만의 AI 키보드.</p>
 
             <p class="work-summary" data-i18n="work.summary">매일 쓰는 키에 자주 쓰는 기능을 연결하는 AI 키보드입니다. 톡 누르면 글자를 입력하고, 꾹 누르면 내가 지정한 글 다듬기 · 페르소나 변환 · 3줄 요약 · 장소 찾기가 쓰던 입력창에서 바로 실행됩니다.</p>
 
@@ -702,39 +738,19 @@
 
           <div class="craft-grid">
             <article class="craft-column">
-              <div class="craft-header">
-                <span class="craft-index">01</span>
-                <svg class="craft-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="3" y="6" width="18" height="12" rx="2.5"/>
-                  <path d="M7 10h.01M11 10h.01M15 10h.01M9 14h6"/>
-                </svg>
-              </div>
+              <span class="craft-index" aria-hidden="true">01</span>
               <h4 class="craft-title" data-i18n="pillar.0.title">톡 누르면 입력, 꾹 누르면 실행</h4>
               <p class="craft-body" data-i18n="pillar.0.body">키마다 원하는 기능을 연결해 길게 누르는 순간 실행합니다. 글 다듬기는 톤과 강도를 고르고, 페르소나 변환은 상대에 맞는 말투로 바꾸며, 3줄 요약과 카카오맵 장소 찾기 결과를 쓰던 입력창에 바로 넣습니다.</p>
             </article>
 
             <article class="craft-column">
-              <div class="craft-header">
-                <span class="craft-index">02</span>
-                <svg class="craft-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="5" y="10.5" width="14" height="10" rx="2.5"/>
-                  <path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/>
-                  <path d="M12 14.5v2"/>
-                </svg>
-              </div>
+              <span class="craft-index" aria-hidden="true">02</span>
               <h4 class="craft-title" data-i18n="pillar.1.title">입력은 기기에, 전송은 실행할 때만</h4>
               <p class="craft-body" data-i18n="pillar.1.body">평소 키 입력은 서버로 보내지 않습니다. AI 기능을 직접 실행할 때만 대상 글과 선택한 옵션을 전송하고, 빠른 입력 · 계산기 · 텍스트 변환 · 클립보드 기록은 기기 안에서 처리합니다. 마지막으로 전송한 내용은 앱 설정에서 확인할 수 있습니다.</p>
             </article>
 
             <article class="craft-column">
-              <div class="craft-header">
-                <span class="craft-index">03</span>
-                <svg class="craft-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M12 3l8 4.5-8 4.5-8-4.5L12 3z"/>
-                  <path d="M4 12l8 4.5 8-4.5"/>
-                  <path d="M4 16.5L12 21l8-4.5"/>
-                </svg>
-              </div>
+              <span class="craft-index" aria-hidden="true">03</span>
               <h4 class="craft-title" data-i18n="pillar.2.title">네이티브 키보드와 엣지 백엔드</h4>
               <p class="craft-body" data-i18n="pillar.2.body">iOS는 SwiftUI 호스트 앱과 키보드 익스텐션, Android는 Kotlin · Jetpack Compose와 InputMethodService로 구현했습니다. Cloudflare Workers · Hono 백엔드가 프롬프트와 모델을 서버에서 관리하고, Durable Objects로 기기별 사용량을 집계합니다.</p>
             </article>
@@ -790,8 +806,19 @@
         <span class="footer-wordmark">DevLuce</span>
         <p class="footer-copy" data-i18n="footerCopy">© 2026 Wonhyuk Choi · Selected Apps &amp; Craft</p>
       </div>
-      <div class="footer-links">
+      <div class="footer-utility">
         <a class="footer-email" href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        <span class="footer-sep" aria-hidden="true"></span>
+        <div class="lang-switcher" role="group" aria-label="언어 선택" data-i18n-aria="langSwitcherLabel">
+          <svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9.5"/>
+            <path d="M2.5 12h19"/>
+            <path d="M12 2.5a14.5 14.5 0 0 1 0 19 14.5 14.5 0 0 1 0-19z"/>
+          </svg>
+          <button type="button" class="lang-option" data-lang="ko" lang="ko" aria-pressed="true">한국어</button>
+          <span class="lang-slash" aria-hidden="true">/</span>
+          <button type="button" class="lang-option" data-lang="en" lang="en" aria-pressed="false">English</button>
+        </div>
       </div>
     </div>
   </footer>
