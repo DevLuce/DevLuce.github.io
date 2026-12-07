@@ -47,6 +47,7 @@ const APP_SLUGS = [
   "akefuda",
   "numdraft",
   "notegrand",
+  "reelyn",
 ];
 
 const LANG_SEGS = [
@@ -70,7 +71,8 @@ const ZEROSLIP_UNIMPLEMENTED_RE = /(home\s+screen\s+widget|홈\s*화면\s*위젯
 const AKEFUDA_4PLUS_RE = /\b(sake|alcohol|liquor|bet|gamble|wager|slot|casino|chip|cash|jackpot|gacha)\b/i;
 const NUMDRAFT_521_RE = /\b(SPI|GMAT|GRE|GSAT|SHL|SAT|PSAT|NCS)\b/i;
 const NOTEGRAND_521_RE = /(\b(?:Rhodes|Steinway|Yamaha|Fender|ABRSM|Trinity|Simply\s+Piano|Yousician|Tenuto|Flowkey|Skoove|Trill|Perfect\s+Ear|Earpeggio)\b|로즈(?!우드)|ローズ(?!ウッド))/i;
-const STUDIO_PROMO_COPY_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|免費|구독\s*없음|엔지니어링\s*원칙|공예|정직한|#principles)/i;
+const REELYN_521_RE = /(\b(?:Fishing\s+Clash|Ace\s+Fishing|Creatures\s+of\s+the\s+Deep|Fishing\s+and\s+Life|Rapala|Shimano|Daiwa|Bass\s+Pro|Dredge|Dave\s+the\s+Diver|Kovea|Nautica|Animal\s+Crossing|Webfishing)\b|捕魚機|博弈|贏金幣|轉盤)/i;
+const STUDIO_PROMO_COPY_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|免費|구독\s*없음|엔지니어링\s*원칙|공예|정직한|만듦새|#principles)/i;
 const XSS_RE = /innerHTML|outerHTML|insertAdjacentHTML|document\.write/i;
 
 const errors = [];
@@ -135,6 +137,9 @@ for (const f of textFiles) {
   }
   if ((rel.startsWith("notegrand/") || HUB_PAGES.includes(rel)) && NOTEGRAND_521_RE.test(content)) {
     errors.push(`Forbidden NoteGrand third-party trademark found in firebase-hosting/public/${rel}`);
+  }
+  if ((rel.startsWith("reelyn/") || HUB_PAGES.includes(rel)) && REELYN_521_RE.test(content)) {
+    errors.push(`Forbidden Reelyn Apple 5.2.1 trademark or gambling term found in firebase-hosting/public/${rel}`);
   }
   if (SIX_LANG_PAGE_SET.has(rel) && STUDIO_PROMO_COPY_RE.test(content)) {
     errors.push(`Forbidden promo/principles copy found in firebase-hosting/public/${rel}`);
@@ -447,6 +452,7 @@ for (const file of htmlFiles) {
       val.startsWith("akefuda://") ||
       val.startsWith("numdraft://") ||
       val.startsWith("notegrand://") ||
+      val.startsWith("reelyn://") ||
       val.startsWith("#")
     ) {
       continue;
@@ -575,6 +581,8 @@ for (const relJs of [
   "numdraft/numdraft-ui.js",
   "notegrand/notegrand-audio.js",
   "notegrand/notegrand-ui.js",
+  "reelyn/reelyn-engine.js",
+  "reelyn/reelyn-ui.js",
 ]) {
   const jsPath = path.join(ROOT, relJs);
   if (!fs.existsSync(jsPath)) {
@@ -601,7 +609,7 @@ if (!ghIndex.includes('<link rel="canonical" href="https://devluce.github.io/">'
 if (!ghIndex.includes("https://apps.apple.com/kr/app/id6799967025")) {
   errors.push("Root index.html missing Today Mound App Store URL");
 }
-if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|FAQPage)/i.test(ghIndex)) {
+if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|FAQPage)/i.test(ghIndex)) {
   errors.push("Root index.html must not expose factory/legacy app slugs or FAQPage");
 }
 const ghRobots = fs.readFileSync(path.join(REPO_ROOT, "robots.txt"), "utf8").trim();
@@ -624,7 +632,7 @@ if (!fs.existsSync(ghSitemapPath)) {
   if (!ghSitemap.includes("<loc>https://devluce.github.io/</loc>")) {
     errors.push("Root sitemap.xml missing https://devluce.github.io/");
   }
-  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand)/i.test(ghSitemap)) {
+  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn)/i.test(ghSitemap)) {
     errors.push("Root sitemap.xml must not include legacy or factory app paths");
   }
 }

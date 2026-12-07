@@ -7,18 +7,19 @@ export const SCREEN_MANIFEST = JSON.parse(
   fs.readFileSync(path.join(__dirname, "screen-manifest.json"), "utf8")
 );
 
-export const HERO_FEATURED_SLUGS = ["notegrand", "akefuda", "numdraft", "retrohue", "foilclash"];
+export const HERO_FEATURED_SLUGS = ["reelyn", "notegrand", "akefuda", "numdraft", "retrohue"];
 
 export const BENTO_FLAGSHIP_SLUGS = [
+  "reelyn",
   "notegrand",
-  "akefuda",
   "numdraft",
   "retrohue",
+  "akefuda",
   "foilclash",
-  "glazesort",
 ];
 
 export const WORKBENCH_TOOL_SLUGS = [
+  "reelyn",
   "notegrand",
   "numdraft",
   "akefuda",
@@ -32,6 +33,7 @@ export const WORKBENCH_TOOL_SLUGS = [
 ];
 
 export const STUDIO_ORDER_SLUGS = [
+  "reelyn",
   "notegrand",
   "numdraft",
   "akefuda",
@@ -52,6 +54,22 @@ export const STUDIO_ORDER_SLUGS = [
 
 /** Per-app signature visual tokens & structural metadata (exact spec §5-1) */
 export const APP_V3_META = {
+  reelyn: {
+    name: "Reelyn",
+    catGroup: "games",
+    hasTool: true,
+    wideWorkbench: false,
+    workbenchTheme: "dark",
+    bg: "#0B2838",
+    surface: "#13384C",
+    accent: "#D4A853",
+    accentInk: "#0B1D29",
+    ink: "#F5F2EB",
+    inkMuted: "#B2CEDB",
+    isDark: true,
+    bentoSpan: "7",
+    status: "testflight",
+  },
   notegrand: {
     name: "NoteGrand",
     catGroup: "utilities",
@@ -65,7 +83,7 @@ export const APP_V3_META = {
     ink: "#FAF6EF",
     inkMuted: "#DAC6C9",
     isDark: true,
-    bentoSpan: "7",
+    bentoSpan: "5",
     status: "testflight",
   },
   numdraft: {
@@ -97,7 +115,7 @@ export const APP_V3_META = {
     ink: "#F6F3EA",
     inkMuted: "#C2D3C8",
     isDark: true,
-    bentoSpan: "5",
+    bentoSpan: "6",
     status: "testflight",
   },
   foilclash: {
@@ -314,11 +332,11 @@ export const STUDIO_UI = {
     indexTitle: "Studio Index",
     indexPreviewHint: "Hover or focus an app to preview its screen",
     filterAria: "Filter apps by category",
-    filterAll: "All (16)",
-    filterTools: "Web Tools (10)",
-    filterGames: "Games (7)",
+    filterAll: "All (17)",
+    filterTools: "Web Tools (11)",
+    filterGames: "Games (8)",
     filterUtil: "Utilities & Study (9)",
-    filterCount: "Showing {n} of 16",
+    filterCount: "Showing {n} of 17",
     tagWebTool: "Web Tool",
     tagGame: "Game",
     tagStudy: "Study",
@@ -368,11 +386,11 @@ export const STUDIO_UI = {
     indexTitle: "스튜디오 전체 인덱스",
     indexPreviewHint: "항목에 마우스를 올리면 실제 앱 화면이 표시됩니다",
     filterAria: "카테고리별 앱 필터",
-    filterAll: "전체 (16)",
-    filterTools: "웹 도구 (10)",
-    filterGames: "게임 (7)",
+    filterAll: "전체 (17)",
+    filterTools: "웹 도구 (11)",
+    filterGames: "게임 (8)",
     filterUtil: "유틸리티·학습 (9)",
-    filterCount: "16개 중 {n}개 표시",
+    filterCount: "17개 중 {n}개 표시",
     tagWebTool: "웹 도구",
     tagGame: "게임",
     tagStudy: "학습",
@@ -422,11 +440,11 @@ export const STUDIO_UI = {
     indexTitle: "スタジオ全一覧",
     indexPreviewHint: "項目にカーソルを合わせると実画面を表示します",
     filterAria: "カテゴリーで絞り込み",
-    filterAll: "すべて (16)",
-    filterTools: "Webツール (10)",
-    filterGames: "ゲーム (7)",
+    filterAll: "すべて (17)",
+    filterTools: "Webツール (11)",
+    filterGames: "ゲーム (8)",
     filterUtil: "ツール・学習 (9)",
-    filterCount: "全16件中 {n}件表示",
+    filterCount: "全17件中 {n}件表示",
     tagWebTool: "Webツール",
     tagGame: "ゲーム",
     tagStudy: "学習",
@@ -476,11 +494,11 @@ export const STUDIO_UI = {
     indexTitle: "Índice del estudio",
     indexPreviewHint: "Pasa el cursor sobre una app para ver su pantalla",
     filterAria: "Filtrar apps por categoría",
-    filterAll: "Todas (16)",
-    filterTools: "Web Tools (10)",
-    filterGames: "Juegos (7)",
+    filterAll: "Todas (17)",
+    filterTools: "Web Tools (11)",
+    filterGames: "Juegos (8)",
     filterUtil: "Utilidades y Estudio (9)",
-    filterCount: "{n} de 16 apps",
+    filterCount: "{n} de 17 apps",
     tagWebTool: "Herramienta web",
     tagGame: "Juego",
     tagStudy: "Estudio",
@@ -530,11 +548,11 @@ export const STUDIO_UI = {
     indexTitle: "Studio-Index",
     indexPreviewHint: "Zeile fokussieren oder hovern für die echte Bildschirmvorschau",
     filterAria: "Apps nach Kategorie filtern",
-    filterAll: "Alle (16)",
-    filterTools: "Web-Tools (10)",
-    filterGames: "Spiele (7)",
+    filterAll: "Alle (17)",
+    filterTools: "Web-Tools (11)",
+    filterGames: "Spiele (8)",
     filterUtil: "Tools & Lernen (9)",
-    filterCount: "{n} von 16 Apps",
+    filterCount: "{n} von 17 Apps",
     tagWebTool: "Web-Tool",
     tagGame: "Spiel",
     tagStudy: "Lernen",
@@ -584,11 +602,11 @@ export const STUDIO_UI = {
     indexTitle: "工作室完整索引",
     indexPreviewHint: "游標移至項目即可預覽實機介面",
     filterAria: "依分類篩選 App",
-    filterAll: "全部 (16)",
-    filterTools: "網頁工具 (10)",
-    filterGames: "遊戲 (7)",
+    filterAll: "全部 (17)",
+    filterTools: "網頁工具 (11)",
+    filterGames: "遊戲 (8)",
     filterUtil: "工具與學習 (9)",
-    filterCount: "顯示 {n} / 16 款",
+    filterCount: "顯示 {n} / 17 款",
     tagWebTool: "網頁工具",
     tagGame: "遊戲",
     tagStudy: "學習",
@@ -627,6 +645,74 @@ export const STUDIO_UI = {
  * - features: 3 concise [title, body] highlights for Band D
  */
 export const APP_V3_COPY = {
+  reelyn: {
+    en: {
+      short: "Portrait one-hand tension reel fishing & 60-species marine atlas.",
+      toolLine: "60-second HTML5 Canvas casting & brass tension reel demo with 9:16 PNG export.",
+      heroLead: "Cast with one thumb across twilight waters, scan underwater sonar, control live brass reel tension, and record 60 marine species.",
+      captions: ["Twilight horizon & underwater sonar stage", "Live 240° brass tension reel fight", "Brass Ruler catch sheet & S-Rank seal", "5 waters & 60-species natural history atlas"],
+      features: [
+        ["One-Hand Tension Reel", "Hold to charge your cast, tap on the sonar bite, and hold or release to keep Bezier line tension inside the 25–75% emerald sweet spot."],
+        ["5 Waters & 60 Marine Species", "Explore Coastal Bay, Coral Reef, Twilight Breakwater, Abyssal Trench, and Misty Fjord across Dawn, Dusk, Night, and Rain."],
+        ["Brass Ruler Cards & Fair Tackle", "Measure catches in cm/kg or in/lb, export 9:16 Brass Ruler trophy PNGs, and upgrade 15 rods, reels, and lures with catch coins."],
+      ],
+    },
+    ko: {
+      short: "세로 한 손으로 던지고 장력 릴을 감는 60종 바다 어류 도감.",
+      toolLine: "황혼 수면·수중 소나에서 바로 즐기는 60초 HTML5 Canvas 장력 릴 데모.",
+      heroLead: "황혼 해수면과 수중 소나 단면, 실시간 황동 장력 릴, 5대 해역 60종 자연사 어류 도감을 세로 한 화면에 담았습니다.",
+      captions: ["황혼 해수면 & 수중 소나 릴링 스테이지", "실시간 240° 황동 장력 아크 파이팅", "황동 실측 눈금자 어획 트로피 시트", "5대 해역 × 60종 자연사 어류 도감"],
+      features: [
+        ["세로 한 손 장력 릴 손맛", "원형 황동 릴 버튼을 홀드·릴리즈하며 베지어 낚싯줄과 25~75% 안전 구간을 유지해 5종 어류 파이팅 패턴을 공략합니다."],
+        ["5대 해역 · 4종 날씨 · 60종 도감", "연안 만부터 심해 해구, 안개 피오르까지 새벽·황혼·밤·비 환경에 따라 출몰하는 60종 어류와 데일리 5투 시드를 기록합니다."],
+        ["황동 계측자 & 온디바이스 음향", "cm/kg·in/lb 실측 9:16 트로피 카드 PNG 저장, 물보라·릴 라쳇 클릭 오디오, 포획 코인 조구실과 로컬 JSON 백업을 지원합니다."],
+      ],
+    },
+    ja: {
+      short: "縦持ち片手の張力リール操作で集める5海域60種の自然史魚図鑑。",
+      toolLine: "黄昏海面と水中ソナーで遊べる60秒HTML5 Canvas張力リール体験。",
+      heroLead: "黄昏の海面と水中ソナー断面、リアルタイムの真鍮テンションリール、5海域60種の魚図鑑を縦持ち片手にまとめました。",
+      captions: ["黄昏海面と水中ソナー断面ステージ", "240°真鍮張力アークとファイト操作", "真鍮メジャー実測トロフィーシート", "5海域×60種の自然史魚図鑑"],
+      features: [
+        ["片手ワンタッチ張力リール", "真鍮リールを押して巻く・離して緩める操作で、ベジェ釣糸のしなりと25〜75%適正ゾーンを保ち5種のファイトAIに挑みます。"],
+        ["5海域・4天候・60種の魚図鑑", "沿岸の湾から深海海溝、霧のフィヨルドまで夜明け・黄昏・夜・雨で変化する60種と毎日5投の潮流シードを収録しました。"],
+        ["真鍮メジャー＆端末内音響", "cm/kg・in/lb切替の9:16トロフィーPNG保存、端末内合成の水音＆リールクリック音、釣果コイン釣具強化とJSONバックアップに対応。"],
+      ],
+    },
+    es: {
+      short: "Pesca vertical con carrete de tensión a una mano y guía de 60 peces.",
+      toolLine: "Demo HTML5 Canvas de 60 s con sonar submarino, tensión en vivo y PNG 9:16.",
+      heroLead: "Lanza con un pulgar sobre aguas al atardecer, lee el sonar submarino, controla la tensión del carrete de latón y registra 60 especies marinas.",
+      captions: ["Horizonte al atardecer y sonar submarino", "Arco de tensión en vivo de 240°", "Tarjeta de captura con regla de latón", "5 aguas y guía natural de 60 especies"],
+      features: [
+        ["Carrete de tensión con 1 mano", "Mantén pulsado para lanzar y recoger, suelta para dar hilo y mantén la tensión en la zona verde del 25–75 % frente a 5 patrones de lucha."],
+        ["5 aguas, 4 climas y 60 especies", "Explora bahía costera, arrecife, espigón, fosa abisal y fiordo en amanecer, atardecer, noche y lluvia con reto diario de 5 lances."],
+        ["Regla de latón y audio local", "Mide en cm/kg o in/lb, exporta tarjetas trofeo 9:16 PNG y mejora 15 cañas, carretes y señuelos con monedas de captura."],
+      ],
+    },
+    de: {
+      short: "Einhand-Rollenangeln im Hochformat & Naturkunde-Atlas mit 60 Arten.",
+      toolLine: "60-Sekunden-HTML5-Canvas-Demo mit Unterwasser-Sonar, Rolle & 9:16 PNG.",
+      heroLead: "Wirf mit einem Daumen am Dämmerungshorizont aus, lies das Unterwasser-Sonar, steuere die Messing-Spannungsrolle und sammle 60 Meeresfische.",
+      captions: ["Dämmerungshorizont und Unterwasser-Sonar", "Live-240°-Spannungsbogen im Drill", "Fangkarte mit kalibriertem Messinglineal", "5 Gewässer und 60-Arten-Fischatlas"],
+      features: [
+        ["Einhand-Spannungsrolle", "Halten zum Auswerfen und Einholen, Loslassen zum Schnurgeben – halte die Bézier-Schnur bei 5 Kampfmustern im grünen 25–75-%-Bereich."],
+        ["5 Gewässer, 4 Wetterlagen, 60 Arten", "Erkunde Küstenbucht, Korallenriff, Mole, Tiefseegraben und Nebelfjord bei Morgen, Dämmerung, Nacht und Regen samt täglicher 5-Wurf-Challenge."],
+        ["Messinglineal & lokales Audio", "Miss in cm/kg oder in/lb, speichere 9:16-Trophäenkarten als PNG und verbessere 15 Ruten, Rollen und Köder über Fangmünzen."],
+      ],
+    },
+    "zh-hant": {
+      short: "直式單手張力捲線釣魚與 5 大海域 60 種自然海洋魚類圖鑑。",
+      toolLine: "60 秒 HTML5 Canvas 單手甩竿、水下聲納與黃銅張力捲線網頁體驗。",
+      heroLead: "結合黃昏海面、水下聲納剖面、即時黃銅張力捲線器與 5 大海域 60 種自然魚類圖鑑的直式單手釣魚體驗。",
+      captions: ["黃昏海面與水下聲納剖面舞台", "即時 240° 黃銅張力弧搏魚手感", "黃銅量尺實測漁獲紀錄卡", "5 大海域 × 60 種自然魚類圖鑑"],
+      features: [
+        ["直式單手張力捲線", "長按圓形黃銅捲線鈕蓄力甩竿，搏魚時按住收線、放開出線，將貝茲釣線維持在 25–75% 綠色安全區對抗 5 種搏魚 AI。"],
+        ["5 大海域・4 種天候・60 種圖鑑", "隨黎明、黃昏、夜晚與雨天探索 5 大海洋棲地，蒐集 60 種向量魚類並挑戰每日 5 竿潮汐種子。"],
+        ["黃銅量尺紀念卡與本機音效", "支援 cm/kg 與 in/lb 切換、9:16 黃銅量尺 PNG 匯出、本機合成水聲棘輪音效、漁獲金幣釣具升級與 JSON 備份。"],
+      ],
+    },
+  },
   notegrand: {
     en: {
       short: "Sight-reading, intervals & chords on a 1-octave 3D grand piano.",

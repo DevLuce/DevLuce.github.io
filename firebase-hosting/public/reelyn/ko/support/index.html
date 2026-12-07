@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reelyn 고객지원 — 장력 릴 · 60종 도감 · 백업 안내</title>
+  <meta name="description" content="Reelyn 사용 안내 및 고객지원: 세로 한 손 장력 릴 조작, 5대 해역 60종 자연사 어류 도감, 단위·릴 위치 전환, 로컬 JSON 백업." />
+  <meta name="theme-color" content="#0B2838" />
+  <link rel="canonical" href="https://devluce-studio.web.app/reelyn/ko/support/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/reelyn/support/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/reelyn/ko/support/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/reelyn/support/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Hahmlet:wght@700&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="/reelyn/styles.css" />
+  <link rel="stylesheet" href="/studio-shared.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/reelyn/ko/">
+        <img class="brand__icon" src="/assets/icons/reelyn-192.png" alt="Reelyn 앱 아이콘" width="192" height="192" />
+        <span>Reelyn</span>
+        <span class="brand__tag">TIDE ATLAS</span>
+      </a>
+      <nav class="nav-links" aria-label="Reelyn 탐색">
+        <a href="/ko/">스튜디오 허브</a>
+        <a href="/reelyn/ko/">60초 웹 데모</a>
+        <a href="/reelyn/ko/privacy/">개인정보처리방침</a>
+        <a href="/reelyn/ko/support/" aria-current="page">고객지원</a>
+        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="테마 전환" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container container--prose">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <ol>
+          <li><a href="/ko/">홈</a></li>
+          <li><a href="/reelyn/ko/">Reelyn</a></li>
+          <li><span aria-current="page">고객지원</span></li>
+        </ol>
+      </nav>
+
+      <section class="section">
+        <h1>Reelyn 고객지원 &amp; 사용 안내</h1>
+        <p class="lead">버전 1.0.0 &middot; 오프라인 세로 릴 낚시 도감 &middot; DevLuce Studio</p>
+
+        <div class="callout callout--tide">
+          <strong>출시 현황 (출시 예정 · TestFlight):</strong> Reelyn은 현재 iOS 및 Android 출시를 준비 중입니다. <a href="/reelyn/ko/">60초 HTML5 Canvas 웹 데모</a>에서 황혼 해수면과 수중 소나 단면, 실시간 황동 장력 릴, 9:16 트로피 카드 PNG 저장을 바로 체험할 수 있습니다.
+        </div>
+
+        <div class="callout">
+          <strong>직접 문의 이메일:</strong> <a href="mailto:whchoi000@gmail.com?subject=Reelyn%20%EB%AC%B8%EC%9D%98"><strong>whchoi000@gmail.com</strong></a>
+          <div class="app-bridge__actions" style="margin-top:14px;">
+            <a class="btn btn--brass" href="mailto:whchoi000@gmail.com?subject=Reelyn%20%EB%AC%B8%EC%9D%98">이메일 문의하기</a>
+            <a class="btn" href="/reelyn/ko/privacy/">개인정보처리방침</a>
+          </div>
+        </div>
+
+        <h2>주요 사용 안내</h2>
+        <div class="guide-list">
+          <article class="guide-item">
+            <h3>세로 한 손 원터치 캐스팅과 장력 릴은 어떻게 조작하나요?</h3>
+            <p>하단 원형 황동 릴 버튼을 길게 눌러 파워 아크를 채우고 떼면 표층·중층·심층으로 캐스팅됩니다. 수중 소나에 어군이 접근해 입질이 오면 원탭으로 챔질하고, 이후 홀드로 감고 떼며 풀어 에메랄드 안전 구간(25~75%)을 유지하세요.</p>
+          </article>
+          <article class="guide-item">
+            <h3>5대 해역과 조구실 15종 장비는 어떻게 해금하나요?</h3>
+            <p>연안 만, 산호초, 황혼 방파제, 심해 해구, 안개 피오르 5대 해역과 낚싯대 5종·릴 5종·루어 5종 모두 오프라인 플레이로 얻는 포획 코인과 도감 달성 종수만으로 해금할 수 있습니다.</p>
+          </article>
+          <article class="guide-item">
+            <h3>단위(cm/kg ↔ in/lb)와 왼손·오른손 릴 위치를 바꿀 수 있나요?</h3>
+            <p>네. 항해 일지 및 환경 설정 콘솔에서 미터법(cm/kg)과 야드파운드법(in/lb)을 1탭으로 전환하고, 황동 릴 버튼 위치도 중앙·오른손·왼손 엄지에 맞춰 변경할 수 있습니다.</p>
+          </article>
+          <article class="guide-item">
+            <h3>60종 도감과 S-Rank 기록은 어떻게 백업하나요?</h3>
+            <p>Reelyn 앱 설정에서 <strong>로컬 JSON 백업 내보내기 / 복원</strong> 기능을 사용하면 계정 없이도 60종 도감 발견 기록, 최대 크기 기록, 조구 업그레이드, 데일리 5투 연속 출석 기록을 기기 간에 안전하게 이전할 수 있습니다.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand"><svg class="v3-footer__mark" width="18" height="18" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>Reelyn · DevLuce App Studio</div>
+        <div class="site-footer__links">
+          <a href="/ko/">스튜디오 허브</a>
+          <a href="/reelyn/ko/">60초 웹 데모</a>
+          <a href="/reelyn/support/">English Support</a>
+          <a href="/reelyn/ko/privacy/">개인정보처리방침</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>언어</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="언어 전환">
+          <a href="/reelyn/support/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <span class="is-active" aria-current="page" data-lang-current="ko">한국어</span>
+        </nav>
+      </div>
+      <div class="site-footer__copy">
+        <span>&copy; 2026 DevLuce Studio. All rights reserved.</span>
+        <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/reelyn/reelyn-ui.js"></script>
+</body>
+</html>

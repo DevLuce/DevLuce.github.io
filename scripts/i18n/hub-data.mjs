@@ -81,7 +81,9 @@ export function renderHubPage(langKey) {
   const U = UI_COMMON[langKey];
   const langObj = LANG_MAP[langKey];
   const canonUrl = fullUrl("", langKey);
-  const ogImg = `${SITE_ORIGIN}/assets/screens/notegrand-s1.webp`;
+  const firstHero = HERO_FEATURED_SLUGS[0];
+  const firstScreen = SCREEN_MANIFEST[firstHero].screens[0];
+  const ogImg = `${SITE_ORIGIN}${firstScreen.src}`;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -136,8 +138,6 @@ export function renderHubPage(langKey) {
   };
 
   // Band 1: Hero 5-App Living Hardware Stage
-  const firstHero = HERO_FEATURED_SLUGS[0];
-  const firstScreen = SCREEN_MANIFEST[firstHero].screens[0];
   const prevHero = HERO_FEATURED_SLUGS[HERO_FEATURED_SLUGS.length - 1];
   const nextHero = HERO_FEATURED_SLUGS[1];
   const prevScreen = SCREEN_MANIFEST[prevHero].screens[0];
@@ -309,8 +309,8 @@ ${JSON.stringify(jsonLd, null, 2)}
       </a>
       <nav class="v3-nav" aria-label="${escHtml(M.navAria)}">
         <a class="v3-nav__link v3-nav__link--desktop" href="#featured">${escHtml(UI.navFeatured)}</a>
-        <a class="v3-nav__link" href="#workbench">${escHtml(UI.navWorkbench)} <span class="v3-nav__num tabular">10</span></a>
-        <a class="v3-nav__link" href="#index">${escHtml(UI.navIndex)} <span class="v3-nav__num tabular">16</span></a>
+        <a class="v3-nav__link" href="#workbench">${escHtml(UI.navWorkbench)} <span class="v3-nav__num tabular">${WORKBENCH_TOOL_SLUGS.length}</span></a>
+        <a class="v3-nav__link" href="#index">${escHtml(UI.navIndex)} <span class="v3-nav__num tabular">${STUDIO_ORDER_SLUGS.length}</span></a>
       </nav>
     </div>
   </header>
@@ -400,7 +400,7 @@ ${workbenchHtml}
               <button type="button" class="filter-pill" data-filter="games" aria-pressed="false">${escHtml(UI.filterGames)}</button>
               <button type="button" class="filter-pill" data-filter="utilities" aria-pressed="false">${escHtml(UI.filterUtil)}</button>
             </div>
-            <span class="filter-count tabular" data-portfolio-count data-count-template="${escHtml(UI.filterCount)}" aria-live="polite">${escHtml(UI.filterCount.replace("{n}", "16"))}</span>
+            <span class="filter-count tabular" data-portfolio-count data-count-template="${escHtml(UI.filterCount)}" aria-live="polite">${escHtml(UI.filterCount.replace("{n}", String(STUDIO_ORDER_SLUGS.length)))}</span>
           </div>
         </div>
 

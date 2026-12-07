@@ -167,6 +167,10 @@ html[lang="zh-Hant"] .hub-hero__copy h1 {
   --stage-tint: #261015;
 }
 
+.hardware-stage[data-active-app="reelyn"] {
+  --stage-glow: rgba(245, 158, 107, 0.30);
+  --stage-tint: #0E2E42;
+}
 .hardware-stage[data-active-app="notegrand"] {
   --stage-glow: rgba(226, 180, 85, 0.28);
   --stage-tint: #2A1218;

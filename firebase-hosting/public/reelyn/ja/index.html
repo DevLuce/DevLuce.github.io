@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reelyn — 縦持ち片手・張力リール釣り＆60種自然史魚図鑑</title>
+  <meta name="description" content="黄昏の海面と水中ソナー断面、リアルタイム張力リールで5海域60種の魚を釣り上げる縦持ち片手オフライン釣り図鑑。ブラウザで60秒キャスト体験が可能。" />
+  <meta name="theme-color" content="#0B2838" />
+  <link rel="canonical" href="https://devluce-studio.web.app/reelyn/ja/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/reelyn/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/reelyn/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/reelyn/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/reelyn/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/reelyn/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/reelyn/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/reelyn/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Reelyn — 縦持ち片手・張力リール釣り＆60種自然史魚図鑑" />
+  <meta property="og:description" content="黄昏海面と水中ソナー、真鍮テンションリール操作をブラウザで60秒体験し、9:16真鍮メジャートロフィーPNGを保存できます。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/reelyn/ja/" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/reelyn.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Reelyn — 縦持ち片手・張力リール釣り＆60種自然史魚図鑑" />
+  <meta name="twitter:description" content="黄昏の海面と水中ソナー断面、リアルタイム張力リールで5海域60種の魚を釣り上げる縦持ち片手オフライン釣り図鑑。ブラウザで60秒キャスト体験が可能。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/reelyn.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Zen+Old+Mincho:wght@700&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" />
+  <link rel="stylesheet" href="/reelyn/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/reelyn/#app",
+      "name": "Reelyn — 釣り・オフライン魚図鑑",
+      "alternateName": "Reelyn: Cozy Fishing & Atlas",
+      "operatingSystem": "iOS, Android",
+      "applicationCategory": "GameApplication",
+      "url": "https://devluce-studio.web.app/reelyn/ja/",
+      "image": "https://devluce-studio.web.app/assets/icons/reelyn.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Reelyn（com.devluce.reelyn）は、縦持ち片手でキャストし、リアルタイム張力リールで5海域60種の海洋魚を集めるオフライン釣りシミュレーター兼自然史魚図鑑アプリ（iOS・Android）です。60fpsの黄昏海面と水中ソナー断面を1画面に収め、円形の真鍮リールを押して巻く・離して緩めるシンプルな親指操作で25〜75%の適正テンションを保ちます。ベジェ釣糸のしなり、張力連動の振動、端末内合成の水しぶき＆リールクリック音、5種の魚ファイトAIを搭載。夜明け・黄昏・夜・雨で変化する5海域60種の実測サイズ（cm/kg・in/lb）やSランク記録、釣果コインによる15種の釣具強化、毎日5投の潮流シード、9:16真鍮メジャートロフィーカード保存、ローカルJSONバックアップに対応しています。"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/reelyn/#webdemo",
+      "name": "Reelyn 60秒ブラウザ片手キャスト＆張力リール体験",
+      "url": "https://devluce-studio.web.app/reelyn/ja/",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Client-side 60-second HTML5 Canvas one-hand casting, underwater sonar bite detection, and live tension reel loop synced with deterministic mulberry32 seeds",
+        "Real-time 25-75% emerald tension gauge with Coastal Bay species and metric/imperial ruler measurement",
+        "Instant 1080x1920 9:16 Brass Ruler trophy card PNG export with Web Audio splash and brass ratchet cues",
+        "6-language support (en, ko, ja, es, de, zh-Hant) with zero login required"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="reelyn">
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ja/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/reelyn-192.png" alt="" width="192" height="192" />
+          <span>Reelyn</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Reelyn navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Webツール</a>
+        <a class="v3-nav__link" href="#screens">画面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">主な機能</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/reelyn/support/">サポート</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="黄昏海面／深海ダーク切替" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="reelyn">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/reelyn-192.png" alt="Reelyn app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Reelyn</h1>
+          <p class="v3-app-hero__lead">黄昏の海面と水中ソナー断面、リアルタイムの真鍮テンションリール、5海域60種の魚図鑑を縦持ち片手にまとめました。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Webツールを開く</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/reelyn/support/">TestFlight・サポート</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6言語</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/reelyn-s1.webp" alt="Reelyn main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">インタラクティブWebツール</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="reelyn-demo" class="tide-shell" data-lang="ja">
+          <div class="tide-bar">
+            <div class="tide-meta">
+              <span class="tide-title">60秒 沿岸の湾 張力リール体験</span>
+              <span class="pill pill--brass tabular" data-role="seed-badge">2026-12-08</span>
+              <span class="pill tabular" data-role="timer-badge">60.0s</span>
+              <span class="pill pill--emerald tabular" data-role="catch-badge">0</span>
+            </div>
+            <div class="tide-controls">
+              <button type="button" class="btn btn--sm" data-role="new-seed-btn">新しい潮流シード</button>
+            </div>
+          </div>
+
+          <div class="console-strip">
+            <div class="console-group" role="group" aria-label="天候">
+              <span class="console-label">天候</span>
+              <button type="button" class="chip-btn is-active" data-weather="dusk" aria-pressed="true">黄昏</button>
+              <button type="button" class="chip-btn" data-weather="dawn" aria-pressed="false">夜明け</button>
+              <button type="button" class="chip-btn" data-weather="night" aria-pressed="false">夜</button>
+              <button type="button" class="chip-btn" data-weather="rain" aria-pressed="false">雨</button>
+            </div>
+            <div class="console-group" role="group" aria-label="単位">
+              <span class="console-label">単位</span>
+              <button type="button" class="chip-btn is-active" data-unit="metric" aria-pressed="true">cm / kg</button>
+              <button type="button" class="chip-btn" data-unit="imperial" aria-pressed="false">in / lb</button>
+              <button type="button" class="chip-btn is-active" data-role="sound-btn" aria-pressed="true">音響</button>
+            </div>
+          </div>
+
+          <div class="water-stage">
+            <div class="canvas-frame">
+              <canvas class="reelyn-canvas" data-role="stage-canvas" width="720" height="450" aria-label="Reelyn 60秒ブラウザ片手キャスト＆張力リール体験"></canvas>
+              <div class="canvas-cue" data-role="canvas-cue" data-state="default" aria-live="polite"></div>
+            </div>
+
+            <div class="reel-dock">
+              <div class="telemetry-box">
+                <span class="telemetry-kicker">残り距離</span>
+                <span class="telemetry-val tabular" data-role="dist-val">--</span>
+                <span class="telemetry-sub" data-role="dist-sub"></span>
+              </div>
+
+              <button type="button" class="brass-reel-btn" data-role="reel-btn" data-phase="idle">
+                <span class="brass-reel-btn__main" data-role="reel-main">Hold</span>
+                <span class="brass-reel-btn__sub" data-role="reel-sub">HOLD</span>
+              </button>
+
+              <div class="telemetry-box telemetry-box--right">
+                <span class="telemetry-kicker">ライン張力</span>
+                <span class="telemetry-val tabular" data-role="tens-val">0%</span>
+                <div class="tension-track" aria-hidden="true">
+                  <div class="tension-track__sweet"></div>
+                  <div class="tension-track__fill" data-role="tens-fill"></div>
+                </div>
+                <span class="telemetry-sub" data-role="tens-sub"></span>
+              </div>
+            </div>
+
+            <p class="reel-hint" data-role="reel-hint"></p>
+          </div>
+
+          <div class="trophy-panel" data-role="trophy-panel" hidden aria-live="polite">
+            <div class="field-card">
+              <div class="brass-ruler" aria-hidden="true">
+                <span>0</span><span>20</span><span>40</span><span>60</span><span>80</span><span>100cm</span>
+              </div>
+              <div class="field-card__body">
+                <div class="field-card__head">
+                  <div>
+                    <h3 class="field-card__species" data-role="trophy-species"></h3>
+                    <p class="field-card__stamp" data-role="trophy-stamp"></p>
+                  </div>
+                  <div class="rank-seal">
+                    <span class="rank-seal__tier" data-role="rank-tier">S</span>
+                    <span class="rank-seal__sub" data-role="rank-sub">S-RANK</span>
+                  </div>
+                </div>
+                <div class="trophy-kpis" data-role="trophy-kpis"></div>
+                <div class="catch-ledger" data-role="catch-ledger"></div>
+                <div class="trophy-actions">
+                  <button type="button" class="btn btn--brass" data-role="png-btn">9:16 トロフィー PNG 保存</button>
+                  <button type="button" class="btn btn--ocean" data-role="cast-again-btn">もう一度投げる</button>
+                  <button type="button" class="btn btn--outline-dark" data-role="copy-link-btn">潮流シードURLコピー</button>
+                </div>
+                <p class="trophy-bridge">釣果を真鍮メジャーに記録しました。Reelyn アプリで 5 海域・60 種の魚図鑑、毎日 5 投の潮流チャレンジ、タックル強化をオフラインで楽しめます。</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Reelyn の実画面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--4">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/reelyn-s1.webp" alt="Reelyn — 黄昏海面と水中ソナー断面ステージ" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">黄昏海面と水中ソナー断面ステージ</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/reelyn-s2.webp" alt="Reelyn — 240°真鍮張力アークとファイト操作" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">240°真鍮張力アークとファイト操作</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/reelyn-s3.webp" alt="Reelyn — 真鍮メジャー実測トロフィーシート" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">真鍮メジャー実測トロフィーシート</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/reelyn-s4.webp" alt="Reelyn — 5海域×60種の自然史魚図鑑" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">5海域×60種の自然史魚図鑑</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">主な機能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>片手ワンタッチ張力リール</h3>
+            <p>真鍮リールを押して巻く・離して緩める操作で、ベジェ釣糸のしなりと25〜75%適正ゾーンを保ち5種のファイトAIに挑みます。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>5海域・4天候・60種の魚図鑑</h3>
+            <p>沿岸の湾から深海海溝、霧のフィヨルドまで夜明け・黄昏・夜・雨で変化する60種と毎日5投の潮流シードを収録しました。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>真鍮メジャー＆端末内音響</h3>
+            <p>cm/kg・in/lb切替の9:16トロフィーPNG保存、端末内合成の水音＆リールクリック音、釣果コイン釣具強化とJSONバックアップに対応。</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/notegrand/ja/">
+            <span class="v3-next-link__label">次のアプリ</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/notegrand-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>NoteGrand</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/reelyn/privacy/">プライバシーポリシー</a>
+            <a href="/reelyn/support/">サポート</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Reelyn · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">縦持ち片手の張力リール操作で集める5海域60種の自然史魚図鑑。</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/ja/">スタジオハブ</a>
+          <a href="/reelyn/privacy/">プライバシーポリシー</a>
+          <a href="/reelyn/support/">サポート</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>言語</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="言語切替">
+          <a href="/reelyn/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/reelyn/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <span class="is-active" aria-current="page" data-lang-current="ja">日本語</span>
+          <a href="/reelyn/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/reelyn/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/reelyn/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/reelyn/reelyn-engine.js"></script>
+  <script src="/reelyn/reelyn-ui.js"></script>
+</body>
+</html>
