@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NoteGrand 고객지원 — 1옥타브 건반 · 6개국 음계 · 백업 안내</title>
+  <meta name="description" content="NoteGrand 사용 안내 및 고객지원: 1옥타브 3D 피아노 건반, 도레미·C-D-E·독일 H 음계 전환, A4 440/442Hz 조율, JSON 백업." />
+  <meta name="theme-color" content="#261015" />
+  <link rel="canonical" href="https://devluce-studio.web.app/notegrand/ko/support/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/notegrand/support/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/notegrand/ko/support/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/notegrand/support/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/png" href="/assets/icons/notegrand-192.png" />
+  <link rel="apple-touch-icon" href="/assets/icons/notegrand-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Gowun+Batang:wght@700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="/notegrand/styles.css" />
+  <link rel="stylesheet" href="/studio-shared.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/notegrand/ko/">
+        <img class="brand__icon" src="/assets/icons/notegrand-192.png" alt="NoteGrand 앱 아이콘" width="192" height="192" />
+        <span>NoteGrand</span>
+        <span class="brand__tag">PIANO EAR</span>
+      </a>
+      <nav class="nav-links" aria-label="NoteGrand 탐색">
+        <a href="/ko/">스튜디오 허브</a>
+        <a href="/notegrand/ko/">1분 청음·초견 진단</a>
+        <a href="/notegrand/ko/privacy/">개인정보처리방침</a>
+        <a href="/notegrand/ko/support/" aria-current="page">고객지원</a>
+        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="테마 전환" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container container--prose">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <ol>
+          <li><a href="/ko/">홈</a></li>
+          <li><a href="/notegrand/ko/">NoteGrand</a></li>
+          <li><span aria-current="page">고객지원</span></li>
+        </ol>
+      </nav>
+
+      <section class="section">
+        <h1>NoteGrand 고객지원 &amp; 사용 안내</h1>
+        <p class="lead">버전 1.0.0 &middot; 오프라인 온디바이스 오디오 &middot; DevLuce Studio</p>
+
+        <div class="callout callout--felt">
+          <strong>출시 현황 (출시 예정 · TestFlight):</strong> NoteGrand는 현재 iOS 및 Android 출시를 준비 중입니다. <a href="/notegrand/ko/">1분 5문항 Web Audio 웹 진단</a>에서 순백 SVG 오선지, 1옥타브 3D 건반, 6개국 음계 전환, 9:16 콘서트 성적표 PNG 저장을 바로 체험할 수 있습니다.
+        </div>
+
+        <div class="callout">
+          <strong>직접 문의 이메일:</strong> <a href="mailto:whchoi000@gmail.com?subject=NoteGrand%20%EB%AC%B8%EC%9D%98"><strong>whchoi000@gmail.com</strong></a>
+          <div class="app-bridge__actions" style="margin-top:14px;">
+            <a class="btn btn--brass" href="mailto:whchoi000@gmail.com?subject=NoteGrand%20%EB%AC%B8%EC%9D%98">이메일 문의하기</a>
+            <a class="btn" href="/notegrand/ko/privacy/">개인정보처리방침</a>
+          </div>
+        </div>
+
+        <h2>주요 사용 안내</h2>
+        <div class="guide-list">
+          <article class="guide-item">
+            <h3>1옥타브 3D 피아노 건반의 흑건 판정과 자동 옥타브 팔로우는 어떻게 동작하나요?</h3>
+            <p>터치 좌표를 5개 흑건 영역에서 먼저 판정한 뒤 7개 백건에 매핑해 세로 한 손 입력 시 인접 건반 오탭을 줄입니다. 문제 음역에 맞춰 C3·C4·C5 옥타브로 자동 전환되며, 설정에서 1.5옥타브 레이아웃도 선택할 수 있습니다.</p>
+          </article>
+          <article class="guide-item">
+            <h3>도레미, C-D-E, 독일 전통 H 음계 표기는 어떻게 전환하나요?</h3>
+            <p>로즈우드 튜닝 콘솔(또는 웹 진단 상단 음계 바)에서 도레미, C-D-E, Do-Re-Mi, ドレミ, 독일 H(B=시♭, H=시♮)를 1탭으로 전환하면 건반 라벨, 정답 해설, 성적표에 즉시 반영됩니다.</p>
+          </article>
+          <article class="guide-item">
+            <h3>마이크 권한이나 인터넷 연결이 필요한가요?</h3>
+            <p>아니요. 모바일 앱의 0ms 폴리포닉 PCM 오디오와 브라우저 진단의 Web Audio API 피아노 합성음 모두 기기 내부에서 오프라인으로 동작하며 마이크 권한을 요청하지 않습니다.</p>
+          </article>
+          <article class="guide-item">
+            <h3>약점 히트맵과 데일리 콘서트 기록은 어떻게 백업하나요?</h3>
+            <p>NoteGrand 모바일 앱 설정에서 <strong>로컬 JSON 백업 내보내기 / 복원</strong> 기능을 사용하면 계정 없이도 정확도 통계, 오답 복습 큐, 월간 캘린더 스탬프를 안전하게 이전할 수 있습니다.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">NoteGrand · DevLuce App Studio</div>
+        <div class="site-footer__links">
+          <a href="/ko/">스튜디오 허브</a>
+          <a href="/notegrand/ko/">1분 청음·초견 진단</a>
+          <a href="/notegrand/support/">English Support</a>
+          <a href="/notegrand/ko/privacy/">개인정보처리방침</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>언어</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="언어 전환">
+          <a href="/notegrand/support/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <span class="is-active" aria-current="page" data-lang-current="ko">한국어</span>
+        </nav>
+      </div>
+      <div class="site-footer__copy">
+        <span>&copy; 2026 DevLuce Studio. All rights reserved.</span>
+        <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/notegrand/notegrand-ui.js"></script>
+</body>
+</html>

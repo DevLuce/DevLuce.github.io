@@ -20,61 +20,61 @@ import {
 const HUB_FILTER_UI = {
   en: {
     aria: "Filter apps by category",
-    all: "All (15)",
-    tools: "Web Tools (9)",
+    all: "All (16)",
+    tools: "Web Tools (10)",
     games: "Games (7)",
-    utilities: "Utilities & Study (8)",
-    count: "Showing {n} of 15",
+    utilities: "Utilities & Study (9)",
+    count: "Showing {n} of 16",
     heroCtaTools: "Open Web Tools",
     heroCtaApps: "Browse Apps",
   },
   ko: {
     aria: "카테고리별 앱 필터",
-    all: "전체 (15)",
-    tools: "웹 도구 (9)",
+    all: "전체 (16)",
+    tools: "웹 도구 (10)",
     games: "게임 (7)",
-    utilities: "유틸리티·학습 (8)",
-    count: "15개 중 {n}개 표시",
+    utilities: "유틸리티·학습 (9)",
+    count: "16개 중 {n}개 표시",
     heroCtaTools: "웹 도구 보기",
     heroCtaApps: "전체 앱 보기",
   },
   ja: {
     aria: "カテゴリー別アプリ絞り込み",
-    all: "すべて (15)",
-    tools: "Webツール (9)",
+    all: "すべて (16)",
+    tools: "Webツール (10)",
     games: "ゲーム (7)",
-    utilities: "ツール・学習 (8)",
-    count: "全15件中 {n}件表示",
+    utilities: "ツール・学習 (9)",
+    count: "全16件中 {n}件表示",
     heroCtaTools: "Webツールを見る",
-    heroCtaApps: "全15アプリを見る",
+    heroCtaApps: "全16アプリを見る",
   },
   es: {
     aria: "Filtrar apps por categoría",
-    all: "Todas (15)",
-    tools: "Herramientas (9)",
+    all: "Todas (16)",
+    tools: "Herramientas (10)",
     games: "Juegos (7)",
-    utilities: "Utilidades y Estudio (8)",
-    count: "{n} de 15 apps",
+    utilities: "Utilidades y Estudio (9)",
+    count: "{n} de 16 apps",
     heroCtaTools: "Ver herramientas",
-    heroCtaApps: "Ver las 15 apps",
+    heroCtaApps: "Ver las 16 apps",
   },
   de: {
     aria: "Apps nach Kategorie filtern",
-    all: "Alle (15)",
-    tools: "Web-Tools (9)",
+    all: "Alle (16)",
+    tools: "Web-Tools (10)",
     games: "Spiele (7)",
-    utilities: "Tools & Lernen (8)",
-    count: "{n} von 15 Apps",
+    utilities: "Tools & Lernen (9)",
+    count: "{n} von 16 Apps",
     heroCtaTools: "Web-Tools öffnen",
-    heroCtaApps: "Alle 15 Apps",
+    heroCtaApps: "Alle 16 Apps",
   },
   "zh-hant": {
     aria: "依分類篩選 App",
-    all: "全部 (15)",
-    tools: "網頁工具 (9)",
+    all: "全部 (16)",
+    tools: "網頁工具 (10)",
     games: "遊戲 (7)",
-    utilities: "工具與學習 (8)",
-    count: "顯示 {n} / 15 款",
+    utilities: "工具與學習 (9)",
+    count: "顯示 {n} / 16 款",
     heroCtaTools: "網頁工具",
     heroCtaApps: "瀏覽全部 App",
   },
@@ -82,25 +82,25 @@ const HUB_FILTER_UI = {
 
 const HUB_LOCALE = {
   en: {
-    title: "DevLuce App Studio — 15 Mobile Apps & 9 Web Tools",
-    desc: "15 iOS and Android apps and 9 browser tools built by DevLuce Studio for everyday tasks, study, fitness, and offline games.",
-    ogDesc: "15 iOS and Android apps and 9 interactive browser tools built by DevLuce Studio.",
-    twDesc: "15 iOS & Android apps and 9 browser tools built by DevLuce.",
+    title: "DevLuce App Studio — 16 Mobile Apps & 10 Web Tools",
+    desc: "16 iOS and Android apps and 10 browser tools built by DevLuce Studio for everyday tasks, study, music ear training, fitness, and offline games.",
+    ogDesc: "16 iOS and Android apps and 10 interactive browser tools built by DevLuce Studio.",
+    twDesc: "16 iOS & Android apps and 10 browser tools built by DevLuce.",
     navAria: "Primary navigation",
     navTools: "Web Tools",
     navApps: "All Apps",
     navSupport: "Support",
     heroH1: "Mobile apps & web tools.",
-    heroLead: "15 iOS & Android apps and 9 browser tools built by DevLuce.",
+    heroLead: "16 iOS & Android apps and 10 browser tools built by DevLuce.",
     dossier: [
-      ["15 Apps", "iOS & Android"],
-      ["9 Tools", "Run in browser"],
+      ["16 Apps", "iOS & Android"],
+      ["10 Tools", "Run in browser"],
       ["6 Languages", "EN · KO · JA · ES · DE · 繁中"],
       ["Offline", "On-device data"],
     ],
-    catalogHead: "All 15 Apps",
+    catalogHead: "All 16 Apps",
     toolsH2: "Web Tools",
-    toolsSub: "9 interactive browser tools and demos running the same engines as the apps.",
+    toolsSub: "10 interactive browser tools and demos running the same engines as the apps.",
     spotlights: {
       loadrack: {
         badge: "Interactive Web Calculator",
@@ -156,9 +156,15 @@ const HUB_LOCALE = {
         desc: "Test your speed across 5 deterministic mulberry32 quantitative & 4×3 data-table questions with a live translucent finger scratchpad (35% ghost ink), 60s pace ruler, instant percentile, and 9:16 Swiss score card PNG export.",
         cta: "Start 2-Min Check",
       },
+      notegrand: {
+        badge: "1-Min Web Audio Piano Check · 6 Notations",
+        title: "NoteGrand — Sight-Reading, Intervals & Chords",
+        desc: "Take a 1-minute 5-question browser diagnostic with on-device Web Audio piano synthesis (zero mic access), SVG treble/bass staves, clickable 1-octave keys, German H notation, and 9:16 recital score card PNG export.",
+        cta: "Start 1-Min Ear Check",
+      },
     },
-    portfolioH2: "All 15 Apps",
-    portfolioSub: "Utilities, study timers, fitness logs, camera tools, and offline games for iOS and Android.",
+    portfolioH2: "All 16 Apps",
+    portfolioSub: "Utilities, study timers, music ear training, fitness logs, camera tools, and offline games for iOS and Android.",
     statusLive: "LIVE · iOS & Android",
     statusReview: "Store Review",
     statusTf: "TestFlight",
@@ -171,6 +177,7 @@ const HUB_LOCALE = {
     statusTfFoil: "Coming Soon · 3-Pack Web Demo",
     statusTfAke: "Coming Soon · 1-Round Web Demo",
     statusTfNum: "Coming Soon · 2-Min Web Check",
+    statusTfNote: "Coming Soon · 1-Min Web Audio Check",
     openPage: "Official Page",
     tryTool: "Open Web Tool",
     playDemo: "Play Web Demo",
@@ -181,6 +188,7 @@ const HUB_LOCALE = {
     openFoil: "Open 3 Foil Packs",
     openAke: "Play 1-Round Koi-Koi",
     openNum: "Take 2-Min Speed Check",
+    openNote: "Open 1-Min Ear Check",
     apps: {
       swipeclean: {
         appName: "SwipeClean: Photo Cleaner",
@@ -192,7 +200,7 @@ const HUB_LOCALE = {
         appName: "CrownGrid: Daily Logic Puzzle",
         chip: "LIVE · Logic Puzzle",
         cat: "Games · Daily Region Logic Puzzle",
-        desc: "Daily 1-minute Queens logic puzzle with verified unique solutions, 6-step deduction hints, spoiler-free share cards, and zero-account friend time duels. Live now on App Store and Google Play.",
+        desc: "Daily 1-minute Queens logic puzzle with verified unique solutions, 6-step deduction hints, spoiler-safe share cards, and zero-account friend time duels. Live now on App Store and Google Play.",
       },
       zeroslip: {
         appName: "ZeroSlip — No-Buy Receipt",
@@ -272,31 +280,37 @@ const HUB_LOCALE = {
         cat: "Education · Numerical & Data Aptitude Drills",
         desc: "Zero-account offline numerical reasoning, logic & 4×3 data-table trainer with a 1-tap translucent finger scratchpad (35% ghost ink), 10-category × 32-variant verified math engine, 60s pace ruler, weakness heatmap, and zero mid-drill ads.",
       },
+      notegrand: {
+        appName: "NoteGrand: Sight Read & Ear",
+        chip: "1-Min Piano Ear",
+        cat: "Education · Sight-Reading, Intervals & Chords",
+        desc: "Offline concert rosewood sight-reading, 12-semitone interval & triad/7th chord ear studio with a portrait 1-octave 3D piano keyboard, crisp SVG staves, 0ms polyphonic audio (A4 440/442 Hz), 6-language notation including German H, and zero mic access.",
+      },
     },
-    footerTagline: "15 iOS and Android apps, 9 browser tools, privacy policies, and direct support.",
-    footerColApps: "All 15 Apps",
+    footerTagline: "16 iOS and Android apps, 10 browser tools, privacy policies, and direct support.",
+    footerColApps: "All 16 Apps",
     footerColPrivacy: "Privacy & Contact",
   },
   ko: {
-    title: "DevLuce App Studio — 모바일 앱 15종 & 웹 도구 9종",
-    desc: "DevLuce의 iOS·Android 모바일 앱 15종과 브라우저에서 바로 쓰는 웹 도구 9종.",
-    ogDesc: "iOS·Android 모바일 앱 15종과 브라우저에서 바로 실행하는 웹 도구 9종.",
-    twDesc: "iOS·Android 모바일 앱 15종과 브라우저 웹 도구 9종.",
+    title: "DevLuce App Studio — 모바일 앱 16종 & 웹 도구 10종",
+    desc: "DevLuce의 iOS·Android 모바일 앱 16종과 브라우저에서 바로 쓰는 웹 도구 10종.",
+    ogDesc: "iOS·Android 모바일 앱 16종과 브라우저에서 바로 실행하는 웹 도구 10종.",
+    twDesc: "iOS·Android 모바일 앱 16종과 브라우저 웹 도구 10종.",
     navAria: "주요 탐색",
     navTools: "웹 도구",
     navApps: "전체 앱",
     navSupport: "고객지원",
     heroH1: "DevLuce 앱과 웹 도구",
-    heroLead: "iOS·Android 모바일 앱 15종과 브라우저에서 바로 쓰는 웹 도구 9종.",
+    heroLead: "iOS·Android 모바일 앱 16종과 브라우저에서 바로 쓰는 웹 도구 10종.",
     dossier: [
-      ["15개 앱", "iOS · Android"],
-      ["웹 도구 9종", "브라우저 실행"],
+      ["16개 앱", "iOS · Android"],
+      ["웹 도구 10종", "브라우저 실행"],
       ["6개 언어", "EN · KO · JA · ES · DE · 繁中"],
       ["오프라인", "기기 내 로컬 저장"],
     ],
-    catalogHead: "전체 앱 · 15종",
+    catalogHead: "전체 앱 · 16종",
     toolsH2: "웹 도구",
-    toolsSub: "브라우저에서 바로 실행할 수 있는 인터랙티브 도구와 데모 9종입니다.",
+    toolsSub: "브라우저에서 바로 실행할 수 있는 인터랙티브 도구와 데모 10종입니다.",
     spotlights: {
       loadrack: {
         badge: "인터랙티브 웹 계산기",
@@ -352,9 +366,15 @@ const HUB_LOCALE = {
         desc: "앱과 동일한 mulberry32 수학 엔진으로 5대 핵심 수리·4×3 자료해석 문항을 2분간 진단해 보세요. 문제 위 반투명 손가락 계산 연습장(35% 고스트 잉크), 60초 눈금자, 9:16 성적표 PNG 저장을 지원합니다.",
         cta: "2분 5문항 진단 시작",
       },
+      notegrand: {
+        badge: "1분 Web Audio 피아노 청음 · 6개국 음계",
+        title: "NoteGrand — 오선지 초견·음정·화음 1분 진단",
+        desc: "마이크 권한 없이 브라우저 온디바이스 Web Audio 그랜드 피아노 합성음, 순백 SVG 오선지, 1옥타브 3D 건반, 독일 H 포함 6개국 음계 전환과 9:16 콘서트 성적표 PNG 저장을 바로 체험하세요.",
+        cta: "1분 청음·초견 진단 시작",
+      },
     },
-    portfolioH2: "전체 앱 15종",
-    portfolioSub: "사진 정리, 학습, 운동, 카메라, 청소 루틴부터 오프라인 게임까지 iOS·Android 앱 15종입니다.",
+    portfolioH2: "전체 앱 16종",
+    portfolioSub: "사진 정리, 학습, 음악 청음, 운동, 카메라, 청소 루틴부터 오프라인 게임까지 iOS·Android 앱 16종입니다.",
     statusLive: "LIVE · iOS & Android",
     statusReview: "스토어 심사 중",
     statusTf: "TestFlight",
@@ -367,6 +387,7 @@ const HUB_LOCALE = {
     statusTfFoil: "출시 예정 · 3팩 웹 데모",
     statusTfAke: "출시 예정 · 1국 웹 데모",
     statusTfNum: "출시 예정 · 2분 웹 진단",
+    statusTfNote: "출시 예정 · 1분 Web Audio 진단",
     openPage: "공식 페이지",
     tryTool: "원판 계산기",
     playDemo: "웹 데모",
@@ -377,6 +398,7 @@ const HUB_LOCALE = {
     openFoil: "3팩 호일 데모",
     openAke: "1국 화투 체험",
     openNum: "2분 5문항 진단",
+    openNote: "1분 청음·초견 진단",
     apps: {
       swipeclean: {
         appName: "SwipeClean - 스와이프 사진 정리",
@@ -468,31 +490,37 @@ const HUB_LOCALE = {
         cat: "교육 · 무계정 수리·자료해석 적성 드릴",
         desc: "오프라인 수리·추리·4×3 자료해석 무한 드릴. 1탭 반투명 손가락 계산 연습장(35% 고스트 잉크), 10유형×32변형 오타 0% 수학 엔진, 60초 눈금자, 약점 히트맵, 풀이 중 광고 0회.",
       },
+      notegrand: {
+        appName: "NoteGrand — 오선지 초견·음정 화음 청음",
+        chip: "1분 피아노 청음",
+        cat: "교육 · 오선지 초견 · 12음정 · 3·7화음 청음",
+        desc: "세로 한 손 1옥타브 3D 그랜드 피아노 건반과 순백 SVG 오선지, 0ms 폴리포닉 사운드(A4 440/442Hz), 도레미·C-D-E·독일 H 6개국 음계 전환, 약점 히트맵을 오프라인·마이크 권한 0건으로 제공합니다.",
+      },
     },
-    footerTagline: "iOS·Android 앱 15종, 브라우저 웹 도구 9종, 개인정보처리방침 및 고객지원.",
-    footerColApps: "전체 앱 15종",
+    footerTagline: "iOS·Android 앱 16종, 브라우저 웹 도구 10종, 개인정보처리방침 및 고객지원.",
+    footerColApps: "전체 앱 16종",
     footerColPrivacy: "개인정보 & 문의",
   },
   ja: {
-    title: "DevLuce App Studio — モバイルアプリ15種 & Webツール9種",
-    desc: "DevLuceのiOS・Androidアプリ15種とブラウザで使えるWebツール9種。",
-    ogDesc: "DevLuceのiOS・Androidアプリ15種とブラウザWebツール9種。日常ツールから学習、筋トレ、オフラインゲームまで。",
-    twDesc: "DevLuceのiOS・Androidアプリ15種とブラウザWebツール9種。",
+    title: "DevLuce App Studio — モバイルアプリ16種 & Webツール10種",
+    desc: "DevLuceのiOS・Androidアプリ16種とブラウザで使えるWebツール10種。",
+    ogDesc: "DevLuceのiOS・Androidアプリ16種とブラウザWebツール10種。日常ツールから学習、音感・譜読み、筋トレ、オフラインゲームまで。",
+    twDesc: "DevLuceのiOS・Androidアプリ16種とブラウザWebツール10種。",
     navAria: "メインナビゲーション",
     navTools: "Webツール",
     navApps: "全アプリ",
     navSupport: "サポート",
     heroH1: "モバイルアプリとWebツール。",
-    heroLead: "DevLuceのiOS・Androidアプリ15種とブラウザで使えるWebツール9種。",
+    heroLead: "DevLuceのiOS・Androidアプリ16種とブラウザで使えるWebツール10種。",
     dossier: [
-      ["15アプリ", "iOS / Android"],
-      ["Webツール9種", "ブラウザ実行"],
+      ["16アプリ", "iOS / Android"],
+      ["Webツール10種", "ブラウザ実行"],
       ["6言語対応", "EN · KO · JA · ES · DE · 繁中"],
       ["オフライン", "端末内データ保存"],
     ],
-    catalogHead: "全15アプリ",
+    catalogHead: "全16アプリ",
     toolsH2: "Webツール",
-    toolsSub: "アプリと同じエンジンをブラウザですぐ試せる9種のツールとデモです。",
+    toolsSub: "アプリと同じエンジンをブラウザですぐ試せる10種のツールとデモです。",
     spotlights: {
       loadrack: {
         badge: "インタラクティブWeb計算機",
@@ -548,9 +576,15 @@ const HUB_LOCALE = {
         desc: "アプリ同一のmulberry32数学エンジンで5分野（4×3資料解釈・割合・損益・速さ・数列）を2分体験。画面に書ける半透明計算メモ（35%ゴースト残存）、60秒ルーラー＆9:16成績カードPNG保存に対応。",
         cta: "2分5問診断を始める",
       },
+      notegrand: {
+        badge: "1分 Web Audio ピアノ聴音 · 6言語音名",
+        title: "NoteGrand — 五線譜譜読み・音程・和音1分診断",
+        desc: "マイク権限不要のWeb Audioグランドピアノ音源、精密SVG五線譜、1オクターブ立体鍵盤、ドイツ式Hを含む6言語音名切替＆9:16成績カードPNG保存をブラウザで即体験。",
+        cta: "1分譜読み・聴音診断",
+      },
     },
-    portfolioH2: "全15アプリ一覧",
-    portfolioSub: "写真整理・学習・筋トレ・カメラ・家事ツールからオフラインゲームまで揃っています。",
+    portfolioH2: "全16アプリ一覧",
+    portfolioSub: "写真整理・学習・音感譜読み・筋トレ・カメラ・家事ツールからオフラインゲームまで揃っています。",
     statusLive: "公開中 · iOS & Android",
     statusReview: "ストア審査中",
     statusTf: "TestFlight",
@@ -563,6 +597,7 @@ const HUB_LOCALE = {
     statusTfFoil: "まもなく配信 · 3パックデモ",
     statusTfAke: "まもなく配信 · 1局花札デモ",
     statusTfNum: "まもなく配信 · 2分Web診断",
+    statusTfNote: "まもなく配信 · 1分Web Audio診断",
     openPage: "公式ページ",
     tryTool: "Web計算機",
     playDemo: "Webデモ",
@@ -573,6 +608,7 @@ const HUB_LOCALE = {
     openFoil: "3パックデモ",
     openAke: "1局デモを遊ぶ",
     openNum: "2分5問診断",
+    openNote: "1分聴音・譜読み診断",
     apps: {
       swipeclean: {
         appName: "SwipeClean — スワイプ写真整理",
@@ -664,31 +700,37 @@ const HUB_LOCALE = {
         cat: "教育 · 登録不要・手書き計算メモ付適性検査",
         desc: "会員登録なし・電話番号不要・営業電話ゼロのオフライン非言語・資料解釈ドリル。1タップ半透明手書き計算メモ（35%ゴースト残存）、10分野×32パターン誤植ゼロ数学エンジン、60秒ルーラー、解答中広告ゼロ。",
       },
+      notegrand: {
+        appName: "NoteGrand — 譜読み・相対音感・聴音練習",
+        chip: "1分ピアノ聴音",
+        cat: "教育 · 五線譜譜読み・12音程・和音聴音",
+        desc: "縦持ち片手1オクターブ立体グランドピアノ鍵盤と純白SVG五線譜、0msポリフォニック音源（A4 440/442Hz）、ドレミ・C-D-E・ドイツ式Hの6言語音名切替、弱点ヒートマップをマイク権限ゼロ・オフラインで提供。",
+      },
     },
-    footerTagline: "iOS・Androidアプリ15種、ブラウザWebツール9種、プライバシーポリシーとサポート。",
-    footerColApps: "全15アプリ",
+    footerTagline: "iOS・Androidアプリ16種、ブラウザWebツール10種、プライバシーポリシーとサポート。",
+    footerColApps: "全16アプリ",
     footerColPrivacy: "プライバシー・お問い合わせ",
   },
   es: {
-    title: "DevLuce App Studio — 15 Apps Móviles y 9 Herramientas Web",
-    desc: "15 apps para iOS y Android y 9 herramientas web de DevLuce para tareas diarias, estudio, gimnasio y juegos offline.",
-    ogDesc: "15 apps para iOS y Android y 9 herramientas web de DevLuce.",
-    twDesc: "15 apps para iOS y Android y 9 herramientas web de DevLuce.",
+    title: "DevLuce App Studio — 16 Apps Móviles y 10 Herramientas Web",
+    desc: "16 apps para iOS y Android y 10 herramientas web de DevLuce para tareas diarias, estudio, oído musical, gimnasio y juegos offline.",
+    ogDesc: "16 apps para iOS y Android y 10 herramientas web de DevLuce.",
+    twDesc: "16 apps para iOS y Android y 10 herramientas web de DevLuce.",
     navAria: "Navegación principal",
     navTools: "Herramientas web",
     navApps: "Apps",
     navSupport: "Soporte",
     heroH1: "Apps móviles y herramientas web.",
-    heroLead: "15 apps para iOS y Android y 9 herramientas web de DevLuce.",
+    heroLead: "16 apps para iOS y Android y 10 herramientas web de DevLuce.",
     dossier: [
-      ["15 Apps", "iOS y Android"],
-      ["9 Herramientas", "En tu navegador"],
+      ["16 Apps", "iOS y Android"],
+      ["10 Herramientas", "En tu navegador"],
       ["6 Idiomas", "EN · KO · JA · ES · DE · 繁中"],
       ["Offline", "Datos en tu móvil"],
     ],
-    catalogHead: "Las 15 Apps",
+    catalogHead: "Las 16 Apps",
     toolsH2: "Herramientas web",
-    toolsSub: "9 herramientas y demos interactivas con los mismos motores que las apps.",
+    toolsSub: "10 herramientas y demos interactivas con los mismos motores que las apps.",
     spotlights: {
       loadrack: {
         badge: "Calculadora Web Interactiva",
@@ -744,9 +786,15 @@ const HUB_LOCALE = {
         desc: "Haz 5 preguntas de cálculo y tablas 4×3 con el motor determinista mulberry32, escribe directo sobre cada tabla con el borrador translúcido (35 % tinta fantasma), regla de 60 s y tarjeta 9:16 PNG.",
         cta: "Hacer Test en 2 Min",
       },
+      notegrand: {
+        badge: "Test Web Audio 1 Min · 6 Notaciones",
+        title: "NoteGrand — Partituras, Intervalos y Acordes",
+        desc: "Haz un diagnóstico de 5 preguntas en 1 minuto con sintetizador Web Audio de piano local (sin micrófono), pentagramas SVG, teclado de 1 octava, notación Do-Re-Mi o H alemana y tarjeta 9:16 PNG.",
+        cta: "Abrir Test Musical 1 Min",
+      },
     },
-    portfolioH2: "Las 15 Apps",
-    portfolioSub: "Utilidades, estudio, gimnasio, fotografía y juegos offline para iOS y Android.",
+    portfolioH2: "Las 16 Apps",
+    portfolioSub: "Utilidades, estudio, oído musical, gimnasio, fotografía y juegos offline para iOS y Android.",
     statusLive: "DISPONIBLE · iOS y Android",
     statusReview: "En Revisión",
     statusTf: "TestFlight",
@@ -759,6 +807,7 @@ const HUB_LOCALE = {
     statusTfFoil: "Próximamente · Demo 3 Sobres",
     statusTfAke: "Próximamente · Demo 1 Ronda",
     statusTfNum: "Próximamente · Test Web 2 Min",
+    statusTfNote: "Próximamente · Test Web Audio 1 Min",
     openPage: "Página Oficial",
     tryTool: "Abrir Herramienta",
     playDemo: "Jugar Demo",
@@ -769,6 +818,7 @@ const HUB_LOCALE = {
     openFoil: "Abrir 3 Sobres",
     openAke: "Jugar 1 Ronda Koi-Koi",
     openNum: "Hacer Test en 2 Min",
+    openNote: "Hacer Test Musical 1 Min",
     apps: {
       swipeclean: {
         appName: "SwipeClean: Limpiar Fotos",
@@ -860,31 +910,37 @@ const HUB_LOCALE = {
         cat: "Educación · Cálculo Numérico y Tablas 4×3",
         desc: "Entrenador offline sin cuenta de test psicotécnicos numéricos y tablas 4×3 con borrador táctil translúcido (35 % tinta fantasma), motor verificado 10×32 sin erratas, regla de 60 s y cero anuncios al resolver.",
       },
+      notegrand: {
+        appName: "NoteGrand: Partituras y Oído",
+        chip: "Test Piano 1 Min",
+        cat: "Educación · Lectura Musical, Intervalos y Acordes",
+        desc: "Estudio offline de lectura a primera vista, 12 intervalos y acordes con teclado 3D vertical de 1 octava, pentagramas SVG, audio polifónico de 0 ms (A4 440/442 Hz), 6 notaciones incluida H alemana y sin micrófono.",
+      },
     },
-    footerTagline: "15 apps para iOS y Android, 9 herramientas web y soporte directo.",
-    footerColApps: "Las 15 Apps",
+    footerTagline: "16 apps para iOS y Android, 10 herramientas web y soporte directo.",
+    footerColApps: "Las 16 Apps",
     footerColPrivacy: "Privacidad y Contacto",
   },
   de: {
-    title: "DevLuce App Studio — 15 Mobile-Apps & 9 Web-Tools",
-    desc: "15 iOS- & Android-Apps und 9 Browser-Tools von DevLuce für Alltag, Lernen, Training und Offline-Spiele.",
-    ogDesc: "15 iOS- & Android-Apps und 9 Browser-Tools von DevLuce.",
-    twDesc: "15 iOS- & Android-Apps und 9 Browser-Tools von DevLuce.",
+    title: "DevLuce App Studio — 16 Mobile-Apps & 10 Web-Tools",
+    desc: "16 iOS- & Android-Apps und 10 Browser-Tools von DevLuce für Alltag, Lernen, Gehörbildung, Training und Offline-Spiele.",
+    ogDesc: "16 iOS- & Android-Apps und 10 Browser-Tools von DevLuce.",
+    twDesc: "16 iOS- & Android-Apps und 10 Browser-Tools von DevLuce.",
     navAria: "Hauptnavigation",
     navTools: "Web-Tools",
     navApps: "Apps",
     navSupport: "Support",
     heroH1: "Mobile-Apps & Web-Tools.",
-    heroLead: "15 iOS- & Android-Apps und 9 Browser-Tools von DevLuce.",
+    heroLead: "16 iOS- & Android-Apps und 10 Browser-Tools von DevLuce.",
     dossier: [
-      ["15 Apps", "iOS & Android"],
-      ["9 Web-Tools", "Direkt im Browser"],
+      ["16 Apps", "iOS & Android"],
+      ["10 Web-Tools", "Direkt im Browser"],
       ["6 Sprachen", "EN · KO · JA · ES · DE · 繁中"],
       ["Offline", "Lokale Daten"],
     ],
-    catalogHead: "Alle 15 Apps",
+    catalogHead: "Alle 16 Apps",
     toolsH2: "Web-Tools",
-    toolsSub: "9 interaktive Browser-Tools und Demos mit denselben Engines wie in den Apps.",
+    toolsSub: "10 interaktive Browser-Tools und Demos mit denselben Engines wie in den Apps.",
     spotlights: {
       loadrack: {
         badge: "Interaktiver Web-Rechner",
@@ -940,9 +996,15 @@ const HUB_LOCALE = {
         desc: "Teste 5 deterministische mulberry32-Mathe- & 4×3-Tabellenaufgaben im Browser mit halbtransparentem Finger-Schmierzettel (35 % Geister-Tinte), 60s-Tempolineal, Perzentil und 9:16-Ergebniskarte PNG.",
         cta: "2-Min-Check starten",
       },
+      notegrand: {
+        badge: "1-Min Web-Audio Klavier-Check · Deutsche H-Notation",
+        title: "NoteGrand — Notenlesen, Intervalle & Akkorde",
+        desc: "Teste 5 Aufgaben in 1 Minute mit lokalem Web-Audio-Flügelklang (ohne Mikrofon), präzisen SVG-Notensystemen, spielbarer 1-Oktav-Tastatur, deutscher H-Notation (C-D-E-F-G-A-H) und 9:16-Konzertkarte PNG.",
+        cta: "1-Min Gehör-Check starten",
+      },
     },
-    portfolioH2: "Alle 15 Apps",
-    portfolioSub: "Tools für Alltag, Lernen, Training, Kamera und Offline-Spiele auf iOS und Android.",
+    portfolioH2: "Alle 16 Apps",
+    portfolioSub: "Tools für Alltag, Lernen, Gehörbildung, Training, Kamera und Offline-Spiele auf iOS und Android.",
     statusLive: "LIVE · iOS & Android",
     statusReview: "Store-Prüfung",
     statusTf: "TestFlight",
@@ -955,6 +1017,7 @@ const HUB_LOCALE = {
     statusTfFoil: "Bald verfügbar · 3-Pack-Demo",
     statusTfAke: "Bald verfügbar · 1-Runde-Demo",
     statusTfNum: "Bald verfügbar · 2-Min Web-Check",
+    statusTfNote: "Bald verfügbar · 1-Min Web-Audio-Check",
     openPage: "Offizielle Seite",
     tryTool: "Web-Tool öffnen",
     playDemo: "Web-Demo spielen",
@@ -965,6 +1028,7 @@ const HUB_LOCALE = {
     openFoil: "3 Foil-Packs öffnen",
     openAke: "1 Runde Koi-Koi spielen",
     openNum: "2-Min Mathe-Check starten",
+    openNote: "1-Min Gehör-Check starten",
     apps: {
       swipeclean: {
         appName: "SwipeClean: Fotos Aufräumen",
@@ -1056,31 +1120,37 @@ const HUB_LOCALE = {
         cat: "Bildung · Zahlenlogik & 4×3-Tabellen-Trainer",
         desc: "Kontofreier Offline-Mathe- & Tabellen-Trainer mit halbtransparentem 1-Tap-Finger-Schmierzettel (35 % Geister-Tinte), geprüftem 10×32-Generator ohne Tippfehler, 60s-Lineal und null Werbung beim Lösen.",
       },
+      notegrand: {
+        appName: "NoteGrand: Noten Lesen & Gehör",
+        chip: "1-Min Klavier-Check",
+        cat: "Bildung · Notenlesen, Intervalle & Akkorde",
+        desc: "Offline-Studio für Vom-Blatt-Notenlesen, 12 Intervalle & Dreiklänge/Septakkorde mit Hochformat-1-Oktav-3D-Klaviertastatur, SVG-Notensystem, 0-ms-Polyphonie (A4 440/442 Hz), echter deutscher H-Notation und ohne Mikrofon.",
+      },
     },
-    footerTagline: "15 iOS- & Android-Apps, 9 Browser-Tools und direkter Support.",
-    footerColApps: "Alle 15 Apps",
+    footerTagline: "16 iOS- & Android-Apps, 10 Browser-Tools und direkter Support.",
+    footerColApps: "Alle 16 Apps",
     footerColPrivacy: "Datenschutz & Kontakt",
   },
   "zh-hant": {
-    title: "DevLuce App Studio — 15 款行動 App 與 9 款網頁工具",
-    desc: "DevLuce 推出的 15 款 iOS／Android App 與 9 款瀏覽器工具，涵蓋日常整理、學習、重訓與離線遊戲。",
-    ogDesc: "DevLuce 推出的 15 款 iOS／Android App 與 9 款瀏覽器工具。",
-    twDesc: "DevLuce 推出的 15 款 iOS／Android App 與 9 款瀏覽器工具。",
+    title: "DevLuce App Studio — 16 款行動 App 與 10 款網頁工具",
+    desc: "DevLuce 推出的 16 款 iOS／Android App 與 10 款瀏覽器工具，涵蓋日常整理、學習、視奏聽音、重訓與離線遊戲。",
+    ogDesc: "DevLuce 推出的 16 款 iOS／Android App 與 10 款瀏覽器工具。",
+    twDesc: "DevLuce 推出的 16 款 iOS／Android App 與 10 款瀏覽器工具。",
     navAria: "主要導覽",
     navTools: "網頁工具",
     navApps: "全部 App",
     navSupport: "支援",
     heroH1: "行動 App 與網頁工具。",
-    heroLead: "DevLuce 推出的 15 款 iOS／Android App 與 9 款瀏覽器工具。",
+    heroLead: "DevLuce 推出的 16 款 iOS／Android App 與 10 款瀏覽器工具。",
     dossier: [
-      ["15 款 App", "iOS 與 Android"],
-      ["9 款工具", "瀏覽器即開"],
+      ["16 款 App", "iOS 與 Android"],
+      ["10 款工具", "瀏覽器即開"],
       ["6 種語言", "EN · KO · JA · ES · DE · 繁中"],
       ["離線運作", "裝置本機儲存"],
     ],
-    catalogHead: "全部 15 款 App",
+    catalogHead: "全部 16 款 App",
     toolsH2: "網頁工具",
-    toolsSub: "與手機 App 採用相同核心引擎的 9 款瀏覽器工具與試玩。",
+    toolsSub: "與手機 App 採用相同核心引擎的 10 款瀏覽器工具與試玩。",
     spotlights: {
       loadrack: {
         badge: "互動網頁計算機",
@@ -1136,9 +1206,15 @@ const HUB_LOCALE = {
         desc: "與手機 App 同步 mulberry32 數學引擎，免登入 2 分鐘試做 5 題數理與 4×3 數據表判讀，支援半透明螢幕手寫草稿紙（收合保留 35% 筆跡）、60 秒配速條與 9:16 成績單 PNG。",
         cta: "立即開始 2 分鐘診斷",
       },
+      notegrand: {
+        badge: "1 分鐘 Web Audio 鋼琴聽音・6 國音名",
+        title: "NoteGrand — 五線譜視奏與音程和弦 1 分鐘診斷",
+        desc: "免麥克風權限，透過本機 Web Audio 平台鋼琴合成音、高解析 SVG 五線譜與 1 個八度琴鍵完成 1 分鐘 5 題視奏與聽音診斷，支援德式 H 記譜與 9:16 成績卡 PNG。",
+        cta: "開始 1 分鐘視奏聽音診斷",
+      },
     },
-    portfolioH2: "全部 15 款 App",
-    portfolioSub: "涵蓋日常整理、學習、重訓、濾鏡相機與離線遊戲的 iOS 與 Android App。",
+    portfolioH2: "全部 16 款 App",
+    portfolioSub: "涵蓋日常整理、學習、視奏聽音、重訓、濾鏡相機與離線遊戲的 iOS 與 Android App。",
     statusLive: "已上架 · iOS & Android",
     statusReview: "商店審核中",
     statusTf: "TestFlight",
@@ -1151,6 +1227,7 @@ const HUB_LOCALE = {
     statusTfFoil: "即將推出 · 3 包試玩",
     statusTfAke: "即將推出 · 1 局花札試玩",
     statusTfNum: "即將推出 · 2 分鐘診斷",
+    statusTfNote: "即將推出 · 1 分鐘 Web Audio 診斷",
     openPage: "官方頁面",
     tryTool: "開啟網頁工具",
     playDemo: "網頁試玩",
@@ -1161,6 +1238,7 @@ const HUB_LOCALE = {
     openFoil: "3 包試玩",
     openAke: "試玩 1 局花札",
     openNum: "2 分鐘數理診斷",
+    openNote: "1 分鐘視奏聽音診斷",
     apps: {
       swipeclean: {
         appName: "SwipeClean — 滑動照片清理",
@@ -1252,9 +1330,15 @@ const HUB_LOCALE = {
         cat: "教育 · 免註冊數理邏輯與 4×3 圖表判讀",
         desc: "免註冊免付費牆的離線數理與圖表判讀適性測驗：一鍵半透明螢幕手寫草稿紙（收合保留 35% 筆跡）、10 大題型 × 32 種變體零誤植數學引擎、60 秒尺規配速條與作答中零廣告。",
       },
+      notegrand: {
+        appName: "NoteGrand — 五線譜視奏・音程和弦聽音",
+        chip: "1 分鐘鋼琴聽音",
+        cat: "教育 · 五線譜視奏・12 音程・三／七和弦聽音",
+        desc: "直式單手 1 個八度立體鋼琴鍵盤搭配高解析 SVG 五線譜、0ms 同步多音音源（A4 440/442 Hz）、含德式 H 的 6 國音名切換與弱點熱力圖，免麥克風權限離線運作。",
+      },
     },
-    footerTagline: "15 款 iOS / Android App、9 款網頁工具、隱私權政策與支援服務。",
-    footerColApps: "全部 15 款 App",
+    footerTagline: "16 款 iOS / Android App、10 款網頁工具、隱私權政策與支援服務。",
+    footerColApps: "全部 16 款 App",
     footerColPrivacy: "隱私權與聯絡",
   },
 };
@@ -1275,6 +1359,7 @@ const APP_META = [
   { slug: "foilclash", name: "FoilClash", schemaCat: "GameApplication", catGroup: "games", hasTool: true, btnClass: "btn--foilclash", statusType: "tfFoil", ctaKey: "openFoil", hasStore: false },
   { slug: "akefuda", name: "AkeFuda", schemaCat: "GameApplication", catGroup: "games", hasTool: true, btnClass: "btn--akefuda", statusType: "tfAke", ctaKey: "openAke", hasStore: false },
   { slug: "numdraft", name: "NumDraft", schemaCat: "EducationalApplication", catGroup: "utilities", hasTool: true, btnClass: "btn--numdraft", statusType: "tfNum", ctaKey: "openNum", hasStore: false },
+  { slug: "notegrand", name: "NoteGrand", schemaCat: "EducationalApplication", catGroup: "utilities", hasTool: true, btnClass: "btn--notegrand", statusType: "tfNote", ctaKey: "openNote", hasStore: false },
 ];
 
 export function renderHubPage(langKey) {
@@ -1297,6 +1382,7 @@ export function renderHubPage(langKey) {
     if (type === "tfFoil") return `<span class="status-pill status-pill--tf">${escHtml(L.statusTfFoil)}</span>`;
     if (type === "tfAke") return `<span class="status-pill status-pill--tf">${escHtml(L.statusTfAke)}</span>`;
     if (type === "tfNum") return `<span class="status-pill status-pill--tf">${escHtml(L.statusTfNum)}</span>`;
+    if (type === "tfNote") return `<span class="status-pill status-pill--tf">${escHtml(L.statusTfNote)}</span>`;
     return `<span class="status-pill status-pill--tf">${escHtml(L.statusTf)}</span>`;
   };
 
@@ -1460,8 +1546,8 @@ ${JSON.stringify(jsonLd, null, 2)}
       <nav class="nav-links" aria-label="${escHtml(L.navAria)}">
         <a href="#interactive-tools">${escHtml(L.navTools)}</a>
         <a href="#portfolio">${escHtml(L.navApps)}</a>
+        <a href="${pagePath("notegrand", langKey)}">NoteGrand</a>
         <a href="${pagePath("numdraft", langKey)}">NumDraft</a>
-        <a href="${pagePath("akefuda", langKey)}">AkeFuda</a>
         <a href="mailto:whchoi000@gmail.com">${escHtml(L.navSupport)}</a>
       </nav>
     </div>
@@ -1652,6 +1738,22 @@ ${quickChipsHtml}
               <a class="btn btn--numdraft" href="${pagePath("numdraft", langKey)}">${escHtml(L.spotlights.numdraft.cta)}</a>
             </div>
           </article>
+
+          <article class="spotlight-card spotlight-card--notegrand">
+            <div class="spotlight-card__body">
+              <div class="spotlight-head">
+                <img src="/assets/icons/notegrand-192.png" alt="NoteGrand icon" width="192" height="192" />
+                <div class="spotlight-head__meta">
+                  <span class="spotlight-badge spotlight-badge--ng">${escHtml(L.spotlights.notegrand.badge)}</span>
+                  <h3 class="spotlight-card__title">${escHtml(L.spotlights.notegrand.title)}</h3>
+                </div>
+              </div>
+              <p class="spotlight-card__desc">${escHtml(L.spotlights.notegrand.desc)}</p>
+            </div>
+            <div class="btn-group">
+              <a class="btn btn--notegrand" href="${pagePath("notegrand", langKey)}">${escHtml(L.spotlights.notegrand.cta)}</a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -1670,7 +1772,7 @@ ${quickChipsHtml}
             <button type="button" class="filter-pill" data-filter="games" aria-pressed="false">${escHtml(F.games)}</button>
             <button type="button" class="filter-pill" data-filter="utilities" aria-pressed="false">${escHtml(F.utilities)}</button>
           </div>
-          <span class="filter-count tabular" data-portfolio-count data-count-template="${escHtml(F.count)}" aria-live="polite">${escHtml(F.count.replace("{n}", "15"))}</span>
+          <span class="filter-count tabular" data-portfolio-count data-count-template="${escHtml(F.count)}" aria-live="polite">${escHtml(F.count.replace("{n}", "16"))}</span>
         </div>
 
         <div class="catalog-grid" data-portfolio-grid>

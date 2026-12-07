@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NoteGrand Support — Piano Keys, Notation &amp; JSON Backup</title>
+  <meta name="description" content="Usage guide and support for NoteGrand: 1-octave 3D piano keyboard, 6-language note notation including German H, A4 440/442 Hz tuning, and JSON backup." />
+  <meta name="theme-color" content="#261015" />
+  <link rel="canonical" href="https://devluce-studio.web.app/notegrand/support/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/notegrand/support/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/notegrand/ko/support/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/notegrand/support/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/png" href="/assets/icons/notegrand-192.png" />
+  <link rel="apple-touch-icon" href="/assets/icons/notegrand-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" />
+  <link rel="stylesheet" href="/notegrand/styles.css" />
+  <link rel="stylesheet" href="/studio-shared.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/notegrand/">
+        <img class="brand__icon" src="/assets/icons/notegrand-192.png" alt="NoteGrand icon" width="192" height="192" />
+        <span>NoteGrand</span>
+        <span class="brand__tag">PIANO EAR</span>
+      </a>
+      <nav class="nav-links" aria-label="NoteGrand navigation">
+        <a href="/">Studio Hub</a>
+        <a href="/notegrand/">1-Min Web Check</a>
+        <a href="/notegrand/privacy/">Privacy</a>
+        <a href="/notegrand/support/" aria-current="page">Support</a>
+        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="Toggle color theme" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container container--prose">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li><a href="/notegrand/">NoteGrand</a></li>
+          <li><span aria-current="page">Support</span></li>
+        </ol>
+      </nav>
+
+      <section class="section">
+        <h1>NoteGrand Help &amp; Support</h1>
+        <p class="lead">Version 1.0.0 &middot; Offline On-Device Audio &middot; DevLuce Studio</p>
+
+        <div class="callout callout--felt">
+          <strong>Release Status (Coming Soon · TestFlight):</strong> NoteGrand is preparing for iOS &amp; Android release. Try the on-device Web Audio piano, SVG treble/bass staves, 6-language notation, and 9:16 recital PNG export in our <a href="/notegrand/">1-Minute Browser Check</a>.
+        </div>
+
+        <div class="callout">
+          <strong>Direct Support Email:</strong> <a href="mailto:whchoi000@gmail.com?subject=NoteGrand%20Support"><strong>whchoi000@gmail.com</strong></a>
+          <div class="app-bridge__actions" style="margin-top:14px;">
+            <a class="btn btn--brass" href="mailto:whchoi000@gmail.com?subject=NoteGrand%20Support">Email Support</a>
+            <a class="btn" href="/notegrand/privacy/">Privacy Policy</a>
+          </div>
+        </div>
+
+        <h2>Quick Usage Guide</h2>
+        <div class="guide-list">
+          <article class="guide-item">
+            <h3>How does the 1-octave 3D piano keyboard handle black keys and octaves?</h3>
+            <p>Each touch checks the five elevated black-key hit boxes first before resolving to one of seven wide ivory keys, preventing adjacent mis-taps in portrait mode. The keyboard automatically shifts across C3, C4, and C5 to match the current question (with an optional 1.5-octave layout in Settings).</p>
+          </article>
+          <article class="guide-item">
+            <h3>How do I switch to German H notation or Solfège (Do-Re-Mi)?</h3>
+            <p>Open the Rosewood Tuning Console in Settings (or the Notation bar in the web check) and tap C-D-E, Do-Re-Mi, Korean, Japanese, or German H (where B = B-flat and H = B-natural). Key labels, feedback, and recital reports update immediately.</p>
+          </article>
+          <article class="guide-item">
+            <h3>Does NoteGrand require microphone permissions or internet access?</h3>
+            <p>No. Both the mobile app (0ms pre-mixed polyphonic PCM) and the browser diagnostic (Web Audio API synthesis) run strictly on your device with zero microphone permissions and full offline support.</p>
+          </article>
+          <article class="guide-item">
+            <h3>How do I back up my weakness heatmap and Daily Concert progress?</h3>
+            <p>Open Settings inside the NoteGrand mobile app and use <strong>Export JSON Backup</strong> or <strong>Restore JSON Backup</strong> to copy your local SQLite accuracy history, mistake queue, and calendar stamps between devices without an account.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">NoteGrand · DevLuce App Studio</div>
+        <div class="site-footer__links">
+          <a href="/">DevLuce Studio</a>
+          <a href="/notegrand/">1-Min Web Check</a>
+          <a href="/notegrand/ko/support/">한국어 고객지원</a>
+          <a href="/notegrand/privacy/">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Language</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="Language switcher">
+          <span class="is-active" aria-current="page" data-lang-current="en">English</span>
+          <a href="/notegrand/ko/support/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy">
+        <span>&copy; 2026 DevLuce Studio. All rights reserved.</span>
+        <span>Contact: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/notegrand/notegrand-ui.js"></script>
+</body>
+</html>

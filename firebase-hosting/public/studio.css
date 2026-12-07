@@ -1036,6 +1036,14 @@ h1, h2, h3 {
 .spotlight-card--numdraft h3 { color: #101B29; }
 .spotlight-card--numdraft p { color: #3A4C61; }
 
+.spotlight-card--notegrand {
+  background: #261015;
+  color: #F9F4EC;
+  border: 1.5px solid rgba(226, 180, 85, 0.42);
+}
+.spotlight-card--notegrand h3 { color: #F9F4EC; }
+.spotlight-card--notegrand p { color: #D6C2C6; }
+
 .spotlight-head {
   display: flex;
   align-items: flex-start;
@@ -1074,6 +1082,7 @@ h1, h2, h3 {
 .spotlight-badge--fc { background: rgba(245, 196, 81, 0.2); color: #F8D06B; }
 .spotlight-badge--af { background: rgba(158, 31, 28, 0.14); color: #961D1A; }
 .spotlight-badge--nd { background: rgba(15, 76, 129, 0.13); color: #0B406E; }
+.spotlight-badge--ng { background: rgba(226, 180, 85, 0.2); color: #F2C96B; }
 
 /* Portfolio Category Filter Bar */
 .filter-bar-wrap {
@@ -1257,6 +1266,8 @@ h1, h2, h3 {
 .btn--akefuda:hover { background: #99211E; color: #FFFFFF; }
 .btn--numdraft { background: #0F4C81; color: #FFFFFF; font-weight: 700; }
 .btn--numdraft:hover { background: #0B3A64; color: #FFFFFF; }
+.btn--notegrand { background: #E2B455; color: #1A0B0E; font-weight: 700; }
+.btn--notegrand:hover { background: #F0C66E; color: #1A0B0E; }
 .btn--light-outline { background: transparent; color: #F7F7FA; border-color: rgba(255, 255, 255, 0.28); }
 .btn--light-outline:hover { background: rgba(255, 255, 255, 0.10); color: #FFFFFF; }
 

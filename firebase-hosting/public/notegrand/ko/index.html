@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NoteGrand — 1분 Web Audio 오선지 초견·음정·화음 청음 진단</title>
+  <meta name="description" content="브라우저에서 Web Audio 피아노 건반으로 1분 5문항 오선지 초견·음정·화음 청음 진단을 실행하고 등급과 9:16 콘서트 성적표 PNG를 저장하세요." />
+  <meta name="theme-color" content="#261015" />
+  <link rel="canonical" href="https://devluce-studio.web.app/notegrand/ko/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/notegrand/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/notegrand/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/notegrand/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/notegrand/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/notegrand/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/notegrand/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/notegrand/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/png" href="/assets/icons/notegrand-192.png" />
+  <link rel="apple-touch-icon" href="/assets/icons/notegrand-192.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce App Studio" />
+  <meta property="og:title" content="NoteGrand — 1분 Web Audio 오선지 초견·음정·화음 청음 진단" />
+  <meta property="og:description" content="마이크 권한 없이 브라우저 온디바이스 Web Audio 그랜드 피아노 합성음과 SVG 오선지, 1옥타브 건반으로 1분 5문항 초견·음정·화음 청음을 진단하세요." />
+  <meta property="og:url" content="https://devluce-studio.web.app/notegrand/ko/" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/notegrand.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="NoteGrand — 1분 Web Audio 오선지 초견·음정·화음 청음 진단" />
+  <meta name="twitter:description" content="브라우저에서 Web Audio 피아노 건반으로 1분 5문항 오선지 초견·음정·화음 청음 진단을 실행하고 등급과 9:16 콘서트 성적표 PNG를 저장하세요." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/notegrand.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Gowun+Batang:wght@700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="/notegrand/styles.css" />
+  <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/assets/icons/notegrand.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/notegrand/#app",
+      "name": "NoteGrand — 오선지 초견·음정 화음 청음",
+      "alternateName": "NoteGrand: Sight Read & Ear",
+      "operatingSystem": "iOS, Android",
+      "applicationCategory": "EducationalApplication",
+      "url": "https://devluce-studio.web.app/notegrand/ko/",
+      "image": "https://devluce-studio.web.app/assets/icons/notegrand.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "NoteGrand(com.devluce.notegrand)는 iOS와 Android에서 동작하는 오프라인 오선지 초견, 12반음 음정 청음, 3·7화음 청음 훈련 스튜디오입니다. 콘서트 로즈우드와 순백 SVG 오선지(높은·낮은·대보표, 덧줄, 임시표, 조표 최대 4#/4b) 아래로 세로 한 손에 최적화한 풀폭 1옥타브 3D 그랜드 피아노 건반(흑건 우선 히트 판정·C3~C5 자동 옥타브 팔로우)을 배치했습니다. Grade 1~8 결정론 음악이론 생성 엔진과 0ms 폴리포닉 피아노 오디오(A4 440/442Hz · 콘서트 그랜드·웜 일렉트릭 피아노·바로크 하프시코드), 도레미·C-D-E·ドレミ·독일 H 6개국 음계 전환, 매일 10문항 데일리 콘서트, 약점 히트맵, 인터랙티브 소리 도감, 로컬 JSON 백업, 9:16 콘서트 성적표를 지원하며 계정·마이크 권한과 연주 중 광고가 없습니다."
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/notegrand/#webdemo",
+      "name": "NoteGrand 1분 5문항 Web Audio 오선지 초견·음정·화음 청음 진단",
+      "url": "https://devluce-studio.web.app/notegrand/ko/",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and Web Audio API",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "100% client-side 1-minute 5-question sight-reading, melodic/harmonic interval, and chord ear diagnostic synced via deterministic mulberry32 seed",
+        "On-device Web Audio API polyphonic grand piano synthesizer (A4 440/442 Hz, 3 timbres) with zero microphone permissions",
+        "Crisp SVG treble and bass staves paired with an interactive 1-octave keyboard and 6-language note naming including German H",
+        "Instant recital grade badge, 1-tap question audio replay, and 1080x1920 9:16 score card PNG export"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/notegrand/ko/">
+        <img class="brand__icon" src="/assets/icons/notegrand-192.png" alt="NoteGrand icon" width="192" height="192" fetchpriority="high" />
+        <span>NoteGrand</span>
+        <span class="brand__tag">PIANO EAR</span>
+      </a>
+      <nav class="nav-links" aria-label="NoteGrand navigation">
+        <a href="/ko/">스튜디오 허브</a>
+        <a href="/notegrand/ko/" aria-current="page">1분 청음·초견 진단</a>
+        <a href="/notegrand/ko/privacy/">개인정보처리방침</a>
+        <a href="/notegrand/ko/support/">고객지원</a>
+        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="콘서트 로즈우드 / 미드나잇 에보니 테마 전환" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <div class="hero__badges">
+          <span class="badge badge--brass">출시 예정 · TestFlight · 6개 언어</span>
+          <span class="badge badge--felt">Web Audio 피아노 · 마이크 권한 0건</span>
+          <span class="badge badge--ivory">6개국 음계 · 독일 H 표기 지원</span>
+        </div>
+        <h1>딥 로즈우드 콘서트 오선지 초견 &amp; 음정·화음 청음 도장.</h1>
+        <p class="lead">브라우저에서 Web Audio 그랜드 피아노 사운드와 순백 SVG 오선지, 1옥타브 3D 피아노 건반으로 1분 5문항 초견·음정·화음 청음 진단을 바로 실행해 보세요. 마이크 권한 없이 오프라인으로 동작하며 6개국 음계 전환(독일 H 포함)과 9:16 콘서트 성적표 PNG 저장을 지원합니다.</p>
+      </div>
+    </section>
+
+    <section class="demo-section" aria-label="NoteGrand 1분 5문항 Web Audio 오선지 초견·음정·화음 청음 진단">
+      <div class="container">
+        <div id="notegrand-demo" class="concert-shell" data-lang="ko">
+          <div class="baton-bar">
+            <div class="baton-meta">
+              <span class="baton-title">1분 5문항 Web Audio 콘서트 초견·청음 진단</span>
+              <span class="pill pill--brass tabular" data-role="seed-badge">2026-12-07</span>
+              <span class="pill tabular" data-role="q-counter">Q 1 / 5</span>
+              <div class="q-dots" data-role="q-dots" aria-hidden="true"></div>
+            </div>
+            <div class="baton-controls">
+              <button type="button" class="btn btn--sm" data-role="new-set-btn">새 5문항</button>
+            </div>
+          </div>
+
+          <div class="console-strip">
+            <div class="console-group" role="group" aria-label="음계">
+              <span class="console-label">음계</span>
+              <button type="button" class="chip-btn" data-notation="cde" aria-pressed="false">C-D-E</button>
+              <button type="button" class="chip-btn" data-notation="solfege" aria-pressed="false">Do-Re-Mi</button>
+              <button type="button" class="chip-btn" data-notation="ko" aria-pressed="false">도레미</button>
+              <button type="button" class="chip-btn" data-notation="ja" aria-pressed="false">ドレミ</button>
+              <button type="button" class="chip-btn" data-notation="de" aria-pressed="false">DE (H)</button>
+            </div>
+            <div class="console-group" role="group" aria-label="음색">
+              <span class="console-label">음색</span>
+              <button type="button" class="chip-btn is-active" data-timbre="grand" aria-pressed="true">그랜드</button>
+              <button type="button" class="chip-btn" data-timbre="ep" aria-pressed="false">웜 EP</button>
+              <button type="button" class="chip-btn" data-timbre="harpsichord" aria-pressed="false">하프시코드</button>
+              <span class="console-label" style="margin-left:6px;">기준음</span>
+              <button type="button" class="chip-btn is-active" data-a4="440" aria-pressed="true">440 Hz</button>
+              <button type="button" class="chip-btn" data-a4="442" aria-pressed="false">442 Hz</button>
+            </div>
+          </div>
+
+          <div data-role="drill-pane">
+            <div class="score-stage">
+              <div class="score-sheet">
+                <div class="score-sheet__top">
+                  <span class="dojo-pill" data-role="dojo-pill">SIGHT-READING</span>
+                  <span class="score-meta-text tabular" data-role="score-meta">Treble Clef · Key C</span>
+                </div>
+                <p class="score-prompt" data-role="score-prompt"></p>
+                <div class="staff-canvas-wrap" data-role="staff-wrap"></div>
+                <div class="audio-bar">
+                  <div class="audio-bar__actions">
+                    <button type="button" class="btn btn--score" data-role="play-btn">▶ Play Audio</button>
+                    <button type="button" class="btn btn--score-outline" data-role="arp-btn" hidden>♪ Arpeggio</button>
+                  </div>
+                  <span class="octave-indicator tabular" data-role="octave-indicator">Octave C4–B4</span>
+                </div>
+              </div>
+
+              <div class="choice-pads" data-role="choice-pads" hidden></div>
+
+              <div class="feedback-strip" data-role="feedback-strip" hidden aria-live="polite">
+                <div>
+                  <div class="feedback-text" data-role="feedback-text"></div>
+                  <div class="feedback-sub" data-role="feedback-sub"></div>
+                </div>
+                <button type="button" class="btn btn--brass btn--sm" data-role="next-btn">Next →</button>
+              </div>
+            </div>
+
+            <div class="felt-strip" aria-hidden="true"></div>
+            <div class="keyboard-wrap">
+              <div class="piano-keyboard" data-role="piano-keyboard" role="group" aria-label="1-octave grand piano keyboard"></div>
+              <div class="keyboard-hint">
+                <span data-role="keyboard-hint"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="recital-panel" data-role="recital-panel" hidden aria-live="polite">
+            <div class="recital-card">
+              <div class="recital-head">
+                <div>
+                  <h3 class="recital-title" data-role="recital-title"></h3>
+                  <p class="recital-sub" data-role="recital-sub"></p>
+                </div>
+                <div class="grade-seal">
+                  <span class="grade-seal__letter" data-role="grade-letter">A</span>
+                  <span class="grade-seal__label" data-role="grade-label">GRADE</span>
+                </div>
+              </div>
+              <div class="recital-kpis" data-role="recital-kpis"></div>
+              <div class="recital-ledger" data-role="recital-ledger"></div>
+              <div class="recital-actions">
+                <button type="button" class="btn btn--brass" data-role="png-btn">9:16 콘서트 성적표 PNG 저장</button>
+                <button type="button" class="btn btn--score" data-role="copy-link-btn">오늘 시드 링크 복사</button>
+                <button type="button" class="btn btn--score-outline" data-role="replay-btn">새 5문항 다시 시작</button>
+              </div>
+              <p class="recital-bridge">1분 5문항 진단 완료! NoteGrand 앱에서 Grade 1~8 오선지 초견, 12반음 음정·3·7화음 청음, 매일 10문항 콘서트, 약점 히트맵, 인터랙티브 소리 도감을 오프라인으로 이어가세요.</p>
+            </div>
+          </div>
+
+          <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--border" aria-labelledby="geo-heading">
+      <div class="container">
+        <div class="geo-box">
+          <h2 id="geo-heading">NoteGrand(노트그랜드)란?</h2>
+          <p>NoteGrand(com.devluce.notegrand)는 iOS와 Android에서 동작하는 오프라인 오선지 초견, 12반음 음정 청음, 3·7화음 청음 훈련 스튜디오입니다. 콘서트 로즈우드와 순백 SVG 오선지(높은·낮은·대보표, 덧줄, 임시표, 조표 최대 4#/4b) 아래로 세로 한 손에 최적화한 풀폭 1옥타브 3D 그랜드 피아노 건반(흑건 우선 히트 판정·C3~C5 자동 옥타브 팔로우)을 배치했습니다. Grade 1~8 결정론 음악이론 생성 엔진과 0ms 폴리포닉 피아노 오디오(A4 440/442Hz · 콘서트 그랜드·웜 일렉트릭 피아노·바로크 하프시코드), 도레미·C-D-E·ドレミ·독일 H 6개국 음계 전환, 매일 10문항 데일리 콘서트, 약점 히트맵, 인터랙티브 소리 도감, 로컬 JSON 백업, 9:16 콘서트 성적표를 지원하며 계정·마이크 권한과 연주 중 광고가 없습니다.</p>
+        </div>
+
+        <div class="app-bridge">
+          <p>1분 5문항 진단 완료! NoteGrand 앱에서 Grade 1~8 오선지 초견, 12반음 음정·3·7화음 청음, 매일 10문항 콘서트, 약점 히트맵, 인터랙티브 소리 도감을 오프라인으로 이어가세요.</p>
+          <div class="app-bridge__actions">
+            <a class="btn btn--brass" href="/notegrand/ko/support/">TestFlight &amp; 고객지원</a>
+            <a class="btn" href="/notegrand/ko/privacy/">개인정보처리방침</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--border" aria-labelledby="features-heading">
+      <div class="container">
+        <h2 id="features-heading">1옥타브 3D 피아노 건반 · 3대 도장 통합 · 6개국 음계 표기</h2>
+        <div class="feat-grid">
+          <article class="feat-card">
+            <div class="feat-card__kicker">01 / 1옥타브 3D 그랜드 건반</div>
+            <h3>세로 한 손 풀폭 건반 &amp; 자동 옥타브 팔로우</h3>
+            <p>가로 회전 없이 화면 하단을 채우는 7백건+5흑건(흑건 우선 히트 판정)으로 오탭을 줄이고, 출제 음역에 맞춰 C3·C4·C5 옥타브를 자동 추적합니다(설정에서 1.5옥타브 전환 지원).</p>
+          </article>
+          <article class="feat-card">
+            <div class="feat-card__kicker">02 / 초견·음정·화음 3도장</div>
+            <h3>정밀 SVG 오선지와 귀·악보·건반 동시 연결</h3>
+            <p>조표와 이명동음 스펠링을 검산한 오선지 초견, 단2도~완전8도 멜로디·화성 음정 청음, 3화음·7화음 동시 발음 및 아르페지오 분해 재생을 한 화면에 통합했습니다.</p>
+          </article>
+          <article class="feat-card">
+            <div class="feat-card__kicker">03 / Web Audio &amp; 6개국 음계</div>
+            <h3>A4 440/442Hz · 3종 음색 · 독일 전통 H 표기</h3>
+            <p>도레미, C-D-E, Do-Re-Mi, ドレミ, 독일 H 표기(B=시♭, H=시♮)를 1탭으로 전환하며 콘서트 그랜드, 웜 일렉트릭 피아노, 바로크 하프시코드 음색을 오프라인에서 즉시 비교합니다.</p>
+          </article>
+          <article class="feat-card">
+            <div class="feat-card__kicker">04 / 리사이틀 성적표 &amp; 도감</div>
+            <h3>오답 1탭 재청취 · 약점 히트맵 · 9:16 PNG</h3>
+            <p>리사이틀 성적표에서 틀린 음표·음정을 1탭으로 바로 다시 듣고, 12반음·12음정 약점 히트맵, 자동 오답 복습 큐, 인터랙티브 소리 도감, 1080×1920 성적표 PNG 저장을 활용하세요.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <div class="site-footer__brand">NoteGrand · DevLuce App Studio</div>
+          <p class="site-footer__tag">오프라인 오선지 초견·음정·화음 청음 도장 · 1옥타브 3D 피아노 건반 · 6개 언어.</p>
+        </div>
+        <div class="site-footer__links">
+          <a href="/ko/">DevLuce Studio</a>
+          <a href="/notegrand/ko/privacy/">개인정보처리방침</a>
+          <a href="/notegrand/ko/support/">고객지원 &amp; FAQ</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>언어</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="언어 전환">
+          <a href="/notegrand/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <span class="is-active" aria-current="page" data-lang-current="ko">한국어</span>
+          <a href="/notegrand/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/notegrand/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/notegrand/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/notegrand/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy">
+        <span>© 2026 DevLuce Studio. All rights reserved.</span>
+        <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/notegrand/notegrand-audio.js"></script>
+  <script src="/notegrand/notegrand-ui.js"></script>
+</body>
+</html>

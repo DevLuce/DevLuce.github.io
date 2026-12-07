@@ -1250,6 +1250,84 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://devluce-studio.web.app/notegrand/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/notegrand/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/notegrand/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/notegrand/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/notegrand/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/notegrand/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/notegrand/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/notegrand/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/notegrand/ko/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/notegrand/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/notegrand/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/notegrand/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/notegrand/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/notegrand/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/notegrand/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/notegrand/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/notegrand/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/notegrand/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/notegrand/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/notegrand/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/notegrand/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/notegrand/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/notegrand/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/notegrand/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/notegrand/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/notegrand/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/notegrand/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/notegrand/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/notegrand/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/notegrand/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/notegrand/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/notegrand/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/notegrand/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/notegrand/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/notegrand/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/notegrand/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/notegrand/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/notegrand/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/notegrand/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/notegrand/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/notegrand/zh-hant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/notegrand/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/notegrand/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/notegrand/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/notegrand/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/notegrand/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/notegrand/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/notegrand/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://devluce-studio.web.app/swipeclean/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/swipeclean/privacy/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/swipeclean/ko/privacy/" />
@@ -1785,6 +1863,42 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/numdraft/support/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/numdraft/ko/support/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/numdraft/support/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/notegrand/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/notegrand/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/notegrand/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/notegrand/privacy/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/notegrand/ko/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/notegrand/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/notegrand/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/notegrand/privacy/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/notegrand/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/notegrand/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/notegrand/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/notegrand/support/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/notegrand/ko/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/notegrand/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/notegrand/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/notegrand/support/" />
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
