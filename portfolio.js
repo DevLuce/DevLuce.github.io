@@ -1,4 +1,4 @@
-/* DevLuce — Selected Apps & Craft
+/* DevLuce Portfolio
  * Extensible Portfolio Data & Interactive Controller (XSS-safe DOM updates)
  */
 (function () {
@@ -90,13 +90,13 @@
       },
       copy: {
         ko: {
-          tagline: "네이티브의 정밀함으로 빚은 일상의 도구.",
+          tagline: "매일 바뀌는 KBO 선발 매치업을 잠금화면으로.",
           iconAlt: "오늘의 마운드 앱 아이콘",
           title: "오늘의 마운드",
           liveStatus: "App Store · Google Play 출시",
           platformsInline: "iOS 17+ · Android",
           summary:
-            "매일 달라지는 KBO 정규시즌 선발 투수 매치업을 잠금화면과 홈화면 배경화면으로 자동 생성·적용하는 네이티브 앱입니다. 로그인 없이 즉시 미리보고, Apple 단축어 자동화로 매일 아침 새로운 마운드를 맞이하세요.",
+            "KBO 정규시즌 선발 투수 매치업을 매일 잠금화면과 홈화면 배경화면으로 만들어 적용하는 앱입니다. 로그인 없이 바로 미리볼 수 있고, Apple 단축어를 연결해 두면 매일 아침 자동으로 바뀝니다.",
           ctaAppStore: "App Store에서 보기",
           ctaPlayStore: "Google Play에서 보기",
           ledgerVersionLabel: "최신 버전",
@@ -109,16 +109,16 @@
           ledgerAccessValue: "로그인 없이 사용",
           pillars: [
             {
-              title: "매일 자동 선발 매치업 잠금화면",
-              body: "KBO 정규시즌 경기 일정과 양 팀 선발 투수 매치업을 매일 자동 반영합니다. 구단별 홈·원정 유니폼 스타일, 상대 선발 와펜, 선발 미정·우천 취소·휴식일 최애 선수 순환까지 빠짐없이 설계했습니다.",
+              title: "매일 바뀌는 선발 매치업 배경화면",
+              body: "KBO 정규시즌 일정과 양 팀 선발 투수 정보를 매일 자동으로 반영합니다. 구단별 홈·원정 유니폼 스타일과 상대 선발 와펜은 물론, 선발 미정·우천 취소·휴식일에는 최애 선수 배경이 순환되도록 처리했습니다.",
             },
             {
-              title: "Apple 단축어 · App Intents 원탭 자동화",
-              body: "회원가입이나 로그인 없이 기본 배경화면 생성과 미리보기를 즉시 사용할 수 있습니다. App Intents와 Apple 단축어를 연결해 매일 아침 원하는 시각에 잠금화면이 자동으로 갱신됩니다.",
+              title: "Apple 단축어 · App Intents 자동화",
+              body: "회원가입이나 로그인 없이 바로 배경화면을 만들고 미리볼 수 있습니다. App Intents를 통해 Apple 단축어와 연결하면 매일 원하는 시각에 잠금화면이 자동으로 바뀝니다.",
             },
             {
-              title: "네이티브 크래프트와 실시간 백엔드",
-              body: "iOS SwiftUI와 Android Kotlin · Jetpack Compose 네이티브로 구현하고, Firebase Cloud Functions와 Firestore로 실시간 선발 데이터와 오늘의 응원 운세·선수 배경 해금을 안정적으로 뒷받침합니다.",
+              title: "iOS · Android 네이티브와 실시간 백엔드",
+              body: "iOS는 SwiftUI, Android는 Kotlin과 Jetpack Compose로 각각 네이티브 구현했습니다. Firebase Cloud Functions와 Firestore로 실시간 선발 데이터, 오늘의 응원 운세, 선수 배경 해금 기능을 운영합니다.",
             },
           ],
           specs: {
@@ -131,13 +131,13 @@
           },
         },
         en: {
-          tagline: "Everyday utility built with native precision.",
+          tagline: "Daily KBO starting pitcher matchups on your Lock Screen.",
           iconAlt: "Today Mound app icon",
           title: "Today Mound",
           liveStatus: "Live on App Store & Google Play",
           platformsInline: "iOS 17+ · Android",
           summary:
-            "A native app that automatically renders and applies each day's KBO regular-season starting pitcher matchup to your Lock Screen and Home Screen. Preview instantly without signing in, and automate every morning through Apple Shortcuts.",
+            "Turns each day's KBO regular-season starting pitcher matchup into Lock Screen and Home Screen wallpapers. Preview wallpapers without signing in, and set up Apple Shortcuts to refresh them automatically every morning.",
           ctaAppStore: "View on App Store",
           ctaPlayStore: "View on Google Play",
           ledgerVersionLabel: "VERSION",
@@ -150,16 +150,16 @@
           ledgerAccessValue: "No Sign-In",
           pillars: [
             {
-              title: "Daily Automated Matchup Wallpapers",
-              body: "Automatically reflects daily KBO regular-season schedules and starting pitcher matchups. Covers home and away club uniform styles, opponent starter badges, TBD starters, rainouts, and off-day favorite player rotation.",
+              title: "Daily Matchup Wallpapers",
+              body: "Pulls KBO regular-season schedules and starting pitcher matchups every day. Supports home and away club uniforms, opponent starter badges, TBD starters, rainouts, and favorite player rotation on off days.",
             },
             {
-              title: "One-Tap Apple Shortcuts & App Intents",
-              body: "Generate and preview wallpapers immediately with no account required. App Intents hands the rendered Lock Screen image directly to Apple Shortcuts for hands-free daily morning updates.",
+              title: "Apple Shortcuts & App Intents",
+              body: "Generate and preview wallpapers right away with no account required. App Intents passes the rendered image directly to Apple Shortcuts so your Lock Screen updates every morning on schedule.",
             },
             {
-              title: "Native Craft & Realtime Architecture",
-              body: "Engineered natively with SwiftUI on iOS and Kotlin / Jetpack Compose on Android, backed by Firebase Cloud Functions and Cloud Firestore for live starter feeds, daily cheer fortunes, and unlockable player backgrounds.",
+              title: "Native Apps & Firebase Backend",
+              body: "Built natively with SwiftUI on iOS and Kotlin with Jetpack Compose on Android. Firebase Cloud Functions and Cloud Firestore handle live starter feeds, daily cheer fortunes, and unlockable player backgrounds.",
             },
           ],
           specs: {
@@ -241,13 +241,13 @@
       },
       copy: {
         ko: {
-          tagline: "꾹 눌러 부르는, 나만의 AI 키보드.",
+          tagline: "키를 꾹 눌러 바로 쓰는 AI 키보드.",
           iconAlt: "typik 앱 아이콘",
           title: "typik",
           liveStatus: "App Store · Google Play 출시",
           platformsInline: "iOS 17+ · Android 8.0+",
           summary:
-            "매일 쓰는 키에 자주 쓰는 기능을 연결하는 AI 키보드입니다. 톡 누르면 글자를 입력하고, 꾹 누르면 내가 지정한 글 다듬기 · 페르소나 변환 · 3줄 요약 · 장소 찾기가 쓰던 입력창에서 바로 실행됩니다.",
+            "자주 쓰는 AI 기능을 원하는 키에 연결해 두는 키보드입니다. 톡 누르면 평소처럼 입력되고, 꾹 누르면 글 다듬기, 페르소나 변환, 3줄 요약, 장소 찾기가 쓰던 입력창에서 바로 실행됩니다.",
           ctaAppStore: "App Store에서 보기",
           ctaPlayStore: "Google Play에서 보기",
           ledgerVersionLabel: "최신 버전",
@@ -258,11 +258,11 @@
           ledgerLangValue: "20개 언어",
           ledgerAccessLabel: "시작 방식",
           ledgerAccessValue: "계정 없이 사용",
-          craftAside: "새 앱을 여는 대신, 이미 쓰고 있는 키보드에서 끝나도록 설계했습니다.",
+          craftAside: "다른 앱으로 오가지 않고 쓰던 입력창에서 바로 처리할 수 있게 만들었습니다.",
           pillars: [
             {
               title: "톡 누르면 입력, 꾹 누르면 실행",
-              body: "키마다 원하는 기능을 연결해 길게 누르는 순간 실행합니다. 글 다듬기는 톤과 강도를 고르고, 페르소나 변환은 상대에 맞는 말투로 바꾸며, 3줄 요약과 카카오맵 장소 찾기 결과를 쓰던 입력창에 바로 넣습니다.",
+              body: "키마다 원하는 기능을 지정해 두고 길게 눌러 바로 실행합니다. 글 다듬기는 톤과 강도를 고를 수 있고, 페르소나 변환은 상대에 맞는 말투로 바꿔 줍니다. 3줄 요약과 카카오맵 장소 검색 결과도 쓰던 입력창에 바로 넣습니다.",
             },
             {
               title: "입력은 기기에, 전송은 실행할 때만",
@@ -283,13 +283,13 @@
           },
         },
         en: {
-          tagline: "Your own AI keyboard, one long-press away.",
+          tagline: "Press and hold any key to run AI tools.",
           iconAlt: "typik app icon",
           title: "typik",
           liveStatus: "Live on App Store & Google Play",
           platformsInline: "iOS 17+ · Android 8.0+",
           summary:
-            "An AI keyboard that links the tools you use most to the keys you already type on. Tap to type as usual; long-press to Polish, rewrite with a Persona, get a 3-Line Summary or Find Places — right inside the text field you're working in.",
+            "An AI keyboard that maps your go-to tools to the keys you already type on. Tap to type as usual, or hold a key to polish text, change tone with a persona, summarize in three lines, or look up places right inside the current text field.",
           ctaAppStore: "View on App Store",
           ctaPlayStore: "View on Google Play",
           ledgerVersionLabel: "VERSION",
@@ -300,7 +300,7 @@
           ledgerLangValue: "20 Languages",
           ledgerAccessLabel: "ONBOARDING",
           ledgerAccessValue: "No Account",
-          craftAside: "Built so the job finishes in the keyboard you already use, not in another app.",
+          craftAside: "Handles text edits and search right inside the app you are already typing in.",
           pillars: [
             {
               title: "Tap to Type, Hold to Run",
@@ -308,10 +308,10 @@
             },
             {
               title: "Keystrokes Stay on Device",
-              body: "Everyday keystrokes are never sent to the server. Only the target text and chosen options leave the device, and only when you run an AI action. Quick Text, the calculator, text converters and clipboard history are handled on-device, and the last transmitted text is viewable in Settings.",
+              body: "Everyday keystrokes are never sent to the server. Only the target text and chosen options leave the device, and only when you run an AI action. Quick Text, the calculator, text converters and clipboard history are handled on device, and the last transmitted text is viewable in Settings.",
             },
             {
-              title: "Native Keyboards, Edge Backend",
+              title: "Native Keyboards & Edge Backend",
               body: "Built with a SwiftUI host app and keyboard extension on iOS, and Kotlin / Jetpack Compose with InputMethodService on Android. A Cloudflare Workers + Hono backend keeps prompts and models on the server, with Durable Objects metering per-device usage.",
             },
           ],
@@ -330,11 +330,11 @@
 
   const UI_COPY = {
     ko: {
-      pageTitle: "DevLuce — 오늘의 마운드 · typik · Selected Apps & Craft",
+      pageTitle: "DevLuce | 오늘의 마운드 · typik",
       metaDescription:
-        "DevLuce 엄선 앱 포트폴리오. 1호 오늘의 마운드 — KBO 선발 매치업을 잠금화면 배경화면으로 자동 적용하는 앱. 2호 typik — 키를 꾹 눌러 글 다듬기·요약·장소 찾기를 실행하는 AI 키보드.",
+        "DevLuce 모바일 앱 포트폴리오. KBO 선발 매치업 잠금화면 앱 오늘의 마운드와 키를 꾹 눌러 쓰는 AI 키보드 typik을 소개합니다.",
       skipToMain: "본문으로 바로가기",
-      brandSubtitle: "Selected Apps & Craft",
+      brandSubtitle: "iOS · Android 앱",
       index: [
         { name: "오늘의 마운드", desc: "KBO 선발 매치업 잠금화면" },
         { name: "typik", desc: "꾹 눌러 부르는 AI 키보드" },
@@ -344,10 +344,10 @@
       galleryHint: "클릭하여 크게 보기",
       galleryPrevLabel: "이전 스크린샷으로 스크롤",
       galleryNextLabel: "다음 스크린샷으로 스크롤",
-      craftTitle: "만듦새와 아키텍처",
-      craftAside: "기능을 나열하기보다 매일 손이 가는 완성도에 집중했습니다.",
-      specTitle: "제품 명세",
-      specNote: "앱 스토어 실출시 빌드와 운영 백엔드 기준으로 검증된 사양입니다.",
+      craftTitle: "주요 기능과 구조",
+      craftAside: "경기 있는 날마다 따로 챙기지 않아도 잠금화면이 자동으로 바뀌게 만들었습니다.",
+      specTitle: "기술 사양",
+      specNote: "현재 스토어에 출시된 빌드와 운영 중인 백엔드 기준입니다.",
       specTerms: {
         appName: "앱 이름",
         bundleId: "번들 ID",
@@ -357,31 +357,31 @@
         privacy: "프라이버시",
         availability: "스토어",
       },
-      footerCopy: "© 2026 Wonhyuk Choi · Selected Apps & Craft",
+      footerCopy: "© 2026 Wonhyuk Choi · iOS · Android",
       langSwitcherLabel: "언어 선택",
       lightboxClose: "닫기",
       lightboxPrev: "이전 화면",
       lightboxNext: "다음 화면",
     },
     en: {
-      pageTitle: "DevLuce — Today Mound · typik · Selected Apps & Craft",
+      pageTitle: "DevLuce | Today Mound · typik",
       metaDescription:
-        "DevLuce selected apps portfolio. #01 Today Mound turns daily KBO starting pitcher matchups into Lock Screen wallpapers. #02 typik is an AI keyboard you run with a long-press.",
+        "DevLuce mobile app portfolio: Today Mound for daily KBO starting pitcher Lock Screen wallpapers, and typik, a press-and-hold AI keyboard.",
       skipToMain: "Skip to main content",
-      brandSubtitle: "Selected Apps & Craft",
+      brandSubtitle: "iOS & Android Apps",
       index: [
         { name: "Today Mound", desc: "KBO matchup Lock Screens" },
-        { name: "typik", desc: "The press-and-hold AI keyboard" },
+        { name: "typik", desc: "Press-and-hold AI keyboard" },
       ],
       contactLabel: "Contact",
       galleryTitle: "On-Device Screens",
-      galleryHint: "Click any screen to inspect",
+      galleryHint: "Click to enlarge",
       galleryPrevLabel: "Scroll to previous screenshots",
       galleryNextLabel: "Scroll to next screenshots",
-      craftTitle: "Craft & Architecture",
-      craftAside: "Focused on daily utility and native finish rather than feature bloat.",
+      craftTitle: "Features & Architecture",
+      craftAside: "Updates your Lock Screen automatically every game day without extra setup.",
       specTitle: "Specifications",
-      specNote: "Verified against the live store releases and production backend.",
+      specNote: "Based on the current store releases and live backend.",
       specTerms: {
         appName: "App Name",
         bundleId: "Bundle ID",
@@ -391,7 +391,7 @@
         privacy: "Privacy",
         availability: "Availability",
       },
-      footerCopy: "© 2026 Wonhyuk Choi · Selected Apps & Craft",
+      footerCopy: "© 2026 Wonhyuk Choi · iOS & Android",
       langSwitcherLabel: "Choose language",
       lightboxClose: "Close",
       lightboxPrev: "Previous screen",
