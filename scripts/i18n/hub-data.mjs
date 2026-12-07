@@ -31,39 +31,39 @@ import {
 
 const HUB_META = {
   en: {
-    title: "DevLuce Studio — 16 Mobile Apps & 10 Live Web Tools",
-    desc: "16 iOS and Android apps and 10 interactive browser tools by DevLuce Studio for music, analog film, offline games, math drills, and utilities.",
-    ogDesc: "16 iOS and Android apps and 10 interactive browser tools by DevLuce Studio.",
+    title: "DevLuce Studio | Apps & Browser Tools",
+    desc: "A collection of iOS and Android apps alongside small browser tools from DevLuce for music, analog film, offline games, and everyday use.",
+    ogDesc: "A collection of iOS and Android apps alongside small browser tools from DevLuce.",
     navAria: "Primary navigation",
   },
   ko: {
-    title: "DevLuce Studio — 모바일 앱 16종 & 브라우저 웹 도구 10종",
-    desc: "오선지 청음, 필름 카메라, 오프라인 게임, 수리 드릴, 일상 유틸리티를 담은 DevLuce 모바일 앱 16종과 웹 도구 10종.",
-    ogDesc: "DevLuce의 iOS·Android 모바일 앱 16종과 브라우저에서 바로 실행하는 웹 도구 10종.",
+    title: "DevLuce Studio | 앱과 웹 도구 포트폴리오",
+    desc: "DevLuce에서 만든 iOS·Android 앱과 브라우저에서 바로 여는 작은 도구들을 모아두었습니다. 음악 연습, 필름 카메라, 오프라인 게임과 일상 도구를 소개합니다.",
+    ogDesc: "DevLuce에서 만든 iOS·Android 앱과 브라우저에서 바로 여는 작은 도구들을 모아두었습니다.",
     navAria: "주요 탐색",
   },
   ja: {
-    title: "DevLuce Studio — モバイルアプリ16種・Webツール10種",
-    desc: "譜読み聴音、フィルムカメラ、オフラインゲーム、数的推理ドリル、日常ツールを揃えたDevLuceの16アプリと10のWebツール。",
-    ogDesc: "DevLuceのiOS・Androidアプリ16種とブラウザで実行できるWebツール10種。",
+    title: "DevLuce Studio | アプリとWebツールのポートフォリオ",
+    desc: "DevLuceが制作したiOS・Androidアプリと、ブラウザで使える小さなツールをまとめています。譜読み、フィルムカメラ、オフラインゲーム、日常ツールを収録。",
+    ogDesc: "DevLuceが制作したiOS・Androidアプリと、ブラウザで使える小さなツールをまとめています。",
     navAria: "メインナビゲーション",
   },
   es: {
-    title: "DevLuce Studio — 16 Apps Móviles y 10 Herramientas Web",
-    desc: "16 apps para iOS y Android y 10 herramientas interactivas en navegador de DevLuce Studio: música, fotografía, juegos offline y estudio.",
-    ogDesc: "16 apps para iOS y Android y 10 herramientas interactivas en navegador de DevLuce Studio.",
+    title: "DevLuce Studio | Apps y herramientas web",
+    desc: "Colección de apps para iOS y Android junto a herramientas web creadas en DevLuce: música, fotografía analógica, juegos offline y utilidades.",
+    ogDesc: "Colección de apps para iOS y Android junto a herramientas web creadas en DevLuce.",
     navAria: "Navegación principal",
   },
   de: {
-    title: "DevLuce Studio — 16 Mobile Apps & 10 Live-Web-Tools",
-    desc: "16 iOS- und Android-Apps sowie 10 interaktive Browser-Tools von DevLuce Studio für Musik, Filmkamera, Offline-Spiele und Alltag.",
-    ogDesc: "16 iOS- und Android-Apps sowie 10 interaktive Browser-Tools von DevLuce Studio.",
+    title: "DevLuce Studio | Apps & Browser-Tools",
+    desc: "iOS- und Android-Apps sowie kleine Browser-Tools aus dem Studio DevLuce für Musik, Filmkamera, Offline-Spiele und den Alltag.",
+    ogDesc: "iOS- und Android-Apps sowie kleine Browser-Tools aus dem Studio DevLuce.",
     navAria: "Hauptnavigation",
   },
   "zh-hant": {
-    title: "DevLuce Studio — 16 款行動 App 與 10 款網頁工具",
-    desc: "DevLuce Studio 打造的 16 款 iOS・Android 應用程式與 10 款瀏覽器互動工具，涵蓋音樂視奏、底片相機、離線遊戲與日常工具。",
-    ogDesc: "DevLuce Studio 打造的 16 款行動 App 與 10 款瀏覽器即時工具。",
+    title: "DevLuce Studio | App 與瀏覽器工具作品集",
+    desc: "收錄 DevLuce 打造的 iOS、Android 應用程式與瀏覽器小工具，涵蓋音樂視奏、底片相機、離線遊戲與日常實用工具。",
+    ogDesc: "收錄 DevLuce 打造的 iOS、Android 應用程式與瀏覽器小工具。",
     navAria: "主要導覽",
   },
 };
@@ -320,7 +320,7 @@ ${JSON.stringify(jsonLd, null, 2)}
     <section class="hub-hero">
       <div class="v3-container hub-hero__grid">
         <div class="hub-hero__copy">
-          <h1>${escHtml(UI.heroH1Line1)}<br />${escHtml(UI.heroH1Line2)}</h1>
+          <h1>${UI.heroH1Line2 ? `${escHtml(UI.heroH1Line1)}<br />${escHtml(UI.heroH1Line2)}` : escHtml(UI.heroH1Line1)}</h1>
           <p class="hub-hero__lead">${escHtml(UI.heroLead)}</p>
           <div class="hub-hero__actions">
             <a class="v3-btn v3-btn--ink" href="#workbench">${escHtml(UI.heroCtaTools)}</a>
