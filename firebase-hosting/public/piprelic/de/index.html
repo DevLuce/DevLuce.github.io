@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>PipRelic — Offline Würfel-Roguelike &amp; 28 Relikte</title>
   <meta name="description" content="Wirf 5 Würfel, drehe Augen um +/-1 und zünde 28 Relikte in 0,12s-Kettenkombos. 100 % , offline und ohne Werbung im Zug." />
-  <meta name="theme-color" content="#101526" />
+  <meta name="theme-color" content="#1A1412" />
   <link rel="canonical" href="https://devluce-studio.web.app/piprelic/de/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/piprelic/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/piprelic/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/piprelic/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -101,85 +102,134 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="piprelic">
   <a class="skip-link" href="#main">Zum Inhalt springen</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/piprelic/de/">
-        <img class="brand__icon" src="/assets/icons/piprelic-192.png" alt="PipRelic icon" width="192" height="192" />
-        <span>PipRelic</span>
-      </a>
-      <nav class="nav-links" aria-label="PipRelic navigation">
-        <a href="/de/">Studio-Hub</a>
-        <a href="/piprelic/de/" aria-current="page">Überblick</a>
-        <a href="/piprelic/privacy/">Datenschutz</a>
-        <a href="/piprelic/support/">Support</a>
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/de/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/piprelic-192.png" alt="" width="192" height="192" />
+          <span>PipRelic</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="PipRelic navigation">
+        
+        <a class="v3-nav__link" href="#screens">Screens</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funktionen</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/piprelic/support/">Support</a>
+        
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container hero__grid">
-        <div>
-          <div class="status-row">
-            <span class="badge badge--points">TestFlight Beta</span>
-            <span class="badge badge--mult">Offline</span>
-            <span class="badge">6 Sprachen · 0 Zug-Werbung</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="piprelic">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/piprelic-192.png" alt="PipRelic app icon" width="192" height="192" fetchpriority="high" />
+          <h1>PipRelic</h1>
+          <p class="v3-app-hero__lead">Wirf fünf Elfenbeinwürfel, korrigiere Augen um ±1, schmiede Seiten und zünde 28 Relikt-Ketten offline.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="/piprelic/support/">TestFlight &amp; Support</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="#screens">Screens ansehen</a>
           </div>
-          <h1>5 Würfel werfen. ±1 drehen. 28 Relikte zünden.</h1>
-          <p class="lead">PipRelic ist ein Einhand-Würfel-Roguelike für knackige 3-bis-5-Minuten-Läufe ohne WLAN. Steuere die Chancen mit Fair-RNG, ±1-Nudges, Runde-4-Schmiede und 5 frei sortierbaren Relikten im 0,12s-Kettentakt.</p>
-          <div class="btn-group">
-            <a class="btn btn--primary" href="/piprelic/support/#launch">TestFlight- &amp; Start-Status</a>
-            <a class="btn btn--secondary" href="/piprelic/privacy/">Datenschutz lesen</a>
-          </div>
+          <p class="v3-app-hero__meta">iOS · Android · 6 Sprachen</p>
         </div>
 
-        <aside class="tabletop-board" aria-label="PipRelic Points x Mult tabletop preview">
-          <div class="relic-strip">
-            <div class="relic-chip"><div class="relic-chip__math tabular">ODD +15P</div><div class="relic-chip__name">Odd Totem</div></div>
-            <div class="relic-chip"><div class="relic-chip__math tabular">6 +2M</div><div class="relic-chip__name">Apex Seal</div></div>
-            <div class="relic-chip"><div class="relic-chip__math tabular">LAST &times;2</div><div class="relic-chip__name">Final Spark</div></div>
-            <div class="relic-chip"><div class="relic-chip__math tabular">5 DICE &times;2.5</div><div class="relic-chip__name">Full Sigil</div></div>
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/piprelic-s1.webp" alt="PipRelic main interface" width="460" height="996" loading="eager" fetchpriority="high" decoding="async" />
           </div>
-          <div class="eqn-bar">
-            <div class="eqn-box eqn-box--pts tabular">145 PTS</div>
-            <span style="font-weight:800;color:#8B9AC0;">&times;</span>
-            <div class="eqn-box eqn-box--mult tabular">&times; 16.0</div>
-          </div>
-          <div class="eqn-total tabular">= 2,320 FULL SET</div>
-          <div class="dice-tray" role="img" aria-label="Five ivory tabletop dice">
-            <div class="die die--held"><svg width="34" height="34" viewBox="0 0 36 36"><circle cx="10" cy="10" r="3.2" fill="#D94A2B"/><circle cx="26" cy="10" r="3.2" fill="#D94A2B"/><circle cx="10" cy="18" r="3.2" fill="#D94A2B"/><circle cx="26" cy="18" r="3.2" fill="#D94A2B"/><circle cx="10" cy="26" r="3.2" fill="#D94A2B"/><circle cx="26" cy="26" r="3.2" fill="#D94A2B"/></svg></div><div class="die die--held"><svg width="34" height="34" viewBox="0 0 36 36"><circle cx="10" cy="10" r="3.2" fill="#D94A2B"/><circle cx="26" cy="10" r="3.2" fill="#D94A2B"/><circle cx="10" cy="18" r="3.2" fill="#D94A2B"/><circle cx="26" cy="18" r="3.2" fill="#D94A2B"/><circle cx="10" cy="26" r="3.2" fill="#D94A2B"/><circle cx="26" cy="26" r="3.2" fill="#D94A2B"/></svg></div><div class="die die--held"><svg width="34" height="34" viewBox="0 0 36 36"><circle cx="10" cy="10" r="3.2" fill="#D94A2B"/><circle cx="26" cy="10" r="3.2" fill="#D94A2B"/><circle cx="10" cy="18" r="3.2" fill="#D94A2B"/><circle cx="26" cy="18" r="3.2" fill="#D94A2B"/><circle cx="10" cy="26" r="3.2" fill="#D94A2B"/><circle cx="26" cy="26" r="3.2" fill="#D94A2B"/></svg></div><div class="die"><svg width="34" height="34" viewBox="0 0 36 36"><circle cx="11" cy="11" r="3.2" fill="#1A2238"/><circle cx="18" cy="18" r="3.2" fill="#1A2238"/><circle cx="25" cy="25" r="3.2" fill="#1A2238"/></svg></div><div class="die"><svg width="34" height="34" viewBox="0 0 36 36"><circle cx="11" cy="11" r="3.2" fill="#1A2238"/><circle cx="18" cy="18" r="3.2" fill="#1A2238"/><circle cx="25" cy="25" r="3.2" fill="#1A2238"/></svg></div>
-          </div>
-        </aside>
+        </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="piprelic-features">
-      <div class="container">
-        <h2 id="piprelic-features">Echte Taktik in jedem 8-Runden-Lauf</h2>
-        <div class="feature-ledger">
-          <div class="feature-row"><h3>Fair-RNG &amp; ±1-Augen-Taktik (Nudge)</h3><p>Freie Würfel zeigen beim Neuwurf nie zweimal dieselbe Zahl in Folge. Mit 2 Nudges pro Runde formst du 5er-Reihen, Full Sets, Vierlinge oder Pentas.</p></div>
-          <div class="feature-row"><h3>28 Synergie-Relikte &amp; 0,12s-Kettenzündung</h3><p>Kombiniere 28 Relikte mit klaren Mathe-Badges und sortiere alle 5 Plätze frei um – inklusive 1×/2×-Tempo und Reduzierter Bewegung.</p></div>
-          <div class="feature-row"><h3>Runde-4-Würfelschmiede &amp; 6 Boss-Effekte</h3><p>Präge Bernstein (+25 Pkt), Echo (doppelte Auslösung) oder Prisma (±1 flexibel) ein und meistere 6 Bosse bis zum Endlosmodus (R9+).</p></div>
-          <div class="feature-row"><h3>Tages-Seed, 9:16-Build-Ticket &amp; Auto-Fortsetzen</h3><p>Spiele weltweit denselben Tages-Seed ohne Konto, teile dein 9:16-Build-Ticket-PNG und sichere Stände per lokalem SQLite &amp; m JSON-Backup.</p></div>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Einblick in PipRelic</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/piprelic-s1.webp" alt="PipRelic — Würfelbrett und Reliktregal" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Würfelbrett und Reliktregal</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/piprelic-s2.webp" alt="PipRelic — ±1-Korrektur &amp; Punkte-×-Mult-Kette" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">±1-Korrektur &amp; Punkte-×-Mult-Kette</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/piprelic-s3.webp" alt="PipRelic — Run-Ergebnis &amp; Relikt-Build" width="460" height="818" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Run-Ergebnis &amp; Relikt-Build</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Kernfunktionen</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>±1-Korrektur &amp; Seiten-Schmiede</h3>
+            <p>Drehe knappe Würfe in starke Kombinationen und präge in Runde 4 eigene Würfelseiten.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>28 Synergie-Relikte</h3>
+            <p>Staple Punkte- und Multiplikator-Relikte für explosive Kettenreaktionen in jeder Hand.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Komplett offline spielbar</h3>
+            <p>Kompakte, hochgradig wiederspielbare Runs lokal auf dem Gerät ohne Unterbrechungen.</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/studyblock/de/">
+            <span class="v3-next-link__label">Nächste App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/studyblock-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>StudyBlock</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/piprelic/privacy/">Datenschutzerklärung</a>
+            <a href="/piprelic/support/">Support</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">PipRelic by DevLuce</div>
-          <p style="margin:6px 0 0;">Offline Würfel-Roguelike · 6 Sprachen · offline.</p>
+          <div class="v3-footer__brand">PipRelic · DevLuce Studio</div>
+          <p class="v3-footer__tagline">Offline-Würfel-Roguelike mit ±1-Augen-Korrektur und 28 Relikten.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/de/">Studio-Hub</a>
           <a href="/piprelic/privacy/">Datenschutzerklärung</a>
           <a href="/piprelic/support/">Support</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -196,11 +246,11 @@
           <a href="/piprelic/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. Alle Rechte vorbehalten.</span>
-        <span>Kontakt: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
+  
 </body>
 </html>

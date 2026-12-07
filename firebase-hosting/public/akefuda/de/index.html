@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>AkeFuda — Faires Hanafuda Koi-Koi Kartenspiel</title>
   <meta name="description" content="Spiele jetzt 1 Runde Hanafuda Koi-Koi im Browser mit SHA-256 Fair-Seed-Nachweis! 48 Neo-Ukiyo-e-Blumenkarten, Live-Yaku-Radar &amp; 100 % offline." />
-  <meta name="theme-color" content="#DFDFC8" />
+  <meta name="theme-color" content="#132A22" />
   <link rel="canonical" href="https://devluce-studio.web.app/akefuda/de/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/akefuda/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/akefuda/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans:wght@400;500;700&family=Shippori+Mincho:wght@600;800&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/akefuda/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -129,22 +130,28 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="akefuda">
   <a class="skip-link" href="#main">Zum Inhalt springen</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/akefuda/de/">
-        <img class="brand__icon" src="/assets/icons/akefuda-192.png" alt="AkeFuda icon" width="192" height="192" fetchpriority="high" />
-        <span>AkeFuda</span>
-        <span class="brand__seal">朱札</span>
-      </a>
-      <nav class="nav-links" aria-label="AkeFuda navigation">
-        <a href="/de/">Studio-Hub</a>
-        <a href="/akefuda/de/" aria-current="page">1-Runde Web-Demo</a>
-        <a href="/akefuda/privacy/">Datenschutz</a>
-        <a href="/akefuda/support/">Support</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="Helles Edo-Tatami oder dunkles Urushi-Lack-Design umschalten" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/de/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/akefuda-192.png" alt="" width="192" height="192" />
+          <span>AkeFuda</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="AkeFuda navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Web-Tool</a>
+        <a class="v3-nav__link" href="#screens">Screens</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funktionen</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/akefuda/support/">Support</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="Helles Edo-Tatami oder dunkles Urushi-Lack-Design umschalten" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
@@ -152,21 +159,35 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="badge badge--vermilion">Bald verfügbar · TestFlight · 6 Sprachen</span>
-          <span class="badge badge--indigo">SHA-256 Fair Seed · Faire KI</span>
-          <span class="badge badge--pine">offline · Null Werbung im Spiel</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="akefuda">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/akefuda-192.png" alt="AkeFuda app icon" width="192" height="192" fetchpriority="high" />
+          <h1>AkeFuda</h1>
+          <p class="v3-app-hero__lead">Kombiniere die 48 japanischen Monatskarten auf Tatami mit klarem 10-Yaku-Radar und drei KI-Stufen.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Web-Tool starten</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/akefuda/support/">TestFlight &amp; Support</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 Sprachen</p>
         </div>
-        <h1>Helles Edo-Tatami. Faires Hanafuda Koi-Koi mit SHA-256.</h1>
-        <p class="lead">Spiele eine komplette Runde authentisches japanisches Hanafuda Koi-Koi direkt im Browser – mit exakt demselben mulberry32- und SHA-256-Fair-Seed-Motor wie in unserer App. Kombiniere Neo-Ukiyo-e-Blumenkarten, rufe Koi-Koi oder Agari, prüfe alle 48 Karten live per WebCrypto SHA-256 und lade deine 9:16-Schriftrolle als PNG.</p>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/akefuda-s1.webp" alt="AkeFuda main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="demo-section" aria-label="AkeFuda 1-Runde Hanafuda Koi-Koi &amp; SHA-256 Fair-Seed Demo">
-      <div class="container">
-        <div id="akefuda-demo" class="parlor-shell" data-lang="de">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Interaktives Browser-Tool</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="akefuda-demo" class="parlor-shell" data-lang="de">
           <div class="parlor-topbar">
             <div class="parlor-meta">
               <span class="parlor-title">Edo-Tatami · 1-Runde-Demo</span>
@@ -258,11 +279,7 @@
 
           <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
         </div>
-      </div>
-    </section>
-
-    <!-- 1-Tap SHA-256 Fair Seed Verification Modal -->
-    <div id="fair-seed-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="fair-seed-title">
+<div id="fair-seed-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="fair-seed-title">
       <div class="modal-sheet">
         <div class="modal-head">
           <h3 id="fair-seed-title" data-role="modal-title">SHA-256 Fair Seed</h3>
@@ -274,64 +291,89 @@
         <div data-role="modal-body"></div>
       </div>
     </div>
-
-    <section class="section section--border" aria-labelledby="geo-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="geo-heading">Was ist AkeFuda?</h2>
-          <p>AkeFuda (com.devluce.akefuda) ist ein Offline-Hanafuda-Koi-Koi-Kartenspiel für iOS und Android ohne Echtgeldkäufe und ohne Konto. Auf einer hellen Edo-Tatami-Matte fixiert AkeFuda vor jeder Runde den kryptografischen SHA-256-Hash aller 48 Karten und ermöglicht nach Rundenende die vollständige Offline-Überprüfung. Mit 48 Neo-Ukiyo-e-Vektorkarten, optionalen Monatszahlen 1-12, Live-Yaku-Radar (u. a. Fünf Lichtkarten, Eber-Hirsch-Schmetterling, Blossom Viewing Cup und Moon Viewing Cup), fairer 3-Stufen-KI ohne Kartenblick, täglicher 12-Monate-Challenge und 9:16-Schriftrollen – komplett offline mit reinen Traditionspunkten (Pkt.) und null Werbung während einer Partie.</p>
-        </div>
-
-        <div class="app-bridge">
-          <p>Runde beendet &amp; SHA-256-Deck geprüft! Spiele in der AkeFuda-App weiter mit 3/6/12-Monate-Partien, täglicher 12-Monate-Challenge, 3-Stufen-KI ohne Kartenblick, 48-Karten-Kodex und KI-Zuganalyse – offline.</p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--vermilion" href="/akefuda/support/">TestFlight &amp; Support</a>
-            <a class="btn" href="/akefuda/privacy/">Datenschutzerklärung</a>
-          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">SHA-256 Fair-Seed-Nachweis, 48 Neo-Ukiyo-e-Karten &amp; Live-Yaku-Radar</h2>
-        <div class="feat-grid">
-          <article class="feat-card">
-            <div class="feat-card__kicker">01 / SHA-256 FAIR SEED</div>
-            <h3>Nachprüfbare 48-Karten-Mischung</h3>
-            <p>Vor Zug 1 fixiert AkeFuda den SHA-256-Hash der kompletten 48-Karten-Mischung. Nach der Runde prüfst du Seed und Kartenreihenfolge offline mit einem Tipp.</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Einblick in AkeFuda</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/akefuda-s1.webp" alt="AkeFuda — Hanafuda-Koi-Koi auf Edo-Tatami" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Hanafuda-Koi-Koi auf Edo-Tatami</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/akefuda-s2.webp" alt="AkeFuda — Dunkles Urushi-Lack-Design" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Dunkles Urushi-Lack-Design</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/akefuda-s3.webp" alt="AkeFuda — Rundenwertung und Yaku-Übersicht" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Rundenwertung und Yaku-Übersicht</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Kernfunktionen</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Klare 48-Karten-Grafik mit 1–12-Marken</h3>
+            <p>Optionale Monatszahlen und goldene Markierungen zeigen sofort alle passenden Karten auf dem Tisch.</p>
           </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">02 / FAIRE 3-STUFEN-KI</div>
-            <h3>Pflaume, Bambus &amp; Kiefer ohne Kartenblick</h3>
-            <p>Unsere Zero-Peeking-KI kennt ausschließlich offene Tischkarten und ihre eigene Hand – niemals deine Handkarten oder den verdeckten Nachziehstapel.</p>
+          <article class="v3-feature-col">
+            <h3>Live-10-Yaku-Radar</h3>
+            <p>Behalte alle Kombinationen im Blick, bevor du Koi-Koi ansagst oder die Runde sicherst.</p>
           </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">03 / 48 NEO-UKIYO-E-KARTEN</div>
-            <h3>Blattgold-Leuchten &amp; Monatszahlen 1-12</h3>
-            <p>Alle 12 Blumenmonate in scharfen Holzschnitt-Vektoren mit einblendbaren Monatszahlen 1-12 und Live-Radar für alle 10 Yaku inklusive Blossom Viewing Cup und Moon Viewing Cup.</p>
+          <article class="v3-feature-col">
+            <h3>Drei Offline-KI-Stufen</h3>
+            <p>Spiele gegen Ume, Take und Matsu ohne Internet oder starte die tägliche 12-Monats-Serie.</p>
           </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">04 / 9:16 SCHRIFTROLLEN</div>
-            <h3>Tages-Challenge, 48-Karten-Kodex &amp; Backup</h3>
-            <p>3-Minuten-Partien, klassische 6/12-Monate-Spiele, weltweiter Tages-Seed mit Stempelkalender, 1080×1920-Schriftrollen-PNGs und s JSON-Backup.</p>
-          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/foilclash/de/">
+            <span class="v3-next-link__label">Nächste App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/foilclash-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>FoilClash</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/akefuda/privacy/">Datenschutzerklärung</a>
+            <a href="/akefuda/support/">Support</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">AkeFuda · DevLuce App Studio</div>
-          <p class="site-footer__tag">Hanafuda Koi-Koi mit SHA-256 Fair-Seed-Nachweis · 48 Neo-Ukiyo-e-Karten · offline.</p>
+          <div class="v3-footer__brand">AkeFuda · DevLuce Studio</div>
+          <p class="v3-footer__tagline">48-Karten-Hanafuda Koi-Koi auf Edo-Tatami mit Live-Yaku-Radar.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/de/">Studio-Hub</a>
           <a href="/akefuda/privacy/">Datenschutzerklärung</a>
-          <a href="/akefuda/support/">Support &amp; FAQ</a>
+          <a href="/akefuda/support/">Support</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -348,13 +390,11 @@
           <a href="/akefuda/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. Alle Rechte vorbehalten.</span>
-        <span>Kontakt: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/akefuda/akefuda-engine.js"></script>
   <script src="/akefuda/akefuda-ui.js"></script>
 </body>

@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>NeatLoop —  部屋別掃除ルーティン表作成＆15分スプリント</title>
   <meta name="description" content="一人暮らし・二人暮らし・ファミリーの部屋別掃除表を作成し、NL1コードでアプリへ1タップ取込。部屋数無制限・休暇一時停止対応。" />
-  <meta name="theme-color" content="#F6F4EE" />
+  <meta name="theme-color" content="#EEF4F1" />
   <link rel="canonical" href="https://devluce-studio.web.app/neatloop/ja/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/neatloop/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/neatloop/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/neatloop/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -122,47 +123,62 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="neatloop">
   <a class="skip-link" href="#main">本文へスキップ</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/neatloop/ja/">
-        <img class="brand__icon" src="/assets/icons/neatloop-192.png" alt="NeatLoop icon" width="192" height="192" />
-        <span>NeatLoop</span>
-      </a>
-      <nav class="nav-links" aria-label="NeatLoop navigation">
-        <a href="/ja/">スタジオハブ</a>
-        <a href="/neatloop/ja/" aria-current="page">掃除表作成</a>
-        <a href="/neatloop/privacy/">プライバシー</a>
-        <a href="/neatloop/support/">サポート</a>
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ja/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/neatloop-192.png" alt="" width="192" height="192" />
+          <span>NeatLoop</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="NeatLoop navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Webツール</a>
+        <a class="v3-nav__link" href="#screens">画面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">主な機能</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/neatloop/support/">サポート</a>
+        
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero-card">
-          <div class="status-row">
-            <span class="badge badge--tf">TestFlight · iOS &amp; Android</span>
-            <span class="badge badge--euc">100% ・オフライン</span>
-            <span class="badge">6言語ネイティブ</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="neatloop">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/neatloop-192.png" alt="NeatLoop app icon" width="192" height="192" fetchpriority="high" />
+          <h1>NeatLoop</h1>
+          <p class="v3-app-hero__lead">一人暮らしから家族まで部屋の掃除周期を無理なく管理し、空き時間に応じた短時間スプリントを提案します。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Webツールを開く</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/neatloop/support/">TestFlight・サポート</a>
           </div>
-          <h1>部屋別掃除スケジュール作成＆罪悪感ゼロ家事管理</h1>
-          <p class="lead">NeatLoopは部屋数無制限、5・15・30分自動掃除スプリント、休暇一時停止を備えたオフライン掃除ルーティンアプリです。下でプリセットを選び周期を調整して、オフラインNL1:コードをアプリへ取り込めます。</p>
-          <ul class="pill-list">
-            <li>部屋数無制限 ($0)</li>
-            <li>5・15・30分 自動スプリント</li>
-            <li>休暇一時停止</li>
-            <li>6言語対応</li>
-            <li>オフラインNL1コード</li>
-          </ul>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6言語</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/neatloop-s1.webp" alt="NeatLoop main interface" width="460" height="996" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
         </div>
       </div>
     </section>
-
-    <section id="neatloop-generator" class="generator-section" data-lang="ja" aria-label="NeatLoop 部屋別掃除スケジュール作成ツール">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">インタラクティブWebツール</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<section id="neatloop-generator" class="generator-section" data-lang="ja" aria-label="NeatLoop 部屋別掃除スケジュール作成ツール">
       <div class="container">
         <div class="generator">
           <div class="panel">
@@ -198,36 +214,89 @@
         </div>
       </div>
     </section>
+        </div>
+      </div>
+    </section>
 
-    <section class="section" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">穏やかで罪悪感ゼロの暮らし整理</h2>
-        <div class="feature-grid">
-          <article class="feature-card">
-            <h3>赤い警告なしのセラミック清潔度ゲージ</h3>
-            <p>ミント→ハニー→ソフトクレイへ穏やかに変化。期限を過ぎても責めずに優しいリセットを提案します。</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">NeatLoop の実画面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/neatloop-s1.webp" alt="NeatLoop — 部屋ごとの清潔度ホーム" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">部屋ごとの清潔度ホーム</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/neatloop-s2.webp" alt="NeatLoop — 5・15・30分の自動スプリント" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">5・15・30分の自動スプリント</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/neatloop-s3.webp" alt="NeatLoop — 週間クリアのまとめカード" width="460" height="818" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">週間クリアのまとめカード</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">主な機能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>3秒スタートの住居プリセット</h3>
+            <p>一人暮らし・二人暮らし・ファミリー用テンプレートから始め、部屋数も周期も自由に調整できます。</p>
           </article>
-          <article class="feature-card">
-            <h3>1タップ 5・15・30分 自動掃除スプリント</h3>
-            <p>使える時間を選ぶだけで、部屋移動を減らした優先タスクを自動でまとめてガイドします。</p>
+          <article class="v3-feature-col">
+            <h3>5・15・30分スプリント</h3>
+            <p>今使える時間を選ぶだけで、優先度の高い掃除タスクを自動で順番に並べます。</p>
           </article>
-          <article class="feature-card">
-            <h3>100% ローカル＆プライバシー</h3>
-            <p>ログインもサーバーも不要。JSONバックアップとNL1コードで家族やルームメイトとも共有できます。</p>
+          <article class="v3-feature-col">
+            <h3>休暇一時停止＆NL1連携</h3>
+            <p>旅行中は全タイマーを一括停止でき、Webで作った掃除表をNL1コードでそのまま取り込めます。</p>
           </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/peakdeck/ja/">
+            <span class="v3-next-link__label">次のアプリ</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/peakdeck-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>PeakDeck</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/neatloop/privacy/">プライバシーポリシー</a>
+            <a href="/neatloop/support/">サポート</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
-        <div class="site-footer__brand">NeatLoop by DevLuce</div>
-        <div class="site-footer__links">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand">NeatLoop · DevLuce Studio</div>
+          <p class="v3-footer__tagline">部屋別の掃除サイクル、5〜30分スプリント＆休暇一時停止。</p>
+        </div>
+        <div class="v3-footer__inline-links">
           <a href="/ja/">スタジオハブ</a>
           <a href="/neatloop/privacy/">プライバシーポリシー</a>
           <a href="/neatloop/support/">サポート</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -244,13 +313,11 @@
           <a href="/neatloop/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. All rights reserved.</span>
-        <span>お問い合わせ: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/neatloop/neatloop-nl1.js"></script>
   <script src="/neatloop/neatloop-ui.js"></script>
 </body>

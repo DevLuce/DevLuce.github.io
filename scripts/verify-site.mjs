@@ -70,7 +70,7 @@ const ZEROSLIP_UNIMPLEMENTED_RE = /(home\s+screen\s+widget|홈\s*화면\s*위젯
 const AKEFUDA_4PLUS_RE = /\b(sake|alcohol|liquor|bet|gamble|wager|slot|casino|chip|cash|jackpot|gacha)\b/i;
 const NUMDRAFT_521_RE = /\b(SPI|GMAT|GRE|GSAT|SHL|SAT|PSAT|NCS)\b/i;
 const NOTEGRAND_521_RE = /(\b(?:Rhodes|Steinway|Yamaha|Fender|ABRSM|Trinity|Simply\s+Piano|Yousician|Tenuto|Flowkey|Skoove|Trill|Perfect\s+Ear|Earpeggio)\b|로즈(?!우드)|ローズ(?!ウッド))/i;
-const STUDIO_PROMO_COPY_RE = /(무료|\bfree\b|無料|gratis|kostenlos|免費|구독\s*없음|엔지니어링\s*원칙|공예|정직한|#principles)/i;
+const STUDIO_PROMO_COPY_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|免費|구독\s*없음|엔지니어링\s*원칙|공예|정직한|#principles)/i;
 const XSS_RE = /innerHTML|outerHTML|insertAdjacentHTML|document\.write/i;
 
 const errors = [];
@@ -136,7 +136,7 @@ for (const f of textFiles) {
   if ((rel.startsWith("notegrand/") || HUB_PAGES.includes(rel)) && NOTEGRAND_521_RE.test(content)) {
     errors.push(`Forbidden NoteGrand third-party trademark found in firebase-hosting/public/${rel}`);
   }
-  if ((rel.startsWith("notegrand/") || HUB_PAGES.includes(rel)) && STUDIO_PROMO_COPY_RE.test(content)) {
+  if (SIX_LANG_PAGE_SET.has(rel) && STUDIO_PROMO_COPY_RE.test(content)) {
     errors.push(`Forbidden promo/principles copy found in firebase-hosting/public/${rel}`);
   }
   if (GLOBAL_IAP_RE.test(content)) {

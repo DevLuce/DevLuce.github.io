@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>BlindSlot — Ranking Ciego 1-5, Torneo de 16 y Tier List</title>
   <meta name="description" content="Juega Daily Blind 5, torneos de 16 y tier list S-D en tu navegador o sin conexión en iOS y Android con cero anuncios al jugar." />
-  <meta name="theme-color" content="#F7F3EA" />
+  <meta name="theme-color" content="#2E1065" />
   <link rel="canonical" href="https://devluce-studio.web.app/blindslot/es/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/blindslot/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/blindslot/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Space+Mono:wght@400;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/blindslot/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -126,21 +127,28 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="blindslot">
   <a class="skip-link" href="#main">Saltar al contenido</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/blindslot/es/">
-        <img class="brand__icon" src="/assets/icons/blindslot-192.png" alt="BlindSlot icon" width="192" height="192" fetchpriority="high" />
-        <span>BlindSlot</span>
-      </a>
-      <nav class="nav-links" aria-label="BlindSlot navigation">
-        <a href="/es/">Estudio</a>
-        <a href="/blindslot/es/" aria-current="page">Herramienta Web</a>
-        <a href="/blindslot/privacy/">Privacidad</a>
-        <a href="/blindslot/support/">Soporte</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="Cambiar tema claro u oscuro" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/es/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/blindslot-192.png" alt="" width="192" height="192" />
+          <span>BlindSlot</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="BlindSlot navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Herramienta</a>
+        <a class="v3-nav__link" href="#screens">Capturas</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funciones</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/blindslot/support/">Soporte</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="Cambiar tema claro u oscuro" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
@@ -148,21 +156,35 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="badge badge--cobalt">TestFlight · 6 Idiomas</span>
-          <span class="badge badge--vermilion">Cero Anuncios al Jugar</span>
-          <span class="badge badge--marigold">offline · Sin Registro · Offline</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="blindslot">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/blindslot-192.png" alt="BlindSlot app icon" width="192" height="192" fetchpriority="high" />
+          <h1>BlindSlot</h1>
+          <p class="v3-app-hero__lead">Ordena elementos sorpresa sin saber qué saldrá después, juega eliminatorias de 16 y compara tu resultado.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Probar herramienta</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/blindslot/support/">TestFlight y soporte</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 idiomas</p>
         </div>
-        <h1>Ranking Ciego 1–5 y Torneo de 16 — Cero Anuncios al Jugar.</h1>
-        <p class="lead">Saca cartas misteriosas una por una sin saber cuál sigue y fíjalas del 01 al 05, o juega un torneo de 16 y descarga tu Tier List S–D en PNG directo desde tu navegador.</p>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/blindslot-s1.webp" alt="BlindSlot main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="tool-section" aria-label="BlindSlot Generador de Daily Blind 5 y Torneo de 16">
-      <div class="container">
-        <div id="blindslot-tool" class="stage-shell" data-lang="es">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Herramienta interactiva web</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="blindslot-tool" class="stage-shell" data-lang="es">
           <div class="stage-tabs" role="tablist" aria-label="BlindSlot web modes">
             <button type="button" class="stage-tab" role="tab" id="tab-blind" data-tab="blind" aria-selected="true" aria-controls="panel-blind">
               <span>Daily Blind 5</span>
@@ -261,66 +283,89 @@
             <div class="result-panel" data-role="brk-result" hidden></div>
           </div>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section--border" aria-labelledby="geo-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="geo-heading">¿Qué es BlindSlot?</h2>
-          <p>BlindSlot (com.devluce.blindslot) es una app offline y sin registro de ranking ciego (1–5 y 1–10), torneo de 16 y tier list S–D offline para iOS y Android. Entra directo al Daily Blind 5 diario sin anuncios en partida, fija cartas misteriosas sin conocer la siguiente, usa 1 intercambio opcional por ronda, cambia cualquier resultado a Tier List S–D en un toque, explora 45 mazos originales o crea mazos ilimitados con tus fotos, exporta pósters 9:16 y desafía amigos con códigos offline de igual orden y % de coincidencia.</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Dentro de BlindSlot</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/blindslot-s1.webp" alt="BlindSlot — Modo Daily Blind 5" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Modo Daily Blind 5</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/blindslot-s2.webp" alt="BlindSlot — Eliminatoria de 16 elementos" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Eliminatoria de 16 elementos</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/blindslot-s3.webp" alt="BlindSlot — Vista póster de niveles S–D" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Vista póster de niveles S–D</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Funciones clave</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Blind 5, Blind 10 y torneo de 16</h3>
+            <p>Asigna cada carta sorpresa a un puesto con un rescate de intercambio o lanza un torneo eliminatorio.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>45 mazos y mazos con tus fotos</h3>
+            <p>Explora 45 mazos originales de comida, cine y viajes, o crea mazos propios con tus imágenes.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Retos con el mismo orden</h3>
+            <p>Envía un enlace compacto para que tus amigos ordenen la misma secuencia y comparen el porcentaje de coincidencia.</p>
+          </article>
         </div>
 
-        <div class="app-bridge">
-          <p>¿Quieres 45 mazos originales, mazos ilimitados con tus fotos, Blind 10, rachas diarias y pósters 9:16 sin conexión? Consigue BlindSlot — offline en iOS y Android.</p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--marigold" href="/blindslot/support/">TestFlight y Soporte</a>
-            <a class="btn" href="/blindslot/privacy/">Política de privacidad</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/retrohue/es/">
+            <span class="v3-next-link__label">Siguiente app</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/retrohue-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>RetroHue</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/blindslot/privacy/">Política de privacidad</a>
+            <a href="/blindslot/support/">Soporte</a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">3 Modos, 45 Mazos Originales y Retos en Igual Orden</h2>
-        <div class="feat-grid">
-          <article class="feat-card">
-            <span class="feat-card__kicker">01 / CERO ANUNCIOS AL JUGAR</span>
-            <h3>Daily Blind 5 y Blind 10 al instante</h3>
-            <p>Empieza el Daily Blind 5 global en 3 segundos sin registro ni banners durante la ronda. Bloquea cartas del 01 al 05 (o 01–10) y usa el intercambio 1× opcional si llega tu favorito al final.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">02 / FORMATO 3 EN 1</span>
-            <h3>Torneo de 16 y Tier List S–D en 1 toque</h3>
-            <p>Corona a tu campeón en menos de un minuto con duelos 1 contra 1 (torneo de 8 automático en listas pequeñas) y pasa al instante a vista Tier S, A, B, C, D.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">03 / MISMO ORDEN</span>
-            <h3>Códigos ?d= Offline y % de Coincidencia</h3>
-            <p>Comparte un enlace Base64url sin servidores para que tus amigos jueguen exactamente el mismo orden y descubran al instante su % de coincidencia y duelo de #1.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">04 / 100 % LOCAL</span>
-            <h3>45 Mazos + Mazos Ilimitados con Fotos</h3>
-            <p>Incluye 40 mazos globales y 5 locales en 6 idiomas, además de mazos propios (5–32 elementos) con texto y fotos locales, deshacer de 5 s y respaldo JSON.</p>
-          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">BlindSlot · DevLuce App Studio</div>
-          <div style="margin-top:4px;font-size:0.84rem;">Ranking Ciego Offline 1–5/1–10 · Torneo de 16 · Tier List S–D · offline.</div>
+          <div class="v3-footer__brand">BlindSlot · DevLuce Studio</div>
+          <p class="v3-footer__tagline">Rankings a ciegas Blind 5 y 10, torneos de 16 y listas de niveles S–D.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/es/">Estudio</a>
           <a href="/blindslot/privacy/">Política de privacidad</a>
-          <a href="/blindslot/support/">Soporte y FAQ</a>
+          <a href="/blindslot/support/">Soporte</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -337,13 +382,11 @@
           <a href="/blindslot/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. Todos los derechos reservados.</span>
-        <span>Soporte: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/blindslot/blindslot-decks.js"></script>
   <script src="/blindslot/blindslot-engine.js"></script>
   <script src="/blindslot/blindslot-ui.js"></script>

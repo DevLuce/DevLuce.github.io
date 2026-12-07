@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>GlazeSort — Puzzle Cuentas de Cerámica Letra Grande</title>
   <meta name="description" content="Prueba en 30s el puzzle de cuentas de cerámica con símbolos en relieve, 100 % resoluble, sin reloj y cero anuncios a mitad de partida." />
-  <meta name="theme-color" content="#F2EFE9" />
+  <meta name="theme-color" content="#EEF5FA" />
   <link rel="canonical" href="https://devluce-studio.web.app/glazesort/es/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/glazesort/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/glazesort/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/glazesort/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -128,21 +129,28 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="glazesort">
   <a class="skip-link" href="#main">Saltar al contenido</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/glazesort/es/">
-        <img class="brand__icon" src="/assets/icons/glazesort-192.png" alt="GlazeSort icon" width="192" height="192" fetchpriority="high" />
-        <span>GlazeSort</span>
-      </a>
-      <nav class="nav-links" aria-label="GlazeSort navigation">
-        <a href="/es/">Estudio</a>
-        <a href="/glazesort/es/" aria-current="page">Demo Web 30 s</a>
-        <a href="/glazesort/privacy/">Privacidad</a>
-        <a href="/glazesort/support/">Soporte</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="Cambiar entre tema claro Washi y tema oscuro Laca Pizarra" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/es/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/glazesort-192.png" alt="" width="192" height="192" />
+          <span>GlazeSort</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="GlazeSort navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Herramienta</a>
+        <a class="v3-nav__link" href="#screens">Capturas</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funciones</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/glazesort/support/">Soporte</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="Cambiar entre tema claro Washi y tema oscuro Laca Pizarra" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
@@ -150,21 +158,35 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="badge badge--celadon">TestFlight · 6 Idiomas</span>
-          <span class="badge badge--brass">100 % Resoluble · Sin Reloj</span>
-          <span class="badge badge--walnut">offline · Cero Anuncios en Partida</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="glazesort">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/glazesort-192.png" alt="GlazeSort app icon" width="192" height="192" fetchpriority="high" />
+          <h1>GlazeSort</h1>
+          <p class="v3-app-hero__lead">Ordena cuentas de cerámica esmaltada sin reloj, con símbolos en relieve para daltonismo y retroceso seguro.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Probar herramienta</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/glazesort/support/">TestFlight y soporte</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 idiomas</p>
         </div>
-        <h1>Ordena Cuentas de Cerámica — Claro, Tranquilo y 100 % Justo.</h1>
-        <p class="lead">Juega en 30 segundos el Calentamiento Matutino de hoy (5 tonos) con exactamente la misma semilla mulberry32 de la app móvil: esmaltes Okabe-Ito, símbolos en relieve, sin reloj y sello cerámico 9:16 en PNG.</p>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/glazesort-s1.webp" alt="GlazeSort main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="demo-section" aria-label="GlazeSort Demo Web de 30 Segundos de Cuentas de Cerámica">
-      <div class="container">
-        <div id="glazesort-demo" class="studio-shell" data-lang="es">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Herramienta interactiva web</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="glazesort-demo" class="studio-shell" data-lang="es">
           <div class="studio-topbar">
             <div class="studio-course">
               <span class="studio-course__title">Reto Matutino #1 · Calentamiento (5 Tonos)</span>
@@ -224,66 +246,89 @@
             <p class="clear-panel__bridge">¿Completaste el calentamiento de hoy? Sigue sin conexión con Enfoque (7 tonos), Maestro (9 tonos), más de 100 niveles justos, Retroceso Seguro y modo Laca Oscura en GlazeSort — offline en iOS y Android.</p>
           </div>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section--border" aria-labelledby="geo-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="geo-heading">¿Qué es GlazeSort?</h2>
-          <p>GlazeSort (com.devluce.glazesort) es un puzzle offline y sin conexión de cuentas de cerámica esmaltada para iOS y Android diseñado para la comodidad visual, la accesibilidad para daltonismo y el juego justo. Sus cilindros amplios de vidrio esmerilado (52–68pt) sobre madera de nogal alojan cuentas grandes (44–50pt) en 10 tonos seguros Okabe-Ito con símbolos en relieve de 24–28pt y tipografía Atkinson Hyperlegible. Los 100 niveles, el modo infinito 101+ y el Circuito Matutino de 3 niveles están verificados al 100 % como resolubles con solucionador A* sin huecos extra, con Retroceso Seguro, sin reloj y cero anuncios a mitad de partida.</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Dentro de GlazeSort</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/glazesort-s1.webp" alt="GlazeSort — Tablero de cuentas cerámicas" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Tablero de cuentas cerámicas</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/glazesort-s2.webp" alt="GlazeSort — Modo oscuro pizarra" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Modo oscuro pizarra</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/glazesort-s3.webp" alt="GlazeSort — Sello de porcelana al completar" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Sello de porcelana al completar</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Funciones clave</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Color y símbolo en relieve</h3>
+            <p>Cada esmalte combina un tono limpio con un símbolo distinto para una lectura clara bajo cualquier luz.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Tableros siempre resolubles</h3>
+            <p>Cada partida tiene solución verificada e incluye retroceso al último punto seguro si te quedas sin salida.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Ritmo pausado sin temporizador</h3>
+            <p>Controles amplios, tipografía de alta legibilidad y reto matutino de 3 tableros sin prisa.</p>
+          </article>
         </div>
 
-        <div class="app-bridge">
-          <p>¿Completaste el calentamiento de hoy? Sigue sin conexión con Enfoque (7 tonos), Maestro (9 tonos), más de 100 niveles justos, Retroceso Seguro y modo Laca Oscura en GlazeSort — offline en iOS y Android.</p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--celadon" href="/glazesort/support/">TestFlight y Soporte</a>
-            <a class="btn" href="/glazesort/privacy/">Política de privacidad</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/blindslot/es/">
+            <span class="v3-next-link__label">Siguiente app</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/blindslot-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>BlindSlot</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/glazesort/privacy/">Política de privacidad</a>
+            <a href="/glazesort/support/">Soporte</a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">Comodidad Visual, Doble Codificación y 100 % Resoluble</h2>
-        <div class="feat-grid">
-          <article class="feat-card">
-            <span class="feat-card__kicker">01 / COMODIDAD VISUAL</span>
-            <h3>Cuentas Grandes y Símbolos en Relieve</h3>
-            <p>Cilindros amplios (52–68pt) y cuentas de porcelana (44–50pt) combinan 10 esmaltes seguros Okabe-Ito con 10 símbolos nítidos en relieve (Hoja, Ola, Flor, Sol, Luna y más) más modo Letra Grande Atkinson Hyperlegible.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">02 / 100 % RESOLUBLE</span>
-            <h3>Tableros Verificados A* y Retroceso Seguro</h3>
-            <p>Todos los tableros se comprueban antes de publicarse para garantizar solución al 100 % sin huecos extra. Si entras en un bloqueo, Retroceso Seguro te lleva de vuelta al último turno resoluble.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">03 / HÁBITO DIARIO</span>
-            <h3>Circuito Matutino de 3 Niveles y Sello 9:16</h3>
-            <p>Cultiva 5 minutos diarios de enfoque con Calentamiento (5 tonos), Enfoque (7 tonos) y Maestro (9 tonos), estampa tu calendario mensual y comparte un sello PNG 1080×1920 con el enlace del mismo día.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">04 / SIN RELOJ</span>
-            <h3>Papel Washi Claro y Laca Pizarra Oscura</h3>
-            <p>Funciona 100 % sin conexión, sin cuentas y con respaldo local JSON gratuito—eligiendo entre el modo claro sin reflejos y el modo oscuro nocturno.</p>
-          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">GlazeSort · DevLuce App Studio</div>
-          <div style="margin-top:4px;font-size:0.84rem;">Cuentas de Cerámica Letra Grande · Símbolos en Relieve · 100 % Resoluble · offline.</div>
+          <div class="v3-footer__brand">GlazeSort · DevLuce Studio</div>
+          <p class="v3-footer__tagline">Puzzle sereno de cuentas cerámicas con símbolos en relieve y letra grande.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/es/">Estudio</a>
           <a href="/glazesort/privacy/">Política de privacidad</a>
-          <a href="/glazesort/support/">Soporte y FAQ</a>
+          <a href="/glazesort/support/">Soporte</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -300,13 +345,11 @@
           <a href="/glazesort/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. Todos los derechos reservados.</span>
-        <span>Soporte: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/glazesort/glazesort-engine.js"></script>
   <script src="/glazesort/glazesort-ui.js"></script>
 </body>

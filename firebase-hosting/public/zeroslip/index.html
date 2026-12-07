@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>ZeroSlip — offline No-Buy Receipt &amp; 24h Pause Tracker</title>
   <meta name="description" content="Print a thermal receipt of money you didn't spend. 1-tap no-buy check-in, 24h impulse pause vault, anti-streak heatmap &amp; no bank link—offline." />
-  <meta name="theme-color" content="#F4F6F4" />
+  <meta name="theme-color" content="#EEF3EE" />
   <link rel="canonical" href="https://devluce-studio.web.app/zeroslip/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/zeroslip/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/zeroslip/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/zeroslip/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -112,271 +113,135 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="zeroslip">
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/zeroslip/">
-        <img class="brand__icon" src="/zeroslip/images/favicon.png" alt="" width="32" height="32" />
-        <span>ZeroSlip</span>
-      </a>
-      <nav class="nav-links" aria-label="ZeroSlip navigation">
-        <a href="/">Studio Hub</a>
-        <a href="#receipt-demo">Receipt</a>
-        <a href="#features">Features</a>
-        <a href="#screenshots">Screenshots</a>
-        <a href="#faq">FAQ</a>
-        <a href="/zeroslip/privacy/">Privacy</a>
-        <a href="/zeroslip/support/">Support</a>
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/zeroslip-192.png" alt="" width="192" height="192" />
+          <span>ZeroSlip</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="ZeroSlip navigation">
+        
+        <a class="v3-nav__link" href="#screens">Screens</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Highlights</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/zeroslip/support/">Support</a>
+        
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <div id="challenge-root" aria-live="polite"></div>
-
-    <section class="hero">
-      <div class="container hero__grid">
-        <div>
-          <div class="hero__app-lockup">
-            <img class="hero__icon" src="/zeroslip/images/icon-192.png" alt="ZeroSlip — No-Buy Receipt" width="192" height="192" fetchpriority="high" />
-            <div>
-              <div class="hero__meta-title">ZeroSlip — No-Buy Receipt</div>
-              <div class="hero__meta-sub">By DevLuce · iOS 15.1+ &amp; Android 10+ · com.devluce.zeroslip</div>
-            </div>
+    <div id="challenge-root" class="v3-challenge-root" aria-live="polite"></div>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="zeroslip">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/zeroslip-192.png" alt="ZeroSlip app icon" width="192" height="192" fetchpriority="high" />
+          <h1>ZeroSlip</h1>
+          <p class="v3-app-hero__lead">Print a thermal receipt of every impulse buy you skipped, cool down wants in a 24-hour vault, and track habits without bank linking.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="/zeroslip/support/">TestFlight &amp; Support</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="#screens">View Screens</a>
           </div>
-
-          <h1>Print a receipt of everything you didn't buy.</h1>
-          <p class="lead">Turn skipped impulse purchases into a tactile thermal savings ledger. Log wins in 10 seconds with 1-tap presets, cool down temptations in the 24-Hour Pause Vault, and protect momentum with a guilt-free Anti-Streak heatmap—offline with zero bank linking.</p>
-
-          <div class="pill-row">
-            <span class="pill pill--ink">TestFlight · iOS / Android</span>
-            <span class="pill pill--sage">No Bank Link · 100% Local</span>
-            <span class="pill pill--vermilion">offline · Zero Paywalls</span>
-            <span class="pill">4 Grace Passes / mo</span>
-          </div>
-
-          <div id="download" class="btn-group">
-            <a class="btn btn--primary" href="/zeroslip/support/#launch">App Store (TestFlight)</a>
-            <a class="btn btn--secondary" href="/zeroslip/support/#launch">Google Play (Coming Soon)</a>
-          </div>
-
-          <p class="launch-note">ZeroSlip (com.devluce.zeroslip) is preparing for its TestFlight beta and official App Store &amp; Google Play release. Works offline with on-device storage — supported by low-fatigue Google AdMob and optional rewarded unlocks.</p>
+          <p class="v3-app-hero__meta">iOS &amp; Android · 6 Languages</p>
         </div>
 
-        <div class="hero__visual">
-          <div class="hero__phone-frame">
-            <img src="/zeroslip/images/shot-en-01.webp" alt="ZeroSlip screenshot 1" width="540" height="1174" fetchpriority="high" />
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/zeroslip-s1.webp" alt="ZeroSlip main interface" width="460" height="996" loading="eager" fetchpriority="high" decoding="async" />
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--tight" aria-labelledby="geo-direct-answer">
-      <div class="container">
-        <div class="geo-answer">
-          <h2 id="geo-direct-answer">What is ZeroSlip?</h2>
-          <p>ZeroSlip (com.devluce.zeroslip) is an offline iOS and Android no-buy challenge and impulse-spending tracker with zero bank linking, zero accounts, and zero paywalls. Log skipped purchases in one tap using localized presets, pause impulse items in a 24-Hour Cooldown Vault with local reminders, and track consistency on a 7-row Anti-Streak heatmap backed by 4 monthly Grace Passes.</p>
-          <p>Its signature feature prints a tactile thermal savings receipt showing skipped items, total money saved, and a vermilion SKIPPED stamp—exportable as a 9:16 PNG card, copyable text receipt, or zero-account friend savings challenge link (?s=184.50&amp;d=14&amp;c=USD). All entries stay 100% locally on-device with JSON/CSV backup.</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Inside ZeroSlip</h2>
         </div>
-
-        <div class="stats-strip">
-          <div class="stat-box"><div class="stat-box__val stat-box__val--sage">0%</div><div class="stat-box__label">Bank or card links; 100% local SQLite</div></div>
-          <div class="stat-box"><div class="stat-box__val">24 Hours</div><div class="stat-box__label">Impulse Pause Vault with local reminder</div></div>
-          <div class="stat-box"><div class="stat-box__val stat-box__val--vermilion">4 / mo</div><div class="stat-box__label">Grace Passes for guilt-tracking</div></div>
-          <div class="stat-box"><div class="stat-box__val">$0</div><div class="stat-box__label">offline · zero paywalls</div></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="receipt-demo" class="section section--border" aria-labelledby="receipt-heading">
-      <div class="container receipt-split">
-        <div>
-          <h2 id="receipt-heading">Make the money you didn't spend feel real.</h2>
-          <p class="lead">Normally, skipping an impulse buy leaves nothing behind. ZeroSlip turns restraint into a tangible, shareable thermal receipt with serrated edges, tactile haptics, and a vermilion SKIPPED stamp.</p>
-          <div class="card-grid" style="margin-top: 20px;">
-            <div class="card">
-              <span class="card__tag">Step 1 · 10 Seconds</span>
-              <h3>Tap a Localized Preset or Enter Any Amount</h3>
-              <p>Close the checkout tab and tap Coffee ($6.50), Takeout ($22), Impulse Buy ($45), Rideshare ($18), or Snacks ($8)—no blank setup forms.</p>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/zeroslip-s1.webp" alt="ZeroSlip — Thermal no-buy receipt ledger" width="460" height="996" loading="lazy" decoding="async" />
             </div>
-            <div class="card">
-              <span class="card__tag card__tag--vermilion">Step 2 · 24h Cooling Period</span>
-              <h3>Drop Temptations Into the 24-Hour Pause Vault</h3>
-              <p>Unsure whether you truly need an item? Park it in the vault and decide with a clear head when your local 24-hour reminder arrives.</p>
+            <figcaption class="v3-screen-card__cap">Thermal no-buy receipt ledger</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/zeroslip-s2.webp" alt="ZeroSlip — 10-second 1-tap skip presets" width="460" height="996" loading="lazy" decoding="async" />
             </div>
-            <div class="card">
-              <span class="card__tag card__tag--ink">Step 3 · Share &amp; Challenge</span>
-              <h3>Export 9:16 PNG, Text Receipt, or Friend Duel Link</h3>
-              <p>Print a Classic Thermal receipt (or unlock all 8 editorial paper themes via optional rewarded video) and challenge friends with a zero-account ?s=&amp;d=&amp;c= link.</p>
+            <figcaption class="v3-screen-card__cap">10-second 1-tap skip presets</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/zeroslip-s3.webp" alt="ZeroSlip — Shareable thermal savings receipt" width="460" height="818" loading="lazy" decoding="async" />
             </div>
-          </div>
-        </div>
-
-        <div class="printer-shell" role="region" aria-label="NO-BUY SAVINGS SLIP">
-          <div class="printer-slot">
-            <div class="printer-slot__bar">
-              <span><span class="printer-slot__led" aria-hidden="true"></span>ZEROSLIP THERMAL v1.0</span>
-              <span class="tabular">14 DAYS</span>
-            </div>
-            <div class="printer-slot__slit" aria-hidden="true"></div>
-          </div>
-          <div class="thermal-paper">
-            <div class="thermal-paper__head">
-              <div class="thermal-paper__title">NO-BUY SAVINGS SLIP</div>
-              <div class="thermal-paper__meta">#NoBuy2027 · LOCAL LEDGER</div>
-            </div>
-            <ul class="thermal-paper__rows tabular">
-              <li><span>Impulse Checkout Cart</span><span>$45.00</span></li>
-              <li><span>Late-Night Takeout</span><span>$22.00</span></li>
-              <li><span>Rideshare Skipped</span><span>$18.00</span></li>
-              <li><span>Iced Latte &amp; Pastry</span><span>$6.50</span></li>
-              <li><span>+ 11 more wins</span><span>$93.00</span></li>
-            </ul>
-            <div class="thermal-paper__total tabular">
-              <span>TOTAL SAVED</span>
-              <span>$184.50</span>
-            </div>
-            <div class="thermal-paper__defense tabular">
-              <span>NO-BUY DEFENSE RATE</span>
-              <span>86% (12/14d)</span>
-            </div>
-            <div class="thermal-stamp" aria-label="SKIPPED">SKIPPED</div>
-            <div class="thermal-heatmap">
-              <div class="thermal-heatmap__label">
-                <span>ANTI-STREAK HEATMAP</span>
-                <span>GRACE PASS 3/4</span>
-              </div>
-              <div class="mini-heatmap" aria-hidden="true">
-                <span class="hm-cell hm-cell--ok"></span>
-                <span class="hm-cell hm-cell--hi"></span>
-                <span class="hm-cell hm-cell--ok"></span>
-                <span class="hm-cell hm-cell--grace"></span>
-                <span class="hm-cell hm-cell--ok"></span>
-                <span class="hm-cell hm-cell--hi"></span>
-                <span class="hm-cell hm-cell--ok"></span>
-                <span class="hm-cell hm-cell--ok"></span>
-                <span class="hm-cell hm-cell--hi"></span>
-                <span class="hm-cell hm-cell--ok"></span>
-                <span class="hm-cell hm-cell--ok"></span>
-                <span class="hm-cell hm-cell--hi"></span>
-                <span class="hm-cell hm-cell--ok"></span>
-                <span class="hm-cell hm-cell--hi"></span>
-              </div>
-            </div>
-          </div>
+            <figcaption class="v3-screen-card__cap">Shareable thermal savings receipt</figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <section id="features" class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="features-heading">Built for real-world #NoBuy2027 consistency</h2>
-          <p>Designed for people tired of bank-login anxiety and zero-day streak guilt.</p>
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Core Highlights</h2>
         </div>
-
-        <div class="card-grid card-grid--4">
-          <article class="card">
-            <span class="card__tag">Zero-Friction Onboarding</span>
-            <h3>10-Second 1-Tap Localized Presets</h3>
-            <p>Skip complex budget categories. Tap instant presets tailored to your currency—or enter any custom amount—to watch your Total Saved counter and real-world equivalents climb immediately.</p>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>10-Second No-Buy Receipts</h3>
+            <p>Tap quick presets for skipped coffee, delivery, or late-night carts and print a tactile thermal ledger.</p>
           </article>
-          <article class="card">
-            <span class="card__tag card__tag--vermilion">Impulse Brake</span>
+          <article class="v3-feature-col">
             <h3>24-Hour Impulse Pause Vault</h3>
-            <p>About to buy something at midnight? Drop it into your Pause Vault (3 built-in slots, expandable via optional rewarded video). Decide calmly when your local 24-hour reminder arrives.</p>
+            <p>Park tempting purchases for 24 hours so you only buy what still matters tomorrow.</p>
           </article>
-          <article class="card">
-            <span class="card__tag">Zero Streak Guilt</span>
-            <h3>7-Row Anti-Streak Heatmap &amp; Grace Passes</h3>
-            <p>Check in daily with one tap to fill your 7-row color tile heatmap. Use 4 monthly Grace Passes for unavoidable expenses so one necessary purchase never resets your progress to zero.</p>
-          </article>
-          <article class="card">
-            <span class="card__tag card__tag--ink">Private &amp; offline</span>
-            <h3>100% Local SQLite &amp; Zero Paywalls</h3>
-            <p>Zero login, zero bank linking, and zero cloud uploads—every item lives in local zeroslip.db. Core tracking, stats, Wrapped summaries, and JSON/CSV backup are offline.</p>
+          <article class="v3-feature-col">
+            <h3>Low-Pressure Heatmap &amp; Zero Bank Links</h3>
+            <p>Stay consistent with four monthly Grace Passes and 100% manual local entries—zero bank logins.</p>
           </article>
         </div>
-      </div>
-    </section>
 
-    <section id="screenshots" class="section section--border" aria-labelledby="screenshots-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="screenshots-heading">Inside ZeroSlip</h2>
-          <p>Warm Thermal Cream clarity, Forest Sage progress tiles, Stamp Vermilion highlights, and tactile receipt exports.</p>
-        </div>
-
-        <div class="gallery">
-          <figure class="shot-card">
-            <img src="/zeroslip/images/shot-en-01.webp" alt="ZeroSlip screenshot 1" width="540" height="1174" loading="lazy" />
-            <figcaption>1. Thermal Savings Receipt: Print a serrated slip of skipped buys with tactile haptics.</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="/zeroslip/images/shot-en-02.webp" alt="ZeroSlip screenshot 2" width="540" height="1174" loading="lazy" />
-            <figcaption>2. 24h Pause Vault: Cool down before checkout with a calm local reminder.</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="/zeroslip/images/shot-en-03.webp" alt="ZeroSlip screenshot 3" width="540" height="1174" loading="lazy" />
-            <figcaption>3. Anti-Streak Heatmap: 4 monthly Grace Passes protect your Defense Rate (%).</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="/zeroslip/images/shot-en-04.webp" alt="ZeroSlip screenshot 4" width="540" height="1174" loading="lazy" />
-            <figcaption>4. 10-Second Presets: Log wins in 1 tap with zero bank link and zero login.</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="/zeroslip/images/shot-en-05.webp" alt="ZeroSlip screenshot 5" width="540" height="1174" loading="lazy" />
-            <figcaption>5. 8 Paper Themes &amp; offline: 9:16 story PNGs, friend duels &amp; optional rewarded theme unlocks.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section id="faq" class="section section--border" aria-labelledby="faq-heading">
-      <div class="container container--prose">
-        <div class="section-header">
-          <h2 id="faq-heading">Frequently Asked Questions</h2>
-          <p>Clear answers about privacy, local storage, Grace Passes, and friend challenge links.</p>
-        </div>
-
-        <div class="faq-list">
-          <article class="faq-item"><h3>Does ZeroSlip require linking my bank account or card?</h3><p>No. ZeroSlip requires zero login and zero bank or card connections. Every skipped item, saved amount, 24-hour entry, and check-in stays 100% locally inside zeroslip.db.</p></article>
-          <article class="faq-item"><h3>Does ZeroSlip connect to my bank account?</h3><p>No. ZeroSlip works offline with zero bank or card linking. Every receipt, 7-row heatmap entry, 24-Hour Pause Vault item, and JSON/CSV backup stays locally in on-device SQLite.</p></article>
-          <article class="faq-item"><h3>What if I have an unavoidable expense?</h3><p>ZeroSlip uses an Anti-Streak model with 4 Grace Passes per month so groceries, medicine, or bills never wipe your progress to zero while your Defense Rate (%) stays honest.</p></article>
-          <article class="faq-item"><h3>How do zero-account friend savings challenge links work?</h3><p>Copy a lightweight link such as ?s=184.50&amp;d=14&amp;c=USD to display your total saved and days with a direct zeroslip://challenge button—containing zero personal item titles or cloud accounts.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--tight">
-      <div class="container">
-        <div class="cta-band">
-          <div>
-            <h2>Ready to print your first No-Buy receipt?</h2>
-            <p>ZeroSlip (com.devluce.zeroslip) is coming soon to TestFlight, App Store and Google Play. Zero bank links, offline.</p>
-          </div>
-          <div class="btn-group">
-            <a class="btn btn--sage-bright" href="/zeroslip/support/#launch">Launch &amp; TestFlight Status</a>
-            <a class="btn btn--ink-ghost" href="/zeroslip/privacy/">Read Privacy Promise</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/crowngrid/">
+            <span class="v3-next-link__label">Next in Studio</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/crowngrid-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>CrownGrid</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/zeroslip/privacy/">Privacy Policy</a>
+            <a href="/zeroslip/support/">Support</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <span class="site-footer__brand">ZeroSlip by DevLuce</span>
-          <p style="margin-top: 6px; margin-bottom: 0;">No-Buy Savings Receipt · 24h Impulse Pause Vault · Zero Bank Link · offline.</p>
+          <div class="v3-footer__brand">ZeroSlip · DevLuce Studio</div>
+          <p class="v3-footer__tagline">Tactile thermal receipt ledger for skipped impulse buys &amp; 24h pause vault.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/">Studio Hub</a>
           <a href="/zeroslip/privacy/">Privacy Policy</a>
-          <a href="/zeroslip/support/">Support &amp; FAQ</a>
+          <a href="/zeroslip/support/">Support</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -393,13 +258,11 @@
           <a href="/zeroslip/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. All rights reserved.</span>
-        <span>Support: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/zeroslip/challenge.js" defer></script>
 </body>
 </html>

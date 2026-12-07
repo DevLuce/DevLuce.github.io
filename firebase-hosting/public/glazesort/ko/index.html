@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>GlazeSort — 큰글씨 도자기 구슬 색깔 정렬 퍼즐</title>
   <meta name="description" content="양각 문양과 48pt 도자기 구슬로 색약·노안도 편안한 100% 해답 보장 색깔 정렬 퍼즐! 브라우저에서 오늘의 1판 30초 체험 후 오프라인 앱으로 즐기세요." />
-  <meta name="theme-color" content="#F2EFE9" />
+  <meta name="theme-color" content="#EEF5FA" />
   <link rel="canonical" href="https://devluce-studio.web.app/glazesort/ko/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/glazesort/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/glazesort/ko/" />
@@ -39,8 +39,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/glazesort/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -129,21 +130,28 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="glazesort">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/glazesort/ko/">
-        <img class="brand__icon" src="/assets/icons/glazesort-192.png" alt="GlazeSort icon" width="192" height="192" fetchpriority="high" />
-        <span>GlazeSort</span>
-      </a>
-      <nav class="nav-links" aria-label="GlazeSort navigation">
-        <a href="/ko/">스튜디오 허브</a>
-        <a href="/glazesort/ko/" aria-current="page">30초 웹 데모</a>
-        <a href="/glazesort/ko/privacy/">개인정보처리방침</a>
-        <a href="/glazesort/ko/support/">고객지원</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="한지 라이트 / 딥 슬레이트 옻칠 다크 테마 전환" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ko/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/glazesort-192.png" alt="" width="192" height="192" />
+          <span>GlazeSort</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="GlazeSort navigation">
+        <a class="v3-nav__link" href="#workbench-tool">웹 도구</a>
+        <a class="v3-nav__link" href="#screens">화면</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">핵심 기능</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/glazesort/ko/support/">지원</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="한지 라이트 / 딥 슬레이트 옻칠 다크 테마 전환" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
@@ -151,21 +159,35 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="badge badge--celadon">TestFlight · 6개 언어</span>
-          <span class="badge badge--brass">100% 해답 보장 · 무타이머</span>
-          <span class="badge badge--walnut">· 판 중간 광고 0회</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="glazesort">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/glazesort-192.png" alt="GlazeSort app icon" width="192" height="192" fetchpriority="high" />
+          <h1>GlazeSort</h1>
+          <p class="v3-app-hero__lead">시간 제한 없이 유약 도자기 구슬을 차분히 정리하며, 색각 구분 양각 문양과 안전 분기 복귀를 지원합니다.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">웹 도구 실행</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/glazesort/ko/support/">TestFlight · 지원</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6개 언어</p>
         </div>
-        <h1>도자기 유약 구슬 색깔 정렬 — 눈이 편한 100% 공정 퍼즐.</h1>
-        <p class="lead">앱의 아침 데일리 1번 코스(온열 5색)와 100% 동일한 mulberry32 시드로 지금 30초 만에 웹 체험해 보세요. 색각 안전 Okabe-Ito 유약과 양각 문양, 막힘 시 안전 분기 복귀, 9:16 도자기 인장 PNG 저장까지 로그인 없이 즐길 수 있습니다.</p>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/glazesort-s1.webp" alt="GlazeSort main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="demo-section" aria-label="GlazeSort 30초 데일리 도자기 구슬 색깔 정렬 웹 데모">
-      <div class="container">
-        <div id="glazesort-demo" class="studio-shell" data-lang="ko">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">브라우저 웹 도구</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="glazesort-demo" class="studio-shell" data-lang="ko">
           <div class="studio-topbar">
             <div class="studio-course">
               <span class="studio-course__title">아침 데일리 1코스 · 온열 (5색)</span>
@@ -225,66 +247,89 @@
             <p class="clear-panel__bridge">오늘의 온열 1판 클리어! 집중(7색)·명품(9색) 데일리 코스, 정규 100스테이지, 막힘 시 안전 분기 복귀와 야간 다크 모드까지 GlazeSort 앱에서 오프라인으로 즐겨보세요.</p>
           </div>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section--border" aria-labelledby="geo-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="geo-heading">GlazeSort란 무엇인가요?</h2>
-          <p>GlazeSort(com.devluce.glazesort)는 40–50대 노안과 색각 접근성을 최우선으로 설계한 오프라인 도자기 유약 구슬 색깔 정렬 퍼즐(iOS·Android)입니다. 서리 유리 실린더와 훈제 월넛 받침 위에 44~50pt 도자기 유약 구슬을 배치하고, Okabe-Ito 색각 안전 10색 중앙에 24~28pt 양각 문양과 Atkinson Hyperlegible 큰 글씨를 기본 적용해 누구나 한눈에 구별할 수 있습니다. 정규 100스테이지와 무한 공방, 아침 3판 데일리 코스 전 판이 정방향 A* 솔버로 추가 슬롯 0개 100% 해답이 검증되었으며, 막힘 시 안전 분기 복귀와 무타이머·판 중간 강제 광고 0회 원칙을 지킵니다.</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">GlazeSort 실제 화면</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/glazesort-s1.webp" alt="GlazeSort — 유약 도자기 구슬 정렬 보드" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">유약 도자기 구슬 정렬 보드</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/glazesort-s2.webp" alt="GlazeSort — 야간 슬레이트 다크 모드" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">야간 슬레이트 다크 모드</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/glazesort-s3.webp" alt="GlazeSort — 데일리 클리어 &amp; 도자기 인장" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">데일리 클리어 &amp; 도자기 인장</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">핵심 기능</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>색상 + 양각 문양 이중 구분</h3>
+            <p>10가지 유약 색상에 뚜렷한 양각 기호를 함께 새겨 색각 특성이나 밝기에 상관없이 한눈에 구분됩니다.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>해답 검증 보드 &amp; 안전 분기 복귀</h3>
+            <p>모든 스테이지는 풀 수 있음이 검증되며 막혔을 때 해결 가능한 직전 지점으로 안전하게 되돌립니다.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>큰 글씨·무제한 시간 설계</h3>
+            <p>큼직한 버튼과 타이머 없는 차분한 리듬으로 매일 아침 3판 데일리 코스를 즐길 수 있습니다.</p>
+          </article>
         </div>
 
-        <div class="app-bridge">
-          <p>오늘의 온열 1판 클리어! 집중(7색)·명품(9색) 데일리 코스, 정규 100스테이지, 막힘 시 안전 분기 복귀와 야간 다크 모드까지 GlazeSort 앱에서 오프라인으로 즐겨보세요.</p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--celadon" href="/glazesort/ko/support/">TestFlight &amp; 고객지원</a>
-            <a class="btn" href="/glazesort/ko/privacy/">개인정보처리방침</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/blindslot/ko/">
+            <span class="v3-next-link__label">다음 앱</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/blindslot-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>BlindSlot</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/glazesort/ko/privacy/">개인정보처리방침</a>
+            <a href="/glazesort/ko/support/">고객지원</a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">노안·색각 듀얼코딩 · 100% 해답 보장 · 아침 3판 집중 루틴</h2>
-        <div class="feat-grid">
-          <article class="feat-card">
-            <span class="feat-card__kicker">01 / 눈 편안한 큰글씨 UI</span>
-            <h3>48pt 도자기 구슬 &amp; 고대비 양각 문양</h3>
-            <p>52~68pt 넓은 서리 유리 실린더와 44~50pt 도자기 구슬, 색각 안전 Okabe-Ito 10색 중앙의 24~28pt 양각 문양(나뭇잎·물결·매화·태양·초승달 등)과 Atkinson Hyperlegible 큰 글씨로 오터치와 색 혼동을 원천 차단했습니다.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">02 / 100% 공정 보드</span>
-            <h3>A* 솔버 사전 검증 &amp; 안전 분기 복귀</h3>
-            <p>정규 100스테이지, 무한 공방 101+, 데일리 코스 전 판이 추가 슬롯 없이 100% 풀리는지 사전 검증됩니다. 실수로 막히더라도 몇 수 전 안전한 분기로 즉시 되돌리는 안전 분기 복귀를 제공합니다.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">03 / 하루 5분 집중 습관</span>
-            <h3>아침 3판 데일리 코스 &amp; 9:16 도자기 인장</h3>
-            <p>매일 아침 온열(5색)·집중(7색)·명품(9색) 3판 코스로 차분한 두뇌 회전 루틴을 만들고, 월간 청자 인장 캘린더와 1080×1920 9:16 도자기 인장 카드를 가족·지인과 나누세요.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">04 / 무타이머·오프라인</span>
-            <h3>한지 라이트 &amp; 야간 딥 슬레이트 옻칠 다크</h3>
-            <p>타이머·계정 없이 100% 오프라인으로 동작하며 로컬 JSON 백업, 눈부심 없는 한지 알라바스터 라이트 모드와 눈이 편안한 야간 옻칠 다크 모드를 지원합니다.</p>
-          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">GlazeSort · DevLuce App Studio</div>
-          <div style="margin-top:4px;font-size:0.84rem;">큰글씨 도자기 구슬 색깔 정렬 · 양각 문양 듀얼코딩 · 100% 해답 보장 · 오프라인.</div>
+          <div class="v3-footer__brand">GlazeSort · DevLuce Studio</div>
+          <p class="v3-footer__tagline">큰 글씨와 양각 문양으로 눈이 편안한 도자기 구슬 색깔 정렬 퍼즐.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/ko/">스튜디오 허브</a>
           <a href="/glazesort/ko/privacy/">개인정보처리방침</a>
-          <a href="/glazesort/ko/support/">고객지원 &amp; FAQ</a>
+          <a href="/glazesort/ko/support/">고객지원</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -301,13 +346,11 @@
           <a href="/glazesort/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. All rights reserved.</span>
-        <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/glazesort/glazesort-engine.js"></script>
   <script src="/glazesort/glazesort-ui.js"></script>
 </body>

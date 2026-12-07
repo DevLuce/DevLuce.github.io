@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>NumDraft — Test Psicotécnico en 2 Min y Borrador</title>
   <meta name="description" content="Haz un test psicotécnico numérico de 5 preguntas en 2 minutos con borrador táctil en pantalla. Percentil al instante, sin registro y offline." />
-  <meta name="theme-color" content="#F3F6F9" />
+  <meta name="theme-color" content="#FFFFFF" />
   <link rel="canonical" href="https://devluce-studio.web.app/numdraft/es/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/numdraft/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/numdraft/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/numdraft/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -128,22 +129,28 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="numdraft">
   <a class="skip-link" href="#main">Saltar al contenido</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/numdraft/es/">
-        <img class="brand__icon" src="/assets/icons/numdraft-192.png" alt="NumDraft icon" width="192" height="192" fetchpriority="high" />
-        <span>NumDraft</span>
-        <span class="brand__tag">QUANT</span>
-      </a>
-      <nav class="nav-links" aria-label="NumDraft navigation">
-        <a href="/es/">Estudio</a>
-        <a href="/numdraft/es/" aria-current="page">Test Web 2 Min</a>
-        <a href="/numdraft/privacy/">Privacidad</a>
-        <a href="/numdraft/support/">Soporte</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="Cambiar entre tema claro Papel Milimetrado y oscuro Plano Nocturno" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/es/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/numdraft-192.png" alt="" width="192" height="192" />
+          <span>NumDraft</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="NumDraft navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Herramienta</a>
+        <a class="v3-nav__link" href="#screens">Capturas</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funciones</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/numdraft/support/">Soporte</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="Cambiar entre tema claro Papel Milimetrado y oscuro Plano Nocturno" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
@@ -151,21 +158,35 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="badge badge--prussian">Próximamente · TestFlight · 6 Idiomas</span>
-          <span class="badge badge--signal">Borrador Táctil · Tinta Fantasma 35 %</span>
-          <span class="badge badge--teal">Offline · SQLite Local</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="numdraft">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/numdraft-192.png" alt="NumDraft app icon" width="192" height="192" fetchpriority="high" />
+          <h1>NumDraft</h1>
+          <p class="v3-app-hero__lead">Entrena porcentajes, velocidad, probabilidad y tablas 4×3 escribiendo tus cálculos sobre el propio enunciado.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Probar herramienta</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/numdraft/support/">TestFlight y soporte</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 idiomas</p>
         </div>
-        <h1>Precisión Suiza. Test Psicotécnicos Numéricos Infinitos.</h1>
-        <p class="lead">Mide tu velocidad en 5 preguntas clave de cálculo y tablas 4×3 directamente en tu navegador, con el mismo motor determinista mulberry32 de NumDraft. Escribe operaciones sobre cada tabla con el borrador translúcido (mantiene un 35 % de tinta fantasma al cerrar), controla tu ritmo en la regla de 60 segundos y descarga tu tarjeta 9:16 PNG.</p>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/numdraft-s1.webp" alt="NumDraft main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="demo-section" aria-label="NumDraft Test Psicotécnico en 2 Minutos (5 Preguntas y Borrador)">
-      <div class="container">
-        <div id="numdraft-demo" class="desk-shell" data-lang="es">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Herramienta interactiva web</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="numdraft-demo" class="desk-shell" data-lang="es">
           <div class="desk-topbar">
             <div class="desk-meta">
               <span class="desk-title">Diagnóstico Psicotécnico Rápido · 5 Preguntas en 2 Min</span>
@@ -260,66 +281,89 @@
 
           <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section--border" aria-labelledby="geo-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="geo-heading">¿Qué es NumDraft?</h2>
-          <p>NumDraft (com.devluce.numdraft) es un entrenador offline y sin cuenta de cálculo numérico, razonamiento lógico e interpretación de tablas para iOS y Android. Inspirado en papel milimetrado de precisión suizo, emplea un motor matemático determinista mulberry32 con 10 categorías y 32 variantes para generar preguntas verificadas sin erratas, 4 distractores realistas y explicaciones en 3 pasos. Su borrador táctil translúcido en 1 toque permite escribir sobre tablas 4×3 en 3 colores y conserva tinta fantasma al 35 % tras cerrarlo, junto con regla de ritmo de 60 s, reto diario de 10 preguntas, mapa de puntos débiles, cola automática de errores y tarjetas 9:16—en modo offline.</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Dentro de NumDraft</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/numdraft-s1.webp" alt="NumDraft — Mesa de ejercicios de precisión" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Mesa de ejercicios de precisión</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/numdraft-s2.webp" alt="NumDraft — Borrador táctil sobre tablas 4×3" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Borrador táctil sobre tablas 4×3</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/numdraft-s3.webp" alt="NumDraft — Resumen de ritmo y puntuación" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Resumen de ritmo y puntuación</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Funciones clave</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Borrador táctil translúcido</h3>
+            <p>Escribe con tres colores directamente sobre tablas y enunciados; tus trazos siguen visibles de forma tenue al responder.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Diez áreas numéricas clave</h3>
+            <p>Practica porcentajes, velocidad, descuentos, probabilidad, series, lógica y tablas con explicaciones en 3 pasos.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Regla de ritmo de 60 s</h3>
+            <p>Mide tu velocidad real con la barra de 60 segundos, el mapa de puntos débiles y la cola automática de errores.</p>
+          </article>
         </div>
 
-        <div class="app-bridge">
-          <p>¡Diagnóstico de 5 preguntas completado! Sigue en la app NumDraft con ejercicios infinitos de 10 categorías × 32 variantes, Reto Diario de 10 preguntas, Mapa de Puntos Débiles, Cola de Errores y Códice de 10 Fórmulas—offline.</p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--prussian" href="/numdraft/support/">TestFlight y Soporte</a>
-            <a class="btn" href="/numdraft/privacy/">Política de privacidad</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/akefuda/es/">
+            <span class="v3-next-link__label">Siguiente app</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/akefuda-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>AkeFuda</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/numdraft/privacy/">Política de privacidad</a>
+            <a href="/numdraft/support/">Soporte</a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">Borrador Táctil 1 Toque, Motor 0 % Erratas y Regla de Ritmo de 60 s</h2>
-        <div class="feat-grid">
-          <article class="feat-card">
-            <div class="feat-card__kicker">01 / BORRADOR TRANSLÚCIDO</div>
-            <h3>Escribe Sobre Tablas y Conserva 35 % Tinta Fantasma</h3>
-            <p>Toca una vez para abrir una capa translúcida directamente sobre el enunciado y la tabla 4×3 con 3 colores (Grafito, Azul Prusia y Naranja Señal). Al cerrar, tus notas siguen visibles al 35 % para elegir tu opción al instante.</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">02 / MOTOR MATEMÁTICO</div>
-            <h3>10 Categorías × 32 Variantes × 0 % Erratas</h3>
-            <p>Porcentajes, velocidad y media armónica, ritmo de trabajo, costes y descuentos, probabilidad, mezclas, series, lógica de conjuntos, tablas 4×3 y estimación rápida con verificación matemática y guía en 3 pasos.</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">03 / RITMO 60s Y MAPA DÉBIL</div>
-            <h3>Entrena Velocidad Real Sin Cortes Forzados</h3>
-            <p>La regla de 60 segundos señala tu ritmo sin cortar tu ejercicio, mientras el mapa de 10 temas y la cola automática de errores enfocan tu práctica donde más puntos ganas.</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">04 / RETO DIARIO Y 9:16 PNG</div>
-            <h3>Semilla Global Diaria · Códice de 10 Fórmulas · Offline</h3>
-            <p>Compite contra tu marca en el Reto Diario de 10 preguntas, consulta atajos en el Códice de 10 Fórmulas, alterna tema claro/plano nocturno y exporta tarjetas 1080×1920 PNG.</p>
-          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">NumDraft · DevLuce App Studio</div>
-          <p class="site-footer__tag">Test Psicotécnicos Numéricos · Borrador Táctil 1 Toque · offline.</p>
+          <div class="v3-footer__brand">NumDraft · DevLuce Studio</div>
+          <p class="v3-footer__tagline">Ejercicios cronometrados de cálculo y tablas con borrador táctil en pantalla.</p>
         </div>
-        <div class="site-footer__links">
-          <a href="/es/">DevLuce Studio</a>
+        <div class="v3-footer__inline-links">
+          <a href="/es/">Estudio</a>
           <a href="/numdraft/privacy/">Política de privacidad</a>
-          <a href="/numdraft/support/">Soporte y FAQ</a>
+          <a href="/numdraft/support/">Soporte</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -336,13 +380,11 @@
           <a href="/numdraft/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. Todos los derechos reservados.</span>
-        <span>Soporte: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/numdraft/numdraft-engine.js"></script>
   <script src="/numdraft/numdraft-ui.js"></script>
 </body>

@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>NumDraft — 免註冊2 分鐘數理邏輯適性測驗 5 題診斷</title>
   <meta name="description" content="免註冊零付費牆！2 分鐘線上試做 5 題數理與圖表判讀測驗，支援螢幕手寫草稿紙、即時百分位與平均作答秒數診斷，並可匯出 9:16 成績單。" />
-  <meta name="theme-color" content="#F3F6F9" />
+  <meta name="theme-color" content="#FFFFFF" />
   <link rel="canonical" href="https://devluce-studio.web.app/numdraft/zh-hant/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/numdraft/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/numdraft/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/numdraft/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -128,22 +129,28 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="numdraft">
   <a class="skip-link" href="#main">跳至主要內容</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/numdraft/zh-hant/">
-        <img class="brand__icon" src="/assets/icons/numdraft-192.png" alt="NumDraft icon" width="192" height="192" fetchpriority="high" />
-        <span>NumDraft</span>
-        <span class="brand__tag">QUANT</span>
-      </a>
-      <nav class="nav-links" aria-label="NumDraft navigation">
-        <a href="/zh-hant/">工作室首頁</a>
-        <a href="/numdraft/zh-hant/" aria-current="page">2 分鐘診斷</a>
-        <a href="/numdraft/privacy/">隱私權</a>
-        <a href="/numdraft/support/">支援</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="切換製圖淺色或藍圖深色主題" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/zh-hant/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/numdraft-192.png" alt="" width="192" height="192" />
+          <span>NumDraft</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="NumDraft navigation">
+        <a class="v3-nav__link" href="#workbench-tool">網頁工具</a>
+        <a class="v3-nav__link" href="#screens">實機畫面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">核心亮點</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/numdraft/support/">支援</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="切換製圖淺色或藍圖深色主題" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
@@ -151,21 +158,35 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="badge badge--prussian">即將推出 · TestFlight · 6 國語言</span>
-          <span class="badge badge--signal">一鍵螢幕草稿紙・35% 筆跡保留</span>
-          <span class="badge badge--teal">離線運作・本機 SQLite</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="numdraft">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/numdraft-192.png" alt="NumDraft app icon" width="192" height="192" fetchpriority="high" />
+          <h1>NumDraft</h1>
+          <p class="v3-app-hero__lead">直接在題幹與 4×3 數據表上書寫算式，高效率訓練比例、速率、機率與資料判讀。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">開啟網頁工具</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/numdraft/support/">TestFlight 與支援</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 國語言</p>
         </div>
-        <h1>瑞士製圖精密工藝。免註冊無限數理適性測驗。</h1>
-        <p class="lead">免登入立即在瀏覽器試做 2 分鐘 5 題數理邏輯與 4×3 數據表判讀診斷——採用與 NumDraft 手機 App 完全一致的決定論 mulberry32 數學引擎。開啟半透明螢幕手寫草稿紙直接在表格上列式（收合後保留 35% 柔和筆跡方便選答），搭配 60 秒精密尺規配速條與 9:16 成績單 PNG 下載。</p>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/numdraft-s1.webp" alt="NumDraft main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="demo-section" aria-label="NumDraft 免註冊2 分鐘數理邏輯適性測驗 5 題診斷與草稿紙">
-      <div class="container">
-        <div id="numdraft-demo" class="desk-shell" data-lang="zh-hant">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">瀏覽器互動工具</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="numdraft-demo" class="desk-shell" data-lang="zh-hant">
           <div class="desk-topbar">
             <div class="desk-meta">
               <span class="desk-title">2 分鐘 5 題極速數理與圖表判讀診斷</span>
@@ -260,66 +281,89 @@
 
           <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section--border" aria-labelledby="geo-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="geo-heading">什麼是 NumDraft？</h2>
-          <p>NumDraft（com.devluce.numdraft）是一款免註冊、免填電話、零付費牆且 離線的數理邏輯與圖表判讀適性測驗訓練 App（iOS 與 Android）。以瑞士精密方格製圖紙美學打造，內建 10 大核心題型 × 32 種變體的決定論 mulberry32 數學引擎，自動驗算零誤植題目、4 個誘答選項與 3 步驟公式詳解。獨家一鍵半透明螢幕手寫草稿紙支援 3 色畫筆，收合後筆跡以 35% 保留於題目與 4×3 數據表上方便立即選答；並結合 60 秒精密尺規配速條、每日全球同種子 10 題挑戰、10 大弱點熱力圖、自動錯題複習佇列、10 大公式圖鑑與 9:16 成績單，作答中零橫幅零強制廣告。</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">NumDraft 實機畫面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/numdraft-s1.webp" alt="NumDraft — 瑞士製圖風格測驗介面" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">瑞士製圖風格測驗介面</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/numdraft-s2.webp" alt="NumDraft — 題目上方半透明手寫草稿紙" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">題目上方半透明手寫草稿紙</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/numdraft-s3.webp" alt="NumDraft — 作答配速與成績單總結" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">作答配速與成績單總結</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">核心功能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>一鍵半透明手寫草稿紙</h3>
+            <p>直接在題目與表格上以三色筆列式，收合後仍保留淡色筆跡方便立即作答。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>十大數理與圖表題型</h3>
+            <p>涵蓋比例、速率、工程、折扣、機率、數列與 4×3 數據表，每題附三步驟公式解析。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>60 秒配速尺規與弱點熱圖</h3>
+            <p>以 60 秒節奏條掌握答題速度，自動彙整錯題並標記待加強題型。</p>
+          </article>
         </div>
 
-        <div class="app-bridge">
-          <p>2 分鐘 5 題診斷完成！在 NumDraft App 中免註冊無限練習 10 大題型 × 32 種變體、每日 10 題挑戰、10 大弱點熱力圖、自動錯題佇列與 10 大速算公式圖鑑——離線。</p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--prussian" href="/numdraft/support/">TestFlight 與支援</a>
-            <a class="btn" href="/numdraft/privacy/">隱私權政策</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/akefuda/zh-hant/">
+            <span class="v3-next-link__label">下一款 App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/akefuda-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>AkeFuda</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/numdraft/privacy/">隱私權政策</a>
+            <a href="/numdraft/support/">支援</a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">一鍵螢幕草稿紙・零誤植數學引擎・60 秒精密尺規配速</h2>
-        <div class="feat-grid">
-          <article class="feat-card">
-            <div class="feat-card__kicker">01 / 半透明螢幕草稿紙</div>
-            <h3>直接在數據表上列式・收合保留 35% 柔和筆跡</h3>
-            <p>點擊按鈕即於題目與 4×3 數據表上方展開 3 色（石墨灰・普魯士藍・訊號橘）半透明手寫層；點擊完成後筆跡仍以 35% 留存，對照算式立即點擊 ①–⑤ 選項。</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">02 / 決定論數學引擎</div>
-            <h3>10 大核心題型 × 32 種變體 × 零誤植自動驗算</h3>
-            <p>涵蓋比例、速率與調和平均、工程速率、成本與雙重折扣、機率、濃度混合、數列規律、集合排序、4×3 數據表與快速估算，每題均經程式驗算並附 3 步驟詳解。</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">03 / 60 秒配速與熱力圖</div>
-            <h3>不強制中斷的實戰配速・自動錯題複習佇列</h3>
-            <p>60 秒尺規配速條培養實戰節奏，搭配 10 大弱點熱力圖與答錯自動收錄的錯題佇列，精準攻克最耗時的題型。</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">04 / 每日挑戰與 9:16 成績單</div>
-            <h3>全球同種子每日 10 題・10 大速算公式圖鑑</h3>
-            <p>挑戰每日同種子 10 題並收集月曆印章、查閱 10 大公式速算技巧、切換製圖淺色／藍圖深色主題，並一鍵匯出 1080×1920 9:16 成績單 PNG 與本機 JSON 備份。</p>
-          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">NumDraft · DevLuce App Studio</div>
-          <p class="site-footer__tag">瑞士製圖數理邏輯適性測驗・一鍵螢幕手寫草稿紙・離線。</p>
+          <div class="v3-footer__brand">NumDraft · DevLuce Studio</div>
+          <p class="v3-footer__tagline">內建螢幕手寫草稿紙的數理邏輯與圖表判讀測驗。</p>
         </div>
-        <div class="site-footer__links">
-          <a href="/zh-hant/">DevLuce Studio</a>
+        <div class="v3-footer__inline-links">
+          <a href="/zh-hant/">工作室首頁</a>
           <a href="/numdraft/privacy/">隱私權政策</a>
-          <a href="/numdraft/support/">支援與常見問題</a>
+          <a href="/numdraft/support/">支援</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -336,13 +380,11 @@
           <span class="is-active" aria-current="page" data-lang-current="zh-hant">繁體中文</span>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. 保留所有權利。</span>
-        <span>聯絡支援: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/numdraft/numdraft-engine.js"></script>
   <script src="/numdraft/numdraft-ui.js"></script>
 </body>

@@ -26,6 +26,7 @@ import {
   renderStudioSharedCss,
 } from "./i18n/common.mjs";
 import { renderHubPage } from "./i18n/hub-data.mjs";
+import { composeAppV3Page } from "./i18n/app-v3-shell.mjs";
 import { renderCrownGrid, renderSwipeClean, renderZeroSlip } from "./i18n/apps-1.mjs";
 import { renderPipRelic, renderRicoFlux, renderStudyBlock } from "./i18n/apps-2.mjs";
 import { renderLoadRack, renderNeatLoop, renderPeakDeck } from "./i18n/apps-3.mjs";
@@ -76,11 +77,12 @@ for (const lang of LANGS) {
   hubCount++;
 }
 
-// 2. Emit 9 x 6 = 54 App landing pages
+// 2. Emit 15 x 6 = 90 App landing pages via unified v3 4-Band composer
 let appCount = 0;
 for (const [slug, renderer] of Object.entries(APP_RENDERERS)) {
   for (const lang of LANGS) {
-    const html = renderer(lang.key);
+    const legacyHtml = renderer(lang.key);
+    const html = composeAppV3Page(slug, lang.key, legacyHtml);
     writeHtml(htmlRelPath(slug, lang.key), html);
     appCount++;
   }
@@ -161,12 +163,8 @@ for (const lang of LANGS) {
     `$1\n${ogLocales}`
   );
 
-  // 3c. Inject shared language auto-detect, shared CSS, remove header switcher, add footer switcher
-  html = syncSharedChrome(html, {
-    baseSlug: "retrohue",
-    langKey: lang.key,
-    stripFooterLangLinks: true,
-  });
+  // 3c. Compose RetroHue into unified v3 4-Band architecture (preserving 100% of HTML5 Canvas editor DOM)
+  html = composeAppV3Page("retrohue", lang.key, html);
 
   fs.writeFileSync(full, html.endsWith("\n") ? html : `${html}\n`, "utf8");
   retroCount++;

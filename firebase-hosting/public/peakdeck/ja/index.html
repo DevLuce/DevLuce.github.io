@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>PeakDeck — 片手縦画面トライピークス Webデモ</title>
   <meta name="description" content="100%解法保証の今日の公正トライピークスをブラウザで体験！コイン・ハート不要、6種レイアウト、5連鎖ワイルド、4色スート対応。" />
-  <meta name="theme-color" content="#F5EFE6" />
+  <meta name="theme-color" content="#163024" />
   <link rel="canonical" href="https://devluce-studio.web.app/peakdeck/ja/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/peakdeck/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/peakdeck/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/peakdeck/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -124,50 +125,62 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="peakdeck">
   <a class="skip-link" href="#main">本文へスキップ</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/peakdeck/ja/">
-        <img class="brand__icon" src="/assets/icons/peakdeck-192.png" alt="PeakDeck icon" width="192" height="192" />
-        <span>PeakDeck</span>
-      </a>
-      <nav class="nav-links" aria-label="PeakDeck navigation">
-        <a href="/ja/">スタジオハブ</a>
-        <a href="/peakdeck/ja/" aria-current="page">デイリーデモ</a>
-        <a href="/peakdeck/privacy/">プライバシー</a>
-        <a href="/peakdeck/support/">サポート</a>
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ja/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/peakdeck-192.png" alt="" width="192" height="192" />
+          <span>PeakDeck</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="PeakDeck navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Webツール</a>
+        <a class="v3-nav__link" href="#screens">画面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">主な機能</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/peakdeck/support/">サポート</a>
+        
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container hero__grid">
-        <div>
-          <div class="status-row">
-            <span class="badge badge--terra">TestFlight ベータ</span>
-            <span class="badge badge--sage">100% 解法保証デッキ</span>
-            <span class="badge">6言語・コイン不要</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="peakdeck">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/peakdeck-192.png" alt="PeakDeck app icon" width="192" height="192" fetchpriority="high" />
+          <h1>PeakDeck</h1>
+          <p class="v3-app-hero__lead">片手操作に最適化した6種の7列ピークと5連鎖ワイルドカードで心地よいカード連鎖を楽しめます。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Webツールを開く</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/peakdeck/support/">TestFlight・サポート</a>
           </div>
-          <h1>片手縦画面トライピークス — コイン不要・100%解法保証。</h1>
-          <p class="lead">PeakDeckは横持ち不要で片手縦画面のまま遊べるオフライン・トライピークス・ソリティアです。すべての盤面は決定論的xoshiro128**ソルバーによりワイルドカードなしで必ず解けることを検証済み。</p>
-          <ul class="pill-list">
-            <li>縦画面7列ピーク（6種レイアウト）</li>
-            <li>100% 解法保証の公正デッキ</li>
-            <li>5連鎖でワイルド獲得</li>
-            <li>4色スート視認性切替</li>
-            <li>6言語・完全オフライン</li>
-          </ul>
-          <p class="lead">遊び方：場札（Waste）より数字が1つ大きい、または小さいカードをタップ（AとKは循環）。ストックを引かずに5連鎖するとワイルドカードがチャージされ、Undoも3回使えます。</p>
-          <div class="btn-group">
-            <a class="btn btn--primary" href="/peakdeck/support/#launch">ベータ・公開案内</a>
-            <a class="btn btn--secondary" href="/peakdeck/privacy/">プライバシーポリシー</a>
-          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6言語</p>
         </div>
 
-        <section id="peakdeck-demo" class="demo-shell" data-lang="ja" aria-label="PeakDeck 今日の公正トライピークス Webデモ">
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/peakdeck-s1.webp" alt="PeakDeck main interface" width="460" height="996" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">インタラクティブWebツール</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<section id="peakdeck-demo" class="demo-shell" data-lang="ja" aria-label="PeakDeck 今日の公正トライピークス Webデモ">
           <div class="demo-hud">
             <span id="daily-title">今日の公正シード</span>
             <span id="score-readout" class="tabular">スコア 0</span>
@@ -206,33 +219,89 @@
 
           <div id="status-msg" class="status-msg" role="status"></div>
         </section>
+        </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="peakdeck-highlights">
-      <div class="container">
-        <h2 id="peakdeck-highlights">PeakDeck の縦画面トライピークスが心地よい理由</h2>
-        <div class="feature-ledger">
-          <div class="feature-row"><h3>6種の縦画面7列ピークレイアウト</h3><p>Three Peaks、Twin Arch、Cascade Crown、Canyon Ridge、Sun Spire、Diamond Crestの6盤面を大きく見やすい縦画面カードでプレイ。</p></div>
-          <div class="feature-row"><h3>100% 解法保証の公正シード</h3><p>全ステージとデイリーシードを開始前に独立ソルバーで検証し、理不尽な詰みシャッフルを根絶しました。</p></div>
-          <div class="feature-row"><h3>5連鎖ワイルド＆Undo 3回</h3><p>ストックを使わず5連鎖するとワイルドカードが自動チャージ（最大2枚）。毎ゲーム3回のやり直し付き。</p></div>
-          <div class="feature-row"><h3>100%・オフライン・JSONバックアップ</h3><p>コインもハートもアカウントも不要。全年齢向けGoogle AdMobとローカルSQLite保存・JSONバックアップに対応。</p></div>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">PeakDeck の実画面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/peakdeck-s1.webp" alt="PeakDeck — 縦画面トライピークス盤面" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">縦画面トライピークス盤面</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/peakdeck-s2.webp" alt="PeakDeck — 5連鎖ワイルドカードのコンボ" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">5連鎖ワイルドカードのコンボ</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/peakdeck-s3.webp" alt="PeakDeck — デイリークリア共有カード" width="460" height="818" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">デイリークリア共有カード</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">主な機能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>解法検証済みの公正デッキ</h3>
+            <p>配札前に解ける盤面であることを検証しているため、納得感のある読み合いに集中できます。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>片手操作＆4色スート</h3>
+            <p>6種の7列ピークレイアウトと視認性の高い4色スートで親指だけで軽快に遊べます。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>5連鎖ワイルド＆Undo 3回</h3>
+            <p>連続クリアでワイルドカードを獲得し、1盤面3回のUndoで最適ルートを探せます。</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/loadrack/ja/">
+            <span class="v3-next-link__label">次のアプリ</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/loadrack-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>LoadRack</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/peakdeck/privacy/">プライバシーポリシー</a>
+            <a href="/peakdeck/support/">サポート</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">PeakDeck by DevLuce</div>
-          <p style="margin:6px 0 0;">片手縦画面トライピークス・ソリティア · 100%解法保証。</p>
+          <div class="v3-footer__brand">PeakDeck · DevLuce Studio</div>
+          <p class="v3-footer__tagline">縦画面片手で遊べる解法検証済みトライピークス・ソリティア。</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/ja/">スタジオハブ</a>
           <a href="/peakdeck/privacy/">プライバシーポリシー</a>
           <a href="/peakdeck/support/">サポート</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -249,9 +318,8 @@
           <a href="/peakdeck/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. All rights reserved.</span>
-        <span>お問い合わせ: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>

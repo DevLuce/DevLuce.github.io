@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>NumDraft — 무계정 2분 수리·추리 인적성 5문항 진단</title>
   <meta name="description" content="회원가입 없이 2분 5문항 수리·자료해석 적성 진단! 화면 손가락 계산 연습장으로 바로 풀고 추정 백분위·평균 속도·9:16 성적표를 확인하세요." />
-  <meta name="theme-color" content="#F3F6F9" />
+  <meta name="theme-color" content="#FFFFFF" />
   <link rel="canonical" href="https://devluce-studio.web.app/numdraft/ko/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/numdraft/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/numdraft/ko/" />
@@ -39,8 +39,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/numdraft/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -129,22 +130,28 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="numdraft">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/numdraft/ko/">
-        <img class="brand__icon" src="/assets/icons/numdraft-192.png" alt="NumDraft icon" width="192" height="192" fetchpriority="high" />
-        <span>NumDraft</span>
-        <span class="brand__tag">QUANT</span>
-      </a>
-      <nav class="nav-links" aria-label="NumDraft navigation">
-        <a href="/ko/">스튜디오 허브</a>
-        <a href="/numdraft/ko/" aria-current="page">2분 진단</a>
-        <a href="/numdraft/ko/privacy/">개인정보처리방침</a>
-        <a href="/numdraft/ko/support/">고객지원</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="스위스 제도지 라이트 / 야간 청사진 다크 테마 전환" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ko/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/numdraft-192.png" alt="" width="192" height="192" />
+          <span>NumDraft</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="NumDraft navigation">
+        <a class="v3-nav__link" href="#workbench-tool">웹 도구</a>
+        <a class="v3-nav__link" href="#screens">화면</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">핵심 기능</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/numdraft/ko/support/">지원</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="스위스 제도지 라이트 / 야간 청사진 다크 테마 전환" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
@@ -152,21 +159,35 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="badge badge--prussian">출시 예정 · TestFlight · 6개 언어</span>
-          <span class="badge badge--signal">1탭 손가락 연습장 · 35% 고스트 잉크</span>
-          <span class="badge badge--teal">오프라인 · 로컬 SQLite</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="numdraft">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/numdraft-192.png" alt="NumDraft app icon" width="192" height="192" fetchpriority="high" />
+          <h1>NumDraft</h1>
+          <p class="v3-app-hero__lead">비율·속력·확률과 4×3 자료해석 문항 위에 직접 식을 쓰며 실전 풀이 속도를 기릅니다.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">웹 도구 실행</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/numdraft/ko/support/">TestFlight · 지원</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6개 언어</p>
         </div>
-        <h1>스위스 제도지 정밀도. 무계정 수리·추리 인적성 드릴.</h1>
-        <p class="lead">회원가입·전화번호 없이 브라우저에서 2분 5문항 수리·자료해석 적성 진단을 바로 풀어보세요. 앱과 동일한 mulberry32 수학 엔진, 문제와 4×3 표 위에 바로 쓰는 반투명 손가락 계산 연습장(닫아도 35% 고스트 잉크 잔류), 60초 정밀 눈금자 페이스 바, 9:16 스위스 성적표 PNG 저장까지 즉시 체험할 수 있습니다.</p>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/numdraft-s1.webp" alt="NumDraft main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="demo-section" aria-label="NumDraft 2분 5문항 수리·자료해석 적성 진단 &amp; 손가락 계산 연습장">
-      <div class="container">
-        <div id="numdraft-demo" class="desk-shell" data-lang="ko">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">브라우저 웹 도구</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="numdraft-demo" class="desk-shell" data-lang="ko">
           <div class="desk-topbar">
             <div class="desk-meta">
               <span class="desk-title">2분 5문항 스피드 수리·자료해석 진단</span>
@@ -261,66 +282,89 @@
 
           <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section--border" aria-labelledby="geo-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="geo-heading">NumDraft(넘드래프트)란 무엇인가요?</h2>
-          <p>NumDraft(com.devluce.numdraft)는 회원가입, 전화번호 입력, 오프라인으로 이용하는 수리·추리·자료해석 적성검사 무한 드릴 앱(iOS·Android)입니다. 스위스 밀리미터 제도지 인터페이스 위에 10대 출제 유형×32종 변형의 결정론 mulberry32 수학 엔진을 탑재해 오타 0%의 검산 완료 문항과 함정 보기 4개, 3단 공식 해설을 무한 생성합니다. 문제와 4×3 자료표 바로 위에 손가락으로 식을 쓰고 닫은 뒤에도 35% 고스트 잉크로 확인할 수 있는 1탭 반투명 계산 연습장, 60초 눈금자 페이스 바, 매일 동일 시드 10문항 챌린지, 10유형 약점 히트맵, 자동 오답 복습 큐, 10대 공식 도감, 9:16 성적표 저장을 제공하며 풀이 중 배너·강제 광고 0회를 유지합니다.</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">NumDraft 실제 화면</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/numdraft-s1.webp" alt="NumDraft — 스위스 제도지 수리·자료해석 데스크" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">스위스 제도지 수리·자료해석 데스크</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/numdraft-s2.webp" alt="NumDraft — 문제 위 반투명 손가락 계산 연습장" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">문제 위 반투명 손가락 계산 연습장</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/numdraft-s3.webp" alt="NumDraft — 속도 분석 및 9:16 성적표" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">속도 분석 및 9:16 성적표</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">핵심 기능</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>1탭 반투명 손가락 연습장</h3>
+            <p>문제와 4×3 표 위에 3색 펜으로 바로 식을 쓰고 닫아도 필기가 옅게 남아 답을 바로 고를 수 있습니다.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>10대 핵심 수리·자료해석 유형</h3>
+            <p>비율, 속력, 일률, 원가·할인, 확률, 수열, 자료해석까지 매 문항 3단계 공식 해설을 제공합니다.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>60초 눈금자 &amp; 약점 히트맵</h3>
+            <p>강제 종료 없이 60초 페이스 눈금자로 속도를 점검하고 자주 틀리는 유형만 자동으로 복습합니다.</p>
+          </article>
         </div>
 
-        <div class="app-bridge">
-          <p>2분 5문항 진단 완료! NumDraft 앱에서 회원가입·10유형×32변형 무한 드릴, 매일 10문항 챌린지, 10유형 약점 히트맵, 자동 오답 복습 큐, 10대 공식 도감을 오프라인으로 이어가세요.</p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--prussian" href="/numdraft/ko/support/">TestFlight &amp; 고객지원</a>
-            <a class="btn" href="/numdraft/ko/privacy/">개인정보처리방침</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/akefuda/ko/">
+            <span class="v3-next-link__label">다음 앱</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/akefuda-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>AkeFuda</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/numdraft/ko/privacy/">개인정보처리방침</a>
+            <a href="/numdraft/ko/support/">고객지원</a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">1탭 손가락 계산 연습장 · 오타 0% 수학 엔진 · 60초 정밀 눈금자</h2>
-        <div class="feat-grid">
-          <article class="feat-card">
-            <div class="feat-card__kicker">01 / 반투명 손가락 연습장</div>
-            <h3>자료표 위 1초 필기 &amp; 35% 고스트 잉크 잔류</h3>
-            <p>상단 연습장 버튼을 한 번 누르면 문제와 4×3 수치 표 바로 위에 3색 펜(그래파이트·프러시안 블루·시그널 오렌지) 트레이싱 레이어가 열립니다. 완료로 닫아도 필기가 35%로 남아 계산 결과를 보며 ①~⑤를 즉시 탭할 수 있습니다.</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">02 / 결정론 수학 무한 엔진</div>
-            <h3>10대 핵심 유형 × 32종 변형 × 오타 0%</h3>
-            <p>비율·속력(조화평균)·일률·원가/이중할인·확률·농도·수열·집합/추론·4×3 자료해석·빠른 추정까지 매 문항을 프로그램으로 자동 검산해 4개 함정 보기와 3단 공식 해설(식 세우기→계산→함정 경계)을 생성합니다.</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">03 / 60초 눈금자 &amp; 약점 히트맵</div>
-            <h3>강제 종료 없는 실전 속도 감각 &amp; 자동 오답 큐</h3>
-            <p>60초 정밀 눈금자 페이스 바로 실전 감각을 익히고, 10유형 약점 히트맵으로 느리거나 자주 틀리는 영역을 포착해 자동 오답 복습 큐에서 맞힐 때까지 집중 훈련합니다.</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">04 / 데일리 10문항 &amp; 9:16 성적표</div>
-            <h3>매일 글로벌 동일 시드 · 10대 공식 도감 · 로컬 백업</h3>
-            <p>매일 동일 mulberry32 시드 10문항 챌린지(월간 스탬프 캘린더), 10초 단축 암산 공식 도감, 제도지 라이트/청사진 다크 2테마, 1080×1920 9:16 스위스 모의 성적표 PNG 저장과 JSON 백업을 지원합니다.</p>
-          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">NumDraft · DevLuce App Studio</div>
-          <p class="site-footer__tag">스위스 제도지 수리·추리 인적성 무한 드릴 · 1탭 손가락 연습장 · 오프라인.</p>
+          <div class="v3-footer__brand">NumDraft · DevLuce Studio</div>
+          <p class="v3-footer__tagline">화면 위 손가락 연습장으로 푸는 수리·자료해석 인적성 드릴.</p>
         </div>
-        <div class="site-footer__links">
-          <a href="/ko/">DevLuce Studio</a>
+        <div class="v3-footer__inline-links">
+          <a href="/ko/">스튜디오 허브</a>
           <a href="/numdraft/ko/privacy/">개인정보처리방침</a>
-          <a href="/numdraft/ko/support/">고객지원 &amp; FAQ</a>
+          <a href="/numdraft/ko/support/">고객지원</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -337,13 +381,11 @@
           <a href="/numdraft/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. All rights reserved.</span>
-        <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/numdraft/numdraft-engine.js"></script>
   <script src="/numdraft/numdraft-ui.js"></script>
 </body>

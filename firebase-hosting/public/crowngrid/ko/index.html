@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>CrownGrid — 매일 한 판 데일리 왕관 로직 퍼즐</title>
   <meta name="description" content="색깔마다 왕관 1개! 전 세계 동일 데일리 퍼즐, 스포일러 없는 공유 카드, 친구 기록 대결, 드래그 X·무제한 되돌리기·오프라인." />
-  <meta name="theme-color" content="#FBF8F3" />
+  <meta name="theme-color" content="#F5EFE4" />
   <link rel="canonical" href="https://devluce-studio.web.app/crowngrid/ko/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/crowngrid/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/crowngrid/ko/" />
@@ -39,8 +39,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Literata:opsz,wght@7..72,600;7..72,700&display=swap" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/crowngrid/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -118,256 +119,135 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="crowngrid">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/crowngrid/ko/">
-        <img class="brand__icon" src="/crowngrid/images/favicon.png" alt="" width="32" height="32" />
-        <span>CrownGrid</span>
-      </a>
-      <nav class="nav-links" aria-label="CrownGrid navigation">
-        <a href="/ko/">스튜디오 허브</a>
-        <a href="#rules">규칙</a>
-        <a href="#features">특징</a>
-        <a href="#screenshots">미리보기</a>
-        <a href="#faq">FAQ</a>
-        <a href="/crowngrid/ko/privacy/">개인정보처리방침</a>
-        <a href="/crowngrid/ko/support/">고객지원</a>
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ko/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/crowngrid-192.png" alt="" width="192" height="192" />
+          <span>CrownGrid</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="CrownGrid navigation">
+        
+        <a class="v3-nav__link" href="#screens">화면</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">핵심 기능</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/crowngrid/ko/support/">지원</a>
+        
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <div id="challenge-root" aria-live="polite"></div>
-
-    <section class="hero">
-      <div class="container hero__grid">
-        <div>
-          <div class="hero__app-lockup">
-            <img class="hero__icon" src="/crowngrid/images/icon-192.png" alt="CrownGrid - 데일리 왕관 로직 퍼즐" width="192" height="192" fetchpriority="high" />
-            <div>
-              <div class="hero__meta-title">CrownGrid - 데일리 왕관 로직 퍼즐</div>
-              <div class="hero__meta-sub">DevLuce · iOS 15.1+ &amp; Android 10+</div>
-            </div>
+    <div id="challenge-root" class="v3-challenge-root" aria-live="polite"></div>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="crowngrid">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/crowngrid-192.png" alt="CrownGrid app icon" width="192" height="192" fetchpriority="high" />
+          <h1>CrownGrid</h1>
+          <p class="v3-app-hero__lead">행·열·색상 영역마다 왕관 하나씩 추리해 배치하는 데일리 로직 퍼즐. App Store와 Google Play에서 바로 만나보세요.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="https://apps.apple.com/app/id6841664173" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg><span>App Store</span></a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="https://play.google.com/store/apps/details?id=com.devluce.crowngrid" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.5.8-.5 1.4v16.8c0 .6.2 1.1.5 1.4l.1.1 9.4-9.4v-.2L3.7 2.1l-.1.1zm12.6 12.6-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1zm-12.5 7 9.9-5.6-3.2-3.2-6.7 8.8zm0-19.6 6.7 8.8 3.2-3.2-9.9-5.6z"/></svg><span>Google Play</span></a>
           </div>
-
-          <h1>색깔마다 왕관 하나. 하루 1분 순수 논리 퍼즐.</h1>
-          <p class="lead">모든 행·열·색깔 영역에 왕관을 정확히 1개씩 배치하세요(대각선 인접 불가). 전 세계와 같은 오늘의 보드를 풀고, 스포일러 없는 공유 카드와 무계정 친구 기록 대결을 오프라인으로 즐기세요.</p>
-
-          <ul class="spec-checks">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>($0)</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>유일해 100% 수학 검증</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>100% 오프라인 지원</span></li>
-          </ul>
-
-          <div id="download" class="btn-group">
-            <a class="btn btn--primary" href="https://apps.apple.com/app/id6841664173" rel="noopener noreferrer"><svg class="btn__svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg><span>App Store에서 다운로드</span></a>
-            <a class="btn btn--secondary" href="https://play.google.com/store/apps/details?id=com.devluce.crowngrid" rel="noopener noreferrer"><svg class="btn__svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.5.8-.5 1.4v16.8c0 .6.2 1.1.5 1.4l.1.1 9.4-9.4v-.2L3.7 2.1l-.1.1zm12.6 12.6-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1zm-12.5 7 9.9-5.6-3.2-3.2-6.7 8.8zm0-19.6 6.7 8.8 3.2-3.2-9.9-5.6z"/></svg><span>Google Play에서 받기</span></a>
-          </div>
-
-          <p class="launch-note">CrownGrid(com.devluce.crowngrid)는 App Store(iOS 15.1+)와 Google Play(Android 10+)에 정식 출시되었습니다. 페이월 없는 오프라인이며 첫 3판 무광고·저피로 Google AdMob과 자발적 보상형 힌트로 운영됩니다.</p>
+          <p class="v3-app-hero__meta">iOS · Android · 6개 언어</p>
         </div>
 
-        <div class="hero__visual">
-          <div class="hero__showcase">
-            <div class="hero__phone-frame">
-              <img src="/crowngrid/images/shot-ko-01.webp" alt="CrownGrid screenshot 1" width="540" height="1174" fetchpriority="high" />
-            </div>
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/crowngrid-s1.webp" alt="CrownGrid main interface" width="460" height="996" loading="eager" fetchpriority="high" decoding="async" />
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--tight" aria-labelledby="geo-direct-answer">
-      <div class="container">
-        <div class="geo-answer">
-          <h2 id="geo-direct-answer">CrownGrid란 무엇인가요?</h2>
-          <p>CrownGrid(com.devluce.crowngrid)는 스포일러 없는 공유 카드와 친구 기록 대결 링크를 지원하는 iOS·Android 데일리 퀸즈 로직 퍼즐 앱입니다. 행·열·색깔 영역당 왕관 1개 규칙으로 평일 7×7, 주말 8×8 모든 보드가 유일해(정답 단 1개)로 수학적 검증을 거칩니다.</p>
-          <p>첫 3판 완전 무광고, 무제한 되돌리기(Undo), 드래그 일괄 X 마킹, 자동 X 토글, 정답 근거를 1줄로 설명하는 6단계 논리 힌트를 기본 제공합니다. 이모지·9:16 스토리 카드와 무계정 친구 도전 링크(?d=42&amp;t=48), 벨벳 슬레이트 다크 모드 및 8종 색맹 패턴 모드를 지원합니다.</p>
-
-          <div class="stats-strip">
-            <div class="stat-box"><div class="stat-box__val stat-box__val--gold">100%</div><div class="stat-box__label">모든 보드 유일해 수학 검증</div></div>
-            <div class="stat-box"><div class="stat-box__val">6단계</div><div class="stat-box__label">이유를 알려주는 논리 힌트</div></div>
-            <div class="stat-box"><div class="stat-box__val">$0</div><div class="stat-box__label">· 페이월 0원</div></div>
-            <div class="stat-box"><div class="stat-box__val">무계정</div><div class="stat-box__label">오프라인 플레이 &amp; 친구 대결</div></div>
-          </div>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">CrownGrid 실제 화면</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/crowngrid-s1.webp" alt="CrownGrid — 데일리 CrownGrid 퍼즐 보드" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">데일리 CrownGrid 퍼즐 보드</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/crowngrid-s2.webp" alt="CrownGrid — 직관적인 영역 논리 추리 플레이" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">직관적인 영역 논리 추리 플레이</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/crowngrid-s3.webp" alt="CrownGrid — 스포일러 없는 친구 기록 대결 카드" width="460" height="818" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">스포일러 없는 친구 기록 대결 카드</figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <section id="rules" class="section section--border" aria-labelledby="rules-heading">
-      <div class="container rules-split">
-        <div>
-          <h2 id="rules-heading">3초 만에 배우고, 순수 추리로 푸세요.</h2>
-          <p class="lead">찍기나 계산 없이 딱 세 가지 규칙만으로 모든 보드가 풀립니다.</p>
-          <div class="rule-ledger">
-            <div class="rule-row">
-              <span class="rule-row__num tabular">01</span>
-              <div><h3>행·열·색깔 영역당 왕관 1개</h3><p>모든 가로줄(행), 세로줄(열), 굵은 테두리의 색상 영역에 왕관이 정확히 1개씩 들어가야 합니다.</p></div>
-            </div>
-            <div class="rule-row">
-              <span class="rule-row__num tabular">02</span>
-              <div><h3>대각선까지 맞닿기 금지</h3><p>왕관끼리는 상하좌우는 물론 대각선 8칸에도 인접할 수 없습니다.</p></div>
-            </div>
-            <div class="rule-row">
-              <span class="rule-row__num tabular">03</span>
-              <div><h3>검증된 유일해 보장</h3><p>평일 7×7, 주말 8×8 데일리와 5×5~8×8 연습 보드 전부가 솔버로 검증된 단 하나의 정답을 가집니다.</p></div>
-            </div>
-          </div>
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">핵심 기능</h2>
         </div>
-
-        <div class="board-demo" role="region" aria-label="4×4 예시 · 유일해 정답">
-          <div class="board-demo__head">
-            <span>4×4 예시 · 유일해 정답</span>
-            <span class="tabular">왕관 4개</span>
-          </div>
-          <div class="mini-board" aria-label="4x4 CrownGrid">
-            <div class="mini-cell mini-cell--peach"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
-            <div class="mini-cell mini-cell--peach mini-cell--b-bottom"><span class="mini-cell__crown" role="img" aria-label="Crown"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 18h18v2H3v-2zm0-2 2-9 5 4 2-6 2 6 5-4 2 9H3z"/></svg></span></div>
-            <div class="mini-cell mini-cell--peach mini-cell--b-right mini-cell--b-bottom"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
-            <div class="mini-cell mini-cell--sky"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
-            <div class="mini-cell mini-cell--peach mini-cell--b-right mini-cell--b-bottom"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
-            <div class="mini-cell mini-cell--sage mini-cell--b-right"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
-            <div class="mini-cell mini-cell--sky mini-cell--b-bottom"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
-            <div class="mini-cell mini-cell--sky"><span class="mini-cell__crown" role="img" aria-label="Crown"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 18h18v2H3v-2zm0-2 2-9 5 4 2-6 2 6 5-4 2 9H3z"/></svg></span></div>
-            <div class="mini-cell mini-cell--sage"><span class="mini-cell__crown" role="img" aria-label="Crown"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 18h18v2H3v-2zm0-2 2-9 5 4 2-6 2 6 5-4 2 9H3z"/></svg></span></div>
-            <div class="mini-cell mini-cell--sage mini-cell--b-right mini-cell--b-bottom"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
-            <div class="mini-cell mini-cell--lavender mini-cell--b-right"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
-            <div class="mini-cell mini-cell--sky mini-cell--b-bottom"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
-            <div class="mini-cell mini-cell--sage mini-cell--b-right"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
-            <div class="mini-cell mini-cell--lavender"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
-            <div class="mini-cell mini-cell--lavender"><span class="mini-cell__crown" role="img" aria-label="Crown"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 18h18v2H3v-2zm0-2 2-9 5 4 2-6 2 6 5-4 2 9H3z"/></svg></span></div>
-            <div class="mini-cell mini-cell--lavender"><span class="mini-cell__x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div>
-            <svg class="mini-board__borders" viewBox="0 0 400 400" fill="none" aria-hidden="true"><path d="M300 0V100H100V200H0M200 100V300H100V400M200 200H300V300H400" stroke="#121418" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter"/></svg>
-          </div>
-          <p class="board-demo__caption">행·열·파스텔 영역마다 왕관 1개, 인접한 왕관 0개.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="features" class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="features-heading">퍼즐 본연의 손맛에 집중한 설계</h2>
-          <p>끊김 없는 몰입과 눈이 편안한 톤으로 매일 1분의 두뇌 루틴을 완성하세요.</p>
-        </div>
-
-        <div class="feature-bento">
-          <article class="feature-bento__item feature-bento__item--accent">
-            <div class="feature-bento__head"><span class="feature-bento__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/></svg></span><span class="feature-bento__meta">직관적 조작감</span></div>
-            <h3>드래그 일괄 X 마킹 &amp; 무제한 되돌리기</h3>
-            <p>빈 칸을 스윽 그어 X를 한 번에 찍고, 왕관 배치 시 자동 X 소거를 켜거나 끄며 무제한 되돌리기(Undo)로 자유롭게 추리하세요.</p>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>유일해 검증 순수 논리 퍼즐</h3>
+            <p>찍기 없이 100% 논리만으로 풀리는 유일해 보드만 매일 제공합니다.</p>
           </article>
-          <article class="feature-bento__item">
-            <div class="feature-bento__head"><span class="feature-bento__icon feature-bento__icon--slate" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></svg></span><span class="feature-bento__meta">6단계 논리 엔진</span></div>
-            <h3>정답만 찍지 않고 이유를 설명하는 힌트</h3>
-            <p>막힐 때 어떤 영역이나 줄 때문에 해당 칸이 확정되는지 1줄 추론 근거와 하이라이트로 알려주어 실력이 자연스럽게 늘어납니다.</p>
+          <article class="v3-feature-col">
+            <h3>6단계 논리 설명 힌트</h3>
+            <p>막히는 순간에도 답만 알려주지 않고 왜 그 칸이 확정되는지 6단계 시각 힌트로 짚어 줍니다.</p>
           </article>
-          <article class="feature-bento__item">
-            <div class="feature-bento__head"><span class="feature-bento__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4"/><path d="m15.4 6.5-6.8 4"/></svg></span><span class="feature-bento__meta">무계정 바이럴 루프</span></div>
-            <h3>스포일러 없는 공유 카드 &amp; 친구 기록 대결</h3>
-            <p>정답 위치는 0% 노출하면서 클리어 타임을 이모지나 9:16 스토리 카드로 공유하고, ?d=42&amp;t=48 링크로 친구와 완전히 같은 보드에서 기록을 겨루세요.</p>
-          </article>
-          <article class="feature-bento__item">
-            <div class="feature-bento__head"><span class="feature-bento__icon feature-bento__icon--slate" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="feature-bento__meta">눈 편한 접근성 · 오프라인</span></div>
-            <h3>다크 모드 · 색맹 패턴 · 저피로 광고</h3>
-            <p>웜 파치먼트 라이트, 벨벳 슬레이트 다크, 8종 색맹 패턴(A–H 라벨)을 지원합니다. 첫 3판 전면 광고 0회이며 자발적 보상형 힌트와 과거 아카이브를 이용할 수 있습니다.</p>
+          <article class="v3-feature-col">
+            <h3>스포일러 없는 친구 기록 대결</h3>
+            <p>풀이 기록을 깔끔한 카드로 공유하고 친구와 같은 데일리 보드에서 시간 대결을 펼칩니다.</p>
           </article>
         </div>
-      </div>
-    </section>
 
-    <section id="screenshots" class="section section--slate" aria-labelledby="screenshots-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="screenshots-heading">CrownGrid 미리보기</h2>
-          <p>선명한 2.5pt 영역 경계선, 드래그 X 손맛, 스포일러 없는 9:16 공유 카드.</p>
-        </div>
-
-        <div class="gallery">
-          <figure class="shot-card">
-            <img src="/crowngrid/images/shot-ko-01.webp" alt="CrownGrid screenshot 1" width="540" height="1174" loading="lazy" />
-            <figcaption>1. 글로벌 데일리 보드: 전 세계 동일한 평일 7×7 · 주말 8×8 보드.</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="/crowngrid/images/shot-ko-02.webp" alt="CrownGrid screenshot 2" width="540" height="1174" loading="lazy" />
-            <figcaption>2. 쾌적한 조작: 드래그 일괄 X 마킹, 자동 X 토글, 무제한 되돌리기.</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="/crowngrid/images/shot-ko-03.webp" alt="CrownGrid screenshot 3" width="540" height="1174" loading="lazy" />
-            <figcaption>3. 공유 &amp; 대결: 1탭 스포일러 없는 스토리 카드와 동일 보드 친구 기록 링크.</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="/crowngrid/images/shot-ko-04.webp" alt="CrownGrid screenshot 4" width="540" height="1174" loading="lazy" />
-            <figcaption>4. 논리 설명 힌트: 해당 영역과 줄을 강조하고 1줄 추론 근거를 안내.</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="/crowngrid/images/shot-ko-05.webp" alt="CrownGrid screenshot 5" width="540" height="1174" loading="lazy" />
-            <figcaption>5. 다크 &amp; 색맹 모드: 벨벳 슬레이트 다크 테마, 8종 패턴, 오프라인.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section id="faq" class="section section--border" aria-labelledby="faq-heading">
-      <div class="container container--prose">
-        <div class="section-header">
-          <h2 id="faq-heading">자주 묻는 질문</h2>
-          <p>규칙, 친구 기록 대결, 오프라인 플레이, 운영 정책을 확인하세요.</p>
-        </div>
-
-        <div class="faq-list">
-          <details class="faq-item" open>
-            <summary>CrownGrid는 어떻게 플레이하나요?</summary>
-            <div class="faq-item__body"><p>모든 가로줄, 세로줄, 색깔 영역에 왕관을 1개씩 놓되 왕관끼리 상하좌우 및 대각선으로 맞닿지 않게 배치하면 됩니다. 모든 보드는 찍기 없이 풀리는 유일해가 보장됩니다.</p></div>
-          </details>
-          <details class="faq-item">
-            <summary>CrownGrid는 정말 오프라인인가요?</summary>
-            <div class="faq-item__body"><p>네. 페이월이 없는 앱입니다. 첫 3판은 전면 광고가 0회이며, 추가 힌트·과거 데일리 아카이브·보드 테마는 자발적 보상형 광고로 해제됩니다.</p></div>
-          </details>
-          <details class="faq-item">
-            <summary>회원가입 없이 친구 대결 링크가 어떻게 작동하나요?</summary>
-            <div class="faq-item__body"><p>데일리 보드는 날짜 번호에서 기기 내 결정적으로 생성됩니다. ?d=42&amp;t=48 링크를 열면 친구의 기록(00:48)을 보여주고 앱에서 동일한 데일리 #42 보드를 바로 엽니다.</p></div>
-          </details>
-          <details class="faq-item">
-            <summary>오프라인 플레이와 색맹 모드를 지원하나요?</summary>
-            <div class="faq-item__body"><p>네. 비행기 모드에서도 데일리·연습 보드와 로컬 SQLite 자동 저장이 100% 작동하며, 설정에서 다크 모드와 8종 색맹 패턴(A–H)을 켤 수 있습니다.</p></div>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--tight">
-      <div class="container">
-        <div class="cta-band">
-          <div>
-            <h2>오늘의 1분 두뇌 로직 루틴을 시작해 보세요.</h2>
-            <p>App Store와 Google Play에서 CrownGrid(com.devluce.crowngrid)를 다운로드하세요.</p>
-          </div>
-          <div class="btn-group">
-            <a class="btn btn--gold" href="https://apps.apple.com/app/id6841664173" rel="noopener noreferrer">App Store에서 다운로드</a>
-            <a class="btn btn--slate-ghost" href="https://play.google.com/store/apps/details?id=com.devluce.crowngrid" rel="noopener noreferrer">Google Play에서 받기</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/swipeclean/ko/">
+            <span class="v3-next-link__label">다음 앱</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/swipeclean-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>SwipeClean</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/crowngrid/ko/privacy/">개인정보처리방침</a>
+            <a href="/crowngrid/ko/support/">고객지원</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <span class="site-footer__brand">CrownGrid by DevLuce</span>
-          <p style="margin-top: 6px; margin-bottom: 0;">하루 1분 데일리 왕관 로직 퍼즐 · 유일해 검증 · 오프라인.</p>
+          <div class="v3-footer__brand">CrownGrid · DevLuce Studio</div>
+          <p class="v3-footer__tagline">유일해 검증 하루 1분 퀸즈 로직 퍼즐 &amp; 친구 기록 대결. 정식 출시.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/ko/">스튜디오 허브</a>
-          <a href="https://apps.apple.com/app/id6841664173" rel="noopener noreferrer">App Store</a>
-          <a href="https://play.google.com/store/apps/details?id=com.devluce.crowngrid" rel="noopener noreferrer">Google Play</a>
           <a href="/crowngrid/ko/privacy/">개인정보처리방침</a>
-          <a href="/crowngrid/ko/support/">고객지원 &amp; FAQ</a>
+          <a href="/crowngrid/ko/support/">고객지원</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -384,13 +264,11 @@
           <a href="/crowngrid/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. All rights reserved.</span>
-        <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/crowngrid/challenge.js" defer></script>
 </body>
 </html>

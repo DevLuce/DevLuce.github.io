@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>GlazeSort — 大字體陶瓷珠顏色分類益智拼圖</title>
   <meta name="description" content="大顆窯燒陶瓷珠搭配立體浮雕紋樣，老花與色覺友善且 100% 必有解！立即在瀏覽器 30 秒試玩今日暖身關，不限時且中途零強制廣告。" />
-  <meta name="theme-color" content="#F2EFE9" />
+  <meta name="theme-color" content="#EEF5FA" />
   <link rel="canonical" href="https://devluce-studio.web.app/glazesort/zh-hant/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/glazesort/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/glazesort/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/glazesort/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -128,21 +129,28 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="glazesort">
   <a class="skip-link" href="#main">跳至主要內容</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/glazesort/zh-hant/">
-        <img class="brand__icon" src="/assets/icons/glazesort-192.png" alt="GlazeSort icon" width="192" height="192" fetchpriority="high" />
-        <span>GlazeSort</span>
-      </a>
-      <nav class="nav-links" aria-label="GlazeSort navigation">
-        <a href="/zh-hant/">工作室首頁</a>
-        <a href="/glazesort/zh-hant/" aria-current="page">30 秒試玩</a>
-        <a href="/glazesort/privacy/">隱私權</a>
-        <a href="/glazesort/support/">支援</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="切換和紙淺色或深石板漆黑主題" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/zh-hant/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/glazesort-192.png" alt="" width="192" height="192" />
+          <span>GlazeSort</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="GlazeSort navigation">
+        <a class="v3-nav__link" href="#workbench-tool">網頁工具</a>
+        <a class="v3-nav__link" href="#screens">實機畫面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">核心亮點</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/glazesort/support/">支援</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="切換和紙淺色或深石板漆黑主題" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
@@ -150,21 +158,35 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="badge badge--celadon">TestFlight · 6 國語言</span>
-          <span class="badge badge--brass">100% 必有解・不限時</span>
-          <span class="badge badge--walnut">離線・中途零強制廣告</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="glazesort">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/glazesort-192.png" alt="GlazeSort app icon" width="192" height="192" fetchpriority="high" />
+          <h1>GlazeSort</h1>
+          <p class="v3-app-hero__lead">無計時壓力的釉色陶瓷珠排序，搭配色覺友善浮雕圖樣、大字介面與安全分支退回。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">開啟網頁工具</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/glazesort/support/">TestFlight 與支援</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 國語言</p>
         </div>
-        <h1>窯燒陶瓷珠顏色分類 — 護眼清晰、100% 必有解。</h1>
-        <p class="lead">免登入立即試玩今日晨間每日第 1 關（暖身 5 色）——與行動 App 採用完全相同的 mulberry32 種子，內建 Okabe-Ito 色覺安全釉色、立體浮雕紋樣、安全分歧回溯與 9:16 青瓷印章 PNG 儲存。</p>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/glazesort-s1.webp" alt="GlazeSort main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="demo-section" aria-label="GlazeSort 30 秒線上每日陶瓷珠顏色分類試玩">
-      <div class="container">
-        <div id="glazesort-demo" class="studio-shell" data-lang="zh-hant">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">瀏覽器互動工具</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="glazesort-demo" class="studio-shell" data-lang="zh-hant">
           <div class="studio-topbar">
             <div class="studio-course">
               <span class="studio-course__title">晨間每日第 1 關・暖身（5 色）</span>
@@ -224,66 +246,89 @@
             <p class="clear-panel__bridge">完成今日暖身關了嗎？下載 GlazeSort 離線暢玩專注（7 色）、名品（9 色）每日課程、100+ 公平關卡、安全分歧回溯與夜間漆黑模式——iOS 與 Android 離線。</p>
           </div>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section--border" aria-labelledby="geo-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="geo-heading">什麼是 GlazeSort？</h2>
-          <p>GlazeSort（com.devluce.glazesort）是一款專為老花與色覺友善打造、離線的窯燒陶瓷珠顏色分類益智 App（iOS 與 Android）。加寬霧面玻璃瓶（52–68pt）搭配煙燻胡桃木底座與 44–50pt 大顆陶瓷珠，結合 10 種 Okabe-Ito 色覺安全釉色、24–28pt 立體浮雕紋樣與 Atkinson Hyperlegible 特大字體。全數 100 道精選關卡、101+ 無限工房與晨間 3 關每日課程皆經 A* 演算法驗證免額外空位 100% 必有解，並內建安全分歧回溯、完全不限時與關卡中途零強制廣告。</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">GlazeSort 實機畫面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/glazesort-s1.webp" alt="GlazeSort — 釉色陶瓷珠排序盤面" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">釉色陶瓷珠排序盤面</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/glazesort-s2.webp" alt="GlazeSort — 夜間深岩暗色模式" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">夜間深岩暗色模式</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/glazesort-s3.webp" alt="GlazeSort — 每日通關與瓷印紀錄" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">每日通關與瓷印紀錄</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">核心功能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>釉色搭配浮雕雙重辨識</h3>
+            <p>每種釉色皆附獨特浮雕符號，在不同光線與色覺條件下都能清楚辨認。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>保證可解與安全回溯</h3>
+            <p>每道關卡皆經解題驗證，若走入死路可一鍵退回最近的可解分支點。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>無倒數大字體節奏</h3>
+            <p>放大按鈕與清晰字體，無計時壓力輕鬆完成每日三關晨間暖身。</p>
+          </article>
         </div>
 
-        <div class="app-bridge">
-          <p>完成今日暖身關了嗎？下載 GlazeSort 離線暢玩專注（7 色）、名品（9 色）每日課程、100+ 公平關卡、安全分歧回溯與夜間漆黑模式——iOS 與 Android 離線。</p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--celadon" href="/glazesort/support/">TestFlight 與支援</a>
-            <a class="btn" href="/glazesort/privacy/">隱私權政策</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/blindslot/zh-hant/">
+            <span class="v3-next-link__label">下一款 App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/blindslot-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>BlindSlot</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/glazesort/privacy/">隱私權政策</a>
+            <a href="/glazesort/support/">支援</a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">護眼浮雕雙重編碼・100% 必有解驗證・晨間 5 分鐘專注習慣</h2>
-        <div class="feat-grid">
-          <article class="feat-card">
-            <span class="feat-card__kicker">01 / 護眼工藝介面</span>
-            <h3>大顆窯燒陶瓷珠＆立體浮雕紋樣</h3>
-            <p>加寬玻璃瓶（52–68pt）與大顆陶瓷珠（44–50pt），將 10 種 Okabe-Ito 色覺安全釉色與 10 款清晰浮雕紋樣（樹葉、波浪、梅花、太陽、新月等）及特大字體結合，單手輕點不誤觸。</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">02 / 100% 必有解</span>
-            <h3>A* 演算法預驗證＆安全分歧回溯</h3>
-            <p>所有關卡出題前皆驗證免加空位 100% 可解，絕無逼課死局；若走入死胡同，安全分歧回溯可自動定位並一鍵回到最後有解步驟。</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">03 / 每日健腦益智</span>
-            <h3>晨間 3 關課程＆9:16 青瓷印章卡</h3>
-            <p>每天早晨透過暖身（5 色）、專注（7 色）、名品（9 色）建立 5 分鐘專注節奏，蓋滿月曆印章並與親友分享 1080×1920 青瓷印章 PNG 與今日同款盤面連結。</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">04 / 不限時離線</span>
-            <h3>無眩光和紙淺色＆深石板漆黑模式</h3>
-            <p>免帳號 100% 離線運作且提供本機 JSON 備份，白天使用溫潤和紙淺色、夜間切換護眼深石板漆黑模式，零倒數壓力。</p>
-          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">GlazeSort · DevLuce App Studio</div>
-          <div style="margin-top:4px;font-size:0.84rem;">大字體陶瓷珠顏色分類・立體浮雕紋樣・100% 必有解・離線。</div>
+          <div class="v3-footer__brand">GlazeSort · DevLuce Studio</div>
+          <p class="v3-footer__tagline">大字體與浮雕記號設計的柔和陶瓷珠分類益智遊戲。</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/zh-hant/">工作室首頁</a>
           <a href="/glazesort/privacy/">隱私權政策</a>
-          <a href="/glazesort/support/">支援與常見問題</a>
+          <a href="/glazesort/support/">支援</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -300,13 +345,11 @@
           <span class="is-active" aria-current="page" data-lang-current="zh-hant">繁體中文</span>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. 保留所有權利。</span>
-        <span>聯絡支援: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/glazesort/glazesort-engine.js"></script>
   <script src="/glazesort/glazesort-ui.js"></script>
 </body>

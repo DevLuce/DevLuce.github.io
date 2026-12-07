@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>PipRelic — 오프라인 로그라이크 주사위 시너지 빌더</title>
   <meta name="description" content="5주사위 굴림과 ±1 눈금 조작, 28종 유물 0.12초 연쇄 점화로 거대한 콤보를 폭발시키세요! 8라운드·데일리 시드·빌드 티켓, 오프라인." />
-  <meta name="theme-color" content="#101526" />
+  <meta name="theme-color" content="#1A1412" />
   <link rel="canonical" href="https://devluce-studio.web.app/piprelic/ko/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/piprelic/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/piprelic/ko/" />
@@ -39,8 +39,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/piprelic/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -102,85 +103,134 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="piprelic">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/piprelic/ko/">
-        <img class="brand__icon" src="/assets/icons/piprelic-192.png" alt="PipRelic icon" width="192" height="192" />
-        <span>PipRelic</span>
-      </a>
-      <nav class="nav-links" aria-label="PipRelic navigation">
-        <a href="/ko/">스튜디오 허브</a>
-        <a href="/piprelic/ko/" aria-current="page">개요</a>
-        <a href="/piprelic/ko/privacy/">개인정보처리방침</a>
-        <a href="/piprelic/ko/support/">고객지원</a>
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ko/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/piprelic-192.png" alt="" width="192" height="192" />
+          <span>PipRelic</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="PipRelic navigation">
+        
+        <a class="v3-nav__link" href="#screens">화면</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">핵심 기능</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/piprelic/ko/support/">지원</a>
+        
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container hero__grid">
-        <div>
-          <div class="status-row">
-            <span class="badge badge--points">TestFlight 베타</span>
-            <span class="badge badge--mult">오프라인 · 로컬 SQLite</span>
-            <span class="badge">6개 언어 · 턴 중 광고 0</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="piprelic">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/piprelic-192.png" alt="PipRelic app icon" width="192" height="192" fetchpriority="high" />
+          <h1>PipRelic</h1>
+          <p class="v3-app-hero__lead">아이보리 5주사위를 굴려 ±1 눈금 조작과 면 각인으로 족보를 만들고 28종 유물 배수 연쇄를 점화합니다.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="/piprelic/ko/support/">TestFlight · 지원</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="#screens">화면 보기</a>
           </div>
-          <h1>5주사위 굴림. ±1 눈금 조작. 28종 유물 연쇄 폭발.</h1>
-          <p class="lead">PipRelic은 한 손으로 3~5분 만에 즐기는 오프라인 주사위 로그라이크 시너지 빌더입니다. Fair-RNG 안티-억까 리롤, ±1 눈금 조작, 4라운드 주사위 각인, 5유물 순서 재배치로 0.12초 Points × Mult 연쇄 폭발을 직접 설계하세요.</p>
-          <div class="btn-group">
-            <a class="btn btn--primary" href="/piprelic/ko/support/#launch">TestFlight &amp; 출시 안내</a>
-            <a class="btn btn--secondary" href="/piprelic/ko/privacy/">개인정보처리방침 보기</a>
-          </div>
+          <p class="v3-app-hero__meta">iOS · Android · 6개 언어</p>
         </div>
 
-        <aside class="tabletop-board" aria-label="PipRelic Points x Mult tabletop preview">
-          <div class="relic-strip">
-            <div class="relic-chip"><div class="relic-chip__math tabular">ODD +15P</div><div class="relic-chip__name">Odd Totem</div></div>
-            <div class="relic-chip"><div class="relic-chip__math tabular">6 +2M</div><div class="relic-chip__name">Apex Seal</div></div>
-            <div class="relic-chip"><div class="relic-chip__math tabular">LAST &times;2</div><div class="relic-chip__name">Final Spark</div></div>
-            <div class="relic-chip"><div class="relic-chip__math tabular">5 DICE &times;2.5</div><div class="relic-chip__name">Full Sigil</div></div>
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/piprelic-s1.webp" alt="PipRelic main interface" width="460" height="996" loading="eager" fetchpriority="high" decoding="async" />
           </div>
-          <div class="eqn-bar">
-            <div class="eqn-box eqn-box--pts tabular">145 PTS</div>
-            <span style="font-weight:800;color:#8B9AC0;">&times;</span>
-            <div class="eqn-box eqn-box--mult tabular">&times; 16.0</div>
-          </div>
-          <div class="eqn-total tabular">= 2,320 FULL SET</div>
-          <div class="dice-tray" role="img" aria-label="Five ivory tabletop dice">
-            <div class="die die--held"><svg width="34" height="34" viewBox="0 0 36 36"><circle cx="10" cy="10" r="3.2" fill="#D94A2B"/><circle cx="26" cy="10" r="3.2" fill="#D94A2B"/><circle cx="10" cy="18" r="3.2" fill="#D94A2B"/><circle cx="26" cy="18" r="3.2" fill="#D94A2B"/><circle cx="10" cy="26" r="3.2" fill="#D94A2B"/><circle cx="26" cy="26" r="3.2" fill="#D94A2B"/></svg></div><div class="die die--held"><svg width="34" height="34" viewBox="0 0 36 36"><circle cx="10" cy="10" r="3.2" fill="#D94A2B"/><circle cx="26" cy="10" r="3.2" fill="#D94A2B"/><circle cx="10" cy="18" r="3.2" fill="#D94A2B"/><circle cx="26" cy="18" r="3.2" fill="#D94A2B"/><circle cx="10" cy="26" r="3.2" fill="#D94A2B"/><circle cx="26" cy="26" r="3.2" fill="#D94A2B"/></svg></div><div class="die die--held"><svg width="34" height="34" viewBox="0 0 36 36"><circle cx="10" cy="10" r="3.2" fill="#D94A2B"/><circle cx="26" cy="10" r="3.2" fill="#D94A2B"/><circle cx="10" cy="18" r="3.2" fill="#D94A2B"/><circle cx="26" cy="18" r="3.2" fill="#D94A2B"/><circle cx="10" cy="26" r="3.2" fill="#D94A2B"/><circle cx="26" cy="26" r="3.2" fill="#D94A2B"/></svg></div><div class="die"><svg width="34" height="34" viewBox="0 0 36 36"><circle cx="11" cy="11" r="3.2" fill="#1A2238"/><circle cx="18" cy="18" r="3.2" fill="#1A2238"/><circle cx="25" cy="25" r="3.2" fill="#1A2238"/></svg></div><div class="die"><svg width="34" height="34" viewBox="0 0 36 36"><circle cx="11" cy="11" r="3.2" fill="#1A2238"/><circle cx="18" cy="18" r="3.2" fill="#1A2238"/><circle cx="25" cy="25" r="3.2" fill="#1A2238"/></svg></div>
-          </div>
-        </aside>
+        </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="piprelic-features">
-      <div class="container">
-        <h2 id="piprelic-features">운빨이 아닌 손끝 전략으로 돌파하는 8라운드</h2>
-        <div class="feature-ledger">
-          <div class="feature-row"><h3>Fair-RNG &amp; ±1 눈금 조작 (Nudge)</h3><p>고정하지 않은 주사위는 직전 눈금이 연속 중복되지 않습니다. 라운드당 2회 눈금을 −1/+1 조정해 5연속 런, 풀 세트, 포 오브 카인드, 펜타를 완성하세요.</p></div>
-          <div class="feature-row"><h3>28종 시너지 유물 &amp; 0.12초 연쇄 점화</h3><p>Common·Rare·Mythic 28종 유물의 수학 배지를 조합하고 5슬롯 발동 순서를 재배치하세요. 좌→우 0.12초 간격 점화와 햅틱(1×/2× 배속 · 동작 줄이기)을 지원합니다.</p></div>
-          <div class="feature-row"><h3>4라운드 주사위 각인 &amp; 6종 보스 변칙</h3><p>주사위 1개에 앰버(+25점)·에코(2회 점화)·프리즘(±1 유연 매칭)을 각인하고 4·8라운드 보스 변칙을 돌파해 엔들리스(R9+)에 도전하세요.</p></div>
-          <div class="feature-row"><h3>데일리 시드 · 9:16 빌드 티켓 · 자동 복구</h3><p>매일 전 세계 공통 데일리 시드에 참여하고 1080×1920 빌드 티켓 PNG를 공유하며, 로컬 SQLite 자동 저장과 JSON 백업으로 기록을 안전하게 지키세요.</p></div>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">PipRelic 실제 화면</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/piprelic-s1.webp" alt="PipRelic — 주사위 트레이 &amp; 유물 선반" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">주사위 트레이 &amp; 유물 선반</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/piprelic-s2.webp" alt="PipRelic — ±1 눈금 조작 &amp; 배수 연쇄 점화" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">±1 눈금 조작 &amp; 배수 연쇄 점화</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/piprelic-s3.webp" alt="PipRelic — 런 결과 및 유물 빌드 포스터" width="460" height="818" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">런 결과 및 유물 빌드 포스터</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">핵심 기능</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>±1 눈금 조작 &amp; 주사위 면 각인</h3>
+            <p>아슬아슬한 눈금을 ±1로 뒤집고 4라운드 면 각인으로 나만의 확률 덱을 설계합니다.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>28종 유물 Points × Mult 연쇄</h3>
+            <p>점수와 배수 유물이 차례로 터지며 폭발적인 스코어 콤보를 만들어 냅니다.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>오프라인 1인 전략 런</h3>
+            <p>계정 없이 언제든 짧고 밀도 높은 전략 런을 끊김 없이 즐길 수 있습니다.</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/studyblock/ko/">
+            <span class="v3-next-link__label">다음 앱</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/studyblock-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>StudyBlock</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/piprelic/ko/privacy/">개인정보처리방침</a>
+            <a href="/piprelic/ko/support/">고객지원</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">PipRelic by DevLuce</div>
-          <p style="margin:6px 0 0;">오프라인 주사위 로그라이크 시너지 빌더 · 6개 언어 · 오프라인.</p>
+          <div class="v3-footer__brand">PipRelic · DevLuce Studio</div>
+          <p class="v3-footer__tagline">±1 눈금 조작과 28종 유물 콤보가 터지는 오프라인 주사위 로그라이크.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/ko/">스튜디오 허브</a>
           <a href="/piprelic/ko/privacy/">개인정보처리방침</a>
           <a href="/piprelic/ko/support/">고객지원</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -197,11 +247,11 @@
           <a href="/piprelic/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. All rights reserved.</span>
-        <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
+  
 </body>
 </html>

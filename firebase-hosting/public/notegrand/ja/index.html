@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>NoteGrand — 1分 Web Audio 譜読み・音程・和音聴音診断</title>
   <meta name="description" content="ブラウザのWeb Audioピアノ鍵盤で1分5問の五線譜譜読み・音程・和音聴音診断を体験。即時グレード判定と9:16成績カードPNG保存に対応。" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Kaisei+Opti:wght@700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/notegrand/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -128,22 +129,28 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="notegrand">
   <a class="skip-link" href="#main">本文へスキップ</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/notegrand/ja/">
-        <img class="brand__icon" src="/assets/icons/notegrand-192.png" alt="NoteGrand icon" width="192" height="192" fetchpriority="high" />
-        <span>NoteGrand</span>
-        <span class="brand__tag">PIANO EAR</span>
-      </a>
-      <nav class="nav-links" aria-label="NoteGrand navigation">
-        <a href="/ja/">スタジオハブ</a>
-        <a href="/notegrand/ja/" aria-current="page">1分Web診断</a>
-        <a href="/notegrand/privacy/">プライバシー</a>
-        <a href="/notegrand/support/">サポート</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="コンサート・ローズウッド／ミッドナイト・エボニー切替" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ja/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/notegrand-192.png" alt="" width="192" height="192" />
+          <span>NoteGrand</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="NoteGrand navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Webツール</a>
+        <a class="v3-nav__link" href="#screens">画面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">主な機能</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/notegrand/support/">サポート</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="コンサート・ローズウッド／ミッドナイト・エボニー切替" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
@@ -151,21 +158,35 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="badge badge--brass">まもなく配信 · TestFlight · 6言語</span>
-          <span class="badge badge--felt">Web Audioピアノ・マイク不要</span>
-          <span class="badge badge--ivory">6言語音名・ドイツ式H対応</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="notegrand">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/notegrand-192.png" alt="NoteGrand app icon" width="192" height="192" fetchpriority="high" />
+          <h1>NoteGrand</h1>
+          <p class="v3-app-hero__lead">ト音・ヘ音記号の譜読みから12音程、三和音・七の和音の聴音まで縦画面の片手鍵盤で練習できます。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Webツールを開く</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/notegrand/support/">TestFlight・サポート</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6言語</p>
         </div>
-        <h1>ローズウッド＆アイボリー鍵盤で鍛える譜読み・聴音スタジオ。</h1>
-        <p class="lead">ブラウザ内蔵のWeb Audioグランドピアノ音源、精密SVG五線譜、1オクターブ立体鍵盤で1分5問の譜読み・音程・和音聴音診断を今すぐ実行できます。マイク許可不要・オフライン動作で、ドイツ式Hを含む6言語音名切替と9:16成績カードPNG保存に対応します。</p>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/notegrand-s1.webp" alt="NoteGrand main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="demo-section" aria-label="NoteGrand 1分5問 Web Audio 譜読み・音程・和音聴音診断">
-      <div class="container">
-        <div id="notegrand-demo" class="concert-shell" data-lang="ja">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">インタラクティブWebツール</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="notegrand-demo" class="concert-shell" data-lang="ja">
           <div class="baton-bar">
             <div class="baton-meta">
               <span class="baton-title">1分5問 Web Audio 譜読み・音程・和音診断</span>
@@ -261,66 +282,95 @@
 
           <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section--border" aria-labelledby="geo-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="geo-heading">NoteGrand（ノートグランド）とは？</h2>
-          <p>NoteGrand（com.devluce.notegrand）は、iOS・Android向けのオフライン五線譜譜読み・12音程聴音・3＆7和音聴音トレーニングスタジオです。コンサート・ローズウッドのフレームと純白SVG五線譜（ト音・ヘ音・大譜表・加線・臨時記号・調号最大4個）の下部に、縦持ち片手で弾きやすいフル幅1オクターブ立体ピアノ鍵盤（黒鍵優先ヒット判定・C3〜C5自動オクターブ追従）を配置。Grade 1〜8の決定論音楽理論エンジンと0msポリフォニック音源（A4 440/442Hz・グランド／ウォームEP／バロック・ハープシコード）、ドレミ・C-D-E・ドイツ伝統H表記を含む6言語音名切替、毎日10問コンサート、弱点ヒートマップ、インタラクティブ図鑑、ローカルJSONバックアップ、9:16成績カード保存を備え、アカウント・マイク許可・演奏中広告ゼロで集中できます。</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">NoteGrand の実画面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--4">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/notegrand-s1.webp" alt="NoteGrand — 五線譜の譜読みと1オクターブ鍵盤" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">五線譜の譜読みと1オクターブ鍵盤</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/notegrand-s2.webp" alt="NoteGrand — 旋律・和声音程の聴音トレーニング" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">旋律・和声音程の聴音トレーニング</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/notegrand-s3.webp" alt="NoteGrand — リサイタル成績表と1タップ再聴" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">リサイタル成績表と1タップ再聴</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/notegrand-s4.webp" alt="NoteGrand — 音程・和音サウンド図鑑" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">音程・和音サウンド図鑑</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">主な機能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>縦画面フル幅の1オクターブ鍵盤</h3>
+            <p>横向きにせず広い鍵盤で弾け、出題音域に合わせてC3〜C5オクターブへ自動で切り替わります。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>譜読み・音程・和音の3練習室</h3>
+            <p>鮮明な五線譜の譜読み、短2度〜完全8度の音程聴音、三和音・七の和音アルペジオ再生を統合しました。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>6言語の音名表記と3音色</h3>
+            <p>ドレミ、C-D-E、ドイツ式H表記や440/442Hz基準音、グランド・EP・ハープシコード音色を切り替えられます。</p>
+          </article>
         </div>
 
-        <div class="app-bridge">
-          <p>1分5問診断完了！アプリ版 NoteGrand で Grade 1〜8 の譜読み、12音程・3＆7和音聴音、毎日10問コンサート、弱点ヒートマップ、音程・和音サウンド図鑑をオフラインで続けましょう。</p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--brass" href="/notegrand/support/">TestFlight・サポート</a>
-            <a class="btn" href="/notegrand/privacy/">プライバシーポリシー</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/numdraft/ja/">
+            <span class="v3-next-link__label">次のアプリ</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/numdraft-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>NumDraft</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/notegrand/privacy/">プライバシーポリシー</a>
+            <a href="/notegrand/support/">サポート</a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">1オクターブ立体鍵盤・3道場統合・6言語音名表記</h2>
-        <div class="feat-grid">
-          <article class="feat-card">
-            <div class="feat-card__kicker">01 / 1オクターブ立体鍵盤</div>
-            <h3>縦持ち片手フル幅鍵盤＆自動オクターブ追従</h3>
-            <p>横画面強制なしで7白鍵＋黒鍵優先判定の5黒鍵を画面下部に配置。出題音域に合わせてC3・C4・C5へ自動追従し、設定で1.5オクターブへも切替可能です。</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">02 / 譜読み・音程・和音の3道場</div>
-            <h3>精密SVG五線譜と耳・楽譜・鍵盤の同時連動</h3>
-            <p>正確な異名同音スペリングによる五線譜譜読み、短2度〜完全8度の旋律・和声音程聴音、三和音・七の和音の同時再生＆アルペジオ分解を1つに統合しました。</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">03 / Web Audio &amp; 6言語音名</div>
-            <h3>A4 440/442Hz・3音色・ドイツ伝統H表記対応</h3>
-            <p>ドレミ、C-D-E、Do-Re-Mi、韓国語、ドイツ式H表記（B=シ♭、H=シ♮）を1タップ切替。グランド、ウォームEP、ハープシコードの3音色をオフラインで聴き比べられます。</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">04 / リサイタル成績表＆図鑑</div>
-            <h3>間違い1タップ再聴・弱点マップ・9:16 PNG</h3>
-            <p>成績表から間違えた音程・和音を1タップで再聴でき、12半音・12音程の弱点ヒートマップ、自動間違い復習キュー、サウンド図鑑、1080×1920成績カード保存に対応します。</p>
-          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">NoteGrand · DevLuce App Studio</div>
-          <p class="site-footer__tag">オフライン五線譜譜読み・音程・和音聴音スタジオ・1オクターブ立体鍵盤・6言語対応。</p>
+          <div class="v3-footer__brand">NoteGrand · DevLuce Studio</div>
+          <p class="v3-footer__tagline">1オクターブ立体ピアノ鍵盤で学ぶ五線譜の譜読み・音程・和音聴音。</p>
         </div>
-        <div class="site-footer__links">
-          <a href="/ja/">DevLuce Studio</a>
+        <div class="v3-footer__inline-links">
+          <a href="/ja/">スタジオハブ</a>
           <a href="/notegrand/privacy/">プライバシーポリシー</a>
-          <a href="/notegrand/support/">サポート・FAQ</a>
+          <a href="/notegrand/support/">サポート</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -337,13 +387,11 @@
           <a href="/notegrand/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. All rights reserved.</span>
-        <span>お問い合わせ: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/notegrand/notegrand-audio.js"></script>
   <script src="/notegrand/notegrand-ui.js"></script>
 </body>

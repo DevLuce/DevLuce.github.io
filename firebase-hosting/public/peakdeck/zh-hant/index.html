@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>PeakDeck — 單手直式三峰接龍（今日牌局試玩）</title>
   <meta name="description" content="在瀏覽器暢玩今日 100% 必有解公平三峰接龍！單手直式操作、免金幣愛心、6 種山峰牌陣、5 連擊萬用牌與四色花色。" />
-  <meta name="theme-color" content="#F5EFE6" />
+  <meta name="theme-color" content="#163024" />
   <link rel="canonical" href="https://devluce-studio.web.app/peakdeck/zh-hant/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/peakdeck/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/peakdeck/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/peakdeck/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -124,50 +125,62 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="peakdeck">
   <a class="skip-link" href="#main">跳至主要內容</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/peakdeck/zh-hant/">
-        <img class="brand__icon" src="/assets/icons/peakdeck-192.png" alt="PeakDeck icon" width="192" height="192" />
-        <span>PeakDeck</span>
-      </a>
-      <nav class="nav-links" aria-label="PeakDeck navigation">
-        <a href="/zh-hant/">工作室首頁</a>
-        <a href="/peakdeck/zh-hant/" aria-current="page">每日試玩</a>
-        <a href="/peakdeck/privacy/">隱私權</a>
-        <a href="/peakdeck/support/">支援</a>
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/zh-hant/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/peakdeck-192.png" alt="" width="192" height="192" />
+          <span>PeakDeck</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="PeakDeck navigation">
+        <a class="v3-nav__link" href="#workbench-tool">網頁工具</a>
+        <a class="v3-nav__link" href="#screens">實機畫面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">核心亮點</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/peakdeck/support/">支援</a>
+        
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container hero__grid">
-        <div>
-          <div class="status-row">
-            <span class="badge badge--terra">TestFlight 測試</span>
-            <span class="badge badge--sage">100% 必有解公平牌局</span>
-            <span class="badge">6 國語言 · 免金幣</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="peakdeck">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/peakdeck-192.png" alt="PeakDeck app icon" width="192" height="192" fetchpriority="high" />
+          <h1>PeakDeck</h1>
+          <p class="v3-app-hero__lead">專為單手直拿打造的 6 種 7 列峰形牌局，搭配 5 連擊萬用牌與四色花色辨識。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">開啟網頁工具</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/peakdeck/support/">TestFlight 與支援</a>
           </div>
-          <h1>單手直式三峰接龍 — 免金幣、100% 必有解。</h1>
-          <p class="lead">PeakDeck 是一款專為單手直式操作打造的 離線三峰接龍。每一局皆以決定論 xoshiro128** 演算法生成並通過求解器驗證，不使用萬用牌也能 100% 順利通關。</p>
-          <ul class="pill-list">
-            <li>直式 7 欄山峰（6 種牌陣）</li>
-            <li>100% 必有解驗證牌局</li>
-            <li>5 連擊萬用牌</li>
-            <li>四色花色清晰輔助</li>
-            <li>6 國語言 · 100% 離線</li>
-          </ul>
-          <p class="lead">今日網頁試玩規則：點擊比棄牌堆數字大 1 或小 1 的亮框卡牌（A 與 K 可循環相連）。不抽底牌連續消除 5 張即可獲得 1 張萬用牌，每局標配 3 次復原。</p>
-          <div class="btn-group">
-            <a class="btn btn--primary" href="/peakdeck/support/#launch">測試與上架狀態</a>
-            <a class="btn btn--secondary" href="/peakdeck/privacy/">隱私權政策</a>
-          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 國語言</p>
         </div>
 
-        <section id="peakdeck-demo" class="demo-shell" data-lang="zh-hant" aria-label="PeakDeck 今日公平三峰接龍網頁試玩">
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/peakdeck-s1.webp" alt="PeakDeck main interface" width="460" height="996" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">瀏覽器互動工具</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<section id="peakdeck-demo" class="demo-shell" data-lang="zh-hant" aria-label="PeakDeck 今日公平三峰接龍網頁試玩">
           <div class="demo-hud">
             <span id="daily-title">今日公平種子</span>
             <span id="score-readout" class="tabular">分數 0</span>
@@ -206,33 +219,89 @@
 
           <div id="status-msg" class="status-msg" role="status"></div>
         </section>
+        </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="peakdeck-highlights">
-      <div class="container">
-        <h2 id="peakdeck-highlights">為什麼在 PeakDeck 玩直式三峰接龍更順手</h2>
-        <div class="feature-ledger">
-          <div class="feature-row"><h3>6 種立體 7 欄直式山峰牌陣</h3><p>輪替挑戰 Three Peaks、Twin Arch、Cascade Crown、Canyon Ridge、Sun Spire 與 Diamond Crest，大角標直式卡片單手輕鬆點擊。</p></div>
-          <div class="feature-row"><h3>數學驗證 100% 必有解公平種子</h3><p>每個關卡與每日種子開局前皆由獨立求解器驗證，徹底告別無解卡關洗牌。</p></div>
-          <div class="feature-row"><h3>5 連擊萬用牌與 3 次復原</h3><p>不抽底牌連續消除 5 張自動充能 1 張萬用牌（上限 2 張），每局並附 3 次復原。</p></div>
-          <div class="feature-row"><h3>離線・JSON 備份</h3><p>免金幣、免愛心、免登入。僅由全齡安全（G 級）Google AdMob 支持，支援本機 SQLite 與 JSON 備份還原。</p></div>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">PeakDeck 實機畫面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/peakdeck-s1.webp" alt="PeakDeck — 直式三峰接龍牌桌" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">直式三峰接龍牌桌</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/peakdeck-s2.webp" alt="PeakDeck — 5 連擊萬用牌消除" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">5 連擊萬用牌消除</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/peakdeck-s3.webp" alt="PeakDeck — 每日通關分享海報" width="460" height="818" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">每日通關分享海報</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">核心功能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>保證可解的公平牌局</h3>
+            <p>開局前皆經過解題驗證，每一手選擇都講究策略與節奏。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>單手直式與四色花色</h3>
+            <p>6 種精雕 7 列峰形搭配四色清晰花色，單指點選順手不費力。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>5 連擊萬用牌與三次回退</h3>
+            <p>累積五連消解鎖萬用牌，並提供每局三次撤銷調整關鍵順序。</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/loadrack/zh-hant/">
+            <span class="v3-next-link__label">下一款 App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/loadrack-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>LoadRack</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/peakdeck/privacy/">隱私權政策</a>
+            <a href="/peakdeck/support/">支援</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">PeakDeck by DevLuce</div>
-          <p style="margin:6px 0 0;">單手直式三峰接龍單人紙牌 · 100% 必有解公平牌局。</p>
+          <div class="v3-footer__brand">PeakDeck · DevLuce Studio</div>
+          <p class="v3-footer__tagline">單手直式三峰接龍，每日提供保證可解的公平牌局。</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/zh-hant/">工作室首頁</a>
           <a href="/peakdeck/privacy/">隱私權政策</a>
           <a href="/peakdeck/support/">支援</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -249,9 +318,8 @@
           <span class="is-active" aria-current="page" data-lang-current="zh-hant">繁體中文</span>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. 保留所有權利。</span>
-        <span>聯絡支援: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>

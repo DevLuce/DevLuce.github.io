@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>NumDraft — 登録不要・2分 非言語 適性検査5問診断＆計算メモ</title>
   <meta name="description" content="会員登録なし・営業電話ゼロ！ブラウザで今すぐ2分5問の非言語・数的推理テストを体験。画面に書ける手書き計算メモと即時上位%・平均秒数判定付。" />
-  <meta name="theme-color" content="#F3F6F9" />
+  <meta name="theme-color" content="#FFFFFF" />
   <link rel="canonical" href="https://devluce-studio.web.app/numdraft/ja/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/numdraft/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/numdraft/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/numdraft/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -128,22 +129,28 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="numdraft">
   <a class="skip-link" href="#main">本文へスキップ</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/numdraft/ja/">
-        <img class="brand__icon" src="/assets/icons/numdraft-192.png" alt="NumDraft icon" width="192" height="192" fetchpriority="high" />
-        <span>NumDraft</span>
-        <span class="brand__tag">QUANT</span>
-      </a>
-      <nav class="nav-links" aria-label="NumDraft navigation">
-        <a href="/ja/">スタジオハブ</a>
-        <a href="/numdraft/ja/" aria-current="page">2分5問診断</a>
-        <a href="/numdraft/privacy/">プライバシー</a>
-        <a href="/numdraft/support/">サポート</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="製図ライト／夜間青写真ダークテーマ切替" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ja/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/numdraft-192.png" alt="" width="192" height="192" />
+          <span>NumDraft</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="NumDraft navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Webツール</a>
+        <a class="v3-nav__link" href="#screens">画面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">主な機能</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/numdraft/support/">サポート</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="製図ライト／夜間青写真ダークテーマ切替" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
@@ -151,21 +158,35 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="badge badge--prussian">まもなく配信 · TestFlight · 6言語</span>
-          <span class="badge badge--signal">画面手書き計算メモ・35%ゴースト</span>
-          <span class="badge badge--teal">オフライン・端末内完結</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="numdraft">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/numdraft-192.png" alt="NumDraft app icon" width="192" height="192" fetchpriority="high" />
+          <h1>NumDraft</h1>
+          <p class="v3-app-hero__lead">割合・速さ・確率や4×3データ表の上に直接途中式を書きながら、実戦的な解答スピードを鍛えます。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Webツールを開く</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/numdraft/support/">TestFlight・サポート</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6言語</p>
         </div>
-        <h1>登録不要・営業電話ゼロ。画面に書ける非言語ドリル。</h1>
-        <p class="lead">会員登録も電話番号も不要で、ブラウザから今すぐ2分5問の非言語・資料解釈テストを体験！アプリと完全同一のmulberry32数学エンジン、問題や4×3データ表の上に直接書ける半透明「手書き計算メモ」（閉じた後も35%のゴーストインクが残存）、60秒精密ルーラーペース計、9:16成績カードPNG保存まで体験できます。</p>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/numdraft-s1.webp" alt="NumDraft main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="demo-section" aria-label="NumDraft 2分5問 非言語・数的推理 適性診断＆手書き計算メモ">
-      <div class="container">
-        <div id="numdraft-demo" class="desk-shell" data-lang="ja">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">インタラクティブWebツール</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="numdraft-demo" class="desk-shell" data-lang="ja">
           <div class="desk-topbar">
             <div class="desk-meta">
               <span class="desk-title">2分5問 スピード非言語・資料解釈診断</span>
@@ -260,66 +281,89 @@
 
           <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section--border" aria-labelledby="geo-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="geo-heading">NumDraft（ナムドラフト）とは？</h2>
-          <p>NumDraft（com.devluce.numdraft）は、会員登録なし・電話番号不要・営業電話ゼロ・課金なしのオフライン完結の非言語・数的推理・資料解釈の適性検査対策アプリ（iOS・Android）です。10分野×32パターンの決定論数学エンジン（mulberry32）が毎問すべて自動検算済みの問題と3段階公式解説を無限生成するため、誤植ゼロ・問題枯渇ゼロを実現します。問題文や4×3データ表の上に指で直接途中式を書ける半透明「1タップ計算メモ」（3色ペン・閉じた後も35%残るゴーストインク機能）、60秒精密ルーラーペースバー、毎日同シード10問チャレンジ、10分野弱点ヒートマップ、自動間違い復習キュー、9:16成績カード保存を搭載し、解答中のバナー・強制広告ゼロで集中して学習できます。</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">NumDraft の実画面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/numdraft-s1.webp" alt="NumDraft — 製図スタイルの非言語演習画面" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">製図スタイルの非言語演習画面</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/numdraft-s2.webp" alt="NumDraft — 表の上に直接書ける半透明計算メモ" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">表の上に直接書ける半透明計算メモ</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/numdraft-s3.webp" alt="NumDraft — 平均秒数と弱点分析レポート" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">平均秒数と弱点分析レポート</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">主な機能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>1タップ半透明の手書きメモ</h3>
+            <p>問題文や4×3表の上に3色ペンで計算式を書き、閉じた後も薄く残る筆跡を見ながら解答できます。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>10分野の数的推理と資料解釈</h3>
+            <p>割合、速さ、仕事算、損益、確率、数列、資料解釈まで3段階の公式解説付きで繰り返し演習できます。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>60秒ルーラーと弱点マップ</h3>
+            <p>60秒ペース計で解答速度を体感し、苦手な分野と間違えた問題を自動で復習キューへまとめます。</p>
+          </article>
         </div>
 
-        <div class="app-bridge">
-          <p>2分5問診断完了！アプリ版 NumDraft なら、会員登録なし・営業電話ゼロで10分野×32パターンの無限演習、毎日10問チャレンジ、弱点ヒートマップ、自動間違い復習キュー、10大公式図鑑までオフラインでじっくり演習できます。</p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--prussian" href="/numdraft/support/">TestFlight・サポート</a>
-            <a class="btn" href="/numdraft/privacy/">プライバシーポリシー</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/akefuda/ja/">
+            <span class="v3-next-link__label">次のアプリ</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/akefuda-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>AkeFuda</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/numdraft/privacy/">プライバシーポリシー</a>
+            <a href="/numdraft/support/">サポート</a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">1タップ手書き計算メモ・誤植ゼロ数学エンジン・60秒ルーラーペース計</h2>
-        <div class="feat-grid">
-          <article class="feat-card">
-            <div class="feat-card__kicker">01 / 半透明手書き計算メモ</div>
-            <h3>問題や4×3データ表の上に直接書けて35%残存</h3>
-            <p>ボタン1タップで問題文・表の上に滑らかな半透明メモ層を展開。3色ペン（グラファイト・プルシアンブルー・シグナルオレンジ）で途中式を書き、閉じた後も35%ゴーストインクを見ながら5択を即タップできます。</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">02 / 決定論数学無限エンジン</div>
-            <h3>10分野×32パターン×全問自動検算で誤植ゼロ</h3>
-            <p>割合・速さ（調和平均）・仕事算・損益算・確率・濃度・数列・集合推論・4×3資料解釈・概算の全問をプログラム検算し、ひっかけ選択肢4つと3段階公式解説を無限生成します。</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">03 / 60秒ルーラー＆弱点マップ</div>
-            <h3>強制終了なしで実戦速度を養成＆自動復習キュー</h3>
-            <p>60秒精密ルーラーペースバーでスピード感覚を鍛え、10分野弱点ヒートマップと自動間違い復習キューで苦手分野だけを最短克服できます。</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">04 / 毎日10問＆9:16成績カード</div>
-            <h3>世界共通シード毎日10問・10大公式図鑑・バックアップ</h3>
-            <p>毎日同シード10問チャレンジ（スタンプカレンダー）、10秒時短暗算公式図鑑、製図ライト／青写真ダーク2テーマ、1080×1920模擬成績カードPNG保存とJSONバックアップに対応します。</p>
-          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">NumDraft · DevLuce App Studio</div>
-          <p class="site-footer__tag">スイス製図デザイン非言語・適性検査ドリル・1タップ手書き計算メモ・オフライン。</p>
+          <div class="v3-footer__brand">NumDraft · DevLuce Studio</div>
+          <p class="v3-footer__tagline">画面に書ける計算メモ付きの非言語・資料解釈ドリル。</p>
         </div>
-        <div class="site-footer__links">
-          <a href="/ja/">DevLuce Studio</a>
+        <div class="v3-footer__inline-links">
+          <a href="/ja/">スタジオハブ</a>
           <a href="/numdraft/privacy/">プライバシーポリシー</a>
-          <a href="/numdraft/support/">サポート・FAQ</a>
+          <a href="/numdraft/support/">サポート</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -336,13 +380,11 @@
           <a href="/numdraft/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. All rights reserved.</span>
-        <span>お問い合わせ: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/numdraft/numdraft-engine.js"></script>
   <script src="/numdraft/numdraft-ui.js"></script>
 </body>

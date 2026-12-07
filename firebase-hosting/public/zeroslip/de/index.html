@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>ZeroSlip — offline No-Buy Spar-Beleg &amp; 24h Tresor</title>
   <meta name="description" content="Drucke einen Thermobeleg für alles, was du nicht gekauft hast. 1-Tap Check-in, 24h-Kaufpause-Tresor, Heatmap &amp; ohne Bankkonto –." />
-  <meta name="theme-color" content="#F4F6F4" />
+  <meta name="theme-color" content="#EEF3EE" />
   <link rel="canonical" href="https://devluce-studio.web.app/zeroslip/de/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/zeroslip/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/zeroslip/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/zeroslip/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -112,271 +113,135 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="zeroslip">
   <a class="skip-link" href="#main">Zum Inhalt springen</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/zeroslip/de/">
-        <img class="brand__icon" src="/zeroslip/images/favicon.png" alt="" width="32" height="32" />
-        <span>ZeroSlip</span>
-      </a>
-      <nav class="nav-links" aria-label="ZeroSlip navigation">
-        <a href="/de/">Studio-Hub</a>
-        <a href="#receipt-demo">Beleg</a>
-        <a href="#features">Funktionen</a>
-        <a href="#screenshots">Screenshots</a>
-        <a href="#faq">FAQ</a>
-        <a href="/zeroslip/privacy/">Datenschutz</a>
-        <a href="/zeroslip/support/">Support</a>
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/de/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/zeroslip-192.png" alt="" width="192" height="192" />
+          <span>ZeroSlip</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="ZeroSlip navigation">
+        
+        <a class="v3-nav__link" href="#screens">Screens</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funktionen</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/zeroslip/support/">Support</a>
+        
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <div id="challenge-root" aria-live="polite"></div>
-
-    <section class="hero">
-      <div class="container hero__grid">
-        <div>
-          <div class="hero__app-lockup">
-            <img class="hero__icon" src="/zeroslip/images/icon-192.png" alt="ZeroSlip — No-Buy Spar-Beleg" width="192" height="192" fetchpriority="high" />
-            <div>
-              <div class="hero__meta-title">ZeroSlip — No-Buy Spar-Beleg</div>
-              <div class="hero__meta-sub">Von DevLuce · iOS 15.1+ &amp; Android 10+ · com.devluce.zeroslip</div>
-            </div>
+    <div id="challenge-root" class="v3-challenge-root" aria-live="polite"></div>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="zeroslip">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/zeroslip-192.png" alt="ZeroSlip app icon" width="192" height="192" fetchpriority="high" />
+          <h1>ZeroSlip</h1>
+          <p class="v3-app-hero__lead">Drucke einen Thermobon für jeden übersprungenen Impulskauf, parke Wünsche 24 Stunden lang und spare ohne Bankverbindung.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="/zeroslip/support/">TestFlight &amp; Support</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="#screens">Screens ansehen</a>
           </div>
-
-          <h1>Drucke einen Beleg für alles, was du nicht gekauft hast.</h1>
-          <p class="lead">Verwandle vermiedene Impulskäufe in einen greifbaren Thermobeleg. 10-Sekunden-Vorlagen, 24-Stunden-Kaufpause-Tresor und schuldgefühlsfreie Heatmap – 100 % ohne Bankverbindung.</p>
-
-          <div class="pill-row">
-            <span class="pill pill--ink">TestFlight · iOS / Android</span>
-            <span class="pill pill--sage">Ohne Bank · 100 % Lokal</span>
-            <span class="pill pill--vermilion">offline · Keine Paywalls</span>
-            <span class="pill">4 Ausnahmetage / Mo</span>
-          </div>
-
-          <div id="download" class="btn-group">
-            <a class="btn btn--primary" href="/zeroslip/support/#launch">App Store (TestFlight)</a>
-            <a class="btn btn--secondary" href="/zeroslip/support/#launch">Google Play (Bald verfügbar)</a>
-          </div>
-
-          <p class="launch-note">ZeroSlip (com.devluce.zeroslip) startet bald auf TestFlight, im App Store und bei Google Play. 100 % ohne Bezahlschranken, finanziert durch dezentes Google AdMob.</p>
+          <p class="v3-app-hero__meta">iOS · Android · 6 Sprachen</p>
         </div>
 
-        <div class="hero__visual">
-          <div class="hero__phone-frame">
-            <img src="/zeroslip/images/shot-en-01.webp" alt="ZeroSlip screenshot 1" width="540" height="1174" fetchpriority="high" />
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/zeroslip-s1.webp" alt="ZeroSlip main interface" width="460" height="996" loading="eager" fetchpriority="high" decoding="async" />
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--tight" aria-labelledby="geo-direct-answer">
-      <div class="container">
-        <div class="geo-answer">
-          <h2 id="geo-direct-answer">Was ist ZeroSlip?</h2>
-          <p>ZeroSlip (com.devluce.zeroslip) ist ein No-Buy- und Impulskauf-Tracker für iOS und Android ohne Bankverbindung, ohne Konto und ohne Bezahlschranken. Erfasse gesparte Käufe mit 1 Tipp, parke Wünsche 24 Stunden im Tresor mit lokaler Erinnerung und nutze 4 Ausnahmetage pro Monat.</p>
-          <p>Drucke einen gezackten Thermobeleg samt zinnoberrotem SKIPPED-Stempel als 9:16-PNG, Textbeleg oder kontofreien Freunde-Challenge-Link (?s=184.50&amp;d=14&amp;c=USD). Alle Daten bleiben zu 100 % lokal in SQLite mit JSON/CSV-Backup.</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Einblick in ZeroSlip</h2>
         </div>
-
-        <div class="stats-strip">
-          <div class="stat-box"><div class="stat-box__val stat-box__val--sage">0%</div><div class="stat-box__label">Ohne Bankkonto · 100 % SQLite</div></div>
-          <div class="stat-box"><div class="stat-box__val">24 Std.</div><div class="stat-box__label">Kaufpause-Tresor mit Erinnerung</div></div>
-          <div class="stat-box"><div class="stat-box__val stat-box__val--vermilion">4 / Mo</div><div class="stat-box__label">Ausnahmetage ohne Schuld</div></div>
-          <div class="stat-box"><div class="stat-box__val">$0</div><div class="stat-box__label">offline · ohne Paywalls</div></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="receipt-demo" class="section section--border" aria-labelledby="receipt-heading">
-      <div class="container receipt-split">
-        <div>
-          <h2 id="receipt-heading">Mach dein nicht ausgegebenes Geld sichtbar.</h2>
-          <p class="lead">Wer nicht kauft, hält meist nichts in der Hand. ZeroSlip macht Verzicht als teilbaren Thermobeleg mit SKIPPED-Stempel greifbar.</p>
-          <div class="card-grid" style="margin-top: 20px;">
-            <div class="card">
-              <span class="card__tag">Schritt 1 · 10 Sek.</span>
-              <h3>Schnellvorlage Antippen oder Betrag Eingeben</h3>
-              <p>Schließe den Warenkorb und tippe Kaffee ($6.50), Lieferdienst ($22), Impulskauf ($45), Fahrt ($18) oder Snacks ($8).</p>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/zeroslip-s1.webp" alt="ZeroSlip — Thermobon-Übersicht" width="460" height="996" loading="lazy" decoding="async" />
             </div>
-            <div class="card">
-              <span class="card__tag card__tag--vermilion">Schritt 2 · 24h Abkühlphase</span>
-              <h3>Wünsche in den 24-Stunden-Tresor legen</h3>
-              <p>Unsicher vor dem Kauf? Parke den Artikel 24 Stunden und entscheide nach der lokalen Erinnerung mit klarem Kopf.</p>
+            <figcaption class="v3-screen-card__cap">Thermobon-Übersicht</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/zeroslip-s2.webp" alt="ZeroSlip — 10-Sekunden-Schnellwahl" width="460" height="996" loading="lazy" decoding="async" />
             </div>
-            <div class="card">
-              <span class="card__tag card__tag--ink">Schritt 3 · Teilen &amp; Duell</span>
-              <h3>9:16-PNG, Textbeleg oder Challenge-Link</h3>
-              <p>Drucke Klassik-Thermopapier (oder alle 8 Papier-Themes per optionalem Clip) und fordere Freunde kontofrei heraus.</p>
+            <figcaption class="v3-screen-card__cap">10-Sekunden-Schnellwahl</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/zeroslip-s3.webp" alt="ZeroSlip — Teilbarer Spar-Thermobon" width="460" height="818" loading="lazy" decoding="async" />
             </div>
-          </div>
-        </div>
-
-        <div class="printer-shell" role="region" aria-label="NO-BUY SPAR-BELEG">
-          <div class="printer-slot">
-            <div class="printer-slot__bar">
-              <span><span class="printer-slot__led" aria-hidden="true"></span>ZEROSLIP THERMAL v1.0</span>
-              <span class="tabular">14 TAGE</span>
-            </div>
-            <div class="printer-slot__slit" aria-hidden="true"></div>
-          </div>
-          <div class="thermal-paper">
-            <div class="thermal-paper__head">
-              <div class="thermal-paper__title">NO-BUY SPAR-BELEG</div>
-              <div class="thermal-paper__meta">#NoBuy2027 · LOKALES BUCH</div>
-            </div>
-            <ul class="thermal-paper__rows tabular">
-              <li><span>Impuls-Warenkorb</span><span>$45.00</span></li>
-              <li><span>Später Lieferdienst</span><span>$22.00</span></li>
-              <li><span>Fahrt Gespart</span><span>$18.00</span></li>
-              <li><span>Latte &amp; Gebäck</span><span>$6.50</span></li>
-              <li><span>+ 11 weitere Erfolge</span><span>$93.00</span></li>
-            </ul>
-            <div class="thermal-paper__total tabular">
-              <span>GESAMT GESPART</span>
-              <span>$184.50</span>
-            </div>
-            <div class="thermal-paper__defense tabular">
-              <span>ABWEHRQUOTE</span>
-              <span>86% (12/14T)</span>
-            </div>
-            <div class="thermal-stamp" aria-label="SKIPPED">SKIPPED</div>
-            <div class="thermal-heatmap">
-              <div class="thermal-heatmap__label">
-                <span>ANTI-STREAK-HEATMAP</span>
-                <span>AUSNAHME 3/4</span>
-              </div>
-              <div class="mini-heatmap" aria-hidden="true">
-                <span class="hm-cell hm-cell--ok"></span>
-                <span class="hm-cell hm-cell--hi"></span>
-                <span class="hm-cell hm-cell--ok"></span>
-                <span class="hm-cell hm-cell--grace"></span>
-                <span class="hm-cell hm-cell--ok"></span>
-                <span class="hm-cell hm-cell--hi"></span>
-                <span class="hm-cell hm-cell--ok"></span>
-                <span class="hm-cell hm-cell--ok"></span>
-                <span class="hm-cell hm-cell--hi"></span>
-                <span class="hm-cell hm-cell--ok"></span>
-                <span class="hm-cell hm-cell--ok"></span>
-                <span class="hm-cell hm-cell--hi"></span>
-                <span class="hm-cell hm-cell--ok"></span>
-                <span class="hm-cell hm-cell--hi"></span>
-              </div>
-            </div>
-          </div>
+            <figcaption class="v3-screen-card__cap">Teilbarer Spar-Thermobon</figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <section id="features" class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="features-heading">Gemacht für echte #NoBuy2027-Ausdauer</h2>
-          <p>Ohne Bank-Login-Sorge und ohne Frust durch Null-Reset an nötigen Einkaufstagen.</p>
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Kernfunktionen</h2>
         </div>
-
-        <div class="card-grid card-grid--4">
-          <article class="card">
-            <span class="card__tag">10 Sekunden</span>
-            <h3>1-Tap Schnellvorlagen</h3>
-            <p>Ohne komplizierte Budgets: Tippe eine Vorlage oder einen Betrag an und sieh dein Erspartes sofort steigen.</p>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Thermobon in 10 Sekunden</h3>
+            <p>Halte übersprungene Snacks oder Spontankäufe per Tipp fest und sieh deine Ersparnis wachsen.</p>
           </article>
-          <article class="card">
-            <span class="card__tag card__tag--vermilion">Impulsbremse</span>
-            <h3>24-Stunden-Kaufpause-Tresor</h3>
-            <p>Lege nächtliche Kaufimpulse in den Tresor (3 Slots, weitere optional per Clip) und entscheide nach 24h in Ruhe.</p>
+          <article class="v3-feature-col">
+            <h3>24-Stunden-Impulstresor</h3>
+            <p>Lege Versuchungen für 24 Stunden ab und kaufe nur, was am nächsten Tag noch sinnvoll ist.</p>
           </article>
-          <article class="card">
-            <span class="card__tag">Ohne Schuldgefühle</span>
-            <h3>7-Zeilen-Heatmap &amp; 4 Ausnahmetage</h3>
-            <p>Checke täglich mit 1 Tipp ein. 4 Ausnahmetage pro Monat schützen deine Abwehrquote (%) bei unvermeidbaren Ausgaben.</p>
-          </article>
-          <article class="card">
-            <span class="card__tag card__tag--ink">Privat &amp; offline</span>
-            <h3>Lokales SQLite &amp; JSON/CSV-Export</h3>
-            <p>Kein Konto, keine Bankverbindung, kein Cloud-Upload. Tracking, Statistiken, Wrapped und JSON/CSV-Backup sind 100 % .</p>
+          <article class="v3-feature-col">
+            <h3>Ohne Bankverknüpfung</h3>
+            <p>Vier monatliche Pausentage in der Heatmap und 100 % lokale Einträge ohne Kontozugang.</p>
           </article>
         </div>
-      </div>
-    </section>
 
-    <section id="screenshots" class="section section--border" aria-labelledby="screenshots-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="screenshots-heading">Einblick in ZeroSlip</h2>
-          <p>Warmes Thermopapier, Salbeigrün und zinnoberroter SKIPPED-Stempel.</p>
-        </div>
-
-        <div class="gallery">
-          <figure class="shot-card">
-            <img src="/zeroslip/images/shot-en-01.webp" alt="ZeroSlip screenshot 1" width="540" height="1174" loading="lazy" />
-            <figcaption>1. Thermobeleg: Gezackter Spar-Beleg mit haptischem Feedback.</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="/zeroslip/images/shot-en-02.webp" alt="ZeroSlip screenshot 2" width="540" height="1174" loading="lazy" />
-            <figcaption>2. 24h-Tresor: Vor dem Kauf 24 Stunden abkühlen lassen.</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="/zeroslip/images/shot-en-03.webp" alt="ZeroSlip screenshot 3" width="540" height="1174" loading="lazy" />
-            <figcaption>3. Anti-Streak-Heatmap: 4 Ausnahmetage schützen deine Abwehrquote.</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="/zeroslip/images/shot-en-04.webp" alt="ZeroSlip screenshot 4" width="540" height="1174" loading="lazy" />
-            <figcaption>4. 10-Sek-Vorlagen: Mit 1 Tipp lokal ohne Bank erfassen.</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="/zeroslip/images/shot-en-05.webp" alt="ZeroSlip screenshot 5" width="540" height="1174" loading="lazy" />
-            <figcaption>5. 8 Papier-Themes: 9:16-PNGs, Duelle &amp; optionale Clips.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section id="faq" class="section section--border" aria-labelledby="faq-heading">
-      <div class="container container--prose">
-        <div class="section-header">
-          <h2 id="faq-heading">Häufige Fragen</h2>
-          <p>Klare Antworten zu Datenschutz, lokalem Speicher und Challenge-Links.</p>
-        </div>
-
-        <div class="faq-list">
-          <article class="faq-item"><h3>Muss ich mein Bankkonto oder meine Karte verknüpfen?</h3><p>Nein. ZeroSlip benötigt weder Login noch Bank- oder Kartenanbindung. Alle Einträge bleiben zu 100 % lokal in zeroslip.db.</p></article>
-          <article class="faq-item"><h3>Ist ZeroSlip komplett ?</h3><p>Ja, offline ohne Bezahlschranken. Tracking, Heatmap, 4 Ausnahmetage, 3 Tresor-Slots, Statistiken und JSON/CSV-Backup sind; weitere Themes und Slots sind optional per Clip freischaltbar.</p></article>
-          <article class="faq-item"><h3>Was ist bei unvermeidbaren Einkäufen?</h3><p>Du hast 4 Ausnahmetage (Grace Passes) pro Monat, damit Einkäufe oder Medizin deinen Fortschritt nicht auf null setzen.</p></article>
-          <article class="faq-item"><h3>Enthalten Freunde-Links persönliche Artikelnamen?</h3><p>Nein. ?s=184.50&amp;d=14&amp;c=USD überträgt nur Betrag und Tage – ohne Artikelnamen oder Cloud-Konten.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--tight">
-      <div class="container">
-        <div class="cta-band">
-          <div>
-            <h2>Bereit für deinen ersten No-Buy-Beleg?</h2>
-            <p>ZeroSlip (com.devluce.zeroslip) kommt bald für TestFlight, App Store und Google Play. Ohne Bank, offline.</p>
-          </div>
-          <div class="btn-group">
-            <a class="btn btn--sage-bright" href="/zeroslip/support/#launch">Start- &amp; TestFlight-Status</a>
-            <a class="btn btn--ink-ghost" href="/zeroslip/privacy/">Datenschutz lesen</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/crowngrid/de/">
+            <span class="v3-next-link__label">Nächste App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/crowngrid-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>CrownGrid</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/zeroslip/privacy/">Datenschutzerklärung</a>
+            <a href="/zeroslip/support/">Support</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <span class="site-footer__brand">ZeroSlip by DevLuce</span>
-          <p style="margin-top: 6px; margin-bottom: 0;">No-Buy Spar-Beleg · 24h Tresor · Ohne Bankkonto · offline.</p>
+          <div class="v3-footer__brand">ZeroSlip · DevLuce Studio</div>
+          <p class="v3-footer__tagline">Thermobon-Tagebuch für gesparte Impulskäufe und 24-Stunden-Bedenktresor.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/de/">Studio-Hub</a>
           <a href="/zeroslip/privacy/">Datenschutzerklärung</a>
-          <a href="/zeroslip/support/">Support &amp; FAQ</a>
+          <a href="/zeroslip/support/">Support</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -393,13 +258,11 @@
           <a href="/zeroslip/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. Alle Rechte vorbehalten.</span>
-        <span>Kontakt: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/zeroslip/challenge.js" defer></script>
 </body>
 </html>

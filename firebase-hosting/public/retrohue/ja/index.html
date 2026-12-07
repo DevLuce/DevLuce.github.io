@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>RetroHue — レトロフィルターカメラ＆1タップ写真加工ツール</title>
   <meta name="description" content="サーバー送信0バイトのブラウザ上でレトロフィルター・粒子・光漏れ・'98日付スタンプを体験。60fpsリアルタイム撮影＆アルバム1タップ加工アプリRetroHue。" />
-  <meta name="theme-color" content="#14110F" />
+  <meta name="theme-color" content="#0B0B0D" />
   <link rel="canonical" href="https://devluce-studio.web.app/retrohue/ja/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/" />
@@ -34,8 +34,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/retrohue/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -66,56 +67,64 @@
   }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="retrohue">
   <a class="skip-link" href="#main">本文へスキップ</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/retrohue/ja/">
-        <img class="brand__icon" src="/assets/icons/retrohue-192.png" alt="RetroHue アイコン" width="192" height="192" />
-        <span>RetroHue</span>
-      </a>
-      <nav class="nav-links" aria-label="RetroHue ナビゲーション">
-        <a href="/ja/">スタジオハブ</a>
-        <a href="/retrohue/ja/" aria-current="page">1タップ加工</a>
-        <a href="/retrohue/privacy/">Privacy</a>
-        <a href="/retrohue/support/">Support</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="テーマ切替" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ja/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/retrohue-192.png" alt="" width="192" height="192" />
+          <span>RetroHue</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="RetroHue navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Webツール</a>
+        <a class="v3-nav__link" href="#screens">画面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">主な機能</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/retrohue/support/">サポート</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="テーマ切替" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
     </div>
   </header>
 
-  <div class="atelier-bar">
-    <div class="container atelier-bar__inner">
-      <div class="privacy-badge">
-        <span class="privacy-badge__dot" aria-hidden="true"></span>
-        <span>サーバー送信0バイト &middot; 100% ブラウザ内HTML5 Canvas処理</span>
-      </div>
-      <div class="atelier-facts">
-        <span>厳選10種レトロ色調</span>
-        <span>&middot;</span>
-        <span>透かしゼロ</span>
-        <span>&middot;</span>
-        <span>TestFlight (iOS &amp; Android)</span>
-      </div>
-    </div>
-  </div>
-
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__head">
-          <h1>1タップ レトロフィルター＆光漏れ写真加工</h1>
-          <p class="lead">
-            画像を外部へアップロードせず、ブラウザ内でRetroHueの全10種オリジナル色調、強度スライダー、粒子、ウォーム・プリズム光漏れ、クォーツ日付スタンプをリアルタイムに試して透かしゼロのJPEGで保存できます。
-          </p>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="retrohue">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/retrohue-192.png" alt="RetroHue app icon" width="192" height="192" fetchpriority="high" />
+          <h1>RetroHue</h1>
+          <p class="v3-app-hero__lead">60fpsのリアルタイム写真撮影、30fps動画録画、アルバム写真の1タップ加工を透かしなしで楽しめます。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Webツールを開く</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/retrohue/support/">TestFlight・サポート</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6言語</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/retrohue-s1.webp" alt="RetroHue main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
         </div>
       </div>
     </section>
-
-    <section class="editor-section" data-workbench="retrohue" aria-label="RetroHue 1タップレトロ写真加工ツール">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">インタラクティブWebツール</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<section class="editor-section" data-workbench="retrohue" aria-label="RetroHue 1タップレトロ写真加工ツール">
       <div class="container">
         <div class="editor-layout">
           <div class="viewfinder-card">
@@ -225,38 +234,90 @@
           </aside>
         </div>
 
-        <div class="app-bridge">
-          <p class="app-bridge__copy">
-            <strong>シャッターを切る前から60fpsリアルタイムでレトロ色調を確認。</strong> <strong>RetroHue</strong> iOS / Android アプリは登録不要・オフライン・透かしゼロ・オフライン対応です。
-          </p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--amber" data-role="app-deeplink" href="retrohue://filter/golden_film">RetroHueアプリで開く</a>
-            <a class="btn btn--subtle" href="/retrohue/support/">サポート</a>
-          </div>
+        </div></section>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="geo-heading-ja">
-      <div class="container">
-        <h2 id="geo-heading-ja">RetroHueとは？</h2>
-        <div class="geo-block">
-          <p>
-            <strong>RetroHueとは？</strong> RetroHue（<code>com.devluce.retrohue</code>）は、登録不要・透かしゼロ・ファインダー広告ゼロで使えるオフラインの60fpsリアルタイムレトロフィルターカメラ＆アルバム1タップ加工アプリ（iOS・Android）です。ネイティブ64&sup3; 3D LUT GPUエンジンで永久5種（<code>90s Disposable</code>・<code>Golden Film</code>・<code>Y2K Digicam</code>・<code>Cinema Night</code>・<code>Classic B&amp;W</code>）と、プレビュー＆任意の短い広告1回で24時間一括開放できるシグネチャーフィルター5種（<code>Tokyo Pastel</code>・<code>Warm Cream</code>・<code>Retro Mood</code>・<code>Mint Summer</code>・<code>Soft Glow</code>）を完全オフラインで楽しめます。
-          </p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">RetroHue の実画面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/retrohue-s1.webp" alt="RetroHue — 60fpsリアルタイム・ファインダー" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">60fpsリアルタイム・ファインダー</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/retrohue-s2.webp" alt="RetroHue — 1タップアルバム色調エディター" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">1タップアルバム色調エディター</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/retrohue-s3.webp" alt="RetroHue — 暗室設定と日付スタンプ調整" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">暗室設定と日付スタンプ調整</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">主な機能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>10種のオリジナルフィルム色調</h3>
+            <p>コア5種とシグネチャー5種の色調を強度スライダーで繊細に調整できます。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>粒子・光漏れ・’98日付スタンプ</h3>
+            <p>自然なフィルム粒子、ウォーム／プリズム光漏れ、クォーツ日付と3:4・1:1・9:16比率に対応します。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>端末内ローカル処理＆透かしゼロ</h3>
+            <p>撮影も編集もサーバーへ一切送信せず、高解像度のまま透かしなしで保存できます。</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/neatloop/ja/">
+            <span class="v3-next-link__label">次のアプリ</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/neatloop-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>NeatLoop</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/retrohue/privacy/">プライバシーポリシー</a>
+            <a href="/retrohue/support/">サポート</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
-        <div class="site-footer__brand">RetroHue by DevLuce Studio</div>
-        <div class="site-footer__links">
-          <a href="/ja/">DevLuce Studio</a>
-          <a href="/retrohue/privacy/">Privacy</a>
-          <a href="/retrohue/support/">Support</a>
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand">RetroHue · DevLuce Studio</div>
+          <p class="v3-footer__tagline">10種のフィルム色調・粒子・光漏れ・’98日付スタンプのレトロカメラ。</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/ja/">スタジオハブ</a>
+          <a href="/retrohue/privacy/">プライバシーポリシー</a>
+          <a href="/retrohue/support/">サポート</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -273,13 +334,11 @@
           <a href="/retrohue/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>&copy; 2026 DevLuce Studio. On-Device Local Processing.</span>
-        <span>Contact: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/retrohue/retrohue-engine.js"></script>
   <script src="/retrohue/retrohue-ui.js"></script>
 </body>

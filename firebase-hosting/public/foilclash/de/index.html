@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>FoilClash — Foil-Booster-Packs &amp; Squad Auto-Kampf RPG</title>
   <meta name="description" content="Reiße in 30s 3 Foil-Booster-Packs auf, baue dein 2x3-Squad &amp; starte den 4v4 Auto-Kampf! 96-Karten-Kodex &amp; 5-Pack-Epic+-Garantie." />
-  <meta name="theme-color" content="#0E131F" />
+  <meta name="theme-color" content="#090D1A" />
   <link rel="canonical" href="https://devluce-studio.web.app/foilclash/de/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/foilclash/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/foilclash/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/foilclash/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -128,21 +129,28 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="foilclash">
   <a class="skip-link" href="#main">Zum Inhalt springen</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/foilclash/de/">
-        <img class="brand__icon" src="/assets/icons/foilclash-192.png" alt="FoilClash icon" width="192" height="192" fetchpriority="high" />
-        <span>FoilClash</span>
-      </a>
-      <nav class="nav-links" aria-label="FoilClash navigation">
-        <a href="/de/">Studio-Hub</a>
-        <a href="/foilclash/de/" aria-current="page">3-Pack Web-Demo</a>
-        <a href="/foilclash/privacy/">Datenschutz</a>
-        <a href="/foilclash/support/">Support</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="Mitternachts-Samt Dunkel- oder Hell-Archiv-Design umschalten" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/de/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/foilclash-192.png" alt="" width="192" height="192" />
+          <span>FoilClash</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="FoilClash navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Web-Tool</a>
+        <a class="v3-nav__link" href="#screens">Screens</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funktionen</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/foilclash/support/">Support</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="Mitternachts-Samt Dunkel- oder Hell-Archiv-Design umschalten" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
@@ -150,21 +158,35 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="badge badge--gold">Bald verfügbar · TestFlight · 6 Sprachen</span>
-          <span class="badge badge--sapphire">60/27/10/3 % Raten · 5-Pack-Garantie</span>
-          <span class="badge badge--emerald">offline · Null Werbung im Kampf</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="foilclash">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/foilclash-192.png" alt="FoilClash app icon" width="192" height="192" fetchpriority="high" />
+          <h1>FoilClash</h1>
+          <p class="v3-app-hero__lead">Reiße holografische Booster-Packs auf, sammle 96 Wappen und kombiniere Fraktionssynergien im 4v4-Gefecht.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Web-Tool starten</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/foilclash/support/">TestFlight &amp; Support</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 Sprachen</p>
         </div>
-        <h1>Wischen. Foil-Packs öffnen. 2×3-Squad in den Kampf schicken.</h1>
-        <p class="lead">Erlebe FoilClash in 30 Sekunden direkt im Browser – mit exakt demselben mulberry32-Tages-Seed wie in der App. Öffne 3 Foil-Packs (1 Episch+ garantiert), stelle dein 2×3-Synergie-Squad auf, starte den 4v4 Auto-Kampf und speichere deine 9:16 Prism-Karte als PNG.</p>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/foilclash-s1.webp" alt="FoilClash main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="demo-section" aria-label="FoilClash 30-Sekunden 3-Pack &amp; 4v4 Auto-Kampf Demo">
-      <div class="container">
-        <div id="foilclash-demo" class="vault-shell" data-lang="de">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Interaktives Browser-Tool</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="foilclash-demo" class="vault-shell" data-lang="de">
           <div class="vault-topbar">
             <div class="vault-meta">
               <span class="vault-meta__title">Täglicher 3-Pack Foil-Tresor</span>
@@ -286,66 +308,89 @@
 
           <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section--border" aria-labelledby="geo-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="geo-heading">Was ist FoilClash?</h2>
-          <p>FoilClash (com.devluce.foilclash) ist ein Offline-Booster-Pack- und 2x3-Squad-Auto-Kampf-Incremental-RPG für iOS und Android ohne Echtgeldkäufe. Auf einer Mitternachts-Samtmatte öffnest du metallische Foil-Packs für 24 originale Emaille-Wappen in 4 Stufen (60/27/10/3 %) und einen 96-Karten-Kodex mit sichtbarer 5-Pack-Episch+-Garantie. Kombiniere 4 Fraktions-Synergien (Vorhut, Arkana, Wildnis, Schmiede) durch 5 Kapitel (50 Wellen), Abgrund-Endlos und die dauerhafte Meister-Schmiede – ganz ohne Werbung im Kampf.</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Einblick in FoilClash</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/foilclash-s1.webp" alt="FoilClash — Holografische Foil-Packs aufreißen" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Holografische Foil-Packs aufreißen</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/foilclash-s2.webp" alt="FoilClash — 2×3-Kaderaufstellung auf Samt" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">2×3-Kaderaufstellung auf Samt</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/foilclash-s3.webp" alt="FoilClash — 4v4-Autokampf-Ergebnis" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">4v4-Autokampf-Ergebnis</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Kernfunktionen</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Foil-Booster per Wischgeste</h3>
+            <p>Öffne metallische Packs und sammle 96 Prismen-Wappen über vier Seltenheitsstufen mit 5-Pack-Garantie.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>2×3-Fraktionssynergie</h3>
+            <p>Positioniere Front- und Rückreihe aus vier Fraktionen, um starke Team-Boni auszulösen.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>50 Wellen komplett offline</h3>
+            <p>Erlebe schnelle 4v4-Autokämpfe und vervollständige dein Sammelbuch jederzeit offline.</p>
+          </article>
         </div>
 
-        <div class="app-bridge">
-          <p>Gefällt dir die 3-Pack-Demo? Meistere bald 5 Kapitel (50 Wellen), 96 Kodex-Karten, die 5-Pack-Garantie und die Meister-Schmiede offline in FoilClash – offline für iOS &amp; Android.</p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--gold" href="/foilclash/support/">TestFlight &amp; Support</a>
-            <a class="btn" href="/foilclash/privacy/">Datenschutzerklärung</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/glazesort/de/">
+            <span class="v3-next-link__label">Nächste App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/glazesort-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>GlazeSort</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/foilclash/privacy/">Datenschutzerklärung</a>
+            <a href="/foilclash/support/">Support</a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">Taktile Foil-Packs, 2×3-Synergien &amp; 96-Karten-Kodex</h2>
-        <div class="feat-grid">
-          <article class="feat-card">
-            <span class="feat-card__kicker">01 / FOIL-PACKS</span>
-            <h3>Aufreißen &amp; 5-Pack-Episch+-Garantie</h3>
-            <p>Reiße Foil-Booster-Packs per Wischgeste auf und sammle 24 Emaille-Wappen in 4 Stufen (60/27/10/3 %). Duplikate verschmelzen automatisch (+15 % je Stufe) mit transparenter 5-Pack-Garantie.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">02 / 2×3-SYNERGIEN</span>
-            <h3>4 Fraktions-Auren &amp; 60fps 4v4 Auto-Kampf</h3>
-            <p>Positioniere bis zu 4 Wappen in Front- und Rückreihe für Vorhut-Schilde, Arkana-Kettenblitze, Wildnis-Tempo und Schmiede-Flächenschläge durch 50 Wellen und Bosse.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">03 / MEISTER-SCHMIEDE</span>
-            <h3>3 Permanente Zweige &amp; Archive-Seal-Prestige</h3>
-            <p>Investiere Gold in Pack-Handwerk, Squad-Taktik und Tresor-Ertrag. Meistere Welle 30 für Archive-Seal-Prestige (+50 % Prism-Splitter) und den endlosen Abgrund.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">04 / offline</span>
-            <h3>Keine Echtgeldkäufe · 9:16 Prism-Karten</h3>
-            <p>Komplett offline ohne Konto, s lokales JSON-Backup, Dunkel-Samt &amp; Hell-Archiv, Reduzierte Bewegung sowie 1080×1920 Prism-Karten als PNG.</p>
-          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">FoilClash · DevLuce App Studio</div>
-          <div style="margin-top:4px;font-size:0.84rem;">Foil-Booster-Packs · 2×3-Squad Auto-Kampf RPG · 96-Karten-Kodex · offline.</div>
+          <div class="v3-footer__brand">FoilClash · DevLuce Studio</div>
+          <p class="v3-footer__tagline">Foil-Booster zum Aufreißen und 4v4-Fraktions-Autokämpfe.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/de/">Studio-Hub</a>
           <a href="/foilclash/privacy/">Datenschutzerklärung</a>
-          <a href="/foilclash/support/">Support &amp; FAQ</a>
+          <a href="/foilclash/support/">Support</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -362,13 +407,11 @@
           <a href="/foilclash/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. Alle Rechte vorbehalten.</span>
-        <span>Kontakt: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/foilclash/foilclash-engine.js"></script>
   <script src="/foilclash/foilclash-ui.js"></script>
 </body>

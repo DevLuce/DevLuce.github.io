@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>StudyBlock — Temporizador de Estudio y Horario 10 Min</title>
   <meta name="description" content="Empieza a estudiar en 3 segundos sin registro. Cuadrícula automática de 10 min por materia, Estantería de Estudio y respaldo JSON/CSV." />
-  <meta name="theme-color" content="#FAF7F0" />
+  <meta name="theme-color" content="#F0F4FA" />
   <link rel="canonical" href="https://devluce-studio.web.app/studyblock/es/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/studyblock/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/studyblock/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/studyblock/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -100,109 +101,134 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="studyblock">
   <a class="skip-link" href="#main">Saltar al contenido</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/studyblock/es/">
-        <img class="brand__icon" src="/assets/icons/studyblock-192.png" alt="StudyBlock icon" width="192" height="192" />
-        <span>StudyBlock</span>
-      </a>
-      <nav class="nav-links" aria-label="StudyBlock navigation">
-        <a href="/es/">Estudio</a>
-        <a href="/studyblock/es/" aria-current="page">Resumen</a>
-        <a href="/studyblock/privacy/">Privacidad</a>
-        <a href="/studyblock/support/">Soporte</a>
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/es/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/studyblock-192.png" alt="" width="192" height="192" />
+          <span>StudyBlock</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="StudyBlock navigation">
+        
+        <a class="v3-nav__link" href="#screens">Capturas</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funciones</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/studyblock/support/">Soporte</a>
+        
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container hero__grid">
-        <div>
-          <div class="status-row">
-            <span class="badge badge--brand">Beta TestFlight</span>
-            <span class="badge badge--brass">offline · Sin Cuenta</span>
-            <span class="badge">iOS 15.1+ y Android 10+</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="studyblock">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/studyblock-192.png" alt="StudyBlock app icon" width="192" height="192" fetchpriority="high" />
+          <h1>StudyBlock</h1>
+          <p class="v3-app-hero__lead">Inicia cualquier asignatura en un toque, colorea automáticamente tu horario de 24h y llena tu estantería de estudio.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="/studyblock/support/">TestFlight y soporte</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="#screens">Ver capturas</a>
           </div>
-          <h1>Empieza a estudiar en 3 segundos. Llena cada bloque de 10 min.</h1>
-          <p class="lead">StudyBlock es un temporizador de estudio offline y sin cuenta para iOS y Android. Abre la app, elige una materia y pulsa Iniciar: cada sesión pinta automáticamente tu cuadrícula de 24h × 10 minutos (144 bloques), suma libros a tu Estantería y guarda respaldo JSON/CSV local.</p>
-          <div class="btn-group">
-            <a class="btn btn--primary" href="/studyblock/support/#launch">Estado TestFlight y Lanzamiento</a>
-            <a class="btn btn--secondary" href="/studyblock/privacy/">Leer Privacidad</a>
-          </div>
+          <p class="v3-app-hero__meta">iOS · Android · 6 idiomas</p>
         </div>
 
-        <aside class="planner-sheet" aria-label="Horario de 10 Min de Hoy">
-          <div class="planner-sheet__head">
-            <span class="planner-sheet__title">Horario de 10 Min de Hoy</span>
-            <span class="planner-sheet__total tabular">03:40:00</span>
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/studyblock-s1.webp" alt="StudyBlock main interface" width="460" height="996" loading="eager" fetchpriority="high" decoding="async" />
           </div>
-          <div class="timetable" role="img" aria-label="10-minute timetable grid">
-            <span class="tt-hr tabular">09</span>
-            <span class="tt-cell tt-c1"></span><span class="tt-cell tt-c1"></span><span class="tt-cell tt-c1"></span><span class="tt-cell tt-c1"></span><span class="tt-cell tt-c1"></span><span class="tt-cell"></span>
-            <span class="tt-hr tabular">10</span>
-            <span class="tt-cell tt-c2"></span><span class="tt-cell tt-c2"></span><span class="tt-cell tt-c2"></span><span class="tt-cell tt-c2"></span><span class="tt-cell"></span><span class="tt-cell"></span>
-            <span class="tt-hr tabular">11</span>
-            <span class="tt-cell"></span><span class="tt-cell tt-c3"></span><span class="tt-cell tt-c3"></span><span class="tt-cell tt-c3"></span><span class="tt-cell tt-c3"></span><span class="tt-cell tt-c3"></span>
-            <span class="tt-hr tabular">14</span>
-            <span class="tt-cell tt-c4"></span><span class="tt-cell tt-c4"></span><span class="tt-cell tt-c4"></span><span class="tt-cell"></span><span class="tt-cell tt-c1"></span><span class="tt-cell tt-c1"></span>
-            <span class="tt-hr tabular">15</span>
-            <span class="tt-cell tt-c1"></span><span class="tt-cell tt-c1"></span><span class="tt-cell"></span><span class="tt-cell tt-c5"></span><span class="tt-cell tt-c5"></span><span class="tt-cell tt-c5"></span>
-          </div>
-          <div class="planner-legend">
-            <span><i class="swatch" style="background:#2563EB"></i>Mate 1h 30m</span>
-            <span><i class="swatch" style="background:#DC5B42"></i>Inglés 40m</span>
-            <span><i class="swatch" style="background:#0F766E"></i>Ciencia 50m</span>
-            <span><i class="swatch" style="background:#7C3AED"></i>Enfoque 30m</span>
-            <span><i class="swatch" style="background:#CA8A04"></i>Repaso 30m</span>
-          </div>
-        </aside>
+        </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="core-features">
-      <div class="container">
-        <h2 id="core-features">Creado para estudiar sin interrupciones</h2>
-        <p class="lead">Elimina toda fricción antes, durante y después de tu sesión de enfoque.</p>
-        <div class="feature-ledger">
-          <div class="feature-row"><h3>Inicio en 3 Segundos Sin Cuenta</h3><p>Sin registro ni encuestas. Crea materias ilimitadas en 8 colores de resaltador y alterna entre Cronómetro y Pomodoro (25/50/personalizado) en un toque.</p></div>
-          <div class="feature-row"><h3>Horario Automático de 10 Minutos</h3><p>Cada bloque completado colorea tu cuadrícula de 24h × 10 min por materia. Las sesiones tras medianoche se dividen limpiamente entre ambos días.</p></div>
-          <div class="feature-row"><h3>Estantería de Estudio y Tarjetas 9:16</h3><p>Cada bloque de 15+ min añade un libro de tu materia a la estantería (15m, 30m, 50m+) y exporta tarjetas verticales 9:16 en 6 temas editoriales.</p></div>
-          <div class="feature-row"><h3>Temporizador Sin Pérdidas y Respaldo Local</h3><p>Seguimiento por marca de tiempo preciso incluso con pantalla bloqueada, más copia de seguridad JSON y exportación CSV offline.</p></div>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Dentro de StudyBlock</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/studyblock-s1.webp" alt="StudyBlock — Temporizador por asignatura" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Temporizador por asignatura</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/studyblock-s2.webp" alt="StudyBlock — Horario visual de 24h × 10 min" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Horario visual de 24h × 10 min</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/studyblock-s3.webp" alt="StudyBlock — Tarjeta diaria 9:16 de estudio" width="460" height="818" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Tarjeta diaria 9:16 de estudio</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Funciones clave</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Horario de 10 minutos automático</h3>
+            <p>Cada sesión rellena automáticamente una cuadrícula de 24 horas con el color de cada asignatura.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Preciso con pantalla apagada</h3>
+            <p>El registro por marca de tiempo no pierde segundos al bloquear el teléfono e incluye copia JSON/CSV.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Estantería y tarjetas 9:16</h3>
+            <p>Acumula libros en tu estantería personal y guarda tarjetas limpias de tu jornada de estudio.</p>
+          </article>
         </div>
 
-        <div class="shelf-card" aria-label="Tu Estantería crece libro a libro">
-          <h3>Tu Estantería crece libro a libro</h3>
-          <p class="lead" style="margin-bottom:14px;">Las sesiones más largas añaden volúmenes más gruesos en el color de cada materia.</p>
-          <div class="shelf-books" aria-hidden="true">
-            <div class="book" style="width:28px;height:82px;background:#2563EB;"></div>
-            <div class="book" style="width:20px;height:68px;background:#DC5B42;"></div>
-            <div class="book" style="width:28px;height:80px;background:#0F766E;"></div>
-            <div class="book" style="width:14px;height:58px;background:#7C3AED;"></div>
-            <div class="book" style="width:20px;height:70px;background:#CA8A04;"></div>
-            <div class="book" style="width:28px;height:82px;background:#BE185D;"></div>
-            <div class="book" style="width:20px;height:68px;background:#475569;"></div>
-            <div class="book" style="width:14px;height:58px;background:#4D7C0F;"></div>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/zeroslip/es/">
+            <span class="v3-next-link__label">Siguiente app</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/zeroslip-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>ZeroSlip</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/studyblock/privacy/">Política de privacidad</a>
+            <a href="/studyblock/support/">Soporte</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">StudyBlock by DevLuce</div>
-          <p style="margin:6px 0 0;">Temporizador Sin Cuenta · Horario de 10 Min · 100 % SQLite Local.</p>
+          <div class="v3-footer__brand">StudyBlock · DevLuce Studio</div>
+          <p class="v3-footer__tagline">Temporizador de estudio en 3 s con horario automático en bloques de 10 minutos.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/es/">Estudio</a>
           <a href="/studyblock/privacy/">Política de privacidad</a>
           <a href="/studyblock/support/">Soporte</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -219,11 +245,11 @@
           <a href="/studyblock/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. Todos los derechos reservados.</span>
-        <span>Soporte: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
+  
 </body>
 </html>

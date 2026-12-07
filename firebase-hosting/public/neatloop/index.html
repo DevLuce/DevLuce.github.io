@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>NeatLoop — Room Cleaning Schedule Generator</title>
   <meta name="description" content="Room-by-room cleaning schedule generator &amp; offline tracker. Unlimited rooms, 5/15/30m sprints, Vacation Pause, and NL1 codes." />
-  <meta name="theme-color" content="#F6F4EE" />
+  <meta name="theme-color" content="#EEF4F1" />
   <link rel="canonical" href="https://devluce-studio.web.app/neatloop/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/neatloop/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/neatloop/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/neatloop/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -122,47 +123,62 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="neatloop">
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/neatloop/">
-        <img class="brand__icon" src="/assets/icons/neatloop-192.png" alt="NeatLoop icon" width="192" height="192" />
-        <span>NeatLoop</span>
-      </a>
-      <nav class="nav-links" aria-label="NeatLoop navigation">
-        <a href="/">Studio Hub</a>
-        <a href="/neatloop/" aria-current="page">Schedule Tool</a>
-        <a href="/neatloop/privacy/">Privacy</a>
-        <a href="/neatloop/support/">Support</a>
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/neatloop-192.png" alt="" width="192" height="192" />
+          <span>NeatLoop</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="NeatLoop navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Web Tool</a>
+        <a class="v3-nav__link" href="#screens">Screens</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Highlights</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/neatloop/support/">Support</a>
+        
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero-card">
-          <div class="status-row">
-            <span class="badge badge--tf">TestFlight · iOS &amp; Android</span>
-            <span class="badge badge--euc">Offline</span>
-            <span class="badge">6 Native Languages</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="neatloop">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/neatloop-192.png" alt="NeatLoop app icon" width="192" height="192" fetchpriority="high" />
+          <h1>NeatLoop</h1>
+          <p class="v3-app-hero__lead">Keep every room fresh on flexible cycles with quick presets, short guided sprints, and instant vacation pause.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Try Web Tool</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/neatloop/support/">TestFlight &amp; Support</a>
           </div>
-          <h1>Room-by-Room Cleaning Schedule Generator &amp; Guilt-Home Tracker</h1>
-          <p class="lead">NeatLoop is an offline home cleaning schedule tracker for iOS and Android with unlimited rooms, 5, 15, and 30-minute automatic cleaning sprints, Vacation Pause, and 6 native languages. Pick a Studio, Couple, or Family preset below, adjust any room cycle, and copy your offline NL1: code directly into the app.</p>
-          <ul class="pill-list">
-            <li>Unlimited Rooms ($0)</li>
-            <li>5 · 15 · 30m Auto Sprints</li>
-            <li>Vacation Pause</li>
-            <li>6 Languages Native</li>
-            <li>Offline NL1 Code Bridge</li>
-          </ul>
+          <p class="v3-app-hero__meta">iOS &amp; Android · TestFlight · 6 Languages</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/neatloop-s1.webp" alt="NeatLoop main interface" width="460" height="996" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
         </div>
       </div>
     </section>
-
-    <section id="neatloop-generator" class="generator-section" data-lang="en" aria-label="NeatLoop Room Cleaning Schedule Generator">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Interactive Browser Tool</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<section id="neatloop-generator" class="generator-section" data-lang="en" aria-label="NeatLoop Room Cleaning Schedule Generator">
       <div class="container">
         <div class="generator">
           <div class="panel">
@@ -198,36 +214,89 @@
         </div>
       </div>
     </section>
+        </div>
+      </div>
+    </section>
 
-    <section class="section" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">Calm, Guilt-Home Care</h2>
-        <div class="feature-grid">
-          <article class="feature-card">
-            <h3>Zero Guilt, Calm Ceramic Tides</h3>
-            <p>Freshness tanks fade smoothly from eucalyptus mint to warm honey and soft clay—never harsh red overdue warnings.</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Inside NeatLoop</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/neatloop-s1.webp" alt="NeatLoop — Room freshness overview" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Room freshness overview</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/neatloop-s2.webp" alt="NeatLoop — Guided 5–30 minute cleaning sprint" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Guided 5–30 minute cleaning sprint</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/neatloop-s3.webp" alt="NeatLoop — Weekly completion poster" width="460" height="818" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Weekly completion poster</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Core Highlights</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>3-Second Home Presets</h3>
+            <p>Start immediately with Studio, Couple, or Family layouts and customize unlimited rooms and intervals.</p>
           </article>
-          <article class="feature-card">
-            <h3>1-Tap 5 · 15 · 30 Min Sprints</h3>
-            <p>Pick how much time you have and NeatLoop clusters the most urgent tasks in the same room so you finish without walking back and forth.</p>
+          <article class="v3-feature-col">
+            <h3>5, 15 &amp; 30-Minute Sprints</h3>
+            <p>Pick how much time you actually have and let NeatLoop queue the highest-priority tasks automatically.</p>
           </article>
-          <article class="feature-card">
-            <h3>100% Local &amp; Private</h3>
-            <p>Zero logins, zero backend servers, and JSON backups plus NL1 codes so your household routine always belongs to you.</p>
+          <article class="v3-feature-col">
+            <h3>Vacation Pause &amp; Offline Sync</h3>
+            <p>Pause every room timer while away without losing momentum, and import schedules via compact NL1 codes.</p>
           </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/peakdeck/">
+            <span class="v3-next-link__label">Next in Studio</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/peakdeck-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>PeakDeck</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/neatloop/privacy/">Privacy Policy</a>
+            <a href="/neatloop/support/">Support</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
-        <div class="site-footer__brand">NeatLoop by DevLuce</div>
-        <div class="site-footer__links">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand">NeatLoop · DevLuce Studio</div>
+          <p class="v3-footer__tagline">Low-pressure room cleaning schedules, 5–30 min sprints &amp; vacation pause.</p>
+        </div>
+        <div class="v3-footer__inline-links">
           <a href="/">Studio Hub</a>
           <a href="/neatloop/privacy/">Privacy Policy</a>
           <a href="/neatloop/support/">Support</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -244,13 +313,11 @@
           <a href="/neatloop/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. All rights reserved.</span>
-        <span>Support: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/neatloop/neatloop-nl1.js"></script>
   <script src="/neatloop/neatloop-ui.js"></script>
 </body>

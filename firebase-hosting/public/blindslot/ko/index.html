@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>BlindSlot — 블라인드 랭킹 · 16강 이상형 월드컵 · 티어표 만들기</title>
   <meta name="description" content="로그인 없이 브라우저에서 오늘의 블라인드 랭킹 1–5와 16강 월드컵을 웹 체험하세요. 플레이 중 광고 0건 오프라인 랭킹 앱 BlindSlot." />
-  <meta name="theme-color" content="#F7F3EA" />
+  <meta name="theme-color" content="#2E1065" />
   <link rel="canonical" href="https://devluce-studio.web.app/blindslot/ko/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/blindslot/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/blindslot/ko/" />
@@ -39,8 +39,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Space+Mono:wght@400;700&display=swap" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/blindslot/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -127,21 +128,28 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="blindslot">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/blindslot/ko/">
-        <img class="brand__icon" src="/assets/icons/blindslot-192.png" alt="BlindSlot icon" width="192" height="192" fetchpriority="high" />
-        <span>BlindSlot</span>
-      </a>
-      <nav class="nav-links" aria-label="BlindSlot navigation">
-        <a href="/ko/">스튜디오 허브</a>
-        <a href="/blindslot/ko/" aria-current="page">웹 도구</a>
-        <a href="/blindslot/ko/privacy/">개인정보처리방침</a>
-        <a href="/blindslot/ko/support/">고객지원</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="라이트/다크 리소그래프 테마 전환" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ko/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/blindslot-192.png" alt="" width="192" height="192" />
+          <span>BlindSlot</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="BlindSlot navigation">
+        <a class="v3-nav__link" href="#workbench-tool">웹 도구</a>
+        <a class="v3-nav__link" href="#screens">화면</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">핵심 기능</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/blindslot/ko/support/">지원</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="라이트/다크 리소그래프 테마 전환" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
@@ -149,21 +157,35 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="badge badge--cobalt">TestFlight · 6개 언어</span>
-          <span class="badge badge--vermilion">플레이 중 광고 0건</span>
-          <span class="badge badge--marigold">· 로그인 0초 · 오프라인</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="blindslot">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/blindslot-192.png" alt="BlindSlot app icon" width="192" height="192" fetchpriority="high" />
+          <h1>BlindSlot</h1>
+          <p class="v3-app-hero__lead">다음 항목을 모른 채 순위를 정하는 블라인드 랭킹과 16강 월드컵, 친구 반박 링크까지 한 번에 즐깁니다.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">웹 도구 실행</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/blindslot/ko/support/">TestFlight · 지원</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6개 언어</p>
         </div>
-        <h1>블라인드 랭킹 1–5 &amp; 16강 월드컵 — 플레이 중 광고 0건.</h1>
-        <p class="lead">다음 항목을 모르는 상태로 미스터리 카드를 1장씩 뽑아 1~5번 슬롯에 즉시 꽂아 보세요. 친구와 같은 순서로 붙는 ?d= 반박 링크, 16강 이상형 월드컵, S–D 티어표 PNG 저장까지 로그인 없이 입니다.</p>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/blindslot-s1.webp" alt="BlindSlot main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="tool-section" aria-label="BlindSlot 웹 Daily Blind 5 · 16강 이상형 월드컵 · 티어표 생성기">
-      <div class="container">
-        <div id="blindslot-tool" class="stage-shell" data-lang="ko">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">브라우저 웹 도구</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="blindslot-tool" class="stage-shell" data-lang="ko">
           <div class="stage-tabs" role="tablist" aria-label="BlindSlot web modes">
             <button type="button" class="stage-tab" role="tab" id="tab-blind" data-tab="blind" aria-selected="true" aria-controls="panel-blind">
               <span>Daily Blind 5</span>
@@ -262,66 +284,89 @@
             <div class="result-panel" data-role="brk-result" hidden></div>
           </div>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section--border" aria-labelledby="geo-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="geo-heading">BlindSlot이란 무엇인가요?</h2>
-          <p>BlindSlot(com.devluce.blindslot)은 회원가입 없이 3초 만에 시작하고 플레이 도중 광고 0건을 지키는 오프라인 블라인드 랭킹(1–5 / 1–10), 16강 이상형 월드컵, S–D 티어표 앱(iOS·Android)입니다. 매일 전 세계 동일 순서로 출제되는 Daily Blind 5, 10슬롯 Blind 10, 16강 토너먼트와 1탭 S–D 티어표 전환을 제공하며, 45개 오리지널 덱과 무제한 내 사진 커스텀 덱, 자발적 1회 슬롯 스왑, 9:16 리소그래프 결과 포스터 및 친구와 같은 순서로 대결해 일치율(%)을 비교하는 오프라인 챌린지 코드를 지원합니다.</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">BlindSlot 실제 화면</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/blindslot-s1.webp" alt="BlindSlot — 데일리 블라인드 5 랭킹 화면" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">데일리 블라인드 5 랭킹 화면</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/blindslot-s2.webp" alt="BlindSlot — 16강 토너먼트 대진 모드" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">16강 토너먼트 대진 모드</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/blindslot-s3.webp" alt="BlindSlot — 1탭 S–D 티어표 포스터" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">1탭 S–D 티어표 포스터</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">핵심 기능</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>블라인드 5·10 &amp; 16강 월드컵</h3>
+            <p>무작위 항목을 1~5위에 즉시 배치하고 1회 스왑으로 뒤집거나 16강 토너먼트를 바로 진행합니다.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>45종 기본 덱 &amp; 내 사진 커스텀 덱</h3>
+            <p>음식·영화·일상 45개 오리지널 덱은 물론 갤러리 사진으로 나만의 커스텀 덱을 무제한 만듭니다.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>동일 순서 친구 반박 대결</h3>
+            <p>공유 링크로 친구에게 똑같은 순서를 보내고 결과 일치율(%)과 9:16 포스터를 비교합니다.</p>
+          </article>
         </div>
 
-        <div class="app-bridge">
-          <p>45개 꿀잼 덱, 내 앨범 사진 커스텀 덱, Blind 10, 데일리 스트릭과 9:16 리소그래프 포스터를 오프라인으로 즐기세요. BlindSlot iOS / Android 오프라인.</p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--marigold" href="/blindslot/ko/support/">TestFlight &amp; 고객지원</a>
-            <a class="btn" href="/blindslot/ko/privacy/">개인정보처리방침</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/retrohue/ko/">
+            <span class="v3-next-link__label">다음 앱</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/retrohue-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>RetroHue</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/blindslot/ko/privacy/">개인정보처리방침</a>
+            <a href="/blindslot/ko/support/">고객지원</a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">3대 플레이 모드 · 45개 오리지널 덱 · 동일 순서 반박 대결</h2>
-        <div class="feat-grid">
-          <article class="feat-card">
-            <span class="feat-card__kicker">01 / 플레이 중 광고 0건</span>
-            <h3>0초 직진입 Daily Blind 5 &amp; Blind 10</h3>
-            <p>회원가입이나 라운드 중 배너·전면 광고 없이 오늘의 Daily Blind 5 무대로 바로 진입합니다. 1장씩 추첨되는 카드를 01~05(또는 01~10) 슬롯에 스탬프처럼 잠그고, 후회될 땐 라운드당 1회 스왑으로 만회하세요.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">02 / 3-in-1 통합</span>
-            <h3>16강 이상형 월드컵 &amp; 1탭 S–D 티어표</h3>
-            <p>1:1 양자택일 토너먼트로 45초 만에 최종 우승자를 가리고, 완료된 순위표나 월드컵 결과를 버튼 한 번으로 S·A·B·C·D 티어표로 전환해 PNG로 저장합니다.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">03 / 동일 시드 반박</span>
-            <h3>오프라인 ?d= 반박 코드 &amp; 일치율(%)</h3>
-            <p>서버 없는 Base64url 반박 링크를 공유하면 친구도 똑같은 덱과 순서로 플레이하고, 완료 즉시 일치율(%)과 내 1위 vs 친구 1위 비교 카드가 자동 생성됩니다.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">04 / 100% 로컬 보관</span>
-            <h3>45개 오리지널 덱 + 무제한 사진 커스텀 덱</h3>
-            <p>글로벌 40덱과 한국 특화 5덱(국민 야식·편의점·국내여행·분식·점심 메뉴)을 제공하며, 내 앨범 사진과 텍스트로 5~32항목 커스텀 덱을 무제한 만들고 JSON 백업까지 지원합니다.</p>
-          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">BlindSlot · DevLuce App Studio</div>
-          <div style="margin-top:4px;font-size:0.84rem;">오프라인 블라인드 랭킹 1–5/1–10 · 16강 이상형 월드컵 · S–D 티어표 · 오프라인.</div>
+          <div class="v3-footer__brand">BlindSlot · DevLuce Studio</div>
+          <p class="v3-footer__tagline">블라인드 5·10 순위 게임, 16강 이상형 월드컵 &amp; 1탭 S–D 티어표.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/ko/">스튜디오 허브</a>
           <a href="/blindslot/ko/privacy/">개인정보처리방침</a>
-          <a href="/blindslot/ko/support/">고객지원 &amp; FAQ</a>
+          <a href="/blindslot/ko/support/">고객지원</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -338,13 +383,11 @@
           <a href="/blindslot/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. All rights reserved.</span>
-        <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/blindslot/blindslot-decks.js"></script>
   <script src="/blindslot/blindslot-engine.js"></script>
   <script src="/blindslot/blindslot-ui.js"></script>

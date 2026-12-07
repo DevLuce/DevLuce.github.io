@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>RicoFlux — 角度反射ブロック崩しローグライク </title>
   <meta name="description" content="最初から12球出撃！2段反射照準と24種弾幕スキル、即時回収、ハート制限ゼロ・プレイ画面広告ゼロの100%オフラインゲーム。" />
-  <meta name="theme-color" content="#0B1614" />
+  <meta name="theme-color" content="#0E1712" />
   <link rel="canonical" href="https://devluce-studio.web.app/ricoflux/ja/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/ricoflux/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/ricoflux/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/ricoflux/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -101,96 +102,134 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="ricoflux">
   <a class="skip-link" href="#main">本文へスキップ</a>
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/ricoflux/ja/">
-        <img class="brand__icon" src="/assets/icons/ricoflux-192.png" alt="RicoFlux icon" width="192" height="192" />
-        <span>RicoFlux</span>
-      </a>
-      <nav class="nav-links" aria-label="RicoFlux navigation">
-        <a href="/ja/">スタジオハブ</a>
-        <a href="/ricoflux/ja/" aria-current="page">概要</a>
-        <a href="/ricoflux/privacy/">プライバシー</a>
-        <a href="/ricoflux/support/">サポート</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ja/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/ricoflux-192.png" alt="" width="192" height="192" />
+          <span>RicoFlux</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="RicoFlux navigation">
+        
+        <a class="v3-nav__link" href="#screens">画面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">主な機能</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/ricoflux/support/">サポート</a>
+        
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container hero__grid">
-        <div>
-          <div class="status-row">
-            <span class="badge badge--volt">TestFlight ベータ</span>
-            <span class="badge badge--blast">100% ・ハート0</span>
-            <span class="badge">60fps オフライン・6言語</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="ricoflux">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/ricoflux-192.png" alt="RicoFlux app icon" width="192" height="192" fetchpriority="high" />
+          <h1>RicoFlux</h1>
+          <p class="v3-app-hero__lead">60fpsセラミックコートで2段反射照準と24種の弾幕スキルを重ね、爽快な連鎖コンボを狙います。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="/ricoflux/support/">TestFlight・サポート</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="#screens">画面を見る</a>
           </div>
-          <h1>一撃の角度で50球連鎖爆発。全20ウェーブを砕け。</h1>
-          <p class="lead">RicoFluxは洗練されたセラミックコート上で片手3〜6分遊べるオフライン角度反射ブロック崩しローグライクです。最初から12球発射、2段反射ライン、4役割24種の弾幕スキルを自在に構築。</p>
-          <div class="btn-group">
-            <a class="btn btn--primary" href="/ricoflux/support/#launch">TestFlight・公開案内</a>
-            <a class="btn btn--secondary" href="/ricoflux/privacy/">プライバシーポリシー</a>
-          </div>
+          <p class="v3-app-hero__meta">iOS · Android · 6言語対応</p>
         </div>
 
-        <aside class="court-panel" aria-label="Kinetic Ceramic Court 2-bounce aim diagram">
-          <div class="court-hud tabular">
-            <span>WAVE 8 / 20 &middot; PAR 6</span>
-            <strong>&times;38 COMBO</strong>
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/ricoflux-s1.webp" alt="RicoFlux main interface" width="460" height="996" loading="eager" fetchpriority="high" decoding="async" />
           </div>
-          <div class="court-canvas">
-            <svg viewBox="0 0 320 220" width="320" height="220" style="width:100%;height:auto;" role="img" aria-label="Kinetic Ceramic Court 2-bounce aim trajectory">
-              <rect x="8" y="8" width="42" height="28" rx="6" fill="#FF7A2F"/><text x="29" y="27" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">24</text>
-              <rect x="56" y="8" width="42" height="28" rx="6" fill="#E11D48"/><text x="77" y="27" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">48</text>
-              <rect x="104" y="8" width="42" height="28" rx="6" fill="#FBBF24"/><text x="125" y="27" text-anchor="middle" fill="#291704" font-size="13" font-weight="800">16</text>
-              <rect x="200" y="8" width="42" height="28" rx="6" fill="#2DD4BF"/><text x="221" y="27" text-anchor="middle" fill="#082F2A" font-size="13" font-weight="800">9</text>
-              <rect x="248" y="8" width="64" height="28" rx="6" fill="#E11D48"/><rect x="252" y="10" width="56" height="4" rx="2" fill="#F8FAFC"/><text x="280" y="29" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">BOSS</text>
-              <rect x="56" y="44" width="42" height="28" rx="6" fill="#FBBF24"/><text x="77" y="63" text-anchor="middle" fill="#291704" font-size="13" font-weight="800">14</text>
-              <rect x="152" y="44" width="42" height="28" rx="6" fill="#FF7A2F"/><text x="173" y="63" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">3x3</text>
-              <circle cx="224" cy="58" r="11" fill="none" stroke="#B8FF3B" stroke-width="2.5"/><text x="224" y="62" text-anchor="middle" fill="#B8FF3B" font-size="11" font-weight="800">+1</text>
-              <polygon points="274,44 294,72 254,72" fill="#38BDF8" opacity="0.9"/>
-              <polyline points="160,204 298,112 198,44" fill="none" stroke="#B8FF3B" stroke-width="2.5" stroke-dasharray="6 6" stroke-linecap="round"/>
-              <circle cx="298" cy="112" r="5" fill="#B8FF3B"/>
-              <circle cx="160" cy="204" r="7" fill="#B8FF3B"/>
-              <text x="184" y="208" fill="#F2FBF7" font-size="12" font-weight="800">&times;24</text>
-            </svg>
-          </div>
-          <div class="role-chips">
-            <span class="role-chip" style="background:rgba(192,132,252,0.18);color:#C084FC;">分裂 Split</span>
-            <span class="role-chip" style="background:rgba(56,189,248,0.18);color:#38BDF8;">貫通 Pierce</span>
-            <span class="role-chip" style="background:rgba(255,122,47,0.18);color:#FF7A2F;">爆発 Blast</span>
-            <span class="role-chip" style="background:rgba(184,255,59,0.16);color:#B8FF3B;">支援 Support</span>
-          </div>
-        </aside>
+        </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="ricoflux-features">
-      <div class="container">
-        <h2 id="ricoflux-features">退屈な序盤も水平ループ待ちもゼロ</h2>
-        <div class="feature-ledger">
-          <div class="feature-row"><h3>最初から12球スタート＆2段反射ライン</h3><p>片手ドラッグで1回目の衝突点と2段反射軌道をリアルタイム予測。最大60球＋分裂弾の大弾幕へ加速します。</p></div>
-          <div class="feature-row"><h3>4役割・24種の弾幕スキル（Lv.1 → Lv.3）</h3><p>毎ウェーブ3択で分裂・貫通・爆発・支援を強化。+Ballリング、45°プリズム、3×3爆破箱、シールドボスを粉砕しましょう。</p></div>
-          <div class="feature-row"><h3>4重アンチスタック60fps物理</h3><p>最小±8°クランプ、連続壁反射時の自動下向き補正、4秒2×・8秒3×自動加速、0.18秒ワントップ即時回収（Fast-Recall）を搭載。</p></div>
-          <div class="feature-row"><h3>20ウェーブ・エンドレス・デイリー＆9:16カード</h3><p>W20突破後のエンドレス（W21+）やYOU vs PARデイリーシード、9:16 Combo Run Card出力、JSONバックアップに対応。</p></div>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">RicoFlux の実画面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/ricoflux-s1.webp" alt="RicoFlux — セラミックコートのホーム画面" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">セラミックコートのホーム画面</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/ricoflux-s2.webp" alt="RicoFlux — 2段反射照準と12球一斉発射" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">2段反射照準と12球一斉発射</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/ricoflux-s3.webp" alt="RicoFlux — クリア時のビルド共有カード" width="460" height="818" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">クリア時のビルド共有カード</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">主な機能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>ウェーブ1から12球スタート</h3>
+            <p>序盤のもたつきを排し、初回から12球と2段反射ラインで精密な隙間ショットを撃ち込めます。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>4役割・24種の弾幕シナジー</h3>
+            <p>分裂・貫通・燃焼・共鳴の24スキルを組み合わせて毎ラン異なる爽快ビルドを構築できます。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>即時回収＆オフライン対応</h3>
+            <p>いつでもFast-Recallで球を回収でき、スタミナ制限なしのオフラインで快適に遊べます。</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/piprelic/ja/">
+            <span class="v3-next-link__label">次のアプリ</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/piprelic-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>PipRelic</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/ricoflux/privacy/">プライバシーポリシー</a>
+            <a href="/ricoflux/support/">サポート</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">RicoFlux by DevLuce</div>
-          <p style="margin:6px 0 0;">オフライン角度反射ブロック崩しローグライク · 60fps物理 · ハート0。</p>
+          <div class="v3-footer__brand">RicoFlux · DevLuce Studio</div>
+          <p class="v3-footer__tagline">初回から12球で撃ち出す角度反射ブロック崩しローグライク。</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/ja/">スタジオハブ</a>
           <a href="/ricoflux/privacy/">プライバシーポリシー</a>
           <a href="/ricoflux/support/">サポート</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -207,11 +246,11 @@
           <a href="/ricoflux/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. All rights reserved.</span>
-        <span>お問い合わせ: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
+  
 </body>
 </html>

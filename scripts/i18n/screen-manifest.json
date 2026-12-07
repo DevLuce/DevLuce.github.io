@@ -1,0 +1,426 @@
+{
+  "notegrand": {
+    "screens": [
+      {
+        "src": "/assets/screens/notegrand-s1.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 14260
+      },
+      {
+        "src": "/assets/screens/notegrand-s2.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 14676
+      },
+      {
+        "src": "/assets/screens/notegrand-s3.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 16494
+      },
+      {
+        "src": "/assets/screens/notegrand-s4.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 23040
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/notegrand-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 3766
+    }
+  },
+  "numdraft": {
+    "screens": [
+      {
+        "src": "/assets/screens/numdraft-s1.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 19220
+      },
+      {
+        "src": "/assets/screens/numdraft-s2.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 22074
+      },
+      {
+        "src": "/assets/screens/numdraft-s3.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 17260
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/numdraft-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 10632
+    }
+  },
+  "akefuda": {
+    "screens": [
+      {
+        "src": "/assets/screens/akefuda-s1.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 23694
+      },
+      {
+        "src": "/assets/screens/akefuda-s2.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 31714
+      },
+      {
+        "src": "/assets/screens/akefuda-s3.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 20176
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/akefuda-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 3318
+    }
+  },
+  "foilclash": {
+    "screens": [
+      {
+        "src": "/assets/screens/foilclash-s1.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 20176
+      },
+      {
+        "src": "/assets/screens/foilclash-s2.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 22968
+      },
+      {
+        "src": "/assets/screens/foilclash-s3.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 21178
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/foilclash-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 3910
+    }
+  },
+  "glazesort": {
+    "screens": [
+      {
+        "src": "/assets/screens/glazesort-s1.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 20048
+      },
+      {
+        "src": "/assets/screens/glazesort-s2.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 17608
+      },
+      {
+        "src": "/assets/screens/glazesort-s3.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 10904
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/glazesort-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 7148
+    }
+  },
+  "blindslot": {
+    "screens": [
+      {
+        "src": "/assets/screens/blindslot-s1.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 33510
+      },
+      {
+        "src": "/assets/screens/blindslot-s2.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 21340
+      },
+      {
+        "src": "/assets/screens/blindslot-s3.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 27192
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/blindslot-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 12032
+    }
+  },
+  "retrohue": {
+    "screens": [
+      {
+        "src": "/assets/screens/retrohue-s1.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 32872
+      },
+      {
+        "src": "/assets/screens/retrohue-s2.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 28668
+      },
+      {
+        "src": "/assets/screens/retrohue-s3.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 15968
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/retrohue-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 7408
+    }
+  },
+  "neatloop": {
+    "screens": [
+      {
+        "src": "/assets/screens/neatloop-s1.webp",
+        "width": 460,
+        "height": 996,
+        "bytes": 25380
+      },
+      {
+        "src": "/assets/screens/neatloop-s2.webp",
+        "width": 460,
+        "height": 996,
+        "bytes": 14934
+      },
+      {
+        "src": "/assets/screens/neatloop-s3.webp",
+        "width": 460,
+        "height": 818,
+        "bytes": 11152
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/neatloop-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 8540
+    }
+  },
+  "peakdeck": {
+    "screens": [
+      {
+        "src": "/assets/screens/peakdeck-s1.webp",
+        "width": 460,
+        "height": 996,
+        "bytes": 28604
+      },
+      {
+        "src": "/assets/screens/peakdeck-s2.webp",
+        "width": 460,
+        "height": 996,
+        "bytes": 20910
+      },
+      {
+        "src": "/assets/screens/peakdeck-s3.webp",
+        "width": 460,
+        "height": 818,
+        "bytes": 15080
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/peakdeck-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 8602
+    }
+  },
+  "loadrack": {
+    "screens": [
+      {
+        "src": "/assets/screens/loadrack-s1.webp",
+        "width": 460,
+        "height": 996,
+        "bytes": 26272
+      },
+      {
+        "src": "/assets/screens/loadrack-s2.webp",
+        "width": 460,
+        "height": 996,
+        "bytes": 14270
+      },
+      {
+        "src": "/assets/screens/loadrack-s3.webp",
+        "width": 460,
+        "height": 818,
+        "bytes": 16184
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/loadrack-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 7726
+    }
+  },
+  "ricoflux": {
+    "screens": [
+      {
+        "src": "/assets/screens/ricoflux-s1.webp",
+        "width": 460,
+        "height": 996,
+        "bytes": 25448
+      },
+      {
+        "src": "/assets/screens/ricoflux-s2.webp",
+        "width": 460,
+        "height": 996,
+        "bytes": 16926
+      },
+      {
+        "src": "/assets/screens/ricoflux-s3.webp",
+        "width": 460,
+        "height": 818,
+        "bytes": 15754
+      }
+    ],
+    "thumb": null
+  },
+  "piprelic": {
+    "screens": [
+      {
+        "src": "/assets/screens/piprelic-s1.webp",
+        "width": 460,
+        "height": 996,
+        "bytes": 28632
+      },
+      {
+        "src": "/assets/screens/piprelic-s2.webp",
+        "width": 460,
+        "height": 996,
+        "bytes": 18412
+      },
+      {
+        "src": "/assets/screens/piprelic-s3.webp",
+        "width": 460,
+        "height": 818,
+        "bytes": 19626
+      }
+    ],
+    "thumb": null
+  },
+  "studyblock": {
+    "screens": [
+      {
+        "src": "/assets/screens/studyblock-s1.webp",
+        "width": 460,
+        "height": 996,
+        "bytes": 27012
+      },
+      {
+        "src": "/assets/screens/studyblock-s2.webp",
+        "width": 460,
+        "height": 996,
+        "bytes": 10036
+      },
+      {
+        "src": "/assets/screens/studyblock-s3.webp",
+        "width": 460,
+        "height": 818,
+        "bytes": 17462
+      }
+    ],
+    "thumb": null
+  },
+  "zeroslip": {
+    "screens": [
+      {
+        "src": "/assets/screens/zeroslip-s1.webp",
+        "width": 460,
+        "height": 996,
+        "bytes": 24490
+      },
+      {
+        "src": "/assets/screens/zeroslip-s2.webp",
+        "width": 460,
+        "height": 996,
+        "bytes": 24950
+      },
+      {
+        "src": "/assets/screens/zeroslip-s3.webp",
+        "width": 460,
+        "height": 818,
+        "bytes": 15838
+      }
+    ],
+    "thumb": null
+  },
+  "crowngrid": {
+    "screens": [
+      {
+        "src": "/assets/screens/crowngrid-s1.webp",
+        "width": 460,
+        "height": 996,
+        "bytes": 24716
+      },
+      {
+        "src": "/assets/screens/crowngrid-s2.webp",
+        "width": 460,
+        "height": 996,
+        "bytes": 15814
+      },
+      {
+        "src": "/assets/screens/crowngrid-s3.webp",
+        "width": 460,
+        "height": 818,
+        "bytes": 9230
+      }
+    ],
+    "thumb": null
+  },
+  "swipeclean": {
+    "screens": [
+      {
+        "src": "/assets/screens/swipeclean-s1.webp",
+        "width": 460,
+        "height": 996,
+        "bytes": 25230
+      },
+      {
+        "src": "/assets/screens/swipeclean-s2.webp",
+        "width": 460,
+        "height": 996,
+        "bytes": 11578
+      },
+      {
+        "src": "/assets/screens/swipeclean-s3.webp",
+        "width": 460,
+        "height": 818,
+        "bytes": 13642
+      }
+    ],
+    "thumb": null
+  }
+}

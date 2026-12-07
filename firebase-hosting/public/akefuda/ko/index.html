@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>AkeFuda — 공정 시드 일본 화투 코이코이 1국 체험</title>
   <meta name="description" content="로그인 없이 30초 만에 1국 웹 체험! SHA-256 공정 시드 증명 에도 다다미 48장 우키요에 화투 코이코이. 실시간 족보 가이드·대국 중 광고 0회 오프라인." />
-  <meta name="theme-color" content="#DFDFC8" />
+  <meta name="theme-color" content="#132A22" />
   <link rel="canonical" href="https://devluce-studio.web.app/akefuda/ko/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/akefuda/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/akefuda/ko/" />
@@ -39,8 +39,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans:wght@400;500;700&family=Shippori+Mincho:wght@600;800&display=swap" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/akefuda/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -130,22 +131,28 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="akefuda">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/akefuda/ko/">
-        <img class="brand__icon" src="/assets/icons/akefuda-192.png" alt="AkeFuda icon" width="192" height="192" fetchpriority="high" />
-        <span>AkeFuda</span>
-        <span class="brand__seal">朱札</span>
-      </a>
-      <nav class="nav-links" aria-label="AkeFuda navigation">
-        <a href="/ko/">스튜디오 허브</a>
-        <a href="/akefuda/ko/" aria-current="page">1국 웹 데모</a>
-        <a href="/akefuda/ko/privacy/">개인정보처리방침</a>
-        <a href="/akefuda/ko/support/">고객지원</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="이구사 다다미 라이트 / 흑칠 다크 테마 전환" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ko/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/akefuda-192.png" alt="" width="192" height="192" />
+          <span>AkeFuda</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="AkeFuda navigation">
+        <a class="v3-nav__link" href="#workbench-tool">웹 도구</a>
+        <a class="v3-nav__link" href="#screens">화면</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">핵심 기능</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/akefuda/ko/support/">지원</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="이구사 다다미 라이트 / 흑칠 다크 테마 전환" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
@@ -153,21 +160,35 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="badge badge--vermilion">출시 예정 · TestFlight · 6개 언어</span>
-          <span class="badge badge--indigo">SHA-256 공정 시드 · Zero-Peeking AI</span>
-          <span class="badge badge--pine">오프라인 · 로컬 SQLite</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="akefuda">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/akefuda-192.png" alt="AkeFuda app icon" width="192" height="192" fetchpriority="high" />
+          <h1>AkeFuda</h1>
+          <p class="v3-app-hero__lead">48장 사계절 화투패를 짝짓고 실시간 족보 레이더로 코이코이 승부를 결정하는 오프라인 화투 게임입니다.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">웹 도구 실행</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/akefuda/ko/support/">TestFlight · 지원</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6개 언어</p>
         </div>
-        <h1>배패 조작 0% 수학 증명. 에도 다다미 화투 코이코이.</h1>
-        <p class="lead">로그인 없이 브라우저에서 바로 정통 일본 화투 코이코이 1국을 체험해 보세요. 앱과 동일한 mulberry32 · SHA-256 공정 시드로 시작 전 48장 배패를 커밋하고, 대국 후 WebCrypto SHA-256 1탭 검증과 9:16 우키요에 두루마리 PNG 저장까지 경험할 수 있습니다.</p>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/akefuda-s1.webp" alt="AkeFuda main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="demo-section" aria-label="AkeFuda 30초 1국 일본 화투 코이코이 &amp; SHA-256 공정 시드 웹 데모">
-      <div class="container">
-        <div id="akefuda-demo" class="parlor-shell" data-lang="ko">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">브라우저 웹 도구</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="akefuda-demo" class="parlor-shell" data-lang="ko">
           <div class="parlor-topbar">
             <div class="parlor-meta">
               <span class="parlor-title">에도 다다미 1국 코이코이 대국장</span>
@@ -259,11 +280,7 @@
 
           <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
         </div>
-      </div>
-    </section>
-
-    <!-- 1-Tap SHA-256 Fair Seed Verification Modal -->
-    <div id="fair-seed-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="fair-seed-title">
+<div id="fair-seed-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="fair-seed-title">
       <div class="modal-sheet">
         <div class="modal-head">
           <h3 id="fair-seed-title" data-role="modal-title">SHA-256 Fair Seed</h3>
@@ -275,64 +292,89 @@
         <div data-role="modal-body"></div>
       </div>
     </div>
-
-    <section class="section section--border" aria-labelledby="geo-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="geo-heading">AkeFuda(아케후다)란 무엇인가요?</h2>
-          <p>AkeFuda(com.devluce.akefuda)는 회원가입과 오프라인으로 즐기는 정통 일본 화투 코이코이 카드 게임(iOS·Android)입니다. 매 국 시작 전 48장 전체 배패 시드의 SHA-256 해시를 커밋하고 대국 종료 후 48장 전체 순서를 1탭 공개 검증해 배패 조작 0%를 수학적으로 입증합니다. 에도 이구사 다다미 위 48장 네오-우키요에 화투패, 1~12월 숫자 배지, 실시간 10대 족보 레이더, 3단계 Zero-Peeking AI, 데일리 12월전, 48패 도감, 9:16 두루마리 공유 카드를 제공하며 대국 중 배너·강제 광고 0회 및 순수 점수(문) 전용 4+ 정책을 지킵니다.</p>
-        </div>
-
-        <div class="app-bridge">
-          <p>1국 완료 &amp; SHA-256 공정 시드 검증 완료! AkeFuda 앱에서 3/6/12월전, 매일 동일 시드 12월전, 3단계 Zero-Peeking AI, 48패 도감, AI 기보 복기를 대국 중 광고 0회·오프라인으로 이어가세요.</p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--vermilion" href="/akefuda/ko/support/">TestFlight &amp; 고객지원</a>
-            <a class="btn" href="/akefuda/ko/privacy/">개인정보처리방침</a>
-          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">SHA-256 공정 시드 증명 · 48장 네오-우키요에 패 · 실시간 족보 레이더</h2>
-        <div class="feat-grid">
-          <article class="feat-card">
-            <div class="feat-card__kicker">01 / SHA-256 공정 시드</div>
-            <h3>48장 전체 배패 사전 커밋 &amp; 1탭 공개 검증</h3>
-            <p>첫 수 전 48장 덱 셔플 시드의 SHA-256 해시를 상단에 고정합니다. 종료 후 시드와 48장 전체 순서(내 8·AI 8·바닥 8·산패 24)를 오프라인 재계산해 100% 무조작을 검증합니다.</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">AkeFuda 실제 화면</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/akefuda-s1.webp" alt="AkeFuda — 에도 다다미 화투 코이코이 대국" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">에도 다다미 화투 코이코이 대국</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/akefuda-s2.webp" alt="AkeFuda — 흑칠 야간 다다미 테마" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">흑칠 야간 다다미 테마</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/akefuda-s3.webp" alt="AkeFuda — 1국 족보 정산 &amp; 두루마리 결과" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">1국 족보 정산 &amp; 두루마리 결과</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">핵심 기능</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>직관적인 48장 화투 &amp; 1~12월 배지</h3>
+            <p>처음 접해도 쉽게 구분할 수 있는 월 배지와 낼 수 있는 패를 비추는 금박 매칭 가이드를 지원합니다.</p>
           </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">02 / ZERO-PEEKING AI</div>
-            <h3>손패·산패 열람 0% 매·죽·송 3단계 공정 AI</h3>
-            <p>AI는 오직 공개된 바닥패·획득패와 자신의 손패만 참조합니다. 입문(매)부터 중급(죽), 명인(송)까지 공정한 수싸움을 즐기세요.</p>
+          <article class="v3-feature-col">
+            <h3>실시간 10대 족보 레이더</h3>
+            <p>광·단·열끗·피 조합과 다음 한 장으로 완성되는 족보를 한눈에 보며 코이코이 여부를 판단합니다.</p>
           </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">03 / 48장 네오-우키요에 패</div>
-            <h3>매칭 패 금박 발광 &amp; 1~12월 숫자 배지 토글</h3>
-            <p>12개월 전통 식물을 6색 목판화 벡터로 정교하게 담았습니다. 매칭 바닥패 금박 발광, 1~12월 배지, 오광·저록접·꽃놀이 한 잔·달맞이 한 잔·홍단·청단 실시간 레이더로 30초 입문이 가능합니다.</p>
+          <article class="v3-feature-col">
+            <h3>3단계 오프라인 AI &amp; 데일리 12월전</h3>
+            <p>매·죽·송 3단계 AI 대전과 매일 바뀌는 12개월 챌린지를 오프라인으로 즐길 수 있습니다.</p>
           </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">04 / 9:16 두루마리 &amp; 도감</div>
-            <h3>3/6/12월전 · 데일리 12월전 · 48패 도감</h3>
-            <p>3분 통근 3월전, 전 세계 동일 시드 데일리 12월전(주홍 낙관 캘린더), 48패 도감, 1080×1920 9:16 우키요에 두루마리 PNG 및 JSON 백업을 지원합니다.</p>
-          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/foilclash/ko/">
+            <span class="v3-next-link__label">다음 앱</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/foilclash-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>FoilClash</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/akefuda/ko/privacy/">개인정보처리방침</a>
+            <a href="/akefuda/ko/support/">고객지원</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">AkeFuda · DevLuce App Studio</div>
-          <p class="site-footer__tag">SHA-256 공정 시드 증명 · 에도 다다미 48장 우키요에 화투 코이코이 · 오프라인.</p>
+          <div class="v3-footer__brand">AkeFuda · DevLuce Studio</div>
+          <p class="v3-footer__tagline">에도 다다미 위에서 즐기는 48장 일본 화투 코이코이와 실시간 족보 레이더.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/ko/">스튜디오 허브</a>
           <a href="/akefuda/ko/privacy/">개인정보처리방침</a>
-          <a href="/akefuda/ko/support/">고객지원 &amp; FAQ</a>
+          <a href="/akefuda/ko/support/">고객지원</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -349,13 +391,11 @@
           <a href="/akefuda/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. All rights reserved.</span>
-        <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/akefuda/akefuda-engine.js"></script>
   <script src="/akefuda/akefuda-ui.js"></script>
 </body>

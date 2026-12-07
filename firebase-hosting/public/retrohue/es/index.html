@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>RetroHue — Cámara Filtro Retro y Editor Vintage</title>
   <meta name="description" content="Prueba 10 filtros retro, grano, fugas de luz y fecha '98 en tu navegador (0 subidas). Descarga RetroHue para cámara en vivo a 60fps sin marcas." />
-  <meta name="theme-color" content="#14110F" />
+  <meta name="theme-color" content="#0B0B0D" />
   <link rel="canonical" href="https://devluce-studio.web.app/retrohue/es/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/" />
@@ -34,8 +34,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/retrohue/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -66,56 +67,64 @@
   }
   </script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Ir al contenido</a>
+<body class="v3-app-page" data-app-skin="retrohue">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/retrohue/es/">
-        <img class="brand__icon" src="/assets/icons/retrohue-192.png" alt="Icono de RetroHue" width="192" height="192" />
-        <span>RetroHue</span>
-      </a>
-      <nav class="nav-links" aria-label="Navegación RetroHue">
-        <a href="/es/">Estudio</a>
-        <a href="/retrohue/es/" aria-current="page">Editor 1 Toque</a>
-        <a href="/retrohue/privacy/">Privacy</a>
-        <a href="/retrohue/support/">Support</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="Cambiar tema" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/es/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/retrohue-192.png" alt="" width="192" height="192" />
+          <span>RetroHue</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="RetroHue navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Herramienta</a>
+        <a class="v3-nav__link" href="#screens">Capturas</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funciones</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/retrohue/support/">Soporte</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="Cambiar tema" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
     </div>
   </header>
 
-  <div class="atelier-bar">
-    <div class="container atelier-bar__inner">
-      <div class="privacy-badge">
-        <span class="privacy-badge__dot" aria-hidden="true"></span>
-        <span>0 Bytes Subidos &middot; 100% HTML5 Canvas Local</span>
-      </div>
-      <div class="atelier-facts">
-        <span>10 Filtros Retro Originales</span>
-        <span>&middot;</span>
-        <span>Sin Marca de Agua</span>
-        <span>&middot;</span>
-        <span>TestFlight (iOS &amp; Android)</span>
-      </div>
-    </div>
-  </div>
-
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__head">
-          <h1>Editor Retro en 1 Toque con Fugas de Luz y Fecha &rsquo;98</h1>
-          <p class="lead">
-            Aplica los 10 filtros originales de RetroHue, intensidad en vivo, grano, fugas de luz cálidas o prisma y sello de fecha luminoso directamente en tu navegador—offline, sin subir tus fotos y sin marcas de agua.
-          </p>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="retrohue">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/retrohue-192.png" alt="RetroHue app icon" width="192" height="192" fetchpriority="high" />
+          <h1>RetroHue</h1>
+          <p class="v3-app-hero__lead">Captura fotos a 60fps y video a 30fps con filtros en vivo o edita tu galería en un toque sin marcas de agua.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Probar herramienta</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/retrohue/support/">TestFlight y soporte</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 idiomas</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/retrohue-s1.webp" alt="RetroHue main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
         </div>
       </div>
     </section>
-
-    <section class="editor-section" data-workbench="retrohue" aria-label="Editor Retro HTML5 Canvas RetroHue">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Herramienta interactiva web</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<section class="editor-section" data-workbench="retrohue" aria-label="Editor Retro HTML5 Canvas RetroHue">
       <div class="container">
         <div class="editor-layout">
           <div class="viewfinder-card">
@@ -222,38 +231,90 @@
           </aside>
         </div>
 
-        <div class="app-bridge">
-          <p class="app-bridge__copy">
-            <strong>¿Quieres ver los 10 filtros retro en vivo a 60fps antes de disparar?</strong> Consigue <strong>RetroHue</strong> offline en iOS y Android (sin registro ni marcas de agua).
-          </p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--amber" data-role="app-deeplink" href="retrohue://filter/golden_film">Abrir en RetroHue App</a>
-            <a class="btn btn--subtle" href="/retrohue/support/">Soporte</a>
-          </div>
+        </div></section>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="geo-heading-es">
-      <div class="container">
-        <h2 id="geo-heading-es">¿Qué es RetroHue?</h2>
-        <div class="geo-block">
-          <p>
-            <strong>¿Qué es RetroHue?</strong> RetroHue (<code>com.devluce.retrohue</code>) es una cámara de filtros retro en vivo a 60fps y editor vintage en 1 toque offline para iOS y Android, sin registro, sin marcas de agua y con cero banners en el visor. Su motor nativo GPU 3D LUT 64&sup3; ofrece 5 filtros para siempre (<code>90s Disposable</code>, <code>Golden Film</code>, <code>Y2K Digicam</code>, <code>Cinema Night</code>, <code>Classic B&amp;W</code>) y 5 filtros de autor (<code>Tokyo Pastel</code>, <code>Warm Cream</code>, <code>Retro Mood</code>, <code>Mint Summer</code>, <code>Soft Glow</code>) con vista previa gratuita y desbloqueo de 24 horas con un anuncio corto opcional.
-          </p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Dentro de RetroHue</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/retrohue-s1.webp" alt="RetroHue — Visor analógico a 60fps" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Visor analógico a 60fps</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/retrohue-s2.webp" alt="RetroHue — Editor de álbum en un toque" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Editor de álbum en un toque</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/retrohue-s3.webp" alt="RetroHue — Controles de cuarto oscuro y fecha" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Controles de cuarto oscuro y fecha</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Funciones clave</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Diez estilos analógicos propios</h3>
+            <p>Aplica 5 estilos base y 5 de autor con control continuo de intensidad en tiempo real.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Grano, fugas de luz y fecha ’98</h3>
+            <p>Combina textura analógica, fugas cálidas o prisma, sello de fecha y recorte 3:4, 1:1 o 9:16.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Procesado 100 % local</h3>
+            <p>Todas tus fotos permanecen en tu dispositivo o navegador sin subidas ni marcas de agua.</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/neatloop/es/">
+            <span class="v3-next-link__label">Siguiente app</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/neatloop-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>NeatLoop</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/retrohue/privacy/">Política de privacidad</a>
+            <a href="/retrohue/support/">Soporte</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
-        <div class="site-footer__brand">RetroHue by DevLuce Studio</div>
-        <div class="site-footer__links">
-          <a href="/es/">DevLuce Studio</a>
-          <a href="/retrohue/privacy/">Privacy</a>
-          <a href="/retrohue/support/">Support</a>
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand">RetroHue · DevLuce Studio</div>
+          <p class="v3-footer__tagline">Cámara retro en vivo a 60fps con 10 estilos de película, grano y fecha ’98.</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/es/">Estudio</a>
+          <a href="/retrohue/privacy/">Política de privacidad</a>
+          <a href="/retrohue/support/">Soporte</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -270,13 +331,11 @@
           <a href="/retrohue/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>&copy; 2026 DevLuce Studio. On-Device Local Processing.</span>
-        <span>Contact: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/retrohue/retrohue-engine.js"></script>
   <script src="/retrohue/retrohue-ui.js"></script>
 </body>

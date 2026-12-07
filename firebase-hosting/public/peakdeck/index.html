@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>PeakDeck — Fair Portrait TriPeaks Solitaire (Demo)</title>
   <meta name="description" content="Play today's 100% solvable fair TriPeaks Solitaire deal in your browser. Portrait one-hand card game with 0 coins, 0 hearts &amp; 6 layouts." />
-  <meta name="theme-color" content="#F5EFE6" />
+  <meta name="theme-color" content="#163024" />
   <link rel="canonical" href="https://devluce-studio.web.app/peakdeck/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/peakdeck/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/peakdeck/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/peakdeck/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -124,50 +125,62 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="peakdeck">
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/peakdeck/">
-        <img class="brand__icon" src="/assets/icons/peakdeck-192.png" alt="PeakDeck icon" width="192" height="192" />
-        <span>PeakDeck</span>
-      </a>
-      <nav class="nav-links" aria-label="PeakDeck navigation">
-        <a href="/">Studio Hub</a>
-        <a href="/peakdeck/" aria-current="page">Daily Demo</a>
-        <a href="/peakdeck/privacy/">Privacy</a>
-        <a href="/peakdeck/support/">Support</a>
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/peakdeck-192.png" alt="" width="192" height="192" />
+          <span>PeakDeck</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="PeakDeck navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Web Tool</a>
+        <a class="v3-nav__link" href="#screens">Screens</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Highlights</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/peakdeck/support/">Support</a>
+        
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container hero__grid">
-        <div>
-          <div class="status-row">
-            <span class="badge badge--terra">TestFlight Beta</span>
-            <span class="badge badge--sage">100% Solvable Fair Deals</span>
-            <span class="badge">6 Languages · 0 Coins</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="peakdeck">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/peakdeck-192.png" alt="PeakDeck app icon" width="192" height="192" fetchpriority="high" />
+          <h1>PeakDeck</h1>
+          <p class="v3-app-hero__lead">Clear sculpted 7-column card peaks with one hand, 5-chain Wild Cards, and mathematically verified fair deals.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Try Web Tool</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/peakdeck/support/">TestFlight &amp; Support</a>
           </div>
-          <h1>One-Hand Portrait TriPeaks — Zero Coins, 100% Solvable.</h1>
-          <p class="lead">PeakDeck is an offline-first portrait TriPeaks Solitaire card game by DevLuce for comfortable one-hand play. Every deal is generated with a deterministic xoshiro128** solver and verified 100% solvable with zero wildcards before your first tap.</p>
-          <ul class="pill-list">
-            <li>7-Column Portrait Peaks (6 Layouts)</li>
-            <li>100% Solvable Verified Deals</li>
-            <li>5-Chain Wild Card Surge</li>
-            <li>4-Color Suit Accessibility</li>
-            <li>6 Languages · 100% Offline</li>
-          </ul>
-          <p class="lead">How to play today’s web demo: Tap any highlighted card that is 1 rank higher or lower than the Waste pile (Aces wrap seamlessly with Kings and 2s). Chain 5 matches without drawing from Stock to charge a Wild Card, and use 3 Undos per deal.</p>
-          <div class="btn-group">
-            <a class="btn btn--primary" href="/peakdeck/support/#launch">Beta &amp; Launch Status</a>
-            <a class="btn btn--secondary" href="/peakdeck/privacy/">Privacy Policy</a>
-          </div>
+          <p class="v3-app-hero__meta">iOS &amp; Android · TestFlight · 6 Languages</p>
         </div>
 
-        <section id="peakdeck-demo" class="demo-shell" data-lang="en" aria-label="PeakDeck Daily Fair Deal Web Demo">
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/peakdeck-s1.webp" alt="PeakDeck main interface" width="460" height="996" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Interactive Browser Tool</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<section id="peakdeck-demo" class="demo-shell" data-lang="en" aria-label="PeakDeck Daily Fair Deal Web Demo">
           <div class="demo-hud">
             <span id="daily-title">Daily Fair Seed</span>
             <span id="score-readout" class="tabular">Score 0</span>
@@ -206,33 +219,89 @@
 
           <div id="status-msg" class="status-msg" role="status"></div>
         </section>
+        </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="peakdeck-highlights">
-      <div class="container">
-        <h2 id="peakdeck-highlights">Why portrait TriPeaks feels better on PeakDeck</h2>
-        <div class="feature-ledger">
-          <div class="feature-row"><h3>6 Sculpted 7-Column Portrait Layouts</h3><p>Cycle cleanly through Three Peaks, Twin Arch, Cascade Crown, Canyon Ridge, Sun Spire, and Diamond Crest—engineered for jumbo cards on vertical phone screens.</p></div>
-          <div class="feature-row"><h3>Verified 100% Solvable Fair Seeds</h3><p>Every stage and daily seed is verified solvable by a deterministic solver with zero wildcards before play starts, ending frustrating dead-end shuffles.</p></div>
-          <div class="feature-row"><h3>5-Chain Wild Surge &amp; 3 Undos</h3><p>String together 5 matches without touching Stock to charge a Wild Card (up to 2 banked) and undo mistakes freely up to 3 times per deal.</p></div>
-          <div class="feature-row"><h3>Offline · Local SQLite · JSON Backup</h3><p>Zero coins, zero energy bars, and zero accounts. Supported strictly by G-rated Google AdMob with full local SQLite persistence and JSON backup/restore.</p></div>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Inside PeakDeck</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/peakdeck-s1.webp" alt="PeakDeck — Portrait TriPeaks felt table" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Portrait TriPeaks felt table</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/peakdeck-s2.webp" alt="PeakDeck — 5-chain Wild Card combo play" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">5-chain Wild Card combo play</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/peakdeck-s3.webp" alt="PeakDeck — Daily clear share poster" width="460" height="818" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Daily clear share poster</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Core Highlights</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Verified Solvable Deals</h3>
+            <p>Every daily and standard board is checked before dealing so every round rewards sharp planning.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>One-Hand Portrait Layout</h3>
+            <p>Six sculpted 7-column peak layouts with large 4-color suit readability built for comfortable thumb play.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>5-Chain Wild Cards &amp; Undo</h3>
+            <p>Extend streaks to earn Wild Cards and refine tricky lines with three built-in Undos per board.</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/loadrack/">
+            <span class="v3-next-link__label">Next in Studio</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/loadrack-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>LoadRack</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/peakdeck/privacy/">Privacy Policy</a>
+            <a href="/peakdeck/support/">Support</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">PeakDeck by DevLuce</div>
-          <p style="margin:6px 0 0;">One-Hand Portrait TriPeaks Solitaire · 100% Solvable Fair Deals.</p>
+          <div class="v3-footer__brand">PeakDeck · DevLuce Studio</div>
+          <p class="v3-footer__tagline">One-hand portrait TriPeaks Solitaire with verified solvable daily deals.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/">Studio Hub</a>
           <a href="/peakdeck/privacy/">Privacy Policy</a>
           <a href="/peakdeck/support/">Support</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -249,9 +318,8 @@
           <a href="/peakdeck/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. All rights reserved.</span>
-        <span>Support: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>

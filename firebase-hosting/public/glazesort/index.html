@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>GlazeSort — Large-Print Ceramic Bead Color Sort Puzzle</title>
   <meta name="description" content="Play today's 30-second ceramic bead sort puzzle online! Embossed colorblind symbols, 100% solvable fair boards, no timer &amp; zero mid-level ads." />
-  <meta name="theme-color" content="#F2EFE9" />
+  <meta name="theme-color" content="#EEF5FA" />
   <link rel="canonical" href="https://devluce-studio.web.app/glazesort/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/glazesort/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/glazesort/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/glazesort/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -128,21 +129,28 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="glazesort">
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/glazesort/">
-        <img class="brand__icon" src="/assets/icons/glazesort-192.png" alt="GlazeSort icon" width="192" height="192" fetchpriority="high" />
-        <span>GlazeSort</span>
-      </a>
-      <nav class="nav-links" aria-label="GlazeSort navigation">
-        <a href="/">Studio Hub</a>
-        <a href="/glazesort/" aria-current="page">30s Web Demo</a>
-        <a href="/glazesort/privacy/">Privacy</a>
-        <a href="/glazesort/support/">Support</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="Toggle Warm Washi light or Deep Slate Lacquer dark theme" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/glazesort-192.png" alt="" width="192" height="192" />
+          <span>GlazeSort</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="GlazeSort navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Web Tool</a>
+        <a class="v3-nav__link" href="#screens">Screens</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Highlights</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/glazesort/support/">Support</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="Toggle Warm Washi light or Deep Slate Lacquer dark theme" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
@@ -150,21 +158,35 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="badge badge--celadon">TestFlight · 6 Languages</span>
-          <span class="badge badge--brass">100% Solvable · Zero Timers</span>
-          <span class="badge badge--walnut">Offline · Local SQLite</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="glazesort">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/glazesort-192.png" alt="GlazeSort app icon" width="192" height="192" fetchpriority="high" />
+          <h1>GlazeSort</h1>
+          <p class="v3-app-hero__lead">Sort kiln-glazed ceramic beads at your own pace with high-contrast embossed symbols, large print, and safe branch rewind.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Try Web Tool</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/glazesort/support/">TestFlight &amp; Support</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS &amp; Android · TestFlight · 6 Languages</p>
         </div>
-        <h1>Kiln-Glazed Ceramic Bead Sort — Calm, Clear &amp; 100% Fair.</h1>
-        <p class="lead">Play today's Morning Daily Warmup (5 colors) right here in 30 seconds—synced via the exact same mulberry32 seed as the mobile app, with Okabe-Ito colorblind glazes, embossed symbols, zero timers, and 9:16 Porcelain Seal PNG export.</p>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/glazesort-s1.webp" alt="GlazeSort main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="demo-section" aria-label="GlazeSort 30-Second Daily Ceramic Bead Sort Demo">
-      <div class="container">
-        <div id="glazesort-demo" class="studio-shell" data-lang="en">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Interactive Browser Tool</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="glazesort-demo" class="studio-shell" data-lang="en">
           <div class="studio-topbar">
             <div class="studio-course">
               <span class="studio-course__title">Morning Daily #1 · Warmup (5 Glazes)</span>
@@ -224,66 +246,89 @@
             <p class="clear-panel__bridge">Cleared Today's Warmup? Continue offline with Focus (7 colors), Master (9 colors), 100+ fair stages, Safe Branch Rewind &amp; Deep Slate Lacquer Dark mode in GlazeSort — offline on iOS &amp; Android.</p>
           </div>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section--border" aria-labelledby="geo-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="geo-heading">What is GlazeSort?</h2>
-          <p>GlazeSort (com.devluce.glazesort) is an offline ceramic bead color sorting puzzle for iOS and Android designed for eye comfort, colorblind accessibility, and fair play. Instead of neon liquid tubes, GlazeSort arranges kiln-glazed porcelain beads (44–50pt) inside wide frosted glass cylinders on smoked walnut rests, pairing 10 Okabe-Ito colorblind-safe glazes with crisp 24–28pt embossed symbols and Atkinson Hyperlegible Large Print typography. Every stage across 100 curated levels, endless 101+ boards, and the Morning 3-Stage Daily Course is verified 100% solvable by an A* solver with zero extra slots required, backed by Safe Branch Rewind if you hit a dead end—with zero timers and zero mid-level forced ads.</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Inside GlazeSort</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/glazesort-s1.webp" alt="GlazeSort — Kiln-glazed ceramic bead board" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Kiln-glazed ceramic bead board</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/glazesort-s2.webp" alt="GlazeSort — Evening slate dark mode" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Evening slate dark mode</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/glazesort-s3.webp" alt="GlazeSort — Daily clear &amp; porcelain seal" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Daily clear &amp; porcelain seal</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Core Highlights</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Dual-Coded Glazes &amp; Symbols</h3>
+            <p>Every color glaze pairs with a crisp embossed symbol so every bead stays distinct in any lighting or color vision.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Solver-Verified Fair Boards</h3>
+            <p>Every puzzle is solvable from move one, backed by Safe Branch Rewind if you ever box yourself into a corner.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Calm No-Timer Pace</h3>
+            <p>Large-print controls, warm paper or deep slate themes, and a 3-board morning course with zero countdown pressure.</p>
+          </article>
         </div>
 
-        <div class="app-bridge">
-          <p>Cleared Today's Warmup? Continue offline with Focus (7 colors), Master (9 colors), 100+ fair stages, Safe Branch Rewind &amp; Deep Slate Lacquer Dark mode in GlazeSort — offline on iOS &amp; Android.</p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--celadon" href="/glazesort/support/">TestFlight &amp; Support</a>
-            <a class="btn" href="/glazesort/privacy/">Privacy Policy</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/blindslot/">
+            <span class="v3-next-link__label">Next in Studio</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/blindslot-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>BlindSlot</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/glazesort/privacy/">Privacy Policy</a>
+            <a href="/glazesort/support/">Support</a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">Eye Comfort, Embossed Dual-Coding &amp; 100% Verified Fairness</h2>
-        <div class="feat-grid">
-          <article class="feat-card">
-            <span class="feat-card__kicker">01 / EYE COMFORT</span>
-            <h3>Large Ceramic Beads &amp; Embossed Symbols</h3>
-            <p>Wide frosted glass cylinders (52–68pt) and chunky kiln-glazed porcelain beads (44–50pt) pair 10 Okabe-Ito colorblind-safe glazes with crisp 24–28pt embossed symbols (Leaf, Wave, Blossom, Sun, Crescent, Diamond, Heart, Pine, Droplet, Hexagon) and Atkinson Hyperlegible Large Print.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">02 / 100% SOLVABLE</span>
-            <h3>Solver-Verified Fair Boards &amp; Safe Rewind</h3>
-            <p>Every board across 100 curated stages, endless 101+ stages, and daily courses is verified 100% solvable with zero extra slots by a forward A* solver. If a tricky move leads to a dead end, Safe Branch Rewind pinpoints the exact solvable turn to jump back to.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">03 / MORNING ROUTINE</span>
-            <h3>3-Stage Daily Course &amp; 9:16 Porcelain Seal</h3>
-            <p>Build a calm 5-minute daily focus habit with Warmup (5 colors), Focus (7 colors), and Master (9 colors). Stamp your Monthly Porcelain Seal Calendar and save or share a crisp 1080×1920 9:16 Porcelain Seal PNG with today's same-seed web link.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">04 / ZERO TIMERS</span>
-            <h3>Warm Washi Light &amp; Deep Slate Lacquer Dark</h3>
-            <p>Play completely offline with zero timers, zero accounts, and local JSON backup—switching effortlessly between glare-free Warm Washi Alabaster daylight and relaxing Deep Slate Lacquer night mode.</p>
-          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">GlazeSort · DevLuce App Studio</div>
-          <div style="margin-top:4px;font-size:0.84rem;">Large-Print Ceramic Bead Sort · Embossed Symbols · 100% Solvable · offline.</div>
+          <div class="v3-footer__brand">GlazeSort · DevLuce Studio</div>
+          <p class="v3-footer__tagline">Calm ceramic bead color sorting with embossed colorblind symbols &amp; large print.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/">Studio Hub</a>
           <a href="/glazesort/privacy/">Privacy Policy</a>
-          <a href="/glazesort/support/">Support &amp; FAQ</a>
+          <a href="/glazesort/support/">Support</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -300,13 +345,11 @@
           <a href="/glazesort/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. All rights reserved.</span>
-        <span>Support: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/glazesort/glazesort-engine.js"></script>
   <script src="/glazesort/glazesort-ui.js"></script>
 </body>

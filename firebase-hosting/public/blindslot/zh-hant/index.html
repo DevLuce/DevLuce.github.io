@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>BlindSlot — 盲排 1-5、16 強錦標賽與 S-D 層級表製作</title>
   <meta name="description" content="免登入直接在瀏覽器暢玩今日 Daily Blind 5 盲排、16 強錦標賽與 S-D 層級表出圖。遊玩過程零廣告的 離線 App BlindSlot。" />
-  <meta name="theme-color" content="#F7F3EA" />
+  <meta name="theme-color" content="#2E1065" />
   <link rel="canonical" href="https://devluce-studio.web.app/blindslot/zh-hant/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/blindslot/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/blindslot/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Space+Mono:wght@400;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/blindslot/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -126,21 +127,28 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="blindslot">
   <a class="skip-link" href="#main">跳至主要內容</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/blindslot/zh-hant/">
-        <img class="brand__icon" src="/assets/icons/blindslot-192.png" alt="BlindSlot icon" width="192" height="192" fetchpriority="high" />
-        <span>BlindSlot</span>
-      </a>
-      <nav class="nav-links" aria-label="BlindSlot navigation">
-        <a href="/zh-hant/">工作室首頁</a>
-        <a href="/blindslot/zh-hant/" aria-current="page">網頁工具</a>
-        <a href="/blindslot/privacy/">隱私權</a>
-        <a href="/blindslot/support/">支援</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="切換淺色或深色孔版印刷主題" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/zh-hant/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/blindslot-192.png" alt="" width="192" height="192" />
+          <span>BlindSlot</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="BlindSlot navigation">
+        <a class="v3-nav__link" href="#workbench-tool">網頁工具</a>
+        <a class="v3-nav__link" href="#screens">實機畫面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">核心亮點</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/blindslot/support/">支援</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="切換淺色或深色孔版印刷主題" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
@@ -148,21 +156,35 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="badge badge--cobalt">TestFlight · 6 國語言</span>
-          <span class="badge badge--vermilion">遊玩過程零廣告</span>
-          <span class="badge badge--marigold">離線 · 免登入 · 離線</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="blindslot">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/blindslot-192.png" alt="BlindSlot app icon" width="192" height="192" fetchpriority="high" />
+          <h1>BlindSlot</h1>
+          <p class="v3-app-hero__lead">在未知下一題的情況下排定名次，或開啟 16 強淘汰賽並與好友比對排名契合度。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">開啟網頁工具</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/blindslot/support/">TestFlight 與支援</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 國語言</p>
         </div>
-        <h1>盲排 1–5 與 16 強錦標賽 — 遊玩過程零廣告。</h1>
-        <p class="lead">在完全不知道下一張的前提下逐一抽出神秘卡片，直接蓋章鎖定 01–05 名次；或開啟 16 強二選一淘汰賽，在瀏覽器免上傳一鍵下載 S–D 層級表 PNG。</p>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/blindslot-s1.webp" alt="BlindSlot main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="tool-section" aria-label="BlindSlot 線上每日盲排 5 與 16 強錦標賽層級表工具">
-      <div class="container">
-        <div id="blindslot-tool" class="stage-shell" data-lang="zh-hant">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">瀏覽器互動工具</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="blindslot-tool" class="stage-shell" data-lang="zh-hant">
           <div class="stage-tabs" role="tablist" aria-label="BlindSlot web modes">
             <button type="button" class="stage-tab" role="tab" id="tab-blind" data-tab="blind" aria-selected="true" aria-controls="panel-blind">
               <span>Daily Blind 5</span>
@@ -261,66 +283,89 @@
             <div class="result-panel" data-role="brk-result" hidden></div>
           </div>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section--border" aria-labelledby="geo-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="geo-heading">什麼是 BlindSlot？</h2>
-          <p>BlindSlot（com.devluce.blindslot）是一款免登入、遊玩過程完全零廣告的 離線盲排排行榜（1–5／1–10）、16 強錦標賽與 S–D 層級表 App（iOS 與 Android）。開啟即進入每日全球同序的 Daily Blind 5，支援 10 格 Blind 10、每回合自願 1 次交換槽位、一鍵切換 S–D 層級表、45 款原創牌組與無限相簿照片自訂牌組、9:16 孔版印刷結果海報，以及免伺服器計算一致率（%）的好友同序反駁代碼。</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">BlindSlot 實機畫面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/blindslot-s1.webp" alt="BlindSlot — 每日盲排 5 舞台畫面" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">每日盲排 5 舞台畫面</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/blindslot-s2.webp" alt="BlindSlot — 16 強淘汰賽對戰模式" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">16 強淘汰賽對戰模式</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/blindslot-s3.webp" alt="BlindSlot — 一鍵 S–D 分級表海報" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">一鍵 S–D 分級表海報</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">核心功能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>盲排 5・10 與 16 強淘汰賽</h3>
+            <p>將隨機題目排入 1–5 名並保留一次交換機會，也能隨時切換 16 強捉對廝殺。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>45 組主題與自訂相片題庫</h3>
+            <p>內建美食、電影與生活 45 組原創題庫，並可用相簿照片無上限自建題庫。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>同順序好友反駁連結</h3>
+            <p>分享精簡連結讓好友以相同出題順序作答，即時比對雙方契合度百分比。</p>
+          </article>
         </div>
 
-        <div class="app-bridge">
-          <p>想離線暢玩 45 款原創牌組、無限自訂照片牌組、Blind 10、每日連勝與 9:16 孔版印刷海報？立即體驗 BlindSlot（iOS / Android）。</p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--marigold" href="/blindslot/support/">TestFlight 與支援</a>
-            <a class="btn" href="/blindslot/privacy/">隱私權政策</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/retrohue/zh-hant/">
+            <span class="v3-next-link__label">下一款 App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/retrohue-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>RetroHue</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/blindslot/privacy/">隱私權政策</a>
+            <a href="/blindslot/support/">支援</a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">3 大模式・45 款原創牌組・離線同序反駁對決</h2>
-        <div class="feat-grid">
-          <article class="feat-card">
-            <span class="feat-card__kicker">01 / 遊玩零廣告</span>
-            <h3>開啟即玩 Daily Blind 5 與 Blind 10</h3>
-            <p>無雜亂首頁與途中插播廣告，直接挑戰今日全球相同順序的 Daily Blind 5。將神秘卡片逐張排入 01–05（或 01–10），壓軸最愛晚到時還可用每回合 1 次交換補救。</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">02 / 三合一格式</span>
-            <h3>16 強淘汰賽與一鍵 S–D 層級表</h3>
-            <p>透過快節奏 1 對 1 二選一淘汰賽 45 秒決出冠軍（較小牌組自動 8 強），完賽後一鍵切換 S／A／B／C／D 層級表並直接輸出 PNG。</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">03 / 相同順序反駁</span>
-            <h3>離線 ?d= 反駁連結與一致率（%）</h3>
-            <p>複製免伺服器 Base64url 挑戰連結給好友，對方將以完全相同的順序盲排，完成後立即顯示一致率（%）與雙人第 1 名對決卡。</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">04 / 100% 本機保存</span>
-            <h3>45 款精選牌組＋無限照片自訂牌組</h3>
-            <p>收錄 40 款全球牌組與 5 款繁中在地牌組（夜市小吃、手搖飲配料等），並可用文字與本機相簿照片無限建立 5–32 項自訂牌組，支援 5 秒復原與 JSON 備份。</p>
-          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">BlindSlot · DevLuce App Studio</div>
-          <div style="margin-top:4px;font-size:0.84rem;">離線盲排 1–5／1–10・16 強錦標賽・S–D 層級表・離線。</div>
+          <div class="v3-footer__brand">BlindSlot · DevLuce Studio</div>
+          <p class="v3-footer__tagline">盲排 5 與 10 名次、16 強淘汰賽與一鍵 S–D 分級海報。</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/zh-hant/">工作室首頁</a>
           <a href="/blindslot/privacy/">隱私權政策</a>
-          <a href="/blindslot/support/">支援與常見問題</a>
+          <a href="/blindslot/support/">支援</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -337,13 +382,11 @@
           <span class="is-active" aria-current="page" data-lang-current="zh-hant">繁體中文</span>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. 保留所有權利。</span>
-        <span>聯絡支援: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/blindslot/blindslot-decks.js"></script>
   <script src="/blindslot/blindslot-engine.js"></script>
   <script src="/blindslot/blindslot-ui.js"></script>

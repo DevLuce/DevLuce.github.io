@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>LoadRack —  IWF 彩色槓片、暖身組與 1RM 計算機</title>
   <meta name="description" content="線上計算 IWF 槓片組合、4 階段暖身斜坡與 Epley 1RM。免登入離線重訓紀錄，內建單手微調鍵、-15s/+30s 計時器與 33 部位肌群圖。" />
-  <meta name="theme-color" content="#0F1012" />
+  <meta name="theme-color" content="#121316" />
   <link rel="canonical" href="https://devluce-studio.web.app/loadrack/zh-hant/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/loadrack/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/loadrack/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/loadrack/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -122,39 +123,62 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="loadrack">
   <a class="skip-link" href="#main">跳至主要內容</a>
-  <div class="iwf-stripe" aria-hidden="true"></div>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/loadrack/zh-hant/">
-        <img class="brand__icon" src="/assets/icons/loadrack-192.png" alt="LoadRack icon" width="192" height="192" />
-        <span>LoadRack</span>
-      </a>
-      <nav class="nav-links" aria-label="LoadRack navigation">
-        <a href="/zh-hant/">工作室首頁</a>
-        <a href="/loadrack/zh-hant/" aria-current="page">計算機與 App</a>
-        <a href="/loadrack/privacy/">隱私權</a>
-        <a href="/loadrack/support/">支援</a>
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/zh-hant/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/loadrack-192.png" alt="" width="192" height="192" />
+          <span>LoadRack</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="LoadRack navigation">
+        <a class="v3-nav__link" href="#workbench-tool">網頁工具</a>
+        <a class="v3-nav__link" href="#screens">實機畫面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">核心亮點</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/loadrack/support/">支援</a>
+        
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__intro">
-          <div class="status-row">
-            <span class="badge badge--red">TestFlight 測試 · 6 語言</span>
-            <span class="badge badge--gold">互動 IWF 槓片與暖身計算</span>
-            <span class="badge">離線 · 免登入 · 離線</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="loadrack">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/loadrack-192.png" alt="LoadRack app icon" width="192" height="192" fetchpriority="high" />
+          <h1>LoadRack</h1>
+          <p class="v3-app-hero__lead">支援上次紀錄預填、單手加減鍵、自動休息計時與彩色槓片配重，讓每組訓練紀錄一氣呵成。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">開啟網頁工具</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/loadrack/support/">TestFlight 與支援</a>
           </div>
-          <h1>IWF 槓片架・暖身組斜坡・1RM 計算機 — 離線。</h1>
-          <p class="lead">輸入目標重量（kg / lb）、選擇槓鈴（20/15/10 kg 或 45/35/25 lb），用單手微調鍵（-5/-2.5/+2.5/+5 kg）調整重量，立即顯示單邊 IWF 7 色槓片組合、3–4 階段暖身組與 Epley 1RM。</p>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 國語言</p>
         </div>
 
-        <div id="loadrack-calc" class="calc-grid" data-lang="zh-hant">
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/loadrack-s1.webp" alt="LoadRack main interface" width="460" height="996" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">瀏覽器互動工具</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<div id="loadrack-calc" class="calc-grid" data-lang="zh-hant">
           <section class="rack-card" aria-label="LoadRack IWF 槓片、暖身組與 1RM 計算機">
             <div class="rack-topbar">
               <div class="seg-group" role="group" aria-label="kg / lb">
@@ -246,50 +270,89 @@
             </div>
           </section>
         </div>
-
-        <div class="geo-summary">
-          <strong>什麼是 LoadRack？</strong> LoadRack（com.devluce.loadrack）是一款免登入、離線的離線重訓紀錄與互動式 IWF 彩色槓片、暖身組斜坡與 1RM 計算機 App。支援單邊 7 色槓片計算、3–4 階段暖身斜坡一鍵插入、上次紀錄灰階預填（PREV 80×8）與單手微調鍵（-5/-2.5/+2.5/+5 kg）、自動啟動零誤差 -15s/+30s 組間計時器、正背面 33 路徑解剖學肌群熱力圖、96 種動作與本機 JSON 備份。
-        </div>
-
-        <div class="bridge-cta">
-          <p>想在無訊號地下室健身房使用上次預填、單手微調鍵與 -15s/+30s 自動計時器？立即取得 LoadRack — 離線。</p>
-          <a class="btn btn--primary" href="/loadrack/support/#launch">TestFlight 與上架狀態</a>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="loadrack-features">
-      <div class="container">
-        <h2 id="loadrack-features">為地下室健身房打造 — 100% 離線</h2>
-        <div class="feature-ledger">
-          <div class="feature-row"><h3>IWF 彩色槓片架與一鍵暖身斜坡</h3><p>從任何槓鈴動作呼叫 IWF 7 色槓片架並自動算出 3–4 階段暖身組（空槓・50%・75%・90%），一鍵批量插入且支援 5 秒復原。</p></div>
-          <div class="feature-row"><h3>上次紀錄預填與單手微調鍵</h3><p>內建 5 套課表與無上限自訂課表。灰階預填（PREV 80×8）按一下即紀錄，搭配單手微調鍵（-5/-2.5/+2.5/+5 kg）與啞鈴 ×2 切換。</p></div>
-          <div class="feature-row"><h3>零誤差自動組間計時器（-15s / +30s）</h3><p>正式組打勾即自動開始（設定可開關）的時間戳計時器（60/90/120/180 秒，-15s/+30s/略過），鎖定螢幕依舊零誤差。</p></div>
-          <div class="feature-row"><h3>33 路徑解剖學肌群圖與 9:16 PR 戰績卡</h3><p>追蹤 7 日正背面 33 路徑 SVG 肌群熱力圖、30 日週容量、三項總和與 96 動作 1RM，支援 9:16 PR 卡匯出與 JSON 備份。</p></div>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">LoadRack 實機畫面</h2>
         </div>
-        <div class="lang-pill-row" aria-label="Supported languages">
-          <span class="lang-pill">English (en)</span>
-          <span class="lang-pill">한국어 (ko)</span>
-          <span class="lang-pill">日本語 (ja)</span>
-          <span class="lang-pill">Español (es)</span>
-          <span class="lang-pill">Deutsch (de)</span>
-          <span class="lang-pill">繁體中文 (zh-Hant)</span>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/loadrack-s1.webp" alt="LoadRack — 單手重訓紀錄與計時器" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">單手重訓紀錄與計時器</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/loadrack-s2.webp" alt="LoadRack — IWF 彩色槓片與暖身計算" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">IWF 彩色槓片與暖身計算</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/loadrack-s3.webp" alt="LoadRack — 肌群訓練量解剖熱圖" width="460" height="818" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">肌群訓練量解剖熱圖</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">核心功能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>視覺化 IWF 槓片與暖身階梯</h3>
+            <p>即時顯示 kg/lb 單邊槓片組合，並依目標重量自動算出 3–4 組暖身重量。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>單手快速紀錄每組訓練</h3>
+            <p>自動帶入上次重量、±2.5/5 快捷鍵與完組自動計時，不中斷訓練節奏。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>肌群熱圖與 1RM 換算</h3>
+            <p>透過肌群圖掌握每週訓練分布，並離線換算 Epley 1RM 與百分比重量。</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/ricoflux/zh-hant/">
+            <span class="v3-next-link__label">下一款 App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/ricoflux-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>RicoFlux</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/loadrack/privacy/">隱私權政策</a>
+            <a href="/loadrack/support/">支援</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">LoadRack by DevLuce Studio</div>
-          <p style="margin:6px 0 0;">離線重訓紀錄 · IWF 槓片、暖身組與 1RM 計算機 · 離線。</p>
+          <div class="v3-footer__brand">LoadRack · DevLuce Studio</div>
+          <p class="v3-footer__tagline">離線重訓紀錄、IWF 槓片與暖身計算機、自動休息計時與肌群熱圖。</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/zh-hant/">工作室首頁</a>
           <a href="/loadrack/privacy/">隱私權政策</a>
           <a href="/loadrack/support/">支援</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -306,9 +369,8 @@
           <span class="is-active" aria-current="page" data-lang-current="zh-hant">繁體中文</span>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. 保留所有權利。</span>
-        <span>聯絡支援: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>

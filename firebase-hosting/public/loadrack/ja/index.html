@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>LoadRack —  IWF プレート・ウォームアップ・1RM計算</title>
   <meta name="description" content="IWFカラーバーベルプレート構成・4段階ウォームアップ・Epley 1RMを計算。登録ゼロ・片手ステップキー・-15s/+30sタイマー・33部位筋肉マップ。" />
-  <meta name="theme-color" content="#0F1012" />
+  <meta name="theme-color" content="#121316" />
   <link rel="canonical" href="https://devluce-studio.web.app/loadrack/ja/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/loadrack/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/loadrack/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/loadrack/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -122,39 +123,62 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="loadrack">
   <a class="skip-link" href="#main">本文へスキップ</a>
-  <div class="iwf-stripe" aria-hidden="true"></div>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/loadrack/ja/">
-        <img class="brand__icon" src="/assets/icons/loadrack-192.png" alt="LoadRack icon" width="192" height="192" />
-        <span>LoadRack</span>
-      </a>
-      <nav class="nav-links" aria-label="LoadRack navigation">
-        <a href="/ja/">スタジオハブ</a>
-        <a href="/loadrack/ja/" aria-current="page">計算機＆アプリ</a>
-        <a href="/loadrack/privacy/">プライバシー</a>
-        <a href="/loadrack/support/">サポート</a>
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ja/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/loadrack-192.png" alt="" width="192" height="192" />
+          <span>LoadRack</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="LoadRack navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Webツール</a>
+        <a class="v3-nav__link" href="#screens">画面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">主な機能</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/loadrack/support/">サポート</a>
+        
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__intro">
-          <div class="status-row">
-            <span class="badge badge--red">TestFlight ベータ・6言語</span>
-            <span class="badge badge--gold">IWFプレート＆ウォームアップ計算</span>
-            <span class="badge">100% ・登録不要・オフライン</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="loadrack">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/loadrack-192.png" alt="LoadRack app icon" width="192" height="192" fetchpriority="high" />
+          <h1>LoadRack</h1>
+          <p class="v3-app-hero__lead">前回ゴースト入力と片手ステップキー、自動休憩タイマー、IWFプレート可視化で素早く記録できます。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Webツールを開く</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/loadrack/support/">TestFlight・サポート</a>
           </div>
-          <h1>IWF プレートラック・ウォームアップ・1RM計算機 — オフライン。</h1>
-          <p class="lead">目標重量（kg / lb）とバー（20/15/10kg・45/35/25lb）を選び、片手ステップキー（-5/-2.5/+2.5/+5kg）で微調整。片側IWF 7色プレート構成、3〜4段階ウォームアップ、Epley 1RMを登録不要で即算出します。</p>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6言語</p>
         </div>
 
-        <div id="loadrack-calc" class="calc-grid" data-lang="ja">
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/loadrack-s1.webp" alt="LoadRack main interface" width="460" height="996" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">インタラクティブWebツール</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<div id="loadrack-calc" class="calc-grid" data-lang="ja">
           <section class="rack-card" aria-label="LoadRack IWF バーベルプレート・ウォームアップ・1RM 計算機">
             <div class="rack-topbar">
               <div class="seg-group" role="group" aria-label="kg / lb">
@@ -246,50 +270,89 @@
             </div>
           </section>
         </div>
-
-        <div class="geo-summary">
-          <strong>LoadRack とは？</strong> LoadRack（com.devluce.loadrack）は登録不要・オフラインのオフライン筋トレ記録＆IWFカラープレート・ウォームアップ計算機アプリです。片側IWF 7色プレート構成、3〜4段階ウォームアップ1タップ挿入、前回ゴースト入力（PREV 80×8）と片手ステップキー（-5/-2.5/+2.5/+5kg）、-15s/+30s自動休憩タイマー、前後33パス解剖学筋肉ヒートマップ、96種目、JSONバックアップを端末内完結で提供します。
-        </div>
-
-        <div class="bridge-cta">
-          <p>電波の届かない地下ジムでも前回ゴースト入力・片手ステップキー・-15s/+30s自動タイマーを使いたいなら？ LoadRack — iOS/Android オフライン。</p>
-          <a class="btn btn--primary" href="/loadrack/support/#launch">TestFlight・公開案内</a>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="loadrack-features">
-      <div class="container">
-        <h2 id="loadrack-features">地下ジム特化の完全オフライン設計</h2>
-        <div class="feature-ledger">
-          <div class="feature-row"><h3>IWF プレートラック＆1タップ・ウォームアップ</h3><p>IWF 7色カラープレート構成と3〜4段階ウォームアップランプ（バー・50%・75%・90%）を自動計算し、アプリ内で1タップ一括挿入（5秒Undo対応）。</p></div>
-          <div class="feature-row"><h3>前回ゴースト入力＆片手ステップキー</h3><p>5種プリセットと無制限カスタムメニュー。前回記録ゴースト（PREV 80×8）をチェック1タップ確定、片手ステップキー（-5/-2.5/+2.5/+5kg）とダンベル×2切替を搭載。</p></div>
-          <div class="feature-row"><h3>0秒誤差・自動休憩タイマー（-15s / +30s）</h3><p>メインセット完了で自動開始するタイムスタンプ式タイマー（60/90/120/180秒、-15s/+30s/スキップ）。画面ロック後も誤差ゼロで同期。</p></div>
-          <div class="feature-row"><h3>33パス解剖学筋肉マップ＆9:16 PRシート</h3><p>前後33パスSVG筋肉ヒートマップ（7日間）、30日週間ボリューム、BIG3合計、96種目1RM、9:16 PRスペックシートPNG＆JSONバックアップ対応。</p></div>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">LoadRack の実画面</h2>
         </div>
-        <div class="lang-pill-row" aria-label="Supported languages">
-          <span class="lang-pill">English (en)</span>
-          <span class="lang-pill">한국어 (ko)</span>
-          <span class="lang-pill">日本語 (ja)</span>
-          <span class="lang-pill">Español (es)</span>
-          <span class="lang-pill">Deutsch (de)</span>
-          <span class="lang-pill">繁體中文 (zh-Hant)</span>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/loadrack-s1.webp" alt="LoadRack — 片手筋トレ記録と休憩タイマー" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">片手筋トレ記録と休憩タイマー</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/loadrack-s2.webp" alt="LoadRack — IWF 7色プレート＆ウォームアップ計算" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">IWF 7色プレート＆ウォームアップ計算</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/loadrack-s3.webp" alt="LoadRack — 部位別の筋肉ヒートマップ" width="460" height="818" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">部位別の筋肉ヒートマップ</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">主な機能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>IWFプレート＆ウォームアップ自動算出</h3>
+            <p>kg/lbバーベル片側のプレート構成を色で表示し、本セットに向けた3〜4段階のアップ重量を即計算します。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>片手で完結する高速ログ</h3>
+            <p>前回重量のゴースト表示、±2.5/5kgステップキー、自動開始タイマーでセット間を乱しません。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>筋肉ヒートマップ＆1RM計算</h3>
+            <p>部位ごとの週間ボリュームを解剖図で確認し、Epley式1RMと%換算をオフラインで参照できます。</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/ricoflux/ja/">
+            <span class="v3-next-link__label">次のアプリ</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/ricoflux-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>RicoFlux</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/loadrack/privacy/">プライバシーポリシー</a>
+            <a href="/loadrack/support/">サポート</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">LoadRack by DevLuce Studio</div>
-          <p style="margin:6px 0 0;">オフライン筋トレ記録 · IWFプレート・ウォームアップ・1RM計算機 · オフライン。</p>
+          <div class="v3-footer__brand">LoadRack · DevLuce Studio</div>
+          <p class="v3-footer__tagline">オフライン筋トレ記録、IWFプレート＆ウォームアップ計算機、筋肉マップ。</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/ja/">スタジオハブ</a>
           <a href="/loadrack/privacy/">プライバシーポリシー</a>
           <a href="/loadrack/support/">サポート</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -306,9 +369,8 @@
           <a href="/loadrack/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. All rights reserved.</span>
-        <span>お問い合わせ: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>

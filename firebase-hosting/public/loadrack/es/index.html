@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>LoadRack — Calculadora de Discos IWF y 1RM</title>
   <meta name="description" content="Calcula discos IWF por lado, rampas de calentamiento de 4 pasos y 1RM Epley online. Diario de gimnasio offline con temporizador -15s/+30s." />
-  <meta name="theme-color" content="#0F1012" />
+  <meta name="theme-color" content="#121316" />
   <link rel="canonical" href="https://devluce-studio.web.app/loadrack/es/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/loadrack/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/loadrack/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/loadrack/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -122,39 +123,62 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="loadrack">
   <a class="skip-link" href="#main">Saltar al contenido</a>
-  <div class="iwf-stripe" aria-hidden="true"></div>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/loadrack/es/">
-        <img class="brand__icon" src="/assets/icons/loadrack-192.png" alt="LoadRack icon" width="192" height="192" />
-        <span>LoadRack</span>
-      </a>
-      <nav class="nav-links" aria-label="LoadRack navigation">
-        <a href="/es/">Estudio</a>
-        <a href="/loadrack/es/" aria-current="page">Calculadora y App</a>
-        <a href="/loadrack/privacy/">Privacidad</a>
-        <a href="/loadrack/support/">Soporte</a>
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/es/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/loadrack-192.png" alt="" width="192" height="192" />
+          <span>LoadRack</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="LoadRack navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Herramienta</a>
+        <a class="v3-nav__link" href="#screens">Capturas</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funciones</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/loadrack/support/">Soporte</a>
+        
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__intro">
-          <div class="status-row">
-            <span class="badge badge--red">Beta TestFlight · 6 Idiomas</span>
-            <span class="badge badge--gold">Calculadora IWF y Calentamiento</span>
-            <span class="badge">offline · Sin Cuenta · Offline</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="loadrack">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/loadrack-192.png" alt="LoadRack app icon" width="192" height="192" fetchpriority="high" />
+          <h1>LoadRack</h1>
+          <p class="v3-app-hero__lead">Registra series a una mano con valores previos, cálculo visual de discos, temporizador automático y mapa muscular.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Probar herramienta</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/loadrack/support/">TestFlight y soporte</a>
           </div>
-          <h1>Discos IWF, Rampa de Calentamiento y 1RM — offline.</h1>
-          <p class="lead">Introduce tu peso objetivo en kg o lb, elige barra (20/15/10 kg o 45/35/25 lb), ajusta con teclas a una mano (-5/-2.5/+2.5/+5 kg), genera una rampa de 3–4 pasos y estima tu 1RM Epley al instante.</p>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 idiomas</p>
         </div>
 
-        <div id="loadrack-calc" class="calc-grid" data-lang="es">
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/loadrack-s1.webp" alt="LoadRack main interface" width="460" height="996" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Herramienta interactiva web</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<div id="loadrack-calc" class="calc-grid" data-lang="es">
           <section class="rack-card" aria-label="LoadRack Calculadora de Discos IWF, Calentamiento y 1RM">
             <div class="rack-topbar">
               <div class="seg-group" role="group" aria-label="kg / lb">
@@ -246,50 +270,89 @@
             </div>
           </section>
         </div>
-
-        <div class="geo-summary">
-          <strong>¿Qué es LoadRack?</strong> LoadRack (com.devluce.loadrack) es un diario de pesas Offline y sin registro con calculadora interactiva de discos IWF a color, rampa de calentamiento (Barra, 50%, 75%, 90%), prefijado fantasma (PREV 80×8), teclas a una mano (-5/-2.5/+2.5/+5 kg), temporizador automático -15s/+30s sin desfase, mapa muscular anatómico de 33 zonas, 96 ejercicios y respaldo JSON gratuito.
-        </div>
-
-        <div class="bridge-cta">
-          <p>¿Lo necesitas sin señal en tu gimnasio con prefijado fantasma, teclas a una mano y temporizador -15s/+30s? Descarga LoadRack — offline.</p>
-          <a class="btn btn--primary" href="/loadrack/support/#launch">Estado TestFlight y Lanzamiento</a>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="loadrack-features">
-      <div class="container">
-        <h2 id="loadrack-features">Diseñado para gimnasios sin cobertura — 100 % offline</h2>
-        <div class="feature-ledger">
-          <div class="feature-row"><h3>Discos IWF y Rampa de Calentamiento en 1 Toque</h3><p>Visualiza discos IWF de 7 colores por lado y genera rampas progresivas de 3–4 pasos (Barra, 50%, 75%, 90%) insertables en 1 toque con deshacer de 5 segundos.</p></div>
-          <div class="feature-row"><h3>Prefijado Fantasma y Teclas a Una Mano</h3><p>Empieza en 0 segundos con 5 rutinas base o rutinas ilimitadas. Confirma tu marca previa (PREV 80×8) en 1 toque y ajusta peso con teclas rápidas (-5/-2.5/+2.5/+5 kg) o Mancuernas ×2.</p></div>
-          <div class="feature-row"><h3>Temporizador Automático Sin Desfase (-15s / +30s)</h3><p>Temporizador preciso por marca de tiempo (60/90/120/180 s con -15s / +30s / Saltar) que sigue exacto con pantalla bloqueada.</p></div>
-          <div class="feature-row"><h3>Mapa Anatómico de 33 Zonas y Ficha PR 9:16</h3><p>Controla carga de 7 días en mapa SVG frontal/posterior de 33 trazos, volumen de 30 días, total de los 3 Grandes, 96 ejercicios, fichas PNG 9:16 y respaldo JSON.</p></div>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Dentro de LoadRack</h2>
         </div>
-        <div class="lang-pill-row" aria-label="Supported languages">
-          <span class="lang-pill">English (en)</span>
-          <span class="lang-pill">한국어 (ko)</span>
-          <span class="lang-pill">日本語 (ja)</span>
-          <span class="lang-pill">Español (es)</span>
-          <span class="lang-pill">Deutsch (de)</span>
-          <span class="lang-pill">繁體中文 (zh-Hant)</span>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/loadrack-s1.webp" alt="LoadRack — Registro de series y temporizador" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Registro de series y temporizador</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/loadrack-s2.webp" alt="LoadRack — Calculadora visual de discos IWF" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Calculadora visual de discos IWF</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/loadrack-s3.webp" alt="LoadRack — Mapa muscular de volumen" width="460" height="818" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Mapa muscular de volumen</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Funciones clave</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Discos IWF y rampas de calentamiento</h3>
+            <p>Visualiza cada disco por lado en kg o lb y genera series progresivas de calentamiento al instante.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Registro veloz a una mano</h3>
+            <p>Pesos previos precargados, teclas rápidas de ajuste y cronómetro automático de descanso entre series.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Mapa muscular y cálculo 1RM</h3>
+            <p>Revisa tu equilibrio semanal por grupos musculares y consulta porcentajes de 1RM sin conexión.</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/ricoflux/es/">
+            <span class="v3-next-link__label">Siguiente app</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/ricoflux-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>RicoFlux</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/loadrack/privacy/">Política de privacidad</a>
+            <a href="/loadrack/support/">Soporte</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">LoadRack by DevLuce Studio</div>
-          <p style="margin:6px 0 0;">Diario Gym Offline · Discos IWF, Calentamiento y 1RM · offline.</p>
+          <div class="v3-footer__brand">LoadRack · DevLuce Studio</div>
+          <p class="v3-footer__tagline">Diario de gimnasio offline, calculadora visual de discos IWF y mapa muscular.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/es/">Estudio</a>
           <a href="/loadrack/privacy/">Política de privacidad</a>
           <a href="/loadrack/support/">Soporte</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -306,9 +369,8 @@
           <a href="/loadrack/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. Todos los derechos reservados.</span>
-        <span>Soporte: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>

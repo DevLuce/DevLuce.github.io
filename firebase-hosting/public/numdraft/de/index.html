@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>NumDraft — 2-Min Einstellungstest Mathe-Check</title>
   <meta name="description" content="Teste in 2 Minuten 5 Mathe- &amp; Tabellenaufgaben für den Einstellungstest direkt im Browser mit Finger-Schmierzettel. Sofort-Perzentil, ohne Konto." />
-  <meta name="theme-color" content="#F3F6F9" />
+  <meta name="theme-color" content="#FFFFFF" />
   <link rel="canonical" href="https://devluce-studio.web.app/numdraft/de/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/numdraft/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/numdraft/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/numdraft/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -128,22 +129,28 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="numdraft">
   <a class="skip-link" href="#main">Zum Inhalt springen</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/numdraft/de/">
-        <img class="brand__icon" src="/assets/icons/numdraft-192.png" alt="NumDraft icon" width="192" height="192" fetchpriority="high" />
-        <span>NumDraft</span>
-        <span class="brand__tag">QUANT</span>
-      </a>
-      <nav class="nav-links" aria-label="NumDraft navigation">
-        <a href="/de/">Studio-Hub</a>
-        <a href="/numdraft/de/" aria-current="page">2-Min Web-Check</a>
-        <a href="/numdraft/privacy/">Datenschutz</a>
-        <a href="/numdraft/support/">Support</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="Helles Millimeterpapier oder dunkles Blaupausen-Design umschalten" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/de/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/numdraft-192.png" alt="" width="192" height="192" />
+          <span>NumDraft</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="NumDraft navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Web-Tool</a>
+        <a class="v3-nav__link" href="#screens">Screens</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funktionen</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/numdraft/support/">Support</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="Helles Millimeterpapier oder dunkles Blaupausen-Design umschalten" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
@@ -151,21 +158,35 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="badge badge--prussian">Bald verfügbar · TestFlight · 6 Sprachen</span>
-          <span class="badge badge--signal">1-Tap-Schmierzettel · 35 % Geister-Tinte</span>
-          <span class="badge badge--teal">Offline · Lokal gespeichert</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="numdraft">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/numdraft-192.png" alt="NumDraft app icon" width="192" height="192" fetchpriority="high" />
+          <h1>NumDraft</h1>
+          <p class="v3-app-hero__lead">Übe Prozentrechnung, Textaufgaben und 4×3-Datentabellen und rechne direkt über der Aufgabe.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Web-Tool starten</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/numdraft/support/">TestFlight &amp; Support</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 Sprachen</p>
         </div>
-        <h1>Schweizer Millimeter-Präzision. Endlose Mathe-Drills.</h1>
-        <p class="lead">Prüfe dein Tempo mit 5 Kernaufgaben aus Zahlenlogik und 4×3-Datentabellen direkt im Browser – angetrieben von exakt derselben deterministischen mulberry32-Mathe-Engine wie in NumDraft. Rechne direkt über der Tabelle auf dem halbtransparenten Schmierzettel (35 % Geister-Tinte bleiben beim Wählen sichtbar) und lade deine 9:16-Ergebniskarte als PNG.</p>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/numdraft-s1.webp" alt="NumDraft main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="demo-section" aria-label="NumDraft 2-Minuten Einstellungstest Mathe-Check &amp; Schmierzettel">
-      <div class="container">
-        <div id="numdraft-demo" class="desk-shell" data-lang="de">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Interaktives Browser-Tool</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="numdraft-demo" class="desk-shell" data-lang="de">
           <div class="desk-topbar">
             <div class="desk-meta">
               <span class="desk-title">2-Minuten-Check · 5 Einstellungstest-Aufgaben</span>
@@ -260,66 +281,89 @@
 
           <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section--border" aria-labelledby="geo-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="geo-heading">Was ist NumDraft?</h2>
-          <p>NumDraft (com.devluce.numdraft) ist ein Offline-Trainer ohne Konto für Zahlenlogik, Textaufgaben und Tabellenauswertung im Einstellungstest (iOS &amp; Android). Im Design von Schweizer Millimeterpapier erzeugt die deterministische mulberry32-Mathe-Engine über 10 Themen und 32 Varianten endlose automatisch geprüfte Aufgaben ohne Tippfehler, mit 4 Fangantworten und 3-Schritt-Formelerklärungen. Der halbtransparente 1-Tap-Finger-Schmierzettel lässt dich direkt über Texten und 4×3-Tabellen in 3 Farben rechnen und zeigt nach dem Schließen 35 % Geister-Tinte – ergänzt um 60-Sekunden-Tempolineal, tägliche 10-Fragen-Challenge, Schwächen-Heatmap, automatische Fehler-Warteschlange und 9:16-Karten ohne Werbung beim Lösen.</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Einblick in NumDraft</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/numdraft-s1.webp" alt="NumDraft — Millimeterpapier-Aufgabenblatt" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Millimeterpapier-Aufgabenblatt</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/numdraft-s2.webp" alt="NumDraft — Halbtransparenter Finger-Schmierzettel" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Halbtransparenter Finger-Schmierzettel</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/numdraft-s3.webp" alt="NumDraft — Auswertung mit Tempo und Perzentil" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Auswertung mit Tempo und Perzentil</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Kernfunktionen</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>1-Tap-Finger-Schmierzettel</h3>
+            <p>Notiere Rechenschritte in drei Farben direkt über Aufgabe und Tabelle; beim Schließen bleiben sie schwach sichtbar.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Zehn Kernbereiche mit 3-Schritt-Lösung</h3>
+            <p>Prozent, Tempo, Rabatte, Wahrscheinlichkeit, Reihen, Logik und Datentabellen samt klarer Formelerklärung.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>60-Sekunden-Lineal &amp; Heatmap</h3>
+            <p>Trainiere Prüfungstempo ohne Zwangsabbruch und wiederhole schwache Themen automatisch gezielt.</p>
+          </article>
         </div>
 
-        <div class="app-bridge">
-          <p>5-Fragen-Check abgeschlossen! Trainiere in der NumDraft-App weiter mit endlosen Aufgaben (10 Themen × 32 Varianten), täglicher 10-Fragen-Challenge, Schwächen-Heatmap, Fehler-Warteschlange und 10-Formel-Kodex – offline.</p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--prussian" href="/numdraft/support/">TestFlight &amp; Support</a>
-            <a class="btn" href="/numdraft/privacy/">Datenschutzerklärung</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/akefuda/de/">
+            <span class="v3-next-link__label">Nächste App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/akefuda-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>AkeFuda</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/numdraft/privacy/">Datenschutzerklärung</a>
+            <a href="/numdraft/support/">Support</a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">1-Tap-Schmierzettel, 0 %-Fehler-Engine &amp; 60-Sekunden-Tempolineal</h2>
-        <div class="feat-grid">
-          <article class="feat-card">
-            <div class="feat-card__kicker">01 / FINGER-SCHMIERZETTEL</div>
-            <h3>Direkt Über Tabellen Rechnen &amp; 35 % Geister-Tinte</h3>
-            <p>Ein Tipp öffnet eine transparente Zeichenfolie direkt über Aufgabe und 4×3-Tabelle mit 3 Farben (Graphit, Preußischblau, Signalorange). Nach dem Schließen bleiben Notizen mit 35 % sichtbar für die sofortige Antwortwahl.</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">02 / MATHE-GENERATOR</div>
-            <h3>10 Themen × 32 Varianten × 0 % Tippfehler</h3>
-            <p>Prozentrechnung, Geschwindigkeit &amp; harmonisches Mittel, Arbeitsleistung, Kosten/Rabatt, Wahrscheinlichkeit, Mischungen, Zahlenreihen, Mengenlogik, 4×3-Tabellen und Schätzen – jede Lösung rechnerisch verifiziert.</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">03 / 60s-LINEAL &amp; HEATMAP</div>
-            <h3>Reales Prüfungstempo Ohne Zwangsabbruch</h3>
-            <p>Das 60-Sekunden-Präzisionslineal schult dein Tempo sanft ohne Abbruch, während die 10-Themen-Heatmap und die automatische Fehler-Warteschlange gezielt Lücken schließen.</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">04 / TAGES-SEED &amp; 9:16 PNG</div>
-            <h3>Tägliche 10-Fragen-Challenge · 10-Formel-Kodex</h3>
-            <p>Meistere die weltweite Tages-Challenge mit Monatskalender, schlage Rechentricks im 10-Formel-Kodex nach, wechsle zwischen hellem Papier und Blaupause und exportiere 1080×1920-Karten.</p>
-          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">NumDraft · DevLuce App Studio</div>
-          <p class="site-footer__tag">Schweizer Millimeter-Mathe-Trainer · 1-Tap-Schmierzettel · offline.</p>
+          <div class="v3-footer__brand">NumDraft · DevLuce Studio</div>
+          <p class="v3-footer__tagline">Zahlenlogik- und Tabellendrills mit halbtransparentem Finger-Schmierzettel.</p>
         </div>
-        <div class="site-footer__links">
-          <a href="/de/">DevLuce Studio</a>
+        <div class="v3-footer__inline-links">
+          <a href="/de/">Studio-Hub</a>
           <a href="/numdraft/privacy/">Datenschutzerklärung</a>
-          <a href="/numdraft/support/">Support &amp; FAQ</a>
+          <a href="/numdraft/support/">Support</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -336,13 +380,11 @@
           <a href="/numdraft/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. Alle Rechte vorbehalten.</span>
-        <span>Kontakt: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/numdraft/numdraft-engine.js"></script>
   <script src="/numdraft/numdraft-ui.js"></script>
 </body>

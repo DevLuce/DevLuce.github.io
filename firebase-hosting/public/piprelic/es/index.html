@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>PipRelic — Dados Roguelike Offline y 28 Reliquias</title>
   <meta name="description" content="Lanza 5 dados, ajusta caras +/-1 y encadena 28 reliquias en combos Puntos x Mult. Offline y sin anuncios en turno." />
-  <meta name="theme-color" content="#101526" />
+  <meta name="theme-color" content="#1A1412" />
   <link rel="canonical" href="https://devluce-studio.web.app/piprelic/es/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/piprelic/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/piprelic/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/piprelic/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -101,85 +102,134 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="piprelic">
   <a class="skip-link" href="#main">Saltar al contenido</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/piprelic/es/">
-        <img class="brand__icon" src="/assets/icons/piprelic-192.png" alt="PipRelic icon" width="192" height="192" />
-        <span>PipRelic</span>
-      </a>
-      <nav class="nav-links" aria-label="PipRelic navigation">
-        <a href="/es/">Estudio</a>
-        <a href="/piprelic/es/" aria-current="page">Resumen</a>
-        <a href="/piprelic/privacy/">Privacidad</a>
-        <a href="/piprelic/support/">Soporte</a>
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/es/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/piprelic-192.png" alt="" width="192" height="192" />
+          <span>PipRelic</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="PipRelic navigation">
+        
+        <a class="v3-nav__link" href="#screens">Capturas</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funciones</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/piprelic/support/">Soporte</a>
+        
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container hero__grid">
-        <div>
-          <div class="status-row">
-            <span class="badge badge--points">Beta TestFlight</span>
-            <span class="badge badge--mult">Offline</span>
-            <span class="badge">6 Idiomas · 0 Ads en Turno</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="piprelic">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/piprelic-192.png" alt="PipRelic app icon" width="192" height="192" fetchpriority="high" />
+          <h1>PipRelic</h1>
+          <p class="v3-app-hero__lead">Lanza cinco dados de marfil, ajusta caras en ±1, forja caras nuevas y encadena 28 reliquias sin conexión.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="/piprelic/support/">TestFlight y soporte</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="#screens">Ver capturas</a>
           </div>
-          <h1>Lanza 5 dados. Ajusta ±1. Encadena 28 reliquias.</h1>
-          <p class="lead">PipRelic es un roguelike de dados offline y sin WiFi para partidas rápidas de 3 a 5 minutos con una mano. Domina el tablero con Fair-RNG, ajustes ±1, Forja de Caras en Ronda 4 y 5 reliquias que explotan cada 0,12 s.</p>
-          <div class="btn-group">
-            <a class="btn btn--primary" href="/piprelic/support/#launch">Estado TestFlight y Lanzamiento</a>
-            <a class="btn btn--secondary" href="/piprelic/privacy/">Leer Privacidad</a>
-          </div>
+          <p class="v3-app-hero__meta">iOS · Android · 6 idiomas</p>
         </div>
 
-        <aside class="tabletop-board" aria-label="PipRelic Points x Mult tabletop preview">
-          <div class="relic-strip">
-            <div class="relic-chip"><div class="relic-chip__math tabular">ODD +15P</div><div class="relic-chip__name">Odd Totem</div></div>
-            <div class="relic-chip"><div class="relic-chip__math tabular">6 +2M</div><div class="relic-chip__name">Apex Seal</div></div>
-            <div class="relic-chip"><div class="relic-chip__math tabular">LAST &times;2</div><div class="relic-chip__name">Final Spark</div></div>
-            <div class="relic-chip"><div class="relic-chip__math tabular">5 DICE &times;2.5</div><div class="relic-chip__name">Full Sigil</div></div>
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/piprelic-s1.webp" alt="PipRelic main interface" width="460" height="996" loading="eager" fetchpriority="high" decoding="async" />
           </div>
-          <div class="eqn-bar">
-            <div class="eqn-box eqn-box--pts tabular">145 PTS</div>
-            <span style="font-weight:800;color:#8B9AC0;">&times;</span>
-            <div class="eqn-box eqn-box--mult tabular">&times; 16.0</div>
-          </div>
-          <div class="eqn-total tabular">= 2,320 FULL SET</div>
-          <div class="dice-tray" role="img" aria-label="Five ivory tabletop dice">
-            <div class="die die--held"><svg width="34" height="34" viewBox="0 0 36 36"><circle cx="10" cy="10" r="3.2" fill="#D94A2B"/><circle cx="26" cy="10" r="3.2" fill="#D94A2B"/><circle cx="10" cy="18" r="3.2" fill="#D94A2B"/><circle cx="26" cy="18" r="3.2" fill="#D94A2B"/><circle cx="10" cy="26" r="3.2" fill="#D94A2B"/><circle cx="26" cy="26" r="3.2" fill="#D94A2B"/></svg></div><div class="die die--held"><svg width="34" height="34" viewBox="0 0 36 36"><circle cx="10" cy="10" r="3.2" fill="#D94A2B"/><circle cx="26" cy="10" r="3.2" fill="#D94A2B"/><circle cx="10" cy="18" r="3.2" fill="#D94A2B"/><circle cx="26" cy="18" r="3.2" fill="#D94A2B"/><circle cx="10" cy="26" r="3.2" fill="#D94A2B"/><circle cx="26" cy="26" r="3.2" fill="#D94A2B"/></svg></div><div class="die die--held"><svg width="34" height="34" viewBox="0 0 36 36"><circle cx="10" cy="10" r="3.2" fill="#D94A2B"/><circle cx="26" cy="10" r="3.2" fill="#D94A2B"/><circle cx="10" cy="18" r="3.2" fill="#D94A2B"/><circle cx="26" cy="18" r="3.2" fill="#D94A2B"/><circle cx="10" cy="26" r="3.2" fill="#D94A2B"/><circle cx="26" cy="26" r="3.2" fill="#D94A2B"/></svg></div><div class="die"><svg width="34" height="34" viewBox="0 0 36 36"><circle cx="11" cy="11" r="3.2" fill="#1A2238"/><circle cx="18" cy="18" r="3.2" fill="#1A2238"/><circle cx="25" cy="25" r="3.2" fill="#1A2238"/></svg></div><div class="die"><svg width="34" height="34" viewBox="0 0 36 36"><circle cx="11" cy="11" r="3.2" fill="#1A2238"/><circle cx="18" cy="18" r="3.2" fill="#1A2238"/><circle cx="25" cy="25" r="3.2" fill="#1A2238"/></svg></div>
-          </div>
-        </aside>
+        </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="piprelic-features">
-      <div class="container">
-        <h2 id="piprelic-features">Estrategia real en cada partida de 8 rondas</h2>
-        <div class="feature-ledger">
-          <div class="feature-row"><h3>Fair-RNG y Ajuste ±1 (Nudge)</h3><p>Los dados libres nunca repiten el mismo número seguido. Usa 2 ajustes ±1 por ronda para completar Escaleras de 5, Full Sets, Cuartetos o Pentas.</p></div>
-          <div class="feature-row"><h3>28 Reliquias y Reacción en Cadena de 0,12 s</h3><p>Combina 28 reliquias con etiquetas matemáticas claras y reordena los 5 espacios para multiplicar activaciones (velocidad 1×/2× y Movimiento Reducido).</p></div>
-          <div class="feature-row"><h3>Forja en Ronda 4 y 6 Modificadores de Jefe</h3><p>Graba un dado con Ámbar (+25 PTS), Eco (doble disparo) o Prisma (±1 flexible) y supera 6 jefes antes de entrar al Modo Infinito (R9+).</p></div>
-          <div class="feature-row"><h3>Semilla Diaria, Tarjeta 9:16 y Autoguardado</h3><p>Compite en la misma Semilla Diaria global sin cuenta, exporta tu Build Ticket 9:16 PNG y guarda todo en SQLite local con respaldo JSON.</p></div>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Dentro de PipRelic</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/piprelic-s1.webp" alt="PipRelic — Bandeja de dados y reliquias" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Bandeja de dados y reliquias</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/piprelic-s2.webp" alt="PipRelic — Ajuste ±1 y cascada de multiplicadores" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Ajuste ±1 y cascada de multiplicadores</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/piprelic-s3.webp" alt="PipRelic — Resumen de partida y reliquias" width="460" height="818" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Resumen de partida y reliquias</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Funciones clave</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Ajustes ±1 y forja de caras</h3>
+            <p>Convierte tiradas arriesgadas en jugadas ganadoras y personaliza caras en la ronda 4.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>28 reliquias de sinergia</h3>
+            <p>Encadena puntos y multiplicadores en cascadas veloces con cada combinación.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Partidas 100 % offline</h3>
+            <p>Rondas ágiles y rejugables guardadas en tu dispositivo sin cortes entre turnos.</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/studyblock/es/">
+            <span class="v3-next-link__label">Siguiente app</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/studyblock-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>StudyBlock</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/piprelic/privacy/">Política de privacidad</a>
+            <a href="/piprelic/support/">Soporte</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">PipRelic by DevLuce</div>
-          <p style="margin:6px 0 0;">Dados Roguelike Offline · 6 Idiomas · offline.</p>
+          <div class="v3-footer__brand">PipRelic · DevLuce Studio</div>
+          <p class="v3-footer__tagline">Roguelike offline de dados con ajustes ±1 y 28 reliquias en cascada.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/es/">Estudio</a>
           <a href="/piprelic/privacy/">Política de privacidad</a>
           <a href="/piprelic/support/">Soporte</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -196,11 +246,11 @@
           <a href="/piprelic/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. Todos los derechos reservados.</span>
-        <span>Soporte: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
+  
 </body>
 </html>

@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>LoadRack — IWF Plate, Warm-Up Ramp &amp; 1RM Calc</title>
   <meta name="description" content="Calculate IWF barbell plates, 4-step warm-up ramps &amp; Epley 1RM online. LoadRack: zero-login offline gym log with -15s/+30s timer." />
-  <meta name="theme-color" content="#0F1012" />
+  <meta name="theme-color" content="#121316" />
   <link rel="canonical" href="https://devluce-studio.web.app/loadrack/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/loadrack/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/loadrack/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/loadrack/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -122,39 +123,62 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="loadrack">
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="iwf-stripe" aria-hidden="true"></div>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/loadrack/">
-        <img class="brand__icon" src="/assets/icons/loadrack-192.png" alt="LoadRack icon" width="192" height="192" />
-        <span>LoadRack</span>
-      </a>
-      <nav class="nav-links" aria-label="LoadRack navigation">
-        <a href="/">Studio Hub</a>
-        <a href="/loadrack/" aria-current="page">Calculator &amp; App</a>
-        <a href="/loadrack/privacy/">Privacy</a>
-        <a href="/loadrack/support/">Support</a>
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/loadrack-192.png" alt="" width="192" height="192" />
+          <span>LoadRack</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="LoadRack navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Web Tool</a>
+        <a class="v3-nav__link" href="#screens">Screens</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Highlights</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/loadrack/support/">Support</a>
+        
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__intro">
-          <div class="status-row">
-            <span class="badge badge--red">TestFlight Beta · 6 Languages</span>
-            <span class="badge badge--gold">Live IWF Plate &amp; Warm-Up Tool</span>
-            <span class="badge">offline · Zero Login · Offline</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="loadrack">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/loadrack-192.png" alt="LoadRack app icon" width="192" height="192" fetchpriority="high" />
+          <h1>LoadRack</h1>
+          <p class="v3-app-hero__lead">Log sets one-handed with previous-session ghost prefill, visual bumper plate loading, and an anatomical muscle map.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Try Web Tool</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/loadrack/support/">TestFlight &amp; Support</a>
           </div>
-          <h1>IWF Plate Rack, Warm-Up Ramp &amp; 1RM Calculator — offline.</h1>
-          <p class="lead">Enter any target weight in kg or lb, pick your barbell (20/15/10 kg or 45/35/25 lb), dial loads with one-hand step keys (-5/-2.5/+2.5/+5 kg · -10/-5/+5/+10 lb), build a 3-to-4-step progressive warm-up ramp, and check your Epley 1RM directly in your browser.</p>
+          <p class="v3-app-hero__meta">iOS &amp; Android · TestFlight · 6 Languages</p>
         </div>
 
-        <div id="loadrack-calc" class="calc-grid" data-lang="en">
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/loadrack-s1.webp" alt="LoadRack main interface" width="460" height="996" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Interactive Browser Tool</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<div id="loadrack-calc" class="calc-grid" data-lang="en">
           <section class="rack-card" aria-label="LoadRack Barbell Plate, Warm-Up Ramp &amp; 1RM Calculator">
             <div class="rack-topbar">
               <div class="seg-group" role="group" aria-label="kg / lb">
@@ -246,50 +270,89 @@
             </div>
           </section>
         </div>
-
-        <div class="geo-summary">
-          <strong>What is LoadRack?</strong> LoadRack (com.devluce.loadrack) is an offline, zero-login gym workout log and interactive IWF color barbell plate &amp; warm-up ramp calculator for iOS and Android. Calculate exact per-side barbell plates (20/15/10 kg and 45/35/25 lb bars), auto-generate 3-to-4-step warm-up ramps (Bar, 50%, 75%, 90%) with 1-tap atomic insert and 5-second Undo, log unlimited custom splits with previous-session ghost prefill (PREV 80×8) and one-hand step keys (-5/-2.5/+2.5/+5 kg), run an auto-start zero-drift -15s/+30s offline rest timer, and track 30-day volume, Big 3 totals, and a 33-path front/back anatomical SVG muscle heatmap—with JSON backup.
-        </div>
-
-        <div class="bridge-cta">
-          <p>Need this offline in a basement gym with ghost prefill, one-hand step keys &amp; a zero-drift -15s/+30s auto-start rest timer? Get LoadRack — offline on iOS &amp; Android.</p>
-          <a class="btn btn--primary" href="/loadrack/support/#launch">TestFlight &amp; Launch Status</a>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="loadrack-features">
-      <div class="container">
-        <h2 id="loadrack-features">Built for basement gyms — 100% offline</h2>
-        <div class="feature-ledger">
-          <div class="feature-row"><h3>IWF Plate Rack &amp; 1-Tap Warm-Up Ramp</h3><p>Launch the interactive IWF 7-color plate rack (25 Red, 20 Blue, 15 Yellow, 10 Green, 5 Chalk, 2.5 Black, 1.25 Silver) from any barbell lift, auto-calculate 3-to-4-step warm-up ramps (Bar, 50%, 75%, 90%), and insert all warm-up sets atomically in 1 tap with 5-second Undo.</p></div>
-          <div class="feature-row"><h3>Ghost Prefill &amp; One-Hand Step Keys</h3><p>Start in 0 seconds with 5 built-in splits (Push, Pull, Legs, Upper/Lower, Big 3) or unlimited custom routines. Previous-session ghost prefill (PREV 80×8) commits sets in 1 tap, while inline one-hand step keys (-5/-2.5/+2.5/+5 kg or -10/-5/+5/+10 lb) and Dumbbell ×2 toggle speed up heavy sets.</p></div>
-          <div class="feature-row"><h3>Auto-Start Zero-Drift Rest Timer (-15s / +30s)</h3><p>Timestamp-accurate background rest timer (auto-start toggle, 60/90/120/180s presets, -15s / +30s / Skip) maintains 0-second drift even when your screen is locked, with finish haptics and optional local alerts.</p></div>
-          <div class="feature-row"><h3>33-Path Anatomical Muscle Heatmap &amp; 9:16 PR Sheet</h3><p>Track 7-day load across a 33-path front/back anatomical SVG muscle heatmap, 30-day weekly volume, Big 3 total, and Epley 1RM across 96 exercises. Export brutalist 9:16 PR Spec Sheet PNGs, share offline routine codes, and keep local JSON backups.</p></div>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Inside LoadRack</h2>
         </div>
-        <div class="lang-pill-row" aria-label="Supported languages">
-          <span class="lang-pill">English (en)</span>
-          <span class="lang-pill">한국어 (ko)</span>
-          <span class="lang-pill">日本語 (ja)</span>
-          <span class="lang-pill">Español (es)</span>
-          <span class="lang-pill">Deutsch (de)</span>
-          <span class="lang-pill">繁體中文 (zh-Hant)</span>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/loadrack-s1.webp" alt="LoadRack — One-hand lifting log &amp; timer" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">One-hand lifting log &amp; timer</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/loadrack-s2.webp" alt="LoadRack — Visual IWF plate &amp; warm-up rack" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Visual IWF plate &amp; warm-up rack</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/loadrack-s3.webp" alt="LoadRack — Anatomical muscle volume summary" width="460" height="818" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Anatomical muscle volume summary</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Core Highlights</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Visual IWF Plate &amp; Warm-Up Ramp</h3>
+            <p>See exact per-side bumper plates in kg or lb and generate 3-to-4-step warm-up sets from your working weight.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>One-Hand Fast Logging</h3>
+            <p>Ghost-prefilled previous weights, step keys (-5/-2.5/+2.5/+5), and an auto-starting rest timer keep rest periods tight.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Muscle Map &amp; 1RM Trends</h3>
+            <p>Track weekly set balance across an anatomical muscle heatmap and calculate Epley 1RM percentages offline.</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/ricoflux/">
+            <span class="v3-next-link__label">Next in Studio</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/ricoflux-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>RicoFlux</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/loadrack/privacy/">Privacy Policy</a>
+            <a href="/loadrack/support/">Support</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">LoadRack by DevLuce Studio</div>
-          <p style="margin:6px 0 0;">Offline Gym Log · IWF Barbell Plate, Warm-Up Ramp &amp; 1RM Calculator · offline.</p>
+          <div class="v3-footer__brand">LoadRack · DevLuce Studio</div>
+          <p class="v3-footer__tagline">Offline gym workout log, visual IWF plate loader, warm-up ramps &amp; rest timer.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/">Studio Hub</a>
           <a href="/loadrack/privacy/">Privacy Policy</a>
           <a href="/loadrack/support/">Support</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -306,9 +369,8 @@
           <a href="/loadrack/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. All rights reserved.</span>
-        <span>Support: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>

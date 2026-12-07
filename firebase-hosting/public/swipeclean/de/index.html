@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>SwipeClean — offline Foto-Cleaner Lokal</title>
   <meta name="description" content="100 Fotos täglich aufräumen ohne Werbung beim Wischen &amp; 100 % lokal. Ähnliche Fotos gruppieren, große Videos prüfen &amp; sicher löschen." />
-  <meta name="theme-color" content="#EBF9F6" />
+  <meta name="theme-color" content="#EAF6F4" />
   <link rel="canonical" href="https://devluce-studio.web.app/swipeclean/de/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/swipeclean/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/swipeclean/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/swipeclean/assets/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -114,200 +115,134 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="swipeclean">
   <a class="skip-link" href="#main">Zum Inhalt springen</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/swipeclean/de/">
-        <img class="brand__icon" src="/swipeclean/assets/favicon.png" alt="" width="32" height="32" />
-        <span>SwipeClean</span>
-      </a>
-      <nav class="nav-links" aria-label="SwipeClean navigation">
-        <a href="/de/">Studio-Hub</a>
-        <a href="#features">Funktionen</a>
-        <a href="#screenshots">Screenshots</a>
-        <a href="#faq">FAQ</a>
-        <a href="/swipeclean/privacy/">Datenschutz</a>
-        <a href="/swipeclean/support/">Support</a>
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/de/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/swipeclean-192.png" alt="" width="192" height="192" />
+          <span>SwipeClean</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="SwipeClean navigation">
+        
+        <a class="v3-nav__link" href="#screens">Screens</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funktionen</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/swipeclean/support/">Support</a>
+        
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container hero__grid">
-        <div>
-          <div class="hero__app-lockup">
-            <img class="hero__icon" src="/swipeclean/assets/icon-192.png" alt="SwipeClean: Fotos Aufräumen" width="192" height="192" fetchpriority="high" />
-            <div>
-              <div class="hero__meta-title">SwipeClean: Fotos Aufräumen</div>
-              <div class="hero__meta-sub">Von DevLuce · iOS 15.1+ &amp; Android 10+ · v1.0.0</div>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="swipeclean">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/swipeclean-192.png" alt="SwipeClean app icon" width="192" height="192" fetchpriority="high" />
+          <h1>SwipeClean</h1>
+          <p class="v3-app-hero__lead">Schaffe entspannt Speicherplatz mit Monats-Wischen, lokaler Serienbild-Auswahl und 30-Tage-Papierkorb-Schutz.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="/swipeclean/support/">TestFlight &amp; Support</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="#screens">Screens ansehen</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · 6 Sprachen</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/swipeclean-s1.webp" alt="SwipeClean main interface" width="460" height="996" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Einblick in SwipeClean</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/swipeclean-s1.webp" alt="SwipeClean — Monatliche Speicherübersicht" width="460" height="996" loading="lazy" decoding="async" />
             </div>
-          </div>
-
-          <h1>Fotos per Wisch aufräumen — offline &amp; lokal.</h1>
-          <p class="lead">Schaffe Gigabyte an Speicherplatz auf iPhone und Android in deinem Tempo. 100 Fotos täglich ohne Werbung beim Wischen, lokale Ähnlichkeits-Gruppierung, Video-Vorschau und 100 % Datenschutz auf dem Gerät.</p>
-
-          <ul class="spec-checks">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>offline ($0)</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Keine Wisch-Werbung</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>100 % Lokal auf Gerät</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>100 Fotos / Tag</span></li>
-          </ul>
-
-          <div class="btn-group">
-            <a class="btn btn--primary" href="https://apps.apple.com/app/id6841495548" rel="noopener noreferrer"><svg class="btn__svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg><span>Im App Store laden</span></a>
-            <a class="btn btn--secondary" href="https://play.google.com/store/apps/details?id=com.devluce.swipeclean" rel="noopener noreferrer"><svg class="btn__svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.5.8-.5 1.4v16.8c0 .6.2 1.1.5 1.4l.1.1 9.4-9.4v-.2L3.7 2.1l-.1.1zm12.6 12.6-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1zm-12.5 7 9.9-5.6-3.2-3.2-6.7 8.8zm0-19.6 6.7 8.8 3.2-3.2-9.9-5.6z"/></svg><span>Bei Google Play holen</span></a>
-          </div>
-        </div>
-
-        <div class="hero__visual">
-          <div class="hero__showcase">
-            <div class="hero__phone-frame">
-              <img src="/swipeclean/assets/screenshots/en/01.webp" alt="SwipeClean screenshot 1" width="540" height="1173" fetchpriority="high" />
+            <figcaption class="v3-screen-card__cap">Monatliche Speicherübersicht</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/swipeclean-s2.webp" alt="SwipeClean — Ruhige Wisch-Ansicht" width="460" height="996" loading="lazy" decoding="async" />
             </div>
-          </div>
+            <figcaption class="v3-screen-card__cap">Ruhige Wisch-Ansicht</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/swipeclean-s3.webp" alt="SwipeClean — Übersicht des gewonnenen Speichers" width="460" height="818" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Übersicht des gewonnenen Speichers</figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <section class="section section--tight" aria-labelledby="geo-direct-answer">
-      <div class="container">
-        <div class="geo-answer">
-          <h2 id="geo-direct-answer">Was ist SwipeClean?</h2>
-          <p>SwipeClean (com.devluce.swipeclean) ist ein Foto- und Speicher-Cleaner für iOS und Android, der jedes Foto und Video ausschließlich lokal auf deinem Gerät verarbeitet – ohne Cloud-Upload und ohne Werbung beim Wischen. Räume täglich 100 Fotos auf (erste Sitzung komplett werbefrei) und schalte bei Bedarf per optionalem kurzem Clip einen 30-Minuten-Pass (+100 Fotos) frei.</p>
-          <p>Lokales 64-Bit-dHash-Clustering bündelt ähnliche Serienaufnahmen samt automatischem Best-Shot-Vorschlag, sortiert große Videos nach Dateigröße mit direkter Vorschau und bereinigt Screenshots im Stapel. Jeder Wisch wird sofort lokal in SQLite gespeichert, und der interne Papierkorb plus 30 Tage System-Wiederherstellung schützen deine Erinnerungen.</p>
-
-          <div class="stats-strip">
-            <div class="stat-box"><div class="stat-box__val stat-box__val--mint">$0</div><div class="stat-box__label">Dauerhaft offline</div></div>
-            <div class="stat-box"><div class="stat-box__val">100 / Tag</div><div class="stat-box__label">täglich + 1. Sitzung werbefrei</div></div>
-            <div class="stat-box"><div class="stat-box__val">0 Bytes</div><div class="stat-box__label">Cloud-Foto-Upload</div></div>
-            <div class="stat-box"><div class="stat-box__val">30 Tage</div><div class="stat-box__label">Papierkorb-Check + OS-Schutz</div></div>
-          </div>
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Kernfunktionen</h2>
         </div>
-      </div>
-    </section>
-
-    <section id="features" class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="features-heading">Gebaut für ruhiges Aufräumen ohne Störungen</h2>
-          <p>Keine Bezahlschranken, keine Pop-ups beim Wischen und kein verlorener Fortschritt beim App-Wechsel.</p>
-        </div>
-
-        <div class="feature-bento">
-          <article class="feature-bento__item feature-bento__item--accent">
-            <div class="feature-bento__head"><span class="feature-bento__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5c0-1.1 1.1-2 2.5-2s2.5.9 2.5 2-1.1 2-2.5 2-2.5.9-2.5 2 1.1 2 2.5 2 2.5-.9 2.5-2"/><path d="M12 5.5v13"/><path d="m4.5 4.5 15 15"/></svg></span><span class="feature-bento__meta">Daily Flow</span></div>
-            <h3>100 Fotos Täglich &amp; 1. Sitzung Werbefrei</h3>
-            <p>Räume jeden Tag 100 Fotos auf – deine erste Sitzung ist komplett werbefrei. Möchtest du weitermachen, schaltet ein kurzer optionaler Clip 30 Minuten frei (+100 Fotos).</p>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Monatsweises Wischen</h3>
+            <p>Nach links für den Papierkorb, nach rechts zum Behalten – jeder Schritt wird sofort lokal gesichert.</p>
           </article>
-          <article class="feature-bento__item">
-            <div class="feature-bento__head"><span class="feature-bento__icon feature-bento__icon--trash" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m9 10 3 2-3 2"/><path d="M14 14h2"/></svg></span><span class="feature-bento__meta">Keine Wisch-Werbung</span></div>
-            <h3>Flüssiges 120fps-Wischen Monat für Monat</h3>
-            <p>Links wischen für den Papierkorb, rechts zum Behalten oder jederzeit rückgängig machen. Garantiert keine Banner oder Pop-ups beim Wischen oder im Papierkorb.</p>
+          <article class="v3-feature-col">
+            <h3>Ähnliche Fotos &amp; große Videos</h3>
+            <p>Bündelt Serienbilder lokal für den schärfsten Treffer und sortiert große Videos mit Direktvorschau.</p>
           </article>
-          <article class="feature-bento__item">
-            <div class="feature-bento__head"><span class="feature-bento__icon feature-bento__icon--similar" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="13" height="13" rx="2.5"/><path d="M8 21h11a2 2 0 0 0 2-2V8"/></svg></span><span class="feature-bento__meta">100 % Lokales dHash</span></div>
-            <h3>Ähnliche Fotos, Große Videos &amp; Screenshots</h3>
-            <p>Lokales 64-Bit-dHash gruppiert Serienbilder und markiert den schärfsten Best Shot. Prüfe große Videos direkt in der Karte mit Zeitleiste oder lösche alte Screenshots gesammelt.</p>
-          </article>
-          <article class="feature-bento__item">
-            <div class="feature-bento__head"><span class="feature-bento__icon feature-bento__icon--gold" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><span class="feature-bento__meta">Doppeltes Sicherheitsnetz</span></div>
-            <h3>Sofortiges SQLite-Speichern &amp; 30 Tage OS-Schutz</h3>
-            <p>Jeder Wisch landet direkt in deiner lokalen SQLite-Datenbank, damit du jederzeit exakt an derselben Stelle weitermachst. Prüfe alles vor dem Löschen – danach bleiben 30 Tage im System-Papierkorb.</p>
+          <article class="v3-feature-col">
+            <h3>Doppeltes Sicherheitsnetz</h3>
+            <p>Prüfe markierte Fotos vorab im App-Papierkorb; danach bleiben sie 30 Tage im System-Papierkorb.</p>
           </article>
         </div>
-      </div>
-    </section>
 
-    <section id="screenshots" class="section section--studio" aria-labelledby="screenshots-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="screenshots-heading">Einblick in SwipeClean</h2>
-          <p>Klare Porzellan-Aqua-Übersicht kombiniert mit einer farbneutralen Wisch-Bühne für unverfälschte Fotos.</p>
-        </div>
-
-        <div class="gallery">
-          <figure class="shot-card">
-            <img src="/swipeclean/assets/screenshots/en/01.webp" alt="SwipeClean screenshot 1" width="540" height="1173" loading="lazy" />
-            <figcaption>1. Übersicht: Behalte freigegebenen Speicher im Blick – 100 % .</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="/swipeclean/assets/screenshots/en/02.webp" alt="SwipeClean screenshot 2" width="540" height="1173" loading="lazy" />
-            <figcaption>2. Wisch-Bühne: Links Papierkorb, rechts behalten – null Pop-up-Werbung.</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="/swipeclean/assets/screenshots/en/03.webp" alt="SwipeClean screenshot 3" width="540" height="1173" loading="lazy" />
-            <figcaption>3. Smart Clean: Lokaler Best-Shot-Vorschlag und direkte 4K-Video-Vorschau.</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="/swipeclean/assets/screenshots/en/04.webp" alt="SwipeClean screenshot 4" width="540" height="1173" loading="lazy" />
-            <figcaption>4. Sicherheitsnetz: Vor dem Löschen prüfen, sofort speichern und 30 Tage OS-Wiederherstellung.</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="/swipeclean/assets/screenshots/en/05.webp" alt="SwipeClean screenshot 5" width="540" height="1173" loading="lazy" />
-            <figcaption>5. Monate &amp; Datenschutz: Abgehakte Monate und 100 % lokale Verarbeitung.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section id="faq" class="section section--border" aria-labelledby="faq-heading">
-      <div class="container container--prose">
-        <div class="section-header">
-          <h2 id="faq-heading">Häufige Fragen</h2>
-          <p>Klare Antworten zu Kostenfreiheit, lokalem Datenschutz und Fotosicherheit.</p>
-        </div>
-
-        <div class="faq-list">
-          <details class="faq-item" open>
-            <summary>Ist SwipeClean wirklich 100 % ?</summary>
-            <div class="faq-item__body"><p>Ja. SwipeClean v1.0.0 ist komplett ohne Bezahlschranken. Du erhältst täglich 100-Wische, deine erste Sitzung ist werbefrei und optionale kurze Clips schalten 30-Minuten-Pässe (+100 Fotos) frei.</p></div>
-          </details>
-          <details class="faq-item">
-            <summary>Lädt SwipeClean meine Fotos in die Cloud hoch?</summary>
-            <div class="faq-item__body"><p>Nein. Alle Scans, Ähnlichkeits-Gruppierungen und Videosortierungen laufen zu 100 % lokal auf deinem Gerät. Werbe-SDKs erhalten niemals Zugriff auf Fotos, Videos oder Metadaten.</p></div>
-          </details>
-          <details class="faq-item">
-            <summary>Kann ich versehentlich nach links gewischte Fotos retten?</summary>
-            <div class="faq-item__body"><p>Ja. Nach links wischen legt Fotos zunächst in den App-Papierkorb zum Prüfen und Wiederherstellen. Selbst nach dem Bestätigen bleiben sie 30 Tage im System-Papierkorb.</p></div>
-          </details>
-          <details class="faq-item">
-            <summary>Was passiert, wenn ich die App mitten im Monat schließe?</summary>
-            <div class="faq-item__body"><p>Jeder Wisch wird sofort lokal in SQLite gesichert. Du kannst die App jederzeit schließen und genau beim selben Foto weitermachen.</p></div>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--tight">
-      <div class="container">
-        <div class="cta-band">
-          <div>
-            <h2>Schaffe mühelos Gigabyte freien Speicher –.</h2>
-            <p style="margin-bottom: 0;">100 % für iOS und Android. Kein Konto nötig.</p>
-          </div>
-          <div class="btn-group">
-            <a class="btn btn--primary" href="https://apps.apple.com/app/id6841495548" rel="noopener noreferrer">App Store</a>
-            <a class="btn btn--secondary" href="https://play.google.com/store/apps/details?id=com.devluce.swipeclean" rel="noopener noreferrer">Google Play</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/notegrand/de/">
+            <span class="v3-next-link__label">Nächste App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/notegrand-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>NoteGrand</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/swipeclean/privacy/">Datenschutzerklärung</a>
+            <a href="/swipeclean/support/">Support</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <strong style="color: var(--text-primary);">SwipeClean by DevLuce</strong>
-          <p style="margin-top: 6px; margin-bottom: 0;">offline Foto-Cleaner · Keine Wisch-Werbung · 100 % Lokal</p>
+          <div class="v3-footer__brand">SwipeClean · DevLuce Studio</div>
+          <p class="v3-footer__tagline">Monatsweiser Wisch-Fotoreiniger mit lokaler Ähnlichkeits-Gruppierung.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/de/">Studio-Hub</a>
           <a href="/swipeclean/privacy/">Datenschutzerklärung</a>
           <a href="/swipeclean/support/">Support</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -324,11 +259,11 @@
           <a href="/swipeclean/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>&copy; 2026 DevLuce. Bundle ID: <code>com.devluce.swipeclean</code> &middot; Apple ID: <code>6841495548</code></span>
-        <span>Kontakt: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
+  
 </body>
 </html>

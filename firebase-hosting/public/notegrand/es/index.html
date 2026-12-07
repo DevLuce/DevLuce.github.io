@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>NoteGrand — Test Web Audio de Partituras y Oído (1 Min)</title>
   <meta name="description" content="Haz en 1 minuto un diagnóstico Web Audio de partituras, intervalos y acordes con piano de 1 octava, notación Do-Re-Mi o H alemana y tarjeta 9:16 PNG." />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/notegrand/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -128,22 +129,28 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="notegrand">
   <a class="skip-link" href="#main">Saltar al contenido</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/notegrand/es/">
-        <img class="brand__icon" src="/assets/icons/notegrand-192.png" alt="NoteGrand icon" width="192" height="192" fetchpriority="high" />
-        <span>NoteGrand</span>
-        <span class="brand__tag">PIANO EAR</span>
-      </a>
-      <nav class="nav-links" aria-label="NoteGrand navigation">
-        <a href="/es/">Estudio</a>
-        <a href="/notegrand/es/" aria-current="page">Test Web 1 Min</a>
-        <a href="/notegrand/privacy/">Privacidad</a>
-        <a href="/notegrand/support/">Soporte</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="Cambiar entre tema Concert Rosewood o Midnight Ebony" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/es/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/notegrand-192.png" alt="" width="192" height="192" />
+          <span>NoteGrand</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="NoteGrand navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Herramienta</a>
+        <a class="v3-nav__link" href="#screens">Capturas</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funciones</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/notegrand/support/">Soporte</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="Cambiar entre tema Concert Rosewood o Midnight Ebony" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
@@ -151,21 +158,35 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="badge badge--brass">Próximamente · TestFlight · 6 Idiomas</span>
-          <span class="badge badge--felt">Piano Web Audio · Sin Micrófono</span>
-          <span class="badge badge--ivory">6 Notaciones · H Alemana</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="notegrand">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/notegrand-192.png" alt="NoteGrand app icon" width="192" height="192" fetchpriority="high" />
+          <h1>NoteGrand</h1>
+          <p class="v3-app-hero__lead">Lee clave de sol y fa, entrena los 12 intervalos y distingue acordes directamente sobre un teclado vertical de 1 octava.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Probar herramienta</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/notegrand/support/">TestFlight y soporte</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 idiomas</p>
         </div>
-        <h1>Lectura de Partituras, Intervalos y Acordes en Piano de Cola.</h1>
-        <p class="lead">Evalúa tu lectura a primera vista y entrenamiento auditivo en 1 minuto directamente en el navegador. Sintetizador Web Audio de piano en local (sin micrófono), pentagramas SVG nítidos, teclado táctil de 1 octava con 6 sistemas de notación (incluida la H alemana) y tarjeta de recital 9:16 PNG.</p>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/notegrand-s1.webp" alt="NoteGrand main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="demo-section" aria-label="NoteGrand Diagnóstico Web Audio de Partituras, Intervalos y Acordes (1 Min)">
-      <div class="container">
-        <div id="notegrand-demo" class="concert-shell" data-lang="es">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Herramienta interactiva web</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="notegrand-demo" class="concert-shell" data-lang="es">
           <div class="baton-bar">
             <div class="baton-meta">
               <span class="baton-title">Diagnóstico Web Audio de 5 Preguntas · 1 Minuto</span>
@@ -261,66 +282,95 @@
 
           <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section--border" aria-labelledby="geo-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="geo-heading">¿Qué es NoteGrand?</h2>
-          <p>NoteGrand (com.devluce.notegrand) es un estudio offline de lectura de partituras a primera vista, intervalos de 12 semitonos y reconocimiento de tríadas y acordes de séptima para iOS y Android. Con estética de palisandro de concierto y teclas de marfil, combina pentagramas SVG de clave de sol, fa y gran pentagrama (hasta 4 sostenidos o bemoles) con un teclado táctil 3D vertical de 1 octava, detección prioritaria de teclas negras y seguimiento automático de octava C3–C5. Incorpora un motor determinista de teoría musical (Grados 1–8), audio polifónico de 0 ms (A4 440/442 Hz · Grand, Piano Eléctrico Cálido y Clavecín Barroco), 6 sistemas de notación incluida la H alemana, Concierto Diario de 10 preguntas, mapa de puntos débiles, códice interactivo de sonidos, copia JSON local y tarjetas 9:16—sin cuenta, sin micrófono y sin anuncios al tocar.</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Dentro de NoteGrand</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--4">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/notegrand-s1.webp" alt="NoteGrand — Lectura de pentagrama y teclado 3D" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Lectura de pentagrama y teclado 3D</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/notegrand-s2.webp" alt="NoteGrand — Entrenamiento de intervalos" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Entrenamiento de intervalos</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/notegrand-s3.webp" alt="NoteGrand — Boletín de recital con repetición" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Boletín de recital con repetición</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/notegrand-s4.webp" alt="NoteGrand — Códice interactivo de sonidos" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Códice interactivo de sonidos</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Funciones clave</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Teclado vertical de 1 octava</h3>
+            <p>Toca con una mano sobre teclas amplias que siguen automáticamente el rango de C3 a C5 sin girar la pantalla.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Tres áreas de práctica</h3>
+            <p>Combina lectura a primera vista en SVG, intervalos melódicos o armónicos y tríadas o séptimas con arpegio.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Seis sistemas de notación</h3>
+            <p>Alterna entre Do-Re-Mi, C-D-E, notación alemana con H, afinación 440/442 Hz y tres timbres de teclado.</p>
+          </article>
         </div>
 
-        <div class="app-bridge">
-          <p>¡Diagnóstico de 1 minuto completado! Continúa en la app NoteGrand con Grados 1–8, 12 intervalos, tríadas y acordes de séptima, Concierto Diario de 10 preguntas, Mapa de Puntos Débiles y Códice de Sonidos offline.</p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--brass" href="/notegrand/support/">TestFlight y Soporte</a>
-            <a class="btn" href="/notegrand/privacy/">Política de privacidad</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/numdraft/es/">
+            <span class="v3-next-link__label">Siguiente app</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/numdraft-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>NumDraft</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/notegrand/privacy/">Política de privacidad</a>
+            <a href="/notegrand/support/">Soporte</a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">Teclado 3D de 1 Octava · Tres Dojos · Notación en 6 Idiomas</h2>
-        <div class="feat-grid">
-          <article class="feat-card">
-            <div class="feat-card__kicker">01 / TECLADO 3D DE 1 OCTAVA</div>
-            <h3>Teclas Amplias en Vertical y Seguimiento de Octava</h3>
-            <p>Toca con una mano sin rotar la pantalla: 7 teclas blancas amplias y 5 teclas negras con detección prioritaria siguen automáticamente el rango C3, C4 y C5 (opción de 1,5 octavas en ajustes).</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">02 / TRES DOJOS UNIFICADOS</div>
-            <h3>Lectura SVG, 12 Intervalos y Acordes Tríadas/7.ª</h3>
-            <p>Pentagramas SVG con enarmonía verificada, intervalos melódicos y armónicos de 2.ª menor a 8.ª justa, y acordes mayores, menores, disminuidos, aumentados y de séptima con desglose en arpegio.</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">03 / WEB AUDIO Y 6 NOTACIONES</div>
-            <h3>A4 440/442 Hz · Tres Timbres · Notación H Alemana</h3>
-            <p>Cambia en un toque entre Do-Re-Mi, C-D-E, coreano, japonés y notación alemana tradicional (B = Si♭, H = Si♮), y escucha timbres de Piano de Cola, Piano Eléctrico Cálido y Clavecín.</p>
-          </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">04 / BOLETÍN Y CÓDICE</div>
-            <h3>Repetición en 1 Toque · Mapa de Calor · 9:16 PNG</h3>
-            <p>Vuelve a oír los errores al instante desde el boletín de recital, completa el Concierto Diario de 10 preguntas, revisa tus notas lentas en el mapa de calor y exporta tarjetas 1080×1920 PNG.</p>
-          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">NoteGrand · DevLuce App Studio</div>
-          <p class="site-footer__tag">Estudio Offline de Lectura Musical, Intervalos y Acordes · Teclado 3D · 6 Idiomas.</p>
+          <div class="v3-footer__brand">NoteGrand · DevLuce Studio</div>
+          <p class="v3-footer__tagline">Lectura de partituras, intervalos y acordes en un piano vertical de 1 octava.</p>
         </div>
-        <div class="site-footer__links">
-          <a href="/es/">DevLuce Studio</a>
+        <div class="v3-footer__inline-links">
+          <a href="/es/">Estudio</a>
           <a href="/notegrand/privacy/">Política de privacidad</a>
-          <a href="/notegrand/support/">Soporte y FAQ</a>
+          <a href="/notegrand/support/">Soporte</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -337,13 +387,11 @@
           <a href="/notegrand/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. Todos los derechos reservados.</span>
-        <span>Soporte: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/notegrand/notegrand-audio.js"></script>
   <script src="/notegrand/notegrand-ui.js"></script>
 </body>

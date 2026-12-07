@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>BlindSlot — ブラインドランキング＆16強大会・ティア表作成</title>
   <meta name="description" content="登録不要でブラウザから今日のブラインドランキング1–5や16強トーナメント＆S–Dティア表作成を体験。プレイ中広告ゼロのオフラインアプリ。" />
-  <meta name="theme-color" content="#F7F3EA" />
+  <meta name="theme-color" content="#2E1065" />
   <link rel="canonical" href="https://devluce-studio.web.app/blindslot/ja/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/blindslot/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/blindslot/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Space+Mono:wght@400;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/blindslot/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -126,21 +127,28 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="blindslot">
   <a class="skip-link" href="#main">本文へスキップ</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/blindslot/ja/">
-        <img class="brand__icon" src="/assets/icons/blindslot-192.png" alt="BlindSlot icon" width="192" height="192" fetchpriority="high" />
-        <span>BlindSlot</span>
-      </a>
-      <nav class="nav-links" aria-label="BlindSlot navigation">
-        <a href="/ja/">スタジオハブ</a>
-        <a href="/blindslot/ja/" aria-current="page">Webツール</a>
-        <a href="/blindslot/privacy/">プライバシー</a>
-        <a href="/blindslot/support/">サポート</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="ライト／ダークテーマ切替" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ja/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/blindslot-192.png" alt="" width="192" height="192" />
+          <span>BlindSlot</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="BlindSlot navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Webツール</a>
+        <a class="v3-nav__link" href="#screens">画面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">主な機能</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/blindslot/support/">サポート</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="ライト／ダークテーマ切替" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
@@ -148,21 +156,35 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="badge badge--cobalt">TestFlight · 6言語対応</span>
-          <span class="badge badge--vermilion">プレイ中広告ゼロ</span>
-          <span class="badge badge--marigold">100%  · 登録不要 · オフライン</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="blindslot">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/blindslot-192.png" alt="BlindSlot app icon" width="192" height="192" fetchpriority="high" />
+          <h1>BlindSlot</h1>
+          <p class="v3-app-hero__lead">次に来るお題を知らずに順位を決めるブラインドランキングと16強トーナメントで盛り上がれます。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Webツールを開く</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/blindslot/support/">TestFlight・サポート</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6言語</p>
         </div>
-        <h1>ブラインド順位1–5＆16強大会 — プレイ中広告ゼロ。</h1>
-        <p class="lead">次のお題が見えない状態で1枚ずつカードを引き、01〜05のスロットへ直感配置。友達と同じ順番で競う?d=対戦リンクや16強トーナメント＆S〜Dティア表PNG保存まで登録不要でです。</p>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/blindslot-s1.webp" alt="BlindSlot main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="tool-section" aria-label="BlindSlot Webデイリーブラインド5＆16強トーナメント・ティア表作成">
-      <div class="container">
-        <div id="blindslot-tool" class="stage-shell" data-lang="ja">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">インタラクティブWebツール</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="blindslot-tool" class="stage-shell" data-lang="ja">
           <div class="stage-tabs" role="tablist" aria-label="BlindSlot web modes">
             <button type="button" class="stage-tab" role="tab" id="tab-blind" data-tab="blind" aria-selected="true" aria-controls="panel-blind">
               <span>Daily Blind 5</span>
@@ -261,66 +283,89 @@
             <div class="result-panel" data-role="brk-result" hidden></div>
           </div>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section--border" aria-labelledby="geo-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="geo-heading">BlindSlot とは？</h2>
-          <p>BlindSlot（com.devluce.blindslot）は、登録不要で起動3秒から遊べ、プレイ中の広告ゼロを徹底したオフラインのブラインドランキング（1–5／1–10）・16強トーナメント・S〜Dティア表アプリ（iOS／Android）です。毎日世界共通シードで出題されるDaily Blind 5、10枠のBlind 10、ワンタップS〜Dティア表変換、厳選45オリジナルデッキと無制限の写真カスタムデッキ、9:16リソグラフ結果ポスター、友達と同一順で一致率（%）を比べるオフライン対戦コードをすべてで提供します。</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">BlindSlot の実画面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/blindslot-s1.webp" alt="BlindSlot — Daily Blind 5 順位付け画面" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Daily Blind 5 順位付け画面</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/blindslot-s2.webp" alt="BlindSlot — 16強トーナメント対戦モード" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">16強トーナメント対戦モード</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/blindslot-s3.webp" alt="BlindSlot — 1タップS–Dティア表ポスター" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">1タップS–Dティア表ポスター</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">主な機能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Blind 5・10＆16強トーナメント</h3>
+            <p>ランダムなお題を1〜5位に配置して1回だけ入替可能。そのまま16強の勝ち抜き戦も遊べます。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>45デッキ＆写真カスタムデッキ</h3>
+            <p>グルメ・映画・日常の厳選45デッキに加え、自分の写真でオリジナルデッキを無制限に作成できます。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>同一シード友達対戦＆一致率比較</h3>
+            <p>リンクを送るだけで友達と同じ順番で挑戦でき、順位の一致率や9:16ポスターをすぐ比べられます。</p>
+          </article>
         </div>
 
-        <div class="app-bridge">
-          <p>厳選45デッキ・アルバム写真カスタムデッキ・Blind 10・連続記録・9:16ポスターをオフラインで楽しもう。BlindSlot iOS / Android オフライン。</p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--marigold" href="/blindslot/support/">TestFlight・サポート</a>
-            <a class="btn" href="/blindslot/privacy/">プライバシーポリシー</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/retrohue/ja/">
+            <span class="v3-next-link__label">次のアプリ</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/retrohue-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>RetroHue</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/blindslot/privacy/">プライバシーポリシー</a>
+            <a href="/blindslot/support/">サポート</a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">3モード・厳選45デッキ・同一シード対戦コード</h2>
-        <div class="feat-grid">
-          <article class="feat-card">
-            <span class="feat-card__kicker">01 / プレイ中広告ゼロ</span>
-            <h3>起動即プレイのDaily Blind 5＆Blind 10</h3>
-            <p>登録画面もラウンド途中のバナー・強制広告も一切なし。次が見えない緊張感のまま01〜05（または01〜10）へ配置し、迷った時は1ラウンド1回限定の入替で挽回できます。</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">02 / 3-in-1 統合</span>
-            <h3>16強トーナメント＆1タップS〜Dティア表</h3>
-            <p>1対1の二択で45秒ほどで王者を決定し、完了した順位結果や大会結果をワンタップでS・A・B・C・Dティア表へ切替・PNG出力できます。</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">03 / 同一シード比較</span>
-            <h3>オフライン ?d= 対戦リンク＆一致率（%）</h3>
-            <p>サーバー不要のBase64url対戦コードを共有するだけで友達も完全に同じ順番で挑戦でき、一致率（%）と1位対決カードが自動生成されます。</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">04 / 完全端末内保存</span>
-            <h3>45オリジナルデッキ＋写真カスタム無制限</h3>
-            <p>グローバル40デッキ＋日本ローカル5デッキを収録。アルバム写真とテキストで5〜32項目のオリジナルデッキを無制限に作成でき、5秒UndoとJSONバックアップに対応します。</p>
-          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">BlindSlot · DevLuce App Studio</div>
-          <div style="margin-top:4px;font-size:0.84rem;">オフライン・ブラインドランキング 1–5/1–10 · 16強大会 · S〜Dティア表 · オフライン。</div>
+          <div class="v3-footer__brand">BlindSlot · DevLuce Studio</div>
+          <p class="v3-footer__tagline">ブラインド順位付け、16強トーナメント＆1タップS–Dティア表作成。</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/ja/">スタジオハブ</a>
           <a href="/blindslot/privacy/">プライバシーポリシー</a>
-          <a href="/blindslot/support/">サポート・FAQ</a>
+          <a href="/blindslot/support/">サポート</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -337,13 +382,11 @@
           <a href="/blindslot/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. All rights reserved.</span>
-        <span>お問い合わせ: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/blindslot/blindslot-decks.js"></script>
   <script src="/blindslot/blindslot-engine.js"></script>
   <script src="/blindslot/blindslot-ui.js"></script>

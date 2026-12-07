@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>AkeFuda — SHA-256 公正配牌花札來來 1 局試玩</title>
   <meta name="description" content="免登入 30 秒線上試玩 1 局江戶浮世繪花札來來！SHA-256 雜湊驗證零作弊配牌、即時役種雷達與 48 張花札圖鑑，對局中零廣告 離線。" />
-  <meta name="theme-color" content="#DFDFC8" />
+  <meta name="theme-color" content="#132A22" />
   <link rel="canonical" href="https://devluce-studio.web.app/akefuda/zh-hant/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/akefuda/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/akefuda/ko/" />
@@ -38,8 +38,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans:wght@400;500;700&family=Shippori+Mincho:wght@600;800&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/akefuda/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -129,22 +130,28 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="akefuda">
   <a class="skip-link" href="#main">跳至主要內容</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/akefuda/zh-hant/">
-        <img class="brand__icon" src="/assets/icons/akefuda-192.png" alt="AkeFuda icon" width="192" height="192" fetchpriority="high" />
-        <span>AkeFuda</span>
-        <span class="brand__seal">朱札</span>
-      </a>
-      <nav class="nav-links" aria-label="AkeFuda navigation">
-        <a href="/zh-hant/">工作室首頁</a>
-        <a href="/akefuda/zh-hant/" aria-current="page">1 局試玩</a>
-        <a href="/akefuda/privacy/">隱私權</a>
-        <a href="/akefuda/support/">支援</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="切換日光榻榻米淺色或黑漆深色主題" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/zh-hant/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/akefuda-192.png" alt="" width="192" height="192" />
+          <span>AkeFuda</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="AkeFuda navigation">
+        <a class="v3-nav__link" href="#workbench-tool">網頁工具</a>
+        <a class="v3-nav__link" href="#screens">實機畫面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">核心亮點</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/akefuda/support/">支援</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="切換日光榻榻米淺色或黑漆深色主題" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
@@ -152,21 +159,35 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="badge badge--vermilion">即將推出 · TestFlight · 6 國語言</span>
-          <span class="badge badge--indigo">SHA-256 公正配牌・零偷看 AI</span>
-          <span class="badge badge--pine">離線・對局中零廣告</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="akefuda">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/akefuda-192.png" alt="AkeFuda app icon" width="192" height="192" fetchpriority="high" />
+          <h1>AkeFuda</h1>
+          <p class="v3-app-hero__lead">配對 48 張四季花札並透過即時役種雷達判斷續戰或和牌，單機即可暢玩三階 AI 對局。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">開啟網頁工具</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/akefuda/support/">TestFlight 與支援</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 國語言</p>
         </div>
-        <h1>SHA-256 驗證零作弊。江戶榻榻米花札來來。</h1>
-        <p class="lead">免登入直接在瀏覽器體驗 1 局正統日本「花札來來（Hanafuda Koi-Koi）」——與手機 App 採用完全相同的 mulberry32 與 SHA-256 公正種子。體驗 48 張新浮世繪向量花札、金箔配對發光、即時役種雷達、WebCrypto SHA-256 一鍵驗牌與 9:16 浮世繪卷軸 PNG 下載。</p>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/akefuda-s1.webp" alt="AkeFuda main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="demo-section" aria-label="AkeFuda 30 秒 1 局花札來來與 SHA-256 公正種子網頁試玩">
-      <div class="container">
-        <div id="akefuda-demo" class="parlor-shell" data-lang="zh-hant">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">瀏覽器互動工具</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="akefuda-demo" class="parlor-shell" data-lang="zh-hant">
           <div class="parlor-topbar">
             <div class="parlor-meta">
               <span class="parlor-title">江戶榻榻米・1 局來來對局</span>
@@ -258,11 +279,7 @@
 
           <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
         </div>
-      </div>
-    </section>
-
-    <!-- 1-Tap SHA-256 Fair Seed Verification Modal -->
-    <div id="fair-seed-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="fair-seed-title">
+<div id="fair-seed-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="fair-seed-title">
       <div class="modal-sheet">
         <div class="modal-head">
           <h3 id="fair-seed-title" data-role="modal-title">SHA-256 Fair Seed</h3>
@@ -274,64 +291,89 @@
         <div data-role="modal-body"></div>
       </div>
     </div>
-
-    <section class="section section--border" aria-labelledby="geo-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="geo-heading">什麼是 AkeFuda（朱札）？</h2>
-          <p>AkeFuda（com.devluce.akefuda）是一款零付費牆、免登入、離線的正統日本「花札來來（Hanafuda Koi-Koi）」卡牌遊戲（iOS 與 Android）。鋪展於日光江戶榻榻米與朱漆座敷，每局開局前即以 SHA-256 雜湊鎖定全部 48 張洗牌種子，終局後一鍵於本機離線重算驗證全牌序，數學證明零作弊配牌。收錄 48 張模組化新浮世繪向量花札、1–12 月數字標記、即時 10 大役種雷達、梅竹松三階零偷看 AI、每日同種子 12 月戰、48 牌圖鑑與 9:16 浮世繪卷軸卡，對局中零橫幅零強制廣告，純以傳統點數（文）計分。</p>
-        </div>
-
-        <div class="app-bridge">
-          <p>1 局完賽並通過 SHA-256 公正驗證！在 AkeFuda App 中暢玩 3/6/12 月戰、每日同種子 12 月戰、三階零偷看 AI、48 牌圖鑑與 AI 最佳手復盤——iOS 與 Android 離線。</p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--vermilion" href="/akefuda/support/">TestFlight 與支援</a>
-            <a class="btn" href="/akefuda/privacy/">隱私權政策</a>
-          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">SHA-256 公正種子驗牌・48 張新浮世繪花札・即時役種雷達</h2>
-        <div class="feat-grid">
-          <article class="feat-card">
-            <div class="feat-card__kicker">01 / SHA-256 公正種子</div>
-            <h3>開局事前承諾・終局一鍵驗證全 48 張牌序</h3>
-            <p>第 1 手前即鎖定全部 48 張洗牌種子的 SHA-256 雜湊值；終局後一鍵揭露種子與完整牌序（自手 8、AI 8、場牌 8、山牌 24），離線即時驗證 100% 無竄改。</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">AkeFuda 實機畫面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/akefuda-s1.webp" alt="AkeFuda — 日光榻榻米花札對局畫面" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">日光榻榻米花札對局畫面</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/akefuda-s2.webp" alt="AkeFuda — 黑漆夜間主題牌桌" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">黑漆夜間主題牌桌</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/akefuda-s3.webp" alt="AkeFuda — 役種結算與卷軸成績單" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">役種結算與卷軸成績單</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">核心功能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>清晰 48 張牌面與 1–12 月標記</h3>
+            <p>可切換月份數字標記，並以金箔亮框直覺提示場上可配對的花牌。</p>
           </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">02 / 零偷看三階 AI</div>
-            <h3>梅・竹・松三階公平對弈</h3>
-            <p>Zero-Peeking AI 僅依據公開場牌與自身手牌決策，絕不偷看玩家手牌與未翻山牌，帶來純粹公平的策略樂趣。</p>
+          <article class="v3-feature-col">
+            <h3>即時 10 大役種雷達</h3>
+            <p>隨時掌握光牌、短冊、種牌與カス的進度，輕鬆判斷是否喊出 Koi-Koi。</p>
           </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">03 / 48 張新浮世繪花札</div>
-            <h3>金箔配對發光＆1–12 月數字標記</h3>
-            <p>傳統 6 色木版畫向量細緻繪製 12 月份花木，點選手牌即時亮起同月場牌金箔邊框，並透過即時雷達追蹤五光、豬鹿蝶、花見一杯、月見一杯、赤短、青短等 10 大役種。</p>
+          <article class="v3-feature-col">
+            <h3>梅竹松三階離線 AI</h3>
+            <p>支援三種難度 AI 對戰與每日 12 月挑戰賽，完全離線流暢遊玩。</p>
           </article>
-          <article class="feat-card">
-            <div class="feat-card__kicker">04 / 9:16 浮世繪卷軸</div>
-            <h3>每日 12 月戰・48 牌圖鑑・本機備份</h3>
-            <p>內建 3 分鐘快速 3 月戰、6/12 月戰、全球同種子每日 12 月戰（朱印月曆）、48 牌圖鑑、1080×1920 卷軸 PNG 下載與 JSON 備份。</p>
-          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/foilclash/zh-hant/">
+            <span class="v3-next-link__label">下一款 App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/foilclash-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>FoilClash</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/akefuda/privacy/">隱私權政策</a>
+            <a href="/akefuda/support/">支援</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">AkeFuda · DevLuce App Studio</div>
-          <p class="site-footer__tag">SHA-256 公正種子花札來來・48 張新浮世繪花札・對局中零廣告 離線。</p>
+          <div class="v3-footer__brand">AkeFuda · DevLuce Studio</div>
+          <p class="v3-footer__tagline">在江戶榻榻米上遊玩 48 張日本花札來來，內建即時役種雷達。</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/zh-hant/">工作室首頁</a>
           <a href="/akefuda/privacy/">隱私權政策</a>
-          <a href="/akefuda/support/">支援與常見問題</a>
+          <a href="/akefuda/support/">支援</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -348,13 +390,11 @@
           <span class="is-active" aria-current="page" data-lang-current="zh-hant">繁體中文</span>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. 保留所有權利。</span>
-        <span>聯絡支援: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/akefuda/akefuda-engine.js"></script>
   <script src="/akefuda/akefuda-ui.js"></script>
 </body>

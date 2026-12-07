@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>RetroHue — 即時復古濾鏡相機與一鍵懷舊修圖工具</title>
   <meta name="description" content="零上傳於瀏覽器即時體驗 10 款復古底片濾鏡、顆粒、漏光與 '98 日期印記，無浮水印下載。iOS 與 Android 60fps 即時濾鏡相機 RetroHue。" />
-  <meta name="theme-color" content="#14110F" />
+  <meta name="theme-color" content="#0B0B0D" />
   <link rel="canonical" href="https://devluce-studio.web.app/retrohue/zh-hant/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/retrohue/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/retrohue/ko/" />
@@ -34,8 +34,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/retrohue/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -66,56 +67,64 @@
   }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="retrohue">
   <a class="skip-link" href="#main">跳至主要內容</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/retrohue/zh-hant/">
-        <img class="brand__icon" src="/assets/icons/retrohue-192.png" alt="RetroHue 圖示" width="192" height="192" />
-        <span>RetroHue</span>
-      </a>
-      <nav class="nav-links" aria-label="RetroHue 導覽">
-        <a href="/zh-hant/">工作室首頁</a>
-        <a href="/retrohue/zh-hant/" aria-current="page">一鍵修圖器</a>
-        <a href="/retrohue/privacy/">Privacy</a>
-        <a href="/retrohue/support/">Support</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="切換深淺主題" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/zh-hant/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/retrohue-192.png" alt="" width="192" height="192" />
+          <span>RetroHue</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="RetroHue navigation">
+        <a class="v3-nav__link" href="#workbench-tool">網頁工具</a>
+        <a class="v3-nav__link" href="#screens">實機畫面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">核心亮點</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/retrohue/support/">支援</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="切換深淺主題" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
     </div>
   </header>
 
-  <div class="atelier-bar">
-    <div class="container atelier-bar__inner">
-      <div class="privacy-badge">
-        <span class="privacy-badge__dot" aria-hidden="true"></span>
-        <span>伺服器上傳 0 位元組 &middot; 100% 瀏覽器本機 HTML5 Canvas</span>
-      </div>
-      <div class="atelier-facts">
-        <span>10 款原創復古色調</span>
-        <span>&middot;</span>
-        <span>零浮水印</span>
-        <span>&middot;</span>
-        <span>TestFlight (iOS &amp; Android)</span>
-      </div>
-    </div>
-  </div>
-
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__head">
-          <h1>一鍵復古底片濾鏡與漏光修圖工作室</h1>
-          <p class="lead">
-            無須上傳任何相片，直接在瀏覽器本機體驗 RetroHue 全部 10 款原創底片色調、濾鏡強度滑桿、顆粒、暖色與稜鏡漏光，以及發光石英日期印記，並輸出零浮水印高畫質 JPEG。
-          </p>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="retrohue">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/retrohue-192.png" alt="RetroHue app icon" width="192" height="192" fetchpriority="high" />
+          <h1>RetroHue</h1>
+          <p class="v3-app-hero__lead">即時 60fps 濾鏡拍照與 30fps 錄影，也能一鍵替相簿照片套用無浮水印復古色調。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">開啟網頁工具</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/retrohue/support/">TestFlight 與支援</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 國語言</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/retrohue-s1.webp" alt="RetroHue main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
         </div>
       </div>
     </section>
-
-    <section class="editor-section" data-workbench="retrohue" aria-label="RetroHue HTML5 Canvas 一鍵復古修圖器">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">瀏覽器互動工具</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<section class="editor-section" data-workbench="retrohue" aria-label="RetroHue HTML5 Canvas 一鍵復古修圖器">
       <div class="container">
         <div class="editor-layout">
           <div class="viewfinder-card">
@@ -222,38 +231,90 @@
           </aside>
         </div>
 
-        <div class="app-bridge">
-          <p class="app-bridge__copy">
-            <strong>按下快門前即見 60fps 迷人復古底片色。</strong> <strong>RetroHue</strong> iOS / Android App 免登入、離線、零浮水印且全程離線處理。
-          </p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--amber" data-role="app-deeplink" href="retrohue://filter/golden_film">於 RetroHue App 開啟</a>
-            <a class="btn btn--subtle" href="/retrohue/support/">客戶支援</a>
-          </div>
+        </div></section>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="geo-heading-zh">
-      <div class="container">
-        <h2 id="geo-heading-zh">什麼是 RetroHue？</h2>
-        <div class="geo-block">
-          <p>
-            <strong>什麼是 RetroHue？</strong> RetroHue（<code>com.devluce.retrohue</code>）是一款免登入、零浮水印、觀景窗零橫幅的 離線 60fps 即時復古濾鏡相機與相簿一鍵懷舊修圖 App（iOS・Android）。內建原生 64&sup3; 3D LUT GPU 引擎，提供永久 5 款（<code>90s Disposable</code>、<code>Golden Film</code>、<code>Y2K Digicam</code>、<code>Cinema Night</code>、<code>Classic B&amp;W</code>）與隨時即時預覽、自願觀看 1 次短廣告即可解鎖 24 小時的精選簽名濾鏡 5 款（<code>Tokyo Pastel</code>、<code>Warm Cream</code>、<code>Retro Mood</code>、<code>Mint Summer</code>、<code>Soft Glow</code>）。
-          </p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">RetroHue 實機畫面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/retrohue-s1.webp" alt="RetroHue — 60fps 即時底片觀景窗" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">60fps 即時底片觀景窗</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/retrohue-s2.webp" alt="RetroHue — 一鍵相簿調色與特效編輯" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">一鍵相簿調色與特效編輯</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/retrohue-s3.webp" alt="RetroHue — 暗房質感與日期戳記控制" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">暗房質感與日期戳記控制</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">核心功能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>十款原創底片色調</h3>
+            <p>內建 5 款核心與 5 款標誌色調，搭配即時強度滑桿自然微調畫面氛圍。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>顆粒・漏光・’98 日期戳</h3>
+            <p>疊加細緻底片顆粒、暖光或稜鏡漏光、石英日期與 3:4、1:1、9:16 比例裁切。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>本機處理與零浮水印</h3>
+            <p>拍攝與後製全程留在本機與瀏覽器中，不經伺服器上傳且不留任何浮水印。</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/neatloop/zh-hant/">
+            <span class="v3-next-link__label">下一款 App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/neatloop-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>NeatLoop</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/retrohue/privacy/">隱私權政策</a>
+            <a href="/retrohue/support/">支援</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
-        <div class="site-footer__brand">RetroHue by DevLuce Studio</div>
-        <div class="site-footer__links">
-          <a href="/zh-hant/">DevLuce Studio</a>
-          <a href="/retrohue/privacy/">Privacy</a>
-          <a href="/retrohue/support/">Support</a>
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand">RetroHue · DevLuce Studio</div>
+          <p class="v3-footer__tagline">即時 60fps 底片濾鏡相機，內建 10 款色調、顆粒、漏光與 ’98 日期戳。</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/zh-hant/">工作室首頁</a>
+          <a href="/retrohue/privacy/">隱私權政策</a>
+          <a href="/retrohue/support/">支援</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -270,13 +331,11 @@
           <span class="is-active" aria-current="page" data-lang-current="zh-hant">繁體中文</span>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>&copy; 2026 DevLuce Studio. On-Device Local Processing.</span>
-        <span>Contact: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/retrohue/retrohue-engine.js"></script>
   <script src="/retrohue/retrohue-ui.js"></script>
 </body>

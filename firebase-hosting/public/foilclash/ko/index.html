@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>FoilClash — 호일 부스터 팩 개봉 · 스쿼드 오토배틀 RPG</title>
   <meta name="description" content="로그인 없이 30초 만에 호일 부스터 팩 3장을 찢고 2×3 스쿼드 4v4 오토배틀을 체험하세요! 96종 도감·5팩 확정 천장 오프라인." />
-  <meta name="theme-color" content="#0E131F" />
+  <meta name="theme-color" content="#090D1A" />
   <link rel="canonical" href="https://devluce-studio.web.app/foilclash/ko/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/foilclash/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/foilclash/ko/" />
@@ -39,8 +39,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/foilclash/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -129,21 +130,28 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="foilclash">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/foilclash/ko/">
-        <img class="brand__icon" src="/assets/icons/foilclash-192.png" alt="FoilClash icon" width="192" height="192" fetchpriority="high" />
-        <span>FoilClash</span>
-      </a>
-      <nav class="nav-links" aria-label="FoilClash navigation">
-        <a href="/ko/">스튜디오 허브</a>
-        <a href="/foilclash/ko/" aria-current="page">3팩 웹 데모</a>
-        <a href="/foilclash/ko/privacy/">개인정보처리방침</a>
-        <a href="/foilclash/ko/support/">고객지원</a>
-        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="미드나잇 벨벳 다크 / 쿨 아카이브 라이트 테마 전환" aria-pressed="false">
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ko/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/foilclash-192.png" alt="" width="192" height="192" />
+          <span>FoilClash</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="FoilClash navigation">
+        <a class="v3-nav__link" href="#workbench-tool">웹 도구</a>
+        <a class="v3-nav__link" href="#screens">화면</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">핵심 기능</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/foilclash/ko/support/">지원</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="미드나잇 벨벳 다크 / 쿨 아카이브 라이트 테마 전환" aria-pressed="false">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
         </button>
       </nav>
@@ -151,21 +159,35 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="badge badge--gold">출시 예정 · TestFlight · 6개 언어</span>
-          <span class="badge badge--sapphire">60/27/10/3% 투명 확률 · 5팩 천장</span>
-          <span class="badge badge--emerald">오프라인 · 로컬 SQLite</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="foilclash">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/foilclash-192.png" alt="FoilClash app icon" width="192" height="192" fetchpriority="high" />
+          <h1>FoilClash</h1>
+          <p class="v3-app-hero__lead">미드나잇 벨벳 매트 위에서 호일 팩을 찢어 96종 문장을 수집하고 2×3 진영 조합으로 4v4 자동 전투를 펼칩니다.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">웹 도구 실행</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/foilclash/ko/support/">TestFlight · 지원</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6개 언어</p>
         </div>
-        <h1>스와이프로 호일 팩을 찢고 2×3 스쿼드 오토배틀을 체험하세요.</h1>
-        <p class="lead">앱과 100% 동일한 mulberry32 데일리 시드로 지금 브라우저에서 30초 만에 웹 체험하세요. 호일 부스터 팩 3장 개봉(데모 Epic+ 1장 확정), 2×3 벨벳 매트 진영 시너지 배치, 10초 4v4 미니 오토배틀, 9:16 프리즈매틱 인장 PNG 저장까지 로그인 없이 즐길 수 있습니다.</p>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/foilclash-s1.webp" alt="FoilClash main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
       </div>
     </section>
-
-    <section class="demo-section" aria-label="FoilClash 30초 3팩 호일 개봉 &amp; 4v4 오토배틀 웹 데모">
-      <div class="container">
-        <div id="foilclash-demo" class="vault-shell" data-lang="ko">
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">브라우저 웹 도구</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="foilclash-demo" class="vault-shell" data-lang="ko">
           <div class="vault-topbar">
             <div class="vault-meta">
               <span class="vault-meta__title">오늘의 3팩 호일 볼트</span>
@@ -287,66 +309,89 @@
 
           <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section--border" aria-labelledby="geo-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="geo-heading">FoilClash란 무엇인가요?</h2>
-          <p>FoilClash(com.devluce.foilclash)는 현금 결제와 회원가입 없이 오프라인으로 즐기는 호일 부스터 팩 개봉 × 2×3 택티컬 스쿼드 오토배틀 인크리멘탈 RPG(iOS·Android)입니다. 미드나잇 벨벳 매트 위에서 스와이프로 호일 팩을 찢어 24종 오리지널 에나멜 문장 토큰 × 4등급(Common 60% / Rare 27% / Epic 10% / Prismatic 3%) 총 96종 도감을 수집하며, 5팩 확정 Epic+ 천장을 투명하게 공개합니다. 4진영(뱅가드·아르카나·와일드·포지) 시너지로 5챕터 50웨이브·무한 심연·데일리 시드를 돌파하고 3갈래 마스터리 포지를 성장시키며 전투 중 강제 광고 0회를 지킵니다.</p>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">FoilClash 실제 화면</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/foilclash-s1.webp" alt="FoilClash — 스와이프 호일 부스터 팩 개봉" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">스와이프 호일 부스터 팩 개봉</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/foilclash-s2.webp" alt="FoilClash — 벨벳 매트 2×3 스쿼드 진형 배치" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">벨벳 매트 2×3 스쿼드 진형 배치</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/foilclash-s3.webp" alt="FoilClash — 4v4 오토배틀 전투 결과" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">4v4 오토배틀 전투 결과</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">핵심 기능</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>손맛 있는 호일 팩 개봉</h3>
+            <p>메탈릭 호일 팩을 스와이프로 뜯어 4등급 96종 프리즘 문장을 모으고 5팩 천장으로 희귀 카드를 얻습니다.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>2×3 진영 시너지 배치</h3>
+            <p>4개 진영의 전열·후열 유닛을 조합해 팀 시너지를 발동하고 상대 진형을 공략합니다.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>50웨이브 오프라인 캠페인</h3>
+            <p>빠른 템포의 4v4 오토배틀 50웨이브와 96종 도감 완성을 오프라인으로 이어갑니다.</p>
+          </article>
         </div>
 
-        <div class="app-bridge">
-          <p>3팩 웹 데모가 즐거우셨나요? 5챕터 50웨이브, 96종 프리즘 도감, 5팩 확정 Epic+ 천장, 영구 마스터리 포지 &amp; 아카이브 씰 환생까지 FoilClash 앱에서 오프라인으로 곧 만나보세요.</p>
-          <div class="app-bridge__actions">
-            <a class="btn btn--gold" href="/foilclash/ko/support/">TestFlight &amp; 고객지원</a>
-            <a class="btn" href="/foilclash/ko/privacy/">개인정보처리방침</a>
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/glazesort/ko/">
+            <span class="v3-next-link__label">다음 앱</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/glazesort-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>GlazeSort</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/foilclash/ko/privacy/">개인정보처리방침</a>
+            <a href="/foilclash/ko/support/">고객지원</a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--border" aria-labelledby="features-heading">
-      <div class="container">
-        <h2 id="features-heading">손끝으로 찢는 호일 팩 · 2×3 4진영 시너지 · 96종 프리즘 도감</h2>
-        <div class="feat-grid">
-          <article class="feat-card">
-            <span class="feat-card__kicker">01 / 호일 팩 개봉</span>
-            <h3>스와이프 절개 &amp; 5팩 확정 Epic+ 천장</h3>
-            <p>미드나잇 벨벳 매트 위 크림프 호일 팩을 스와이프로 찢어 24종 오리지널 벡터 에나멜 문장 × 4등급(60/27/10/3%) 96종 도감을 수집하세요. 중복 카드는 자동 합성(Lv당 스탯 +15%)되며 5팩 천장 카운터가 상시 공개됩니다.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">02 / 2×3 진영 시너지</span>
-            <h3>4대 진영 오라 &amp; 60fps 4v4 오토배틀</h3>
-            <p>전열·후열 2×3 진형에 최대 4유닛을 배치해 뱅가드 보호막·반사, 아르카나 연쇄 아크, 와일드 공속·치명타, 포지 골드·광역 강타 시너지를 조합하고 5챕터 50웨이브와 챕터 보스를 공략하세요.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">03 / 영구 마스터리 포지</span>
-            <h3>3갈래 영구 스킬트리 &amp; 아카이브 씰 환생</h3>
-            <p>웨이브 골드로 팩 마스터리(희귀 확률·카드 수·천장 단축), 스쿼드 전술(공격·체력·치명타·4번째 출격), 볼트 경제를 강화하고 웨이브 30 돌파 시 환생으로 프리즘 샤드(+50%)와 무한 심연을 해금하세요.</p>
-          </article>
-          <article class="feat-card">
-            <span class="feat-card__kicker">04 / 오프라인</span>
-            <h3>현금 결제 0원 · 9:16 프리즈매틱 인장 카드</h3>
-            <p>계정 없이 100% 오프라인으로 동작하며 로컬 JSON 백업, 미드나잇 벨벳 다크·쿨 아카이브 라이트 테마, 동작 줄이기, 1080×1920 9:16 프리즈매틱 인장 PNG 저장을 지원합니다.</p>
-          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">FoilClash · DevLuce App Studio</div>
-          <div style="margin-top:4px;font-size:0.84rem;">호일 부스터 팩 개봉 · 2×3 스쿼드 오토배틀 RPG · 96종 프리즘 도감 · 오프라인.</div>
+          <div class="v3-footer__brand">FoilClash · DevLuce Studio</div>
+          <p class="v3-footer__tagline">스와이프로 뜯는 호일 부스터 팩과 4v4 진영 시너지 오토배틀.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/ko/">스튜디오 허브</a>
           <a href="/foilclash/ko/privacy/">개인정보처리방침</a>
-          <a href="/foilclash/ko/support/">고객지원 &amp; FAQ</a>
+          <a href="/foilclash/ko/support/">고객지원</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -363,13 +408,11 @@
           <a href="/foilclash/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. All rights reserved.</span>
-        <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
-
   <script src="/foilclash/foilclash-engine.js"></script>
   <script src="/foilclash/foilclash-ui.js"></script>
 </body>

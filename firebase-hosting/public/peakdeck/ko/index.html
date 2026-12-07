@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8" />
+<meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>PeakDeck — 오늘의 공정 트라이픽스 솔리테어 1판 플레이</title>
   <meta name="description" content="코인·하트 없는 100% 해답 보장 트라이픽스 솔리테어 오늘의 시드 1판을 브라우저에서 웹 체험하세요. 세로 1핸드·6종 피크·4색 무늬." />
-  <meta name="theme-color" content="#F5EFE6" />
+  <meta name="theme-color" content="#163024" />
   <link rel="canonical" href="https://devluce-studio.web.app/peakdeck/ko/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/peakdeck/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/peakdeck/ko/" />
@@ -39,8 +39,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="/peakdeck/styles.css" />
-  <link rel="stylesheet" href="/studio-shared.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -125,50 +126,62 @@
 }
   </script>
 </head>
-<body>
+<body class="v3-app-page" data-app-skin="peakdeck">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
 
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="/peakdeck/ko/">
-        <img class="brand__icon" src="/assets/icons/peakdeck-192.png" alt="PeakDeck icon" width="192" height="192" />
-        <span>PeakDeck</span>
-      </a>
-      <nav class="nav-links" aria-label="PeakDeck navigation">
-        <a href="/ko/">스튜디오 허브</a>
-        <a href="/peakdeck/ko/" aria-current="page">데일리 데모</a>
-        <a href="/peakdeck/ko/privacy/">개인정보처리방침</a>
-        <a href="/peakdeck/ko/support/">고객지원</a>
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ko/">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/peakdeck-192.png" alt="" width="192" height="192" />
+          <span>PeakDeck</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="PeakDeck navigation">
+        <a class="v3-nav__link" href="#workbench-tool">웹 도구</a>
+        <a class="v3-nav__link" href="#screens">화면</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">핵심 기능</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/peakdeck/ko/support/">지원</a>
+        
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container hero__grid">
-        <div>
-          <div class="status-row">
-            <span class="badge badge--terra">TestFlight 베타</span>
-            <span class="badge badge--sage">100% 해답 보장 공정 덱</span>
-            <span class="badge">6개 언어 · 코인·하트 0</span>
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="peakdeck">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/peakdeck-192.png" alt="PeakDeck app icon" width="192" height="192" fetchpriority="high" />
+          <h1>PeakDeck</h1>
+          <p class="v3-app-hero__lead">한 손 세로 화면에 맞춘 6종 7열 피크 레이아웃과 5연쇄 와일드카드로 쾌적한 솔리테어를 즐깁니다.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">웹 도구 실행</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/peakdeck/ko/support/">TestFlight · 지원</a>
           </div>
-          <h1>한 손 세로 트라이픽스 — 코인·하트 0, 100% 해답 보장.</h1>
-          <p class="lead">PeakDeck은 가로 전환 없이 한 손 세로로 즐기는 오프라인 트라이픽스 카드 솔리테어입니다. 모든 판은 결정적 xoshiro128** 역산 솔버로 와일드카드 없이도 반드시 클리어 가능한 100% 공정 덱으로 출제됩니다.</p>
-          <ul class="pill-list">
-            <li>7열 세로 조각 피크 (6종 레이아웃)</li>
-            <li>100% 해답 보장 공정 덱</li>
-            <li>5연쇄 와일드카드</li>
-            <li>4색 무늬 접근성</li>
-            <li>6개 언어 · 100% 오프라인</li>
-          </ul>
-          <p class="lead">오늘의 웹 데모 플레이 방법: 하단 웨이스트 카드보다 숫자가 1 크거나 작은 강조 카드를 탭하세요(A와 K는 순환 연결). 스톡을 뽑지 않고 5연쇄하면 와일드카드가 충전되며, Undo 3회를 사용할 수 있습니다.</p>
-          <div class="btn-group">
-            <a class="btn btn--primary" href="/peakdeck/ko/support/#launch">베타 &amp; 출시 안내</a>
-            <a class="btn btn--secondary" href="/peakdeck/ko/privacy/">개인정보처리방침</a>
-          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6개 언어</p>
         </div>
 
-        <section id="peakdeck-demo" class="demo-shell" data-lang="ko" aria-label="PeakDeck 오늘의 공정 트라이픽스 1판 웹 데모">
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/peakdeck-s1.webp" alt="PeakDeck main interface" width="460" height="996" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">브라우저 웹 도구</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<section id="peakdeck-demo" class="demo-shell" data-lang="ko" aria-label="PeakDeck 오늘의 공정 트라이픽스 1판 웹 데모">
           <div class="demo-hud">
             <span id="daily-title">오늘의 공정 시드</span>
             <span id="score-readout" class="tabular">점수 0</span>
@@ -207,33 +220,89 @@
 
           <div id="status-msg" class="status-msg" role="status"></div>
         </section>
+        </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="peakdeck-highlights">
-      <div class="container">
-        <h2 id="peakdeck-highlights">세로 1핸드 트라이픽스가 PeakDeck에서 더 쾌적한 이유</h2>
-        <div class="feature-ledger">
-          <div class="feature-row"><h3>6종 세로 7열 조각 피크 레이아웃</h3><p>Three Peaks, Twin Arch, Cascade Crown, Canyon Ridge, Sun Spire, Diamond Crest 6종 피크를 세로 한 손 점보 카드로 편안히 즐기세요.</p></div>
-          <div class="feature-row"><h3>100% 해답 보장 공정 시드 검증</h3><p>모든 스테이지와 데일리 시드는 시작 전 독립 솔버 검증을 거쳐 조작 셔플이나 막다른 패 없이 100% 풀 수 있습니다.</p></div>
-          <div class="feature-row"><h3>5연쇄 와일드카드 &amp; 3회 Undo</h3><p>스톡을 뽑지 않고 5연속으로 카드를 맞추면 와일드카드가 자동 충전(최대 2장)되며 판당 3회 되돌리기를 제공합니다.</p></div>
-          <div class="feature-row"><h3>오프라인 · 로컬 SQLite · JSON 백업</h3><p>코인·하트·회원가입 없이 비행기 모드에서도 쾌적하게 플레이하고 로컬 SQLite 저장과 JSON 백업/복원을 이용할 수 있습니다.</p></div>
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">PeakDeck 실제 화면</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--3">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/peakdeck-s1.webp" alt="PeakDeck — 세로 한 손 트라이픽스 테이블" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">세로 한 손 트라이픽스 테이블</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/peakdeck-s2.webp" alt="PeakDeck — 5연쇄 와일드카드 콤보 플레이" width="460" height="996" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">5연쇄 와일드카드 콤보 플레이</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/peakdeck-s3.webp" alt="PeakDeck — 데일리 클리어 공유 카드" width="460" height="818" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">데일리 클리어 공유 카드</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">핵심 기능</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>100% 해답 검증 공정 덱</h3>
+            <p>배치 전 해답 존재 여부를 검증해 억지 막힘 없이 전략적인 카드 선택에 집중할 수 있습니다.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>세로 한 손 &amp; 4색 무늬</h3>
+            <p>6종의 7열 조각 피크와 4색 구분 무늬로 한 손에서도 빠르고 정확하게 카드를 탭합니다.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>5연쇄 와일드카드 &amp; 되돌리기</h3>
+            <p>연속 콤보로 와일드카드를 채우고 판당 3회 Undo로 결정적인 수순을 다듬을 수 있습니다.</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/loadrack/ko/">
+            <span class="v3-next-link__label">다음 앱</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/loadrack-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>LoadRack</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/peakdeck/ko/privacy/">개인정보처리방침</a>
+            <a href="/peakdeck/ko/support/">고객지원</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grid">
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="site-footer__brand">PeakDeck by DevLuce</div>
-          <p style="margin:6px 0 0;">세로 1핸드 공정 트라이픽스 솔리테어 · 100% 해답 보장.</p>
+          <div class="v3-footer__brand">PeakDeck · DevLuce Studio</div>
+          <p class="v3-footer__tagline">세로 한 손으로 즐기는 해답 검증 트라이픽스 솔리테어.</p>
         </div>
-        <div class="site-footer__links">
+        <div class="v3-footer__inline-links">
           <a href="/ko/">스튜디오 허브</a>
           <a href="/peakdeck/ko/privacy/">개인정보처리방침</a>
           <a href="/peakdeck/ko/support/">고객지원</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>
       <div class="site-footer__lang" data-lang-switcher>
@@ -250,9 +319,8 @@
           <a href="/peakdeck/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
         </nav>
       </div>
-      <div class="site-footer__copy">
-        <span>© 2026 DevLuce Studio. All rights reserved.</span>
-        <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
       </div>
     </div>
   </footer>
