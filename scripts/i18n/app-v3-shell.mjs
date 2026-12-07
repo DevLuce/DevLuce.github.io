@@ -7,6 +7,8 @@ import {
   privacyPath,
   supportPath,
   renderFooterLangBar,
+  renderBrandMarkSvg,
+  renderStudioFaviconLinks,
   renderStudioSharedCss,
   pretendardLink,
 } from "./common.mjs";
@@ -183,6 +185,12 @@ export function composeAppV3Page(slug, langKey, legacyHtml) {
     /<meta\s+name="theme-color"\s+content="[^"]*"\s*\/?>/i,
     `<meta name="theme-color" content="${meta.bg}" />`
   );
+  // Standardize brand favicon & apple-touch-icon across all 96 app landing pages
+  headInner = headInner.replace(/^[ \t]*<link\s+rel="(?:icon|apple-touch-icon)"[^>]*>\r?\n?/gim, "");
+  headInner = headInner.replace(
+    /([ \t]*<script src="\/studio-lang\.js"><\/script>\r?\n)/,
+    `$1${renderStudioFaviconLinks()}\n`
+  );
   // Scrub any legacy promo/free terms from <head> (<title>, <meta description>, JSON-LD)
   headInner = scrubPromoCopy(headInner);
 
@@ -284,7 +292,7 @@ ${headInner.trim()}
     <div class="v3-container v3-header__inner">
       <div class="v3-crumb">
         <a class="v3-crumb__hub" href="${hubHref}">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          ${renderBrandMarkSvg(22, "v3-brand__svg v3-crumb__mark")}
           <span>DevLuce</span>
         </a>
         <span class="v3-crumb__sep" aria-hidden="true">/</span>
@@ -368,7 +376,7 @@ ${featuresHtml}
     <div class="v3-container">
       <div class="v3-footer__grid v3-footer__grid--app">
         <div>
-          <div class="v3-footer__brand">${escHtml(meta.name)} · DevLuce Studio</div>
+          <div class="v3-footer__brand">${renderBrandMarkSvg(20, "v3-footer__mark")}<span>${escHtml(meta.name)} · DevLuce Studio</span></div>
           <p class="v3-footer__tagline">${escHtml(copy.short)}</p>
         </div>
         <div class="v3-footer__inline-links">

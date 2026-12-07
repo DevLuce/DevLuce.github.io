@@ -161,6 +161,10 @@ for (const reqFile of [
   "studio-shared.css",
   "studio-lang.js",
   "studio-hub.js",
+  "favicon.svg",
+  "favicon-32x32.png",
+  "apple-touch-icon.png",
+  "icon-512.png",
 ]) {
   const fp = path.join(ROOT, reqFile);
   if (!fs.existsSync(fp)) {
@@ -334,6 +338,12 @@ for (const file of htmlFiles) {
   }
   if (!headMatch || !headMatch[1].includes('<link rel="stylesheet" href="/studio-shared.css" />')) {
     errors.push(`${rel}: missing <link rel="stylesheet" href="/studio-shared.css" /> in <head>`);
+  }
+  if (!headMatch || !headMatch[1].includes('<link rel="icon" type="image/svg+xml" href="/favicon.svg" />')) {
+    errors.push(`${rel}: missing Concept A <link rel="icon" type="image/svg+xml" href="/favicon.svg" /> in <head>`);
+  }
+  if (!headMatch || !headMatch[1].includes('<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />')) {
+    errors.push(`${rel}: missing Concept A <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" /> in <head>`);
   }
 
   // Header must NOT contain .lang-switch (relocated to footer utility bar)

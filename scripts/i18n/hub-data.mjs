@@ -12,6 +12,8 @@ import {
   renderHreflangTags,
   renderOgLocales,
   renderFooterLangBar,
+  renderBrandMarkSvg,
+  renderStudioFaviconLinks,
   renderStudioLangScript,
   renderStudioSharedCss,
   pretendardLink,
@@ -91,7 +93,7 @@ export function renderHubPage(langKey) {
         url: `${SITE_ORIGIN}/`,
         logo: {
           "@type": "ImageObject",
-          url: `${SITE_ORIGIN}/assets/icons/notegrand.png`,
+          url: `${SITE_ORIGIN}/icon-512.png`,
           width: 512,
           height: 512,
         },
@@ -273,8 +275,7 @@ ${mediaHtml}
   <link rel="canonical" href="${canonUrl}" />
 ${renderHreflangTags("")}
 ${renderStudioLangScript()}
-  <link rel="icon" type="image/png" href="/assets/icons/notegrand-192.png" />
-  <link rel="apple-touch-icon" href="/assets/icons/notegrand-192.png" />
+${renderStudioFaviconLinks()}
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="DevLuce Studio" />
   <meta property="og:title" content="${escHtml(M.title)}" />
@@ -303,9 +304,7 @@ ${JSON.stringify(jsonLd, null, 2)}
   <header class="v3-header">
     <div class="v3-container v3-header__inner">
       <a class="v3-brand" href="${hubPath(langKey)}">
-        <span class="v3-brand__mark" aria-hidden="true">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h6a7 7 0 0 1 0 14H5V5z"/><path d="M16 5v14h4"/></svg>
-        </span>
+        ${renderBrandMarkSvg(24, "v3-brand__svg")}
         <span class="v3-brand__name">DevLuce</span>
       </a>
       <nav class="v3-nav" aria-label="${escHtml(M.navAria)}">
@@ -437,7 +436,7 @@ ${indexRowsHtml}
     <div class="v3-container">
       <div class="v3-footer__grid">
         <div>
-          <div class="v3-footer__brand">DevLuce Studio</div>
+          <div class="v3-footer__brand">${renderBrandMarkSvg(20, "v3-footer__mark")}<span>DevLuce Studio</span></div>
           <p class="v3-footer__tagline">${escHtml(UI.footerTagline)}</p>
         </div>
         <div>

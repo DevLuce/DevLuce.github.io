@@ -21,6 +21,8 @@ import {
   hubPath,
   pagePath,
   renderFooterLangBar,
+  renderBrandMarkSvg,
+  renderStudioFaviconLinks,
   renderOgLocales,
   renderStudioLangScript,
   renderStudioSharedCss,
@@ -91,14 +93,15 @@ for (const [slug, renderer] of Object.entries(APP_RENDERERS)) {
 // Helper: idempotently ensure /studio-lang.js (after hreflang), /studio-shared.css (after page CSS),
 // zero header .lang-switch, and unified footer .site-footer__lang bar.
 function syncSharedChrome(html, { baseSlug, langKey, koOnly = false, section = "", stripFooterLangLinks = false }) {
-  // 1. Remove any existing /studio-lang.js and /studio-shared.css to keep idempotent
+  // 1. Remove any existing /studio-lang.js, /studio-shared.css, and legacy icon links to keep idempotent
   html = html.replace(/^[ \t]*<script src="\/studio-lang\.js"><\/script>\r?\n/gm, "");
   html = html.replace(/^[ \t]*<link rel="stylesheet" href="\/studio-shared\.css" \/>\r?\n/gm, "");
+  html = html.replace(/^[ \t]*<link\s+rel="(?:icon|apple-touch-icon)"[^>]*>\r?\n?/gim, "");
 
-  // 2. Inject /studio-lang.js immediately after hreflang="x-default"
+  // 2. Inject /studio-lang.js and unified DevLuce brand icons immediately after hreflang="x-default"
   html = html.replace(
     /([ \t]*<link rel="alternate" hreflang="x-default" href="[^"]*"\s*\/?>\r?\n)/,
-    `$1${renderStudioLangScript()}\n`
+    `$1${renderStudioLangScript()}\n${renderStudioFaviconLinks()}\n`
   );
 
   // 3. Inject /studio-shared.css immediately after the page's primary local stylesheet
@@ -132,6 +135,20 @@ function syncSharedChrome(html, { baseSlug, langKey, koOnly = false, section = "
     /([ \t]*<div class="site-footer__copy">)/,
     `${footerLangBar}\n$1`
   );
+
+  // 7. Idempotently inject Concept A SVG mark inside legacy .site-footer__brand (and SwipeClean footer strong)
+  html = html.replace(/<svg class="v3-footer__mark"[\s\S]*?<\/svg>\s*/g, "");
+  if (/<(?:div|span) class="site-footer__brand">/.test(html)) {
+    html = html.replace(
+      /(<(?:div|span) class="site-footer__brand">)/,
+      `$1${renderBrandMarkSvg(18, "v3-footer__mark")}`
+    );
+  } else {
+    html = html.replace(
+      /(<footer\b[\s\S]*?)<strong(?:\s+class="site-footer__brand")?\s+style="color:\s*var\(--text-primary\);">([^<]*DevLuce[^<]*<\/strong>)/,
+      `$1<strong class="site-footer__brand" style="color: var(--text-primary);">${renderBrandMarkSvg(18, "v3-footer__mark")}$2`
+    );
+  }
 
   return html;
 }
