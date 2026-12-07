@@ -770,54 +770,6 @@ h1, h2, h3 {
   display: block;
 }
 
-/* Studio Principles Ledger (Refusing identical boxed cards) */
-.principles-ledger {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 32px;
-}
-
-@media (min-width: 820px) {
-  .principles-ledger {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 36px;
-  }
-}
-
-.principle-col {
-  padding-top: 22px;
-  border-top: 1px solid var(--border-strong);
-}
-
-.principle-col__head {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 12px;
-}
-
-.principle-col__icon {
-  color: var(--sc-accent);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.principle-col h3 {
-  font-size: 1.18rem;
-  font-weight: 700;
-  margin: 0;
-  line-height: 1.25;
-}
-
-.principle-col p {
-  margin: 0;
-  font-size: 0.95rem;
-  color: var(--text-secondary);
-  line-height: 1.66;
-}
-
 /* Footer */
 .site-footer {
   margin-top: auto;

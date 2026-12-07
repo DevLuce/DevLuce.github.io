@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>AkeFuda — Fair-Seed Hanafuda Koi-Koi Free Card Game</title>
-  <meta name="description" content="Play a free 1-round Hanafuda Koi-Koi demo in 30s with verifiable SHA-256 Fair Seed deals! 48 Neo-Ukiyo-e cards, live yaku radar &amp; 1-12 badges—100% free." />
+  <title>AkeFuda — Fair-Seed Hanafuda Koi-Koi Card Game</title>
+  <meta name="description" content="Play a 1-round Hanafuda Koi-Koi demo in 30s with verifiable SHA-256 Fair Seed deals! 48 Neo-Ukiyo-e cards, live yaku radar &amp; 1-12 badges—offline." />
   <meta name="theme-color" content="#DFDFC8" />
   <link rel="canonical" href="https://devluce-studio.web.app/akefuda/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/akefuda/" />
@@ -19,7 +19,7 @@
   <link rel="apple-touch-icon" href="/assets/icons/akefuda-192.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="DevLuce App Studio" />
-  <meta property="og:title" content="AkeFuda — Fair-Seed Hanafuda Koi-Koi Free Card Game" />
+  <meta property="og:title" content="AkeFuda — Fair-Seed Hanafuda Koi-Koi Card Game" />
   <meta property="og:description" content="Play a 30-second 1-round Japanese Hanafuda Koi-Koi demo on sunlit Edo tatami with live WebCrypto SHA-256 Fair Seed verification, 48 Neo-Ukiyo-e cards, and 9:16 Ukiyo-e scroll PNG export." />
   <meta property="og:url" content="https://devluce-studio.web.app/akefuda/" />
   <meta property="og:locale" content="en_US" />
@@ -32,8 +32,8 @@
   <meta property="og:image:width" content="512" />
   <meta property="og:image:height" content="512" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="AkeFuda — Fair-Seed Hanafuda Koi-Koi Free Card Game" />
-  <meta name="twitter:description" content="Play a free 1-round Hanafuda Koi-Koi demo in 30s with verifiable SHA-256 Fair Seed deals! 48 Neo-Ukiyo-e cards, live yaku radar &amp; 1-12 badges—100% free." />
+  <meta name="twitter:title" content="AkeFuda — Fair-Seed Hanafuda Koi-Koi Card Game" />
+  <meta name="twitter:description" content="Play a 1-round Hanafuda Koi-Koi demo in 30s with verifiable SHA-256 Fair Seed deals! 48 Neo-Ukiyo-e cards, live yaku radar &amp; 1-12 badges—offline." />
   <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/akefuda.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -73,7 +73,7 @@
       "@type": "SoftwareApplication",
       "@id": "https://devluce-studio.web.app/akefuda/#app",
       "name": "AkeFuda: Hanafuda Koi-Koi",
-      "alternateName": "AkeFuda — 花札こいこい・オフライン無料",
+      "alternateName": "AkeFuda — 花札こいこい・オフライン",
       "operatingSystem": "iOS, Android",
       "applicationCategory": "GameApplication",
       "genre": "Card",
@@ -95,12 +95,12 @@
       "publisher": {
         "@id": "https://devluce-studio.web.app/#organization"
       },
-      "description": "AkeFuda (com.devluce.akefuda) is a 100% free, zero-purchase offline Japanese Hanafuda Koi-Koi card game for iOS and Android. Set on a sunlit Edo Igusa tatami mat with vermilion lacquer accents, AkeFuda commits a cryptographic SHA-256 hash of all 48 cards before every round and lets players verify the exact deal order offline after finishing—mathematically proving zero rigged deals. Featuring 48 layered Neo-Ukiyo-e vector cards, optional 1-12 month number badges, a live 10-yaku radar (including Five Brights, Boar-Deer-Butterfly, Blossom Viewing Cup, and Moon Viewing Cup), honest 3-tier Zero-Peeking AI, Daily 12-Month Seed Challenges, and 9:16 Ukiyo-e scroll cards, AkeFuda runs completely offline with zero mid-match ads and pure traditional points (pts)."
+      "description": "AkeFuda (com.devluce.akefuda) is an offline, zero-purchase Japanese Hanafuda Koi-Koi card game for iOS and Android. Set on a sunlit Edo Igusa tatami mat with vermilion lacquer accents, AkeFuda commits a cryptographic SHA-256 hash of all 48 cards before every round and lets players verify the exact deal order offline after finishing—mathematically proving zero rigged deals. Featuring 48 layered Neo-Ukiyo-e vector cards, optional 1-12 month number badges, a live 10-yaku radar (including Five Brights, Boar-Deer-Butterfly, Blossom Viewing Cup, and Moon Viewing Cup), honest 3-tier Zero-Peeking AI, Daily 12-Month Seed Challenges, and 9:16 Ukiyo-e scroll cards, AkeFuda runs completely offline with zero mid-match ads and pure traditional points (pts)."
     },
     {
       "@type": "WebApplication",
       "@id": "https://devluce-studio.web.app/akefuda/#webdemo",
-      "name": "AkeFuda Free 1-Round Hanafuda Koi-Koi & SHA-256 Fair Seed Demo",
+      "name": "AkeFuda 1-Round Hanafuda Koi-Koi & SHA-256 Fair Seed Demo",
       "url": "https://devluce-studio.web.app/akefuda/",
       "applicationCategory": "GameApplication",
       "operatingSystem": "All",
@@ -157,14 +157,14 @@
         <div class="hero__badges">
           <span class="badge badge--vermilion">Coming Soon · TestFlight · 6 Languages</span>
           <span class="badge badge--indigo">SHA-256 Fair Seed · Zero-Peeking AI</span>
-          <span class="badge badge--pine">100% Free · Zero Mid-Match Ads</span>
+          <span class="badge badge--pine">Offline · Local SQLite</span>
         </div>
         <h1>Sunlit Edo Tatami. Fair-Seed Hanafuda Koi-Koi.</h1>
         <p class="lead">Play a full 1-round game of authentic Japanese Hanafuda Koi-Koi right in your browser—synced with the exact mulberry32 and SHA-256 Fair Seed engine of our mobile app. Match Neo-Ukiyo-e flower cards, call Koi-Koi or Agari, verify all 48 cards with WebCrypto SHA-256, and save a 9:16 Ukiyo-e scroll PNG.</p>
       </div>
     </section>
 
-    <section class="demo-section" aria-label="AkeFuda Free 1-Round Hanafuda Koi-Koi &amp; SHA-256 Fair Seed Demo">
+    <section class="demo-section" aria-label="AkeFuda 1-Round Hanafuda Koi-Koi &amp; SHA-256 Fair Seed Demo">
       <div class="container">
         <div id="akefuda-demo" class="parlor-shell" data-lang="en">
           <div class="parlor-topbar">
@@ -253,7 +253,7 @@
               <button type="button" class="btn btn--indigo" data-role="copy-link-btn">Copy Daily Fair Seed Link</button>
               <button type="button" class="btn" data-role="replay-btn">Play Another Round</button>
             </div>
-            <p class="result-bridge">Round complete &amp; SHA-256 deck verified! Continue in AkeFuda for full 3/6/12-Month matches, Daily 12-Month Seed Challenges, 3-tier Zero-Peeking AI, the 48-card Codex, and AI Best-Move Review—100% free &amp; offline on iOS and Android.</p>
+            <p class="result-bridge">Round complete &amp; SHA-256 deck verified! Continue in AkeFuda for full 3/6/12-Month matches, Daily 12-Month Seed Challenges, 3-tier Zero-Peeking AI, the 48-card Codex, and AI Best-Move Review, running offline on device on iOS and Android.</p>
           </div>
 
           <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
@@ -279,11 +279,11 @@
       <div class="container">
         <div class="geo-box">
           <h2 id="geo-heading">What is AkeFuda?</h2>
-          <p>AkeFuda (com.devluce.akefuda) is a 100% free, zero-purchase offline Japanese Hanafuda Koi-Koi card game for iOS and Android. Set on a sunlit Edo Igusa tatami mat with vermilion lacquer accents, AkeFuda commits a cryptographic SHA-256 hash of all 48 cards before every round and lets players verify the exact deal order offline after finishing—mathematically proving zero rigged deals. Featuring 48 layered Neo-Ukiyo-e vector cards, optional 1-12 month number badges, a live 10-yaku radar (including Five Brights, Boar-Deer-Butterfly, Blossom Viewing Cup, and Moon Viewing Cup), honest 3-tier Zero-Peeking AI, Daily 12-Month Seed Challenges, and 9:16 Ukiyo-e scroll cards, AkeFuda runs completely offline with zero mid-match ads and pure traditional points (pts).</p>
+          <p>AkeFuda (com.devluce.akefuda) is an offline, zero-purchase Japanese Hanafuda Koi-Koi card game for iOS and Android. Set on a sunlit Edo Igusa tatami mat with vermilion lacquer accents, AkeFuda commits a cryptographic SHA-256 hash of all 48 cards before every round and lets players verify the exact deal order offline after finishing—mathematically proving zero rigged deals. Featuring 48 layered Neo-Ukiyo-e vector cards, optional 1-12 month number badges, a live 10-yaku radar (including Five Brights, Boar-Deer-Butterfly, Blossom Viewing Cup, and Moon Viewing Cup), honest 3-tier Zero-Peeking AI, Daily 12-Month Seed Challenges, and 9:16 Ukiyo-e scroll cards, AkeFuda runs completely offline with zero mid-match ads and pure traditional points (pts).</p>
         </div>
 
         <div class="app-bridge">
-          <p>Round complete &amp; SHA-256 deck verified! Continue in AkeFuda for full 3/6/12-Month matches, Daily 12-Month Seed Challenges, 3-tier Zero-Peeking AI, the 48-card Codex, and AI Best-Move Review—100% free &amp; offline on iOS and Android.</p>
+          <p>Round complete &amp; SHA-256 deck verified! Continue in AkeFuda for full 3/6/12-Month matches, Daily 12-Month Seed Challenges, 3-tier Zero-Peeking AI, the 48-card Codex, and AI Best-Move Review, running offline on device on iOS and Android.</p>
           <div class="app-bridge__actions">
             <a class="btn btn--vermilion" href="/akefuda/support/">TestFlight &amp; Support</a>
             <a class="btn" href="/akefuda/privacy/">Privacy Policy</a>
@@ -314,17 +314,8 @@
           <article class="feat-card">
             <div class="feat-card__kicker">04 / 9:16 UKIYO-E SCROLLS</div>
             <h3>Daily 12-Month Seed · 48-Card Codex · Offline</h3>
-            <p>Play quick 3-Month commute games, classic 6/12-Month matches, or the global Daily 12-Month Seed with vermilion stamp calendar, export 1080×1920 9:16 Ukiyo-e scroll PNGs, and back up locally via free JSON.</p>
+            <p>Play quick 3-Month commute games, classic 6/12-Month matches, or the global Daily 12-Month Seed with vermilion stamp calendar, export 1080×1920 9:16 Ukiyo-e scroll PNGs, and back up locally via JSON.</p>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--border" aria-labelledby="honest-heading">
-      <div class="container">
-        <div class="geo-box">
-          <h2 id="honest-heading">Zero Mid-Match Ads · Pure Seasonal Points · 100% Free</h2>
-          <p>AkeFuda is 100% free with zero accounts, zero paywalls, and pure traditional seasonal points (pts) for all ages (4+/G). Match tables, result screens, and settings display zero banner ads and zero forced interruptions between rounds. Supported transparently by G-rated Google AdMob banners isolated only to the Daily/Records and 48-Card Codex screens, spaced breaks after complete matches, and 3 fair voluntary rewards that never alter match outcomes (post-match AI Best-Move Review, 1-round public EV radar, and Daily retry / 24h Edo mat themes—with free offline fallback).</p>
         </div>
       </div>
     </section>
@@ -335,7 +326,7 @@
       <div class="site-footer__grid">
         <div>
           <div class="site-footer__brand">AkeFuda · DevLuce App Studio</div>
-          <p class="site-footer__tag">Verifiable SHA-256 Fair Seed Hanafuda Koi-Koi · 48 Neo-Ukiyo-e Cards · 100% Free Offline.</p>
+          <p class="site-footer__tag">Verifiable SHA-256 Fair Seed Hanafuda Koi-Koi · 48 Neo-Ukiyo-e Cards · Offline.</p>
         </div>
         <div class="site-footer__links">
           <a href="/">Studio Hub</a>
