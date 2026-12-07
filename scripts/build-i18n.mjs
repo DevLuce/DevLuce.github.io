@@ -31,6 +31,7 @@ import { renderBlindSlot } from "./i18n/apps-4.mjs";
 import { renderGlazeSort } from "./i18n/apps-5.mjs";
 import { renderFoilClash } from "./i18n/apps-6.mjs";
 import { renderAkeFuda } from "./i18n/apps-7.mjs";
+import { renderNumDraft } from "./i18n/apps-8.mjs";
 
 const REPO_ROOT = process.cwd();
 const PUBLIC_ROOT = path.join(REPO_ROOT, "firebase-hosting", "public");
@@ -49,6 +50,7 @@ const APP_RENDERERS = {
   glazesort: renderGlazeSort,
   foilclash: renderFoilClash,
   akefuda: renderAkeFuda,
+  numdraft: renderNumDraft,
 };
 
 function writeHtml(relPath, html) {

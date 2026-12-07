@@ -941,6 +941,15 @@ h1, h2, h3 {
 }
 .spotlight-card--akefuda h3 { color: #1B1A17; }
 .spotlight-card--akefuda p { color: #47463E; }
+.spotlight-card--numdraft {
+  background: #F3F6F9;
+  color: #101B29;
+  border: 2px solid #0F4C81;
+  border-top: 6px solid #0F4C81;
+  box-shadow: 0 14px 32px -14px rgba(15, 76, 129, 0.24);
+}
+.spotlight-card--numdraft h3 { color: #101B29; }
+.spotlight-card--numdraft p { color: #415368; }
 .spotlight-head {
   display: flex;
   align-items: center;
@@ -969,6 +978,7 @@ h1, h2, h3 {
 .spotlight-badge--gs { background: rgba(31, 110, 92, 0.14); color: #1F6E5C; }
 .spotlight-badge--fc { background: rgba(245, 196, 81, 0.18); color: #F5C451; }
 .spotlight-badge--af { background: rgba(185, 43, 39, 0.14); color: #B92B27; }
+.spotlight-badge--nd { background: rgba(15, 76, 129, 0.12); color: #0F4C81; }
 
 /* 8-App Portfolio Grid */
 .catalog-grid {
@@ -1067,6 +1077,8 @@ h1, h2, h3 {
 .btn--foilclash:hover { background: #FAD373; color: #0E131F; }
 .btn--akefuda { background: #B92B27; color: #FFFFFF; font-weight: 700; }
 .btn--akefuda:hover { background: #99211E; color: #FFFFFF; }
+.btn--numdraft { background: #0F4C81; color: #FFFFFF; font-weight: 700; }
+.btn--numdraft:hover { background: #0B3A64; color: #FFFFFF; }
 .btn--light-outline { background: transparent; color: #F7F7FA; border-color: rgba(255, 255, 255, 0.28); }
 .btn--light-outline:hover { background: rgba(255, 255, 255, 0.10); color: #FFFFFF; }
 

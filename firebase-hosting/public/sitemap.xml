@@ -1172,6 +1172,84 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://devluce-studio.web.app/numdraft/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/numdraft/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/numdraft/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/numdraft/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/numdraft/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/numdraft/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/numdraft/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/numdraft/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/numdraft/ko/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/numdraft/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/numdraft/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/numdraft/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/numdraft/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/numdraft/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/numdraft/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/numdraft/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/numdraft/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/numdraft/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/numdraft/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/numdraft/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/numdraft/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/numdraft/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/numdraft/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/numdraft/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/numdraft/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/numdraft/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/numdraft/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/numdraft/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/numdraft/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/numdraft/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/numdraft/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/numdraft/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/numdraft/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/numdraft/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/numdraft/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/numdraft/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/numdraft/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/numdraft/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/numdraft/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/numdraft/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/numdraft/zh-hant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/numdraft/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/numdraft/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/numdraft/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/numdraft/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/numdraft/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/numdraft/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/numdraft/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://devluce-studio.web.app/swipeclean/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/swipeclean/privacy/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/swipeclean/ko/privacy/" />
@@ -1671,6 +1749,42 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/akefuda/support/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/akefuda/ko/support/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/akefuda/support/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/numdraft/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/numdraft/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/numdraft/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/numdraft/privacy/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/numdraft/ko/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/numdraft/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/numdraft/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/numdraft/privacy/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/numdraft/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/numdraft/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/numdraft/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/numdraft/support/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/numdraft/ko/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/numdraft/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/numdraft/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/numdraft/support/" />
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

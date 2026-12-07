@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NumDraft — Free 2-Min Numerical Aptitude Test &amp; Scratchpad</title>
+  <meta name="description" content="Try a free 2-min, 5-question numerical reasoning &amp; data aptitude check in your browser with a live scratchpad. Instant percentile, 0 login, 100% free." />
+  <meta name="theme-color" content="#F3F6F9" />
+  <link rel="canonical" href="https://devluce-studio.web.app/numdraft/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/numdraft/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/numdraft/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/numdraft/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/numdraft/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/numdraft/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/numdraft/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/numdraft/" />
+  <link rel="icon" type="image/png" href="/assets/icons/numdraft-192.png" />
+  <link rel="apple-touch-icon" href="/assets/icons/numdraft-192.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce App Studio" />
+  <meta property="og:title" content="NumDraft — Free 2-Min Numerical Aptitude Test &amp; Scratchpad" />
+  <meta property="og:description" content="Run a free 2-minute 5-question numerical reasoning &amp; 4×3 data-table diagnostic synced with NumDraft's mulberry32 math engine, translucent finger scratchpad with 35% ghost ink, and 9:16 score card PNG export." />
+  <meta property="og:url" content="https://devluce-studio.web.app/numdraft/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/numdraft.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="NumDraft — Free 2-Min Numerical Aptitude Test &amp; Scratchpad" />
+  <meta name="twitter:description" content="Try a free 2-min, 5-question numerical reasoning &amp; data aptitude check in your browser with a live scratchpad. Instant percentile, 0 login, 100% free." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/numdraft.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="/numdraft/styles.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/assets/icons/numdraft.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/numdraft/#app",
+      "name": "NumDraft: Numerical & Aptitude",
+      "alternateName": "NumDraft — 非言語・適性検査対策ドリル",
+      "operatingSystem": "iOS, Android",
+      "applicationCategory": "EducationalApplication",
+      "url": "https://devluce-studio.web.app/numdraft/",
+      "image": "https://devluce-studio.web.app/assets/icons/numdraft.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "NumDraft (com.devluce.numdraft) is a 100% free, zero-account offline numerical reasoning, quantitative logic, and data interpretation aptitude trainer for iOS and Android. Designed with clean Swiss millimeter drafting geometry, NumDraft uses a deterministic mulberry32 mathematical engine across 10 core exam categories and 32 parametric variants to generate endless verified questions with zero typos, 4 realistic trap choices, and 3-step formula explanations. Its signature 1-tap translucent Tracing Scratchpad lets learners write equations directly over word problems and 4×3 data tables with 3 ink colors and 35% ghost-ink persistence after closing. Paired with a 60-second precision pace bar, Daily 10-Question Seed Challenges, a 10-topic weakness heatmap, an automatic mistake review queue, and 9:16 score cards, NumDraft runs completely offline with zero paywalls and zero mid-drill ads."
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/numdraft/#webdemo",
+      "name": "NumDraft Free 2-Minute 5-Question Numerical Aptitude Check & Scratchpad",
+      "url": "https://devluce-studio.web.app/numdraft/",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "100% client-side HTML5 2-minute 5-question numerical reasoning and 4x3 data-table diagnostic synced with app mulberry32 seed",
+        "Built-in translucent HTML5 Canvas mouse and finger scratchpad with 3 ink colors, undo, clear, and 35% ghost ink",
+        "Instant estimated percentile, average seconds per question, 3-step formula review, and 1080x1920 9:16 score card PNG export",
+        "6-language switcher (en, ko, ja, es, de, zh-Hant) with zero login and zero data upload"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/numdraft/">
+        <img class="brand__icon" src="/assets/icons/numdraft-192.png" alt="NumDraft icon" width="192" height="192" fetchpriority="high" />
+        <span>NumDraft</span>
+        <span class="brand__tag">QUANT</span>
+      </a>
+      <nav class="nav-links" aria-label="NumDraft navigation">
+        <a href="/">Studio Hub</a>
+        <a href="/numdraft/" aria-current="page">2-Min Web Check</a>
+        <a href="/numdraft/privacy/">Privacy</a>
+        <a href="/numdraft/support/">Support</a>
+        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="Toggle Crisp Drafting Vellum light or Midnight Blueprint dark theme" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+        <div class="lang-switch" aria-label="Language switcher">
+          <span class="is-active" aria-current="page">EN</span>
+          <a href="/numdraft/ko/" hreflang="ko" lang="ko">KO</a>
+          <a href="/numdraft/ja/" hreflang="ja" lang="ja">JA</a>
+          <a href="/numdraft/es/" hreflang="es" lang="es">ES</a>
+          <a href="/numdraft/de/" hreflang="de" lang="de">DE</a>
+          <a href="/numdraft/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <div class="hero__badges">
+          <span class="badge badge--prussian">Coming Soon · TestFlight · 6 Languages</span>
+          <span class="badge badge--signal">1-Tap Finger Scratchpad · 35% Ghost Ink</span>
+          <span class="badge badge--teal">100% Free · Zero Mid-Drill Ads</span>
+        </div>
+        <h1>Swiss Drafting Precision. Endless Numerical Aptitude Drills.</h1>
+        <p class="lead">Test your speed across 5 core quantitative &amp; 4×3 data-table questions right in your browser—powered by the exact deterministic mulberry32 math engine of NumDraft. Sketch directly over tables with the translucent scratchpad (35% ghost ink stays visible when closed), pace against the 60-second ruler, and save a 9:16 score card PNG.</p>
+      </div>
+    </section>
+
+    <section class="demo-section" aria-label="NumDraft Free 2-Minute 5-Question Numerical Aptitude Check &amp; Scratchpad">
+      <div class="container">
+        <div id="numdraft-demo" class="desk-shell" data-lang="en">
+          <div class="desk-topbar">
+            <div class="desk-meta">
+              <span class="desk-title">2-Min 5-Question Speed Aptitude Check</span>
+              <span class="pill pill--prussian tabular" data-role="seed-badge">2026-12-07</span>
+              <span class="pill tabular" data-role="q-counter">Q 1 / 5</span>
+              <div class="q-dots" data-role="q-dots" aria-hidden="true"></div>
+            </div>
+            <div class="desk-controls">
+              <button type="button" class="btn btn--sm" data-role="scratch-toggle" aria-pressed="false">Scratchpad</button>
+              <button type="button" class="btn btn--sm" data-role="new-seed-btn">New 5Q Set</button>
+            </div>
+          </div>
+
+          <div class="pace-strip">
+            <div class="pace-strip__meta">
+              <span data-role="pace-label">60s PACE RULER</span>
+              <span>
+                <span class="pace-strip__timer tabular" data-role="q-timer">00:00</span>
+                &middot;
+                <span class="tabular" data-role="total-timer">0s</span>
+              </span>
+            </div>
+            <div class="ruler-track">
+              <div class="ruler-fill" data-role="ruler-fill"></div>
+              <div class="ruler-ticks" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="ruler-labels" aria-hidden="true">
+              <span>0s</span><span>15s</span><span>30s</span><span>45s</span><span>60s</span>
+            </div>
+          </div>
+
+          <div data-role="drill-pane">
+            <div class="problem-stage" data-role="problem-stage">
+              <div class="problem-head">
+                <span class="pill pill--prussian" data-role="cat-badge">4×3 Data Table</span>
+              </div>
+              <p class="problem-text" data-role="prompt-text"></p>
+              <div class="data-table-wrap" data-role="table-wrap" hidden></div>
+              <span class="scratch-banner" data-role="scratch-banner" hidden></span>
+              <canvas class="scratch-canvas" data-role="scratch-canvas" aria-label="Scratchpad"></canvas>
+            </div>
+
+            <div class="scratch-toolbar" data-role="scratch-toolbar" hidden>
+              <div class="scratch-toolbar__colors" role="group" aria-label="Ink colors">
+                <button type="button" class="ink-swatch" data-ink="graphite" aria-label="Graphite ink" aria-pressed="false"><span style="background:#1E293B;"></span></button>
+                <button type="button" class="ink-swatch is-active" data-ink="prussian" aria-label="Prussian Blue ink" aria-pressed="true"><span style="background:#0F4C81;"></span></button>
+                <button type="button" class="ink-swatch" data-ink="signal" aria-label="Signal Orange ink" aria-pressed="false"><span style="background:#C84B11;"></span></button>
+              </div>
+              <div class="scratch-toolbar__actions">
+                <button type="button" class="btn btn--sm" data-role="undo-btn">Undo</button>
+                <button type="button" class="btn btn--sm" data-role="clear-btn">Clear</button>
+                <button type="button" class="btn btn--sm btn--prussian" data-role="done-btn">Done (Keep 35% Ghost)</button>
+              </div>
+            </div>
+
+            <div class="choices-list" data-role="choices-list"></div>
+
+            <div class="explain-card" data-role="explain-card" hidden aria-live="polite">
+              <div class="explain-card__head">
+                <span class="explain-card__verdict" data-role="explain-verdict"></span>
+              </div>
+              <ol class="explain-steps" data-role="explain-steps"></ol>
+            </div>
+
+            <div class="desk-footer-bar">
+              <span class="desk-hint" data-role="desk-hint"></span>
+              <button type="button" class="btn btn--prussian" data-role="next-btn" hidden>Next Question →</button>
+            </div>
+          </div>
+
+          <div class="report-panel" data-role="report-panel" hidden aria-live="polite">
+            <div class="report-header">
+              <div>
+                <h3 style="margin:0;font-family:var(--font-display);font-size:1.35rem;" data-role="report-title"></h3>
+              </div>
+              <div class="grade-stamp" data-role="grade-stamp">
+                <span class="grade-stamp__letter" data-role="grade-letter">A</span>
+                <span class="grade-stamp__sub" data-role="grade-sub">GRADE</span>
+              </div>
+            </div>
+            <div class="report-stats" data-role="report-stats"></div>
+            <div class="report-ledger" data-role="report-ledger"></div>
+            <div class="report-actions">
+              <button type="button" class="btn btn--prussian" data-role="png-btn">Save 9:16 Score Card PNG</button>
+              <button type="button" class="btn btn--teal" data-role="copy-link-btn">Copy Daily Seed Link</button>
+              <button type="button" class="btn" data-role="replay-btn">Try Fresh 5-Question Set</button>
+            </div>
+            <p class="report-bridge">5-question check complete! Continue in NumDraft for endless 10-category × 32-variant drills, Daily 10-Question Seeds, 10-topic Weakness Heatmaps, Auto Mistake Queue, and the 10-Formula Codex—100% free &amp; offline with zero account.</p>
+          </div>
+
+          <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--border" aria-labelledby="geo-heading">
+      <div class="container">
+        <div class="geo-box">
+          <h2 id="geo-heading">What is NumDraft?</h2>
+          <p>NumDraft (com.devluce.numdraft) is a 100% free, zero-account offline numerical reasoning, quantitative logic, and data interpretation aptitude trainer for iOS and Android. Designed with clean Swiss millimeter drafting geometry, NumDraft uses a deterministic mulberry32 mathematical engine across 10 core exam categories and 32 parametric variants to generate endless verified questions with zero typos, 4 realistic trap choices, and 3-step formula explanations. Its signature 1-tap translucent Tracing Scratchpad lets learners write equations directly over word problems and 4×3 data tables with 3 ink colors and 35% ghost-ink persistence after closing. Paired with a 60-second precision pace bar, Daily 10-Question Seed Challenges, a 10-topic weakness heatmap, an automatic mistake review queue, and 9:16 score cards, NumDraft runs completely offline with zero paywalls and zero mid-drill ads.</p>
+        </div>
+
+        <div class="app-bridge">
+          <p>5-question check complete! Continue in NumDraft for endless 10-category × 32-variant drills, Daily 10-Question Seeds, 10-topic Weakness Heatmaps, Auto Mistake Queue, and the 10-Formula Codex—100% free &amp; offline with zero account.</p>
+          <div class="app-bridge__actions">
+            <a class="btn btn--prussian" href="/numdraft/support/">TestFlight &amp; Support</a>
+            <a class="btn" href="/numdraft/privacy/">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--border" aria-labelledby="features-heading">
+      <div class="container">
+        <h2 id="features-heading">1-Tap Finger Scratchpad, 0% Typo Math Engine &amp; 60s Precision Pace Ruler</h2>
+        <div class="feat-grid">
+          <article class="feat-card">
+            <div class="feat-card__kicker">01 / TRACING SCRATCHPAD</div>
+            <h3>Draw Directly Over Tables &amp; Keep 35% Ghost Ink</h3>
+            <p>Tap once to open a smooth translucent drafting overlay right over any word problem or 4×3 table. Write with Graphite, Prussian Blue, or Signal Orange—when you tap Done, your work stays subtly visible at 35% ghost ink so you can pick ①–⑤ immediately.</p>
+          </article>
+          <article class="feat-card">
+            <div class="feat-card__kicker">02 / PROCEDURAL MATH ENGINE</div>
+            <h3>10 Core Categories × 32 Variants × 0% Typos</h3>
+            <p>Every question across Ratios, Speed &amp; Harmonic Mean, Work Rate, Cost &amp; Double Discounts, Probability, Mixtures, Sequences, Sets/Logic, 4×3 Data Tables, and Fast Estimation is verified programmatically with 4 realistic trap choices and 3-step formula explanations.</p>
+          </article>
+          <article class="feat-card">
+            <div class="feat-card__kicker">03 / 60s PACE RULER &amp; HEATMAP</div>
+            <h3>Train Real Speed Without Forced Interruptions</h3>
+            <p>Track every question against a crisp 60-second precision ruler bar, pinpoint slow or weak topics inside the 10-category Weakness Heatmap, and automatically drill missed items until mastered in the Mistake Review Queue.</p>
+          </article>
+          <article class="feat-card">
+            <div class="feat-card__kicker">04 / DAILY SEEDS &amp; 9:16 CARDS</div>
+            <h3>Daily 10-Question Global Seed · 10-Formula Codex</h3>
+            <p>Challenge the global Daily 10-Question mulberry32 seed with a monthly stamp calendar, review mental math shortcuts in the 10-Formula Codex, switch between Drafting Light &amp; Blueprint Dark themes, and export 1080×1920 9:16 score cards.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--border" aria-labelledby="honest-heading">
+      <div class="container">
+        <div class="geo-box">
+          <h2 id="honest-heading">Zero Account · Zero Mid-Drill Ads · 100% Free Independent Trainer</h2>
+          <p>NumDraft is 100% free ($0) with zero accounts, zero phone numbers, and zero paywalls for all ages (4+/G). Active drill desks, scratchpad overlays, score cards, and settings display zero banners and zero mid-drill interruptions. Supported transparently by G-rated Google AdMob banners isolated only to the Stats/Daily and 10-Formula Codex screens, spaced breaks after complete sets, and 3 voluntary rewards (extra full-set 3-step explanation packs, targeted 10-question weakness drills, and 20-question pace reports or daily retries—with free offline fallback). NumDraft is an independent practice tool not affiliated with or endorsed by any testing organization or employer.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <div class="site-footer__brand">NumDraft · DevLuce App Studio</div>
+          <p class="site-footer__tag">Swiss Millimeter Drafting Numerical Aptitude Trainer · 1-Tap Finger Scratchpad · 100% Free Offline.</p>
+        </div>
+        <div class="site-footer__links">
+          <a href="/">DevLuce Studio</a>
+          <a href="/numdraft/privacy/">Privacy Policy</a>
+          <a href="/numdraft/support/">Support &amp; FAQ</a>
+          <a href="/numdraft/ko/" hreflang="ko" lang="ko">한국어</a>
+          <a href="/numdraft/ja/" hreflang="ja" lang="ja">日本語</a>
+          <a href="/numdraft/es/" hreflang="es" lang="es">Español</a>
+          <a href="/numdraft/de/" hreflang="de" lang="de">Deutsch</a>
+          <a href="/numdraft/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+        </div>
+      </div>
+      <div class="site-footer__copy">
+        <span>© 2026 DevLuce Studio. All rights reserved.</span>
+        <span>Support: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/numdraft/numdraft-engine.js"></script>
+  <script src="/numdraft/numdraft-ui.js"></script>
+</body>
+</html>

@@ -45,6 +45,7 @@ const APP_SLUGS = [
   "glazesort",
   "foilclash",
   "akefuda",
+  "numdraft",
 ];
 
 const LANG_SEGS = [
@@ -66,6 +67,7 @@ const GLOBAL_IAP_RE = /(\biap\b|구독|유료|프리미엄|subscription|in-app\s
 const STRICT_PRO_RE = /\bpro\b/i;
 const ZEROSLIP_UNIMPLEMENTED_RE = /(home\s+screen\s+widget|홈\s*화면\s*위젯|홈\s*위젯|효과음|sound\s+effects)/i;
 const AKEFUDA_4PLUS_RE = /\b(sake|alcohol|liquor|bet|gamble|wager|slot|casino|chip|cash|jackpot|gacha)\b/i;
+const NUMDRAFT_521_RE = /\b(SPI|GMAT|GRE|GSAT|SHL|SAT|PSAT|NCS)\b/i;
 const XSS_RE = /innerHTML|outerHTML|insertAdjacentHTML|document\.write/i;
 
 const errors = [];
@@ -124,6 +126,9 @@ for (const f of textFiles) {
   }
   if (rel.startsWith("akefuda/") && AKEFUDA_4PLUS_RE.test(content)) {
     errors.push(`Forbidden 4+/G alcohol/wagering term found in firebase-hosting/public/${rel}`);
+  }
+  if ((rel.startsWith("numdraft/") || HUB_PAGES.includes(rel)) && NUMDRAFT_521_RE.test(content)) {
+    errors.push(`Forbidden Apple 5.2.1 exam trademark found in firebase-hosting/public/${rel}`);
   }
   if (GLOBAL_IAP_RE.test(content)) {
     errors.push(`Forbidden IAP/subscription/paid/premium phrase found in firebase-hosting/public/${rel}`);
@@ -391,6 +396,7 @@ for (const file of htmlFiles) {
       val.startsWith("glazesort://") ||
       val.startsWith("foilclash://") ||
       val.startsWith("akefuda://") ||
+      val.startsWith("numdraft://") ||
       val.startsWith("#")
     ) {
       continue;
@@ -515,6 +521,8 @@ for (const relJs of [
   "foilclash/foilclash-ui.js",
   "akefuda/akefuda-engine.js",
   "akefuda/akefuda-ui.js",
+  "numdraft/numdraft-engine.js",
+  "numdraft/numdraft-ui.js",
 ]) {
   const jsPath = path.join(ROOT, relJs);
   if (!fs.existsSync(jsPath)) {
@@ -541,7 +549,7 @@ if (!ghIndex.includes('<link rel="canonical" href="https://devluce.github.io/">'
 if (!ghIndex.includes("https://apps.apple.com/kr/app/id6799967025")) {
   errors.push("Root index.html missing Today Mound App Store URL");
 }
-if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|FAQPage)/i.test(ghIndex)) {
+if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|FAQPage)/i.test(ghIndex)) {
   errors.push("Root index.html must not expose factory/legacy app slugs or FAQPage");
 }
 const ghRobots = fs.readFileSync(path.join(REPO_ROOT, "robots.txt"), "utf8").trim();
@@ -564,7 +572,7 @@ if (!fs.existsSync(ghSitemapPath)) {
   if (!ghSitemap.includes("<loc>https://devluce.github.io/</loc>")) {
     errors.push("Root sitemap.xml missing https://devluce.github.io/");
   }
-  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda)/i.test(ghSitemap)) {
+  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft)/i.test(ghSitemap)) {
     errors.push("Root sitemap.xml must not include legacy or factory app paths");
   }
 }
