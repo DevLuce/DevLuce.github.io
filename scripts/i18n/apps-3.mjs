@@ -525,7 +525,7 @@ const PD_DATA = {
     navDemo: "Daily Demo",
     badges: ["TestFlight Beta", "100% Solvable Fair Deals", "6 Languages · 0 Coins"],
     h1: "One-Hand Portrait TriPeaks — Zero Coins, 100% Solvable.",
-    lead: "PeakDeck is a 100% free, offline-first portrait TriPeaks Solitaire card game crafted by DevLuce for comfortable one-hand play. Every deal is generated with a deterministic xoshiro128** solver and verified 100% solvable with zero wildcards before your first tap.",
+    lead: "PeakDeck is a 100% free, offline-first portrait TriPeaks Solitaire card game by DevLuce for comfortable one-hand play. Every deal is generated with a deterministic xoshiro128** solver and verified 100% solvable with zero wildcards before your first tap.",
     pills: ["7-Column Portrait Peaks (6 Layouts)", "100% Solvable Verified Deals", "5-Chain Free Wild Card Surge", "4-Color Suit Accessibility", "6 Languages · 100% Offline"],
     howTo: "How to play today’s web demo: Tap any highlighted card that is 1 rank higher or lower than the Waste pile (Aces wrap seamlessly with Kings and 2s). Chain 5 matches without drawing from Stock to charge a free Wild Card, and use 3 free Undos per deal.",
     ctaLaunch: "Beta & Launch Status",

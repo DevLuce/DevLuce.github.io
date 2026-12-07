@@ -54,8 +54,8 @@ const AF_DATA = {
     featH2: "SHA-256 Fair Seed Proof, 48 Neo-Ukiyo-e Cards & 30-Second Yaku Radar",
     feats: [
       ["01 / SHA-256 FAIR SEED", "Pre-Committed 48-Card Shuffle Proof", "Before turn one begins, AkeFuda locks the SHA-256 digest of the entire 48-card mulberry32 shuffle at the top of the mat. After the round ends, tap once to inspect the seed and all 48 cards (your 8, AI 8, field 8, draw pile 24) and verify 100% match offline."],
-      ["02 / ZERO-PEEKING AI", "3 Honest Tiers: Plum, Bamboo & Pine", "Every AI decision reads strictly public board state and its own hand—never inspecting your hidden hand or undealt draw pile. Start relaxed against Plum, sharpen tactics with Bamboo, or test master play against Pine."],
-      ["03 / 48 NEO-UKIYO-E CARDS", "Gold-Leaf Match Glow & Optional 1-12 Badges", "All 12 floral months are crafted in crisp layered woodblock SVG with optional 1-12 month badges and live tracking for all 10 classic Yaku—including Five Brights, Boar-Deer-Butterfly, Blossom Viewing Cup, Moon Viewing Cup, and Red/Blue Ribbons."],
+      ["02 / ZERO-PEEKING AI", "3 Fair Tiers: Plum, Bamboo & Pine", "Every AI decision reads strictly public board state and its own hand—never inspecting your hidden hand or undealt draw pile. Start relaxed against Plum, sharpen tactics with Bamboo, or test master play against Pine."],
+      ["03 / 48 NEO-UKIYO-E CARDS", "Gold-Leaf Match Glow & Optional 1-12 Badges", "All 12 floral months are drawn in crisp layered woodblock SVG with optional 1-12 month badges and live tracking for all 10 classic Yaku—including Five Brights, Boar-Deer-Butterfly, Blossom Viewing Cup, Moon Viewing Cup, and Red/Blue Ribbons."],
       ["04 / 9:16 UKIYO-E SCROLLS", "Daily 12-Month Seed · 48-Card Codex · Offline", "Play quick 3-Month commute games, classic 6/12-Month matches, or the global Daily 12-Month Seed with vermilion stamp calendar, export 1080×1920 9:16 Ukiyo-e scroll PNGs, and back up locally via free JSON."],
     ],
     honestH2: "Zero Mid-Match Ads · Pure Seasonal Points · 100% Free",
@@ -136,7 +136,7 @@ const AF_DATA = {
     featH2: "SHA-256 공정 시드 증명 · 48장 네오-우키요에 패 · 실시간 족보 레이더",
     feats: [
       ["01 / SHA-256 공정 시드", "48장 전체 배패 사전 커밋 & 1탭 공개 검증", "첫 수 전 48장 덱 셔플 시드의 SHA-256 해시를 상단에 고정합니다. 종료 후 시드와 48장 전체 순서(내 8·AI 8·바닥 8·산패 24)를 오프라인 재계산해 100% 무조작을 검증합니다."],
-      ["02 / ZERO-PEEKING AI", "손패·산패 열람 0% 매·죽·송 3단계 정직 AI", "AI는 오직 공개된 바닥패·획득패와 자신의 손패만 참조합니다. 입문(매)부터 중급(죽), 명인(송)까지 공정한 수싸움을 즐기세요."],
+      ["02 / ZERO-PEEKING AI", "손패·산패 열람 0% 매·죽·송 3단계 공정 AI", "AI는 오직 공개된 바닥패·획득패와 자신의 손패만 참조합니다. 입문(매)부터 중급(죽), 명인(송)까지 공정한 수싸움을 즐기세요."],
       ["03 / 48장 네오-우키요에 패", "매칭 패 금박 발광 & 1~12월 숫자 배지 토글", "12개월 전통 식물을 6색 목판화 벡터로 정교하게 담았습니다. 매칭 바닥패 금박 발광, 1~12월 배지, 오광·저록접·꽃놀이 한 잔·달맞이 한 잔·홍단·청단 실시간 레이더로 30초 입문이 가능합니다."],
       ["04 / 9:16 두루마리 & 도감", "3/6/12월전 · 데일리 12월전 · 48패 도감", "3분 통근 3월전, 전 세계 동일 시드 데일리 12월전(주홍 낙관 캘린더), 48패 도감, 1080×1920 9:16 우키요에 두루마리 PNG 및 무료 JSON 백업을 지원합니다."],
     ],
@@ -177,7 +177,7 @@ const AF_DATA = {
     featH2: "Barajado Justo SHA-256, 48 Cartas Neo-Ukiyo-e y Radar de Yaku",
     feats: [
       ["01 / SHA-256 FAIR SEED", "Prueba Verificable de las 48 Cartas", "Antes del primer turno se fija el hash SHA-256 del barajado mulberry32 completo. Al terminar, toca una vez para revelar las 48 cartas y comprobar 100 % offline que no hubo manipulación."],
-      ["02 / IA SIN TRAMPAS", "3 Niveles Honestos: Ciruelo, Bambú y Pino", "La IA Zero-Peeking solo lee la mesa pública y su propia mano—nunca mira tu mano ni el mazo oculto. Ideal para aprender y progresar sin frustración."],
+      ["02 / IA SIN TRAMPAS", "3 Niveles Justos: Ciruelo, Bambú y Pino", "La IA Zero-Peeking solo lee la mesa pública y su propia mano—nunca mira tu mano ni el mazo oculto. Ideal para aprender y progresar sin frustración."],
       ["03 / 48 CARTAS NEO-UKIYO-E", "Brillo en Pan de Oro e Insignias 1-12", "Los 12 meses florales japoneses en SVG nítido con insignias 1-12 activables y radar en vivo para los 10 Yaku clásicos, incluidos Blossom Viewing Cup y Moon Viewing Cup."],
       ["04 / PERGAMINOS 9:16", "Reto Diario de 12 Meses y Códice Offline", "Partidas rápidas de 3 meses, clásicas de 6/12 meses, Reto Diario global con sello bermellón, pergaminos 1080×1920 PNG y copia de seguridad JSON gratuita."],
     ],
@@ -196,7 +196,7 @@ const AF_DATA = {
     themeAria: "Helles Edo-Tatami oder dunkles Urushi-Lack-Design umschalten",
     badges: [
       "Bald verfügbar · TestFlight · 6 Sprachen",
-      "SHA-256 Fair Seed · Ehrliche KI",
+      "SHA-256 Fair Seed · Faire KI",
       "100 % Gratis · Null Werbung im Spiel",
     ],
     h1: "Helles Edo-Tatami. Faires Hanafuda Koi-Koi mit SHA-256.",
@@ -259,7 +259,7 @@ const AF_DATA = {
     featH2: "SHA-256 公正種子驗牌・48 張新浮世繪花札・即時役種雷達",
     feats: [
       ["01 / SHA-256 公正種子", "開局事前承諾・終局一鍵驗證全 48 張牌序", "第 1 手前即鎖定全部 48 張洗牌種子的 SHA-256 雜湊值；終局後一鍵揭露種子與完整牌序（自手 8、AI 8、場牌 8、山牌 24），離線即時驗證 100% 無竄改。"],
-      ["02 / 零偷看三階 AI", "梅・竹・松三階公平對弈", "Zero-Peeking AI 僅依據公開場牌與自身手牌決策，絕不偷看玩家手牌與未翻山牌，帶來純粹誠實的策略樂趣。"],
+      ["02 / 零偷看三階 AI", "梅・竹・松三階公平對弈", "Zero-Peeking AI 僅依據公開場牌與自身手牌決策，絕不偷看玩家手牌與未翻山牌，帶來純粹公平的策略樂趣。"],
       ["03 / 48 張新浮世繪花札", "金箔配對發光＆1–12 月數字標記", "傳統 6 色木版畫向量細緻繪製 12 月份花木，點選手牌即時亮起同月場牌金箔邊框，並透過即時雷達追蹤五光、豬鹿蝶、花見一杯、月見一杯、赤短、青短等 10 大役種。"],
       ["04 / 9:16 浮世繪卷軸", "每日 12 月戰・48 牌圖鑑・免費本機備份", "內建 3 分鐘快速 3 月戰、6/12 月戰、全球同種子每日 12 月戰（朱印月曆）、48 牌圖鑑、1080×1920 卷軸 PNG 下載與免費 JSON 備份。"],
     ],

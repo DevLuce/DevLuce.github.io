@@ -39,7 +39,7 @@ const SC_DATA = {
     geoQ: "What is SwipeClean?",
     geoP1: "SwipeClean (com.devluce.swipeclean) is a 100% free iOS and Android swipe photo and storage cleaner that processes every photo and video locally on your device with zero cloud uploads and zero mid-swipe ads. Clean 100 photos free every day—with your entire first cleanup session completely ad-free—and optionally unlock 30-minute unlimited passes (+100 bonus photos) via a single voluntary short ad.",
     geoP2: "All photo scanning, 64-bit dHash similar and burst photo grouping with automatic Best Shot picks, large video file-size sorting with inline scrubbing, and screenshot cleanup run 100% locally. Every swipe auto-saves immediately to local SQLite, and you review queued items in an in-app Trash grid before moving them to native OS Recently Deleted (30-day recovery).",
-    stats: [["$0", "100% Free Forever"], ["100 / day", "Free swipes daily + 1st session ad-free"], ["0 bytes", "Photos uploaded to cloud"], ["30 days", "Trash review + OS recovery"]],
+    stats: [["$0", "Free to use"], ["100 / day", "Free swipes daily + 1st session ad-free"], ["0 bytes", "Photos uploaded to cloud"], ["30 days", "Trash review + OS recovery"]],
     featH2: "Built for calm, uninterrupted photo cleanup",
     featSub: "No surprise paywalls, no popups between swipes, and no lost progress when you switch apps.",
     feats: [
@@ -83,7 +83,7 @@ const SC_DATA = {
     geoQ: "SwipeClean이란 무엇인가요?",
     geoP1: "SwipeClean(com.devluce.swipeclean)은 모든 사진과 동영상을 클라우드 업로드 없이 내 휴대폰 안에서만 처리하는 100% 무료 iOS·Android 스와이프 사진 정리 앱입니다. 첫 정리 세션은 완전 무광고이며 매일 100장을 무료로 정리하고, 더 정리하고 싶을 때만 짧은 보상형 광고 1회로 30분 무제한 패스(+100장 보장)를 열 수 있습니다.",
     geoP2: "64-bit dHash 유사·연사 사진 자동 묶음과 베스트 샷 추천, 파일 크기순 대용량 동영상 인라인 스크러빙, 스크린샷 일괄 정리가 모두 로컬에서 작동합니다. 매 스와이프가 즉시 로컬 SQLite에 자동 저장되며, 앱 내 휴지통 최종 검토와 OS 최근 삭제된 항목 30일 복구 안전망을 제공합니다.",
-    stats: [["$0", "영구 100% 무료"], ["100장/일", "매일 무료 + 첫 세션 무광고"], ["0바이트", "사진 외부 서버 전송"], ["30일", "휴지통 검토 + OS 복구"]],
+    stats: [["$0", "100% 무료"], ["100장/일", "매일 무료 + 첫 세션 무광고"], ["0바이트", "사진 외부 서버 전송"], ["30일", "휴지통 검토 + OS 복구"]],
     featH2: "방해 없이 쾌적한 갤러리 정리를 위한 설계",
     featSub: "갑작스러운 페이월도, 스와이프 중간 팝업도, 앱 종료로 인한 진행 유실도 없습니다.",
     feats: [
@@ -127,7 +127,7 @@ const SC_DATA = {
     geoQ: "SwipeClean とは？",
     geoP1: "SwipeClean（com.devluce.swipeclean）は、写真や動画を外部サーバーへ一切送信せず端末内だけで処理する100%無料のiOS/Android写真・ストレージ整理アプリです。初回セッションは完全広告なし、毎日100枚無料で整理でき、続けたい時だけ任意の短い動画視聴で30分無制限パス（+100枚保証）を開放できます。",
     geoP2: "64-bit dHash による類似・連写写真の自動グループ化とベストショット提案、サイズ順の大容量動画インライン再生＆シーク、スクリーンショット整理をすべてローカルで実行。1枚ごとにSQLiteへ即時自動保存され、アプリ内ゴミ箱での最終確認とOS標準30日間復元で誤削除を防ぎます。",
-    stats: [["$0", "ずっと完全無料"], ["100枚/日", "毎日無料＋初回広告なし"], ["0バイト", "クラウド外部送信"], ["30日間", "ゴミ箱確認＋OS復元"]],
+    stats: [["$0", "完全無料"], ["100枚/日", "毎日無料＋初回広告なし"], ["0バイト", "クラウド外部送信"], ["30日間", "ゴミ箱確認＋OS復元"]],
     featH2: "ストレスゼロの写真整理のために設計",
     featSub: "ペイウォールも、スワイプ途中のポップアップも、途中終了によるリセットもありません。",
     feats: [
@@ -571,7 +571,7 @@ const CG_DATA = {
     ],
     boardHead: ["4×4 Example · Unique Solution", "4 CROWNS"],
     boardCaption: "1 crown per row, column, and pastel region—zero touching neighbors.",
-    featH2: "Crafted for effortless daily deduction",
+    featH2: "Built for daily logic deduction",
     featSub: "Every interaction is tuned for puzzle lovers seeking calm pure logic without intrusive interruptions.",
     feats: [
       ["Tactile Controls", "Drag-to-Mark X & Unlimited Free Undo", "Glide across empty squares to stamp X marks smoothly in a single stroke, toggle optional Auto-X elimination when placing a crown, and experiment freely with unlimited free Undo."],
@@ -1295,7 +1295,7 @@ const ZS_DATA = {
       ["10초 무마찰 기록", "원탭 현지화 프리셋", "복잡한 가계부 입력 없이 원화/달러 프리셋 1탭으로 총 절약 금액과 현실 환산('커피 33잔 절약')을 즉시 확인하세요."],
       ["충동 브레이크", "24시간 충동구매 보류 금고", "밤늦게 결제하기 전 24시간 금고(기본 3슬롯 무료, 추가 슬롯 자발적 보상형)에 담아 두고 하루 뒤 로컬 알림으로 차분히 판단하세요."],
       ["죄책감 제로", "7행 Anti-Streak 히트맵 & 면제일", "매일 1탭으로 7행 잔디 타일을 채우세요. 어쩔 수 없는 필수 지출에는 월 4회 무료 면제일을 써서 무지출 방어율(%)을 지킬 수 있습니다."],
-      ["완벽한 로컬 · 100% 무료", "100% 로컬 SQLite & 페이월 0원", "로그인·은행 연동·클라우드 업로드 0%. 모든 기록은 기기 내 zeroslip.db에 저장되며 통계, Wrapped, JSON/CSV 백업까지 100% 무료입니다."],
+      ["로컬 저장 · 100% 무료", "100% 로컬 SQLite & 페이월 0원", "로그인·은행 연동·클라우드 업로드 0%. 모든 기록은 기기 내 zeroslip.db에 저장되며 통계, Wrapped, JSON/CSV 백업까지 100% 무료입니다."],
     ],
     shotsH2: "ZeroSlip 화면 미리보기",
     shotsSub: "웜 써멀 크림, 포레스트 세이지 잔디, 버밀리온 SKIPPED 도장으로 완성한 차분한 절약 경험.",
