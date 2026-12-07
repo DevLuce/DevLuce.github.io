@@ -5,32 +5,32 @@
         "src": "/assets/screens/reelyn-s1.webp",
         "width": 460,
         "height": 1000,
-        "bytes": 15986
+        "bytes": 27732
       },
       {
         "src": "/assets/screens/reelyn-s2.webp",
         "width": 460,
         "height": 1000,
-        "bytes": 18424
+        "bytes": 30962
       },
       {
         "src": "/assets/screens/reelyn-s3.webp",
         "width": 460,
         "height": 1000,
-        "bytes": 19466
+        "bytes": 25122
       },
       {
         "src": "/assets/screens/reelyn-s4.webp",
         "width": 460,
         "height": 1000,
-        "bytes": 31682
+        "bytes": 27194
       }
     ],
     "thumb": {
       "src": "/assets/screens/reelyn-thumb.webp",
       "width": 480,
       "height": 300,
-      "bytes": 4460
+      "bytes": 9240
     }
   },
   "notegrand": {

@@ -650,7 +650,7 @@ export const APP_V3_COPY = {
       short: "Portrait one-hand tension reel fishing & 60-species marine atlas.",
       toolLine: "60-second HTML5 Canvas casting & brass tension reel demo with 9:16 PNG export.",
       heroLead: "Cast with one thumb across twilight waters, scan underwater sonar, control live brass reel tension, and record 60 marine species.",
-      captions: ["Twilight horizon & underwater sonar stage", "Live 240° brass tension reel fight", "Brass Ruler catch sheet & S-Rank seal", "5 waters & 60-species natural history atlas"],
+      captions: ["Twilight ocean, god-rays & concentric brass reel", "Teak wood trophy board & brass ruler catch sheet", "5 waters & 60-species natural history marine atlas", "Tackle room for rods, reels & lures via catch coins"],
       features: [
         ["One-Hand Tension Reel", "Hold to charge your cast, tap on the sonar bite, and hold or release to keep Bezier line tension inside the 25–75% emerald sweet spot."],
         ["5 Waters & 60 Marine Species", "Explore Coastal Bay, Coral Reef, Twilight Breakwater, Abyssal Trench, and Misty Fjord across Dawn, Dusk, Night, and Rain."],
@@ -661,7 +661,7 @@ export const APP_V3_COPY = {
       short: "세로 한 손으로 던지고 장력 릴을 감는 60종 바다 어류 도감.",
       toolLine: "황혼 수면·수중 소나에서 바로 즐기는 60초 HTML5 Canvas 장력 릴 데모.",
       heroLead: "황혼 해수면과 수중 소나 단면, 실시간 황동 장력 릴, 5대 해역 60종 자연사 어류 도감을 세로 한 화면에 담았습니다.",
-      captions: ["황혼 해수면 & 수중 소나 릴링 스테이지", "실시간 240° 황동 장력 아크 파이팅", "황동 실측 눈금자 어획 트로피 시트", "5대 해역 × 60종 자연사 어류 도감"],
+      captions: ["황혼 수면·빛줄기 & 동심 회전 황동 릴", "티크 원목 트로피 보드 & 황동 계측자", "5대 해역 × 60종 자연사 어류 도감", "포획 코인 조구실 (낚싯대·릴·루어)"],
       features: [
         ["세로 한 손 장력 릴 손맛", "원형 황동 릴 버튼을 홀드·릴리즈하며 베지어 낚싯줄과 25~75% 안전 구간을 유지해 5종 어류 파이팅 패턴을 공략합니다."],
         ["5대 해역 · 4종 날씨 · 60종 도감", "연안 만부터 심해 해구, 안개 피오르까지 새벽·황혼·밤·비 환경에 따라 출몰하는 60종 어류와 데일리 5투 시드를 기록합니다."],
@@ -672,7 +672,7 @@ export const APP_V3_COPY = {
       short: "縦持ち片手の張力リール操作で集める5海域60種の自然史魚図鑑。",
       toolLine: "黄昏海面と水中ソナーで遊べる60秒HTML5 Canvas張力リール体験。",
       heroLead: "黄昏の海面と水中ソナー断面、リアルタイムの真鍮テンションリール、5海域60種の魚図鑑を縦持ち片手にまとめました。",
-      captions: ["黄昏海面と水中ソナー断面ステージ", "240°真鍮張力アークとファイト操作", "真鍮メジャー実測トロフィーシート", "5海域×60種の自然史魚図鑑"],
+      captions: ["黄昏海面・光の柱＆同心回転真鍮リール", "チーク材トロフィーボード＆真鍮メジャー", "5海域×60種の自然史魚図鑑", "釣果コインのタックル強化（竿・リール・ルアー）"],
       features: [
         ["片手ワンタッチ張力リール", "真鍮リールを押して巻く・離して緩める操作で、ベジェ釣糸のしなりと25〜75%適正ゾーンを保ち5種のファイトAIに挑みます。"],
         ["5海域・4天候・60種の魚図鑑", "沿岸の湾から深海海溝、霧のフィヨルドまで夜明け・黄昏・夜・雨で変化する60種と毎日5投の潮流シードを収録しました。"],
@@ -683,7 +683,7 @@ export const APP_V3_COPY = {
       short: "Pesca vertical con carrete de tensión a una mano y guía de 60 peces.",
       toolLine: "Demo HTML5 Canvas de 60 s con sonar submarino, tensión en vivo y PNG 9:16.",
       heroLead: "Lanza con un pulgar sobre aguas al atardecer, lee el sonar submarino, controla la tensión del carrete de latón y registra 60 especies marinas.",
-      captions: ["Horizonte al atardecer y sonar submarino", "Arco de tensión en vivo de 240°", "Tarjeta de captura con regla de latón", "5 aguas y guía natural de 60 especies"],
+      captions: ["Mar al atardecer, rayos de luz y carrete de latón", "Tablero de teca y tarjeta con regla de latón", "5 aguas y guía natural de 60 especies marinas", "Sala de equipo: cañas, carretes y señuelos"],
       features: [
         ["Carrete de tensión con 1 mano", "Mantén pulsado para lanzar y recoger, suelta para dar hilo y mantén la tensión en la zona verde del 25–75 % frente a 5 patrones de lucha."],
         ["5 aguas, 4 climas y 60 especies", "Explora bahía costera, arrecife, espigón, fosa abisal y fiordo en amanecer, atardecer, noche y lluvia con reto diario de 5 lances."],
@@ -694,7 +694,7 @@ export const APP_V3_COPY = {
       short: "Einhand-Rollenangeln im Hochformat & Naturkunde-Atlas mit 60 Arten.",
       toolLine: "60-Sekunden-HTML5-Canvas-Demo mit Unterwasser-Sonar, Rolle & 9:16 PNG.",
       heroLead: "Wirf mit einem Daumen am Dämmerungshorizont aus, lies das Unterwasser-Sonar, steuere die Messing-Spannungsrolle und sammle 60 Meeresfische.",
-      captions: ["Dämmerungshorizont und Unterwasser-Sonar", "Live-240°-Spannungsbogen im Drill", "Fangkarte mit kalibriertem Messinglineal", "5 Gewässer und 60-Arten-Fischatlas"],
+      captions: ["Dämmerungsmeer, Lichtstrahlen & Messingrolle", "Teakholz-Trophäentafel & Messinglineal", "5 Gewässer und 60-Arten-Fischatlas", "Ausrüstungsraum für Ruten, Rollen & Köder"],
       features: [
         ["Einhand-Spannungsrolle", "Halten zum Auswerfen und Einholen, Loslassen zum Schnurgeben – halte die Bézier-Schnur bei 5 Kampfmustern im grünen 25–75-%-Bereich."],
         ["5 Gewässer, 4 Wetterlagen, 60 Arten", "Erkunde Küstenbucht, Korallenriff, Mole, Tiefseegraben und Nebelfjord bei Morgen, Dämmerung, Nacht und Regen samt täglicher 5-Wurf-Challenge."],
@@ -705,7 +705,7 @@ export const APP_V3_COPY = {
       short: "直式單手張力捲線釣魚與 5 大海域 60 種自然海洋魚類圖鑑。",
       toolLine: "60 秒 HTML5 Canvas 單手甩竿、水下聲納與黃銅張力捲線網頁體驗。",
       heroLead: "結合黃昏海面、水下聲納剖面、即時黃銅張力捲線器與 5 大海域 60 種自然魚類圖鑑的直式單手釣魚體驗。",
-      captions: ["黃昏海面與水下聲納剖面舞台", "即時 240° 黃銅張力弧搏魚手感", "黃銅量尺實測漁獲紀錄卡", "5 大海域 × 60 種自然魚類圖鑑"],
+      captions: ["黃昏海面、水下光束與同心旋轉黃銅捲線器", "柚木戰利品展示板與黃銅量尺實測卡", "5 大海域 × 60 種自然海洋魚類圖鑑", "漁獲金幣釣具室（釣竿、捲線器與路亞）"],
       features: [
         ["直式單手張力捲線", "長按圓形黃銅捲線鈕蓄力甩竿，搏魚時按住收線、放開出線，將貝茲釣線維持在 25–75% 綠色安全區對抗 5 種搏魚 AI。"],
         ["5 大海域・4 種天候・60 種圖鑑", "隨黎明、黃昏、夜晚與雨天探索 5 大海洋棲地，蒐集 60 種向量魚類並挑戰每日 5 竿潮汐種子。"],

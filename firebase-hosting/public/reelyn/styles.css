@@ -552,16 +552,17 @@ button:focus-visible {
   transition: width 40ms linear, background-color 100ms ease;
 }
 
-/* Circular Brushed Brass Reel Button */
+/* Circular Brushed Brass Concentric Reel Button (v2) */
 .brass-reel-btn {
   appearance: none;
   position: relative;
-  width: 108px;
-  height: 108px;
+  width: 110px;
+  height: 110px;
   border-radius: 999px;
   border: 3px solid #F3D48B;
   background:
-    radial-gradient(circle at 34% 28%, #F6DF9F 0%, #D4A853 46%, #9E7324 100%);
+    radial-gradient(circle at 50% 50%, transparent 56%, rgba(11, 29, 41, 0.26) 57%, rgba(11, 29, 41, 0.26) 62%, transparent 63%),
+    radial-gradient(circle at 34% 28%, #F8E4A8 0%, #D4A853 46%, #946A1E 100%);
   color: #0B1D29;
   font-family: var(--font-sans);
   font-weight: 800;
@@ -579,9 +580,11 @@ button:focus-visible {
   user-select: none;
   -webkit-user-select: none;
   box-shadow:
-    0 12px 28px -8px rgba(0, 0, 0, 0.6),
-    inset 0 2px 4px rgba(255, 252, 238, 0.65),
-    inset 0 -4px 10px rgba(72, 46, 8, 0.45);
+    0 0 0 4px rgba(11, 29, 41, 0.68),
+    0 0 0 5px rgba(212, 168, 83, 0.45),
+    0 12px 28px -8px rgba(0, 0, 0, 0.65),
+    inset 0 2px 5px rgba(255, 252, 238, 0.72),
+    inset 0 -5px 12px rgba(72, 46, 8, 0.5);
   transition: transform 90ms ease, box-shadow 120ms ease;
 }
 

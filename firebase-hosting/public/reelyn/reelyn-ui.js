@@ -72,13 +72,7 @@
       kpiDepth: "Depth",
       bayName: "Coastal Bay",
       weatherNames: { dawn: "Dawn", dusk: "Dusk", night: "Night", rain: "Rain" },
-      fightNames: {
-        steady_pull: "Steady Pull",
-        burst_dash: "Burst Dash",
-        head_shake: "Head-Shake",
-        deep_dive: "Deep Dive",
-        surface_leap: "Surface Leap",
-      },
+      fightNames: { steady_pull: "Steady Pull", burst_dash: "Burst Dash", head_shake: "Head-Shake", deep_dive: "Deep Dive", surface_leap: "Surface Leap" },
       hintKey: "Tip: Hold & release the Brass Reel button or Spacebar. Keep tension in the green 25-75% zone.",
       toastPng: "Saved 9:16 Brass Ruler trophy card PNG (1080x1920).",
       toastCopy: "Copied Tide Seed link to clipboard.",
@@ -121,13 +115,7 @@
       kpiDepth: "포획 수심",
       bayName: "연안 만",
       weatherNames: { dawn: "새벽", dusk: "황혼", night: "밤", rain: "비" },
-      fightNames: {
-        steady_pull: "일정 저항",
-        burst_dash: "고속 질주",
-        head_shake: "헤드 셰이크",
-        deep_dive: "급잠항",
-        surface_leap: "수면 도약",
-      },
+      fightNames: { steady_pull: "일정 저항", burst_dash: "고속 질주", head_shake: "헤드 셰이크", deep_dive: "급잠항", surface_leap: "수면 도약" },
       hintKey: "조작 안내: 황동 릴 버튼 또는 스페이스바를 길게 누르고 떼며 25-75% 에메랄드 구간을 유지하세요.",
       toastPng: "9:16 황동 계측자 트로피 카드 PNG(1080x1920)를 저장했습니다.",
       toastCopy: "오늘의 조류 시드 링크를 복사했습니다.",
@@ -170,13 +158,7 @@
       kpiDepth: "ヒット水深",
       bayName: "沿岸の湾",
       weatherNames: { dawn: "夜明け", dusk: "黄昏", night: "夜", rain: "雨" },
-      fightNames: {
-        steady_pull: "定速引き",
-        burst_dash: "急ダッシュ",
-        head_shake: "首振り",
-        deep_dive: "急潜航",
-        surface_leap: "水面ジャンプ",
-      },
+      fightNames: { steady_pull: "定速引き", burst_dash: "急ダッシュ", head_shake: "首振り", deep_dive: "急潜航", surface_leap: "水面ジャンプ" },
       hintKey: "操作ヒント: 真鍮リールボタンまたはスペースキーで押し引きし、緑の25-75%帯を保ちます。",
       toastPng: "9:16 真鍮メジャートロフィーPNG（1080x1920）を保存しました。",
       toastCopy: "潮流シードURLをコピーしました。",
@@ -219,13 +201,7 @@
       kpiDepth: "Profundidad",
       bayName: "Bahía Costera",
       weatherNames: { dawn: "Amanecer", dusk: "Atardecer", night: "Noche", rain: "Lluvia" },
-      fightNames: {
-        steady_pull: "Tirón Constante",
-        burst_dash: "Carrera Rápida",
-        head_shake: "Sacudida",
-        deep_dive: "Inmersión",
-        surface_leap: "Salto",
-      },
+      fightNames: { steady_pull: "Tirón Constante", burst_dash: "Carrera Rápida", head_shake: "Sacudida", deep_dive: "Inmersión", surface_leap: "Salto" },
       hintKey: "Consejo: mantén y suelta el carrete o Espacio para mantener la tensión en el 25-75%.",
       toastPng: "Tarjeta trofeo 9:16 PNG (1080x1920) guardada.",
       toastCopy: "Enlace de semilla diaria copiado.",
@@ -268,13 +244,7 @@
       kpiDepth: "Tiefe",
       bayName: "Küstenbucht",
       weatherNames: { dawn: "Morgen", dusk: "Dämmerung", night: "Nacht", rain: "Regen" },
-      fightNames: {
-        steady_pull: "Stetiger Zug",
-        burst_dash: "Sprint",
-        head_shake: "Kopfschütteln",
-        deep_dive: "Tieftauchgang",
-        surface_leap: "Sprung",
-      },
+      fightNames: { steady_pull: "Stetiger Zug", burst_dash: "Sprint", head_shake: "Kopfschütteln", deep_dive: "Tieftauchgang", surface_leap: "Sprung" },
       hintKey: "Tipp: Rolle oder Leertaste halten & loslassen, um 25-75% Spannung im grünen Bereich zu halten.",
       toastPng: "9:16 Messinglineal-Trophäenkarte PNG (1080x1920) gespeichert.",
       toastCopy: "Gezeiten-Seed-Link kopiert.",
@@ -317,13 +287,7 @@
       kpiDepth: "中魚水深",
       bayName: "沿岸海灣",
       weatherNames: { dawn: "黎明", dusk: "黃昏", night: "夜晚", rain: "雨天" },
-      fightNames: {
-        steady_pull: "穩定拉扯",
-        burst_dash: "瞬間衝刺",
-        head_shake: "猛力甩頭",
-        deep_dive: "深水急潛",
-        surface_leap: "躍出水面",
-      },
+      fightNames: { steady_pull: "穩定拉扯", burst_dash: "瞬間衝刺", head_shake: "猛力甩頭", deep_dive: "深水急潛", surface_leap: "躍出水面" },
       hintKey: "操作提示：按住與放開黃銅捲線鈕或空白鍵，將張力維持在綠色 25-75% 區間。",
       toastPng: "已下載 9:16 黃銅量尺紀念卡 PNG（1080x1920）。",
       toastCopy: "已複製今日潮汐種子連結。",
@@ -334,16 +298,16 @@
 
   function getSkyPalette(weather) {
     if (weather === "dawn") {
-      return { skyTop: "#1B3554", skyMid: "#5B6F94", skyLow: "#F4B483", sun: "#FFE5B4", waterTop: "#134358", waterDeep: "#071E2C" };
+      return { skyTop: "#1B3554", skyMid: "#6B7496", skyLow: "#F6BA88", sun: "#FFE8BE", glint: "255,228,182", ray: "184,236,226", waterTop: "#1C636F", waterMid: "#0E3C4C", waterDeep: "#061A26" };
     }
     if (weather === "night") {
-      return { skyTop: "#050E19", skyMid: "#0D2236", skyLow: "#1D3B54", sun: "#E6EEF5", waterTop: "#092132", waterDeep: "#030D15" };
+      return { skyTop: "#050E19", skyMid: "#0D2236", skyLow: "#1F3F59", sun: "#E6EEF5", glint: "212,235,248", ray: "140,204,224", waterTop: "#0F384C", waterMid: "#092334", waterDeep: "#030D15" };
     }
     if (weather === "rain") {
-      return { skyTop: "#182838", skyMid: "#2C4256", skyLow: "#5A7385", sun: "#B8CBD6", waterTop: "#103242", waterDeep: "#061822" };
+      return { skyTop: "#182838", skyMid: "#2C4256", skyLow: "#5E798C", sun: "#B8CBD6", glint: "188,214,226", ray: "152,204,208", waterTop: "#154656", waterMid: "#0C2D3B", waterDeep: "#051620" };
     }
-    // dusk default (Twilight Tide)
-    return { skyTop: "#1E3A5F", skyMid: "#4C5C7D", skyLow: "#F59E6B", sun: "#FFD49E", waterTop: "#113C52", waterDeep: "#071C29" };
+    // dusk default (Twilight Tide v2)
+    return { skyTop: "#1D3557", skyMid: "#6A5472", skyLow: "#F59862", sun: "#FFD89E", glint: "255,212,148", ray: "180,234,218", waterTop: "#1B686E", waterMid: "#0E3B4A", waterDeep: "#061926" };
   }
 
   function formatLen(cm, unit) {
@@ -370,38 +334,22 @@
     if (!COPY[lang]) lang = "en";
     var T = COPY[lang];
 
-    var canvas = root.querySelector('[data-role="stage-canvas"]');
+    var q = function (s) { return root.querySelector('[data-role="' + s + '"]'); };
+    var canvas = q("stage-canvas");
     var ctx = canvas ? canvas.getContext("2d") : null;
     if (!canvas || !ctx) return;
 
-    var seedBadge = root.querySelector('[data-role="seed-badge"]');
-    var timerBadge = root.querySelector('[data-role="timer-badge"]');
-    var catchBadge = root.querySelector('[data-role="catch-badge"]');
-    var newSeedBtn = root.querySelector('[data-role="new-seed-btn"]');
-    var cueEl = root.querySelector('[data-role="canvas-cue"]');
-    var reelBtn = root.querySelector('[data-role="reel-btn"]');
-    var reelMain = root.querySelector('[data-role="reel-main"]');
-    var reelSub = root.querySelector('[data-role="reel-sub"]');
-    var distVal = root.querySelector('[data-role="dist-val"]');
-    var distSub = root.querySelector('[data-role="dist-sub"]');
-    var tensVal = root.querySelector('[data-role="tens-val"]');
-    var tensSub = root.querySelector('[data-role="tens-sub"]');
-    var tensFill = root.querySelector('[data-role="tens-fill"]');
-    var hintEl = root.querySelector('[data-role="reel-hint"]');
-    var trophyPanel = root.querySelector('[data-role="trophy-panel"]');
-    var speciesEl = root.querySelector('[data-role="trophy-species"]');
-    var stampEl = root.querySelector('[data-role="trophy-stamp"]');
-    var rankTierEl = root.querySelector('[data-role="rank-tier"]');
-    var rankSubEl = root.querySelector('[data-role="rank-sub"]');
-    var kpisEl = root.querySelector('[data-role="trophy-kpis"]');
-    var ledgerEl = root.querySelector('[data-role="catch-ledger"]');
-    var pngBtn = root.querySelector('[data-role="png-btn"]');
-    var copyLinkBtn = root.querySelector('[data-role="copy-link-btn"]');
-    var castAgainBtn = root.querySelector('[data-role="cast-again-btn"]');
-    var toastEl = root.querySelector('[data-role="demo-toast"]');
+    var seedBadge = q("seed-badge"), timerBadge = q("timer-badge"), catchBadge = q("catch-badge"),
+      newSeedBtn = q("new-seed-btn"), cueEl = q("canvas-cue"), reelBtn = q("reel-btn"),
+      reelMain = q("reel-main"), reelSub = q("reel-sub"), distVal = q("dist-val"),
+      distSub = q("dist-sub"), tensVal = q("tens-val"), tensSub = q("tens-sub"),
+      tensFill = q("tens-fill"), hintEl = q("reel-hint"), trophyPanel = q("trophy-panel"),
+      speciesEl = q("trophy-species"), stampEl = q("trophy-stamp"), rankTierEl = q("rank-tier"),
+      rankSubEl = q("rank-sub"), kpisEl = q("trophy-kpis"), ledgerEl = q("catch-ledger"),
+      pngBtn = q("png-btn"), copyLinkBtn = q("copy-link-btn"), castAgainBtn = q("cast-again-btn"),
+      toastEl = q("demo-toast"), soundBtn = q("sound-btn");
     var weatherBtns = root.querySelectorAll("[data-weather]");
     var unitBtns = root.querySelectorAll("[data-unit]");
-    var soundBtn = root.querySelector('[data-role="sound-btn"]');
 
     var params = new URLSearchParams(window.location.search || "");
     var tideKey = E.sanitizeTideKey(params.get("tide"));
@@ -434,6 +382,8 @@
       fightClock: 0,
       surgeActive: false,
       ratchetAccum: 0,
+      spoolAngle: 0,
+      spoolVel: 0,
       clock: 0,
       ripples: [],
       ambientFish: [],
@@ -728,120 +678,65 @@
       c.fillStyle = skyGrad;
       c.fillRect(0, 0, 1080, 560);
 
-      // Subtle brass hairline border inside 180px safe margins
-      c.strokeStyle = "rgba(212, 168, 83, 0.42)";
-      c.lineWidth = 3;
-      c.strokeRect(72, 180, 936, 1560);
-
-      // Brand header
-      c.textAlign = "center";
-      c.fillStyle = "#D4A853";
-      c.font = '700 32px "JetBrains Mono", monospace';
+      c.strokeStyle = "rgba(212, 168, 83, 0.42)"; c.lineWidth = 3; c.strokeRect(72, 180, 936, 1560);
+      c.textAlign = "center"; c.fillStyle = "#D4A853"; c.font = '700 32px "JetBrains Mono", monospace';
       c.fillText("REELYN · COASTAL BAY FIELD RECORD", 540, 260);
+      c.fillStyle = "#B2CEDB"; c.font = '500 28px "Instrument Sans", sans-serif';
+      c.fillText(T.bayName + "  ·  " + (T.weatherNames[weather] || weather) + "  ·  " + tideKey, 540, 312);
 
-      c.fillStyle = "#B2CEDB";
-      c.font = '500 28px "Instrument Sans", sans-serif';
-      c.fillText(
-        T.bayName + "  ·  " + (T.weatherNames[weather] || weather) + "  ·  " + tideKey,
-        540,
-        312
-      );
+      var cardX = 110, cardY = 380, cardW = 860, cardH = 1060;
+      c.fillStyle = "#F4EFE6"; c.fillRect(cardX, cardY, cardW, cardH);
 
-      // Field Guide Card body (#F4EFE6)
-      var cardX = 110;
-      var cardY = 380;
-      var cardW = 860;
-      var cardH = 1060;
-      c.fillStyle = "#F4EFE6";
-      c.fillRect(cardX, cardY, cardW, cardH);
-
-      // Brushed Brass Ruler across top of card
       var rulerGrad = c.createLinearGradient(cardX, cardY, cardX, cardY + 92);
-      rulerGrad.addColorStop(0, "#E5BE6D");
-      rulerGrad.addColorStop(1, "#C7963A");
-      c.fillStyle = rulerGrad;
-      c.fillRect(cardX, cardY, cardW, 92);
-
+      rulerGrad.addColorStop(0, "#E5BE6D"); rulerGrad.addColorStop(1, "#C7963A");
+      c.fillStyle = rulerGrad; c.fillRect(cardX, cardY, cardW, 92);
       c.strokeStyle = "#1A1205";
       for (var tick = 0; tick <= 80; tick++) {
         var tx = cardX + 30 + tick * 10;
         var th = tick % 10 === 0 ? 34 : tick % 5 === 0 ? 22 : 13;
         c.lineWidth = tick % 10 === 0 ? 3 : 1.5;
-        c.beginPath();
-        c.moveTo(tx, cardY);
-        c.lineTo(tx, cardY + th);
-        c.stroke();
+        c.beginPath(); c.moveTo(tx, cardY); c.lineTo(tx, cardY + th); c.stroke();
         if (tick % 20 === 0) {
-          c.fillStyle = "#1A1205";
-          c.font = '700 22px "JetBrains Mono", monospace';
+          c.fillStyle = "#1A1205"; c.font = '700 22px "JetBrains Mono", monospace';
           c.fillText(String(tick) + "cm", tx, cardY + 72);
         }
       }
 
-      // Vector fish illustration centered on card
-      E.drawVectorFish(c, target.species.shape, 540, cardY + 340, 5.2, target.species.colors, false, false);
+      var teakGrad = c.createLinearGradient(cardX, cardY + 92, cardX, cardY + 510);
+      teakGrad.addColorStop(0, "#5E432C"); teakGrad.addColorStop(0.5, "#745437"); teakGrad.addColorStop(1, "#4E3622");
+      c.fillStyle = teakGrad; c.fillRect(cardX, cardY + 92, cardW, 418);
+      c.strokeStyle = "rgba(24, 14, 6, 0.34)"; c.lineWidth = 2;
+      for (var pl = 1; pl < 4; pl++) {
+        var py = cardY + 92 + pl * 104;
+        c.beginPath(); c.moveTo(cardX, py); c.lineTo(cardX + cardW, py); c.stroke();
+      }
+      var spotGrad = c.createRadialGradient(540, cardY + 300, 40, 540, cardY + 300, 390);
+      spotGrad.addColorStop(0, "rgba(255, 232, 186, 0.16)"); spotGrad.addColorStop(1, "rgba(12, 8, 4, 0.28)");
+      c.fillStyle = spotGrad; c.fillRect(cardX, cardY + 92, cardW, 418);
 
-      // Brass Rank Seal (top-right inside card)
-      c.save();
-      c.fillStyle = "#D4A853";
-      c.strokeStyle = "#8A6214";
-      c.lineWidth = 5;
-      c.beginPath();
-      c.arc(cardX + cardW - 108, cardY + 190, 68, 0, Math.PI * 2);
-      c.fill();
-      c.stroke();
-      c.fillStyle = "#102330";
-      c.font = '700 50px "JetBrains Mono", monospace';
+      E.drawVectorFish(c, target.species.shape, 540, cardY + 318, 5.1, target.species.colors, false, false, 0.35);
+
+      c.save(); c.fillStyle = "#D4A853"; c.strokeStyle = "#8A6214"; c.lineWidth = 5;
+      c.beginPath(); c.arc(cardX + cardW - 108, cardY + 190, 68, 0, Math.PI * 2); c.fill(); c.stroke();
+      c.fillStyle = "#102330"; c.font = '700 50px "JetBrains Mono", monospace';
       c.fillText(target.rank === "S-RANK" ? "S" : target.rank[0], cardX + cardW - 108, cardY + 194);
       c.font = '700 20px "JetBrains Mono", monospace';
-      c.fillText(target.rank, cardX + cardW - 108, cardY + 228);
-      c.restore();
+      c.fillText(target.rank, cardX + cardW - 108, cardY + 228); c.restore();
 
-      // Species name
       var spName = target.species.names[lang] || target.species.names.en;
-      c.fillStyle = "#102330";
-      c.font = '700 64px "Fraunces", Georgia, serif';
+      c.fillStyle = "#102330"; c.font = '700 64px "Fraunces", Georgia, serif';
       c.fillText(spName, 540, cardY + 610, 780);
-
-      // Metric/Imperial measurement line
-      c.fillStyle = "#8A6214";
-      c.font = '700 52px "JetBrains Mono", monospace';
-      c.fillText(
-        formatLen(target.lengthCm, unit) + "   |   " + formatWeight(target.weightKg, unit),
-        540,
-        cardY + 720,
-        780
-      );
-
-      // Fight pattern & depth
-      c.fillStyle = "#475C6B";
-      c.font = '600 30px "Instrument Sans", sans-serif';
-      c.fillText(
-        (T.fightNames[target.species.fightPattern] || "") + "  ·  " + formatDepth(target.depthM, unit),
-        540,
-        cardY + 800,
-        780
-      );
-
-      // Divider
-      c.strokeStyle = "rgba(16, 35, 48, 0.18)";
-      c.lineWidth = 2;
-      c.beginPath();
-      c.moveTo(cardX + 60, cardY + 880);
-      c.lineTo(cardX + cardW - 60, cardY + 880);
-      c.stroke();
-
-      c.fillStyle = "#102330";
-      c.font = '700 32px "JetBrains Mono", monospace';
+      c.fillStyle = "#8A6214"; c.font = '700 52px "JetBrains Mono", monospace';
+      c.fillText(formatLen(target.lengthCm, unit) + "   |   " + formatWeight(target.weightKg, unit), 540, cardY + 720, 780);
+      c.fillStyle = "#475C6B"; c.font = '600 30px "Instrument Sans", sans-serif';
+      c.fillText((T.fightNames[target.species.fightPattern] || "") + "  ·  " + formatDepth(target.depthM, unit), 540, cardY + 800, 780);
+      c.strokeStyle = "rgba(16, 35, 48, 0.18)"; c.lineWidth = 2;
+      c.beginPath(); c.moveTo(cardX + 60, cardY + 880); c.lineTo(cardX + cardW - 60, cardY + 880); c.stroke();
+      c.fillStyle = "#102330"; c.font = '700 32px "JetBrains Mono", monospace';
       c.fillText(T.catchCount.replace("{n}", String(state.catches.length)) + "  ·  60-Species Atlas", 540, cardY + 960, 780);
-
-      // Footer domain inside bottom 180px safe zone
-      c.fillStyle = "#F5F2EB";
-      c.font = '700 36px "JetBrains Mono", monospace';
+      c.fillStyle = "#F5F2EB"; c.font = '700 36px "JetBrains Mono", monospace';
       c.fillText("devluce-studio.web.app/reelyn", 540, 1580, 900);
-
-      c.fillStyle = "#B2CEDB";
-      c.font = '500 28px "Instrument Sans", sans-serif';
+      c.fillStyle = "#B2CEDB"; c.font = '500 28px "Instrument Sans", sans-serif';
       c.fillText(T.cardFooterLine, 540, 1636, 900);
 
       var dataUrl = off.toDataURL("image/png");
@@ -856,67 +751,116 @@
       return dataUrl;
     }
 
+    function drawConcentricReel(cx, cy, r, tension, angle, isActive) {
+      ctx.save();
+      var startA = Math.PI * 0.83, sweep = Math.PI * 1.34;
+      ctx.fillStyle = "rgba(7, 24, 36, 0.84)";
+      ctx.beginPath(); ctx.arc(cx, cy, r + 9, 0, Math.PI * 2); ctx.fill();
+      ctx.strokeStyle = "rgba(212, 168, 83, 0.55)"; ctx.lineWidth = 1.6; ctx.stroke();
+
+      ctx.lineWidth = 7; ctx.lineCap = "round";
+      ctx.strokeStyle = "rgba(245, 242, 235, 0.15)";
+      ctx.beginPath(); ctx.arc(cx, cy, r + 2.5, startA, startA + sweep); ctx.stroke();
+      ctx.strokeStyle = "rgba(16, 185, 129, 0.42)";
+      ctx.beginPath(); ctx.arc(cx, cy, r + 2.5, startA + sweep * 0.25, startA + sweep * 0.75); ctx.stroke();
+      if (isActive && tension > 0) {
+        var tCol = tension > 85 ? "#EF4444" : tension > 75 || tension < 15 ? "#F59E0B" : "#10B981";
+        var endA = startA + sweep * Math.min(1, tension / 100);
+        ctx.strokeStyle = tCol; ctx.beginPath(); ctx.arc(cx, cy, r + 2.5, startA, endA); ctx.stroke();
+        ctx.fillStyle = "#FFF7E2"; ctx.beginPath();
+        ctx.arc(cx + Math.cos(endA) * (r + 2.5), cy + Math.sin(endA) * (r + 2.5), 3.6, 0, Math.PI * 2); ctx.fill();
+      }
+
+      ctx.save(); ctx.translate(cx, cy); ctx.rotate(angle);
+      var spGrad = ctx.createRadialGradient(-r * 0.2, -r * 0.25, 3, 0, 0, r * 0.78);
+      spGrad.addColorStop(0, "#F8E3A3"); spGrad.addColorStop(0.55, "#D4A853"); spGrad.addColorStop(1, "#8C631C");
+      ctx.fillStyle = spGrad; ctx.beginPath(); ctx.arc(0, 0, r * 0.78, 0, Math.PI * 2); ctx.fill();
+      ctx.strokeStyle = "#F5D98E"; ctx.lineWidth = 1.4; ctx.stroke();
+
+      ctx.fillStyle = "#0A1E2B"; ctx.strokeStyle = "rgba(246, 223, 159, 0.55)"; ctx.lineWidth = 1;
+      for (var p = 0; p < 6; p++) {
+        var pa = (p * Math.PI) / 3;
+        ctx.beginPath(); ctx.arc(Math.cos(pa) * r * 0.48, Math.sin(pa) * r * 0.48, r * 0.14, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      }
+
+      ctx.strokeStyle = "#E8C370"; ctx.lineWidth = 4.2; ctx.lineCap = "round";
+      ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(r * 0.66, 0); ctx.stroke();
+      var knobG = ctx.createRadialGradient(r * 0.68, -2, 1, r * 0.68, 0, 7.5);
+      knobG.addColorStop(0, "#B87A45"); knobG.addColorStop(0.7, "#6E421F"); knobG.addColorStop(1, "#3B210E");
+      ctx.fillStyle = knobG; ctx.beginPath(); ctx.ellipse(r * 0.68, 0, 7.2, 5.2, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.strokeStyle = "#E5BA63"; ctx.lineWidth = 1.1; ctx.stroke();
+
+      ctx.fillStyle = "#F6DF9F"; ctx.beginPath(); ctx.arc(0, 0, r * 0.21, 0, Math.PI * 2); ctx.fill();
+      ctx.strokeStyle = "#7D5614"; ctx.lineWidth = 1.4; ctx.stroke();
+      ctx.restore();
+
+      if (isActive) {
+        ctx.fillStyle = "#F5F2EB"; ctx.font = '700 12px "JetBrains Mono", monospace'; ctx.textAlign = "center";
+        ctx.fillText(Math.round(tension) + "%", cx, cy + r + 22);
+      }
+      ctx.restore();
+    }
+
     /* ============================================================
-     * 60FPS CANVAS RENDERING (TWILIGHT WATER + UNDERWATER SONAR)
+     * 60FPS CANVAS RENDERING v2 (WAVES · GLINTS · GOD-RAYS · CAUSTICS · REEL)
      * ============================================================ */
     function renderCanvas() {
       var W = canvas.width;
       var H = canvas.height;
-      var waterY = Math.round(H * 0.44);
+      var waterY = Math.round(H * 0.43);
       var pal = getSkyPalette(weather);
+      var t = state.clock;
 
-      // 1. Top 44% Sky Gradient
+      // 1. Top Sky Gradient
       var skyGrad = ctx.createLinearGradient(0, 0, 0, waterY);
       skyGrad.addColorStop(0, pal.skyTop);
-      skyGrad.addColorStop(0.58, pal.skyMid);
+      skyGrad.addColorStop(0.56, pal.skyMid);
       skyGrad.addColorStop(1, pal.skyLow);
       ctx.fillStyle = skyGrad;
-      ctx.fillRect(0, 0, W, waterY);
+      ctx.fillRect(0, 0, W, waterY + 6);
 
-      // Sun / Moon disc near horizon
+      // Sun / Moon disc & warm horizon reflection
       ctx.save();
       var sunX = W * 0.72;
       var sunY = waterY - 46;
-      var sunGlow = ctx.createRadialGradient(sunX, sunY, 8, sunX, sunY, 96);
+      var sunGlow = ctx.createRadialGradient(sunX, sunY, 8, sunX, sunY, 118);
       sunGlow.addColorStop(0, pal.sun);
-      sunGlow.addColorStop(0.4, "rgba(245, 158, 107, 0.25)");
-      sunGlow.addColorStop(1, "rgba(245, 158, 107, 0)");
+      sunGlow.addColorStop(0.36, "rgba(" + pal.glint + ", 0.34)");
+      sunGlow.addColorStop(1, "rgba(" + pal.glint + ", 0)");
       ctx.fillStyle = sunGlow;
       ctx.beginPath();
-      ctx.arc(sunX, sunY, 96, 0, Math.PI * 2);
+      ctx.arc(sunX, sunY, 118, 0, Math.PI * 2);
       ctx.fill();
       ctx.fillStyle = pal.sun;
-      ctx.globalAlpha = weather === "rain" ? 0.4 : 0.88;
+      ctx.globalAlpha = weather === "rain" ? 0.38 : 0.9;
       ctx.beginPath();
       ctx.arc(sunX, sunY, 22, 0, Math.PI * 2);
       ctx.fill();
       ctx.restore();
 
       // Distant headland & lighthouse silhouette
-      ctx.fillStyle = "rgba(11, 29, 44, 0.74)";
+      ctx.fillStyle = "rgba(11, 29, 44, 0.78)";
       ctx.beginPath();
-      ctx.moveTo(0, waterY);
-      ctx.quadraticCurveTo(W * 0.16, waterY - 38, W * 0.36, waterY);
-      ctx.lineTo(W * 0.62, waterY);
+      ctx.moveTo(0, waterY + 2);
+      ctx.quadraticCurveTo(W * 0.16, waterY - 38, W * 0.36, waterY + 2);
+      ctx.lineTo(W * 0.62, waterY + 2);
       ctx.quadraticCurveTo(W * 0.82, waterY - 26, W, waterY - 8);
-      ctx.lineTo(W, waterY);
+      ctx.lineTo(W, waterY + 2);
       ctx.closePath();
       ctx.fill();
 
-      // Lighthouse silhouette on left cape
       ctx.fillRect(W * 0.175, waterY - 46, 8, 28);
       ctx.fillStyle = "#F5D07A";
       ctx.beginPath();
       ctx.arc(W * 0.175 + 4, waterY - 48, 3.2, 0, Math.PI * 2);
       ctx.fill();
 
-      // Rain streaks when weather === "rain"
       if (weather === "rain") {
-        ctx.strokeStyle = "rgba(195, 222, 238, 0.24)";
+        ctx.strokeStyle = "rgba(195, 222, 238, 0.25)";
         ctx.lineWidth = 1.2;
         for (var r = 0; r < 24; r++) {
-          var rx = ((r * 67 + state.clock * 90) % (W + 40)) - 20;
-          var ry = ((r * 41 + state.clock * 280) % waterY);
+          var rx = ((r * 67 + t * 90) % (W + 40)) - 20;
+          var ry = (r * 41 + t * 280) % waterY;
           ctx.beginPath();
           ctx.moveTo(rx, ry);
           ctx.lineTo(rx - 5, ry + 14);
@@ -924,35 +868,66 @@
         }
       }
 
-      // 2. Bottom 56% Underwater Sonar Cross-Section
+      // 2. Underwater Volume Gradient (luminous turquoise-emerald -> deep marine)
       var waterGrad = ctx.createLinearGradient(0, waterY, 0, H);
       waterGrad.addColorStop(0, pal.waterTop);
+      waterGrad.addColorStop(0.42, pal.waterMid);
       waterGrad.addColorStop(1, pal.waterDeep);
       ctx.fillStyle = waterGrad;
       ctx.fillRect(0, waterY, W, H - waterY);
 
-      // Subtle underwater caustics light shafts
+      // 3. Volumetric Underwater God-Rays (angled from sun side)
       ctx.save();
-      for (var s = 0; s < 5; s++) {
-        var sx = W * (0.14 + s * 0.19) + Math.sin(state.clock * 0.8 + s) * 16;
-        var shaft = ctx.createLinearGradient(sx, waterY, sx - 26, H);
-        shaft.addColorStop(0, "rgba(178, 206, 219, 0.11)");
-        shaft.addColorStop(1, "rgba(178, 206, 219, 0)");
+      for (var s = 0; s < 6; s++) {
+        var sway = Math.sin(t * 0.65 + s * 1.3) * 18;
+        var sx = W * (0.12 + s * 0.155) + sway;
+        var alpha = (0.09 + 0.05 * Math.sin(t * 0.9 + s * 1.7)) * (weather === "night" ? 0.65 : 1);
+        var rayW = 16 + (s % 3) * 9;
+        var shaft = ctx.createLinearGradient(sx, waterY, sx - 68, H);
+        shaft.addColorStop(0, "rgba(" + pal.ray + ", " + alpha.toFixed(3) + ")");
+        shaft.addColorStop(0.55, "rgba(" + pal.ray + ", " + (alpha * 0.42).toFixed(3) + ")");
+        shaft.addColorStop(1, "rgba(" + pal.ray + ", 0)");
         ctx.fillStyle = shaft;
         ctx.beginPath();
-        ctx.moveTo(sx - 18, waterY);
-        ctx.lineTo(sx + 18, waterY);
-        ctx.lineTo(sx + 56, H);
-        ctx.lineTo(sx - 56, H);
+        ctx.moveTo(sx - rayW, waterY);
+        ctx.lineTo(sx + rayW, waterY);
+        ctx.lineTo(sx + rayW * 2.5 - 52, H);
+        ctx.lineTo(sx - rayW * 2.5 - 78, H);
         ctx.closePath();
+        ctx.fill();
+      }
+
+      // 4. Subtle Underwater Caustics Water-Light Lattice
+      ctx.lineWidth = 1.25;
+      for (var cRow = 0; cRow < 4; cRow++) {
+        var baseY = waterY + 18 + cRow * 28;
+        var cAlpha = (0.17 - cRow * 0.032) * (weather === "night" ? 0.6 : 1);
+        ctx.strokeStyle = "rgba(" + pal.ray + ", " + cAlpha.toFixed(3) + ")";
+        ctx.beginPath();
+        for (var cxp = 0; cxp <= W; cxp += 16) {
+          var cyWave =
+            baseY +
+            Math.sin(cxp * 0.022 + t * 1.55 + cRow * 1.6) * 5.5 +
+            Math.cos(cxp * 0.041 - t * 1.15 + cRow) * 3.2;
+          if (cxp === 0) ctx.moveTo(cxp, cyWave);
+          else ctx.lineTo(cxp, cyWave);
+        }
+        ctx.stroke();
+      }
+      for (var n = 0; n < 10; n++) {
+        var bx = ((n * 83 + t * (10 + (n % 3) * 5)) % (W - 40)) + 20;
+        var by = H - ((n * 47 + t * (18 + (n % 4) * 6)) % (H - waterY - 12));
+        ctx.fillStyle = "rgba(" + pal.ray + ", 0.22)";
+        ctx.beginPath();
+        ctx.arc(bx, by, 1.3 + (n % 3) * 0.65, 0, Math.PI * 2);
         ctx.fill();
       }
       ctx.restore();
 
       // Depth ruler ticks on left edge (10m, 20m, 30m)
       ctx.save();
-      ctx.strokeStyle = "rgba(212, 168, 83, 0.34)";
-      ctx.fillStyle = "rgba(178, 206, 219, 0.72)";
+      ctx.strokeStyle = "rgba(212, 168, 83, 0.38)";
+      ctx.fillStyle = "rgba(198, 224, 234, 0.76)";
       ctx.font = '600 11px "JetBrains Mono", monospace';
       ctx.textAlign = "left";
       var depths = [
@@ -969,32 +944,64 @@
       }
       ctx.restore();
 
-      // Animated sine-wave waterline
+      // 5. Multi-Layer Animated Ocean Waves + Surface Fresnel Specular Glints
       ctx.save();
-      ctx.strokeStyle = "rgba(245, 224, 185, 0.65)";
+      var waveDefs = [
+        { amp: 3.4, freq: 0.017, speed: 1.4, off: -3, fill: "rgba(" + pal.glint + ", 0.14)" },
+        { amp: 4.2, freq: 0.025, speed: -2.0, off: 1, fill: "rgba(38, 132, 138, 0.32)" },
+        { amp: 2.8, freq: 0.036, speed: 2.6, off: 4, fill: "rgba(16, 74, 88, 0.28)" },
+      ];
+      for (var wl = 0; wl < waveDefs.length; wl++) {
+        var wd = waveDefs[wl];
+        ctx.fillStyle = wd.fill;
+        ctx.beginPath();
+        ctx.moveTo(0, waterY + 22);
+        for (var wx = 0; wx <= W; wx += 12) {
+          var wy = waterY + wd.off + Math.sin(wx * wd.freq + t * wd.speed + wl * 1.4) * wd.amp;
+          ctx.lineTo(wx, wy);
+        }
+        ctx.lineTo(W, waterY + 22);
+        ctx.closePath();
+        ctx.fill();
+      }
+      // Crisp Fresnel foam waterline highlight
+      ctx.strokeStyle = "rgba(" + pal.glint + ", 0.72)";
       ctx.lineWidth = 2;
       ctx.beginPath();
-      for (var wx = 0; wx <= W; wx += 12) {
-        var wy = waterY + Math.sin(wx * 0.025 + state.clock * 2.4) * 3.2;
-        if (wx === 0) ctx.moveTo(wx, wy);
-        else ctx.lineTo(wx, wy);
+      for (var fx = 0; fx <= W; fx += 10) {
+        var fy = waterY + Math.sin(fx * 0.024 + t * 2.3) * 3.1 + Math.cos(fx * 0.052 - t * 1.4) * 1.2;
+        if (fx === 0) ctx.moveTo(fx, fy);
+        else ctx.lineTo(fx, fy);
       }
       ctx.stroke();
+      // Surface Fresnel specular glints shimmering along sun reflection column
+      for (var g = 0; g < 16; g++) {
+        var spread = (g - 7.5) * 26 + Math.sin(t * 1.4 + g * 2.1) * 14;
+        var gx = Math.max(24, Math.min(W - 24, sunX + spread));
+        var gy = waterY - 2 + (g % 4) * 4.5 + Math.sin(gx * 0.024 + t * 2.3) * 2.2;
+        var ga = 0.2 + 0.65 * Math.pow(0.5 + 0.5 * Math.sin(t * 3.4 + g * 1.9), 3);
+        var gw = 8 + (g % 3) * 6;
+        ctx.fillStyle = "rgba(" + pal.glint + ", " + ga.toFixed(2) + ")";
+        ctx.beginPath();
+        ctx.ellipse(gx, gy, gw, 1.5, 0, 0, Math.PI * 2);
+        ctx.fill();
+      }
       ctx.restore();
 
-      // Ambient underwater sonar fish silhouettes
+      // Ambient underwater sonar fish silhouettes with natural swim curve
       for (var f = 0; f < state.ambientFish.length; f++) {
         var af = state.ambientFish[f];
-        var silColor = af.rare ? "rgba(212, 168, 83, 0.42)" : "rgba(130, 185, 206, 0.26)";
+        var silColor = af.rare ? "rgba(229, 186, 99, 0.48)" : "rgba(154, 212, 224, 0.30)";
         E.drawVectorFish(
           ctx,
           af.shape,
           af.x * W,
-          af.y * H,
+          af.y * H + Math.sin(t * 2.1 + f) * 2.5,
           af.scale,
           { body: silColor, belly: silColor, fin: silColor, accent: silColor },
           true,
-          af.vx < 0
+          af.vx < 0,
+          t * 5.2 + f * 1.4
         );
       }
 
@@ -1058,7 +1065,6 @@
         var lx = state.lureX * W;
         var ly = state.lureY * H;
 
-        // Bezier line flexes taut under high tension or sags when slack
         var midX = (rodX + lx) * 0.5;
         var sag =
           state.phase === "reeling"
@@ -1082,7 +1088,7 @@
         ctx.stroke();
 
         // Bobber at waterline
-        var bobY = waterY + (state.phase === "bite" ? 8 + Math.sin(state.clock * 26) * 4 : Math.sin(state.clock * 3) * 2.5);
+        var bobY = waterY + (state.phase === "bite" ? 8 + Math.sin(t * 26) * 4 : Math.sin(t * 3) * 2.5);
         ctx.fillStyle = "#EF4444";
         ctx.beginPath();
         ctx.arc(lx, bobY - 3, 5.5, Math.PI, Math.PI * 2);
@@ -1092,9 +1098,8 @@
         ctx.arc(lx, bobY - 3, 5.5, 0, Math.PI);
         ctx.fill();
 
-        // Underwater lure glow or hooked fish
         if (state.phase === "bite") {
-          var pulse = 18 + Math.sin(state.clock * 14) * 8;
+          var pulse = 18 + Math.sin(t * 14) * 8;
           ctx.strokeStyle = "rgba(212, 168, 83, 0.9)";
           ctx.lineWidth = 2.5;
           ctx.beginPath();
@@ -1103,44 +1108,18 @@
         }
 
         if (state.phase === "reeling" && state.specimen) {
-          var wiggleY = Math.sin(state.clock * (state.surgeActive ? 22 : 11)) * 6;
+          var wiggleY = Math.sin(t * (state.surgeActive ? 22 : 11)) * 6;
           E.drawVectorFish(
             ctx,
             state.specimen.species.shape,
             lx + 18,
             ly + wiggleY,
-            0.92,
+            0.96,
             state.specimen.species.colors,
             false,
-            true
+            true,
+            t * (state.surgeActive ? 20 : 12)
           );
-
-          // 240-degree Brass Tension Arc overlay on right side of stage
-          var arcX = W - 78;
-          var arcY = H - 72;
-          var startA = Math.PI * 0.83;
-          var sweep = Math.PI * 1.34;
-          ctx.lineWidth = 9;
-          ctx.lineCap = "round";
-          ctx.strokeStyle = "rgba(245, 242, 235, 0.16)";
-          ctx.beginPath();
-          ctx.arc(arcX, arcY, 44, startA, startA + sweep);
-          ctx.stroke();
-          // Green sweet-spot guide (25%..75%)
-          ctx.strokeStyle = "rgba(16, 185, 129, 0.42)";
-          ctx.beginPath();
-          ctx.arc(arcX, arcY, 44, startA + sweep * 0.25, startA + sweep * 0.75);
-          ctx.stroke();
-          // Live needle fill
-          ctx.strokeStyle =
-            state.tension > 85 ? "#EF4444" : state.tension > 75 || state.tension < 15 ? "#F59E0B" : "#10B981";
-          ctx.beginPath();
-          ctx.arc(arcX, arcY, 44, startA, startA + sweep * (state.tension / 100));
-          ctx.stroke();
-          ctx.fillStyle = "#F5F2EB";
-          ctx.font = '700 16px "JetBrains Mono", monospace';
-          ctx.textAlign = "center";
-          ctx.fillText(Math.round(state.tension) + "%", arcX, arcY + 6);
         } else {
           ctx.fillStyle = "#D4A853";
           ctx.beginPath();
@@ -1149,6 +1128,16 @@
         }
         ctx.restore();
       }
+
+      // 6. Concentric Rotating Brass Reel + Tension Arc HUD (bottom-right)
+      drawConcentricReel(
+        W - 68,
+        H - 72,
+        40,
+        state.phase === "reeling" ? state.tension : state.phase === "charging" ? state.castPower * 100 : 0,
+        state.spoolAngle,
+        state.phase === "reeling" || state.phase === "charging"
+      );
     }
 
     var lastTs = performance.now();
@@ -1156,6 +1145,20 @@
       var dt = Math.min(0.05, Math.max(0.004, (now - lastTs) / 1000));
       lastTs = now;
       state.clock += dt;
+
+      // Concentric brass reel spool inertia
+      var targetVel =
+        state.phase === "reeling"
+          ? state.holding
+            ? 8.8
+            : state.surgeActive
+            ? -3.6
+            : -0.9
+          : state.phase === "charging"
+          ? 2.2
+          : 0.28;
+      state.spoolVel += (targetVel - state.spoolVel) * Math.min(1, dt * 8);
+      state.spoolAngle += state.spoolVel * dt;
 
       // Move ambient fish
       for (var f = 0; f < state.ambientFish.length; f++) {

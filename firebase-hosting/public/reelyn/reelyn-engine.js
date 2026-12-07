@@ -41,144 +41,24 @@
   }
 
   var COASTAL_SPECIES = [
-    {
-      id: "cb_01",
-      shape: "trout",
-      rarity: "common",
-      fightPattern: "steady_pull",
-      depthZone: "surface",
-      depthMin: 4,
-      depthMax: 11,
-      minCm: 18,
-      maxCm: 36,
-      minKg: 0.14,
-      maxKg: 0.65,
-      strength: 0.72,
+    { id: "cb_01", shape: "trout", rarity: "common", fightPattern: "steady_pull", depthZone: "surface", depthMin: 4, depthMax: 11, minCm: 18, maxCm: 36, minKg: 0.14, maxKg: 0.65, strength: 0.72,
       colors: { body: "#5C8FA8", belly: "#DCE9EF", fin: "#3C657B", accent: "#B5D2E0" },
-      names: {
-        en: "Silver Mullet",
-        ko: "은빛 숭어",
-        ja: "ギンボラ",
-        es: "Lisa Plateada",
-        de: "Silbermeeräsche",
-        "zh-hant": "銀鯔魚",
-      },
-    },
-    {
-      id: "cb_02",
-      shape: "perch",
-      rarity: "common",
-      fightPattern: "head_shake",
-      depthZone: "mid",
-      depthMin: 10,
-      depthMax: 18,
-      minCm: 22,
-      maxCm: 46,
-      minKg: 0.28,
-      maxKg: 1.45,
-      strength: 0.84,
+      names: { en: "Silver Mullet", ko: "은빛 숭어", ja: "ギンボラ", es: "Lisa Plateada", de: "Silbermeeräsche", "zh-hant": "銀鯔魚" } },
+    { id: "cb_02", shape: "perch", rarity: "common", fightPattern: "head_shake", depthZone: "mid", depthMin: 10, depthMax: 18, minCm: 22, maxCm: 46, minKg: 0.28, maxKg: 1.45, strength: 0.84,
       colors: { body: "#688B72", belly: "#DCE5D7", fin: "#446350", accent: "#2E4739" },
-      names: {
-        en: "Harbor Sea Perch",
-        ko: "연안 볼락",
-        ja: "メバル",
-        es: "Perca de Bahía",
-        de: "Hafenbarsch",
-        "zh-hant": "港灣海鱸",
-      },
-    },
-    {
-      id: "cb_03",
-      shape: "flounder",
-      rarity: "common",
-      fightPattern: "deep_dive",
-      depthZone: "deep",
-      depthMin: 18,
-      depthMax: 27,
-      minCm: 26,
-      maxCm: 54,
-      minKg: 0.42,
-      maxKg: 2.2,
-      strength: 0.9,
+      names: { en: "Harbor Sea Perch", ko: "연안 볼락", ja: "メバル", es: "Perca de Bahía", de: "Hafenbarsch", "zh-hant": "港灣海鱸" } },
+    { id: "cb_03", shape: "flounder", rarity: "common", fightPattern: "deep_dive", depthZone: "deep", depthMin: 18, depthMax: 27, minCm: 26, maxCm: 54, minKg: 0.42, maxKg: 2.2, strength: 0.9,
       colors: { body: "#8F7B5E", belly: "#E3DACB", fin: "#6A5840", accent: "#C4AE88" },
-      names: {
-        en: "Sand Flounder",
-        ko: "모래 가자미",
-        ja: "スナガレイ",
-        es: "Lenguado de Arena",
-        de: "Sandflunder",
-        "zh-hant": "沙鰈魚",
-      },
-    },
-    {
-      id: "cb_07",
-      shape: "perch",
-      rarity: "rare",
-      fightPattern: "surface_leap",
-      depthZone: "surface",
-      depthMin: 5,
-      depthMax: 14,
-      minCm: 42,
-      maxCm: 86,
-      minKg: 1.1,
-      maxKg: 6.2,
-      strength: 1.05,
+      names: { en: "Sand Flounder", ko: "모래 가자미", ja: "スナガレイ", es: "Lenguado de Arena", de: "Sandflunder", "zh-hant": "沙鰈魚" } },
+    { id: "cb_07", shape: "perch", rarity: "rare", fightPattern: "surface_leap", depthZone: "surface", depthMin: 5, depthMax: 14, minCm: 42, maxCm: 86, minKg: 1.1, maxKg: 6.2, strength: 1.05,
       colors: { body: "#6F8592", belly: "#E4ECEF", fin: "#4A5F6C", accent: "#B6C9D4" },
-      names: {
-        en: "Spotted Sea Bass",
-        ko: "점농어",
-        ja: "スズキ",
-        es: "Lubina Moteada",
-        de: "Wolfsbarsch",
-        "zh-hant": "七星海鱸",
-      },
-    },
-    {
-      id: "cb_09",
-      shape: "pelagic",
-      rarity: "rare",
-      fightPattern: "burst_dash",
-      depthZone: "mid",
-      depthMin: 11,
-      depthMax: 22,
-      minCm: 48,
-      maxCm: 92,
-      minKg: 1.6,
-      maxKg: 8.4,
-      strength: 1.16,
+      names: { en: "Spotted Sea Bass", ko: "점농어", ja: "スズキ", es: "Lubina Moteada", de: "Wolfsbarsch", "zh-hant": "七星海鱸" } },
+    { id: "cb_09", shape: "pelagic", rarity: "rare", fightPattern: "burst_dash", depthZone: "mid", depthMin: 11, depthMax: 22, minCm: 48, maxCm: 92, minKg: 1.6, maxKg: 8.4, strength: 1.16,
       colors: { body: "#D09B3E", belly: "#F5E5B8", fin: "#996D1F", accent: "#F3CA68" },
-      names: {
-        en: "Golden Dorado",
-        ko: "황금 도라도",
-        ja: "シイラ",
-        es: "Dorado Áureo",
-        de: "Goldmakrele",
-        "zh-hant": "鬼頭刀",
-      },
-    },
-    {
-      id: "cb_11",
-      shape: "pelagic",
-      rarity: "legendary",
-      fightPattern: "surface_leap",
-      depthZone: "deep",
-      depthMin: 16,
-      depthMax: 28,
-      minCm: 66,
-      maxCm: 124,
-      minKg: 4.2,
-      maxKg: 18.5,
-      strength: 1.24,
+      names: { en: "Golden Dorado", ko: "황금 도라도", ja: "シイラ", es: "Dorado Áureo", de: "Goldmakrele", "zh-hant": "鬼頭刀" } },
+    { id: "cb_11", shape: "pelagic", rarity: "legendary", fightPattern: "surface_leap", depthZone: "deep", depthMin: 16, depthMax: 28, minCm: 66, maxCm: 124, minKg: 4.2, maxKg: 18.5, strength: 1.24,
       colors: { body: "#396B84", belly: "#E0EDF2", fin: "#C99B3B", accent: "#F0C76B" },
-      names: {
-        en: "Amberjack King",
-        ko: "대방어",
-        ja: "ブリ",
-        es: "Pez Limón Real",
-        de: "Königs-Makrele",
-        "zh-hant": "青甘鰺",
-      },
-    },
+      names: { en: "Amberjack King", ko: "대방어", ja: "ブリ", es: "Pez Limón Real", de: "Königs-Makrele", "zh-hant": "青甘鰺" } },
   ];
 
   function depthZoneFromPower(power01) {
@@ -354,180 +234,177 @@
     } catch (_) {}
   }
 
-  function playBitePlop() {
+  function playTone(type, f0, f1, dur, vol, delay) {
     var ctx = ensureAudio();
     if (!ctx) return;
     try {
-      var now = ctx.currentTime;
+      var t0 = ctx.currentTime + (delay || 0);
       var osc = ctx.createOscillator();
-      var gain = ctx.createGain();
-      osc.type = "sine";
-      osc.frequency.setValueAtTime(520, now);
-      osc.frequency.exponentialRampToValueAtTime(190, now + 0.14);
-      gain.gain.setValueAtTime(0.22, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.16);
-      osc.connect(gain);
-      gain.connect(ctx.destination);
-      osc.start(now);
-      osc.stop(now + 0.17);
+      var g = ctx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(f0, t0);
+      if (f1 && f1 !== f0) osc.frequency.exponentialRampToValueAtTime(f1, t0 + dur);
+      g.gain.setValueAtTime(delay ? 0.001 : vol, t0);
+      if (delay) g.gain.linearRampToValueAtTime(vol, t0 + 0.015);
+      g.gain.exponentialRampToValueAtTime(0.001, t0 + dur + 0.02);
+      osc.connect(g);
+      g.connect(ctx.destination);
+      osc.start(t0);
+      osc.stop(t0 + dur + 0.04);
     } catch (_) {}
   }
 
-  function playReelClick(tension01) {
-    var ctx = ensureAudio();
-    if (!ctx) return;
-    try {
-      var now = ctx.currentTime;
-      var osc = ctx.createOscillator();
-      var gain = ctx.createGain();
-      osc.type = "triangle";
-      var base = 680 + Math.round(Math.max(0, Math.min(1, tension01)) * 460);
-      osc.frequency.setValueAtTime(base, now);
-      osc.frequency.exponentialRampToValueAtTime(base * 0.55, now + 0.028);
-      gain.gain.setValueAtTime(0.09, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.032);
-      osc.connect(gain);
-      gain.connect(ctx.destination);
-      osc.start(now);
-      osc.stop(now + 0.035);
-    } catch (_) {}
+  function playBitePlop() { playTone("sine", 520, 190, 0.14, 0.22, 0); }
+  function playReelClick(t01) {
+    var b = 680 + Math.round(Math.max(0, Math.min(1, t01)) * 460);
+    playTone("triangle", b, b * 0.55, 0.028, 0.09, 0);
   }
-
   function playCatchChime() {
-    var ctx = ensureAudio();
-    if (!ctx) return;
-    try {
-      var now = ctx.currentTime;
-      var notes = [523.25, 659.25, 783.99, 1046.5];
-      for (var i = 0; i < notes.length; i++) {
-        var osc = ctx.createOscillator();
-        var gain = ctx.createGain();
-        osc.type = "sine";
-        var t0 = now + i * 0.065;
-        osc.frequency.setValueAtTime(notes[i], t0);
-        gain.gain.setValueAtTime(0.001, t0);
-        gain.gain.linearRampToValueAtTime(0.14, t0 + 0.015);
-        gain.gain.exponentialRampToValueAtTime(0.001, t0 + 0.55);
-        osc.connect(gain);
-        gain.connect(ctx.destination);
-        osc.start(t0);
-        osc.stop(t0 + 0.58);
-      }
-    } catch (_) {}
+    var notes = [523.25, 659.25, 783.99, 1046.5];
+    for (var i = 0; i < notes.length; i++) playTone("sine", notes[i], notes[i], 0.53, 0.14, i * 0.065);
   }
+  function playSnapPing() { playTone("sawtooth", 340, 95, 0.22, 0.16, 0); }
 
-  function playSnapPing() {
-    var ctx = ensureAudio();
-    if (!ctx) return;
-    try {
-      var now = ctx.currentTime;
-      var osc = ctx.createOscillator();
-      var gain = ctx.createGain();
-      osc.type = "sawtooth";
-      osc.frequency.setValueAtTime(340, now);
-      osc.frequency.exponentialRampToValueAtTime(95, now + 0.22);
-      gain.gain.setValueAtTime(0.16, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
-      osc.connect(gain);
-      gain.connect(ctx.destination);
-      osc.start(now);
-      osc.stop(now + 0.26);
-    } catch (_) {}
-  }
-
-  /* Vector Fish Renderer (used both on Underwater Sonar Canvas & 9:16 Trophy PNG Export) */
-  function drawVectorFish(ctx, shape, x, y, scale, colors, silhouetteOnly, facingLeft) {
+  /* Vector Fish Renderer v2 (multi-stop shading, translucent fins & sinusoidal swim curve) */
+  function drawVectorFish(ctx, shape, x, y, scale, colors, silhouetteOnly, facingLeft, swimPhase) {
     ctx.save();
     ctx.translate(x, y);
     if (facingLeft) ctx.scale(-1, 1);
     ctx.scale(scale, scale);
 
-    var bodyColor = silhouetteOnly ? colors.body : colors.body;
-    ctx.fillStyle = bodyColor;
-
-    if (shape === "flounder") {
-      // Wide oval flatfish silhouette
-      ctx.beginPath();
-      ctx.moveTo(46, 0);
-      ctx.quadraticCurveTo(20, -28, -28, -16);
-      ctx.lineTo(-48, -22);
-      ctx.quadraticCurveTo(-38, 0, -48, 22);
-      ctx.lineTo(-28, 16);
-      ctx.quadraticCurveTo(20, 28, 46, 0);
-      ctx.closePath();
-      ctx.fill();
-    } else if (shape === "pelagic") {
-      // Sleek forked-tail dorado / amberjack
-      ctx.beginPath();
-      ctx.moveTo(56, -2);
-      ctx.quadraticCurveTo(32, -24, -22, -13);
-      ctx.lineTo(-54, -28);
-      ctx.lineTo(-38, 0);
-      ctx.lineTo(-54, 28);
-      ctx.lineTo(-22, 13);
-      ctx.quadraticCurveTo(26, 22, 56, -2);
-      ctx.closePath();
-      ctx.fill();
-    } else if (shape === "perch") {
-      // Deep-bodied sea perch / sea bass
-      ctx.beginPath();
-      ctx.moveTo(48, 0);
-      ctx.quadraticCurveTo(24, -27, -24, -14);
-      ctx.lineTo(-50, -24);
-      ctx.lineTo(-39, 0);
-      ctx.lineTo(-50, 24);
-      ctx.lineTo(-24, 14);
-      ctx.quadraticCurveTo(22, 27, 48, 0);
-      ctx.closePath();
-      ctx.fill();
-    } else {
-      // Streamlined mullet / trout
-      ctx.beginPath();
-      ctx.moveTo(52, 0);
-      ctx.quadraticCurveTo(22, -19, -24, -10);
-      ctx.lineTo(-50, -20);
-      ctx.lineTo(-39, 0);
-      ctx.lineTo(-50, 20);
-      ctx.lineTo(-24, 10);
-      ctx.quadraticCurveTo(22, 19, 52, 0);
-      ctx.closePath();
-      ctx.fill();
-    }
+    var wag = swimPhase ? Math.sin(swimPhase) * 3.8 : 0;
+    var tailW = swimPhase ? Math.sin(swimPhase - 0.85) * 7.5 : 0;
+    var finW = swimPhase ? Math.sin(swimPhase - 0.4) * 3.2 : 0;
 
     if (!silhouetteOnly) {
-      // Belly highlight
-      ctx.fillStyle = colors.belly;
-      ctx.beginPath();
-      ctx.moveTo(42, 4);
-      ctx.quadraticCurveTo(8, 20, -26, 9);
-      ctx.quadraticCurveTo(8, 10, 42, 4);
-      ctx.closePath();
-      ctx.fill();
-
-      // Dorsal fin
+      // Translucent dorsal & ventral fins drawn behind body
+      ctx.save();
+      ctx.globalAlpha = 0.86;
       ctx.fillStyle = colors.fin;
       ctx.beginPath();
-      ctx.moveTo(16, -15);
-      ctx.quadraticCurveTo(-2, -31, -20, -14);
+      if (shape === "pelagic") {
+        ctx.moveTo(22, -14);
+        ctx.quadraticCurveTo(2, -33 + finW * 0.5, -26, -12 + wag * 0.4);
+        ctx.lineTo(-16, -9);
+      } else if (shape === "flounder") {
+        ctx.moveTo(28, -14);
+        ctx.quadraticCurveTo(0, -32 + finW * 0.4, -28, -14 + wag * 0.4);
+      } else {
+        ctx.moveTo(18, -14);
+        ctx.quadraticCurveTo(-2, -33 + finW * 0.5, -22, -13 + wag * 0.4);
+      }
       ctx.closePath();
       ctx.fill();
 
-      // Lateral accent stripe
-      ctx.strokeStyle = colors.accent;
-      ctx.lineWidth = 2.6;
+      // Pelvic & anal fins
+      ctx.globalAlpha = 0.72;
       ctx.beginPath();
-      ctx.moveTo(28, -2);
-      ctx.quadraticCurveTo(0, -6, -28, 0);
+      ctx.moveTo(6, 13);
+      ctx.quadraticCurveTo(-6, 26 - finW * 0.4, -18, 12 + wag * 0.4);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    }
+
+    if (silhouetteOnly) {
+      ctx.fillStyle = colors.body;
+    } else {
+      var bGrad = ctx.createLinearGradient(0, -24, 0, 24);
+      bGrad.addColorStop(0, colors.fin);
+      bGrad.addColorStop(0.45, colors.body);
+      bGrad.addColorStop(0.84, colors.belly);
+      bGrad.addColorStop(1, colors.belly);
+      ctx.fillStyle = bGrad;
+    }
+
+    ctx.beginPath();
+    if (shape === "flounder") {
+      ctx.moveTo(46, 0);
+      ctx.quadraticCurveTo(20, -28, -28, -15 + wag);
+      ctx.lineTo(-48, -21 + tailW);
+      ctx.quadraticCurveTo(-37, wag, -48, 21 + tailW);
+      ctx.lineTo(-28, 15 + wag);
+      ctx.quadraticCurveTo(20, 28, 46, 0);
+    } else if (shape === "pelagic") {
+      ctx.moveTo(57, -2);
+      ctx.quadraticCurveTo(32, -23, -22, -12 + wag);
+      ctx.lineTo(-55, -28 + tailW);
+      ctx.quadraticCurveTo(-40, wag, -37, wag * 0.7);
+      ctx.quadraticCurveTo(-40, wag, -55, 28 + tailW);
+      ctx.lineTo(-22, 12 + wag);
+      ctx.quadraticCurveTo(26, 22, 57, -2);
+    } else if (shape === "perch") {
+      ctx.moveTo(48, 0);
+      ctx.quadraticCurveTo(24, -27, -24, -13 + wag);
+      ctx.lineTo(-50, -24 + tailW);
+      ctx.lineTo(-39, wag * 0.8);
+      ctx.lineTo(-50, 24 + tailW);
+      ctx.lineTo(-24, 13 + wag);
+      ctx.quadraticCurveTo(22, 27, 48, 0);
+    } else {
+      ctx.moveTo(52, 0);
+      ctx.quadraticCurveTo(22, -19, -24, -9 + wag);
+      ctx.lineTo(-51, -20 + tailW);
+      ctx.lineTo(-39, wag * 0.8);
+      ctx.lineTo(-51, 20 + tailW);
+      ctx.lineTo(-24, 9 + wag);
+      ctx.quadraticCurveTo(22, 19, 52, 0);
+    }
+    ctx.closePath();
+    ctx.fill();
+
+    if (!silhouetteOnly) {
+      // Pearlescent ventral sheen
+      ctx.save();
+      ctx.globalAlpha = 0.78;
+      ctx.fillStyle = colors.belly;
+      ctx.beginPath();
+      ctx.moveTo(40, 5);
+      ctx.quadraticCurveTo(8, 20, -24, 8 + wag * 0.7);
+      ctx.quadraticCurveTo(8, 10, 40, 5);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+
+      // Iridescent lateral line + subtle scale shimmer
+      ctx.strokeStyle = colors.accent;
+      ctx.lineWidth = 2.4;
+      ctx.beginPath();
+      ctx.moveTo(30, -2);
+      ctx.quadraticCurveTo(2, -7, -28, wag * 0.8);
       ctx.stroke();
 
-      // Eye
+      // Gill plate curve (operculum)
+      ctx.strokeStyle = "rgba(11, 29, 41, 0.34)";
+      ctx.lineWidth = 1.6;
+      ctx.beginPath();
+      ctx.arc(21, -1, 10, -0.75, 0.85);
+      ctx.stroke();
+
+      // Pectoral fin sweep
+      ctx.save();
+      ctx.globalAlpha = 0.75;
+      ctx.fillStyle = colors.fin;
+      ctx.beginPath();
+      ctx.moveTo(16, 4);
+      ctx.quadraticCurveTo(4, 15 + finW * 0.5, -5, 11 + finW * 0.4);
+      ctx.quadraticCurveTo(4, 5, 16, 4);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+
+      // Glossy eye with warm brass iris & catchlight
+      ctx.fillStyle = "#D4A853";
+      ctx.beginPath();
+      ctx.arc(33, -5, 4.4, 0, Math.PI * 2);
+      ctx.fill();
       ctx.fillStyle = "#0B1D29";
       ctx.beginPath();
-      ctx.arc(32, -5, 3.8, 0, Math.PI * 2);
+      ctx.arc(33.2, -5, 2.9, 0, Math.PI * 2);
       ctx.fill();
       ctx.fillStyle = "#F5F2EB";
       ctx.beginPath();
-      ctx.arc(33.2, -6.2, 1.3, 0, Math.PI * 2);
+      ctx.arc(34.3, -6.2, 1.15, 0, Math.PI * 2);
       ctx.fill();
     }
 

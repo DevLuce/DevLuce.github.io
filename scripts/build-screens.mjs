@@ -17,12 +17,12 @@ const FACTORY = "/Users/devluce/.orca/bots/ceo/factory";
 const SOURCES = {
   reelyn: {
     hasTool: true,
-    thumbCropRatio: 0.36,
+    thumbCropRatio: 0.32,
     screens: [
-      "projects/202612-app-18-fishing/captures/qa-v1/ios-69-en-s1-fishing.png",
-      "projects/202612-app-18-fishing/captures/qa-v1/ios-69-en-s1-reeling.png",
-      "projects/202612-app-18-fishing/captures/qa-v1/ios-69-en-s2-result.png",
-      "projects/202612-app-18-fishing/captures/qa-v1/ios-69-en-s3-atlas.png",
+      "projects/202612-app-18-fishing/captures/qa-v2/s1-biome-cove.png",
+      "projects/202612-app-18-fishing/captures/qa-v2/s2-result-light.png",
+      "projects/202612-app-18-fishing/captures/qa-v2/s3-atlas.png",
+      "projects/202612-app-18-fishing/captures/qa-v2/s4-tackle.png",
     ],
   },
   notegrand: {
