@@ -32,8 +32,17 @@
 }
 
 /* ============================================================
- * 17-APP SIGNATURE PALETTE MAP (exact spec §5-1)
+ * 18-APP SIGNATURE PALETTE MAP (exact spec §5-1)
  * ============================================================ */
+[data-app-skin="skuro"] {
+  --app-bg: #0E1114;
+  --app-surface: #171C21;
+  --app-accent: #2EE6A6;
+  --app-accent-ink: #071A13;
+  --app-ink: #F2F5F8;
+  --app-ink-muted: #9AA8B6;
+  --app-border: rgba(242, 245, 248, 0.14);
+}
 [data-app-skin="reelyn"] {
   --app-bg: #0B2838;
   --app-surface: #13384C;
@@ -703,6 +712,7 @@ body.v3-app-page main {
 .v3-workbench-frame .desk-shell,
 .v3-workbench-frame .concert-shell,
 .v3-workbench-frame .tide-shell,
+.v3-workbench-frame .darkroom-shell,
 .v3-workbench-frame .parlor-shell,
 .v3-workbench-frame .vault-shell,
 .v3-workbench-frame .studio-shell,

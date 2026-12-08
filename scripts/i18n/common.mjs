@@ -19,6 +19,7 @@ export const APP_SLUGS = [
   "numdraft",
   "notegrand",
   "reelyn",
+  "skuro",
 ];
 
 export const LANGS = [

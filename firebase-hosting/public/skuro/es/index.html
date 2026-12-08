@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Skuro — Mosaico Automático de Caras, Matrículas y EXIF</title>
+  <meta name="description" content="Difumina rostros y matrículas localmente en tu navegador y borra datos EXIF GPS sin subir fotos. Detección automática por lotes en la app." />
+  <meta name="theme-color" content="#0E1114" />
+  <link rel="canonical" href="https://devluce-studio.web.app/skuro/es/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/skuro/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/skuro/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/skuro/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/skuro/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/skuro/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/skuro/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/skuro/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Skuro — Mosaico Automático de Caras, Matrículas y EXIF" />
+  <meta property="og:description" content="Aplica mosaico, desenfoque gaussiano o barra sólida localmente en el navegador y exporta PNG o JPEG sin metadatos EXIF ni GPS." />
+  <meta property="og:url" content="https://devluce-studio.web.app/skuro/es/" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/skuro.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Skuro — Mosaico Automático de Caras, Matrículas y EXIF" />
+  <meta name="twitter:description" content="Difumina rostros y matrículas localmente en tu navegador y borra datos EXIF GPS sin subir fotos. Detección automática por lotes en la app." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/skuro.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;700&display=swap" />
+  <link rel="stylesheet" href="/skuro/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/skuro/#app",
+      "name": "Skuro: Difuminar Caras y Texto",
+      "alternateName": "Skuro: Auto Face & Plate Blur",
+      "operatingSystem": "iOS, Android",
+      "applicationCategory": "PhotographyApplication",
+      "url": "https://devluce-studio.web.app/skuro/es/",
+      "image": "https://devluce-studio.web.app/assets/icons/skuro.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Skuro (com.devluce.skuro) es un editor de privacidad fotográfica offline para iOS y Android que detecta automáticamente rostros, matrículas de vehículos y texto sensible como teléfonos, correos y direcciones directamente en el dispositivo. Permite activar o desactivar cada marco óptico con un toque, elegir entre cinco estilos GPU (mosaico, desenfoque, semitono, barra sólida y sellos geométricos), eliminar metadatos EXIF y GPS con reporte verificable, guardar en alta resolución original sin marcas de agua, procesar hasta 10 fotos por lote y abrir la foto más reciente desde un widget de 1 toque."
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/skuro/#webtool",
+      "name": "Skuro Herramienta Local de Mosaico y Eliminación EXIF",
+      "url": "https://devluce-studio.web.app/skuro/es/",
+      "applicationCategory": "PhotographyApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "100% browser-local HTML5 Canvas pixel mosaic, Gaussian blur, and solid bar masking with zero server uploads",
+        "Drag rectangle and touch-ready brush masking with intensity control, Undo, Reset, and press-and-hold Before/After comparison",
+        "Built-in EXIF and GPS metadata inspection with automatic clean PNG and JPEG local export",
+        "6-language support (en, ko, ja, es, de, zh-Hant) with built-in street and parcel label sample scenes"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="skuro">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/es/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/skuro-192.png" alt="" width="192" height="192" />
+          <span>Skuro</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Skuro navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Herramienta</a>
+        <a class="v3-nav__link" href="#screens">Capturas</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funciones</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/skuro/support/">Soporte</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="Cambiar tema cuarto oscuro o inspección clara" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="skuro">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/skuro-192.png" alt="Skuro app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Skuro</h1>
+          <p class="v3-app-hero__lead">Oculta rostros, matrículas y datos sensibles localmente sin subir fotos, borra metadatos EXIF y GPS al instante y actúa en un toque desde el widget.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Probar herramienta</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/skuro/support/">TestFlight y soporte</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 idiomas</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/skuro-s1.webp" alt="Skuro main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Herramienta interactiva web</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="skuro-tool" class="darkroom-shell" data-lang="es">
+          <div class="darkroom-bar">
+            <div class="darkroom-bar__meta">
+              <span class="darkroom-title">Mosaico local y eliminador EXIF en navegador</span>
+              <span class="pill pill--mint tabular" data-role="mask-count-badge">0</span>
+              <span class="pill tabular" data-role="dim-badge">960×640</span>
+            </div>
+            <span class="pill pill--mint">0 B UPLOADED</span>
+          </div>
+
+          <div class="darkroom-sources">
+            <div class="source-group">
+              <input type="file" accept="image/*" class="file-input-hidden" data-role="file-input" aria-label="Abrir foto local" />
+              <button type="button" class="btn btn--sm btn--mint" data-role="upload-btn">Abrir foto local</button>
+              <button type="button" class="chip-btn is-active" data-sample="street" aria-pressed="true">Muestra calle</button>
+              <button type="button" class="chip-btn" data-sample="receipt" aria-pressed="false">Muestra etiqueta</button>
+            </div>
+            <button type="button" class="btn btn--sm btn--ghost" data-role="mask-sample-btn">Cubrir muestra</button>
+          </div>
+
+          <div class="viewport-stage">
+            <div class="viewport-frame" data-role="viewport-frame">
+              <canvas class="skuro-canvas" data-role="canvas" width="960" height="640" aria-label="Skuro Herramienta Local de Mosaico y Eliminación EXIF"></canvas>
+              <div class="viewport-hud" aria-live="polite">
+                <span class="hud-badge" data-role="hud-status"></span>
+                <span class="hud-badge hud-badge--mint">LOCAL CANVAS</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tool-rail">
+            <div class="rail-row">
+              <div class="rail-group" role="group" aria-label="Estilo">
+                <span class="rail-label">Estilo</span>
+                <button type="button" class="chip-btn is-active" data-mode="mosaic" aria-pressed="true">Mosaico</button>
+                <button type="button" class="chip-btn" data-mode="blur" aria-pressed="false">Desenfoque</button>
+                <button type="button" class="chip-btn" data-mode="solid" aria-pressed="false">Barra sólida</button>
+              </div>
+              <div class="rail-group" role="group" aria-label="Trazo">
+                <span class="rail-label">Trazo</span>
+                <button type="button" class="chip-btn is-active" data-shape="rect" aria-pressed="true">Rectángulo</button>
+                <button type="button" class="chip-btn" data-shape="brush" aria-pressed="false">Pincel</button>
+              </div>
+            </div>
+
+            <div class="rail-row">
+              <label class="slider-wrap">
+                <span class="rail-label">Intensidad</span>
+                <input type="range" class="skuro-slider" data-role="strength-slider" min="15" max="100" step="5" value="65" aria-label="Intensidad" />
+                <span class="slider-val tabular" data-role="strength-val">65%</span>
+              </label>
+              <div class="rail-group">
+                <button type="button" class="btn btn--sm" data-role="undo-btn">Deshacer</button>
+                <button type="button" class="btn btn--sm btn--ghost" data-role="reset-btn">Reiniciar</button>
+                <button type="button" class="btn btn--sm btn--compare" data-role="compare-btn">Mantener Antes/Después</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="export-dock">
+            <div class="exif-strip">
+              <div class="exif-strip__left">
+                <span class="pill pill--mint">EXIF / GPS</span>
+                <span class="exif-strip__text" data-role="exif-text"></span>
+              </div>
+            </div>
+
+            <div class="export-actions">
+              <div class="export-buttons">
+                <button type="button" class="btn btn--mint" data-role="export-png-btn">Descargar PNG limpio</button>
+                <button type="button" class="btn" data-role="export-jpeg-btn">Descargar JPEG limpio</button>
+              </div>
+            </div>
+
+            <div class="receipt-banner" data-role="receipt-banner" hidden aria-live="polite">
+              <div class="receipt-banner__title" data-role="receipt-title"></div>
+              <div data-role="receipt-body"></div>
+            </div>
+
+            <p class="export-hint">El enmascarado y la eliminación de EXIF/GPS ocurren íntegramente en tu navegador. Nunca se suben bytes a ningún servidor.</p>
+          </div>
+
+          <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Dentro de Skuro</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--4">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/skuro-s1.webp" alt="Skuro — Marcos ópticos automáticos para rostros y matrículas" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Marcos ópticos automáticos para rostros y matrículas</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/skuro-s2.webp" alt="Skuro — Ocultación de texto sensible en etiquetas" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Ocultación de texto sensible en etiquetas</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/skuro-s3.webp" alt="Skuro — Recibo de borrado EXIF/GPS y exportación HD" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Recibo de borrado EXIF/GPS y exportación HD</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/skuro-s4.webp" alt="Skuro — Widgets de 1 toque en inicio y bloqueo" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Widgets de 1 toque en inicio y bloqueo</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Funciones clave</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Detección local y control por marco</h3>
+            <p>Localiza rostros, matrículas, teléfonos y direcciones sin conexión y activa o desactiva cada marco en un toque.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Cinco estilos GPU y borrado EXIF/GPS</h3>
+            <p>Elige mosaico, desenfoque gaussiano, semitono, barra sólida o sellos mientras eliminas coordenadas GPS y metadatos de cámara.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Alta resolución original y widget rápido</h3>
+            <p>Guarda en resolución completa sin marcas de agua, procesa hasta 10 fotos por lote y abre tu foto reciente desde el widget.</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/reelyn/es/">
+            <span class="v3-next-link__label">Siguiente app</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/reelyn-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Reelyn</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/skuro/privacy/">Política de privacidad</a>
+            <a href="/skuro/support/">Soporte</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Skuro · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">Mosaico offline automático para rostros, matrículas y texto con borrado EXIF.</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/es/">Estudio</a>
+          <a href="/skuro/privacy/">Política de privacidad</a>
+          <a href="/skuro/support/">Soporte</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Idioma</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="Selector de idioma">
+          <a href="/skuro/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/skuro/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/skuro/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <span class="is-active" aria-current="page" data-lang-current="es">Español</span>
+          <a href="/skuro/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/skuro/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/skuro/skuro-engine.js"></script>
+  <script src="/skuro/skuro-ui.js"></script>
+</body>
+</html>

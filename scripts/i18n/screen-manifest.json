@@ -1,4 +1,38 @@
 {
+  "skuro": {
+    "screens": [
+      {
+        "src": "/assets/screens/skuro-s1.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 73272
+      },
+      {
+        "src": "/assets/screens/skuro-s2.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 26938
+      },
+      {
+        "src": "/assets/screens/skuro-s3.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 46082
+      },
+      {
+        "src": "/assets/screens/skuro-s4.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 24840
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/skuro-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 38764
+    }
+  },
   "reelyn": {
     "screens": [
       {

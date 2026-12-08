@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Skuro — 本機離線臉部車牌自動馬賽克與 EXIF 定位清除</title>
+  <meta name="description" content="照片不上傳伺服器，直接在瀏覽器本機完成馬賽克遮蔽與 EXIF 定位清除。下載 App 享有臉部、車牌與文字自動批次偵測及一鍵桌面小工具。" />
+  <meta name="theme-color" content="#0E1114" />
+  <link rel="canonical" href="https://devluce-studio.web.app/skuro/zh-hant/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/skuro/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/skuro/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/skuro/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/skuro/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/skuro/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/skuro/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/skuro/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Skuro — 本機離線臉部車牌自動馬賽克與 EXIF 定位清除" />
+  <meta property="og:description" content="零上傳。直接在瀏覽器畫布套用像素馬賽克、高斯模糊或實心色條，即時下載清除 EXIF 與 GPS 的純淨 PNG 或 JPEG。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/skuro/zh-hant/" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/skuro.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Skuro — 本機離線臉部車牌自動馬賽克與 EXIF 定位清除" />
+  <meta name="twitter:description" content="照片不上傳伺服器，直接在瀏覽器本機完成馬賽克遮蔽與 EXIF 定位清除。下載 App 享有臉部、車牌與文字自動批次偵測及一鍵桌面小工具。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/skuro.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;700&display=swap" />
+  <link rel="stylesheet" href="/skuro/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/skuro/#app",
+      "name": "Skuro — 臉部車牌自動馬賽克",
+      "alternateName": "Skuro: Auto Face & Plate Blur",
+      "operatingSystem": "iOS, Android",
+      "applicationCategory": "PhotographyApplication",
+      "url": "https://devluce-studio.web.app/skuro/zh-hant/",
+      "image": "https://devluce-studio.web.app/assets/icons/skuro.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Skuro（com.devluce.skuro）是一款專為 iOS 與 Android 打造的本機離線隱私照片編輯工具，無需上傳伺服器即可自動偵測照片中的臉部、車牌與電話、地址、信箱等敏感文字。點一下即可個別開關偵測標記框，支援像素馬賽克、高斯柔焦、網點、實心遮蔽條與幾何印章五種 GPU 遮蔽樣式，自動檢視並清除 EXIF 與 GPS 定位資訊、以無浮水印原始高畫質儲存、一次批次處理最多 10 張相片，並提供桌面與鎖定畫面一鍵快速小工具。"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/skuro/#webtool",
+      "name": "Skuro 瀏覽器本機照片馬賽克與 EXIF 清除工具",
+      "url": "https://devluce-studio.web.app/skuro/zh-hant/",
+      "applicationCategory": "PhotographyApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "100% browser-local HTML5 Canvas pixel mosaic, Gaussian blur, and solid bar masking with zero server uploads",
+        "Drag rectangle and touch-ready brush masking with intensity control, Undo, Reset, and press-and-hold Before/After comparison",
+        "Built-in EXIF and GPS metadata inspection with automatic clean PNG and JPEG local export",
+        "6-language support (en, ko, ja, es, de, zh-Hant) with built-in street and parcel label sample scenes"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="skuro">
+  <a class="skip-link" href="#main">跳至主要內容</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/zh-hant/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/skuro-192.png" alt="" width="192" height="192" />
+          <span>Skuro</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Skuro navigation">
+        <a class="v3-nav__link" href="#workbench-tool">網頁工具</a>
+        <a class="v3-nav__link" href="#screens">實機畫面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">核心亮點</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/skuro/support/">支援</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="切換暗房深色或檢視淺色主題" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="skuro">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/skuro-192.png" alt="Skuro app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Skuro</h1>
+          <p class="v3-app-hero__lead">照片不上傳任何伺服器，在裝置端自動偵測臉部、車牌與個資文字，同步移除 EXIF/GPS 定位資訊，並支援桌面一鍵快速小工具。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">開啟網頁工具</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/skuro/support/">TestFlight 與支援</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 國語言</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/skuro-s1.webp" alt="Skuro main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">瀏覽器互動工具</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="skuro-tool" class="darkroom-shell" data-lang="zh-hant">
+          <div class="darkroom-bar">
+            <div class="darkroom-bar__meta">
+              <span class="darkroom-title">瀏覽器本機馬賽克與 EXIF 清除工作台</span>
+              <span class="pill pill--mint tabular" data-role="mask-count-badge">0</span>
+              <span class="pill tabular" data-role="dim-badge">960×640</span>
+            </div>
+            <span class="pill pill--mint">0 B UPLOADED</span>
+          </div>
+
+          <div class="darkroom-sources">
+            <div class="source-group">
+              <input type="file" accept="image/*" class="file-input-hidden" data-role="file-input" aria-label="開啟本機相片" />
+              <button type="button" class="btn btn--sm btn--mint" data-role="upload-btn">開啟本機相片</button>
+              <button type="button" class="chip-btn is-active" data-sample="street" aria-pressed="true">街景範例</button>
+              <button type="button" class="chip-btn" data-sample="receipt" aria-pressed="false">包裹單範例</button>
+            </div>
+            <button type="button" class="btn btn--sm btn--ghost" data-role="mask-sample-btn">一鍵遮蔽範例區</button>
+          </div>
+
+          <div class="viewport-stage">
+            <div class="viewport-frame" data-role="viewport-frame">
+              <canvas class="skuro-canvas" data-role="canvas" width="960" height="640" aria-label="Skuro 瀏覽器本機照片馬賽克與 EXIF 清除工具"></canvas>
+              <div class="viewport-hud" aria-live="polite">
+                <span class="hud-badge" data-role="hud-status"></span>
+                <span class="hud-badge hud-badge--mint">LOCAL CANVAS</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tool-rail">
+            <div class="rail-row">
+              <div class="rail-group" role="group" aria-label="效果">
+                <span class="rail-label">效果</span>
+                <button type="button" class="chip-btn is-active" data-mode="mosaic" aria-pressed="true">像素馬賽克</button>
+                <button type="button" class="chip-btn" data-mode="blur" aria-pressed="false">高斯模糊</button>
+                <button type="button" class="chip-btn" data-mode="solid" aria-pressed="false">實心色條</button>
+              </div>
+              <div class="rail-group" role="group" aria-label="工具">
+                <span class="rail-label">工具</span>
+                <button type="button" class="chip-btn is-active" data-shape="rect" aria-pressed="true">框選拖曳</button>
+                <button type="button" class="chip-btn" data-shape="brush" aria-pressed="false">畫筆塗抹</button>
+              </div>
+            </div>
+
+            <div class="rail-row">
+              <label class="slider-wrap">
+                <span class="rail-label">強度</span>
+                <input type="range" class="skuro-slider" data-role="strength-slider" min="15" max="100" step="5" value="65" aria-label="強度" />
+                <span class="slider-val tabular" data-role="strength-val">65%</span>
+              </label>
+              <div class="rail-group">
+                <button type="button" class="btn btn--sm" data-role="undo-btn">復原</button>
+                <button type="button" class="btn btn--sm btn--ghost" data-role="reset-btn">重設</button>
+                <button type="button" class="btn btn--sm btn--compare" data-role="compare-btn">長按對比原圖</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="export-dock">
+            <div class="exif-strip">
+              <div class="exif-strip__left">
+                <span class="pill pill--mint">EXIF / GPS</span>
+                <span class="exif-strip__text" data-role="exif-text"></span>
+              </div>
+            </div>
+
+            <div class="export-actions">
+              <div class="export-buttons">
+                <button type="button" class="btn btn--mint" data-role="export-png-btn">下載純淨 PNG</button>
+                <button type="button" class="btn" data-role="export-jpeg-btn">下載純淨 JPEG</button>
+              </div>
+            </div>
+
+            <div class="receipt-banner" data-role="receipt-banner" hidden aria-live="polite">
+              <div class="receipt-banner__title" data-role="receipt-title"></div>
+              <div data-role="receipt-body"></div>
+            </div>
+
+            <p class="export-hint">所有遮蔽與 EXIF/GPS 清除皆完全在你的瀏覽器畫布內執行，絕不上傳任何位元組至伺服器。</p>
+          </div>
+
+          <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Skuro 實機畫面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--4">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/skuro-s1.webp" alt="Skuro — 臉部與車牌本機自動偵測光學標記框" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">臉部與車牌本機自動偵測光學標記框</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/skuro-s2.webp" alt="Skuro — 包裹單電話與地址敏感文字遮蔽" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">包裹單電話與地址敏感文字遮蔽</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/skuro-s3.webp" alt="Skuro — EXIF/GPS 清除報告與原始高畫質匯出" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">EXIF/GPS 清除報告與原始高畫質匯出</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/skuro-s4.webp" alt="Skuro — 桌面與鎖定畫面一鍵快速小工具" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">桌面與鎖定畫面一鍵快速小工具</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">核心功能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>本機自動偵測與單點開關</h3>
+            <p>離線辨識臉部、車牌、電話、信箱與地址，點一下標記框即可單獨保留自己清晰、只遮蔽路人。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>五種 GPU 樣式與 EXIF/GPS 清除</h3>
+            <p>支援馬賽克、高斯模糊、網點、實心條與幾何印章，並於匯出時自動清除隱藏 GPS 與拍攝資訊。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>無浮水印原畫質與一鍵小工具</h3>
+            <p>完整保留原始解析度且無浮水印，支援最多 10 張批次處理與桌面小工具一鍵開啟最新相片。</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/reelyn/zh-hant/">
+            <span class="v3-next-link__label">下一款 App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/reelyn-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Reelyn</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/skuro/privacy/">隱私權政策</a>
+            <a href="/skuro/support/">支援</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Skuro · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">本機離線自動偵測臉部、車牌與敏感文字馬賽克，同步清除 EXIF 定位。</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/zh-hant/">工作室首頁</a>
+          <a href="/skuro/privacy/">隱私權政策</a>
+          <a href="/skuro/support/">支援</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>語言</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="切換語言">
+          <a href="/skuro/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/skuro/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/skuro/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/skuro/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/skuro/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <span class="is-active" aria-current="page" data-lang-current="zh-hant">繁體中文</span>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/skuro/skuro-engine.js"></script>
+  <script src="/skuro/skuro-ui.js"></script>
+</body>
+</html>

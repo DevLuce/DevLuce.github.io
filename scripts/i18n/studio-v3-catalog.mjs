@@ -7,18 +7,19 @@ export const SCREEN_MANIFEST = JSON.parse(
   fs.readFileSync(path.join(__dirname, "screen-manifest.json"), "utf8")
 );
 
-export const HERO_FEATURED_SLUGS = ["reelyn", "notegrand", "akefuda", "numdraft", "retrohue"];
+export const HERO_FEATURED_SLUGS = ["skuro", "reelyn", "notegrand", "akefuda", "retrohue"];
 
 export const BENTO_FLAGSHIP_SLUGS = [
+  "skuro",
   "reelyn",
   "notegrand",
-  "numdraft",
   "retrohue",
+  "numdraft",
   "akefuda",
-  "foilclash",
 ];
 
 export const WORKBENCH_TOOL_SLUGS = [
+  "skuro",
   "reelyn",
   "notegrand",
   "numdraft",
@@ -33,6 +34,7 @@ export const WORKBENCH_TOOL_SLUGS = [
 ];
 
 export const STUDIO_ORDER_SLUGS = [
+  "skuro",
   "reelyn",
   "notegrand",
   "numdraft",
@@ -54,6 +56,22 @@ export const STUDIO_ORDER_SLUGS = [
 
 /** Per-app signature visual tokens & structural metadata (exact spec §5-1) */
 export const APP_V3_META = {
+  skuro: {
+    name: "Skuro",
+    catGroup: "utilities",
+    hasTool: true,
+    wideWorkbench: false,
+    workbenchTheme: "dark",
+    bg: "#0E1114",
+    surface: "#171C21",
+    accent: "#2EE6A6",
+    accentInk: "#071A13",
+    ink: "#F2F5F8",
+    inkMuted: "#9AA8B6",
+    isDark: true,
+    bentoSpan: "7",
+    status: "testflight",
+  },
   reelyn: {
     name: "Reelyn",
     catGroup: "games",
@@ -67,7 +85,7 @@ export const APP_V3_META = {
     ink: "#F5F2EB",
     inkMuted: "#B2CEDB",
     isDark: true,
-    bentoSpan: "7",
+    bentoSpan: "5",
     status: "testflight",
   },
   notegrand: {
@@ -99,7 +117,7 @@ export const APP_V3_META = {
     ink: "#111215",
     inkMuted: "#475260",
     isDark: false,
-    bentoSpan: "5",
+    bentoSpan: "6",
     status: "testflight",
   },
   akefuda: {
@@ -332,11 +350,11 @@ export const STUDIO_UI = {
     indexTitle: "Studio Index",
     indexPreviewHint: "Hover or focus an app to preview its screen",
     filterAria: "Filter apps by category",
-    filterAll: "All (17)",
-    filterTools: "Web Tools (11)",
+    filterAll: "All (18)",
+    filterTools: "Web Tools (12)",
     filterGames: "Games (8)",
-    filterUtil: "Utilities & Study (9)",
-    filterCount: "Showing {n} of 17",
+    filterUtil: "Utilities & Study (10)",
+    filterCount: "Showing {n} of 18",
     tagWebTool: "Web Tool",
     tagGame: "Game",
     tagStudy: "Study",
@@ -386,11 +404,11 @@ export const STUDIO_UI = {
     indexTitle: "스튜디오 전체 인덱스",
     indexPreviewHint: "항목에 마우스를 올리면 실제 앱 화면이 표시됩니다",
     filterAria: "카테고리별 앱 필터",
-    filterAll: "전체 (17)",
-    filterTools: "웹 도구 (11)",
+    filterAll: "전체 (18)",
+    filterTools: "웹 도구 (12)",
     filterGames: "게임 (8)",
-    filterUtil: "유틸리티·학습 (9)",
-    filterCount: "17개 중 {n}개 표시",
+    filterUtil: "유틸리티·학습 (10)",
+    filterCount: "18개 중 {n}개 표시",
     tagWebTool: "웹 도구",
     tagGame: "게임",
     tagStudy: "학습",
@@ -440,11 +458,11 @@ export const STUDIO_UI = {
     indexTitle: "スタジオ全一覧",
     indexPreviewHint: "項目にカーソルを合わせると実画面を表示します",
     filterAria: "カテゴリーで絞り込み",
-    filterAll: "すべて (17)",
-    filterTools: "Webツール (11)",
+    filterAll: "すべて (18)",
+    filterTools: "Webツール (12)",
     filterGames: "ゲーム (8)",
-    filterUtil: "ツール・学習 (9)",
-    filterCount: "全17件中 {n}件表示",
+    filterUtil: "ツール・学習 (10)",
+    filterCount: "全18件中 {n}件表示",
     tagWebTool: "Webツール",
     tagGame: "ゲーム",
     tagStudy: "学習",
@@ -494,11 +512,11 @@ export const STUDIO_UI = {
     indexTitle: "Índice del estudio",
     indexPreviewHint: "Pasa el cursor sobre una app para ver su pantalla",
     filterAria: "Filtrar apps por categoría",
-    filterAll: "Todas (17)",
-    filterTools: "Web Tools (11)",
+    filterAll: "Todas (18)",
+    filterTools: "Web Tools (12)",
     filterGames: "Juegos (8)",
-    filterUtil: "Utilidades y Estudio (9)",
-    filterCount: "{n} de 17 apps",
+    filterUtil: "Utilidades y Estudio (10)",
+    filterCount: "{n} de 18 apps",
     tagWebTool: "Herramienta web",
     tagGame: "Juego",
     tagStudy: "Estudio",
@@ -548,11 +566,11 @@ export const STUDIO_UI = {
     indexTitle: "Studio-Index",
     indexPreviewHint: "Zeile fokussieren oder hovern für die echte Bildschirmvorschau",
     filterAria: "Apps nach Kategorie filtern",
-    filterAll: "Alle (17)",
-    filterTools: "Web-Tools (11)",
+    filterAll: "Alle (18)",
+    filterTools: "Web-Tools (12)",
     filterGames: "Spiele (8)",
-    filterUtil: "Tools & Lernen (9)",
-    filterCount: "{n} von 17 Apps",
+    filterUtil: "Tools & Lernen (10)",
+    filterCount: "{n} von 18 Apps",
     tagWebTool: "Web-Tool",
     tagGame: "Spiel",
     tagStudy: "Lernen",
@@ -602,11 +620,11 @@ export const STUDIO_UI = {
     indexTitle: "工作室完整索引",
     indexPreviewHint: "游標移至項目即可預覽實機介面",
     filterAria: "依分類篩選 App",
-    filterAll: "全部 (17)",
-    filterTools: "網頁工具 (11)",
+    filterAll: "全部 (18)",
+    filterTools: "網頁工具 (12)",
     filterGames: "遊戲 (8)",
-    filterUtil: "工具與學習 (9)",
-    filterCount: "顯示 {n} / 17 款",
+    filterUtil: "工具與學習 (10)",
+    filterCount: "顯示 {n} / 18 款",
     tagWebTool: "網頁工具",
     tagGame: "遊戲",
     tagStudy: "學習",
@@ -645,6 +663,74 @@ export const STUDIO_UI = {
  * - features: 3 concise [title, body] highlights for Band D
  */
 export const APP_V3_COPY = {
+  skuro: {
+    en: {
+      short: "On-device auto face, plate & sensitive text mosaic with EXIF GPS removal.",
+      toolLine: "100% browser-local photo mosaic, blur, solid bar & EXIF-stripped export.",
+      heroLead: "Mask faces, license plates, and sensitive text offline on your device, strip EXIF GPS metadata automatically, and launch in one tap from Home or Lock Screen widgets.",
+      captions: ["On-device face & license plate optical brackets", "Parcel label & sensitive text redaction", "Clean HD export & EXIF/GPS audit receipt", "1-tap Home & Lock Screen quick widgets"],
+      features: [
+        ["On-Device Auto Detection", "Detect faces, vehicle plates, phone numbers, emails, and addresses locally with 1-tap individual bracket toggles to keep your own face clear."],
+        ["Five Mask Styles & EXIF Strip", "Switch between pixel mosaic, Gaussian blur, halftone dots, archival solid bars, and geometric stamps while stripping hidden EXIF/GPS metadata."],
+        ["Original HD & 1-Tap Widgets", "Save full-resolution photos with zero watermarks, redact up to 10 photos in batch, or open your latest shot straight from a Home or Lock Screen widget."],
+      ],
+    },
+    ko: {
+      short: "얼굴·차량 번호판·민감 텍스트 온디바이스 자동 모자이크와 EXIF 위치 삭제.",
+      toolLine: "서버 전송 0바이트 브라우저 로컬 사진 모자이크·블러·EXIF 삭제 도구.",
+      heroLead: "사진을 외부 서버로 올리지 않고 기기 안에서 얼굴·번호판·민감 텍스트를 자동 감지해 가리고 EXIF/GPS 위치 정보까지 한 번에 삭제합니다.",
+      captions: ["얼굴·차량 번호판 온디바이스 자동 감지 브래킷", "택배 송장·전화번호·주소 민감 텍스트 가림", "EXIF/GPS 실제 삭제 프라이버시 영수증", "홈·잠금화면 1탭 최근 사진 퀵 위젯"],
+      features: [
+        ["온디바이스 자동 인식 & 1탭 개별 해제", "얼굴, 차량 번호판, 전화번호·이메일·주소를 오프라인으로 감지하고 내 얼굴만 1탭으로 간편하게 보호 해제할 수 있습니다."],
+        ["5종 GPU 마스킹 & EXIF/GPS 자동 삭제", "픽셀 모자이크·가우시안 블러·하프톤·솔리드 바·기하 스탬프와 숨겨진 촬영 위치·기기 메타데이터 자동 삭제를 지원합니다."],
+        ["원본 고화질 무워터마크 & 1탭 위젯", "워터마크 없는 원본 해상도 저장, 최대 10장 일괄 배치, 홈·잠금화면 1탭 최근 사진 위젯으로 1초 만에 사진을 보호합니다."],
+      ],
+    },
+    ja: {
+      short: "顔・ナンバープレート・個人情報テキストの端末内自動モザイク＆EXIF削除。",
+      toolLine: "サーバー送信0バイトのブラウザ完全ローカル写真モザイク＆EXIF除去。",
+      heroLead: "写真を外部へ送信せず、端末内オフラインで顔・車番・個人情報を自動検出し、EXIF位置情報もまとめて消去して元の高画質で保存します。",
+      captions: ["顔・ナンバープレートの自動検出光学枠", "伝票・電話番号・住所テキスト自動マスク", "EXIF/GPS消去レポート＆高画質保存", "ホーム・ロック画面ワンタップ起動ウィジェット"],
+      features: [
+        ["端末内自動検出＆1タップ個別切替", "顔・ナンバープレート・電話番号や住所をオフライン検出し、自分の顔だけ1タップでマスク解除できます。"],
+        ["5種のGPU表現＆EXIF/GPS自動消去", "モザイク・ガウスぼかし・ハーフトーン・黒塗り・幾何学スタンプに対応し、埋め込まれたGPS位置情報も自動で取り除きます。"],
+        ["透かしなし原画質＆ワンタップ起動", "透かしなしのオリジナル高画質出力、最大10枚の一括処理、ホーム画面ウィジェットからの最新写真即編集に対応します。"],
+      ],
+    },
+    es: {
+      short: "Mosaico offline automático para rostros, matrículas y texto con borrado EXIF.",
+      toolLine: "Herramienta local en navegador para mosaico, desenfoque y salida sin EXIF.",
+      heroLead: "Oculta rostros, matrículas y datos sensibles localmente sin subir fotos, borra metadatos EXIF y GPS al instante y actúa en un toque desde el widget.",
+      captions: ["Marcos ópticos automáticos para rostros y matrículas", "Ocultación de texto sensible en etiquetas", "Recibo de borrado EXIF/GPS y exportación HD", "Widgets de 1 toque en inicio y bloqueo"],
+      features: [
+        ["Detección local y control por marco", "Localiza rostros, matrículas, teléfonos y direcciones sin conexión y activa o desactiva cada marco en un toque."],
+        ["Cinco estilos GPU y borrado EXIF/GPS", "Elige mosaico, desenfoque gaussiano, semitono, barra sólida o sellos mientras eliminas coordenadas GPS y metadatos de cámara."],
+        ["Alta resolución original y widget rápido", "Guarda en resolución completa sin marcas de agua, procesa hasta 10 fotos por lote y abre tu foto reciente desde el widget."],
+      ],
+    },
+    de: {
+      short: "Offline Auto-Mosaik für Gesichter, Kennzeichen & Text inkl. EXIF-GPS-Löschung.",
+      toolLine: "100 % lokales Browser-Tool für Mosaik, Weichzeichner und EXIF-freien Export.",
+      heroLead: "Erkenne Gesichter, Kennzeichen und sensible Texte lokal ohne Upload, entferne EXIF- und GPS-Daten automatisch und starte per 1-Tipp-Widget.",
+      captions: ["Lokale Erkennungsrahmen für Gesichter & Kennzeichen", "Schutz sensibler Texte auf Paketscheinen", "EXIF/GPS-Löschprotokoll & HD-Export", "1-Tipp-Widgets für Home- und Sperrbildschirm"],
+      features: [
+        ["Lokale Erkennung & 1-Tipp-Umschalter", "Findet Gesichter, Kennzeichen, Telefonnummern und Adressen offline und lässt jeden Rahmen einzeln an- oder abwählen."],
+        ["Fünf GPU-Stile & EXIF/GPS-Entfernung", "Wähle Pixel-Mosaik, Weichzeichner, Halbton, Balken oder Stempel und lösche versteckte GPS- und Kameradaten automatisch."],
+        ["Original-HD ohne Wasserzeichen & Widget", "Speichere in voller Originalauflösung, bearbeite bis zu 10 Fotos im Stapel und starte direkt vom Home- oder Sperrbildschirm."],
+      ],
+    },
+    "zh-hant": {
+      short: "本機離線自動偵測臉部、車牌與敏感文字馬賽克，同步清除 EXIF 定位。",
+      toolLine: "零上傳瀏覽器本機馬賽克、高斯模糊、色條遮蔽與 EXIF 清除工具。",
+      heroLead: "照片不上傳任何伺服器，在裝置端自動偵測臉部、車牌與個資文字，同步移除 EXIF/GPS 定位資訊，並支援桌面一鍵快速小工具。",
+      captions: ["臉部與車牌本機自動偵測光學標記框", "包裹單電話與地址敏感文字遮蔽", "EXIF/GPS 清除報告與原始高畫質匯出", "桌面與鎖定畫面一鍵快速小工具"],
+      features: [
+        ["本機自動偵測與單點開關", "離線辨識臉部、車牌、電話、信箱與地址，點一下標記框即可單獨保留自己清晰、只遮蔽路人。"],
+        ["五種 GPU 樣式與 EXIF/GPS 清除", "支援馬賽克、高斯模糊、網點、實心條與幾何印章，並於匯出時自動清除隱藏 GPS 與拍攝資訊。"],
+        ["無浮水印原畫質與一鍵小工具", "完整保留原始解析度且無浮水印，支援最多 10 張批次處理與桌面小工具一鍵開啟最新相片。"],
+      ],
+    },
+  },
   reelyn: {
     en: {
       short: "Portrait one-hand tension reel fishing & 60-species marine atlas.",
