@@ -7,6 +7,7 @@ import {
   pagePath,
   fullUrl,
   hubPath,
+  studioDefaultOgImage,
   privacyPath,
   supportPath,
   renderHreflangTags,
@@ -32,38 +33,44 @@ import {
 const HUB_META = {
   en: {
     title: "DevLuce Studio | Apps & Browser Tools",
-    desc: "A collection of iOS and Android apps alongside small browser tools from DevLuce for music, analog film, offline games, and everyday life.",
-    ogDesc: "A collection of iOS and Android apps alongside small browser tools from DevLuce.",
+    ogTitle: "DevLuce Studio — Small software for everyday life.",
+    desc: "Small software for everyday life. A collection of iOS and Android apps alongside small browser tools from DevLuce for music, analog film, and games.",
+    ogDesc: "Small software for everyday life. iOS and Android apps alongside small browser tools from DevLuce.",
     navAria: "Primary navigation",
   },
   ko: {
     title: "DevLuce Studio | 앱과 웹 도구 포트폴리오",
-    desc: "DevLuce에서 만든 iOS·Android 앱과 브라우저에서 바로 여는 작은 도구들을 모아두었습니다. 음악 연습, 필름 카메라, 오프라인 게임과 일상 도구를 소개합니다.",
-    ogDesc: "DevLuce에서 만든 iOS·Android 앱과 브라우저에서 바로 여는 작은 도구들을 모아두었습니다.",
+    ogTitle: "DevLuce Studio — 일상을 위한 작은 소프트웨어.",
+    desc: "일상을 위한 작은 소프트웨어. DevLuce에서 만든 iOS·Android 앱과 브라우저에서 바로 여는 작은 도구들을 모아두었습니다.",
+    ogDesc: "일상을 위한 작은 소프트웨어. DevLuce에서 만든 모바일 앱과 브라우저 웹 도구 포트폴리오.",
     navAria: "주요 탐색",
   },
   ja: {
     title: "DevLuce Studio | アプリとWebツールのポートフォリオ",
-    desc: "DevLuceが制作したiOS・Androidアプリと、ブラウザで使える小さなツールをまとめています。譜読み、フィルムカメラ、オフラインゲーム、日常ツールを収録。",
-    ogDesc: "DevLuceが制作したiOS・Androidアプリと、ブラウザで使える小さなツールをまとめています。",
+    ogTitle: "DevLuce Studio — 日々のための小さなソフトウェア。",
+    desc: "日々のための小さなソフトウェア。DevLuceが制作したiOS・Androidアプリと、ブラウザで使える小さなツールをまとめています。",
+    ogDesc: "日々のための小さなソフトウェア。DevLuceが制作したiOS・AndroidアプリとブラウザWebツールをまとめています。",
     navAria: "メインナビゲーション",
   },
   es: {
     title: "DevLuce Studio | Apps y herramientas web",
-    desc: "Colección de apps para iOS y Android junto a herramientas web creadas en DevLuce: música, fotografía analógica, juegos offline y utilidades.",
-    ogDesc: "Colección de apps para iOS y Android junto a herramientas web creadas en DevLuce.",
+    ogTitle: "DevLuce Studio — Pequeño software para el día a día.",
+    desc: "Pequeño software para el día a día. Apps para iOS y Android junto a herramientas web creadas en DevLuce: música, fotografía analógica y juegos.",
+    ogDesc: "Pequeño software para el día a día. Apps para iOS y Android junto a herramientas web de DevLuce.",
     navAria: "Navegación principal",
   },
   de: {
     title: "DevLuce Studio | Apps & Browser-Tools",
-    desc: "iOS- und Android-Apps sowie kleine Browser-Tools aus dem Studio DevLuce für Musik, Filmkamera, Offline-Spiele und den Alltag.",
-    ogDesc: "iOS- und Android-Apps sowie kleine Browser-Tools aus dem Studio DevLuce.",
+    ogTitle: "DevLuce Studio — Kleine Software für den Alltag.",
+    desc: "Kleine Software für den Alltag. iOS- und Android-Apps sowie kleine Browser-Tools aus dem Studio DevLuce für Musik, Filmkamera und Offline-Spiele.",
+    ogDesc: "Kleine Software für den Alltag. iOS- und Android-Apps sowie kleine Browser-Tools von DevLuce.",
     navAria: "Hauptnavigation",
   },
   "zh-hant": {
     title: "DevLuce Studio | App 與瀏覽器工具作品集",
-    desc: "收錄 DevLuce 打造的 iOS、Android 應用程式與瀏覽器小工具，涵蓋音樂視奏、底片相機、離線遊戲與日常實用工具。",
-    ogDesc: "收錄 DevLuce 打造的 iOS、Android 應用程式與瀏覽器小工具。",
+    ogTitle: "DevLuce Studio — 日常裡的小巧軟體。",
+    desc: "日常裡的小巧軟體。收錄 DevLuce 打造的 iOS、Android 應用程式與瀏覽器小工具，涵蓋音樂視奏、底片相機、離線遊戲與日常實用工具。",
+    ogDesc: "日常裡的小巧軟體。收錄 DevLuce 打造的 iOS、Android 應用程式與瀏覽器網頁工具。",
     navAria: "主要導覽",
   },
 };
@@ -83,7 +90,7 @@ export function renderHubPage(langKey) {
   const canonUrl = fullUrl("", langKey);
   const firstHero = HERO_FEATURED_SLUGS[0];
   const firstScreen = SCREEN_MANIFEST[firstHero].screens[0];
-  const ogImg = `${SITE_ORIGIN}${firstScreen.src}`;
+  const ogImg = studioDefaultOgImage(langKey);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -278,15 +285,16 @@ ${renderStudioLangScript()}
 ${renderStudioFaviconLinks()}
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="DevLuce Studio" />
-  <meta property="og:title" content="${escHtml(M.title)}" />
+  <meta property="og:title" content="${escHtml(M.ogTitle)}" />
   <meta property="og:description" content="${escHtml(M.ogDesc)}" />
   <meta property="og:url" content="${canonUrl}" />
   <meta property="og:image" content="${ogImg}" />
-  <meta property="og:image:width" content="${firstScreen.width}" />
-  <meta property="og:image:height" content="${firstScreen.height}" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
 ${renderOgLocales(langKey)}
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="${escHtml(M.title)}" />
+  <meta name="twitter:title" content="${escHtml(M.ogTitle)}" />
   <meta name="twitter:description" content="${escHtml(M.ogDesc)}" />
   <meta name="twitter:image" content="${ogImg}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />

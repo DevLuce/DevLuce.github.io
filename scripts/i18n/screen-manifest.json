@@ -39,7 +39,7 @@
         "src": "/assets/screens/reelyn-s1.webp",
         "width": 460,
         "height": 1000,
-        "bytes": 27732
+        "bytes": 39940
       },
       {
         "src": "/assets/screens/reelyn-s2.webp",
@@ -57,14 +57,14 @@
         "src": "/assets/screens/reelyn-s4.webp",
         "width": 460,
         "height": 1000,
-        "bytes": 27194
+        "bytes": 34504
       }
     ],
     "thumb": {
       "src": "/assets/screens/reelyn-thumb.webp",
       "width": 480,
       "height": 300,
-      "bytes": 9240
+      "bytes": 15460
     }
   },
   "notegrand": {
@@ -154,7 +154,7 @@
       "src": "/assets/screens/akefuda-thumb.webp",
       "width": 480,
       "height": 300,
-      "bytes": 3318
+      "bytes": 11316
     }
   },
   "foilclash": {
@@ -182,7 +182,7 @@
       "src": "/assets/screens/foilclash-thumb.webp",
       "width": 480,
       "height": 300,
-      "bytes": 3910
+      "bytes": 7556
     }
   },
   "glazesort": {
@@ -266,7 +266,7 @@
       "src": "/assets/screens/retrohue-thumb.webp",
       "width": 480,
       "height": 300,
-      "bytes": 7408
+      "bytes": 11388
     }
   },
   "neatloop": {
@@ -274,8 +274,8 @@
       {
         "src": "/assets/screens/neatloop-s1.webp",
         "width": 460,
-        "height": 996,
-        "bytes": 25380
+        "height": 1001,
+        "bytes": 21222
       },
       {
         "src": "/assets/screens/neatloop-s2.webp",
@@ -303,7 +303,7 @@
         "src": "/assets/screens/peakdeck-s1.webp",
         "width": 460,
         "height": 996,
-        "bytes": 28604
+        "bytes": 20134
       },
       {
         "src": "/assets/screens/peakdeck-s2.webp",
@@ -331,26 +331,26 @@
         "src": "/assets/screens/loadrack-s1.webp",
         "width": 460,
         "height": 996,
-        "bytes": 26272
+        "bytes": 18342
       },
       {
         "src": "/assets/screens/loadrack-s2.webp",
         "width": 460,
         "height": 996,
-        "bytes": 14270
+        "bytes": 19334
       },
       {
         "src": "/assets/screens/loadrack-s3.webp",
         "width": 460,
         "height": 818,
-        "bytes": 16184
+        "bytes": 22014
       }
     ],
     "thumb": {
       "src": "/assets/screens/loadrack-thumb.webp",
       "width": 480,
       "height": 300,
-      "bytes": 7726
+      "bytes": 6490
     }
   },
   "ricoflux": {
@@ -359,13 +359,13 @@
         "src": "/assets/screens/ricoflux-s1.webp",
         "width": 460,
         "height": 996,
-        "bytes": 25448
+        "bytes": 18716
       },
       {
         "src": "/assets/screens/ricoflux-s2.webp",
         "width": 460,
         "height": 996,
-        "bytes": 16926
+        "bytes": 20800
       },
       {
         "src": "/assets/screens/ricoflux-s3.webp",
@@ -382,7 +382,7 @@
         "src": "/assets/screens/piprelic-s1.webp",
         "width": 460,
         "height": 996,
-        "bytes": 28632
+        "bytes": 19110
       },
       {
         "src": "/assets/screens/piprelic-s2.webp",
@@ -405,13 +405,13 @@
         "src": "/assets/screens/studyblock-s1.webp",
         "width": 460,
         "height": 996,
-        "bytes": 27012
+        "bytes": 11468
       },
       {
         "src": "/assets/screens/studyblock-s2.webp",
         "width": 460,
         "height": 996,
-        "bytes": 10036
+        "bytes": 21892
       },
       {
         "src": "/assets/screens/studyblock-s3.webp",
@@ -428,7 +428,7 @@
         "src": "/assets/screens/zeroslip-s1.webp",
         "width": 460,
         "height": 996,
-        "bytes": 24490
+        "bytes": 24058
       },
       {
         "src": "/assets/screens/zeroslip-s2.webp",
@@ -450,14 +450,14 @@
       {
         "src": "/assets/screens/crowngrid-s1.webp",
         "width": 460,
-        "height": 996,
-        "bytes": 24716
+        "height": 1001,
+        "bytes": 20116
       },
       {
         "src": "/assets/screens/crowngrid-s2.webp",
         "width": 460,
-        "height": 996,
-        "bytes": 15814
+        "height": 1001,
+        "bytes": 10542
       },
       {
         "src": "/assets/screens/crowngrid-s3.webp",
@@ -474,19 +474,19 @@
         "src": "/assets/screens/swipeclean-s1.webp",
         "width": 460,
         "height": 996,
-        "bytes": 25230
+        "bytes": 22330
       },
       {
         "src": "/assets/screens/swipeclean-s2.webp",
         "width": 460,
         "height": 996,
-        "bytes": 11578
+        "bytes": 36580
       },
       {
         "src": "/assets/screens/swipeclean-s3.webp",
         "width": 460,
         "height": 818,
-        "bytes": 13642
+        "bytes": 16544
       }
     ],
     "thumb": null

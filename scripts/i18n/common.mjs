@@ -60,6 +60,12 @@ export function hubPath(langKey) {
   return pagePath("", langKey);
 }
 
+export function studioDefaultOgImage(langKey) {
+  return langKey === "ko"
+    ? `${SITE_ORIGIN}/assets/og/og-studio-ko-v3.png`
+    : `${SITE_ORIGIN}/assets/og/og-studio-en-v3.png`;
+}
+
 export function privacyPath(slug, langKey) {
   return langKey === "ko" ? `/${slug}/ko/privacy/` : `/${slug}/privacy/`;
 }

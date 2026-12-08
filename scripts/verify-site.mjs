@@ -187,6 +187,8 @@ for (const reqFile of [
   "favicon-32x32.png",
   "apple-touch-icon.png",
   "icon-512.png",
+  "assets/og/og-studio-ko-v3.png",
+  "assets/og/og-studio-en-v3.png",
 ]) {
   const fp = path.join(ROOT, reqFile);
   if (!fs.existsSync(fp)) {
@@ -319,12 +321,49 @@ for (const file of htmlFiles) {
     errors.push(`${rel}: canonical mismatch: expected ${expectedCanon}, got ${canonMatch[1]}`);
   }
 
-  // Exact 6-language Hub hero <h1> check
+  // Exact 6-language Hub hero <h1> and OG v3 (1200x630) metadata check
   if (Object.prototype.hasOwnProperty.call(EXPECTED_HUB_H1, rel)) {
+    const expectedTagline = EXPECTED_HUB_H1[rel];
     const h1Match = html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
     const actualH1 = h1Match ? h1Match[1].replace(/<[^>]+>/g, "").trim() : "";
-    if (actualH1 !== EXPECTED_HUB_H1[rel]) {
-      errors.push(`${rel}: expected hub <h1> "${EXPECTED_HUB_H1[rel]}", got "${actualH1}"`);
+    if (actualH1 !== expectedTagline) {
+      errors.push(`${rel}: expected hub <h1> "${expectedTagline}", got "${actualH1}"`);
+    }
+    const expectedOgImg =
+      rel === "ko/index.html"
+        ? `${SITE_ORIGIN}/assets/og/og-studio-ko-v3.png`
+        : `${SITE_ORIGIN}/assets/og/og-studio-en-v3.png`;
+    const hubMetaChecks = [
+      ["og:image", `<meta\\s+property="og:image"\\s+content="${expectedOgImg}"`],
+      ["twitter:image", `<meta\\s+name="twitter:image"\\s+content="${expectedOgImg}"`],
+      ["og:image:width=1200", `<meta\\s+property="og:image:width"\\s+content="1200"`],
+      ["og:image:height=630", `<meta\\s+property="og:image:height"\\s+content="630"`],
+      ["og:image:type=image/png", `<meta\\s+property="og:image:type"\\s+content="image/png"`],
+      ["twitter:card=summary_large_image", `<meta\\s+name="twitter:card"\\s+content="summary_large_image"`],
+    ];
+    for (const [label, pattern] of hubMetaChecks) {
+      if (!new RegExp(pattern, "i").test(html)) {
+        errors.push(`${rel}: missing or mismatched hub OG v3 tag (${label})`);
+      }
+    }
+    for (const [attr, name] of [
+      ["property", "og:title"],
+      ["property", "og:description"],
+      ["name", "twitter:title"],
+      ["name", "twitter:description"],
+    ]) {
+      const m = html.match(new RegExp(`<meta\\s+${attr}="${name}"\\s+content="([^"]+)"`, "i"));
+      if (!m) {
+        errors.push(`${rel}: missing hub meta ${name}`);
+      } else {
+        const val = m[1];
+        if (!val.includes(expectedTagline)) {
+          errors.push(`${rel}: hub ${name} missing tagline "${expectedTagline}" (got "${val}")`);
+        }
+        if (/(매일 쓰는 앱|무료|\bfree\b)/i.test(val)) {
+          errors.push(`${rel}: hub ${name} contains legacy/forbidden phrase: "${val}"`);
+        }
+      }
     }
   }
 
