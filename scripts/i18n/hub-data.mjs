@@ -32,7 +32,7 @@ import {
 const HUB_META = {
   en: {
     title: "DevLuce Studio | Apps & Browser Tools",
-    desc: "A collection of iOS and Android apps alongside small browser tools from DevLuce for music, analog film, offline games, and everyday use.",
+    desc: "A collection of iOS and Android apps alongside small browser tools from DevLuce for music, analog film, offline games, and everyday life.",
     ogDesc: "A collection of iOS and Android apps alongside small browser tools from DevLuce.",
     navAria: "Primary navigation",
   },

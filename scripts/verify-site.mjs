@@ -82,6 +82,14 @@ const errors = [];
 const warnings = [];
 
 const HUB_PAGES = LANG_SEGS.map((l) => (l.seg ? `${l.seg}/index.html` : "index.html"));
+const EXPECTED_HUB_H1 = {
+  "index.html": "Small software for everyday life.",
+  "ko/index.html": "일상을 위한 작은 소프트웨어.",
+  "ja/index.html": "日々のための小さなソフトウェア。",
+  "es/index.html": "Pequeño software para el día a día.",
+  "de/index.html": "Kleine Software für den Alltag.",
+  "zh-hant/index.html": "日常裡的小巧軟體。",
+};
 const APP_LANDING_PAGES = APP_SLUGS.flatMap((slug) =>
   LANG_SEGS.map((l) => (l.seg ? `${slug}/${l.seg}/index.html` : `${slug}/index.html`))
 );
@@ -309,6 +317,15 @@ for (const file of htmlFiles) {
     errors.push(`${rel}: missing canonical link`);
   } else if (canonMatch[1] !== expectedCanon) {
     errors.push(`${rel}: canonical mismatch: expected ${expectedCanon}, got ${canonMatch[1]}`);
+  }
+
+  // Exact 6-language Hub hero <h1> check
+  if (Object.prototype.hasOwnProperty.call(EXPECTED_HUB_H1, rel)) {
+    const h1Match = html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
+    const actualH1 = h1Match ? h1Match[1].replace(/<[^>]+>/g, "").trim() : "";
+    if (actualH1 !== EXPECTED_HUB_H1[rel]) {
+      errors.push(`${rel}: expected hub <h1> "${EXPECTED_HUB_H1[rel]}", got "${actualH1}"`);
+    }
   }
 
   // Open Graph checks on all 66 hub & app landing pages

@@ -332,8 +332,8 @@ export const STUDIO_UI = {
     navFeatured: "Featured",
     navWorkbench: "Web Tools",
     navIndex: "Index",
-    heroH1Line1: "Apps made for",
-    heroH1Line2: "everyday use.",
+    heroH1Line1: "Small software for everyday life.",
+    heroH1Line2: "",
     heroLead:
       "A collection of iOS and Android apps alongside small browser tools from DevLuce.",
     heroCtaTools: "Try Web Tools",
@@ -386,8 +386,8 @@ export const STUDIO_UI = {
     navFeatured: "대표작",
     navWorkbench: "웹 도구",
     navIndex: "전체 앱",
-    heroH1Line1: "매일 쓰는",
-    heroH1Line2: "앱을 만듭니다.",
+    heroH1Line1: "일상을 위한 작은 소프트웨어.",
+    heroH1Line2: "",
     heroLead:
       "DevLuce에서 만든 iOS·Android 앱과 브라우저에서 바로 여는 작은 도구들을 모아두었습니다.",
     heroCtaTools: "웹 도구 열어보기",
@@ -440,8 +440,8 @@ export const STUDIO_UI = {
     navFeatured: "注目作",
     navWorkbench: "Webツール",
     navIndex: "一覧",
-    heroH1Line1: "日々のためのアプリを",
-    heroH1Line2: "作っています。",
+    heroH1Line1: "日々のための小さなソフトウェア。",
+    heroH1Line2: "",
     heroLead:
       "DevLuceが制作したiOS・Androidアプリと、ブラウザで使える小さなツールをまとめています。",
     heroCtaTools: "Webツールを試す",
@@ -494,7 +494,7 @@ export const STUDIO_UI = {
     navFeatured: "Destacadas",
     navWorkbench: "Web Tools",
     navIndex: "Índice",
-    heroH1Line1: "Apps pensadas para usar cada día.",
+    heroH1Line1: "Pequeño software para el día a día.",
     heroH1Line2: "",
     heroLead:
       "Colección de apps para iOS y Android junto a herramientas web creadas en DevLuce.",
@@ -548,8 +548,8 @@ export const STUDIO_UI = {
     navFeatured: "Auswahl",
     navWorkbench: "Web-Tools",
     navIndex: "Index",
-    heroH1Line1: "Apps für",
-    heroH1Line2: "den Alltag.",
+    heroH1Line1: "Kleine Software für den Alltag.",
+    heroH1Line2: "",
     heroLead:
       "iOS- und Android-Apps sowie kleine Browser-Tools aus dem Studio DevLuce.",
     heroCtaTools: "Web-Tools öffnen",
@@ -602,7 +602,7 @@ export const STUDIO_UI = {
     navFeatured: "精選",
     navWorkbench: "網頁工具",
     navIndex: "完整索引",
-    heroH1Line1: "為日常而做的 App。",
+    heroH1Line1: "日常裡的小巧軟體。",
     heroH1Line2: "",
     heroLead:
       "收錄 DevLuce 打造的 iOS、Android 應用程式與瀏覽器小工具。",
