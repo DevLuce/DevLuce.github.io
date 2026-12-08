@@ -7,18 +7,19 @@ export const SCREEN_MANIFEST = JSON.parse(
   fs.readFileSync(path.join(__dirname, "screen-manifest.json"), "utf8")
 );
 
-export const HERO_FEATURED_SLUGS = ["skuro", "reelyn", "notegrand", "akefuda", "retrohue"];
+export const HERO_FEATURED_SLUGS = ["clovri", "skuro", "reelyn", "notegrand", "retrohue"];
 
 export const BENTO_FLAGSHIP_SLUGS = [
+  "clovri",
   "skuro",
   "reelyn",
-  "notegrand",
   "retrohue",
-  "numdraft",
+  "notegrand",
   "akefuda",
 ];
 
 export const WORKBENCH_TOOL_SLUGS = [
+  "clovri",
   "skuro",
   "reelyn",
   "notegrand",
@@ -34,6 +35,7 @@ export const WORKBENCH_TOOL_SLUGS = [
 ];
 
 export const STUDIO_ORDER_SLUGS = [
+  "clovri",
   "skuro",
   "reelyn",
   "notegrand",
@@ -56,6 +58,22 @@ export const STUDIO_ORDER_SLUGS = [
 
 /** Per-app signature visual tokens & structural metadata (exact spec §5-1) */
 export const APP_V3_META = {
+  clovri: {
+    name: "Clovri",
+    catGroup: "games",
+    hasTool: true,
+    wideWorkbench: false,
+    workbenchTheme: "light",
+    bg: "#F6EEDB",
+    surface: "#FFF9EC",
+    accent: "#B84E28",
+    accentInk: "#FFFFFF",
+    ink: "#2A1E14",
+    inkMuted: "#5E4937",
+    isDark: false,
+    bentoSpan: "7",
+    status: "testflight",
+  },
   skuro: {
     name: "Skuro",
     catGroup: "utilities",
@@ -69,7 +87,7 @@ export const APP_V3_META = {
     ink: "#F2F5F8",
     inkMuted: "#9AA8B6",
     isDark: true,
-    bentoSpan: "7",
+    bentoSpan: "5",
     status: "testflight",
   },
   reelyn: {
@@ -101,7 +119,7 @@ export const APP_V3_META = {
     ink: "#FAF6EF",
     inkMuted: "#DAC6C9",
     isDark: true,
-    bentoSpan: "5",
+    bentoSpan: "6",
     status: "testflight",
   },
   numdraft: {
@@ -350,11 +368,11 @@ export const STUDIO_UI = {
     indexTitle: "Studio Index",
     indexPreviewHint: "Hover or focus an app to preview its screen",
     filterAria: "Filter apps by category",
-    filterAll: "All (18)",
-    filterTools: "Web Tools (12)",
-    filterGames: "Games (8)",
+    filterAll: "All (19)",
+    filterTools: "Web Tools (13)",
+    filterGames: "Games (9)",
     filterUtil: "Utilities & Study (10)",
-    filterCount: "Showing {n} of 18",
+    filterCount: "Showing {n} of 19",
     tagWebTool: "Web Tool",
     tagGame: "Game",
     tagStudy: "Study",
@@ -404,11 +422,11 @@ export const STUDIO_UI = {
     indexTitle: "스튜디오 전체 인덱스",
     indexPreviewHint: "항목에 마우스를 올리면 실제 앱 화면이 표시됩니다",
     filterAria: "카테고리별 앱 필터",
-    filterAll: "전체 (18)",
-    filterTools: "웹 도구 (12)",
-    filterGames: "게임 (8)",
+    filterAll: "전체 (19)",
+    filterTools: "웹 도구 (13)",
+    filterGames: "게임 (9)",
     filterUtil: "유틸리티·학습 (10)",
-    filterCount: "18개 중 {n}개 표시",
+    filterCount: "19개 중 {n}개 표시",
     tagWebTool: "웹 도구",
     tagGame: "게임",
     tagStudy: "학습",
@@ -458,11 +476,11 @@ export const STUDIO_UI = {
     indexTitle: "スタジオ全一覧",
     indexPreviewHint: "項目にカーソルを合わせると実画面を表示します",
     filterAria: "カテゴリーで絞り込み",
-    filterAll: "すべて (18)",
-    filterTools: "Webツール (12)",
-    filterGames: "ゲーム (8)",
+    filterAll: "すべて (19)",
+    filterTools: "Webツール (13)",
+    filterGames: "ゲーム (9)",
     filterUtil: "ツール・学習 (10)",
-    filterCount: "全18件中 {n}件表示",
+    filterCount: "全19件中 {n}件表示",
     tagWebTool: "Webツール",
     tagGame: "ゲーム",
     tagStudy: "学習",
@@ -512,11 +530,11 @@ export const STUDIO_UI = {
     indexTitle: "Índice del estudio",
     indexPreviewHint: "Pasa el cursor sobre una app para ver su pantalla",
     filterAria: "Filtrar apps por categoría",
-    filterAll: "Todas (18)",
-    filterTools: "Web Tools (12)",
-    filterGames: "Juegos (8)",
+    filterAll: "Todas (19)",
+    filterTools: "Web Tools (13)",
+    filterGames: "Juegos (9)",
     filterUtil: "Utilidades y Estudio (10)",
-    filterCount: "{n} de 18 apps",
+    filterCount: "{n} de 19 apps",
     tagWebTool: "Herramienta web",
     tagGame: "Juego",
     tagStudy: "Estudio",
@@ -566,11 +584,11 @@ export const STUDIO_UI = {
     indexTitle: "Studio-Index",
     indexPreviewHint: "Zeile fokussieren oder hovern für die echte Bildschirmvorschau",
     filterAria: "Apps nach Kategorie filtern",
-    filterAll: "Alle (18)",
-    filterTools: "Web-Tools (12)",
-    filterGames: "Spiele (8)",
+    filterAll: "Alle (19)",
+    filterTools: "Web-Tools (13)",
+    filterGames: "Spiele (9)",
     filterUtil: "Tools & Lernen (10)",
-    filterCount: "{n} von 18 Apps",
+    filterCount: "{n} von 19 Apps",
     tagWebTool: "Web-Tool",
     tagGame: "Spiel",
     tagStudy: "Lernen",
@@ -620,11 +638,11 @@ export const STUDIO_UI = {
     indexTitle: "工作室完整索引",
     indexPreviewHint: "游標移至項目即可預覽實機介面",
     filterAria: "依分類篩選 App",
-    filterAll: "全部 (18)",
-    filterTools: "網頁工具 (12)",
-    filterGames: "遊戲 (8)",
+    filterAll: "全部 (19)",
+    filterTools: "網頁工具 (13)",
+    filterGames: "遊戲 (9)",
     filterUtil: "工具與學習 (10)",
-    filterCount: "顯示 {n} / 18 款",
+    filterCount: "顯示 {n} / 19 款",
     tagWebTool: "網頁工具",
     tagGame: "遊戲",
     tagStudy: "學習",
@@ -663,6 +681,74 @@ export const STUDIO_UI = {
  * - features: 3 concise [title, body] highlights for Band D
  */
 export const APP_V3_COPY = {
+  clovri: {
+    en: {
+      short: "One-hand portrait pocket island farm, tile expansion & 6 animal villagers.",
+      toolLine: "60-second sunlit HTML5 Canvas island farming, woodcutting, tile expansion & 9:16 postcard.",
+      heroLead: "Plant seasonal crops, gather timber, raise new land tile by tile across a sunlit aqua sea, and welcome six animal neighbors in a portrait offline village.",
+      captions: ["Sunlit 60fps aqua sea, 7×7 to 13×13 island & ocean buoys", "Sunset day summary & live 9:16 island panorama postcard", "Timber workshop, 5-tier tools & 8 warm hearth recipes", "36-item Island Almanac & daily shipping pier orders"],
+      features: [
+        ["One-Hand Auto-Tools & Tile Expansion", "Tap or slide directly to plant, water, harvest, chop timber, mine stone, and tap glowing ocean buoys to raise new land from 7×7 up to 13×13 tiles."],
+        ["6 Animal Villagers & Hearth Oven", "Build the Cottage, Workshop, Hearth Oven, Pier, and Windmill to welcome Fox Carpenter, Otter Baker, Hedgehog Blacksmith, Duck Florist, Cat Painter, and Bear Sculptor."],
+        ["Four Seasons & 9:16 Island Postcards", "Play offline across 4 seasons with 36 almanac discoveries, daily pier orders, live 9:16 panorama postcard PNG exports, and local JSON backups."],
+      ],
+    },
+    ko: {
+      short: "세로 한 손으로 가꾸고 바다 위로 넓히는 포켓 섬 농장과 6명 동물 주민 마을.",
+      toolLine: "60초 HTML5 Canvas 햇살 포켓 섬 수확·벌목·채광·바다 확장 & 9:16 엽서 데모.",
+      heroLead: "가상 조이스틱과 대기 타이머 없이 세로 한 화면에서 작물을 수확하고, 나무를 베어 공방을 짓고, 6명의 동물 주민과 함께 살아가는 오프라인 포켓 섬입니다.",
+      captions: ["60fps 햇살 아쿠아 바다·7×7→13×13 포켓 섬 확장", "노을 일과 정산서 & 실제 내 섬 9:16 파노라마 엽서", "목공 공방·5티어 도구 강화 & 8종 화덕 오븐 요리", "사계절 36종 섬 자연 도감 & 오늘의 부두 배송 의뢰"],
+      features: [
+        ["세로 한 손 자동 도구 & 바다 타일 확장", "가상 조이스틱과 도구 휠 없이 탭·드래그만으로 파종·수확·벌목·채광을 처리하고 해안 부표를 눌러 7×7에서 13×13(169타일)까지 섬을 넓힙니다."],
+        ["오리지널 동물 주민 6명 & 화덕 공방", "오두막·공방·화덕·부두·풍차를 지어 여우 목수·수달 베이커·고슴도치 대장장이·오리 꽃집·고양이 화가·곰 돌조각가를 초대하고 8종 요리를 굽습니다."],
+        ["사계절 36종 도감 & 실제 내 섬 9:16 엽서", "사계절 오프라인 성장, 매일 3건 부두 배송 의뢰, 실제 내 섬 타일과 주민이 그대로 담긴 9:16 파노라마 엽서 PNG 저장과 로컬 JSON 백업을 지원합니다."],
+      ],
+    },
+    ja: {
+      short: "片手縦画面で育てて海へ広げるポケット島農場と6人の動物住民の村。",
+      toolLine: "60秒HTML5 Canvasで収穫・伐採・採掘・海の拡張と9:16絵はがき保存を体験。",
+      heroLead: "仮想スティックも待機タイマーもなく、縦画面ひとつで作物収穫・伐採・クラフト・6人の動物住民との暮らしをオフラインで楽しめます。",
+      captions: ["60fpsの陽射しの海＆7×7から13×13への島拡張", "夕焼けの収支まとめ＆実際の島9:16パノラマ絵はがき", "木工工房・5段階ツール強化＆8種の石窯料理", "四季の36種島自然図鑑＆毎日の桟橋納品依頼"],
+      features: [
+        ["片手オートツール＆海のタイル拡張", "タップ＆スライドだけで種まき・収穫・伐採・採掘を行い、海辺の＋ブイで7×7から13×13（169マス）まで島を広げられます。"],
+        ["6人の動物住民＆木工・石窯クラフト", "5つの島施設を建ててキツネ・カワウソ・ハリネズミ・アヒル・ネコ・クマの6住民を迎え、8種のあったか石窯料理を焼けます。"],
+        ["四季の36種図鑑＆9:16パノラマ絵はがき", "オフライン成長、毎日の桟橋納品依頼、育てた島そのままを描く9:16パノラマ絵はがきPNG保存、ローカルJSONバックアップに対応。"],
+      ],
+    },
+    es: {
+      short: "Granja isleña vertical a una mano, expansión sobre el mar y 6 vecinos animales.",
+      toolLine: "Demo HTML5 Canvas de 60 s con cosecha, tala, expansión marina y postal 9:16 PNG.",
+      heroLead: "Siembra cultivos de temporada, tala madera, amplía la costa casilla a casilla y recibe a seis vecinos animales en tu aldea vertical offline.",
+      captions: ["Mar soleado a 60 fps e isla ampliable de 7×7 a 13×13", "Resumen al atardecer y postal panorámica 9:16 real", "Taller, herramientas de 5 niveles y 8 platos al horno", "Atlas de 36 hallazgos y entregas diarias del muelle"],
+      features: [
+        ["Herramientas automáticas y expansión", "Toca o desliza sin joysticks virtuales para sembrar, cosechar, talar, picar piedra y elevar nuevas casillas desde el mar hasta 169 casillas."],
+        ["6 vecinos animales y horno artesanal", "Construye 5 edificios emblemáticos para invitar a 6 vecinos del bosque y hornea 8 recetas con cultivos de temporada."],
+        ["Cuatro estaciones y postales 9:16", "Disfruta crecimiento offline, entregas diarias del muelle, exportación de postales panorámicas 9:16 en PNG y copia JSON local."],
+      ],
+    },
+    de: {
+      short: "Einhand-Tascheninsel-Farm im Hochformat, Insel-Ausbau & 6 Tiernachbarn.",
+      toolLine: "60-Sekunden-HTML5-Canvas-Demo mit Ernte, Holz, Insel-Ausbau & 9:16-Postkarte.",
+      heroLead: "Baue Feldfrüchte an, sammle Holz, erweitere die Küste Feld für Feld und heiße sechs Tiernachbarn in deinem Offline-Dorf willkommen.",
+      captions: ["Sonniges 60-fps-Meer & Insel-Ausbau von 7×7 auf 13×13", "Abend-Tagesabschluss & echte 9:16-Inselpostkarte", "Werkstatt, 5-Stufen-Werkzeuge & 8 Steinofen-Gerichte", "36-teiliger Insel-Atlas & tägliche Steg-Aufträge"],
+      features: [
+        ["Einhand-Auto-Werkzeug & Insel-Ausbau", "Tippe oder wische ohne Joystick zum Ernten, Holzhacken und Abbauen und hebe über Meeresbojen neue Landfelder bis 13×13 (169 Felder)."],
+        ["6 Tiernachbarn & Steinofen-Küche", "Baue 5 Inselgebäude für Fuchs, Otter, Igel, Ente, Katze und Bär und backe 8 Ofengerichte aus 8 Feldfrüchten."],
+        ["Vier Jahreszeiten & 9:16-Postkarten", "Offline-Wachstum, tägliche Steg-Aufträge, 36-teiliger Atlas, echte 9:16-Panorama-Postkarten als PNG und lokales JSON-Backup."],
+      ],
+    },
+    "zh-hant": {
+      short: "單手直向陽光口袋小島農場、海面擴建與 6 位原創動物居民村落。",
+      toolLine: "60 秒 HTML5 Canvas 單手收成、伐木、採石、海面擴建與 9:16 明信片匯出。",
+      heroLead: "免虛擬搖桿與體力等待，在直向畫面中播種收成、伐木手作，迎接六位可愛動物居民入住的離線口袋農場。",
+      captions: ["60fps 陽光海面與 7×7 至 13×13 小島擴建", "黃昏每日結算與實景 9:16 小島全景明信片", "木工工坊、5 階工具強化與 8 道石窯料理", "四季 36 種島嶼圖鑑與每日碼頭配送委託"],
+      features: [
+        ["單手自動工具與海面擴建", "免虛擬搖桿輕點或滑動即可播種收成、伐木採石，輕點海面浮標將 7×7 小島一步步擴建至 13×13（169 格）。"],
+        ["6 位動物居民與石窯手作", "建造 5 座島嶼地標迎接狐狸木匠、水獺烘焙師等 6 位森林動物鄰居，並烘焙 8 道暖心石窯料理。"],
+        ["四季 36 種圖鑑與 9:16 明信片", "離線作物成長、每日碼頭配送、即時渲染 9:16 實景小島明信片 PNG 與本機 JSON 備份還原。"],
+      ],
+    },
+  },
   skuro: {
     en: {
       short: "On-device auto face, plate & sensitive text mosaic with EXIF GPS removal.",

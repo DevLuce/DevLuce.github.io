@@ -40,6 +40,7 @@ import { renderNumDraft } from "./i18n/apps-8.mjs";
 import { renderNoteGrand } from "./i18n/apps-9.mjs";
 import { renderReelyn } from "./i18n/apps-10.mjs";
 import { renderSkuro } from "./i18n/apps-11.mjs";
+import { renderClovri } from "./i18n/apps-12.mjs";
 
 const REPO_ROOT = process.cwd();
 const PUBLIC_ROOT = path.join(REPO_ROOT, "firebase-hosting", "public");
@@ -62,6 +63,7 @@ const APP_RENDERERS = {
   notegrand: renderNoteGrand,
   reelyn: renderReelyn,
   skuro: renderSkuro,
+  clovri: renderClovri,
 };
 
 function writeHtml(relPath, html) {

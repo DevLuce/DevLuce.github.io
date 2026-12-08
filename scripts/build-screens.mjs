@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 /**
- * Converts real-device PNG captures for all 18 DevLuce Studio apps into lightweight WebP assets
+ * Converts real-device PNG captures for all 19 DevLuce Studio apps into lightweight WebP assets
  * under firebase-hosting/public/assets/screens/ (<100 KB each) and writes exact pixel dimensions
  * to scripts/i18n/screen-manifest.json for zero-CLS HTML rendering.
+ * Pass `--only <slug>` to encode a single app and merge it into the existing screen-manifest.json.
  */
 
 import { execFileSync } from "node:child_process";
@@ -15,6 +16,16 @@ const MANIFEST_PATH = path.join(REPO_ROOT, "scripts", "i18n", "screen-manifest.j
 const FACTORY = "/Users/devluce/.orca/bots/ceo/factory";
 
 const SOURCES = {
+  clovri: {
+    hasTool: true,
+    thumbCropRatio: 0.24,
+    screens: [
+      "projects/202612-app-20-island/captures/store-raw/en-s1.png",
+      "projects/202612-app-20-island/captures/store-raw/en-s2.png",
+      "projects/202612-app-20-island/captures/store-raw/en-s3.png",
+      "projects/202612-app-20-island/captures/store-raw/en-s4.png",
+    ],
+  },
   skuro: {
     hasTool: true,
     thumbCropRatio: 0.22,
@@ -229,13 +240,26 @@ function encodeWebpBounded(args, outPath, initialQ = 78) {
 
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
+const onlyIdx = process.argv.indexOf("--only");
+const onlySlug = onlyIdx !== -1 ? process.argv[onlyIdx + 1] : null;
+if (onlySlug && !SOURCES[onlySlug]) {
+  throw new Error(`Unknown --only slug: ${onlySlug}`);
+}
+
+const existingManifest =
+  onlySlug && fs.existsSync(MANIFEST_PATH)
+    ? JSON.parse(fs.readFileSync(MANIFEST_PATH, "utf8"))
+    : {};
+
 const manifest = {};
 let totalFiles = 0;
 let totalBytes = 0;
 let maxBytes = 0;
 let maxFile = "";
 
-for (const [slug, cfg] of Object.entries(SOURCES)) {
+const entries = onlySlug ? [[onlySlug, SOURCES[onlySlug]]] : Object.entries(SOURCES);
+
+for (const [slug, cfg] of entries) {
   manifest[slug] = { screens: [], thumb: null };
 
   for (let i = 0; i < cfg.screens.length; i++) {
@@ -291,7 +315,15 @@ for (const [slug, cfg] of Object.entries(SOURCES)) {
   }
 }
 
-fs.writeFileSync(MANIFEST_PATH, JSON.stringify(manifest, null, 2) + "\n", "utf8");
+const finalManifest = onlySlug
+  ? Object.fromEntries(
+      Object.keys(SOURCES)
+        .filter((k) => manifest[k] || existingManifest[k])
+        .map((k) => [k, manifest[k] || existingManifest[k]])
+    )
+  : manifest;
+
+fs.writeFileSync(MANIFEST_PATH, JSON.stringify(finalManifest, null, 2) + "\n", "utf8");
 console.log(
   `Generated ${totalFiles} WebP assets (${(totalBytes / 1024).toFixed(1)} KB total, avg ${(totalBytes / totalFiles / 1024).toFixed(1)} KB, max ${(maxBytes / 1024).toFixed(1)} KB at ${maxFile}).`
 );

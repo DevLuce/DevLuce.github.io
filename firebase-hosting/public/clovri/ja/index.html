@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clovri — 片手縦画面のポケット島農場・スローライフ動物村</title>
+  <meta name="description" content="ブラウザ上で7×7の小さな島を片手で開拓し、収穫とタイル拡張を体験。アプリ版では四季の作物・6人の動物住民・36種の図鑑とパノラマ絵はがきをオフラインで楽しめます。" />
+  <meta name="theme-color" content="#F6EEDB" />
+  <link rel="canonical" href="https://devluce-studio.web.app/clovri/ja/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/clovri/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/clovri/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/clovri/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/clovri/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/clovri/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/clovri/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/clovri/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Clovri — 片手縦画面のポケット島農場・スローライフ動物村" />
+  <meta property="og:description" content="陽射しの海の上で収穫・伐採・採掘・海の＋ブイ拡張を60秒HTML5 Canvasで体験し、9:16ポケット島絵はがきPNGを保存できます。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/clovri/ja/" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/clovri.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Clovri — 片手縦画面のポケット島農場・スローライフ動物村" />
+  <meta name="twitter:description" content="ブラウザ上で7×7の小さな島を片手で開拓し、収穫とタイル拡張を体験。アプリ版では四季の作物・6人の動物住民・36種の図鑑とパノラマ絵はがきをオフラインで楽しめます。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/clovri.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" />
+  <link rel="stylesheet" href="/clovri/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/clovri/#app",
+      "name": "Clovri — スローライフ島農場",
+      "alternateName": "Clovri: Cozy Island Farm",
+      "operatingSystem": "iOS, Android",
+      "applicationCategory": "GameApplication",
+      "url": "https://devluce-studio.web.app/clovri/ja/",
+      "image": "https://devluce-studio.web.app/assets/icons/clovri.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Clovri（com.devluce.clovri）は、仮想スティックや道具切り替え、スタミナ待機なしで縦画面・片手で遊べるオフラインのポケット島農場・採集・クラフト・動物村シミュレーションアプリ（iOS・Android）です。60fpsの陽光あふれる海の上の7×7の島から、タップ＆スライドの自動ツール操作で8種作物栽培・伐採・採掘を行い、最大13×13（169マス）まで島を拡張できます。5つの島施設と6人のオリジナル動物住民、5段階ツール強化、8種石窯料理、四季サイクル、36種島図鑑、9:16パノラマ絵はがき保存、ローカルJSONバックアップに対応しています。"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/clovri/#webdemo",
+      "name": "Clovri 60秒ブラウザ片手ポケット島開拓体験",
+      "url": "https://devluce-studio.web.app/clovri/ja/",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Client-side 60-second HTML5 Canvas one-hand pocket island harvesting, woodcutting, stone mining, and ocean buoy tile expansion",
+        "Four seasonal palettes with synthesized Web Audio marimba harvest and timber chopping cues",
+        "Instant 1080x1920 9:16 pocket island postcard PNG export rendered directly from your current island",
+        "6-language support (en, ko, ja, es, de, zh-Hant) with zero login required"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="clovri">
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ja/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/clovri-192.png" alt="" width="192" height="192" />
+          <span>Clovri</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Clovri navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Webツール</a>
+        <a class="v3-nav__link" href="#screens">画面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">主な機能</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/clovri/support/">サポート</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="陽射しの昼／夕焼けテーマ切替" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="clovri">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/clovri-192.png" alt="Clovri app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Clovri</h1>
+          <p class="v3-app-hero__lead">仮想スティックも待機タイマーもなく、縦画面ひとつで作物収穫・伐採・クラフト・6人の動物住民との暮らしをオフラインで楽しめます。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Webツールを開く</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/clovri/support/">TestFlight・サポート</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6言語</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/clovri-s1.webp" alt="Clovri main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">インタラクティブWebツール</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="clovri-demo" class="island-shell" data-lang="ja">
+          <div class="island-bar">
+            <div class="island-bar__meta">
+              <span class="island-title">60秒 ポケット島開拓デモ</span>
+              <span class="pill pill--gold tabular" data-role="timer-badge">60.0s</span>
+              <span class="pill pill--leaf">LOCAL CANVAS</span>
+            </div>
+            <div class="island-bar__actions">
+              <button type="button" class="btn btn--sm btn--wood" data-role="reset-btn">リセット</button>
+            </div>
+          </div>
+
+          <div class="hud-ribbon">
+            <div class="hud-stat">
+              <span class="hud-stat__label">コイン</span>
+              <span class="hud-stat__val tabular" data-role="coins-val">12</span>
+            </div>
+            <div class="hud-stat">
+              <span class="hud-stat__label">木材</span>
+              <span class="hud-stat__val tabular" data-role="wood-val">3</span>
+            </div>
+            <div class="hud-stat">
+              <span class="hud-stat__label">石材</span>
+              <span class="hud-stat__val tabular" data-role="stone-val">2</span>
+            </div>
+            <div class="hud-stat">
+              <span class="hud-stat__label">島マス</span>
+              <span class="hud-stat__val tabular" data-role="tiles-val">49 / 169</span>
+            </div>
+          </div>
+
+          <div class="controls-strip">
+            <div class="controls-group" role="group" aria-label="季節">
+              <span class="controls-label">季節</span>
+              <button type="button" class="chip-btn is-active" data-season="spring" aria-pressed="true">春</button>
+              <button type="button" class="chip-btn" data-season="summer" aria-pressed="false">夏</button>
+              <button type="button" class="chip-btn" data-season="autumn" aria-pressed="false">秋</button>
+              <button type="button" class="chip-btn" data-season="winter" aria-pressed="false">冬</button>
+            </div>
+            <div class="controls-group">
+              <button type="button" class="chip-btn is-active" data-role="sound-btn" aria-pressed="true">音響</button>
+            </div>
+          </div>
+
+          <div class="stage-wrap">
+            <div class="canvas-frame">
+              <canvas class="clovri-canvas" data-role="island-canvas" width="720" height="500" tabindex="0" aria-label="Clovri 60秒ブラウザ片手ポケット島開拓体験"></canvas>
+              <div class="canvas-banner" data-role="canvas-banner" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <div class="dock-bar">
+            <p class="dock-hint">作物・木・岩をタップまたはスライドして採集し、海岸の＋ブイ（コイン10・木材2）で海へ島を広げましょう。</p>
+            <div class="dock-actions">
+              <button type="button" class="btn btn--terra" data-role="postcard-btn">9:16 絵はがき PNG 保存</button>
+            </div>
+          </div>
+
+          <div class="summary-panel" data-role="summary-panel" hidden aria-live="polite">
+            <div class="summary-head">
+              <h3 class="summary-title" data-role="summary-title"></h3>
+              <span class="pill pill--leaf">9:16 POSTCARD READY</span>
+            </div>
+            <div class="summary-kpis" data-role="summary-kpis"></div>
+            <p class="summary-bridge">最初の海タイルが新しい陸地になりました。Clovri アプリで13×13（169マス）開拓、6人の動物住民移住、8種の石窯料理、36種図鑑をオフラインで楽しめます。</p>
+            <div class="summary-actions">
+              <button type="button" class="btn btn--terra" data-role="summary-postcard-btn">9:16 絵はがき PNG 保存</button>
+              <button type="button" class="btn btn--leaf" data-role="continue-btn">続けて遊ぶ</button>
+              <button type="button" class="btn" data-role="summary-reset-btn">リセット</button>
+            </div>
+          </div>
+
+          <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Clovri の実画面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--4">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/clovri-s1.webp" alt="Clovri — 60fpsの陽射しの海＆7×7から13×13への島拡張" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">60fpsの陽射しの海＆7×7から13×13への島拡張</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/clovri-s2.webp" alt="Clovri — 夕焼けの収支まとめ＆実際の島9:16パノラマ絵はがき" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">夕焼けの収支まとめ＆実際の島9:16パノラマ絵はがき</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/clovri-s3.webp" alt="Clovri — 木工工房・5段階ツール強化＆8種の石窯料理" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">木工工房・5段階ツール強化＆8種の石窯料理</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/clovri-s4.webp" alt="Clovri — 四季の36種島自然図鑑＆毎日の桟橋納品依頼" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">四季の36種島自然図鑑＆毎日の桟橋納品依頼</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">主な機能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>片手オートツール＆海のタイル拡張</h3>
+            <p>タップ＆スライドだけで種まき・収穫・伐採・採掘を行い、海辺の＋ブイで7×7から13×13（169マス）まで島を広げられます。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>6人の動物住民＆木工・石窯クラフト</h3>
+            <p>5つの島施設を建ててキツネ・カワウソ・ハリネズミ・アヒル・ネコ・クマの6住民を迎え、8種のあったか石窯料理を焼けます。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>四季の36種図鑑＆9:16パノラマ絵はがき</h3>
+            <p>オフライン成長、毎日の桟橋納品依頼、育てた島そのままを描く9:16パノラマ絵はがきPNG保存、ローカルJSONバックアップに対応。</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/skuro/ja/">
+            <span class="v3-next-link__label">次のアプリ</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/skuro-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Skuro</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/clovri/privacy/">プライバシーポリシー</a>
+            <a href="/clovri/support/">サポート</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Clovri · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">片手縦画面で育てて海へ広げるポケット島農場と6人の動物住民の村。</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/ja/">スタジオハブ</a>
+          <a href="/clovri/privacy/">プライバシーポリシー</a>
+          <a href="/clovri/support/">サポート</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>言語</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="言語切替">
+          <a href="/clovri/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/clovri/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <span class="is-active" aria-current="page" data-lang-current="ja">日本語</span>
+          <a href="/clovri/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/clovri/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/clovri/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/clovri/clovri-engine.js"></script>
+  <script src="/clovri/clovri-ui.js"></script>
+</body>
+</html>

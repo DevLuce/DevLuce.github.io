@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clovri — Isla Granja de Bolsillo y Aldea Animal Vertical</title>
+  <meta name="description" content="Siembra cultivos, tala madera y expande una isla soleada en tu navegador. Vive cuatro estaciones, seis vecinos animales y juego offline vertical." />
+  <meta name="theme-color" content="#F6EEDB" />
+  <link rel="canonical" href="https://devluce-studio.web.app/clovri/es/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/clovri/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/clovri/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/clovri/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/clovri/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/clovri/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/clovri/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/clovri/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Clovri — Isla Granja de Bolsillo y Aldea Animal Vertical" />
+  <meta property="og:description" content="Cosecha, tala madera, extrae piedra y eleva casillas marinas en 60 segundos con HTML5 Canvas y exporta tu postal 9:16 PNG." />
+  <meta property="og:url" content="https://devluce-studio.web.app/clovri/es/" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/clovri.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Clovri — Isla Granja de Bolsillo y Aldea Animal Vertical" />
+  <meta name="twitter:description" content="Siembra cultivos, tala madera y expande una isla soleada en tu navegador. Vive cuatro estaciones, seis vecinos animales y juego offline vertical." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/clovri.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" />
+  <link rel="stylesheet" href="/clovri/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/clovri/#app",
+      "name": "Clovri: Isla Granja Relajante",
+      "alternateName": "Clovri: Cozy Island Farm",
+      "operatingSystem": "iOS, Android",
+      "applicationCategory": "GameApplication",
+      "url": "https://devluce-studio.web.app/clovri/es/",
+      "image": "https://devluce-studio.web.app/assets/icons/clovri.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Clovri (com.devluce.clovri) es un simulador offline vertical de granja isleña, recolección, crafteo y aldea animal para iOS y Android. Sobre un mar soleado a 60 fps, utiliza herramientas automáticas con una mano para cultivar 8 plantas de temporada, talar madera, picar piedra y expandir tu isla de 7x7 hasta 13x13 (169 casillas). Mejora herramientas en 5 niveles, hornea 8 platos, construye 5 edificios para 6 vecinos animales originales, completa el atlas de 36 hallazgos, exporta postales 9:16 y respalda en JSON local."
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/clovri/#webdemo",
+      "name": "Clovri Demo Web de Isla Granja de 60 Segundos",
+      "url": "https://devluce-studio.web.app/clovri/es/",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Client-side 60-second HTML5 Canvas one-hand pocket island harvesting, woodcutting, stone mining, and ocean buoy tile expansion",
+        "Four seasonal palettes with synthesized Web Audio marimba harvest and timber chopping cues",
+        "Instant 1080x1920 9:16 pocket island postcard PNG export rendered directly from your current island",
+        "6-language support (en, ko, ja, es, de, zh-Hant) with zero login required"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="clovri">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/es/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/clovri-192.png" alt="" width="192" height="192" />
+          <span>Clovri</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Clovri navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Herramienta</a>
+        <a class="v3-nav__link" href="#screens">Capturas</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funciones</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/clovri/support/">Soporte</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="Alternar tema pradera soleada o atardecer dorado" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="clovri">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/clovri-192.png" alt="Clovri app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Clovri</h1>
+          <p class="v3-app-hero__lead">Siembra cultivos de temporada, tala madera, amplía la costa casilla a casilla y recibe a seis vecinos animales en tu aldea vertical offline.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Probar herramienta</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/clovri/support/">TestFlight y soporte</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 idiomas</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/clovri-s1.webp" alt="Clovri main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Herramienta interactiva web</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="clovri-demo" class="island-shell" data-lang="es">
+          <div class="island-bar">
+            <div class="island-bar__meta">
+              <span class="island-title">Demo de 60 s · Isla de Bolsillo Soleada</span>
+              <span class="pill pill--gold tabular" data-role="timer-badge">60.0s</span>
+              <span class="pill pill--leaf">LOCAL CANVAS</span>
+            </div>
+            <div class="island-bar__actions">
+              <button type="button" class="btn btn--sm btn--wood" data-role="reset-btn">Reiniciar</button>
+            </div>
+          </div>
+
+          <div class="hud-ribbon">
+            <div class="hud-stat">
+              <span class="hud-stat__label">Monedas</span>
+              <span class="hud-stat__val tabular" data-role="coins-val">12</span>
+            </div>
+            <div class="hud-stat">
+              <span class="hud-stat__label">Madera</span>
+              <span class="hud-stat__val tabular" data-role="wood-val">3</span>
+            </div>
+            <div class="hud-stat">
+              <span class="hud-stat__label">Piedra</span>
+              <span class="hud-stat__val tabular" data-role="stone-val">2</span>
+            </div>
+            <div class="hud-stat">
+              <span class="hud-stat__label">Casillas</span>
+              <span class="hud-stat__val tabular" data-role="tiles-val">49 / 169</span>
+            </div>
+          </div>
+
+          <div class="controls-strip">
+            <div class="controls-group" role="group" aria-label="Estación">
+              <span class="controls-label">Estación</span>
+              <button type="button" class="chip-btn is-active" data-season="spring" aria-pressed="true">Primavera</button>
+              <button type="button" class="chip-btn" data-season="summer" aria-pressed="false">Verano</button>
+              <button type="button" class="chip-btn" data-season="autumn" aria-pressed="false">Otoño</button>
+              <button type="button" class="chip-btn" data-season="winter" aria-pressed="false">Invierno</button>
+            </div>
+            <div class="controls-group">
+              <button type="button" class="chip-btn is-active" data-role="sound-btn" aria-pressed="true">Audio</button>
+            </div>
+          </div>
+
+          <div class="stage-wrap">
+            <div class="canvas-frame">
+              <canvas class="clovri-canvas" data-role="island-canvas" width="720" height="500" tabindex="0" aria-label="Clovri Demo Web de Isla Granja de 60 Segundos"></canvas>
+              <div class="canvas-banner" data-role="canvas-banner" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <div class="dock-bar">
+            <p class="dock-hint">Toca o desliza sobre cultivos, árboles y rocas, o toca las boyas + del mar (10m · 2mad) para ampliar tu isla.</p>
+            <div class="dock-actions">
+              <button type="button" class="btn btn--terra" data-role="postcard-btn">Guardar Postal 9:16 PNG</button>
+            </div>
+          </div>
+
+          <div class="summary-panel" data-role="summary-panel" hidden aria-live="polite">
+            <div class="summary-head">
+              <h3 class="summary-title" data-role="summary-title"></h3>
+              <span class="pill pill--leaf">9:16 POSTCARD READY</span>
+            </div>
+            <div class="summary-kpis" data-role="summary-kpis"></div>
+            <p class="summary-bridge">Ya elevaste tu primera casilla sobre el mar. Abre Clovri en iOS o Android para ampliar 169 casillas, recibir a 6 vecinos animales, hornear 8 recetas y jugar offline.</p>
+            <div class="summary-actions">
+              <button type="button" class="btn btn--terra" data-role="summary-postcard-btn">Guardar Postal 9:16 PNG</button>
+              <button type="button" class="btn btn--leaf" data-role="continue-btn">Seguir jugando</button>
+              <button type="button" class="btn" data-role="summary-reset-btn">Reiniciar</button>
+            </div>
+          </div>
+
+          <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Dentro de Clovri</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--4">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/clovri-s1.webp" alt="Clovri — Mar soleado a 60 fps e isla ampliable de 7×7 a 13×13" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Mar soleado a 60 fps e isla ampliable de 7×7 a 13×13</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/clovri-s2.webp" alt="Clovri — Resumen al atardecer y postal panorámica 9:16 real" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Resumen al atardecer y postal panorámica 9:16 real</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/clovri-s3.webp" alt="Clovri — Taller, herramientas de 5 niveles y 8 platos al horno" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Taller, herramientas de 5 niveles y 8 platos al horno</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/clovri-s4.webp" alt="Clovri — Atlas de 36 hallazgos y entregas diarias del muelle" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Atlas de 36 hallazgos y entregas diarias del muelle</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Funciones clave</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Herramientas automáticas y expansión</h3>
+            <p>Toca o desliza sin joysticks virtuales para sembrar, cosechar, talar, picar piedra y elevar nuevas casillas desde el mar hasta 169 casillas.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>6 vecinos animales y horno artesanal</h3>
+            <p>Construye 5 edificios emblemáticos para invitar a 6 vecinos del bosque y hornea 8 recetas con cultivos de temporada.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Cuatro estaciones y postales 9:16</h3>
+            <p>Disfruta crecimiento offline, entregas diarias del muelle, exportación de postales panorámicas 9:16 en PNG y copia JSON local.</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/skuro/es/">
+            <span class="v3-next-link__label">Siguiente app</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/skuro-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Skuro</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/clovri/privacy/">Política de privacidad</a>
+            <a href="/clovri/support/">Soporte</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Clovri · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">Granja isleña vertical a una mano, expansión sobre el mar y 6 vecinos animales.</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/es/">Estudio</a>
+          <a href="/clovri/privacy/">Política de privacidad</a>
+          <a href="/clovri/support/">Soporte</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Idioma</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="Selector de idioma">
+          <a href="/clovri/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/clovri/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/clovri/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <span class="is-active" aria-current="page" data-lang-current="es">Español</span>
+          <a href="/clovri/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/clovri/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/clovri/clovri-engine.js"></script>
+  <script src="/clovri/clovri-ui.js"></script>
+</body>
+</html>
