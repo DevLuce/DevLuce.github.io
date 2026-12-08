@@ -5,13 +5,13 @@
         "src": "/assets/screens/clovri-s1.webp",
         "width": 460,
         "height": 1000,
-        "bytes": 35352
+        "bytes": 41390
       },
       {
         "src": "/assets/screens/clovri-s2.webp",
         "width": 460,
         "height": 1000,
-        "bytes": 30240
+        "bytes": 29120
       },
       {
         "src": "/assets/screens/clovri-s3.webp",
@@ -30,7 +30,7 @@
       "src": "/assets/screens/clovri-thumb.webp",
       "width": 480,
       "height": 300,
-      "bytes": 16178
+      "bytes": 16182
     }
   },
   "skuro": {
