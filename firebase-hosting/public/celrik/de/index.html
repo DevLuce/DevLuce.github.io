@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Celrik — 2D-Daumenkino-Studio mit Zwiebelschale &amp; GIF-Tool</title>
+  <meta name="description" content="Zeichne 12-Bilder-Daumenkinos mit Zwiebelschale im Browser und exportiere saubere GIFs. Nutze 6 Vorlagen, 5 Werkzeuge und 9:16-Kontaktbögen offline." />
+  <meta name="theme-color" content="#F7F6F2" />
+  <link rel="canonical" href="https://devluce-studio.web.app/celrik/de/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/celrik/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/celrik/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/celrik/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/celrik/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/celrik/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/celrik/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/celrik/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Celrik — 2D-Daumenkino-Studio mit Zwiebelschale &amp; GIF-Tool" />
+  <meta property="og:description" content="Zeichne 2D-Daumenkinos mit bis zu 12 Frames und Rot-Blau-Zwiebelschale im HTML5-Canvas und lade saubere GIF89a-Dateien lokal herunter." />
+  <meta property="og:url" content="https://devluce-studio.web.app/celrik/de/" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/celrik.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Celrik — 2D-Daumenkino-Studio mit Zwiebelschale &amp; GIF-Tool" />
+  <meta name="twitter:description" content="Zeichne 12-Bilder-Daumenkinos mit Zwiebelschale im Browser und exportiere saubere GIFs. Nutze 6 Vorlagen, 5 Werkzeuge und 9:16-Kontaktbögen offline." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/celrik.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" />
+  <link rel="stylesheet" href="/celrik/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/celrik/#app",
+      "name": "Celrik: Daumenkino & 2D Studio",
+      "alternateName": "Celrik: 2D Flipbook Animation",
+      "operatingSystem": "iOS, Android",
+      "applicationCategory": "DesignApplication",
+      "url": "https://devluce-studio.web.app/celrik/de/",
+      "image": "https://devluce-studio.web.app/assets/icons/celrik.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Celrik (com.devluce.celrik) ist ein Offline-2D-Daumenkino-Studio für iOS und Android rund um einen beleuchteten Zeichentisch mit 3-Loch-Stiftleiste. Ohne Konto bietet es 60-fps-Vektorzeichnen mit 5 Werkzeugen, 18 Farben, 30+ Rückgängig-Schritten, Rot/Blau- und Bernstein/Petrol-Zwiebelschale, 6 Durchpaus-Vorlagen, 6–24-fps-Wiedergabe, lokalem GIF-Export ohne Wasserzeichen, 9:16-Kontaktbögen und JSON-Backup."
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/celrik/#webtool",
+      "name": "Celrik 12-Bilder-Browser-Tool für 2D-Daumenkinos",
+      "url": "https://devluce-studio.web.app/celrik/de/",
+      "applicationCategory": "DesignApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Client-side 12-frame HTML5 Canvas flipbook drawing with coral-cobalt onion-skin toggle and 6-15 fps loop playback",
+        "2 built-in tracing guides (Bouncing Ball and Walk Cycle) excluded automatically on export",
+        "Instant on-device watermark-less GIF89a LZW encoding with zero server uploads",
+        "6-language support (en, ko, ja, es, de, zh-Hant) with zero login required"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="celrik">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/de/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/celrik-192.png" alt="" width="192" height="192" />
+          <span>Celrik</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Celrik navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Web-Tool</a>
+        <a class="v3-nav__link" href="#screens">Screens</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funktionen</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/celrik/support/">Support</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="Leuchttisch oder Dunkelkabine umschalten" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="celrik">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/celrik-192.png" alt="Celrik app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Celrik</h1>
+          <p class="v3-app-hero__lead">Zeichne 2D-Daumenkinos Bild für Bild am Leuchttisch mit Rot-Blau-Zwiebelschale, 6 Durchpaus-Vorlagen und lokalem GIF-Export ohne Wasserzeichen.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Web-Tool starten</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/celrik/support/">TestFlight &amp; Support</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 Sprachen</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/celrik-s1.webp" alt="Celrik main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Interaktives Browser-Tool</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="celrik-tool" class="lightbox-shell" data-lang="de">
+          <div class="pegbar">
+            <div class="pegbar__meta">
+              <span class="pegbar__title">12-Frames-Leuchttisch-Daumenkino</span>
+              <span class="pill pill--frame tabular" data-role="frame-badge">F 01/06 · 12fps</span>
+              <span class="pill pill--local">LOCAL GIF89a</span>
+            </div>
+            <div class="pegbar__actions">
+              <button type="button" class="btn btn--sm btn--peg" data-role="reset-btn">Beispiel laden</button>
+            </div>
+            <div class="pegbar__holes" aria-hidden="true">
+              <span class="pegbar__pin"></span>
+              <span class="pegbar__slot"></span>
+              <span class="pegbar__pin"></span>
+            </div>
+          </div>
+
+          <div class="tool-strip">
+            <div class="tool-group" role="group" aria-label="Werkzeug">
+              <button type="button" class="chip-btn is-active" data-tool="pen" aria-pressed="true">Stift</button>
+              <button type="button" class="chip-btn" data-tool="eraser" aria-pressed="false">Radierer</button>
+              <button type="button" class="chip-btn" data-role="undo-btn" disabled>Zurück</button>
+              <button type="button" class="chip-btn" data-role="clear-btn">Leeren</button>
+            </div>
+
+            <div class="tool-group">
+              <button type="button" class="chip-btn is-active" data-role="onion-btn" aria-pressed="true">
+                <span class="onion-dots" aria-hidden="true"><span class="onion-dot onion-dot--prev"></span><span class="onion-dot onion-dot--next"></span></span>
+                <span data-role="onion-text">Zwiebelschale AN</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="tool-strip">
+            <div class="swatch-row" role="group" aria-label="Ink palette">
+              <button type="button" class="swatch-btn is-active" data-color="#1E242B" style="background:#1E242B" aria-label="Sumi Ink" aria-pressed="true"></button>
+              <button type="button" class="swatch-btn" data-color="#D93B30" style="background:#D93B30" aria-label="Vermilion" aria-pressed="false"></button>
+              <button type="button" class="swatch-btn" data-color="#E5484D" style="background:#E5484D" aria-label="Coral" aria-pressed="false"></button>
+              <button type="button" class="swatch-btn" data-color="#2563EB" style="background:#2563EB" aria-label="Cobalt" aria-pressed="false"></button>
+              <button type="button" class="swatch-btn" data-color="#0D9488" style="background:#0D9488" aria-label="Teal" aria-pressed="false"></button>
+              <button type="button" class="swatch-btn" data-color="#D97706" style="background:#D97706" aria-label="Amber" aria-pressed="false"></button>
+              <button type="button" class="swatch-btn" data-color="#7C3AED" style="background:#7C3AED" aria-label="Violet" aria-pressed="false"></button>
+              <button type="button" class="swatch-btn" data-color="#16A34A" style="background:#16A34A" aria-label="Pine" aria-pressed="false"></button>
+            </div>
+
+            <div class="tool-group" role="group" aria-label="Stroke width">
+              <button type="button" class="size-btn" data-size="3" aria-label="3px" aria-pressed="false"><span class="size-dot" style="width:4px;height:4px"></span></button>
+              <button type="button" class="size-btn is-active" data-size="7" aria-label="7px" aria-pressed="true"><span class="size-dot" style="width:8px;height:8px"></span></button>
+              <button type="button" class="size-btn" data-size="14" aria-label="14px" aria-pressed="false"><span class="size-dot" style="width:13px;height:13px"></span></button>
+            </div>
+
+            <div class="tool-group" role="group" aria-label="Vorlage">
+              <span class="tool-label">Vorlage</span>
+              <button type="button" class="chip-btn is-active" data-guide="bounce" aria-pressed="true">Ball</button>
+              <button type="button" class="chip-btn" data-guide="walk" aria-pressed="false">Gang</button>
+              <button type="button" class="chip-btn" data-guide="none" aria-pressed="false">Aus</button>
+            </div>
+          </div>
+
+          <div class="lightbox-stage">
+            <div class="paper-frame">
+              <canvas class="celrik-canvas" data-role="draw-canvas" width="420" height="420" aria-label="Celrik 12-Bilder-Browser-Tool für 2D-Daumenkinos"></canvas>
+              <span class="canvas-status tabular" data-role="canvas-status">LIGHT-TABLE READY</span>
+            </div>
+          </div>
+
+          <div class="filmstrip-panel">
+            <div class="filmstrip-head">
+              <div class="playback-controls">
+                <button type="button" class="btn btn--sm btn--vermilion" data-role="play-btn" aria-pressed="false">Abspielen</button>
+                <button type="button" class="fps-pill" data-fps="6" aria-pressed="false">6fps</button>
+                <button type="button" class="fps-pill" data-fps="8" aria-pressed="false">8fps</button>
+                <button type="button" class="fps-pill is-active" data-fps="12" aria-pressed="true">12fps</button>
+                <button type="button" class="fps-pill" data-fps="15" aria-pressed="false">15fps</button>
+              </div>
+              <div class="frame-actions">
+                <button type="button" class="btn btn--sm btn--peg" data-role="add-frame-btn">+ Frame</button>
+                <button type="button" class="btn btn--sm btn--peg" data-role="dup-frame-btn">Duplizieren</button>
+                <button type="button" class="btn btn--sm btn--peg" data-role="del-frame-btn">Löschen</button>
+              </div>
+            </div>
+            <div class="filmstrip-rail" data-role="filmstrip-rail" role="list" aria-label="Flipbook frames"></div>
+          </div>
+
+          <div class="dock-bar">
+            <p class="dock-hint">Zeichne direkt auf das beleuchtete Blatt, schalte die Rot-Blau-Zwiebelschale ein, nutze bis zu 12 Frames und speichere dein GIF89a lokal.</p>
+            <div class="dock-actions">
+              <button type="button" class="btn btn--vermilion" data-role="export-gif-btn">GIF89a laden</button>
+            </div>
+          </div>
+
+          <div class="export-panel" data-role="export-panel" hidden aria-live="polite">
+            <div class="export-panel__grid">
+              <div class="export-panel__preview">
+                <img data-role="export-preview-img" src="/assets/screens/celrik-thumb.webp" alt="Exported flipbook GIF preview" width="112" height="112" />
+              </div>
+              <div class="export-panel__body">
+                <h3 class="export-panel__title" data-role="export-title"></h3>
+                <p class="export-panel__meta tabular" data-role="export-meta"></p>
+                <p class="export-panel__bridge">Dein 12-Bilder-GIF ist fertig. Öffne Celrik auf iOS oder Android für bis zu 120 Frames, alle 6 Durchpaus-Vorlagen, 5 Zeichenwerkzeuge, 9:16-Kontaktbögen und Offline-Speicher.</p>
+                <div class="export-panel__actions">
+                  <button type="button" class="btn btn--sm btn--vermilion" data-role="redownload-gif-btn">Erneut laden</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Einblick in Celrik</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--5">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/celrik-s1.webp" alt="Celrik — Beleuchteter 2D-Leuchttisch, 3-Loch-Leiste &amp; Rot-Blau-Zwiebelschale" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Beleuchteter 2D-Leuchttisch, 3-Loch-Leiste &amp; Rot-Blau-Zwiebelschale</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/celrik-s2.webp" alt="Celrik — Vorführraum, 6–24-fps-Wiedergabe &amp; sauberer GIF89a-Export" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Vorführraum, 6–24-fps-Wiedergabe &amp; sauberer GIF89a-Export</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/celrik-s3.webp" alt="Celrik — Offline-Schreibtisch mit 6 Durchpaus-Vorlagen &amp; 3 Formaten" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Offline-Schreibtisch mit 6 Durchpaus-Vorlagen &amp; 3 Formaten</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/celrik-s4.webp" alt="Celrik — Pinsel- &amp; Farben-Labor mit 5 Werkzeugen &amp; 18 Farben" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Pinsel- &amp; Farben-Labor mit 5 Werkzeugen &amp; 18 Farben</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/celrik-s5.webp" alt="Celrik — Einstellungen mit Bernstein/Petrol-Zwiebelschale &amp; JSON-Backup" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Einstellungen mit Bernstein/Petrol-Zwiebelschale &amp; JSON-Backup</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Kernfunktionen</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Farbcodierte Zwiebelschale &amp; 6 Vorlagen</h3>
+            <p>Sieh vorherige Bilder in Korallenrot und nächste in Kobaltblau – oder farbenblindfreundlich in Bernstein/Petrol – mit 6 beim Export unsichtbaren Vorlagen.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>60-fps-Vektor-Leuchttisch &amp; 5 Werkzeuge</h3>
+            <p>Zeichne weiche Bézier-Linien mit Stift, Bleistift, Marker, Radierer und Füllung in 1:1, 4:5 oder 16:9, 18 Farben, 30+ Rückgängig und Dunkelkabine.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Lokales GIF89a &amp; 9:16-Kontaktbögen</h3>
+            <p>Steuere den Filmstreifen von 6 bis 24 fps in Loop oder Ping-Pong und speichere wasserzeichenfreie GIFs, 9:16-Kontaktbögen und lokale JSON-Backups.</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/clovri/de/">
+            <span class="v3-next-link__label">Nächste App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/clovri-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Clovri</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/celrik/privacy/">Datenschutzerklärung</a>
+            <a href="/celrik/support/">Support</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Celrik · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">2D-Daumenkino-Leuchttisch mit Zwiebelschale, 6 Vorlagen &amp; sauberem GIF.</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/de/">Studio-Hub</a>
+          <a href="/celrik/privacy/">Datenschutzerklärung</a>
+          <a href="/celrik/support/">Support</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Sprache</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="Sprachauswahl">
+          <a href="/celrik/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/celrik/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/celrik/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/celrik/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <span class="is-active" aria-current="page" data-lang-current="de">Deutsch</span>
+          <a href="/celrik/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/celrik/celrik-engine.js"></script>
+  <script src="/celrik/celrik-ui.js"></script>
+</body>
+</html>

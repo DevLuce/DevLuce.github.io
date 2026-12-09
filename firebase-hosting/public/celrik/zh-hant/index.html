@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Celrik — 2D 洋蔥皮翻頁動畫工作室與 12 格瀏覽器 GIF 工具</title>
+  <meta name="description" content="直接在瀏覽器使用紅藍洋蔥皮繪製 12 格翻頁動畫，一鍵匯出無浮水印 GIF。下載 App 離線享有 6 款描圖範本、5 種繪圖工具與 9:16 六格檢視表。" />
+  <meta name="theme-color" content="#F7F6F2" />
+  <link rel="canonical" href="https://devluce-studio.web.app/celrik/zh-hant/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/celrik/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/celrik/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/celrik/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/celrik/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/celrik/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/celrik/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/celrik/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Celrik — 2D 洋蔥皮翻頁動畫工作室與 12 格瀏覽器 GIF 工具" />
+  <meta property="og:description" content="在發光賽璐珞光桌 HTML5 Canvas 使用紅藍洋蔥皮繪製最多 12 格逐格動畫，本機直接產生無浮水印 GIF89a 檔案。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/celrik/zh-hant/" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/celrik.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Celrik — 2D 洋蔥皮翻頁動畫工作室與 12 格瀏覽器 GIF 工具" />
+  <meta name="twitter:description" content="直接在瀏覽器使用紅藍洋蔥皮繪製 12 格翻頁動畫，一鍵匯出無浮水印 GIF。下載 App 離線享有 6 款描圖範本、5 種繪圖工具與 9:16 六格檢視表。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/celrik.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" />
+  <link rel="stylesheet" href="/celrik/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/celrik/#app",
+      "name": "Celrik — 2D 翻頁動畫與手繪工作室",
+      "alternateName": "Celrik: 2D Flipbook Animation",
+      "operatingSystem": "iOS, Android",
+      "applicationCategory": "DesignApplication",
+      "url": "https://devluce-studio.web.app/celrik/zh-hant/",
+      "image": "https://devluce-studio.web.app/assets/icons/celrik.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Celrik（com.devluce.celrik）是一款專為 iOS 與 Android 打造的離線 2D 洋蔥皮翻頁動畫工作室，結合背光賽璐珞光桌與三孔鋁製定位尺設計。免註冊開啟 1 秒即可使用 5 種核心繪圖工具、18 色調色盤、30 步以上復原與三種畫布比例進行 60fps 向量繪圖，並支援紅藍／色覺友善洋蔥皮、6 款描圖範本、6–24 fps 膠捲播放、無浮水印本機 GIF 與 9:16 六格檢視表及本機 JSON 備份。"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/celrik/#webtool",
+      "name": "Celrik 12 格網頁洋蔥皮翻頁動畫 GIF 工具",
+      "url": "https://devluce-studio.web.app/celrik/zh-hant/",
+      "applicationCategory": "DesignApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Client-side 12-frame HTML5 Canvas flipbook drawing with coral-cobalt onion-skin toggle and 6-15 fps loop playback",
+        "2 built-in tracing guides (Bouncing Ball and Walk Cycle) excluded automatically on export",
+        "Instant on-device watermark-less GIF89a LZW encoding with zero server uploads",
+        "6-language support (en, ko, ja, es, de, zh-Hant) with zero login required"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="celrik">
+  <a class="skip-link" href="#main">跳至主要內容</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/zh-hant/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/celrik-192.png" alt="" width="192" height="192" />
+          <span>Celrik</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Celrik navigation">
+        <a class="v3-nav__link" href="#workbench-tool">網頁工具</a>
+        <a class="v3-nav__link" href="#screens">實機畫面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">核心亮點</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/celrik/support/">支援</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="切換亮色光桌或暗房光桌主題" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="celrik">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/celrik-192.png" alt="Celrik app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Celrik</h1>
+          <p class="v3-app-hero__lead">在背光賽璐珞光桌上搭配紅藍洋蔥皮透視、6 款描圖範本與 6–24 fps 膠捲時間軸，於本機離線匯出無浮水印動態 GIF。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">開啟網頁工具</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/celrik/support/">TestFlight 與支援</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 國語言</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/celrik-s1.webp" alt="Celrik main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">瀏覽器互動工具</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="celrik-tool" class="lightbox-shell" data-lang="zh-hant">
+          <div class="pegbar">
+            <div class="pegbar__meta">
+              <span class="pegbar__title">12 格背光賽璐珞翻頁光桌</span>
+              <span class="pill pill--frame tabular" data-role="frame-badge">F 01/06 · 12fps</span>
+              <span class="pill pill--local">LOCAL GIF89a</span>
+            </div>
+            <div class="pegbar__actions">
+              <button type="button" class="btn btn--sm btn--peg" data-role="reset-btn">重設範例</button>
+            </div>
+            <div class="pegbar__holes" aria-hidden="true">
+              <span class="pegbar__pin"></span>
+              <span class="pegbar__slot"></span>
+              <span class="pegbar__pin"></span>
+            </div>
+          </div>
+
+          <div class="tool-strip">
+            <div class="tool-group" role="group" aria-label="筆具">
+              <button type="button" class="chip-btn is-active" data-tool="pen" aria-pressed="true">鋼筆</button>
+              <button type="button" class="chip-btn" data-tool="eraser" aria-pressed="false">橡皮擦</button>
+              <button type="button" class="chip-btn" data-role="undo-btn" disabled>復原</button>
+              <button type="button" class="chip-btn" data-role="clear-btn">清除</button>
+            </div>
+
+            <div class="tool-group">
+              <button type="button" class="chip-btn is-active" data-role="onion-btn" aria-pressed="true">
+                <span class="onion-dots" aria-hidden="true"><span class="onion-dot onion-dot--prev"></span><span class="onion-dot onion-dot--next"></span></span>
+                <span data-role="onion-text">洋蔥皮 開</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="tool-strip">
+            <div class="swatch-row" role="group" aria-label="Ink palette">
+              <button type="button" class="swatch-btn is-active" data-color="#1E242B" style="background:#1E242B" aria-label="Sumi Ink" aria-pressed="true"></button>
+              <button type="button" class="swatch-btn" data-color="#D93B30" style="background:#D93B30" aria-label="Vermilion" aria-pressed="false"></button>
+              <button type="button" class="swatch-btn" data-color="#E5484D" style="background:#E5484D" aria-label="Coral" aria-pressed="false"></button>
+              <button type="button" class="swatch-btn" data-color="#2563EB" style="background:#2563EB" aria-label="Cobalt" aria-pressed="false"></button>
+              <button type="button" class="swatch-btn" data-color="#0D9488" style="background:#0D9488" aria-label="Teal" aria-pressed="false"></button>
+              <button type="button" class="swatch-btn" data-color="#D97706" style="background:#D97706" aria-label="Amber" aria-pressed="false"></button>
+              <button type="button" class="swatch-btn" data-color="#7C3AED" style="background:#7C3AED" aria-label="Violet" aria-pressed="false"></button>
+              <button type="button" class="swatch-btn" data-color="#16A34A" style="background:#16A34A" aria-label="Pine" aria-pressed="false"></button>
+            </div>
+
+            <div class="tool-group" role="group" aria-label="Stroke width">
+              <button type="button" class="size-btn" data-size="3" aria-label="3px" aria-pressed="false"><span class="size-dot" style="width:4px;height:4px"></span></button>
+              <button type="button" class="size-btn is-active" data-size="7" aria-label="7px" aria-pressed="true"><span class="size-dot" style="width:8px;height:8px"></span></button>
+              <button type="button" class="size-btn" data-size="14" aria-label="14px" aria-pressed="false"><span class="size-dot" style="width:13px;height:13px"></span></button>
+            </div>
+
+            <div class="tool-group" role="group" aria-label="導引">
+              <span class="tool-label">導引</span>
+              <button type="button" class="chip-btn is-active" data-guide="bounce" aria-pressed="true">彈跳球</button>
+              <button type="button" class="chip-btn" data-guide="walk" aria-pressed="false">走路</button>
+              <button type="button" class="chip-btn" data-guide="none" aria-pressed="false">關閉</button>
+            </div>
+          </div>
+
+          <div class="lightbox-stage">
+            <div class="paper-frame">
+              <canvas class="celrik-canvas" data-role="draw-canvas" width="420" height="420" aria-label="Celrik 12 格網頁洋蔥皮翻頁動畫 GIF 工具"></canvas>
+              <span class="canvas-status tabular" data-role="canvas-status">LIGHT-TABLE READY</span>
+            </div>
+          </div>
+
+          <div class="filmstrip-panel">
+            <div class="filmstrip-head">
+              <div class="playback-controls">
+                <button type="button" class="btn btn--sm btn--vermilion" data-role="play-btn" aria-pressed="false">播放</button>
+                <button type="button" class="fps-pill" data-fps="6" aria-pressed="false">6fps</button>
+                <button type="button" class="fps-pill" data-fps="8" aria-pressed="false">8fps</button>
+                <button type="button" class="fps-pill is-active" data-fps="12" aria-pressed="true">12fps</button>
+                <button type="button" class="fps-pill" data-fps="15" aria-pressed="false">15fps</button>
+              </div>
+              <div class="frame-actions">
+                <button type="button" class="btn btn--sm btn--peg" data-role="add-frame-btn">+ 新增格</button>
+                <button type="button" class="btn btn--sm btn--peg" data-role="dup-frame-btn">複製</button>
+                <button type="button" class="btn btn--sm btn--peg" data-role="del-frame-btn">刪除</button>
+              </div>
+            </div>
+            <div class="filmstrip-rail" data-role="filmstrip-rail" role="list" aria-label="Flipbook frames"></div>
+          </div>
+
+          <div class="dock-bar">
+            <p class="dock-hint">直接在背光畫紙繪製筆觸，搭配紅藍洋蔥皮與最多 12 格膠捲時間軸，零上傳於本機下載無浮水印 GIF89a。</p>
+            <div class="dock-actions">
+              <button type="button" class="btn btn--vermilion" data-role="export-gif-btn">下載 GIF89a</button>
+            </div>
+          </div>
+
+          <div class="export-panel" data-role="export-panel" hidden aria-live="polite">
+            <div class="export-panel__grid">
+              <div class="export-panel__preview">
+                <img data-role="export-preview-img" src="/assets/screens/celrik-thumb.webp" alt="Exported flipbook GIF preview" width="112" height="112" />
+              </div>
+              <div class="export-panel__body">
+                <h3 class="export-panel__title" data-role="export-title"></h3>
+                <p class="export-panel__meta tabular" data-role="export-meta"></p>
+                <p class="export-panel__bridge">你的 12 格 GIF 已完成。在 iOS 或 Android 開啟 Celrik，離線享有單一作品最高 120 畫格、6 款描圖範本、5 種工具與 9:16 檢視表匯出。</p>
+                <div class="export-panel__actions">
+                  <button type="button" class="btn btn--sm btn--vermilion" data-role="redownload-gif-btn">再次下載</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Celrik 實機畫面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--5">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/celrik-s1.webp" alt="Celrik — 背光 2D 光桌、三孔定位尺與紅藍洋蔥皮透視" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">背光 2D 光桌、三孔定位尺與紅藍洋蔥皮透視</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/celrik-s2.webp" alt="Celrik — 放映室 6–24 fps 循環預覽與無浮水印 GIF89a 匯出" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">放映室 6–24 fps 循環預覽與無浮水印 GIF89a 匯出</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/celrik-s3.webp" alt="Celrik — 離線作品桌面、6 款描圖範本與三種畫布比例" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">離線作品桌面、6 款描圖範本與三種畫布比例</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/celrik-s4.webp" alt="Celrik — 筆刷與調色盤實驗室：5 種核心工具與 18 色票" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">筆刷與調色盤實驗室：5 種核心工具與 18 色票</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/celrik-s5.webp" alt="Celrik — 色覺友善琥珀／青綠洋蔥皮、暗房模式與 JSON 備份" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">色覺友善琥珀／青綠洋蔥皮、暗房模式與 JSON 備份</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">核心功能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>紅藍與色覺友善洋蔥皮及 6 款範本</h3>
+            <p>以珊瑚紅顯示前一格、鈷藍顯示後一格（支援琥珀／青綠切換），搭配 6 款匯出時自動隱藏的描圖範本立即開畫。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>60fps 向量光桌與 5 種核心工具</h3>
+            <p>提供鋼筆、鉛筆、麥克筆、橡皮擦與區域填色、18 色精選色票、30 步以上復原重做、1:1／4:5／16:9 比例與暗房光桌模式。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>本機無浮水印 GIF89a 與 9:16 檢視表</h3>
+            <p>支援 6–24 fps 循環與來回播放膠捲時間軸、純本機無浮水印 GIF89a、9:16 六格賽璐珞檢視表 PNG 與 JSON 備份還原。</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/clovri/zh-hant/">
+            <span class="v3-next-link__label">下一款 App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/clovri-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Clovri</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/celrik/privacy/">隱私權政策</a>
+            <a href="/celrik/support/">支援</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Celrik · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">背光賽璐珞 2D 洋蔥皮翻頁動畫、6 款描圖範本與無浮水印 GIF。</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/zh-hant/">工作室首頁</a>
+          <a href="/celrik/privacy/">隱私權政策</a>
+          <a href="/celrik/support/">支援</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>語言</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="切換語言">
+          <a href="/celrik/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/celrik/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/celrik/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/celrik/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/celrik/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <span class="is-active" aria-current="page" data-lang-current="zh-hant">繁體中文</span>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/celrik/celrik-engine.js"></script>
+  <script src="/celrik/celrik-ui.js"></script>
+</body>
+</html>

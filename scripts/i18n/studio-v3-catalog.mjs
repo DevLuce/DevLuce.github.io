@@ -7,18 +7,19 @@ export const SCREEN_MANIFEST = JSON.parse(
   fs.readFileSync(path.join(__dirname, "screen-manifest.json"), "utf8")
 );
 
-export const HERO_FEATURED_SLUGS = ["clovri", "skuro", "reelyn", "notegrand", "retrohue"];
+export const HERO_FEATURED_SLUGS = ["celrik", "clovri", "skuro", "reelyn", "retrohue"];
 
 export const BENTO_FLAGSHIP_SLUGS = [
+  "celrik",
   "clovri",
   "skuro",
-  "reelyn",
   "retrohue",
+  "reelyn",
   "notegrand",
-  "akefuda",
 ];
 
 export const WORKBENCH_TOOL_SLUGS = [
+  "celrik",
   "clovri",
   "skuro",
   "reelyn",
@@ -35,6 +36,7 @@ export const WORKBENCH_TOOL_SLUGS = [
 ];
 
 export const STUDIO_ORDER_SLUGS = [
+  "celrik",
   "clovri",
   "skuro",
   "reelyn",
@@ -58,6 +60,22 @@ export const STUDIO_ORDER_SLUGS = [
 
 /** Per-app signature visual tokens & structural metadata (exact spec §5-1) */
 export const APP_V3_META = {
+  celrik: {
+    name: "Celrik",
+    catGroup: "utilities",
+    hasTool: true,
+    wideWorkbench: false,
+    workbenchTheme: "light",
+    bg: "#F7F6F2",
+    surface: "#FCFBF7",
+    accent: "#D93B30",
+    accentInk: "#FFFFFF",
+    ink: "#1A1F25",
+    inkMuted: "#59626D",
+    isDark: false,
+    bentoSpan: "7",
+    status: "testflight",
+  },
   clovri: {
     name: "Clovri",
     catGroup: "games",
@@ -71,7 +89,7 @@ export const APP_V3_META = {
     ink: "#2A1E14",
     inkMuted: "#5E4937",
     isDark: false,
-    bentoSpan: "7",
+    bentoSpan: "5",
     status: "testflight",
   },
   skuro: {
@@ -103,7 +121,7 @@ export const APP_V3_META = {
     ink: "#F5F2EB",
     inkMuted: "#B2CEDB",
     isDark: true,
-    bentoSpan: "5",
+    bentoSpan: "6",
     status: "testflight",
   },
   notegrand: {
@@ -368,11 +386,11 @@ export const STUDIO_UI = {
     indexTitle: "Studio Index",
     indexPreviewHint: "Hover or focus an app to preview its screen",
     filterAria: "Filter apps by category",
-    filterAll: "All (19)",
-    filterTools: "Web Tools (13)",
+    filterAll: "All (20)",
+    filterTools: "Web Tools (14)",
     filterGames: "Games (9)",
-    filterUtil: "Utilities & Study (10)",
-    filterCount: "Showing {n} of 19",
+    filterUtil: "Utilities & Study (11)",
+    filterCount: "Showing {n} of 20",
     tagWebTool: "Web Tool",
     tagGame: "Game",
     tagStudy: "Study",
@@ -422,11 +440,11 @@ export const STUDIO_UI = {
     indexTitle: "스튜디오 전체 인덱스",
     indexPreviewHint: "항목에 마우스를 올리면 실제 앱 화면이 표시됩니다",
     filterAria: "카테고리별 앱 필터",
-    filterAll: "전체 (19)",
-    filterTools: "웹 도구 (13)",
+    filterAll: "전체 (20)",
+    filterTools: "웹 도구 (14)",
     filterGames: "게임 (9)",
-    filterUtil: "유틸리티·학습 (10)",
-    filterCount: "19개 중 {n}개 표시",
+    filterUtil: "유틸리티·학습 (11)",
+    filterCount: "20개 중 {n}개 표시",
     tagWebTool: "웹 도구",
     tagGame: "게임",
     tagStudy: "학습",
@@ -476,11 +494,11 @@ export const STUDIO_UI = {
     indexTitle: "スタジオ全一覧",
     indexPreviewHint: "項目にカーソルを合わせると実画面を表示します",
     filterAria: "カテゴリーで絞り込み",
-    filterAll: "すべて (19)",
-    filterTools: "Webツール (13)",
+    filterAll: "すべて (20)",
+    filterTools: "Webツール (14)",
     filterGames: "ゲーム (9)",
-    filterUtil: "ツール・学習 (10)",
-    filterCount: "全19件中 {n}件表示",
+    filterUtil: "ツール・学習 (11)",
+    filterCount: "全20件中 {n}件表示",
     tagWebTool: "Webツール",
     tagGame: "ゲーム",
     tagStudy: "学習",
@@ -530,11 +548,11 @@ export const STUDIO_UI = {
     indexTitle: "Índice del estudio",
     indexPreviewHint: "Pasa el cursor sobre una app para ver su pantalla",
     filterAria: "Filtrar apps por categoría",
-    filterAll: "Todas (19)",
-    filterTools: "Web Tools (13)",
+    filterAll: "Todas (20)",
+    filterTools: "Web Tools (14)",
     filterGames: "Juegos (9)",
-    filterUtil: "Utilidades y Estudio (10)",
-    filterCount: "{n} de 19 apps",
+    filterUtil: "Utilidades y Estudio (11)",
+    filterCount: "{n} de 20 apps",
     tagWebTool: "Herramienta web",
     tagGame: "Juego",
     tagStudy: "Estudio",
@@ -584,11 +602,11 @@ export const STUDIO_UI = {
     indexTitle: "Studio-Index",
     indexPreviewHint: "Zeile fokussieren oder hovern für die echte Bildschirmvorschau",
     filterAria: "Apps nach Kategorie filtern",
-    filterAll: "Alle (19)",
-    filterTools: "Web-Tools (13)",
+    filterAll: "Alle (20)",
+    filterTools: "Web-Tools (14)",
     filterGames: "Spiele (9)",
-    filterUtil: "Tools & Lernen (10)",
-    filterCount: "{n} von 19 Apps",
+    filterUtil: "Tools & Lernen (11)",
+    filterCount: "{n} von 20 Apps",
     tagWebTool: "Web-Tool",
     tagGame: "Spiel",
     tagStudy: "Lernen",
@@ -638,11 +656,11 @@ export const STUDIO_UI = {
     indexTitle: "工作室完整索引",
     indexPreviewHint: "游標移至項目即可預覽實機介面",
     filterAria: "依分類篩選 App",
-    filterAll: "全部 (19)",
-    filterTools: "網頁工具 (13)",
+    filterAll: "全部 (20)",
+    filterTools: "網頁工具 (14)",
     filterGames: "遊戲 (9)",
-    filterUtil: "工具與學習 (10)",
-    filterCount: "顯示 {n} / 19 款",
+    filterUtil: "工具與學習 (11)",
+    filterCount: "顯示 {n} / 20 款",
     tagWebTool: "網頁工具",
     tagGame: "遊戲",
     tagStudy: "學習",
@@ -681,6 +699,110 @@ export const STUDIO_UI = {
  * - features: 3 concise [title, body] highlights for Band D
  */
 export const APP_V3_COPY = {
+  celrik: {
+    en: {
+      short: "2D onion-skin flipbook light-table with 6 tracing guides & clean GIFs.",
+      toolLine: "12-frame HTML5 Canvas onion-skin flipbook & local GIF89a exporter.",
+      heroLead: "Animate frame by frame on a sunlit 2D light-table with coral-cobalt onion-skin, 6 built-in tracing guides, and watermark-less offline GIF export.",
+      captions: [
+        "Illuminated 2D light-table, 3-hole pegbar & red-blue onion-skin",
+        "Screening theater, 6–24 fps loop playback & watermark-less GIF89a",
+        "Offline Project Desk with 6 built-in tracing starters & 3 ratios",
+        "Brush & Palette Lab with 5 studio tools & 18 curated colors",
+        "Studio Settings with colorblind amber/teal onion-skin & JSON backup",
+      ],
+      features: [
+        ["Color-Coded Onion-Skin & 6 Tracing Guides", "See previous frames in coral red and next frames in cobalt blue—or colorblind-safe amber/teal—while tracing 6 normalized templates that hide automatically on export."],
+        ["60fps Vector Light-Table & 5 Studio Tools", "Sketch smooth Bezier strokes with Pen, Pencil, Marker, Eraser, and Area Fill across 1:1, 4:5, or 16:9 ratios, 18 curated colors, 30+ Undo steps, and Dark Booth mode."],
+        ["Clean Local GIF89a & 9:16 Contact Sheets", "Scrub your sprocket filmstrip at 6–24 fps in Loop or Ping-Pong mode, export permanent zero-watermark GIFs and 9:16 6-frame contact sheets, and back up locally as JSON."],
+      ],
+    },
+    ko: {
+      short: "발광 라이트박스 2D 어니언스킨 플립북과 6종 트레이싱, 무워터마크 GIF.",
+      toolLine: "12프레임 HTML5 Canvas 어니언스킨 플립북 & 로컬 GIF89a 즉시 저장.",
+      heroLead: "레드·블루 어니언스킨, 6종 트레이싱 가이드, 6~24fps 필름스트립으로 워터마크 없는 2D 플립북 애니메이션 GIF를 오프라인에서 완성합니다.",
+      captions: [
+        "발광 라이트테이블·3홀 페그바 & 레드·블루 어니언스킨",
+        "스프로킷 상영관·6~24fps 루프 재생 & 무워터마크 GIF89a",
+        "6종 트레이싱 스타터 & 1:1·4:5·16:9 프로젝트 데스크",
+        "5가지 제도 도구 & 18색 팔레트 브러시 랩",
+        "색약 친화 앰버/틸 어니언스킨·암실 모드 & JSON 백업",
+      ],
+      features: [
+        ["레드·블루·색약 친화 어니언스킨 & 6종 트레이싱", "이전 프레임은 코랄 레드, 다음 프레임은 코발트 블루(또는 색약 친화 앰버/틸)로 투과하고, 내보내기 시 자동 숨겨지는 6종 트레이싱 가이드로 바로 시작합니다."],
+        ["60fps 벡터 라이트테이블 & 5가지 제도 도구", "펜·연필·마커·지우개·영역 채우기 5도구와 18색 팔레트, 30단계+ Undo/Redo, 1:1·4:5·16:9 비율, 라이트테이블·암실 모드를 오프라인으로 지원합니다."],
+        ["영구 무워터마크 GIF & 9:16 6컷 컨택트 시트", "하단 필름스트립에서 6~24fps 루프·핑퐁을 확인하고 기기 내 로컬 인코딩으로 무워터마크 GIF89a, 9:16 6컷 시트 PNG, JSON 백업을 저장합니다."],
+      ],
+    },
+    ja: {
+      short: "光るライトテーブルで描く2Dパラパラ漫画・赤青オニオンスキン＆GIF。",
+      toolLine: "12フレームHTML5 Canvasオニオンスキン作画＆ローカルGIF89a書き出し。",
+      heroLead: "赤青オニオンスキン、6種のトレース見本、6〜24fpsフィルムストリップで、透かしなしの2Dパラパラ漫画GIFをオフラインで書き出せます。",
+      captions: [
+        "光るライトテーブル・3穴タップ＆赤青オニオンスキン",
+        "映写プレビュー・6〜24fps再生＆透かしなしGIF89a出力",
+        "6種トレース見本＆1:1・4:5・16:9プロジェクトデスク",
+        "5種スタジオツール＆18色パレット・ブラシラボ",
+        "色覚配慮アンバー／ティール設定＆ローカルJSONバックアップ",
+      ],
+      features: [
+        ["赤青・色覚配慮オニオンスキン＆6種トレース見本", "前後フレームをコーラルレッド／コバルトブルー（色覚配慮アンバー／ティール切替可）で透視し、書き出し時に自動非表示となる6種見本を収録。"],
+        ["60fpsベクターライトテーブル＆5種ツール", "ペン・鉛筆・マーカー・消しゴム・塗りつぶしと18色パレット、30段階以上のやり直し、3種類の画面比率、暗室ライトボックスに対応します。"],
+        ["透かしなしローカルGIF＆9:16シート", "6〜24fpsのループ／ピンポン再生から端末内エンコードで透かしなしGIF89a、9:16 6コマシートPNG、ローカルJSONバックアップまで完結します。"],
+      ],
+    },
+    es: {
+      short: "Mesa de luz 2D flipbook con papel cebolla, 6 guías y GIF sin marca.",
+      toolLine: "Flipbook HTML5 Canvas de 12 cuadros con papel cebolla y salida GIF89a.",
+      heroLead: "Anima cuadro a cuadro sobre una mesa de luz 2D con papel cebolla rojo y azul, 6 plantillas de calco y exportación GIF limpia sin marcas de agua.",
+      captions: [
+        "Mesa de luz 2D, regleta de 3 pines y papel cebolla rojo-azul",
+        "Sala de proyección, bucle 6–24 fps y GIF89a sin marca",
+        "Escritorio offline con 6 guías de calco y 3 proporciones",
+        "Laboratorio de pinceles con 5 herramientas y 18 colores",
+        "Ajustes con papel cebolla ámbar/turquesa y respaldo JSON",
+      ],
+      features: [
+        ["Papel cebolla por colores y 6 guías de calco", "Observa cuadros anteriores en rojo coral y siguientes en azul cobalto —o ámbar/turquesa apto para daltonismo— con 6 guías que se ocultan al exportar."],
+        ["Mesa de luz vectorial a 60 fps y 5 herramientas", "Dibuja trazos suaves con pluma, lápiz, marcador, borrador y relleno en formatos 1:1, 4:5 o 16:9, paleta de 18 colores, 30+ deshacer y Cabina Oscura."],
+        ["GIF89a local limpio y hojas de contacto 9:16", "Controla tu tira de película de 6 a 24 fps en bucle o ping-pong y exporta GIF sin marcas de agua, hojas 9:16 de 6 cuadros y copias JSON locales."],
+      ],
+    },
+    de: {
+      short: "2D-Daumenkino-Leuchttisch mit Zwiebelschale, 6 Vorlagen & sauberem GIF.",
+      toolLine: "12-Frames-HTML5-Canvas-Daumenkino mit Zwiebelschale & lokalem GIF89a.",
+      heroLead: "Zeichne 2D-Daumenkinos Bild für Bild am Leuchttisch mit Rot-Blau-Zwiebelschale, 6 Durchpaus-Vorlagen und lokalem GIF-Export ohne Wasserzeichen.",
+      captions: [
+        "Beleuchteter 2D-Leuchttisch, 3-Loch-Leiste & Rot-Blau-Zwiebelschale",
+        "Vorführraum, 6–24-fps-Wiedergabe & sauberer GIF89a-Export",
+        "Offline-Schreibtisch mit 6 Durchpaus-Vorlagen & 3 Formaten",
+        "Pinsel- & Farben-Labor mit 5 Werkzeugen & 18 Farben",
+        "Einstellungen mit Bernstein/Petrol-Zwiebelschale & JSON-Backup",
+      ],
+      features: [
+        ["Farbcodierte Zwiebelschale & 6 Vorlagen", "Sieh vorherige Bilder in Korallenrot und nächste in Kobaltblau – oder farbenblindfreundlich in Bernstein/Petrol – mit 6 beim Export unsichtbaren Vorlagen."],
+        ["60-fps-Vektor-Leuchttisch & 5 Werkzeuge", "Zeichne weiche Bézier-Linien mit Stift, Bleistift, Marker, Radierer und Füllung in 1:1, 4:5 oder 16:9, 18 Farben, 30+ Rückgängig und Dunkelkabine."],
+        ["Lokales GIF89a & 9:16-Kontaktbögen", "Steuere den Filmstreifen von 6 bis 24 fps in Loop oder Ping-Pong und speichere wasserzeichenfreie GIFs, 9:16-Kontaktbögen und lokale JSON-Backups."],
+      ],
+    },
+    "zh-hant": {
+      short: "背光賽璐珞 2D 洋蔥皮翻頁動畫、6 款描圖範本與無浮水印 GIF。",
+      toolLine: "12 格 HTML5 Canvas 洋蔥皮翻頁動畫與本機無浮水印 GIF89a 匯出。",
+      heroLead: "在背光賽璐珞光桌上搭配紅藍洋蔥皮透視、6 款描圖範本與 6–24 fps 膠捲時間軸，於本機離線匯出無浮水印動態 GIF。",
+      captions: [
+        "背光 2D 光桌、三孔定位尺與紅藍洋蔥皮透視",
+        "放映室 6–24 fps 循環預覽與無浮水印 GIF89a 匯出",
+        "離線作品桌面、6 款描圖範本與三種畫布比例",
+        "筆刷與調色盤實驗室：5 種核心工具與 18 色票",
+        "色覺友善琥珀／青綠洋蔥皮、暗房模式與 JSON 備份",
+      ],
+      features: [
+        ["紅藍與色覺友善洋蔥皮及 6 款範本", "以珊瑚紅顯示前一格、鈷藍顯示後一格（支援琥珀／青綠切換），搭配 6 款匯出時自動隱藏的描圖範本立即開畫。"],
+        ["60fps 向量光桌與 5 種核心工具", "提供鋼筆、鉛筆、麥克筆、橡皮擦與區域填色、18 色精選色票、30 步以上復原重做、1:1／4:5／16:9 比例與暗房光桌模式。"],
+        ["本機無浮水印 GIF89a 與 9:16 檢視表", "支援 6–24 fps 循環與來回播放膠捲時間軸、純本機無浮水印 GIF89a、9:16 六格賽璐珞檢視表 PNG 與 JSON 備份還原。"],
+      ],
+    },
+  },
   clovri: {
     en: {
       short: "One-hand portrait pocket island farm, tile expansion & 6 animal villagers.",

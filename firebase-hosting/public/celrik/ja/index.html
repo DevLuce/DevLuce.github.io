@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Celrik — 2Dオニオンスキン・パラパラ漫画＆12フレームGIFツール</title>
+  <meta name="description" content="ブラウザ上で赤青オニオンスキンを使い12フレームのパラパラ漫画を描いて透かしなしGIFを保存。アプリ版は6種トレース見本と9:16シートをオフライン対応。" />
+  <meta name="theme-color" content="#F7F6F2" />
+  <link rel="canonical" href="https://devluce-studio.web.app/celrik/ja/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/celrik/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/celrik/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/celrik/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/celrik/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/celrik/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/celrik/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/celrik/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Celrik — 2Dオニオンスキン・パラパラ漫画＆12フレームGIFツール" />
+  <meta property="og:description" content="光るライトテーブルHTML5 Canvasで赤青オニオンスキン付き12フレーム作画を行い、透かしなしGIF89aを端末内で書き出せます。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/celrik/ja/" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/celrik.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Celrik — 2Dオニオンスキン・パラパラ漫画＆12フレームGIFツール" />
+  <meta name="twitter:description" content="ブラウザ上で赤青オニオンスキンを使い12フレームのパラパラ漫画を描いて透かしなしGIFを保存。アプリ版は6種トレース見本と9:16シートをオフライン対応。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/celrik.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" />
+  <link rel="stylesheet" href="/celrik/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/celrik/#app",
+      "name": "Celrik — パラパラ漫画・2Dアニメ作成",
+      "alternateName": "Celrik: 2D Flipbook Animation",
+      "operatingSystem": "iOS, Android",
+      "applicationCategory": "DesignApplication",
+      "url": "https://devluce-studio.web.app/celrik/ja/",
+      "image": "https://devluce-studio.web.app/assets/icons/celrik.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Celrik（com.devluce.celrik）は、光るライトテーブルと3穴アルミタップを再現したオフライン2Dオニオンスキン・パラパラ漫画スタジオアプリ（iOS・Android）です。ログイン不要で起動1秒からキャンバスに入り、5ツール・18色パレット・30段階以上のやり直し・3比率で60fpsベクター作画が可能。赤青および色覚配慮アンバー／ティールのオニオンスキン、6種トレース見本、6〜24fps再生、透かしなしローカルGIF＆9:16シート出力、ローカルJSONバックアップに対応しています。"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/celrik/#webtool",
+      "name": "Celrik 12フレーム・ブラウザ・パラパラ漫画GIFツール",
+      "url": "https://devluce-studio.web.app/celrik/ja/",
+      "applicationCategory": "DesignApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Client-side 12-frame HTML5 Canvas flipbook drawing with coral-cobalt onion-skin toggle and 6-15 fps loop playback",
+        "2 built-in tracing guides (Bouncing Ball and Walk Cycle) excluded automatically on export",
+        "Instant on-device watermark-less GIF89a LZW encoding with zero server uploads",
+        "6-language support (en, ko, ja, es, de, zh-Hant) with zero login required"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="celrik">
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ja/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/celrik-192.png" alt="" width="192" height="192" />
+          <span>Celrik</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Celrik navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Webツール</a>
+        <a class="v3-nav__link" href="#screens">画面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">主な機能</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/celrik/support/">サポート</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="ライトテーブル／暗室モード切替" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="celrik">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/celrik-192.png" alt="Celrik app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Celrik</h1>
+          <p class="v3-app-hero__lead">赤青オニオンスキン、6種のトレース見本、6〜24fpsフィルムストリップで、透かしなしの2Dパラパラ漫画GIFをオフラインで書き出せます。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Webツールを開く</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/celrik/support/">TestFlight・サポート</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6言語</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/celrik-s1.webp" alt="Celrik main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">インタラクティブWebツール</h2>
+        </div>
+        <div class="v3-workbench-frame">
+<div id="celrik-tool" class="lightbox-shell" data-lang="ja">
+          <div class="pegbar">
+            <div class="pegbar__meta">
+              <span class="pegbar__title">12フレーム・ライトテーブル作画</span>
+              <span class="pill pill--frame tabular" data-role="frame-badge">F 01/06 · 12fps</span>
+              <span class="pill pill--local">LOCAL GIF89a</span>
+            </div>
+            <div class="pegbar__actions">
+              <button type="button" class="btn btn--sm btn--peg" data-role="reset-btn">見本を戻す</button>
+            </div>
+            <div class="pegbar__holes" aria-hidden="true">
+              <span class="pegbar__pin"></span>
+              <span class="pegbar__slot"></span>
+              <span class="pegbar__pin"></span>
+            </div>
+          </div>
+
+          <div class="tool-strip">
+            <div class="tool-group" role="group" aria-label="ツール">
+              <button type="button" class="chip-btn is-active" data-tool="pen" aria-pressed="true">ペン</button>
+              <button type="button" class="chip-btn" data-tool="eraser" aria-pressed="false">消しゴム</button>
+              <button type="button" class="chip-btn" data-role="undo-btn" disabled>戻す</button>
+              <button type="button" class="chip-btn" data-role="clear-btn">消去</button>
+            </div>
+
+            <div class="tool-group">
+              <button type="button" class="chip-btn is-active" data-role="onion-btn" aria-pressed="true">
+                <span class="onion-dots" aria-hidden="true"><span class="onion-dot onion-dot--prev"></span><span class="onion-dot onion-dot--next"></span></span>
+                <span data-role="onion-text">オニオンスキン ON</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="tool-strip">
+            <div class="swatch-row" role="group" aria-label="Ink palette">
+              <button type="button" class="swatch-btn is-active" data-color="#1E242B" style="background:#1E242B" aria-label="Sumi Ink" aria-pressed="true"></button>
+              <button type="button" class="swatch-btn" data-color="#D93B30" style="background:#D93B30" aria-label="Vermilion" aria-pressed="false"></button>
+              <button type="button" class="swatch-btn" data-color="#E5484D" style="background:#E5484D" aria-label="Coral" aria-pressed="false"></button>
+              <button type="button" class="swatch-btn" data-color="#2563EB" style="background:#2563EB" aria-label="Cobalt" aria-pressed="false"></button>
+              <button type="button" class="swatch-btn" data-color="#0D9488" style="background:#0D9488" aria-label="Teal" aria-pressed="false"></button>
+              <button type="button" class="swatch-btn" data-color="#D97706" style="background:#D97706" aria-label="Amber" aria-pressed="false"></button>
+              <button type="button" class="swatch-btn" data-color="#7C3AED" style="background:#7C3AED" aria-label="Violet" aria-pressed="false"></button>
+              <button type="button" class="swatch-btn" data-color="#16A34A" style="background:#16A34A" aria-label="Pine" aria-pressed="false"></button>
+            </div>
+
+            <div class="tool-group" role="group" aria-label="Stroke width">
+              <button type="button" class="size-btn" data-size="3" aria-label="3px" aria-pressed="false"><span class="size-dot" style="width:4px;height:4px"></span></button>
+              <button type="button" class="size-btn is-active" data-size="7" aria-label="7px" aria-pressed="true"><span class="size-dot" style="width:8px;height:8px"></span></button>
+              <button type="button" class="size-btn" data-size="14" aria-label="14px" aria-pressed="false"><span class="size-dot" style="width:13px;height:13px"></span></button>
+            </div>
+
+            <div class="tool-group" role="group" aria-label="見本">
+              <span class="tool-label">見本</span>
+              <button type="button" class="chip-btn is-active" data-guide="bounce" aria-pressed="true">ボール</button>
+              <button type="button" class="chip-btn" data-guide="walk" aria-pressed="false">歩き</button>
+              <button type="button" class="chip-btn" data-guide="none" aria-pressed="false">オフ</button>
+            </div>
+          </div>
+
+          <div class="lightbox-stage">
+            <div class="paper-frame">
+              <canvas class="celrik-canvas" data-role="draw-canvas" width="420" height="420" aria-label="Celrik 12フレーム・ブラウザ・パラパラ漫画GIFツール"></canvas>
+              <span class="canvas-status tabular" data-role="canvas-status">LIGHT-TABLE READY</span>
+            </div>
+          </div>
+
+          <div class="filmstrip-panel">
+            <div class="filmstrip-head">
+              <div class="playback-controls">
+                <button type="button" class="btn btn--sm btn--vermilion" data-role="play-btn" aria-pressed="false">再生</button>
+                <button type="button" class="fps-pill" data-fps="6" aria-pressed="false">6fps</button>
+                <button type="button" class="fps-pill" data-fps="8" aria-pressed="false">8fps</button>
+                <button type="button" class="fps-pill is-active" data-fps="12" aria-pressed="true">12fps</button>
+                <button type="button" class="fps-pill" data-fps="15" aria-pressed="false">15fps</button>
+              </div>
+              <div class="frame-actions">
+                <button type="button" class="btn btn--sm btn--peg" data-role="add-frame-btn">+ コマ追加</button>
+                <button type="button" class="btn btn--sm btn--peg" data-role="dup-frame-btn">複製</button>
+                <button type="button" class="btn btn--sm btn--peg" data-role="del-frame-btn">削除</button>
+              </div>
+            </div>
+            <div class="filmstrip-rail" data-role="filmstrip-rail" role="list" aria-label="Flipbook frames"></div>
+          </div>
+
+          <div class="dock-bar">
+            <p class="dock-hint">光る作画紙に直接描き、赤青オニオンスキンと最大12コマのフィルムストリップで透かしなしGIF89aをブラウザ内で書き出せます。</p>
+            <div class="dock-actions">
+              <button type="button" class="btn btn--vermilion" data-role="export-gif-btn">GIF89aを保存</button>
+            </div>
+          </div>
+
+          <div class="export-panel" data-role="export-panel" hidden aria-live="polite">
+            <div class="export-panel__grid">
+              <div class="export-panel__preview">
+                <img data-role="export-preview-img" src="/assets/screens/celrik-thumb.webp" alt="Exported flipbook GIF preview" width="112" height="112" />
+              </div>
+              <div class="export-panel__body">
+                <h3 class="export-panel__title" data-role="export-title"></h3>
+                <p class="export-panel__meta tabular" data-role="export-meta"></p>
+                <p class="export-panel__bridge">12フレームのGIFが完成しました。Celrik アプリなら最大120フレーム、全6種のトレース見本、5種ツール、9:16コンタクトシート、オフライン保存に対応します。</p>
+                <div class="export-panel__actions">
+                  <button type="button" class="btn btn--sm btn--vermilion" data-role="redownload-gif-btn">もう一度保存</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Celrik の実画面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--5">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/celrik-s1.webp" alt="Celrik — 光るライトテーブル・3穴タップ＆赤青オニオンスキン" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">光るライトテーブル・3穴タップ＆赤青オニオンスキン</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/celrik-s2.webp" alt="Celrik — 映写プレビュー・6〜24fps再生＆透かしなしGIF89a出力" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">映写プレビュー・6〜24fps再生＆透かしなしGIF89a出力</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/celrik-s3.webp" alt="Celrik — 6種トレース見本＆1:1・4:5・16:9プロジェクトデスク" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">6種トレース見本＆1:1・4:5・16:9プロジェクトデスク</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/celrik-s4.webp" alt="Celrik — 5種スタジオツール＆18色パレット・ブラシラボ" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">5種スタジオツール＆18色パレット・ブラシラボ</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/celrik-s5.webp" alt="Celrik — 色覚配慮アンバー／ティール設定＆ローカルJSONバックアップ" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">色覚配慮アンバー／ティール設定＆ローカルJSONバックアップ</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">主な機能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>赤青・色覚配慮オニオンスキン＆6種トレース見本</h3>
+            <p>前後フレームをコーラルレッド／コバルトブルー（色覚配慮アンバー／ティール切替可）で透視し、書き出し時に自動非表示となる6種見本を収録。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>60fpsベクターライトテーブル＆5種ツール</h3>
+            <p>ペン・鉛筆・マーカー・消しゴム・塗りつぶしと18色パレット、30段階以上のやり直し、3種類の画面比率、暗室ライトボックスに対応します。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>透かしなしローカルGIF＆9:16シート</h3>
+            <p>6〜24fpsのループ／ピンポン再生から端末内エンコードで透かしなしGIF89a、9:16 6コマシートPNG、ローカルJSONバックアップまで完結します。</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/clovri/ja/">
+            <span class="v3-next-link__label">次のアプリ</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/clovri-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Clovri</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/celrik/privacy/">プライバシーポリシー</a>
+            <a href="/celrik/support/">サポート</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Celrik · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">光るライトテーブルで描く2Dパラパラ漫画・赤青オニオンスキン＆GIF。</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/ja/">スタジオハブ</a>
+          <a href="/celrik/privacy/">プライバシーポリシー</a>
+          <a href="/celrik/support/">サポート</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>言語</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="言語切替">
+          <a href="/celrik/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/celrik/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <span class="is-active" aria-current="page" data-lang-current="ja">日本語</span>
+          <a href="/celrik/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/celrik/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/celrik/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/celrik/celrik-engine.js"></script>
+  <script src="/celrik/celrik-ui.js"></script>
+</body>
+</html>

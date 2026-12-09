@@ -1,5 +1,5 @@
 export const SITE_ORIGIN = "https://devluce-studio.web.app";
-export const TODAY = "2026-12-08";
+export const TODAY = "2026-12-09";
 
 export const APP_SLUGS = [
   "swipeclean",
@@ -21,6 +21,7 @@ export const APP_SLUGS = [
   "reelyn",
   "skuro",
   "clovri",
+  "celrik",
 ];
 
 export const LANGS = [

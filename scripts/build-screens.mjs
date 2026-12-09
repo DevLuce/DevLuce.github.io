@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Converts real-device PNG captures for all 19 DevLuce Studio apps into lightweight WebP assets
+ * Converts real-device PNG captures for all 20 DevLuce Studio apps into lightweight WebP assets
  * under firebase-hosting/public/assets/screens/ (<100 KB each) and writes exact pixel dimensions
  * to scripts/i18n/screen-manifest.json for zero-CLS HTML rendering.
  * Pass `--only <slug>` to encode a single app and merge it into the existing screen-manifest.json.
@@ -16,6 +16,17 @@ const MANIFEST_PATH = path.join(REPO_ROOT, "scripts", "i18n", "screen-manifest.j
 const FACTORY = "/Users/devluce/.orca/bots/ceo/factory";
 
 const SOURCES = {
+  celrik: {
+    hasTool: true,
+    thumbCropRatio: 0.30,
+    screens: [
+      "projects/202612-app-21-flipbook/captures/store-raw/ios-69-en-s1.png",
+      "projects/202612-app-21-flipbook/captures/store-raw/ios-69-en-s2.png",
+      "projects/202612-app-21-flipbook/captures/store-raw/ios-69-en-s3.png",
+      "projects/202612-app-21-flipbook/captures/store-raw/ios-69-en-s4.png",
+      "projects/202612-app-21-flipbook/captures/store-raw/ios-69-en-s5.png",
+    ],
+  },
   clovri: {
     hasTool: true,
     thumbCropRatio: 0.24,

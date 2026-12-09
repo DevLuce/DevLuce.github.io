@@ -32,8 +32,17 @@
 }
 
 /* ============================================================
- * 19-APP SIGNATURE PALETTE MAP (exact spec §5-1)
+ * 20-APP SIGNATURE PALETTE MAP (exact spec §5-1)
  * ============================================================ */
+[data-app-skin="celrik"] {
+  --app-bg: #F7F6F2;
+  --app-surface: #FCFBF7;
+  --app-accent: #D93B30;
+  --app-accent-ink: #FFFFFF;
+  --app-ink: #1A1F25;
+  --app-ink-muted: #59626D;
+  --app-border: rgba(30, 36, 43, 0.14);
+}
 [data-app-skin="clovri"] {
   --app-bg: #F6EEDB;
   --app-surface: #FFF9EC;
@@ -723,6 +732,7 @@ body.v3-app-page main {
 .v3-workbench-frame .tide-shell,
 .v3-workbench-frame .darkroom-shell,
 .v3-workbench-frame .island-shell,
+.v3-workbench-frame .lightbox-shell,
 .v3-workbench-frame .parlor-shell,
 .v3-workbench-frame .vault-shell,
 .v3-workbench-frame .studio-shell,
@@ -749,6 +759,29 @@ body.v3-app-page main {
 
 .v3-filmstrip--4 {
   grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.v3-filmstrip--5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 18px;
+}
+
+@media (max-width: 1120px) {
+  .v3-filmstrip--5 {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 16px;
+    padding-bottom: 8px;
+    scrollbar-width: none;
+  }
+  .v3-filmstrip--5::-webkit-scrollbar {
+    display: none;
+  }
+  .v3-filmstrip--5 .v3-screen-card {
+    flex: 0 0 248px;
+    scroll-snap-align: start;
+  }
 }
 
 .v3-screen-card {
@@ -790,7 +823,8 @@ body.v3-app-page main {
 
 @media (max-width: 960px) {
   .v3-filmstrip,
-  .v3-filmstrip--4 {
+  .v3-filmstrip--4,
+  .v3-filmstrip--5 {
     display: flex;
     overflow-x: auto;
     scroll-snap-type: x mandatory;

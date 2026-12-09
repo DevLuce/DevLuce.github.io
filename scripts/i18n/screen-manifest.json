@@ -1,4 +1,44 @@
 {
+  "celrik": {
+    "screens": [
+      {
+        "src": "/assets/screens/celrik-s1.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 11780
+      },
+      {
+        "src": "/assets/screens/celrik-s2.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 14796
+      },
+      {
+        "src": "/assets/screens/celrik-s3.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 11878
+      },
+      {
+        "src": "/assets/screens/celrik-s4.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 23454
+      },
+      {
+        "src": "/assets/screens/celrik-s5.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 18338
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/celrik-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 2826
+    }
+  },
   "clovri": {
     "screens": [
       {
