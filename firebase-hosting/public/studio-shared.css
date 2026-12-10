@@ -32,8 +32,17 @@
 }
 
 /* ============================================================
- * 20-APP SIGNATURE PALETTE MAP (exact spec §5-1)
+ * 21-APP SIGNATURE PALETTE MAP (exact spec §5-1)
  * ============================================================ */
+[data-app-skin="lodara"] {
+  --app-bg: #15100D;
+  --app-surface: #221A15;
+  --app-accent: #FFB648;
+  --app-accent-ink: #1C1209;
+  --app-ink: #F2E8DA;
+  --app-ink-muted: #B8A693;
+  --app-border: rgba(242, 232, 218, 0.12);
+}
 [data-app-skin="celrik"] {
   --app-bg: #F7F6F2;
   --app-surface: #FCFBF7;

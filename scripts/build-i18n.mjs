@@ -42,6 +42,7 @@ import { renderReelyn } from "./i18n/apps-10.mjs";
 import { renderSkuro } from "./i18n/apps-11.mjs";
 import { renderClovri } from "./i18n/apps-12.mjs";
 import { renderCelrik } from "./i18n/apps-13.mjs";
+import { renderLodara, renderLodaraPolicy } from "./i18n/apps-14.mjs";
 
 const REPO_ROOT = process.cwd();
 const PUBLIC_ROOT = path.join(REPO_ROOT, "firebase-hosting", "public");
@@ -96,6 +97,17 @@ for (const [slug, renderer] of Object.entries(APP_RENDERERS)) {
     writeHtml(htmlRelPath(slug, lang.key), html);
     appCount++;
   }
+}
+
+// 2b. Lodara (#22) — standalone renderer: 6 landing pages + EN/KO privacy & support.
+// Rendered outside the v3 shell so the page loads no third-party fonts and keeps zero `offers`.
+for (const lang of LANGS) {
+  writeHtml(htmlRelPath("lodara", lang.key), renderLodara(lang.key));
+  appCount++;
+}
+for (const section of ["privacy", "support"]) {
+  writeHtml(`lodara/${section}/index.html`, renderLodaraPolicy(section, "en"));
+  writeHtml(`lodara/ko/${section}/index.html`, renderLodaraPolicy(section, "ko"));
 }
 
 // Helper: idempotently ensure /studio-lang.js (after hreflang), /studio-shared.css (after page CSS),
@@ -252,6 +264,7 @@ const POLICY_REPLACEMENTS = [
 
 let psCount = 0;
 for (const slug of APP_SLUGS) {
+  if (slug === "lodara") continue; // generated above by renderLodaraPolicy
   for (const section of ["privacy", "support"]) {
     for (const isKo of [false, true]) {
       const rel = isKo ? `${slug}/ko/${section}/index.html` : `${slug}/${section}/index.html`;

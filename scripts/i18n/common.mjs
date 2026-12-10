@@ -22,6 +22,7 @@ export const APP_SLUGS = [
   "skuro",
   "clovri",
   "celrik",
+  "lodara",
 ];
 
 export const LANGS = [

@@ -51,6 +51,7 @@ const APP_SLUGS = [
   "skuro",
   "clovri",
   "celrik",
+  "lodara",
 ];
 
 const LANG_SEGS = [
@@ -531,6 +532,7 @@ for (const file of htmlFiles) {
       val.startsWith("skuro://") ||
       val.startsWith("clovri://") ||
       val.startsWith("celrik://") ||
+      val.startsWith("lodara://") ||
       val.startsWith("#")
     ) {
       continue;

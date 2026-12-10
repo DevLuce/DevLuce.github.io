@@ -7,18 +7,19 @@ export const SCREEN_MANIFEST = JSON.parse(
   fs.readFileSync(path.join(__dirname, "screen-manifest.json"), "utf8")
 );
 
-export const HERO_FEATURED_SLUGS = ["celrik", "clovri", "skuro", "reelyn", "retrohue"];
+export const HERO_FEATURED_SLUGS = ["lodara", "celrik", "clovri", "skuro", "reelyn"];
 
 export const BENTO_FLAGSHIP_SLUGS = [
+  "lodara",
   "celrik",
   "clovri",
-  "skuro",
   "retrohue",
+  "skuro",
   "reelyn",
-  "notegrand",
 ];
 
 export const WORKBENCH_TOOL_SLUGS = [
+  "lodara",
   "celrik",
   "clovri",
   "skuro",
@@ -36,6 +37,7 @@ export const WORKBENCH_TOOL_SLUGS = [
 ];
 
 export const STUDIO_ORDER_SLUGS = [
+  "lodara",
   "celrik",
   "clovri",
   "skuro",
@@ -60,6 +62,23 @@ export const STUDIO_ORDER_SLUGS = [
 
 /** Per-app signature visual tokens & structural metadata (exact spec §5-1) */
 export const APP_V3_META = {
+  lodara: {
+    name: "Lodara",
+    catGroup: "games",
+    hasTool: true,
+    wideWorkbench: false,
+    workbenchTheme: "dark",
+    bg: "#15100D",
+    surface: "#221A15",
+    accent: "#FFB648",
+    accentInk: "#1C1209",
+    ink: "#F2E8DA",
+    inkMuted: "#B8A693",
+    isDark: true,
+    bentoSpan: "7",
+    status: "testflight",
+    noOffers: true,
+  },
   celrik: {
     name: "Celrik",
     catGroup: "utilities",
@@ -73,7 +92,7 @@ export const APP_V3_META = {
     ink: "#1A1F25",
     inkMuted: "#59626D",
     isDark: false,
-    bentoSpan: "7",
+    bentoSpan: "5",
     status: "testflight",
   },
   clovri: {
@@ -105,7 +124,7 @@ export const APP_V3_META = {
     ink: "#F2F5F8",
     inkMuted: "#9AA8B6",
     isDark: true,
-    bentoSpan: "5",
+    bentoSpan: "6",
     status: "testflight",
   },
   reelyn: {
@@ -386,11 +405,11 @@ export const STUDIO_UI = {
     indexTitle: "Studio Index",
     indexPreviewHint: "Hover or focus an app to preview its screen",
     filterAria: "Filter apps by category",
-    filterAll: "All (20)",
-    filterTools: "Web Tools (14)",
-    filterGames: "Games (9)",
+    filterAll: "All (21)",
+    filterTools: "Web Tools (15)",
+    filterGames: "Games (10)",
     filterUtil: "Utilities & Study (11)",
-    filterCount: "Showing {n} of 20",
+    filterCount: "Showing {n} of 21",
     tagWebTool: "Web Tool",
     tagGame: "Game",
     tagStudy: "Study",
@@ -440,11 +459,11 @@ export const STUDIO_UI = {
     indexTitle: "스튜디오 전체 인덱스",
     indexPreviewHint: "항목에 마우스를 올리면 실제 앱 화면이 표시됩니다",
     filterAria: "카테고리별 앱 필터",
-    filterAll: "전체 (20)",
-    filterTools: "웹 도구 (14)",
-    filterGames: "게임 (9)",
+    filterAll: "전체 (21)",
+    filterTools: "웹 도구 (15)",
+    filterGames: "게임 (10)",
     filterUtil: "유틸리티·학습 (11)",
-    filterCount: "20개 중 {n}개 표시",
+    filterCount: "21개 중 {n}개 표시",
     tagWebTool: "웹 도구",
     tagGame: "게임",
     tagStudy: "학습",
@@ -494,11 +513,11 @@ export const STUDIO_UI = {
     indexTitle: "スタジオ全一覧",
     indexPreviewHint: "項目にカーソルを合わせると実画面を表示します",
     filterAria: "カテゴリーで絞り込み",
-    filterAll: "すべて (20)",
-    filterTools: "Webツール (14)",
-    filterGames: "ゲーム (9)",
+    filterAll: "すべて (21)",
+    filterTools: "Webツール (15)",
+    filterGames: "ゲーム (10)",
     filterUtil: "ツール・学習 (11)",
-    filterCount: "全20件中 {n}件表示",
+    filterCount: "全21件中 {n}件表示",
     tagWebTool: "Webツール",
     tagGame: "ゲーム",
     tagStudy: "学習",
@@ -548,11 +567,11 @@ export const STUDIO_UI = {
     indexTitle: "Índice del estudio",
     indexPreviewHint: "Pasa el cursor sobre una app para ver su pantalla",
     filterAria: "Filtrar apps por categoría",
-    filterAll: "Todas (20)",
-    filterTools: "Web Tools (14)",
-    filterGames: "Juegos (9)",
+    filterAll: "Todas (21)",
+    filterTools: "Web Tools (15)",
+    filterGames: "Juegos (10)",
     filterUtil: "Utilidades y Estudio (11)",
-    filterCount: "{n} de 20 apps",
+    filterCount: "{n} de 21 apps",
     tagWebTool: "Herramienta web",
     tagGame: "Juego",
     tagStudy: "Estudio",
@@ -602,11 +621,11 @@ export const STUDIO_UI = {
     indexTitle: "Studio-Index",
     indexPreviewHint: "Zeile fokussieren oder hovern für die echte Bildschirmvorschau",
     filterAria: "Apps nach Kategorie filtern",
-    filterAll: "Alle (20)",
-    filterTools: "Web-Tools (14)",
-    filterGames: "Spiele (9)",
+    filterAll: "Alle (21)",
+    filterTools: "Web-Tools (15)",
+    filterGames: "Spiele (10)",
     filterUtil: "Tools & Lernen (11)",
-    filterCount: "{n} von 20 Apps",
+    filterCount: "{n} von 21 Apps",
     tagWebTool: "Web-Tool",
     tagGame: "Spiel",
     tagStudy: "Lernen",
@@ -656,11 +675,11 @@ export const STUDIO_UI = {
     indexTitle: "工作室完整索引",
     indexPreviewHint: "游標移至項目即可預覽實機介面",
     filterAria: "依分類篩選 App",
-    filterAll: "全部 (20)",
-    filterTools: "網頁工具 (14)",
-    filterGames: "遊戲 (9)",
+    filterAll: "全部 (21)",
+    filterTools: "網頁工具 (15)",
+    filterGames: "遊戲 (10)",
     filterUtil: "工具與學習 (11)",
-    filterCount: "顯示 {n} / 20 款",
+    filterCount: "顯示 {n} / 21 款",
     tagWebTool: "網頁工具",
     tagGame: "遊戲",
     tagStudy: "學習",
@@ -699,6 +718,110 @@ export const STUDIO_UI = {
  * - features: 3 concise [title, body] highlights for Band D
  */
 export const APP_V3_COPY = {
+  lodara: {
+    en: {
+      short: "Lantern-lit 2D mining, five cave layers, a forge and a twilight greenhouse.",
+      toolLine: "8×20 lantern mine in your browser with a mini furnace & cutaway poster PNG.",
+      heroLead: "Light your lantern, dig through five cave layers, then haul your ore home to smelt it, forge a better pickaxe and grow ancient seeds in a twilight greenhouse.",
+      captions: [
+        "Dig by lantern light through 5 layers",
+        "A greenhouse above, a mine below",
+        "Smelt ore and forge better gear",
+        "Grow ancient seeds into dig boosts",
+        "Save your tunnel as a cross-section poster",
+      ],
+      features: [
+        ["Dig by lantern light", "Tap or hold next to your miner to break the rock. Cracks spread, shards fly and ore veins glint at the edge of your lantern's glow."],
+        ["Smelt and forge at camp", "Smelt ore into ingots in the furnace, then forge on the anvil: a sharper pickaxe, a longer-burning lantern, a bigger satchel and a faster rope."],
+        ["Save your dig as a poster", "At the end of each day, your real tunnel becomes a 9:16 cross-section poster, from the greenhouse roof to your deepest point."],
+      ],
+    },
+    ko: {
+      short: "랜턴 불빛 2D 채광, 지하 5지층, 대장간과 황혼 유리 온실.",
+      toolLine: "브라우저 8×20 랜턴 갱도, 미니 용광로 & 단면 포스터 PNG.",
+      heroLead: "랜턴을 켜고 지하 5지층을 파 내려가세요. 캐 온 광석은 지상 용광로에서 제련해 더 단단한 곡괭이로 단조하고, 황혼 유리 온실에서는 고대 씨앗을 키웁니다.",
+      captions: [
+        "랜턴 하나로 지하 5지층을 파 내려가요",
+        "위에는 유리 온실, 아래에는 나만의 광산",
+        "광석을 녹여 곡괭이·랜턴·배낭·밧줄을 단조",
+        "고대 씨앗을 키워 다음 채굴을 든든하게",
+        "내가 판 굴을 단면 포스터로 저장",
+      ],
+      features: [
+        ["랜턴 불빛 아래 채굴", "광부 옆 칸을 탭하거나 길게 눌러 바위를 깨세요. 금이 가고 파편이 튀고, 랜턴 불빛 끝에서 광맥이 반짝입니다."],
+        ["캠프에서 제련과 단조", "용광로에서 광석을 주괴로 녹이고, 모루에서 더 날카로운 곡괭이, 더 오래 타는 랜턴, 더 큰 배낭, 더 빠른 밧줄을 단조합니다."],
+        ["나의 굴착 단면 포스터", "하루를 마감하면 그날 실제로 판 갱도가 온실 지붕부터 가장 깊은 곳까지 9:16 단면 포스터로 그려집니다."],
+      ],
+    },
+    ja: {
+      short: "ランタンの灯りで掘る2D採掘、地下5層、鍛冶とたそがれの温室。",
+      toolLine: "ブラウザで8×20坑道、ミニ溶鉱炉＆断面ポスターPNG。",
+      heroLead: "ランタンを灯して地下5層を掘り進めよう。持ち帰った鉱石は地上の溶鉱炉で精錬し、より強いツルハシに鍛え直す。たそがれのガラス温室では古代の種が芽吹きます。",
+      captions: [
+        "ランタンひとつで地下5層を掘り進もう",
+        "地上にはガラス温室、地下には自分だけの鉱山",
+        "鉱石を溶かしてツルハシ・ランタン・リュック・ロープを鍛える",
+        "古代の種を育てて次の採掘をパワーアップ",
+        "掘ったトンネルを断面ポスターに保存",
+      ],
+      features: [
+        ["ランタンの灯りで採掘", "採掘者の隣のマスをタップ、または長押しして岩を砕きます。ひびが走り、破片が飛び、灯りの端で鉱脈がきらめきます。"],
+        ["キャンプで精錬と鍛冶", "溶鉱炉で鉱石をインゴットにし、金床で鋭いツルハシ、長く灯るランタン、大きなリュック、速いロープを鍛えます。"],
+        ["掘った跡を断面ポスターに", "1日を終えると、その日に掘ったトンネルが温室の屋根から最深部まで9:16の断面ポスターになります。"],
+      ],
+    },
+    es: {
+      short: "Minería 2D a la luz del farol, cinco capas, forja e invernadero al atardecer.",
+      toolLine: "Mina de 8×20 en el navegador con mini horno y póster de corte PNG.",
+      heroLead: "Enciende el farol y excava cinco capas de cueva. Funde el mineral en la superficie, forja un pico mejor y cultiva semillas antiguas en un invernadero al atardecer.",
+      captions: [
+        "Excava a la luz del farol cinco capas",
+        "Un invernadero arriba, una mina abajo",
+        "Funde mineral y forja mejor equipo",
+        "Cultiva semillas antiguas para excavar mejor",
+        "Guarda tu túnel como póster de corte",
+      ],
+      features: [
+        ["Excava a la luz del farol", "Toca o mantén pulsado junto a tu minero para romper la roca. Saltan grietas y esquirlas, y las vetas brillan en el borde de la luz."],
+        ["Funde y forja en el campamento", "Funde el mineral en lingotes y fórjalos en el yunque: un pico más afilado, un farol que dura más, una mochila más grande y una cuerda más rápida."],
+        ["Guarda tu excavación como póster", "Al cerrar cada día, tu túnel real se convierte en un póster de corte transversal 9:16, desde el techo del invernadero hasta tu punto más profundo."],
+      ],
+    },
+    de: {
+      short: "2D-Bergbau im Laternenlicht, fünf Höhlenschichten, Schmiede und Glashaus.",
+      toolLine: "8×20-Laternenmine im Browser mit Mini-Ofen & Querschnittsposter als PNG.",
+      heroLead: "Zünde die Laterne an und grabe dich durch fünf Höhlenschichten. Schmelze Erz an der Oberfläche, schmiede eine bessere Spitzhacke und zieh uralte Samen im Gewächshaus.",
+      captions: [
+        "Im Laternenlicht durch 5 Schichten graben",
+        "Oben ein Glashaus, unten deine Mine",
+        "Erz schmelzen, bessere Ausrüstung schmieden",
+        "Uralte Samen für die nächste Tour ziehen",
+        "Dein Tunnel als Querschnittsposter",
+      ],
+      features: [
+        ["Graben im Laternenlicht", "Tippe neben deinen Bergmann oder halte gedrückt, um den Fels zu brechen. Risse laufen, Splitter fliegen, und am Rand des Lichts glitzern Erzadern."],
+        ["Schmelzen und Schmieden im Lager", "Schmelze Erz zu Barren und schmiede auf dem Amboss eine schärfere Spitzhacke, eine länger brennende Laterne, einen größeren Ranzen und ein schnelleres Seil."],
+        ["Dein Tunnel als Poster", "Am Ende jedes Tages wird dein echter Tunnel zu einem 9:16-Querschnittsposter, vom Gewächshausdach bis zum tiefsten Punkt."],
+      ],
+    },
+    "zh-hant": {
+      short: "提燈下的 2D 挖礦、地下五層、鍛造與暮光玻璃溫室。",
+      toolLine: "瀏覽器 8×20 提燈坑道、迷你熔爐與剖面海報 PNG。",
+      heroLead: "點亮提燈，向下挖穿五層地底。把礦石帶回地面熔爐冶煉、鍛造更好的十字鎬，再到暮光玻璃溫室種下古代種子。",
+      captions: [
+        "一盞提燈挖穿地下五層",
+        "地面是玻璃溫室，地底是你的礦坑",
+        "熔煉礦石，鍛造更好的裝備",
+        "種下古代種子，幫下一趟挖掘加成",
+        "把挖出的隧道存成剖面海報",
+      ],
+      features: [
+        ["提燈下的挖掘", "點擊或長按礦工旁的格子來敲碎岩石。裂痕蔓延、碎片飛濺，礦脈在燈光邊緣閃爍。"],
+        ["營地冶煉與鍛造", "用熔爐把礦石煉成錠，在鐵砧上鍛造更鋒利的十字鎬、更耐燒的提燈、更大的背包與更快的繩索。"],
+        ["把挖掘紀錄存成剖面海報", "每天收工時，當天實際挖出的隧道會畫成從溫室屋頂到最深處的 9:16 剖面海報。"],
+      ],
+    },
+  },
   celrik: {
     en: {
       short: "2D onion-skin flipbook light-table with 6 tracing guides & clean GIFs.",

@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Lodara — 2D Mining &amp; Forge Game in Your Browser</title>
+  <meta name="description" content="Dig an 8×20 mine by lantern light, smelt copper and iron, and save a cross-section poster. The full game adds 5 layers and a greenhouse." />
+  <meta name="theme-color" content="#15100D" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="canonical" href="https://devluce-studio.web.app/lodara/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/lodara/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/lodara/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/lodara/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/lodara/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/lodara/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/lodara/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/lodara/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Lodara — 2D Mining &amp; Forge Game in Your Browser" />
+  <meta property="og:description" content="Dig an 8×20 mine by lantern light, smelt copper and iron, and save a cross-section poster. The full game adds 5 layers and a greenhouse." />
+  <meta property="og:url" content="https://devluce-studio.web.app/lodara/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/lodara/og/og-en.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Lodara — 2D Mining &amp; Forge Game in Your Browser" />
+  <meta name="twitter:description" content="Dig an 8×20 mine by lantern light, smelt copper and iron, and save a cross-section poster. The full game adds 5 layers and a greenhouse." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/lodara/og/og-en.png" />
+  <link rel="preload" href="/lodara/fonts/zilla-slab-700.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/studio-shared.css" />
+  <link rel="stylesheet" href="/lodara/styles.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://devluce-studio.web.app/#website",
+      "url": "https://devluce-studio.web.app/",
+      "name": "DevLuce Studio",
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      }
+    },
+    {
+      "@type": [
+        "SoftwareApplication",
+        "VideoGame"
+      ],
+      "@id": "https://devluce-studio.web.app/lodara/#app",
+      "name": "Lodara",
+      "alternateName": [
+        "로다라",
+        "ロダラ"
+      ],
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Adventure",
+      "gamePlatform": [
+        "iOS",
+        "Android"
+      ],
+      "operatingSystem": "iOS 15.1+, Android 10+",
+      "inLanguage": "en",
+      "description": "Lodara is a 2D mining and farming game for iPhone and Android, played in one hand in portrait mode. You dig through five underground layers, from Mossy Loam down to the Obsidian Core, by lantern light. Each trip lasts 90 to 120 seconds. You bring ore back to a surface camp to smelt it and forge a better pickaxe, lantern, satchel and rope, and you grow ancient seeds in a greenhouse that become meals for your next trip. Digging, farming and forging work without an internet connection. At the end of each day your real tunnel is saved as a 9:16 cross-section poster. You can try an 8×20 mine with the first two layers on this page.",
+      "url": "https://devluce-studio.web.app/lodara/",
+      "image": "https://devluce-studio.web.app/lodara/og/og-en.png",
+      "author": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "contentRating": "4+"
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page ld-page" data-app-skin="lodara">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <a class="v3-crumb__app" href="/lodara/">
+          <img class="v3-crumb__icon" src="/assets/icons/lodara-192.png" alt="" width="192" height="192" />
+          <span>Lodara</span>
+        </a>
+      </div>
+      <nav class="v3-nav" aria-label="Lodara navigation">
+        <a class="v3-nav__link" href="#demo">Demo</a>
+        <a class="v3-nav__link" href="#layers">Layers</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#posters">Posters</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/lodara/support/">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="ld-hero" id="demo" aria-labelledby="ld-h1">
+      <div class="ld-wrap ld-hero__grid">
+        <div class="ld-hero__copy">
+          <p class="ld-kicker">Underground Digging &amp; Crafting</p>
+          <h1 class="ld-title" id="ld-h1"><img src="/assets/icons/lodara-192.png" alt="" width="192" height="192" fetchpriority="high" />Lodara</h1>
+          <p class="ld-lead">Light your lantern, dig through five cave layers, then haul your ore home to smelt it, forge a better pickaxe and grow ancient seeds in a twilight greenhouse.</p>
+          <p class="ld-geo">Lodara is a 2D mining and farming game for iPhone and Android, played in one hand in portrait mode. You dig through five underground layers, from Mossy Loam down to the Obsidian Core, by lantern light. Each trip lasts 90 to 120 seconds. You bring ore back to a surface camp to smelt it and forge a better pickaxe, lantern, satchel and rope, and you grow ancient seeds in a greenhouse that become meals for your next trip. Digging, farming and forging work without an internet connection. At the end of each day your real tunnel is saved as a 9:16 cross-section poster. You can try an 8×20 mine with the first two layers on this page.</p>
+          <ul class="ld-meta">
+            <li class="ld-chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.5.8-.5 1.4v16.8c0 .6.2 1.1.5 1.4l.1.1 9.4-9.4v-.2L3.7 2.1l-.1.1zm12.6 12.6-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1zm-12.5 7 9.9-5.6-3.2-3.2-6.7 8.8zm0-19.6 6.7 8.8 3.2-3.2-9.9-5.6z"/></svg><span>iPhone &amp; Android</span></li>
+            <li class="ld-chip ld-chip--status"><span>In testing</span></li>
+          </ul>
+        </div>
+        <div id="lodara-demo" class="dig ld-slab" data-phase="ready" data-img="/lodara/img/">
+          <div class="dig__in ld-slab__in">
+            <div class="dig__head">
+              <div>
+                <h2 class="dig__title" id="demo-title">Try an 8×20 mine</h2>
+                <p class="dig__sub">Layers 1 and 2, 60 seconds of lantern oil.</p>
+              </div>
+            </div>
+            <div class="dig__hud">
+              <div class="dig__stat dig__stat--oil">
+                <span class="dig__label">Oil</span>
+                <span class="dig__val"><span class="dig__bar"><i data-hud="oilbar"></i></span><b data-hud="oil">60</b></span>
+              </div>
+              <div class="dig__stat">
+                <span class="dig__label">Depth</span>
+                <span class="dig__val"><b data-hud="depth">−0 m</b></span>
+              </div>
+              <div class="dig__stat">
+                <span class="dig__label">Copper</span>
+                <span class="dig__val"><img src="/lodara/img/item-ore-copper.webp" alt="Copper ore" width="96" height="96" /><b data-hud="copper">0</b></span>
+              </div>
+              <div class="dig__stat">
+                <span class="dig__label">Iron</span>
+                <span class="dig__val"><img src="/lodara/img/item-ore-iron.webp" alt="Iron ore" width="96" height="96" /><b data-hud="iron">0</b></span>
+              </div>
+            </div>
+            <div class="dig__stage">
+              <canvas tabindex="0" role="application" aria-roledescription="game" aria-label="Lodara 8×20 mine. Tap or use the arrow keys to dig next to the miner." width="384" height="576"></canvas>
+              <div class="dig__toast" data-role="toast" role="status" hidden></div>
+              <div class="dig__panel dig__panel--ready" data-panel="ready">
+                <h3>Light the lantern</h3>
+                <p>Tap or hold the rock next to your miner to dig. Tap an open tunnel to walk. Veins glint at the edge of the light.</p>
+                <button type="button" class="ld-btn" data-action="start">Start digging</button>
+              </div>
+              <div class="dig__panel dig__panel--forge" data-panel="forge" hidden>
+                <h3>Mini furnace</h3>
+                <p class="ld-mono">3 ore → 1 ingot</p>
+                <div class="dig__forge">
+                  <div class="dig__row"><img src="/lodara/img/item-ore-copper.webp" alt="Copper ore" width="96" height="96" /><span>Copper ore</span><b data-f="ore-copper">0</b><span class="dig__arrow" aria-hidden="true">→</span><img src="/lodara/img/item-ingot-copper.webp" alt="Copper ingot" width="96" height="96" /><b data-f="bar-copper">0</b></div>
+                  <div class="dig__row"><img src="/lodara/img/item-ore-iron.webp" alt="Iron ore" width="96" height="96" /><span>Iron ore</span><b data-f="ore-iron">0</b><span class="dig__arrow" aria-hidden="true">→</span><img src="/lodara/img/item-ingot-iron.webp" alt="Iron ingot" width="96" height="96" /><b data-f="bar-iron">0</b></div>
+                </div>
+                <p class="dig__tier" data-f="tier" aria-live="polite"></p>
+                <p data-f="note" aria-live="polite"></p>
+                <div class="dig__actions" data-f="actions" hidden>
+                  <button type="button" class="ld-btn" data-action="poster">Make my poster</button>
+                  <button type="button" class="ld-btn ld-btn--ghost" data-action="again">Dig again</button>
+                </div>
+              </div>
+              <div class="dig__panel dig__panel--poster" data-panel="poster" hidden>
+                <h3>Your cross-section poster</h3>
+                <img class="dig__poster" src="/lodara/img/poster-1.webp" alt="" width="540" height="960" />
+                <div class="dig__actions">
+                  <a class="ld-btn" data-role="save" href="#demo" download="lodara-poster.png">Save PNG</a>
+                  <button type="button" class="ld-btn ld-btn--ghost" data-action="again">Dig again</button>
+                </div>
+                <p class="dig__bridge">All five layers, the greenhouse and the 33-entry collection are in the app</p>
+              </div>
+            </div>
+            <div class="dig__foot">
+              <button type="button" class="ld-btn ld-btn--ghost" data-action="go-up" data-role="go-up" disabled>↑ Go up</button>
+              <span class="dig__keys">Arrow keys + Space</span>
+              <span class="dig__tier">Pickaxe <b data-hud="tier">T1</b></span>
+            </div>
+            <p class="sr-only" data-role="live" aria-live="polite"></p>
+          </div>
+          <script type="application/json" id="lodara-i18n">{"oil_s":"{s}s","hint_dig":"Tap or hold the rock below your miner.","toast_layer2":"Slate Shale: 6 hits per rock with a T1 pickaxe.","toast_locked":"Layers 3 to 5 are in the app.","toast_dry":"Your lantern ran dry. The rope pulls you up.","forge_smelting":"Smelting…","forge_up":"{n} ingots ready. Your pickaxe gets sharper.","forge_none":"3 ore make 1 ingot. Dig a little longer next time.","pick_tier":"Pickaxe T{a} → T{b}","live":"Deepest {m} m. Copper ore {cu}, iron ore {fe}.","poster_alt":"Cross-section poster, day {day}, {m} m deep","poster_title":"LODARA","poster_day":"DAY {day}","poster_deepest":"DEEPEST","poster_unexplored":"??? Unexplored","range":"{from}–{to} m","stratum_1":"Mossy Loam","stratum_2":"Slate Shale","stratum_3":"Emerald Geode Cavern","gear_pickaxe":"Pickaxe","gear_lantern":"Lantern","gear_satchel":"Satchel","gear_rope":"Rope"}</script>
+        </div>
+      </div>
+    </section>
+
+    <section class="ld-band" id="layers" aria-labelledby="layers-h">
+      <div class="ld-wrap ld-cut">
+        <div>
+          <div class="ld-surface" aria-hidden="true">
+            <img class="is-house" src="/lodara/img/surface-glasshouse.webp" alt="" width="288" height="480" loading="lazy" decoding="async" />
+            <img class="is-frame" src="/lodara/img/surface-headframe.webp" alt="" width="192" height="480" loading="lazy" decoding="async" />
+            <img class="is-forge" src="/lodara/img/surface-forge.webp" alt="" width="320" height="480" loading="lazy" decoding="async" />
+          </div>
+          <ol class="ld-strata">
+            <li class="ld-stratum" style="--st-base:#5B4330;--st-glow:#FFB27A; background-image:url(/lodara/img/tile-s1-loam.webp);">
+              <span><span class="ld-stratum__name">Mossy Loam</span><span class="ld-stratum__range">0–12 m</span></span>
+              <span><span class="ld-stratum__ore"><img src="/lodara/img/item-ore-copper.webp" alt="" width="96" height="96" style="width:20px;height:20px" />Copper ore</span> <span class="ld-badge ld-badge--demo">Demo</span></span>
+            </li>
+            <li class="ld-stratum" style="--st-base:#3D4552;--st-glow:#C8CDD4; background-image:url(/lodara/img/tile-s2-slate.webp);">
+              <span><span class="ld-stratum__name">Slate Shale</span><span class="ld-stratum__range">12–24 m</span></span>
+              <span><span class="ld-stratum__ore"><img src="/lodara/img/item-ore-iron.webp" alt="" width="96" height="96" style="width:20px;height:20px" />Iron ore</span> <span class="ld-badge ld-badge--demo">Demo</span></span>
+            </li>
+            <li class="ld-stratum is-app" style="--st-base:#23332F;--st-glow:#8CF5C6; background-image:url(/lodara/img/tile-s3-geode.webp);">
+              <span><span class="ld-stratum__name">Emerald Geode Cavern</span><span class="ld-stratum__range">24–36 m</span></span>
+              <span><span class="ld-badge ld-badge--app">In the app</span></span>
+            </li>
+            <li class="ld-stratum is-app" style="--st-base:#4A2D1B;--st-glow:#FFD27A; background-image:url(/lodara/img/tile-s4-resin.webp);">
+              <span><span class="ld-stratum__name">Fossilized Amber Vault</span><span class="ld-stratum__range">36–48 m</span></span>
+              <span><span class="ld-badge ld-badge--app">In the app</span></span>
+            </li>
+            <li class="ld-stratum is-app" style="--st-base:#1B1522;--st-glow:#C3CCFF; background-image:url(/lodara/img/tile-s5-obsidian.webp);">
+              <span><span class="ld-stratum__name">Obsidian Core</span><span class="ld-stratum__range">48–60 m</span></span>
+              <span><span class="ld-badge ld-badge--app">In the app</span></span>
+            </li>
+          </ol>
+        </div>
+        <div class="ld-band__head">
+          <h2 class="ld-h2" id="layers-h">A greenhouse above, a mine below</h2>
+          <p>Your camp sits on the surface: a twilight glass greenhouse, a brick furnace and an anvil. Below it lie five rock layers, each darker, deeper and richer than the last.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ld-band" id="features" aria-labelledby="features-h">
+      <div class="ld-wrap">
+        <div class="ld-band__head">
+          <h2 class="ld-h2" id="features-h">What you do in Lodara</h2>
+        </div>
+        <div class="ld-feats">
+          <article class="ld-feat ld-slab">
+            <div class="ld-slab__in">
+              <figure class="ld-phone"><img src="/assets/screens/lodara-s1.webp" alt="Lodara camp: greenhouse, headframe and furnace above the shaft" width="460" height="1000" loading="lazy" decoding="async" /></figure>
+              <div>
+                <span class="ld-feat__n">01</span>
+                <h3>Dig by lantern light</h3>
+                <p>Tap or hold next to your miner to break the rock. Cracks spread, shards fly and ore veins glint at the edge of your lantern's glow.</p>
+              </div>
+            </div>
+          </article>
+          <article class="ld-feat ld-slab">
+            <div class="ld-slab__in">
+              <figure class="ld-phone"><img src="/assets/screens/lodara-s2.webp" alt="Digging by lantern light in Mossy Loam" width="460" height="1000" loading="lazy" decoding="async" /></figure>
+              <div>
+                <span class="ld-feat__n">02</span>
+                <h3>Five layers to explore</h3>
+                <p>Mossy Loam with copper veins, Slate Shale with iron, the glowing Emerald Geode Cavern, the Fossilized Amber Vault and, at the very bottom, the Obsidian Core with its star-ore.</p>
+              </div>
+            </div>
+          </article>
+          <article class="ld-feat ld-slab">
+            <div class="ld-slab__in">
+              <figure class="ld-phone"><img src="/assets/screens/lodara-s3.webp" alt="Furnace and anvil with four gear tracks" width="460" height="1000" loading="lazy" decoding="async" /></figure>
+              <div>
+                <span class="ld-feat__n">03</span>
+                <h3>Smelt and forge at camp</h3>
+                <p>Smelt ore into ingots in the furnace, then forge on the anvil: a sharper pickaxe, a longer-burning lantern, a bigger satchel and a faster rope.</p>
+              </div>
+            </div>
+          </article>
+          <article class="ld-feat ld-slab">
+            <div class="ld-slab__in">
+              <figure class="ld-phone"><img src="/assets/screens/lodara-s4.webp" alt="Planting an ancient seed in the greenhouse" width="460" height="1000" loading="lazy" decoding="async" /></figure>
+              <div>
+                <span class="ld-feat__n">04</span>
+                <h3>Grow in the twilight greenhouse</h3>
+                <p>Plant the ancient seeds you found and cook the harvest before your next trip. Each meal helps a different part of your dig.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ld-band" id="posters" aria-labelledby="posters-h">
+      <div class="ld-wrap">
+        <div class="ld-band__head">
+          <h2 class="ld-h2" id="posters-h">Save your tunnel as a cross-section poster</h2>
+          <p>At the end of each day, your real tunnel becomes a 9:16 cross-section poster, from the greenhouse roof to your deepest point.</p>
+        </div>
+        <ul class="ld-posters">
+          <li>
+            <figure class="ld-poster">
+              <img src="/lodara/img/poster-1.webp" alt="Lodara cross-section poster, day 0, 7 m deep" width="540" height="960" loading="lazy" decoding="async" />
+              <figcaption>Day 0 · <b>−7 m</b></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="ld-poster">
+              <img src="/lodara/img/poster-2.webp" alt="Lodara cross-section poster, day 3, 24 m deep" width="540" height="960" loading="lazy" decoding="async" />
+              <figcaption>Day 3 · <b>−24 m</b></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="ld-poster">
+              <img src="/lodara/img/poster-3.webp" alt="Lodara cross-section poster, day 9, 60 m deep" width="540" height="960" loading="lazy" decoding="async" />
+              <figcaption>Day 9 · <b>−60 m</b></figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="ld-band" aria-labelledby="app-h">
+      <div class="ld-wrap">
+        <div class="ld-app ld-slab">
+          <div class="ld-slab__in">
+            <div>
+              <h2 class="ld-app__line" id="app-h">All five layers, the greenhouse and the 33-entry collection are in the app</h2>
+              <p class="ld-app__sub">Digging, farming and forging work without an internet connection.</p>
+              <ul class="ld-meta">
+                <li class="ld-chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg><span>iPhone</span></li>
+                <li class="ld-chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.5.8-.5 1.4v16.8c0 .6.2 1.1.5 1.4l.1.1 9.4-9.4v-.2L3.7 2.1l-.1.1zm12.6 12.6-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1zm-12.5 7 9.9-5.6-3.2-3.2-6.7 8.8zm0-19.6 6.7 8.8 3.2-3.2-9.9-5.6z"/></svg><span>Android</span></li>
+                <li class="ld-chip ld-chip--status"><span>In testing</span></li>
+              </ul>
+            </div>
+            <img class="ld-app__icon" src="/assets/icons/lodara.png" alt="Lodara" width="512" height="512" loading="lazy" decoding="async" />
+          </div>
+        </div>
+        <div class="ld-next">
+          <a class="ld-next__app" href="/celrik/"><span>Next in Studio</span><img src="/assets/icons/celrik-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" /><span>Celrik</span></a>
+          <span class="ld-next__legal"><a href="/lodara/privacy/">Privacy Policy</a><a href="/lodara/support/">Support</a></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Lodara · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">Underground Digging &amp; Crafting</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/">Studio Hub</a>
+          <a href="/lodara/privacy/">Privacy Policy</a>
+          <a href="/lodara/support/">Support</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Language</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="Language switcher">
+          <span class="is-active" aria-current="page" data-lang-current="en">English</span>
+          <a href="/lodara/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/lodara/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/lodara/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/lodara/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/lodara/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/lodara/lodara-demo.js" defer></script>
+</body>
+</html>

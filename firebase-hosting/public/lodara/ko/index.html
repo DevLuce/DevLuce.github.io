@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Lodara — 브라우저에서 하는 지하 채광·단조 게임</title>
+  <meta name="description" content="랜턴 불빛으로 8×20 갱도를 파고 구리와 철을 제련해 굴착 단면 포스터를 저장하세요. 앱에서는 지하 5지층과 지상 온실이 이어집니다." />
+  <meta name="theme-color" content="#15100D" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="canonical" href="https://devluce-studio.web.app/lodara/ko/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/lodara/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/lodara/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/lodara/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/lodara/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/lodara/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/lodara/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/lodara/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Lodara — 브라우저에서 하는 지하 채광·단조 게임" />
+  <meta property="og:description" content="랜턴 불빛으로 8×20 갱도를 파고 구리와 철을 제련해 굴착 단면 포스터를 저장하세요. 앱에서는 지하 5지층과 지상 온실이 이어집니다." />
+  <meta property="og:url" content="https://devluce-studio.web.app/lodara/ko/" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/lodara/og/og-ko.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Lodara — 브라우저에서 하는 지하 채광·단조 게임" />
+  <meta name="twitter:description" content="랜턴 불빛으로 8×20 갱도를 파고 구리와 철을 제련해 굴착 단면 포스터를 저장하세요. 앱에서는 지하 5지층과 지상 온실이 이어집니다." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/lodara/og/og-ko.png" />
+  <link rel="preload" href="/lodara/fonts/gasoek-one-ko.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/studio-shared.css" />
+  <link rel="stylesheet" href="/lodara/styles.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://devluce-studio.web.app/#website",
+      "url": "https://devluce-studio.web.app/",
+      "name": "DevLuce Studio",
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      }
+    },
+    {
+      "@type": [
+        "SoftwareApplication",
+        "VideoGame"
+      ],
+      "@id": "https://devluce-studio.web.app/lodara/#app",
+      "name": "Lodara",
+      "alternateName": [
+        "로다라",
+        "ロダラ"
+      ],
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Adventure",
+      "gamePlatform": [
+        "iOS",
+        "Android"
+      ],
+      "operatingSystem": "iOS 15.1+, Android 10+",
+      "inLanguage": "ko",
+      "description": "Lodara(로다라)는 아이폰과 안드로이드에서 한 손 세로 화면으로 즐기는 2D 채광·농장 게임입니다. 랜턴 불빛으로 이끼 양토층부터 흑요석 핵까지 지하 5지층을 파 내려가며, 한 번의 탐사는 90~120초입니다. 캐 온 광석을 지상 캠프에서 제련해 곡괭이·랜턴·배낭·밧줄을 단조하고, 온실에서 키운 고대 씨앗은 다음 탐사를 돕는 요리가 됩니다. 채굴·농사·단조는 인터넷 연결 없이도 플레이할 수 있습니다. 하루를 마감하면 그날 판 갱도가 9:16 단면 포스터로 저장됩니다. 이 페이지에서 1·2지층의 8×20 갱도를 바로 체험해 보세요.",
+      "url": "https://devluce-studio.web.app/lodara/ko/",
+      "image": "https://devluce-studio.web.app/lodara/og/og-ko.png",
+      "author": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "contentRating": "4+"
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page ld-page" data-app-skin="lodara">
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ko/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <a class="v3-crumb__app" href="/lodara/ko/">
+          <img class="v3-crumb__icon" src="/assets/icons/lodara-192.png" alt="" width="192" height="192" />
+          <span>Lodara</span>
+        </a>
+      </div>
+      <nav class="v3-nav" aria-label="Lodara navigation">
+        <a class="v3-nav__link" href="#demo">체험</a>
+        <a class="v3-nav__link" href="#layers">지층</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#posters">포스터</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/lodara/ko/support/">고객지원</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="ld-hero" id="demo" aria-labelledby="ld-h1">
+      <div class="ld-wrap ld-hero__grid">
+        <div class="ld-hero__copy">
+          <p class="ld-kicker">채굴 크래프팅·대장간 단조 모험</p>
+          <h1 class="ld-title" id="ld-h1"><img src="/assets/icons/lodara-192.png" alt="" width="192" height="192" fetchpriority="high" />Lodara</h1>
+          <p class="ld-lead">랜턴을 켜고 지하 5지층을 파 내려가세요. 캐 온 광석은 지상 용광로에서 제련해 더 단단한 곡괭이로 단조하고, 황혼 유리 온실에서는 고대 씨앗을 키웁니다.</p>
+          <p class="ld-geo">Lodara(로다라)는 아이폰과 안드로이드에서 한 손 세로 화면으로 즐기는 2D 채광·농장 게임입니다. 랜턴 불빛으로 이끼 양토층부터 흑요석 핵까지 지하 5지층을 파 내려가며, 한 번의 탐사는 90~120초입니다. 캐 온 광석을 지상 캠프에서 제련해 곡괭이·랜턴·배낭·밧줄을 단조하고, 온실에서 키운 고대 씨앗은 다음 탐사를 돕는 요리가 됩니다. 채굴·농사·단조는 인터넷 연결 없이도 플레이할 수 있습니다. 하루를 마감하면 그날 판 갱도가 9:16 단면 포스터로 저장됩니다. 이 페이지에서 1·2지층의 8×20 갱도를 바로 체험해 보세요.</p>
+          <ul class="ld-meta">
+            <li class="ld-chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.5.8-.5 1.4v16.8c0 .6.2 1.1.5 1.4l.1.1 9.4-9.4v-.2L3.7 2.1l-.1.1zm12.6 12.6-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1zm-12.5 7 9.9-5.6-3.2-3.2-6.7 8.8zm0-19.6 6.7 8.8 3.2-3.2-9.9-5.6z"/></svg><span>아이폰 · 안드로이드</span></li>
+            <li class="ld-chip ld-chip--status"><span>테스트 중</span></li>
+          </ul>
+        </div>
+        <div id="lodara-demo" class="dig ld-slab" data-phase="ready" data-img="/lodara/img/">
+          <div class="dig__in ld-slab__in">
+            <div class="dig__head">
+              <div>
+                <h2 class="dig__title" id="demo-title">8×20 갱도 체험</h2>
+                <p class="dig__sub">1·2지층, 랜턴 기름 60초.</p>
+              </div>
+            </div>
+            <div class="dig__hud">
+              <div class="dig__stat dig__stat--oil">
+                <span class="dig__label">기름</span>
+                <span class="dig__val"><span class="dig__bar"><i data-hud="oilbar"></i></span><b data-hud="oil">60</b></span>
+              </div>
+              <div class="dig__stat">
+                <span class="dig__label">깊이</span>
+                <span class="dig__val"><b data-hud="depth">−0 m</b></span>
+              </div>
+              <div class="dig__stat">
+                <span class="dig__label">구리</span>
+                <span class="dig__val"><img src="/lodara/img/item-ore-copper.webp" alt="구리 광석" width="96" height="96" /><b data-hud="copper">0</b></span>
+              </div>
+              <div class="dig__stat">
+                <span class="dig__label">철</span>
+                <span class="dig__val"><img src="/lodara/img/item-ore-iron.webp" alt="철광석" width="96" height="96" /><b data-hud="iron">0</b></span>
+              </div>
+            </div>
+            <div class="dig__stage">
+              <canvas tabindex="0" role="application" aria-roledescription="game" aria-label="Lodara 8×20 갱도. 탭하거나 방향키로 광부 옆 칸을 파세요." width="384" height="576"></canvas>
+              <div class="dig__toast" data-role="toast" role="status" hidden></div>
+              <div class="dig__panel dig__panel--ready" data-panel="ready">
+                <h3>랜턴을 켜세요</h3>
+                <p>광부 옆 바위를 탭하거나 길게 눌러 파세요. 뚫린 칸을 탭하면 걸어갑니다. 광맥은 불빛 끝에서 반짝입니다.</p>
+                <button type="button" class="ld-btn" data-action="start">채굴 시작</button>
+              </div>
+              <div class="dig__panel dig__panel--forge" data-panel="forge" hidden>
+                <h3>미니 용광로</h3>
+                <p class="ld-mono">광석 3 → 주괴 1</p>
+                <div class="dig__forge">
+                  <div class="dig__row"><img src="/lodara/img/item-ore-copper.webp" alt="구리 광석" width="96" height="96" /><span>구리 광석</span><b data-f="ore-copper">0</b><span class="dig__arrow" aria-hidden="true">→</span><img src="/lodara/img/item-ingot-copper.webp" alt="구리 주괴" width="96" height="96" /><b data-f="bar-copper">0</b></div>
+                  <div class="dig__row"><img src="/lodara/img/item-ore-iron.webp" alt="철광석" width="96" height="96" /><span>철광석</span><b data-f="ore-iron">0</b><span class="dig__arrow" aria-hidden="true">→</span><img src="/lodara/img/item-ingot-iron.webp" alt="철 주괴" width="96" height="96" /><b data-f="bar-iron">0</b></div>
+                </div>
+                <p class="dig__tier" data-f="tier" aria-live="polite"></p>
+                <p data-f="note" aria-live="polite"></p>
+                <div class="dig__actions" data-f="actions" hidden>
+                  <button type="button" class="ld-btn" data-action="poster">포스터 만들기</button>
+                  <button type="button" class="ld-btn ld-btn--ghost" data-action="again">다시 파기</button>
+                </div>
+              </div>
+              <div class="dig__panel dig__panel--poster" data-panel="poster" hidden>
+                <h3>나의 굴착 단면 포스터</h3>
+                <img class="dig__poster" src="/lodara/img/poster-1.webp" alt="" width="540" height="960" />
+                <div class="dig__actions">
+                  <a class="ld-btn" data-role="save" href="#demo" download="lodara-poster.png">PNG 저장</a>
+                  <button type="button" class="ld-btn ld-btn--ghost" data-action="again">다시 파기</button>
+                </div>
+                <p class="dig__bridge">5지층 전체 · 온실 · 33종 도감은 앱에서</p>
+              </div>
+            </div>
+            <div class="dig__foot">
+              <button type="button" class="ld-btn ld-btn--ghost" data-action="go-up" data-role="go-up" disabled>↑ 지상으로</button>
+              <span class="dig__keys">방향키 + 스페이스</span>
+              <span class="dig__tier">곡괭이 <b data-hud="tier">T1</b></span>
+            </div>
+            <p class="sr-only" data-role="live" aria-live="polite"></p>
+          </div>
+          <script type="application/json" id="lodara-i18n">{"oil_s":"{s}초","hint_dig":"광부 아래 바위를 탭하거나 길게 누르세요.","toast_layer2":"점판 셰일층: T1 곡괭이로 바위당 6타.","toast_locked":"3~5지층은 앱에서 이어집니다.","toast_dry":"랜턴 기름이 다 됐어요. 밧줄이 끌어올립니다.","forge_smelting":"제련 중…","forge_up":"주괴 {n}개 완성. 곡괭이가 더 단단해졌어요.","forge_none":"광석 3개가 주괴 1개가 됩니다. 다음엔 조금 더 파 보세요.","pick_tier":"곡괭이 T{a} → T{b}","live":"최대 깊이 {m}m. 구리 광석 {cu}, 철광석 {fe}.","poster_alt":"단면 포스터, {day}일차, 깊이 {m}m","poster_title":"로다라","poster_day":"{day}일차","poster_deepest":"최대 깊이","poster_unexplored":"??? 미탐사","range":"{from}–{to}m","stratum_1":"이끼 양토층","stratum_2":"점판 셰일층","stratum_3":"에메랄드 정동굴","gear_pickaxe":"곡괭이","gear_lantern":"랜턴","gear_satchel":"배낭","gear_rope":"밧줄"}</script>
+        </div>
+      </div>
+    </section>
+
+    <section class="ld-band" id="layers" aria-labelledby="layers-h">
+      <div class="ld-wrap ld-cut">
+        <div>
+          <div class="ld-surface" aria-hidden="true">
+            <img class="is-house" src="/lodara/img/surface-glasshouse.webp" alt="" width="288" height="480" loading="lazy" decoding="async" />
+            <img class="is-frame" src="/lodara/img/surface-headframe.webp" alt="" width="192" height="480" loading="lazy" decoding="async" />
+            <img class="is-forge" src="/lodara/img/surface-forge.webp" alt="" width="320" height="480" loading="lazy" decoding="async" />
+          </div>
+          <ol class="ld-strata">
+            <li class="ld-stratum" style="--st-base:#5B4330;--st-glow:#FFB27A; background-image:url(/lodara/img/tile-s1-loam.webp);">
+              <span><span class="ld-stratum__name">이끼 양토층</span><span class="ld-stratum__range">0–12m</span></span>
+              <span><span class="ld-stratum__ore"><img src="/lodara/img/item-ore-copper.webp" alt="" width="96" height="96" style="width:20px;height:20px" />구리 광석</span> <span class="ld-badge ld-badge--demo">체험</span></span>
+            </li>
+            <li class="ld-stratum" style="--st-base:#3D4552;--st-glow:#C8CDD4; background-image:url(/lodara/img/tile-s2-slate.webp);">
+              <span><span class="ld-stratum__name">점판 셰일층</span><span class="ld-stratum__range">12–24m</span></span>
+              <span><span class="ld-stratum__ore"><img src="/lodara/img/item-ore-iron.webp" alt="" width="96" height="96" style="width:20px;height:20px" />철광석</span> <span class="ld-badge ld-badge--demo">체험</span></span>
+            </li>
+            <li class="ld-stratum is-app" style="--st-base:#23332F;--st-glow:#8CF5C6; background-image:url(/lodara/img/tile-s3-geode.webp);">
+              <span><span class="ld-stratum__name">에메랄드 정동굴</span><span class="ld-stratum__range">24–36m</span></span>
+              <span><span class="ld-badge ld-badge--app">앱 전용</span></span>
+            </li>
+            <li class="ld-stratum is-app" style="--st-base:#4A2D1B;--st-glow:#FFD27A; background-image:url(/lodara/img/tile-s4-resin.webp);">
+              <span><span class="ld-stratum__name">화석 호박 보관층</span><span class="ld-stratum__range">36–48m</span></span>
+              <span><span class="ld-badge ld-badge--app">앱 전용</span></span>
+            </li>
+            <li class="ld-stratum is-app" style="--st-base:#1B1522;--st-glow:#C3CCFF; background-image:url(/lodara/img/tile-s5-obsidian.webp);">
+              <span><span class="ld-stratum__name">흑요석 핵</span><span class="ld-stratum__range">48–60m</span></span>
+              <span><span class="ld-badge ld-badge--app">앱 전용</span></span>
+            </li>
+          </ol>
+        </div>
+        <div class="ld-band__head">
+          <h2 class="ld-h2" id="layers-h">위에는 유리 온실, 아래에는 나만의 광산</h2>
+          <p>지상에는 황혼 유리 온실과 벽돌 용광로, 모루가 있는 캠프가 있고, 그 아래로 내려갈수록 어둡고 깊고 풍요로워지는 다섯 개의 지층이 펼쳐집니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ld-band" id="features" aria-labelledby="features-h">
+      <div class="ld-wrap">
+        <div class="ld-band__head">
+          <h2 class="ld-h2" id="features-h">Lodara에서 하는 일</h2>
+        </div>
+        <div class="ld-feats">
+          <article class="ld-feat ld-slab">
+            <div class="ld-slab__in">
+              <figure class="ld-phone"><img src="/assets/screens/lodara-s1.webp" alt="Lodara 캠프: 갱도 위 온실, 헤드프레임, 용광로" width="460" height="1000" loading="lazy" decoding="async" /></figure>
+              <div>
+                <span class="ld-feat__n">01</span>
+                <h3>랜턴 불빛 아래 채굴</h3>
+                <p>광부 옆 칸을 탭하거나 길게 눌러 바위를 깨세요. 금이 가고 파편이 튀고, 랜턴 불빛 끝에서 광맥이 반짝입니다.</p>
+              </div>
+            </div>
+          </article>
+          <article class="ld-feat ld-slab">
+            <div class="ld-slab__in">
+              <figure class="ld-phone"><img src="/assets/screens/lodara-s2.webp" alt="이끼 양토층에서 랜턴 불빛으로 채굴" width="460" height="1000" loading="lazy" decoding="async" /></figure>
+              <div>
+                <span class="ld-feat__n">02</span>
+                <h3>다섯 개의 지층</h3>
+                <p>구리 광맥이 숨은 이끼 양토층, 철광석의 점판 셰일층, 스스로 빛나는 에메랄드 정동굴, 화석 호박 보관층, 그리고 가장 깊은 곳 별광석이 박힌 흑요석 핵까지.</p>
+              </div>
+            </div>
+          </article>
+          <article class="ld-feat ld-slab">
+            <div class="ld-slab__in">
+              <figure class="ld-phone"><img src="/assets/screens/lodara-s3.webp" alt="용광로와 모루, 단조 4트랙" width="460" height="1000" loading="lazy" decoding="async" /></figure>
+              <div>
+                <span class="ld-feat__n">03</span>
+                <h3>캠프에서 제련과 단조</h3>
+                <p>용광로에서 광석을 주괴로 녹이고, 모루에서 더 날카로운 곡괭이, 더 오래 타는 랜턴, 더 큰 배낭, 더 빠른 밧줄을 단조합니다.</p>
+              </div>
+            </div>
+          </article>
+          <article class="ld-feat ld-slab">
+            <div class="ld-slab__in">
+              <figure class="ld-phone"><img src="/assets/screens/lodara-s4.webp" alt="온실 밭에 고대 씨앗 심기" width="460" height="1000" loading="lazy" decoding="async" /></figure>
+              <div>
+                <span class="ld-feat__n">04</span>
+                <h3>황혼 유리 온실</h3>
+                <p>찾아온 고대 씨앗을 심어 수확하고 다음 탐사 전에 요리하세요. 요리마다 채굴을 돕는 방식이 다릅니다.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ld-band" id="posters" aria-labelledby="posters-h">
+      <div class="ld-wrap">
+        <div class="ld-band__head">
+          <h2 class="ld-h2" id="posters-h">내가 판 굴을 단면 포스터로 저장</h2>
+          <p>하루를 마감하면 그날 실제로 판 갱도가 온실 지붕부터 가장 깊은 곳까지 9:16 단면 포스터로 그려집니다.</p>
+        </div>
+        <ul class="ld-posters">
+          <li>
+            <figure class="ld-poster">
+              <img src="/lodara/img/poster-1.webp" alt="Lodara 단면 포스터, 0일차, 깊이 7m" width="540" height="960" loading="lazy" decoding="async" />
+              <figcaption>0일차 · <b>−7m</b></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="ld-poster">
+              <img src="/lodara/img/poster-2.webp" alt="Lodara 단면 포스터, 3일차, 깊이 24m" width="540" height="960" loading="lazy" decoding="async" />
+              <figcaption>3일차 · <b>−24m</b></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="ld-poster">
+              <img src="/lodara/img/poster-3.webp" alt="Lodara 단면 포스터, 9일차, 깊이 60m" width="540" height="960" loading="lazy" decoding="async" />
+              <figcaption>9일차 · <b>−60m</b></figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="ld-band" aria-labelledby="app-h">
+      <div class="ld-wrap">
+        <div class="ld-app ld-slab">
+          <div class="ld-slab__in">
+            <div>
+              <h2 class="ld-app__line" id="app-h">5지층 전체 · 온실 · 33종 도감은 앱에서</h2>
+              <p class="ld-app__sub">채굴·농사·단조는 인터넷 연결 없이도 플레이할 수 있습니다.</p>
+              <ul class="ld-meta">
+                <li class="ld-chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg><span>iPhone</span></li>
+                <li class="ld-chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.5.8-.5 1.4v16.8c0 .6.2 1.1.5 1.4l.1.1 9.4-9.4v-.2L3.7 2.1l-.1.1zm12.6 12.6-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1zm-12.5 7 9.9-5.6-3.2-3.2-6.7 8.8zm0-19.6 6.7 8.8 3.2-3.2-9.9-5.6z"/></svg><span>Android</span></li>
+                <li class="ld-chip ld-chip--status"><span>테스트 중</span></li>
+              </ul>
+            </div>
+            <img class="ld-app__icon" src="/assets/icons/lodara.png" alt="Lodara" width="512" height="512" loading="lazy" decoding="async" />
+          </div>
+        </div>
+        <div class="ld-next">
+          <a class="ld-next__app" href="/celrik/ko/"><span>스튜디오의 다음 앱</span><img src="/assets/icons/celrik-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" /><span>Celrik</span></a>
+          <span class="ld-next__legal"><a href="/lodara/ko/privacy/">개인정보처리방침</a><a href="/lodara/ko/support/">고객지원</a></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Lodara · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">채굴 크래프팅·대장간 단조 모험</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/ko/">스튜디오 허브</a>
+          <a href="/lodara/ko/privacy/">개인정보처리방침</a>
+          <a href="/lodara/ko/support/">고객지원</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>언어</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="언어 전환">
+          <a href="/lodara/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <span class="is-active" aria-current="page" data-lang-current="ko">한국어</span>
+          <a href="/lodara/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/lodara/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/lodara/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/lodara/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/lodara/lodara-demo.js" defer></script>
+</body>
+</html>

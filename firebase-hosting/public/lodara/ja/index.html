@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Lodara — ブラウザで遊べる洞窟採掘・鍛冶ゲーム</title>
+  <meta name="description" content="ランタンの灯りで8×20の坑道を掘り、銅と鉄を精錬して断面ポスターを保存。アプリでは地下5層と地上の温室が待っています。" />
+  <meta name="theme-color" content="#15100D" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="canonical" href="https://devluce-studio.web.app/lodara/ja/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/lodara/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/lodara/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/lodara/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/lodara/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/lodara/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/lodara/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/lodara/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Lodara — ブラウザで遊べる洞窟採掘・鍛冶ゲーム" />
+  <meta property="og:description" content="ランタンの灯りで8×20の坑道を掘り、銅と鉄を精錬して断面ポスターを保存。アプリでは地下5層と地上の温室が待っています。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/lodara/ja/" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/lodara/og/og-ja.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Lodara — ブラウザで遊べる洞窟採掘・鍛冶ゲーム" />
+  <meta name="twitter:description" content="ランタンの灯りで8×20の坑道を掘り、銅と鉄を精錬して断面ポスターを保存。アプリでは地下5層と地上の温室が待っています。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/lodara/og/og-ja.png" />
+  <link rel="preload" href="/lodara/fonts/murecho-800-ja.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/studio-shared.css" />
+  <link rel="stylesheet" href="/lodara/styles.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://devluce-studio.web.app/#website",
+      "url": "https://devluce-studio.web.app/",
+      "name": "DevLuce Studio",
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      }
+    },
+    {
+      "@type": [
+        "SoftwareApplication",
+        "VideoGame"
+      ],
+      "@id": "https://devluce-studio.web.app/lodara/#app",
+      "name": "Lodara",
+      "alternateName": [
+        "로다라",
+        "ロダラ"
+      ],
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Adventure",
+      "gamePlatform": [
+        "iOS",
+        "Android"
+      ],
+      "operatingSystem": "iOS 15.1+, Android 10+",
+      "inLanguage": "ja",
+      "description": "Lodara（ロダラ）は、iPhoneとAndroidで片手・縦画面で遊べる2D採掘＆農園ゲームです。ランタンの灯りで苔むす壌土層から黒曜石の核まで地下5層を掘り進め、1回の探索は90〜120秒。持ち帰った鉱石を地上のキャンプで精錬し、ツルハシ・ランタン・リュック・ロープを鍛えます。温室で育てた古代の種は次の探索を助ける料理になります。採掘・農作業・鍛冶はインターネット接続なしで遊べます。1日を終えると、その日に掘ったトンネルが9:16の断面ポスターとして保存されます。このページで第1・第2層の8×20坑道をすぐに試せます。",
+      "url": "https://devluce-studio.web.app/lodara/ja/",
+      "image": "https://devluce-studio.web.app/lodara/og/og-ja.png",
+      "author": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "contentRating": "4+"
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page ld-page" data-app-skin="lodara">
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ja/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <a class="v3-crumb__app" href="/lodara/ja/">
+          <img class="v3-crumb__icon" src="/assets/icons/lodara-192.png" alt="" width="192" height="192" />
+          <span>Lodara</span>
+        </a>
+      </div>
+      <nav class="v3-nav" aria-label="Lodara navigation">
+        <a class="v3-nav__link" href="#demo">体験</a>
+        <a class="v3-nav__link" href="#layers">地層</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#posters">ポスター</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/lodara/support/">サポート</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="ld-hero" id="demo" aria-labelledby="ld-h1">
+      <div class="ld-wrap ld-hero__grid">
+        <div class="ld-hero__copy">
+          <p class="ld-kicker">地下5層を掘って鍛冶と温室栽培</p>
+          <h1 class="ld-title" id="ld-h1"><img src="/assets/icons/lodara-192.png" alt="" width="192" height="192" fetchpriority="high" />Lodara</h1>
+          <p class="ld-lead">ランタンを灯して地下5層を掘り進めよう。持ち帰った鉱石は地上の溶鉱炉で精錬し、より強いツルハシに鍛え直す。たそがれのガラス温室では古代の種が芽吹きます。</p>
+          <p class="ld-geo">Lodara（ロダラ）は、iPhoneとAndroidで片手・縦画面で遊べる2D採掘＆農園ゲームです。ランタンの灯りで苔むす壌土層から黒曜石の核まで地下5層を掘り進め、1回の探索は90〜120秒。持ち帰った鉱石を地上のキャンプで精錬し、ツルハシ・ランタン・リュック・ロープを鍛えます。温室で育てた古代の種は次の探索を助ける料理になります。採掘・農作業・鍛冶はインターネット接続なしで遊べます。1日を終えると、その日に掘ったトンネルが9:16の断面ポスターとして保存されます。このページで第1・第2層の8×20坑道をすぐに試せます。</p>
+          <ul class="ld-meta">
+            <li class="ld-chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.5.8-.5 1.4v16.8c0 .6.2 1.1.5 1.4l.1.1 9.4-9.4v-.2L3.7 2.1l-.1.1zm12.6 12.6-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1zm-12.5 7 9.9-5.6-3.2-3.2-6.7 8.8zm0-19.6 6.7 8.8 3.2-3.2-9.9-5.6z"/></svg><span>iPhone・Android</span></li>
+            <li class="ld-chip ld-chip--status"><span>テスト中</span></li>
+          </ul>
+        </div>
+        <div id="lodara-demo" class="dig ld-slab" data-phase="ready" data-img="/lodara/img/">
+          <div class="dig__in ld-slab__in">
+            <div class="dig__head">
+              <div>
+                <h2 class="dig__title" id="demo-title">8×20の坑道を体験</h2>
+                <p class="dig__sub">第1・第2層、ランタンの油は60秒。</p>
+              </div>
+            </div>
+            <div class="dig__hud">
+              <div class="dig__stat dig__stat--oil">
+                <span class="dig__label">油</span>
+                <span class="dig__val"><span class="dig__bar"><i data-hud="oilbar"></i></span><b data-hud="oil">60</b></span>
+              </div>
+              <div class="dig__stat">
+                <span class="dig__label">深さ</span>
+                <span class="dig__val"><b data-hud="depth">−0 m</b></span>
+              </div>
+              <div class="dig__stat">
+                <span class="dig__label">銅</span>
+                <span class="dig__val"><img src="/lodara/img/item-ore-copper.webp" alt="銅鉱石" width="96" height="96" /><b data-hud="copper">0</b></span>
+              </div>
+              <div class="dig__stat">
+                <span class="dig__label">鉄</span>
+                <span class="dig__val"><img src="/lodara/img/item-ore-iron.webp" alt="鉄鉱石" width="96" height="96" /><b data-hud="iron">0</b></span>
+              </div>
+            </div>
+            <div class="dig__stage">
+              <canvas tabindex="0" role="application" aria-roledescription="game" aria-label="Lodara 8×20坑道。タップまたは矢印キーで採掘者の隣を掘ります。" width="384" height="576"></canvas>
+              <div class="dig__toast" data-role="toast" role="status" hidden></div>
+              <div class="dig__panel dig__panel--ready" data-panel="ready">
+                <h3>ランタンを灯そう</h3>
+                <p>採掘者の隣の岩をタップ、または長押しで掘ります。空いたマスをタップすると歩きます。鉱脈は灯りの端できらめきます。</p>
+                <button type="button" class="ld-btn" data-action="start">採掘スタート</button>
+              </div>
+              <div class="dig__panel dig__panel--forge" data-panel="forge" hidden>
+                <h3>ミニ溶鉱炉</h3>
+                <p class="ld-mono">鉱石3 → インゴット1</p>
+                <div class="dig__forge">
+                  <div class="dig__row"><img src="/lodara/img/item-ore-copper.webp" alt="銅鉱石" width="96" height="96" /><span>銅鉱石</span><b data-f="ore-copper">0</b><span class="dig__arrow" aria-hidden="true">→</span><img src="/lodara/img/item-ingot-copper.webp" alt="銅インゴット" width="96" height="96" /><b data-f="bar-copper">0</b></div>
+                  <div class="dig__row"><img src="/lodara/img/item-ore-iron.webp" alt="鉄鉱石" width="96" height="96" /><span>鉄鉱石</span><b data-f="ore-iron">0</b><span class="dig__arrow" aria-hidden="true">→</span><img src="/lodara/img/item-ingot-iron.webp" alt="鉄インゴット" width="96" height="96" /><b data-f="bar-iron">0</b></div>
+                </div>
+                <p class="dig__tier" data-f="tier" aria-live="polite"></p>
+                <p data-f="note" aria-live="polite"></p>
+                <div class="dig__actions" data-f="actions" hidden>
+                  <button type="button" class="ld-btn" data-action="poster">ポスターを作る</button>
+                  <button type="button" class="ld-btn ld-btn--ghost" data-action="again">もう一度掘る</button>
+                </div>
+              </div>
+              <div class="dig__panel dig__panel--poster" data-panel="poster" hidden>
+                <h3>あなたの断面ポスター</h3>
+                <img class="dig__poster" src="/lodara/img/poster-1.webp" alt="" width="540" height="960" />
+                <div class="dig__actions">
+                  <a class="ld-btn" data-role="save" href="#demo" download="lodara-poster.png">PNGを保存</a>
+                  <button type="button" class="ld-btn ld-btn--ghost" data-action="again">もう一度掘る</button>
+                </div>
+                <p class="dig__bridge">全5層・温室・33項目の図鑑はアプリで</p>
+              </div>
+            </div>
+            <div class="dig__foot">
+              <button type="button" class="ld-btn ld-btn--ghost" data-action="go-up" data-role="go-up" disabled>↑ 地上へ</button>
+              <span class="dig__keys">矢印キー＋スペース</span>
+              <span class="dig__tier">ツルハシ <b data-hud="tier">T1</b></span>
+            </div>
+            <p class="sr-only" data-role="live" aria-live="polite"></p>
+          </div>
+          <script type="application/json" id="lodara-i18n">{"oil_s":"{s}秒","hint_dig":"採掘者の下の岩をタップ、または長押し。","toast_layer2":"粘板岩層：T1のツルハシで岩1つに6回。","toast_locked":"第3〜5層はアプリで遊べます。","toast_dry":"ランタンの油が切れました。ロープで引き上げます。","forge_smelting":"精錬中…","forge_up":"インゴット{n}個が完成。ツルハシが鋭くなりました。","forge_none":"鉱石3個でインゴット1個。次はもう少し掘ってみよう。","pick_tier":"ツルハシ T{a} → T{b}","live":"最大深度{m}m。銅鉱石{cu}、鉄鉱石{fe}。","poster_alt":"断面ポスター、{day}日目、深さ{m}m","poster_title":"ロダラ","poster_day":"{day}日目","poster_deepest":"最大深度","poster_unexplored":"??? 未踏","range":"{from}–{to}m","stratum_1":"苔むす壌土層","stratum_2":"粘板岩層","stratum_3":"エメラルド晶洞","gear_pickaxe":"ツルハシ","gear_lantern":"ランタン","gear_satchel":"リュック","gear_rope":"ロープ"}</script>
+        </div>
+      </div>
+    </section>
+
+    <section class="ld-band" id="layers" aria-labelledby="layers-h">
+      <div class="ld-wrap ld-cut">
+        <div>
+          <div class="ld-surface" aria-hidden="true">
+            <img class="is-house" src="/lodara/img/surface-glasshouse.webp" alt="" width="288" height="480" loading="lazy" decoding="async" />
+            <img class="is-frame" src="/lodara/img/surface-headframe.webp" alt="" width="192" height="480" loading="lazy" decoding="async" />
+            <img class="is-forge" src="/lodara/img/surface-forge.webp" alt="" width="320" height="480" loading="lazy" decoding="async" />
+          </div>
+          <ol class="ld-strata">
+            <li class="ld-stratum" style="--st-base:#5B4330;--st-glow:#FFB27A; background-image:url(/lodara/img/tile-s1-loam.webp);">
+              <span><span class="ld-stratum__name">苔むす壌土層</span><span class="ld-stratum__range">0–12m</span></span>
+              <span><span class="ld-stratum__ore"><img src="/lodara/img/item-ore-copper.webp" alt="" width="96" height="96" style="width:20px;height:20px" />銅鉱石</span> <span class="ld-badge ld-badge--demo">体験</span></span>
+            </li>
+            <li class="ld-stratum" style="--st-base:#3D4552;--st-glow:#C8CDD4; background-image:url(/lodara/img/tile-s2-slate.webp);">
+              <span><span class="ld-stratum__name">粘板岩層</span><span class="ld-stratum__range">12–24m</span></span>
+              <span><span class="ld-stratum__ore"><img src="/lodara/img/item-ore-iron.webp" alt="" width="96" height="96" style="width:20px;height:20px" />鉄鉱石</span> <span class="ld-badge ld-badge--demo">体験</span></span>
+            </li>
+            <li class="ld-stratum is-app" style="--st-base:#23332F;--st-glow:#8CF5C6; background-image:url(/lodara/img/tile-s3-geode.webp);">
+              <span><span class="ld-stratum__name">エメラルド晶洞</span><span class="ld-stratum__range">24–36m</span></span>
+              <span><span class="ld-badge ld-badge--app">アプリ</span></span>
+            </li>
+            <li class="ld-stratum is-app" style="--st-base:#4A2D1B;--st-glow:#FFD27A; background-image:url(/lodara/img/tile-s4-resin.webp);">
+              <span><span class="ld-stratum__name">化石コハクの宝庫</span><span class="ld-stratum__range">36–48m</span></span>
+              <span><span class="ld-badge ld-badge--app">アプリ</span></span>
+            </li>
+            <li class="ld-stratum is-app" style="--st-base:#1B1522;--st-glow:#C3CCFF; background-image:url(/lodara/img/tile-s5-obsidian.webp);">
+              <span><span class="ld-stratum__name">黒曜石の核</span><span class="ld-stratum__range">48–60m</span></span>
+              <span><span class="ld-badge ld-badge--app">アプリ</span></span>
+            </li>
+          </ol>
+        </div>
+        <div class="ld-band__head">
+          <h2 class="ld-h2" id="layers-h">地上にはガラス温室、地下には自分だけの鉱山</h2>
+          <p>地上にはたそがれのガラス温室とレンガの溶鉱炉、金床のあるキャンプ。その下には、深くなるほど暗く、豊かになる5つの地層が広がります。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ld-band" id="features" aria-labelledby="features-h">
+      <div class="ld-wrap">
+        <div class="ld-band__head">
+          <h2 class="ld-h2" id="features-h">Lodaraでできること</h2>
+        </div>
+        <div class="ld-feats">
+          <article class="ld-feat ld-slab">
+            <div class="ld-slab__in">
+              <figure class="ld-phone"><img src="/assets/screens/lodara-s1.webp" alt="Lodaraのキャンプ：坑道の上の温室、櫓、溶鉱炉" width="460" height="1000" loading="lazy" decoding="async" /></figure>
+              <div>
+                <span class="ld-feat__n">01</span>
+                <h3>ランタンの灯りで採掘</h3>
+                <p>採掘者の隣のマスをタップ、または長押しして岩を砕きます。ひびが走り、破片が飛び、灯りの端で鉱脈がきらめきます。</p>
+              </div>
+            </div>
+          </article>
+          <article class="ld-feat ld-slab">
+            <div class="ld-slab__in">
+              <figure class="ld-phone"><img src="/assets/screens/lodara-s2.webp" alt="苔むす壌土層をランタンの灯りで採掘" width="460" height="1000" loading="lazy" decoding="async" /></figure>
+              <div>
+                <span class="ld-feat__n">02</span>
+                <h3>5つの地層</h3>
+                <p>銅の鉱脈が眠る苔むす壌土層、鉄鉱石の粘板岩層、自ら光るエメラルド晶洞、化石コハクの宝庫、そして最深部の星鉱が光る黒曜石の核へ。</p>
+              </div>
+            </div>
+          </article>
+          <article class="ld-feat ld-slab">
+            <div class="ld-slab__in">
+              <figure class="ld-phone"><img src="/assets/screens/lodara-s3.webp" alt="溶鉱炉と金床、4つの装備トラック" width="460" height="1000" loading="lazy" decoding="async" /></figure>
+              <div>
+                <span class="ld-feat__n">03</span>
+                <h3>キャンプで精錬と鍛冶</h3>
+                <p>溶鉱炉で鉱石をインゴットにし、金床で鋭いツルハシ、長く灯るランタン、大きなリュック、速いロープを鍛えます。</p>
+              </div>
+            </div>
+          </article>
+          <article class="ld-feat ld-slab">
+            <div class="ld-slab__in">
+              <figure class="ld-phone"><img src="/assets/screens/lodara-s4.webp" alt="温室の畑に古代の種を植える" width="460" height="1000" loading="lazy" decoding="async" /></figure>
+              <div>
+                <span class="ld-feat__n">04</span>
+                <h3>たそがれのガラス温室</h3>
+                <p>見つけた古代の種を植えて収穫し、次の探索の前に料理しましょう。料理ごとに採掘を助ける形が違います。</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ld-band" id="posters" aria-labelledby="posters-h">
+      <div class="ld-wrap">
+        <div class="ld-band__head">
+          <h2 class="ld-h2" id="posters-h">掘ったトンネルを断面ポスターに保存</h2>
+          <p>1日を終えると、その日に掘ったトンネルが温室の屋根から最深部まで9:16の断面ポスターになります。</p>
+        </div>
+        <ul class="ld-posters">
+          <li>
+            <figure class="ld-poster">
+              <img src="/lodara/img/poster-1.webp" alt="Lodara断面ポスター、0日目、深さ7m" width="540" height="960" loading="lazy" decoding="async" />
+              <figcaption>0日目 · <b>−7m</b></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="ld-poster">
+              <img src="/lodara/img/poster-2.webp" alt="Lodara断面ポスター、3日目、深さ24m" width="540" height="960" loading="lazy" decoding="async" />
+              <figcaption>3日目 · <b>−24m</b></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="ld-poster">
+              <img src="/lodara/img/poster-3.webp" alt="Lodara断面ポスター、9日目、深さ60m" width="540" height="960" loading="lazy" decoding="async" />
+              <figcaption>9日目 · <b>−60m</b></figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="ld-band" aria-labelledby="app-h">
+      <div class="ld-wrap">
+        <div class="ld-app ld-slab">
+          <div class="ld-slab__in">
+            <div>
+              <h2 class="ld-app__line" id="app-h">全5層・温室・33項目の図鑑はアプリで</h2>
+              <p class="ld-app__sub">採掘・農作業・鍛冶はインターネット接続なしで遊べます。</p>
+              <ul class="ld-meta">
+                <li class="ld-chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg><span>iPhone</span></li>
+                <li class="ld-chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.5.8-.5 1.4v16.8c0 .6.2 1.1.5 1.4l.1.1 9.4-9.4v-.2L3.7 2.1l-.1.1zm12.6 12.6-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1zm-12.5 7 9.9-5.6-3.2-3.2-6.7 8.8zm0-19.6 6.7 8.8 3.2-3.2-9.9-5.6z"/></svg><span>Android</span></li>
+                <li class="ld-chip ld-chip--status"><span>テスト中</span></li>
+              </ul>
+            </div>
+            <img class="ld-app__icon" src="/assets/icons/lodara.png" alt="Lodara" width="512" height="512" loading="lazy" decoding="async" />
+          </div>
+        </div>
+        <div class="ld-next">
+          <a class="ld-next__app" href="/celrik/ja/"><span>スタジオの次のアプリ</span><img src="/assets/icons/celrik-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" /><span>Celrik</span></a>
+          <span class="ld-next__legal"><a href="/lodara/privacy/">プライバシーポリシー</a><a href="/lodara/support/">サポート</a></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Lodara · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">地下5層を掘って鍛冶と温室栽培</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/ja/">スタジオハブ</a>
+          <a href="/lodara/privacy/">プライバシーポリシー</a>
+          <a href="/lodara/support/">サポート</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>言語</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="言語切替">
+          <a href="/lodara/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/lodara/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <span class="is-active" aria-current="page" data-lang-current="ja">日本語</span>
+          <a href="/lodara/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/lodara/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/lodara/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/lodara/lodara-demo.js" defer></script>
+</body>
+</html>

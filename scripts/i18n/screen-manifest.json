@@ -1,4 +1,44 @@
 {
+  "lodara": {
+    "screens": [
+      {
+        "src": "/assets/screens/lodara-s1.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 39474
+      },
+      {
+        "src": "/assets/screens/lodara-s2.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 23242
+      },
+      {
+        "src": "/assets/screens/lodara-s3.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 19744
+      },
+      {
+        "src": "/assets/screens/lodara-s4.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 41060
+      },
+      {
+        "src": "/assets/screens/lodara-s5.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 22622
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/lodara-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 15272
+    }
+  },
   "celrik": {
     "screens": [
       {

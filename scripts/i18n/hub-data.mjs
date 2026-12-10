@@ -136,7 +136,7 @@ export function renderHubPage(langKey) {
             operatingSystem: "iOS, Android",
             url: fullUrl(slug, langKey),
             inLanguage: ALL_IN_LANGUAGE,
-            offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+            ...(APP_V3_META[slug].noOffers ? {} : { offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }),
             description: APP_V3_COPY[slug][langKey].short,
           },
         })),
