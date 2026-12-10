@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Krimpo — Bandeja macOS y Compresor Local de Imágenes</title>
+  <meta name="description" content="Arrastra imágenes, videos y PDF a tu bandeja en macOS. Comprime offline a 8, 25 o 50 MB, borra metadatos EXIF en tu navegador o Mac y arrastra resultados." />
+  <meta name="theme-color" content="#EBF1F8" />
+  <link rel="canonical" href="https://devluce-studio.web.app/krimpo/es/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/krimpo/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/krimpo/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/krimpo/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/krimpo/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/krimpo/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/krimpo/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/krimpo/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Krimpo — Bandeja macOS y Compresor Local de Imágenes" />
+  <meta property="og:description" content="Cero envíos al servidor: comprime JPEG, PNG o WebP y elimina metadatos EXIF/GPS directamente en tu navegador." />
+  <meta property="og:url" content="https://devluce-studio.web.app/krimpo/es/" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/krimpo.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Krimpo — Bandeja macOS y Compresor Local de Imágenes" />
+  <meta name="twitter:description" content="Arrastra imágenes, videos y PDF a tu bandeja en macOS. Comprime offline a 8, 25 o 50 MB, borra metadatos EXIF en tu navegador o Mac y arrastra resultados." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/krimpo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
+  <link rel="stylesheet" href="/krimpo/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/krimpo/#app",
+      "name": "Krimpo: Bandeja y Compresor",
+      "alternateName": "Krimpo: File Shelf & Compress",
+      "operatingSystem": "macOS 14.0+",
+      "applicationCategory": "UtilitiesApplication",
+      "softwareVersion": "1.0.0",
+      "url": "https://devluce-studio.web.app/krimpo/es/",
+      "image": "https://devluce-studio.web.app/assets/icons/krimpo.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Krimpo (com.devluce.krimpo) es una utilidad nativa para macOS 14.0+ de menos de 15 MB que combina una bandeja flotante en la barra de menús y el borde de la pantalla con un motor offline de compresión y conversión por lotes de imágenes, videos y PDF. Funciona localmente en el Mac sin subidas a la nube, cuentas ni permisos de Accesibilidad."
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/krimpo/#webtool",
+      "name": "Krimpo Compresor Local de Imágenes en Navegador",
+      "url": "https://devluce-studio.web.app/krimpo/es/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "100% client-side HTML5 Canvas image compression for JPEG, PNG, and WebP with zero server uploads",
+        "Quality slider (40%–95%) and max long-edge resizing (Original, 1920px, 1280px, 800px)",
+        "Automatic EXIF and GPS metadata stripping via local canvas re-encoding",
+        "Real-time before/after byte savings receipt, preview, and instant local file download"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="krimpo">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/es/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/krimpo-192.png" alt="" width="192" height="192" />
+          <span>Krimpo</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Krimpo navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Herramienta</a>
+        <a class="v3-nav__link" href="#screens">Capturas</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funciones</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/krimpo/support/">Soporte</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="Alternar tema claro u oscuro" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="krimpo">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/krimpo-192.png" alt="Krimpo app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Krimpo</h1>
+          <p class="v3-app-hero__lead">Suelta imágenes, videos y PDF en una ligera bandeja nativa de macOS bajo 15 MB. Comprime offline, elimina EXIF/GPS al instante y arrastra los resultados sin fricción.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Probar herramienta</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/krimpo/support/">macOS y soporte</a>
+          </div>
+          <p class="v3-app-hero__meta">macOS 14.0+ · Universal · 6 idiomas</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero v3-device-frame--macos">
+            <img src="/assets/screens/krimpo-s1.webp" alt="Krimpo main interface" width="960" height="600" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Herramienta interactiva web</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<div id="krimpo-tool" class="frost-shell" data-lang="es">
+          <div class="frost-head">
+            <div class="frost-head__info">
+              <div class="frost-head__top">
+                <h3 class="frost-head__title">Compresor local de imágenes en navegador</h3>
+                <span class="frost-pill frost-pill--local">0 BYTES ENVIADOS</span>
+                <span class="frost-pill frost-pill--exif">BORRA EXIF/GPS</span>
+              </div>
+              <p class="frost-head__sub">Cero envíos al servidor: comprime JPEG, PNG o WebP y elimina metadatos EXIF y GPS directamente en tu navegador.</p>
+            </div>
+            <div class="frost-head__actions">
+              <button type="button" class="kr-btn kr-btn--sm" data-role="clear-btn" disabled>Limpiar</button>
+            </div>
+          </div>
+
+          <div class="frost-dropzone" data-role="dropzone" tabindex="0" role="region" aria-label="Suelta imágenes aquí o elige archivos (JPEG · PNG · WebP)">
+            <input class="frost-file-input" type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/avif,image/bmp" multiple data-role="file-input" aria-label="Elegir imágenes" />
+            <div class="frost-dropzone__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </div>
+            <p class="frost-dropzone__title">Suelta imágenes aquí o elige archivos (JPEG · PNG · WebP)</p>
+            <p class="frost-dropzone__hint">Hasta 5 imágenes por lote · Compatible con arrastrar o pegar desde portapapeles</p>
+            <div class="frost-dropzone__buttons">
+              <button type="button" class="kr-btn kr-btn--primary" data-role="choose-btn">Elegir imágenes</button>
+              <button type="button" class="kr-btn" data-role="sample-photo-btn">Probar foto de muestra</button>
+              <button type="button" class="kr-btn" data-role="sample-screen-btn">Probar captura</button>
+            </div>
+          </div>
+
+          <div class="frost-controls">
+            <div class="ctrl-block">
+              <div class="ctrl-label-row">
+                <span class="ctrl-label">Formato de salida</span>
+              </div>
+              <div class="chip-row" role="group" aria-label="Formato de salida">
+                <button type="button" class="kr-chip is-active" data-format="image/webp" aria-pressed="true">WebP</button>
+                <button type="button" class="kr-chip" data-format="image/jpeg" aria-pressed="false">JPEG</button>
+                <button type="button" class="kr-chip" data-format="image/png" aria-pressed="false">PNG</button>
+              </div>
+            </div>
+
+            <div class="ctrl-block">
+              <div class="ctrl-label-row">
+                <label class="ctrl-label" for="krimpo-quality-slider">Calidad</label>
+                <span class="ctrl-val tabular" data-role="quality-value">80%</span>
+              </div>
+              <input id="krimpo-quality-slider" class="kr-slider" type="range" min="40" max="95" step="5" value="80" data-role="quality-slider" />
+              <p class="ctrl-note" data-role="quality-note"></p>
+            </div>
+
+            <div class="ctrl-block">
+              <div class="ctrl-label-row">
+                <span class="ctrl-label">Lado largo máx.</span>
+              </div>
+              <div class="chip-row" role="group" aria-label="Lado largo máx.">
+                <button type="button" class="kr-chip" data-max-edge="0" aria-pressed="false">Original</button>
+                <button type="button" class="kr-chip is-active" data-max-edge="1920" aria-pressed="true">1920px</button>
+                <button type="button" class="kr-chip" data-max-edge="1280" aria-pressed="false">1280px</button>
+                <button type="button" class="kr-chip" data-max-edge="800" aria-pressed="false">800px</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="receipt-summary" data-role="receipt-summary" hidden aria-live="polite">
+            <div class="receipt-summary__stats">
+              <span class="receipt-summary__count" data-role="summary-count"></span>
+              <span class="receipt-summary__bytes tabular" data-role="summary-bytes"></span>
+              <span class="receipt-badge receipt-badge--saved" data-role="summary-pct"></span>
+            </div>
+            <div class="receipt-summary__actions">
+              <button type="button" class="kr-btn kr-btn--sm kr-btn--emerald" data-role="download-all-btn" hidden></button>
+            </div>
+          </div>
+
+          <div class="shelf-list" data-role="shelf-list" hidden aria-live="polite"></div>
+
+          <div class="preview-panel" data-role="preview-panel" hidden>
+            <div class="preview-panel__head">
+              <h4 class="preview-panel__title" data-role="preview-title"></h4>
+            </div>
+            <div class="preview-panel__stage">
+              <img data-role="preview-img" src="/assets/screens/krimpo-thumb.webp" alt="Compressed image preview" width="480" height="300" />
+            </div>
+          </div>
+
+          <div class="exif-notice">
+            <svg class="exif-notice__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            <span>La recodificación en HTML5 Canvas retira automáticamente metadatos EXIF, cámara, lente y ubicación GPS dentro de tu dispositivo.</span>
+          </div>
+
+          <div class="macos-bridge">
+            <p class="macos-bridge__text">¿Necesitas lotes de carpetas, conversión HEIC/AVIF, video a 8/25/50 MB, unión y división de PDF y bandeja en la barra de menús? Usa Krimpo para macOS 14.0+.</p>
+            <a class="kr-btn kr-btn--primary kr-btn--sm" href="/krimpo/support/">Guía macOS y soporte</a>
+          </div>
+
+          <div class="kr-toast" data-role="toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Dentro de Krimpo</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--5 v3-filmstrip--macos">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery v3-device-frame--macos">
+              <img src="/assets/screens/krimpo-s1.webp" alt="Krimpo — Bandeja en barra de menús con recibo de ahorro y arrastre en lote" width="960" height="600" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Bandeja en barra de menús con recibo de ahorro y arrastre en lote</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery v3-device-frame--macos">
+              <img src="/assets/screens/krimpo-s2.webp" alt="Krimpo — Panel oscuro translúcido con 4 ajustes rápidos y control de imagen" width="960" height="600" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Panel oscuro translúcido con 4 ajustes rápidos y control de imagen</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery v3-device-frame--macos">
+              <img src="/assets/screens/krimpo-s3.webp" alt="Krimpo — Video exacto a 8/25/50 MB y compresión/división de PDF con texto" width="960" height="600" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Video exacto a 8/25/50 MB y compresión/división de PDF con texto</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery v3-device-frame--macos">
+              <img src="/assets/screens/krimpo-s4.webp" alt="Krimpo — Zona de soltado sin permisos extra, muestra de 4,2 MB y escudo EXIF" width="960" height="600" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Zona de soltado sin permisos extra, muestra de 4,2 MB y escudo EXIF</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery v3-device-frame--macos">
+              <img src="/assets/screens/krimpo-s5.webp" alt="Krimpo — Gráfico mensual de GB ahorrados y respaldo JSON local" width="960" height="600" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Gráfico mensual de GB ahorrados y respaldo JSON local</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Funciones clave</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Bandeja flotante sin permisos extra</h3>
+            <p>Arrastra archivos a la barra de menús o al borde magnético de la pantalla sin robar el foco ni pedir Accesibilidad.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Imágenes, video y PDF offline</h3>
+            <p>Convierte HEIC, WebP, AVIF, MP4, GIF y PDF en tu Mac con metas de 8/25/50 MB, unión/división PDF y borrado EXIF/GPS.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Arrastre directo y protección de tamaño</h3>
+            <p>Arrastra cada tarjeta o todo el lote hacia correo o mensajería; si un archivo no encoge, conserva el original intacto.</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/lodara/es/">
+            <span class="v3-next-link__label">Siguiente app</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/lodara-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Lodara</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/krimpo/privacy/">Política de privacidad</a>
+            <a href="/krimpo/support/">Soporte</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Krimpo · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">Bandeja en barra de menús macOS y compresor offline de imágenes, video y PDF.</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/es/">Estudio</a>
+          <a href="/krimpo/privacy/">Política de privacidad</a>
+          <a href="/krimpo/support/">Soporte</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Idioma</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="Selector de idioma">
+          <a href="/krimpo/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/krimpo/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/krimpo/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <span class="is-active" aria-current="page" data-lang-current="es">Español</span>
+          <a href="/krimpo/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/krimpo/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/krimpo/krimpo-engine.js"></script>
+  <script src="/krimpo/krimpo-ui.js"></script>
+</body>
+</html>

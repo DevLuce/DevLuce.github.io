@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Krimpo 고객지원 — macOS 파일 선반·단축키·로컬 백업 안내</title>
+  <meta name="description" content="macOS 14.0+용 Krimpo 빠른 시작 안내: 메뉴바·가장자리 선반, 전역 단축키, EXIF 삭제, PDF 병합·분할 및 로컬 JSON 백업." />
+  <meta name="theme-color" content="#EBF1F8" />
+  <link rel="canonical" href="https://devluce-studio.web.app/krimpo/ko/support/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/krimpo/support/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/krimpo/ko/support/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/krimpo/support/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="/krimpo/styles.css" />
+  <link rel="stylesheet" href="/studio-shared.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/krimpo/ko/">
+        <img class="brand__icon" src="/assets/icons/krimpo-192.png" alt="Krimpo 아이콘" width="192" height="192" />
+        <span>Krimpo</span>
+        <span class="brand__tag">macOS</span>
+      </a>
+      <nav class="nav-links" aria-label="Krimpo 탐색">
+        <a href="/ko/">스튜디오 허브</a>
+        <a href="/krimpo/ko/">로컬 이미지 압축기</a>
+        <a href="/krimpo/ko/privacy/">개인정보처리방침</a>
+        <a href="/krimpo/ko/support/" aria-current="page">고객지원</a>
+        <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="라이트 프로스트 / 다크 옵시디언 테마 전환" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container container--prose">
+      <nav class="breadcrumb" aria-label="이동 경로">
+        <ol>
+          <li><a href="/ko/">홈</a></li>
+          <li><a href="/krimpo/ko/">Krimpo</a></li>
+          <li><span aria-current="page">고객지원</span></li>
+        </ol>
+      </nav>
+
+      <section class="section">
+        <h1>Krimpo 고객지원 및 빠른 시작</h1>
+        <p class="lead">버전 1.0.0 &middot; macOS 14.0+ Universal (Apple Silicon · Intel) &middot; DevLuce Studio</p>
+
+        <div class="callout callout--frost">
+          <strong>브라우저 체험 &amp; macOS 네이티브 앱:</strong> 지금 바로 <a href="/krimpo/ko/">브라우저 로컬 이미지 압축기</a>에서 JPEG·PNG·WebP 압축과 EXIF 제거를 테스트해 보실 수 있으며, 폴더 일괄 처리·동영상·PDF 압축 및 메뉴바 선반은 15 MB 미만 순정 macOS 14.0+ 앱으로 오프라인 사용 가능합니다.
+        </div>
+
+        <div class="callout">
+          <strong>직접 문의 이메일:</strong> <a href="mailto:whchoi000@gmail.com?subject=Krimpo%20%EB%AC%B8%EC%9D%98"><strong>whchoi000@gmail.com</strong></a>
+          <div class="app-bridge__actions" style="margin-top:14px;">
+            <a class="kr-btn kr-btn--primary" href="mailto:whchoi000@gmail.com?subject=Krimpo%20%EB%AC%B8%EC%9D%98">이메일 문의하기</a>
+            <a class="kr-btn" href="/krimpo/ko/privacy/">개인정보처리방침</a>
+          </div>
+        </div>
+
+        <h2>빠른 시작 안내</h2>
+        <div class="guide-list">
+          <article class="guide-item">
+            <h3>권한 팝업 없는 4+1 드롭 선반 사용법</h3>
+            <p>파일을 메뉴바 아이콘에 바로 놓거나 화면 좌·우 가장자리 자석 탭에 가까이 대면 현재 작업 앱의 포커스를 뺏지 않고 선반이 펼쳐집니다. 전역 단축키(<code>⌥⇧D</code> 선반 열기/닫기, <code>⌥⇧C</code> 클립보드 이미지 즉시 압축, <code>⌥⇧V</code> 클립보드 선반 담기), Finder 공유 확장, 그리고 첫 실행 직후 4.2 MB 내장 샘플 체험도 바로 이용할 수 있습니다.</p>
+          </article>
+          <article class="guide-item">
+            <h3>지원 포맷 및 용량 역증가 자동 방어</h3>
+            <p>이미지(JPEG·PNG·HEIC·HEIF·AVIF·WebP·TIFF·GIF 변환 및 EXIF/GPS 자동 삭제), 동영상(하드웨어 가속 HEVC·H.264 MP4 및 10/15 fps GIF · 8/25/50 MB 목표 압축), PDF(텍스트 보존 압축·스캔본 압축·선반 순서 병합·페이지/범위 분할)를 지원합니다. 재압축 결과가 원본보다 커질 경우 원본을 그대로 유지합니다.</p>
+          </article>
+          <article class="guide-item">
+            <h3>시스템 요구 사양 및 즉시 드래그 아웃</h3>
+            <p>macOS 14.0(Sonoma) 이상 Apple Silicon 및 Intel Mac을 모두 지원하는 Universal 바이너리입니다. 개별 결과 카드나 [모두 끌어오기] 그립을 메신저·이메일·브라우저·Finder로 바로 끌어다 쓸 수 있으며 Space 키 Quick Look 미리보기와 <code>⌘C</code> 복사를 지원합니다.</p>
+          </article>
+          <article class="guide-item">
+            <h3>로컬 JSON 설정·통계 백업 및 복원</h3>
+            <p>Krimpo 설정 &rarr; 자동화 및 백업 탭에서 <strong>설정 내보내기</strong>를 누르면 프리셋과 누적 절약 통계를 로컬 JSON 파일로 저장할 수 있으며, <strong>설정 가져오기</strong>로 다른 Mac에서도 안전하게 복원할 수 있습니다.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand"><svg class="v3-footer__mark" width="18" height="18" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>Krimpo · DevLuce Studio</div>
+        <div class="site-footer__links">
+          <a href="/ko/">DevLuce Studio</a>
+          <a href="/krimpo/ko/">로컬 이미지 압축기</a>
+          <a href="/krimpo/support/">English Support</a>
+          <a href="/krimpo/ko/privacy/">개인정보처리방침</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>언어</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="언어 전환">
+          <a href="/krimpo/support/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <span class="is-active" aria-current="page" data-lang-current="ko">한국어</span>
+        </nav>
+      </div>
+      <div class="site-footer__copy">
+        <span>&copy; 2026 DevLuce Studio. All rights reserved.</span>
+        <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/krimpo/krimpo-ui.js"></script>
+</body>
+</html>

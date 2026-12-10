@@ -32,8 +32,17 @@
 }
 
 /* ============================================================
- * 21-APP SIGNATURE PALETTE MAP (exact spec §5-1)
+ * 22-APP SIGNATURE PALETTE MAP (exact spec §5-1)
  * ============================================================ */
+[data-app-skin="krimpo"] {
+  --app-bg: #EBF1F8;
+  --app-surface: #FFFFFF;
+  --app-accent: #1D63DC;
+  --app-accent-ink: #FFFFFF;
+  --app-ink: #0F172A;
+  --app-ink-muted: #475569;
+  --app-border: rgba(15, 23, 42, 0.12);
+}
 [data-app-skin="lodara"] {
   --app-bg: #15100D;
   --app-surface: #221A15;
@@ -530,6 +539,23 @@ body.v3-app-page main {
   background: #0F1014;
 }
 
+/* macOS 16:10 display bezel (no phone Dynamic Island pill) */
+.v3-device-frame--macos {
+  max-width: 520px;
+  padding: 7px;
+  border-radius: 16px;
+  background: linear-gradient(155deg, #2D323B 0%, #14171D 58%, #232831 100%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.v3-device-frame--macos::before {
+  display: none;
+}
+
+.v3-device-frame--macos img {
+  border-radius: 10px;
+}
+
 /* ============================================================
  * APP DETAIL PAGE — 4-BAND ARCHITECTURE (All 16 Apps)
  * ============================================================ */
@@ -658,6 +684,10 @@ body.v3-app-page main {
   max-width: 262px;
 }
 
+.v3-device-frame--app-hero.v3-device-frame--macos {
+  max-width: 520px;
+}
+
 .v3-app-hero--dark .v3-device-frame--app-hero {
   box-shadow: var(--device-shadow-dark);
 }
@@ -737,6 +767,7 @@ body.v3-app-page main {
 }
 
 .v3-workbench-frame .desk-shell,
+.v3-workbench-frame .frost-shell,
 .v3-workbench-frame .concert-shell,
 .v3-workbench-frame .tide-shell,
 .v3-workbench-frame .darkroom-shell,
@@ -819,6 +850,46 @@ body.v3-app-page main {
 
 .v3-device-frame--gallery img {
   border-radius: 21px;
+}
+
+.v3-filmstrip--macos {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.v3-filmstrip--macos .v3-screen-card {
+  padding: 18px 16px 16px;
+}
+
+.v3-filmstrip--macos .v3-device-frame--gallery {
+  max-width: 100%;
+  padding: 6px;
+  border-radius: 14px;
+}
+
+.v3-filmstrip--macos .v3-device-frame--gallery img {
+  border-radius: 9px;
+}
+
+.v3-filmstrip--macos .v3-screen-card__cap {
+  max-width: 34ch;
+}
+
+@media (max-width: 1120px) {
+  .v3-filmstrip--macos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    overflow-x: visible;
+  }
+  .v3-filmstrip--macos .v3-screen-card {
+    flex: none;
+  }
+}
+
+@media (max-width: 680px) {
+  .v3-filmstrip--macos {
+    grid-template-columns: 1fr;
+  }
 }
 
 .v3-screen-card__cap {

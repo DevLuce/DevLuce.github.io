@@ -16,6 +16,18 @@ const MANIFEST_PATH = path.join(REPO_ROOT, "scripts", "i18n", "screen-manifest.j
 const FACTORY = "/Users/devluce/.orca/bots/ceo/factory";
 
 const SOURCES = {
+  krimpo: {
+    hasTool: true,
+    resizeWidth: 960,
+    isLandscape16x10: true,
+    screens: [
+      "projects/202612-app-23-mac/captures/store-raw/mas-en-01.png",
+      "projects/202612-app-23-mac/captures/store-raw/mas-en-02.png",
+      "projects/202612-app-23-mac/captures/store-raw/mas-en-03.png",
+      "projects/202612-app-23-mac/captures/store-raw/mas-en-04.png",
+      "projects/202612-app-23-mac/captures/store-raw/mas-en-05.png",
+    ],
+  },
   celrik: {
     hasTool: true,
     thumbCropRatio: 0.30,
@@ -281,7 +293,8 @@ for (const [slug, cfg] of entries) {
     const fileName = `${slug}-s${i + 1}.webp`;
     const outPath = path.join(OUT_DIR, fileName);
     const q = i === 0 ? 78 : 76;
-    const size = encodeWebpBounded(["-resize", "460", "0", src], outPath, q);
+    const targetW = String(cfg.resizeWidth || 460);
+    const size = encodeWebpBounded(["-resize", targetW, "0", src], outPath, q);
     const dims = getWebpDims(outPath);
     manifest[slug].screens.push({
       src: `/assets/screens/${fileName}`,
@@ -299,17 +312,19 @@ for (const [slug, cfg] of entries) {
 
   if (cfg.hasTool) {
     const src = path.join(FACTORY, cfg.screens[0]);
-    const { w, h } = getPngDims(src);
-    const cropW = w;
-    const cropH = Math.min(h, Math.round((w * 10) / 16));
-    const cropY = Math.min(h - cropH, Math.round(h * (cfg.thumbCropRatio || 0.14)));
     const fileName = `${slug}-thumb.webp`;
     const outPath = path.join(OUT_DIR, fileName);
-    const size = encodeWebpBounded(
-      ["-crop", "0", String(cropY), String(cropW), String(cropH), "-resize", "480", "300", src],
-      outPath,
-      76
-    );
+    let thumbArgs;
+    if (cfg.isLandscape16x10) {
+      thumbArgs = ["-resize", "480", "300", src];
+    } else {
+      const { w, h } = getPngDims(src);
+      const cropW = w;
+      const cropH = Math.min(h, Math.round((w * 10) / 16));
+      const cropY = Math.min(h - cropH, Math.round(h * (cfg.thumbCropRatio || 0.14)));
+      thumbArgs = ["-crop", "0", String(cropY), String(cropW), String(cropH), "-resize", "480", "300", src];
+    }
+    const size = encodeWebpBounded(thumbArgs, outPath, 76);
     const dims = getWebpDims(outPath);
     manifest[slug].thumb = {
       src: `/assets/screens/${fileName}`,
@@ -328,7 +343,7 @@ for (const [slug, cfg] of entries) {
 
 const finalManifest = onlySlug
   ? Object.fromEntries(
-      Object.keys(SOURCES)
+      [...new Set([...Object.keys(SOURCES), ...Object.keys(existingManifest)])]
         .filter((k) => manifest[k] || existingManifest[k])
         .map((k) => [k, manifest[k] || existingManifest[k]])
     )

@@ -34,43 +34,43 @@ const HUB_META = {
   en: {
     title: "DevLuce Studio | Apps & Browser Tools",
     ogTitle: "DevLuce Studio — Small software for everyday life.",
-    desc: "Small software for everyday life. A collection of iOS and Android apps alongside small browser tools from DevLuce for music, analog film, and games.",
-    ogDesc: "Small software for everyday life. iOS and Android apps alongside small browser tools from DevLuce.",
+    desc: "Small software for everyday life. A collection of iOS, Android, and macOS apps alongside small browser tools from DevLuce.",
+    ogDesc: "Small software for everyday life. iOS, Android, and macOS apps alongside small browser tools from DevLuce.",
     navAria: "Primary navigation",
   },
   ko: {
     title: "DevLuce Studio | 앱과 웹 도구 포트폴리오",
     ogTitle: "DevLuce Studio — 일상을 위한 작은 소프트웨어.",
-    desc: "일상을 위한 작은 소프트웨어. DevLuce에서 만든 iOS·Android 앱과 브라우저에서 바로 여는 작은 도구들을 모아두었습니다.",
-    ogDesc: "일상을 위한 작은 소프트웨어. DevLuce에서 만든 모바일 앱과 브라우저 웹 도구 포트폴리오.",
+    desc: "일상을 위한 작은 소프트웨어. DevLuce에서 만든 iOS·Android·macOS 앱과 브라우저에서 바로 여는 작은 도구들을 모아두었습니다.",
+    ogDesc: "일상을 위한 작은 소프트웨어. DevLuce에서 만든 iOS·Android·macOS 앱과 브라우저 웹 도구 포트폴리오.",
     navAria: "주요 탐색",
   },
   ja: {
     title: "DevLuce Studio | アプリとWebツールのポートフォリオ",
     ogTitle: "DevLuce Studio — 日々のための小さなソフトウェア。",
-    desc: "日々のための小さなソフトウェア。DevLuceが制作したiOS・Androidアプリと、ブラウザで使える小さなツールをまとめています。",
-    ogDesc: "日々のための小さなソフトウェア。DevLuceが制作したiOS・AndroidアプリとブラウザWebツールをまとめています。",
+    desc: "日々のための小さなソフトウェア。DevLuceが制作したiOS・Android・macOSアプリと、ブラウザで使える小さなツールをまとめています。",
+    ogDesc: "日々のための小さなソフトウェア。DevLuceが制作したiOS・Android・macOSアプリとブラウザWebツールをまとめています。",
     navAria: "メインナビゲーション",
   },
   es: {
     title: "DevLuce Studio | Apps y herramientas web",
     ogTitle: "DevLuce Studio — Pequeño software para el día a día.",
-    desc: "Pequeño software para el día a día. Apps para iOS y Android junto a herramientas web creadas en DevLuce: música, fotografía analógica y juegos.",
-    ogDesc: "Pequeño software para el día a día. Apps para iOS y Android junto a herramientas web de DevLuce.",
+    desc: "Pequeño software para el día a día. Apps para iOS, Android y macOS junto a herramientas web creadas en DevLuce.",
+    ogDesc: "Pequeño software para el día a día. Apps para iOS, Android y macOS junto a herramientas web de DevLuce.",
     navAria: "Navegación principal",
   },
   de: {
     title: "DevLuce Studio | Apps & Browser-Tools",
     ogTitle: "DevLuce Studio — Kleine Software für den Alltag.",
-    desc: "Kleine Software für den Alltag. iOS- und Android-Apps sowie kleine Browser-Tools aus dem Studio DevLuce für Musik, Filmkamera und Offline-Spiele.",
-    ogDesc: "Kleine Software für den Alltag. iOS- und Android-Apps sowie kleine Browser-Tools von DevLuce.",
+    desc: "Kleine Software für den Alltag. iOS-, Android- und macOS-Apps sowie kleine Browser-Tools aus dem Studio DevLuce.",
+    ogDesc: "Kleine Software für den Alltag. iOS-, Android- und macOS-Apps sowie kleine Browser-Tools von DevLuce.",
     navAria: "Hauptnavigation",
   },
   "zh-hant": {
     title: "DevLuce Studio | App 與瀏覽器工具作品集",
     ogTitle: "DevLuce Studio — 日常裡的小巧軟體。",
-    desc: "日常裡的小巧軟體。收錄 DevLuce 打造的 iOS、Android 應用程式與瀏覽器小工具，涵蓋音樂視奏、底片相機、離線遊戲與日常實用工具。",
-    ogDesc: "日常裡的小巧軟體。收錄 DevLuce 打造的 iOS、Android 應用程式與瀏覽器網頁工具。",
+    desc: "日常裡的小巧軟體。收錄 DevLuce 打造的 iOS、Android、macOS 應用程式與瀏覽器小工具，涵蓋檔案壓縮、音樂、相機與離線遊戲。",
+    ogDesc: "日常裡的小巧軟體。收錄 DevLuce 打造的 iOS、Android、macOS 應用程式與瀏覽器網頁工具。",
     navAria: "主要導覽",
   },
 };
@@ -133,7 +133,7 @@ export function renderHubPage(langKey) {
           item: {
             "@type": "SoftwareApplication",
             name: APP_V3_META[slug].name,
-            operatingSystem: "iOS, Android",
+            operatingSystem: APP_V3_META[slug].operatingSystem || "iOS, Android",
             url: fullUrl(slug, langKey),
             inLanguage: ALL_IN_LANGUAGE,
             ...(APP_V3_META[slug].noOffers ? {} : { offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }),
@@ -169,7 +169,9 @@ export function renderHubPage(langKey) {
     const s2 = SCREEN_MANIFEST[slug].screens[1];
     const appHref = pagePath(slug, langKey);
     const isDual = slug === "retrohue" && s2;
+    const isMac = meta.platform === "macos";
     const toneClass = meta.isDark ? "bento-card--dark" : "bento-card--light";
+    const catText = isMac ? `${UI.tagMacOS} · ${categoryLabel(slug, UI)}` : categoryLabel(slug, UI);
 
     const mediaHtml = isDual
       ? `            <div class="bento-card__media bento-card__media--dual">
@@ -180,8 +182,8 @@ export function renderHubPage(langKey) {
                 <img src="${s1.src}" alt="${escHtml(meta.name)} viewfinder screen" width="${s1.width}" height="${s1.height}" loading="lazy" decoding="async" />
               </div>
             </div>`
-      : `            <div class="bento-card__media">
-              <div class="v3-device-frame v3-device-frame--bento">
+      : `            <div class="bento-card__media${isMac ? " bento-card__media--macos" : ""}">
+              <div class="v3-device-frame v3-device-frame--bento${isMac ? " v3-device-frame--macos" : ""}">
                 <img src="${s1.src}" alt="${escHtml(meta.name)} app screen" width="${s1.width}" height="${s1.height}" loading="lazy" decoding="async" />
               </div>
             </div>`;
@@ -192,7 +194,7 @@ export function renderHubPage(langKey) {
                 <img class="v3-app-icon v3-app-icon--md" src="/assets/icons/${slug}-192.png" alt="${escHtml(meta.name)} icon" width="192" height="192" loading="lazy" decoding="async" />
                 <div>
                   <h3 class="bento-card__title">${escHtml(meta.name)}</h3>
-                  <span class="bento-card__cat">${escHtml(categoryLabel(slug, UI))}</span>
+                  <span class="bento-card__cat">${escHtml(catText)}</span>
                 </div>
               </div>
               <p class="bento-card__desc">${escHtml(copy.short)}</p>
@@ -234,13 +236,14 @@ ${mediaHtml}
     const href = pagePath(slug, langKey);
     const catLbl = categoryLabel(slug, UI);
     const liveBadge = meta.status === "live" ? `<span class="index-tag index-tag--live">${escHtml(UI.tagLive)}</span>` : "";
+    const macBadge = meta.platform === "macos" ? `<span class="index-tag index-tag--macos">${escHtml(UI.tagMacOS)}</span>` : "";
     const toolBadge = meta.hasTool ? `<span class="index-tag">${escHtml(UI.tagWebTool)}</span>` : "";
     return `            <a class="index-row${idx === 0 ? " is-previewed" : ""}" href="${href}" data-app-cat="${meta.catGroup}" data-has-tool="${meta.hasTool ? "true" : "false"}" data-preview-slug="${slug}" data-preview-name="${escHtml(meta.name)}" data-preview-sub="${escHtml(copy.short)}" data-preview-icon="/assets/icons/${slug}-192.png" data-preview-src="${s1.src}" data-preview-w="${s1.width}" data-preview-h="${s1.height}">
               <img class="v3-app-icon v3-app-icon--sm" src="/assets/icons/${slug}-192.png" alt="${escHtml(meta.name)} icon" width="192" height="192" loading="lazy" decoding="async" />
               <div class="index-row__main">
                 <div class="index-row__top">
                   <span class="index-row__name">${escHtml(meta.name)}</span>
-                  <span class="index-row__tags">${liveBadge}${toolBadge}<span class="index-tag index-tag--muted">${escHtml(catLbl)}</span></span>
+                  <span class="index-row__tags">${liveBadge}${macBadge}${toolBadge}<span class="index-tag index-tag--muted">${escHtml(catLbl)}</span></span>
                 </div>
                 <p class="index-row__desc">${escHtml(copy.short)}</p>
               </div>

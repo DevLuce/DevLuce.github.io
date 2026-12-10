@@ -61,6 +61,8 @@ function extractBalancedElement(html, startRegex) {
  */
 function extractToolMarkup(slug, html) {
   switch (slug) {
+    case "krimpo":
+      return extractBalancedElement(html, /<div\s+id="krimpo-tool"[^>]*>/i);
     case "celrik":
       return extractBalancedElement(html, /<div\s+id="celrik-tool"[^>]*>/i);
     case "clovri":
@@ -230,12 +232,17 @@ export function composeAppV3Page(slug, langKey, legacyHtml) {
       : "";
 
   // Band A CTAs
+  const isMac = meta.platform === "macos";
   let heroCtasHtml = "";
   let platformMeta = UI.appMetaPreview;
   if (meta.status === "live" && meta.appStoreUrl && meta.playStoreUrl) {
     platformMeta = UI.appMetaLive;
     heroCtasHtml = `            <a class="v3-app-btn v3-app-btn--primary" href="${meta.appStoreUrl}" rel="noopener noreferrer">${APPLE_SVG}<span>${escHtml(UI.appCtaAppStore)}</span></a>
             <a class="v3-app-btn v3-app-btn--secondary" href="${meta.playStoreUrl}" rel="noopener noreferrer">${PLAY_SVG}<span>${escHtml(UI.appCtaGooglePlay)}</span></a>`;
+  } else if (isMac && meta.hasTool) {
+    platformMeta = UI.appMetaMac;
+    heroCtasHtml = `            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">${escHtml(UI.appCtaTool)}</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="${suppHref}">${escHtml(UI.appCtaMacSupport)}</a>`;
   } else if (meta.hasTool) {
     platformMeta = UI.appMetaPreview;
     heroCtasHtml = `            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">${escHtml(UI.appCtaTool)}</a>
@@ -266,7 +273,7 @@ ${toolHtml}
     .map((sc, idx) => {
       const cap = copy.captions[idx] || `${meta.name} ${idx + 1}`;
       return `          <figure class="v3-screen-card">
-            <div class="v3-device-frame v3-device-frame--gallery">
+            <div class="v3-device-frame v3-device-frame--gallery${isMac ? " v3-device-frame--macos" : ""}">
               <img src="${sc.src}" alt="${escHtml(meta.name)} — ${escHtml(cap)}" width="${sc.width}" height="${sc.height}" loading="lazy" decoding="async" />
             </div>
             <figcaption class="v3-screen-card__cap">${escHtml(cap)}</figcaption>
@@ -334,7 +341,7 @@ ${heroCtasHtml}
         </div>
 
         <div class="v3-app-hero__stage">
-          <div class="v3-device-frame v3-device-frame--app-hero">
+          <div class="v3-device-frame v3-device-frame--app-hero${isMac ? " v3-device-frame--macos" : ""}">
             <img src="${s1.src}" alt="${escHtml(meta.name)} main interface" width="${s1.width}" height="${s1.height}" loading="eager" fetchpriority="high" decoding="async" />
           </div>
         </div>
@@ -347,7 +354,7 @@ ${heroCtasHtml}
         <div class="v3-band-head">
           <h2 id="screens-heading">${escHtml(screensHeading)}</h2>
         </div>
-        <div class="v3-filmstrip v3-filmstrip--${screens.length}">
+        <div class="v3-filmstrip v3-filmstrip--${screens.length}${isMac ? " v3-filmstrip--macos" : ""}">
 ${filmstripHtml}
         </div>
       </div>

@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Krimpo — macOS ファイル棚＆オフライン画像・動画・PDF圧縮</title>
+  <meta name="description" content="メニューバーと画面端のファイル棚で画像・動画・PDFをオフライン一括圧縮・変換。ブラウザ内でJPEG・PNG・WebP圧縮とEXIF削除も試せます。" />
+  <meta name="theme-color" content="#EBF1F8" />
+  <link rel="canonical" href="https://devluce-studio.web.app/krimpo/ja/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/krimpo/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/krimpo/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/krimpo/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/krimpo/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/krimpo/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/krimpo/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/krimpo/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Krimpo — macOS ファイル棚＆オフライン画像・動画・PDF圧縮" />
+  <meta property="og:description" content="サーバー送信ゼロ — ブラウザ内だけでJPEG・PNG・WebPを圧縮し、EXIF・GPSメタデータを自動除去できます。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/krimpo/ja/" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/krimpo.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Krimpo — macOS ファイル棚＆オフライン画像・動画・PDF圧縮" />
+  <meta name="twitter:description" content="メニューバーと画面端のファイル棚で画像・動画・PDFをオフライン一括圧縮・変換。ブラウザ内でJPEG・PNG・WebP圧縮とEXIF削除も試せます。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/krimpo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
+  <link rel="stylesheet" href="/krimpo/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/krimpo/#app",
+      "name": "Krimpo — ファイル棚＆一括圧縮",
+      "alternateName": "Krimpo: File Shelf & Compress",
+      "operatingSystem": "macOS 14.0+",
+      "applicationCategory": "UtilitiesApplication",
+      "softwareVersion": "1.0.0",
+      "url": "https://devluce-studio.web.app/krimpo/ja/",
+      "image": "https://devluce-studio.web.app/assets/icons/krimpo.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Krimpo（com.devluce.krimpo）は、メニューバー＆画面端のファイル棚と画像・動画・PDF一括圧縮変換エンジンを15 MB未満に統合したmacOS 14.0+向けネイティブユーティリティです。外部送信やログイン、アクセシビリティ権限なしでMac本体内だけで完結し、JPEG・PNG・HEIC・AVIF・WebP変換、EXIF/GPS削除、8/25/50 MB目標動画＆GIF圧縮、テキスト保持PDF圧縮・結合・分割、4種のプリセット、7日間節約統計、ローカルJSONバックアップを備えます。"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/krimpo/#webtool",
+      "name": "Krimpo ブラウザローカル画像圧縮ツール",
+      "url": "https://devluce-studio.web.app/krimpo/ja/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "100% client-side HTML5 Canvas image compression for JPEG, PNG, and WebP with zero server uploads",
+        "Quality slider (40%–95%) and max long-edge resizing (Original, 1920px, 1280px, 800px)",
+        "Automatic EXIF and GPS metadata stripping via local canvas re-encoding",
+        "Real-time before/after byte savings receipt, preview, and instant local file download"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="krimpo">
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ja/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/krimpo-192.png" alt="" width="192" height="192" />
+          <span>Krimpo</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Krimpo navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Webツール</a>
+        <a class="v3-nav__link" href="#screens">画面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">主な機能</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/krimpo/support/">サポート</a>
+        <button type="button" class="v3-theme-btn" data-role="theme-toggle" aria-label="ライトフロスト／ダークテーマ切替" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="krimpo">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/krimpo-192.png" alt="Krimpo app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Krimpo</h1>
+          <p class="v3-app-hero__lead">画像・動画・PDFを15 MB未満のネイティブmacOSメニューバー＆画面端ファイル棚へドロップ。Mac内でオフライン一括圧縮し、そのままドラッグ出力できます。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Webツールを開く</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/krimpo/support/">macOS・サポート</a>
+          </div>
+          <p class="v3-app-hero__meta">macOS 14.0+ · Universal · 6言語対応</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero v3-device-frame--macos">
+            <img src="/assets/screens/krimpo-s1.webp" alt="Krimpo main interface" width="960" height="600" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">インタラクティブWebツール</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<div id="krimpo-tool" class="frost-shell" data-lang="ja">
+          <div class="frost-head">
+            <div class="frost-head__info">
+              <div class="frost-head__top">
+                <h3 class="frost-head__title">ブラウザローカル画像圧縮ツール</h3>
+                <span class="frost-pill frost-pill--local">サーバー送信 0B</span>
+                <span class="frost-pill frost-pill--exif">EXIF・GPS自動除去</span>
+              </div>
+              <p class="frost-head__sub">サーバー送信ゼロ — ブラウザ内だけでJPEG・PNG・WebPを圧縮し、EXIF・GPSメタデータを除去できます。</p>
+            </div>
+            <div class="frost-head__actions">
+              <button type="button" class="kr-btn kr-btn--sm" data-role="clear-btn" disabled>クリア</button>
+            </div>
+          </div>
+
+          <div class="frost-dropzone" data-role="dropzone" tabindex="0" role="region" aria-label="ここに画像をドロップまたはファイルを選択（JPEG・PNG・WebP）">
+            <input class="frost-file-input" type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/avif,image/bmp" multiple data-role="file-input" aria-label="画像を選択" />
+            <div class="frost-dropzone__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </div>
+            <p class="frost-dropzone__title">ここに画像をドロップまたはファイルを選択（JPEG・PNG・WebP）</p>
+            <p class="frost-dropzone__hint">最大5枚まで一括処理・ドラッグ＆ドロップやクリップボード貼り付け対応</p>
+            <div class="frost-dropzone__buttons">
+              <button type="button" class="kr-btn kr-btn--primary" data-role="choose-btn">画像を選択</button>
+              <button type="button" class="kr-btn" data-role="sample-photo-btn">写真サンプルを試す</button>
+              <button type="button" class="kr-btn" data-role="sample-screen-btn">画面サンプルを試す</button>
+            </div>
+          </div>
+
+          <div class="frost-controls">
+            <div class="ctrl-block">
+              <div class="ctrl-label-row">
+                <span class="ctrl-label">出力形式</span>
+              </div>
+              <div class="chip-row" role="group" aria-label="出力形式">
+                <button type="button" class="kr-chip is-active" data-format="image/webp" aria-pressed="true">WebP</button>
+                <button type="button" class="kr-chip" data-format="image/jpeg" aria-pressed="false">JPEG</button>
+                <button type="button" class="kr-chip" data-format="image/png" aria-pressed="false">PNG</button>
+              </div>
+            </div>
+
+            <div class="ctrl-block">
+              <div class="ctrl-label-row">
+                <label class="ctrl-label" for="krimpo-quality-slider">画質</label>
+                <span class="ctrl-val tabular" data-role="quality-value">80%</span>
+              </div>
+              <input id="krimpo-quality-slider" class="kr-slider" type="range" min="40" max="95" step="5" value="80" data-role="quality-slider" />
+              <p class="ctrl-note" data-role="quality-note"></p>
+            </div>
+
+            <div class="ctrl-block">
+              <div class="ctrl-label-row">
+                <span class="ctrl-label">長辺リサイズ</span>
+              </div>
+              <div class="chip-row" role="group" aria-label="長辺リサイズ">
+                <button type="button" class="kr-chip" data-max-edge="0" aria-pressed="false">元のサイズ</button>
+                <button type="button" class="kr-chip is-active" data-max-edge="1920" aria-pressed="true">1920px</button>
+                <button type="button" class="kr-chip" data-max-edge="1280" aria-pressed="false">1280px</button>
+                <button type="button" class="kr-chip" data-max-edge="800" aria-pressed="false">800px</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="receipt-summary" data-role="receipt-summary" hidden aria-live="polite">
+            <div class="receipt-summary__stats">
+              <span class="receipt-summary__count" data-role="summary-count"></span>
+              <span class="receipt-summary__bytes tabular" data-role="summary-bytes"></span>
+              <span class="receipt-badge receipt-badge--saved" data-role="summary-pct"></span>
+            </div>
+            <div class="receipt-summary__actions">
+              <button type="button" class="kr-btn kr-btn--sm kr-btn--emerald" data-role="download-all-btn" hidden></button>
+            </div>
+          </div>
+
+          <div class="shelf-list" data-role="shelf-list" hidden aria-live="polite"></div>
+
+          <div class="preview-panel" data-role="preview-panel" hidden>
+            <div class="preview-panel__head">
+              <h4 class="preview-panel__title" data-role="preview-title"></h4>
+            </div>
+            <div class="preview-panel__stage">
+              <img data-role="preview-img" src="/assets/screens/krimpo-thumb.webp" alt="Compressed image preview" width="480" height="300" />
+            </div>
+          </div>
+
+          <div class="exif-notice">
+            <svg class="exif-notice__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            <span>HTML5 Canvasでの再エンコードにより、撮影位置（GPS）・カメラ・レンズなどのEXIFメタデータがローカルで自動除去されます。</span>
+          </div>
+
+          <div class="macos-bridge">
+            <p class="macos-bridge__text">一括フォルダ処理・HEIC/AVIF変換・8/25/50 MB動画＆GIF圧縮・PDF結合/分割・メニューバー棚は macOS 14.0+版 Krimpo で利用できます。</p>
+            <a class="kr-btn kr-btn--primary kr-btn--sm" href="/krimpo/support/">macOS案内・サポート</a>
+          </div>
+
+          <div class="kr-toast" data-role="toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Krimpo の実画面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--5 v3-filmstrip--macos">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery v3-device-frame--macos">
+              <img src="/assets/screens/krimpo-s1.webp" alt="Krimpo — 削減レシートと［すべてドラッグ］を備えたメニューバー棚" width="960" height="600" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">削減レシートと［すべてドラッグ］を備えたメニューバー棚</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery v3-device-frame--macos">
+              <img src="/assets/screens/krimpo-s2.webp" alt="Krimpo — ダークフロスト棚と4種プリセット・画像詳細オプション" width="960" height="600" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">ダークフロスト棚と4種プリセット・画像詳細オプション</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery v3-device-frame--macos">
+              <img src="/assets/screens/krimpo-s3.webp" alt="Krimpo — 8・25・50 MB目標動画圧縮とテキスト保持PDF分割" width="960" height="600" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">8・25・50 MB目標動画圧縮とテキスト保持PDF分割</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery v3-device-frame--macos">
+              <img src="/assets/screens/krimpo-s4.webp" alt="Krimpo — 権限ポップアップ不要のドロップゾーンとEXIF削除シールド" width="960" height="600" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">権限ポップアップ不要のドロップゾーンとEXIF削除シールド</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery v3-device-frame--macos">
+              <img src="/assets/screens/krimpo-s5.webp" alt="Krimpo — 月間節約GBグラフ、安全なクリップボード検出とJSONバックアップ" width="960" height="600" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">月間節約GBグラフ、安全なクリップボード検出とJSONバックアップ</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">主な機能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>権限不要の4+1ドロップ棚</h3>
+            <p>アクセシビリティ権限なしでメニューバーや画面端タブへドロップ。作業中アプリのフォーカスを奪わず処理を開始します。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>画像・動画・PDFを完全オフライン処理</h3>
+            <p>HEIC・WebP・AVIF変換、EXIF/GPS削除、8/25/50 MB動画・GIF圧縮、テキスト保持PDF結合・分割をすべてMac内で完結。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>即ドラッグ出力＆サイズ逆増加ガード</h3>
+            <p>完了カードをチャットやブラウザへそのまま移動。再圧縮で大きくなるファイルは元データを自動保持します。</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/lodara/ja/">
+            <span class="v3-next-link__label">次のアプリ</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/lodara-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Lodara</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/krimpo/privacy/">プライバシーポリシー</a>
+            <a href="/krimpo/support/">サポート</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Krimpo · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">macOSメニューバー＆画面端ファイル棚＋画像・動画・PDFオフライン一括圧縮。</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/ja/">スタジオハブ</a>
+          <a href="/krimpo/privacy/">プライバシーポリシー</a>
+          <a href="/krimpo/support/">サポート</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>言語</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="言語切替">
+          <a href="/krimpo/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/krimpo/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <span class="is-active" aria-current="page" data-lang-current="ja">日本語</span>
+          <a href="/krimpo/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/krimpo/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/krimpo/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/krimpo/krimpo-engine.js"></script>
+  <script src="/krimpo/krimpo-ui.js"></script>
+</body>
+</html>
