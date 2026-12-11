@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cutlo — 端末内AI背景透過・商品写真スタジオ＆白フチステッカー</title>
+  <meta name="description" content="画像をクラウドへ送らず端末内で瞬時に背景透過。自然な接地影、12種スタジオ背景、透過PNGダイカットステッカーをiOS・AndroidおよびローカルWebツールで作成できます。" />
+  <meta name="theme-color" content="#F6F2EA" />
+  <link rel="canonical" href="https://devluce-studio.web.app/cutlo/ja/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/cutlo/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/cutlo/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/cutlo/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/cutlo/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/cutlo/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/cutlo/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/cutlo/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Cutlo — 端末内AI背景透過・商品写真スタジオ＆白フチステッカー" />
+  <meta property="og:description" content="サーバー送信0バイト — ブラウザ内だけで背景分離・スタジオ接地影・6色ダイカット透過PNGステッカーを即作成できます。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/cutlo/ja/" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/cutlo.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Cutlo — 端末内AI背景透過・商品写真スタジオ＆白フチステッカー" />
+  <meta name="twitter:description" content="画像をクラウドへ送らず端末内で瞬時に背景透過。自然な接地影、12種スタジオ背景、透過PNGダイカットステッカーをiOS・AndroidおよびローカルWebツールで作成できます。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/cutlo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
+  <link rel="stylesheet" href="/cutlo/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/cutlo/#app",
+      "name": "Cutlo — 背景透過＆商品写真スタジオ",
+      "alternateName": "Cutlo: Product Photo & Cutout",
+      "applicationCategory": "PhotographyApplication",
+      "operatingSystem": "iOS, Android",
+      "softwareVersion": "1.0.0",
+      "url": "https://devluce-studio.web.app/cutlo/ja/",
+      "image": "https://devluce-studio.web.app/assets/icons/cutlo.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Cutlo（com.devluce.cutlo）はクラウド送信やアカウント登録なしで端末内AIにより背景を切り抜くiOS・Android向けオフラインスタジオアプリです。12種のスタジオ背景、接地影と床反射、0〜28px 6色ダイカット透過PNGステッカー、2.5倍ルーペ補正ブラシ、最大5枚一括処理、透かしなし2048px PNG書き出し、ローカルJSONバックアップに対応します。"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/cutlo/#webtool",
+      "name": "Cutlo ブラウザローカル切り抜き・商品写真・ステッカーツール",
+      "url": "https://devluce-studio.web.app/cutlo/ja/",
+      "applicationCategory": "PhotographyApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "100% browser-local HTML5 Canvas subject cutout and studio photo compositor with zero server uploads",
+        "Built-in photographic studio samples plus local photo upload with border-seeded segmentation and restore/erase brush",
+        "Product Studio mode with warm cyclorama, sage linen, clay arch, travertine, oak, concrete, white, and alpha PNG backdrops",
+        "1:1, 4:5, and 9:16 ratios with live dual-layer contact shadow, light angle, and floor reflection",
+        "Die-cut transparent PNG sticker mode with 0–24px uniform outline across 6 curated studio colors"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="cutlo">
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ja/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/cutlo-192.png" alt="" width="192" height="192" />
+          <span>Cutlo</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Cutlo navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Webツール</a>
+        <a class="v3-nav__link" href="#screens">画面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">主な機能</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/cutlo/support/">サポート</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="cutlo">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/cutlo-192.png" alt="Cutlo app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Cutlo</h1>
+          <p class="v3-app-hero__lead">写真を外部へ送らず端末内で瞬時に背景透過。12種のスタジオ背景、自然な接地影、アルファ透過100%のダイカットPNGステッカーをオフラインで仕上げます。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Webツールを開く</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/cutlo/support/">TestFlight・サポート</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6言語</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/cutlo-s1.webp" alt="Cutlo main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">インタラクティブWebツール</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<div id="cutlo-tool" class="ct-shell" data-lang="ja" data-mode="studio" data-sample="sneaker" data-bg="cyclorama" data-ratio="1:1" data-shadow="58" data-outline="12" data-ready="false">
+          <div class="ct-head">
+            <div class="ct-head__info">
+              <div class="ct-head__top">
+                <h3 class="ct-head__title">ブラウザローカル切り抜き・商品影付け＆ステッカーツール</h3>
+                <span class="ct-pill ct-pill--sage">サーバー送信 0B</span>
+                <span class="ct-pill ct-pill--clay">ローカル処理・透過PNG</span>
+              </div>
+              <p class="ct-head__sub">内蔵サンプルの切替や自分の写真読み込みに対応。ブラウザ内だけで背景分離・スタジオ接地影・ダイカット白フチPNG出力を完結します。</p>
+            </div>
+            <div class="ct-head__actions">
+              <input class="ct-file-input" type="file" accept="image/png,image/jpeg,image/webp,image/gif" data-role="file-input" aria-label="写真を開く" />
+              <button type="button" class="ct-btn ct-btn--sm" data-role="upload-btn">写真を開く</button>
+              <button type="button" class="ct-btn ct-btn--sm" data-role="before-btn" aria-pressed="false">前後比較</button>
+            </div>
+          </div>
+
+          <div class="ct-layout">
+            <div class="ct-stage-col">
+              <div class="ct-sample-bar">
+                <div class="ct-sample-group" role="group" aria-label="Studio samples">
+                  <button type="button" class="ct-chip is-active" data-sample-pick="sneaker" aria-pressed="true">スニーカー</button>
+                  <button type="button" class="ct-chip" data-sample-pick="pet" aria-pressed="false">コーギー</button>
+                  <button type="button" class="ct-chip" data-sample-pick="ceramic" aria-pressed="false">セラミック</button>
+                </div>
+                <span class="ct-status-badge" data-role="status-badge" aria-live="polite">ローカル準備完了・送信 0B</span>
+              </div>
+
+              <div class="ct-stage-frame" data-role="stage-frame">
+                <canvas class="ct-canvas" data-role="canvas" width="600" height="600" aria-label="Cutlo ブラウザローカル切り抜き・商品写真・ステッカーツール"></canvas>
+              </div>
+
+              <div class="ct-stage-foot">
+                <span>写真をドラッグ＆ドロップまたは貼り付け・外部送信 0バイト</span>
+              </div>
+            </div>
+
+            <div class="ct-inspector">
+              <div class="ct-mode-tabs" role="tablist" aria-label="Studio modes">
+                <button type="button" class="ct-tab is-active" role="tab" aria-selected="true" data-mode-tab="studio">商品写真</button>
+                <button type="button" class="ct-tab" role="tab" aria-selected="false" data-mode-tab="sticker">ステッカー</button>
+                <button type="button" class="ct-tab" role="tab" aria-selected="false" data-mode-tab="refine">境界補正</button>
+              </div>
+
+              <div class="ct-panel" data-panel="studio">
+                <div class="ct-field">
+                  <span class="ct-label">スタジオ背景</span>
+                  <div class="ct-swatch-grid" role="group" aria-label="スタジオ背景">
+                    <button type="button" class="ct-bg-swatch is-active" data-backdrop="cyclorama" aria-pressed="true">
+                      <span class="ct-bg-chip" style="background:linear-gradient(155deg,#FAF6EE,#E8DFD1)"></span>
+                      <span class="ct-bg-name">ホリゾント</span>
+                    </button>
+                    <button type="button" class="ct-bg-swatch" data-backdrop="sage-linen" aria-pressed="false">
+                      <span class="ct-bg-chip" style="background:linear-gradient(155deg,#D5E3DC,#AFC6BA)"></span>
+                      <span class="ct-bg-name">セージリネン</span>
+                    </button>
+                    <button type="button" class="ct-bg-swatch" data-backdrop="clay-arch" aria-pressed="false">
+                      <span class="ct-bg-chip" style="background:linear-gradient(155deg,#E7CFC0,#C79B82)"></span>
+                      <span class="ct-bg-name">クレイアーチ</span>
+                    </button>
+                    <button type="button" class="ct-bg-swatch" data-backdrop="travertine" aria-pressed="false">
+                      <span class="ct-bg-chip" style="background:linear-gradient(155deg,#EFE8DC,#D5C9B6)"></span>
+                      <span class="ct-bg-name">トラバーチン</span>
+                    </button>
+                    <button type="button" class="ct-bg-swatch" data-backdrop="oak" aria-pressed="false">
+                      <span class="ct-bg-chip" style="background:linear-gradient(155deg,#E5D0B4,#C19E72)"></span>
+                      <span class="ct-bg-name">オーク</span>
+                    </button>
+                    <button type="button" class="ct-bg-swatch" data-backdrop="concrete" aria-pressed="false">
+                      <span class="ct-bg-chip" style="background:linear-gradient(155deg,#E8E5E0,#C8C4BC)"></span>
+                      <span class="ct-bg-name">コンクリート</span>
+                    </button>
+                    <button type="button" class="ct-bg-swatch" data-backdrop="white" aria-pressed="false">
+                      <span class="ct-bg-chip" style="background:#FFFFFF"></span>
+                      <span class="ct-bg-name">ホワイト</span>
+                    </button>
+                    <button type="button" class="ct-bg-swatch" data-backdrop="transparent" aria-pressed="false">
+                      <span class="ct-bg-chip ct-bg-chip--checker"></span>
+                      <span class="ct-bg-name">透過PNG</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="ct-field">
+                  <span class="ct-label">比率</span>
+                  <div class="ct-chip-row" role="group" aria-label="比率">
+                    <button type="button" class="ct-chip is-active" data-ratio-pick="1:1" aria-pressed="true">1:1</button>
+                    <button type="button" class="ct-chip" data-ratio-pick="4:5" aria-pressed="false">4:5</button>
+                    <button type="button" class="ct-chip" data-ratio-pick="9:16" aria-pressed="false">9:16</button>
+                  </div>
+                </div>
+
+                <div class="ct-field">
+                  <div class="ct-field__head">
+                    <label class="ct-label" for="cutlo-shadow-slider">接地影</label>
+                    <button type="button" class="ct-btn ct-btn--sm is-active" data-role="shadow-toggle" aria-pressed="true">接地影 オン</button>
+                  </div>
+                  <div class="ct-field__head">
+                    <input id="cutlo-shadow-slider" class="ct-slider" type="range" min="0" max="100" step="2" value="58" data-role="shadow-slider" />
+                    <span class="ct-val tabular" data-role="shadow-val">58%</span>
+                  </div>
+                </div>
+
+                <div class="ct-field">
+                  <div class="ct-field__head">
+                    <label class="ct-label" for="cutlo-angle-slider">光の角度</label>
+                    <span class="ct-val tabular" data-role="angle-val">+14°</span>
+                  </div>
+                  <input id="cutlo-angle-slider" class="ct-slider" type="range" min="-45" max="45" step="1" value="14" data-role="angle-slider" />
+                </div>
+
+                <div class="ct-field">
+                  <div class="ct-field__head">
+                    <label class="ct-label" for="cutlo-reflect-slider">床反射</label>
+                    <span class="ct-val tabular" data-role="reflect-val">16%</span>
+                  </div>
+                  <input id="cutlo-reflect-slider" class="ct-slider" type="range" min="0" max="35" step="1" value="16" data-role="reflect-slider" />
+                </div>
+              </div>
+
+              <div class="ct-panel" data-panel="sticker" hidden>
+                <div class="ct-field">
+                  <div class="ct-field__head">
+                    <label class="ct-label" for="cutlo-outline-slider">ダイカット縁取り幅</label>
+                    <span class="ct-val tabular" data-role="outline-val">12px</span>
+                  </div>
+                  <input id="cutlo-outline-slider" class="ct-slider" type="range" min="0" max="24" step="1" value="12" data-role="outline-slider" />
+                </div>
+
+                <div class="ct-field">
+                  <span class="ct-label">縁取りカラー（6色）</span>
+                  <div class="ct-color-row" role="group" aria-label="縁取りカラー（6色）">
+                    <button type="button" class="ct-color-btn is-active" data-sticker-color="#FFFFFF" aria-label="Studio White" aria-pressed="true" style="background:#FFFFFF"></button>
+                    <button type="button" class="ct-color-btn" data-sticker-color="#FAF3E4" aria-label="Warm Cream" aria-pressed="false" style="background:#FAF3E4"></button>
+                    <button type="button" class="ct-color-btn" data-sticker-color="#255E4E" aria-label="Deep Sage" aria-pressed="false" style="background:#255E4E"></button>
+                    <button type="button" class="ct-color-btn" data-sticker-color="#8F3B22" aria-label="Terracotta Clay" aria-pressed="false" style="background:#8F3B22"></button>
+                    <button type="button" class="ct-color-btn" data-sticker-color="#1F1D1A" aria-label="Charcoal Ink" aria-pressed="false" style="background:#1F1D1A"></button>
+                    <button type="button" class="ct-color-btn" data-sticker-color="#CFE5DB" aria-label="Soft Mint" aria-pressed="false" style="background:#CFE5DB"></button>
+                  </div>
+                </div>
+
+                <p class="ct-note">アルファ透過100%のPNGステッカーとして書き出します（市松模様はプレビュー表示専用）。</p>
+              </div>
+
+              <div class="ct-panel" data-panel="refine" hidden>
+                <div class="ct-field" data-role="upload-cutout-controls" hidden>
+                  <div class="ct-field__head">
+                    <label class="ct-label" for="cutlo-tol-slider">背景分離の感度</label>
+                    <span class="ct-val tabular" data-role="tolerance-val">34</span>
+                  </div>
+                  <input id="cutlo-tol-slider" class="ct-slider" type="range" min="10" max="85" step="1" value="34" data-role="tolerance-slider" />
+
+                  <div class="ct-field__head">
+                    <label class="ct-label" for="cutlo-feather-slider">境界ぼかし</label>
+                    <span class="ct-val tabular" data-role="feather-val">1px</span>
+                  </div>
+                  <input id="cutlo-feather-slider" class="ct-slider" type="range" min="0" max="4" step="1" value="1" data-role="feather-slider" />
+                </div>
+
+                <div class="ct-field">
+                  <span class="ct-label">マスク補正ブラシ</span>
+                  <div class="ct-chip-row" role="group" aria-label="マスク補正ブラシ">
+                    <button type="button" class="ct-chip" data-brush-mode="restore" aria-pressed="false">復元</button>
+                    <button type="button" class="ct-chip is-active" data-brush-mode="erase" aria-pressed="true">消去</button>
+                    <button type="button" class="ct-btn ct-btn--sm" data-role="reset-mask-btn">マスクを戻す</button>
+                  </div>
+                </div>
+
+                <div class="ct-field">
+                  <div class="ct-field__head">
+                    <label class="ct-label" for="cutlo-brush-slider">ブラシサイズ</label>
+                    <span class="ct-val tabular" data-role="brush-size-val">28px</span>
+                  </div>
+                  <input id="cutlo-brush-slider" class="ct-slider" type="range" min="12" max="64" step="2" value="28" data-role="brush-size-slider" />
+                </div>
+
+                <p class="ct-note">キャンバス上をドラッグして被写体の境界を復元・消去できます。</p>
+              </div>
+
+              <div class="ct-export-bar">
+                <button type="button" class="ct-btn ct-btn--sage ct-export-btn" data-role="download-btn">PNGを保存</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="ct-bridge">
+            <p class="ct-bridge__copy">複雑な背景の0.3秒端末内AI切り抜き、60fps 2.5倍ルーペ補正、最大5枚一括加工、透かしなし2048px PNG書き出しは iOS / Android アプリで利用できます。</p>
+            <a class="ct-btn ct-btn--clay ct-btn--sm" href="/cutlo/support/">ガイド・サポート</a>
+          </div>
+
+          <div class="ct-toast" data-role="toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Cutlo の実画面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--5">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/cutlo-s1.webp" alt="Cutlo — 0.17秒の端末内AI切り抜きとウォームホリゾント・接地影・光角コントロール" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">0.17秒の端末内AI切り抜きとウォームホリゾント・接地影・光角コントロール</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/cutlo-s2.webp" alt="Cutlo — 前後比較プレビュー、床反射、透かしなし2048px PNG書き出し画面" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">前後比較プレビュー、床反射、透かしなし2048px PNG書き出し画面</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/cutlo-s3.webp" alt="Cutlo — 最大5枚の一括自動加工と商品写真・白フチステッカーの非破壊ローカル履歴" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">最大5枚の一括自動加工と商品写真・白フチステッカーの非破壊ローカル履歴</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/cutlo-s4.webp" alt="Cutlo — ホリゾント・セージリネン・クレイアーチなど12種のスタジオルックブック" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">ホリゾント・セージリネン・クレイアーチなど12種のスタジオルックブック</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/cutlo-s5.webp" alt="Cutlo — 6言語切替・PNG/JPG書き出し既定設定・ローカルJSONプリセットバックアップ" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">6言語切替・PNG/JPG書き出し既定設定・ローカルJSONプリセットバックアップ</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">主な機能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>端末内AI商品写真スタジオ</h3>
+            <p>1:1・4:5・3:4・9:16比率と12種スタジオ背景に、リアルな接地影（-45°〜+45°）と控えめな床反射を重ねられます。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>均一な白フチ透過ステッカー</h3>
+            <p>0〜28pxの滑らかなフチ幅と厳選6色で、アルファ透過100%のダイカットPNGステッカーをそのまま書き出せます。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>2.5倍ルーペ補正＆5枚一括</h3>
+            <p>指先上の60fps 2.5倍拡大ルーペブラシで細部を整え、最大5枚の一括処理とローカルJSONバックアップに対応します。</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/kogvel/ja/">
+            <span class="v3-next-link__label">次のアプリ</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/kogvel-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Kogvel</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/cutlo/privacy/">プライバシーポリシー</a>
+            <a href="/cutlo/support/">サポート</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Cutlo · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">クラウド送信なしで端末内AI切り抜き・接地影つき商品写真・白フチステッカーを作成。</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/ja/">スタジオハブ</a>
+          <a href="/cutlo/privacy/">プライバシーポリシー</a>
+          <a href="/cutlo/support/">サポート</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>言語</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="言語切替">
+          <a href="/cutlo/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/cutlo/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <span class="is-active" aria-current="page" data-lang-current="ja">日本語</span>
+          <a href="/cutlo/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/cutlo/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/cutlo/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/cutlo/cutlo-engine.js"></script>
+  <script src="/cutlo/cutlo-ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cutlo — 本機 AI 去背・商品棚拍工作室與白邊貼紙</title>
+  <meta name="description" content="照片不上傳雲端，於裝置本機快速分離主體。在 iOS、Android 或瀏覽器本機工具中打造接觸陰影、12 款棚拍背景與透明 PNG 刀模貼紙。" />
+  <meta name="theme-color" content="#F6F2EA" />
+  <link rel="canonical" href="https://devluce-studio.web.app/cutlo/zh-hant/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/cutlo/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/cutlo/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/cutlo/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/cutlo/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/cutlo/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/cutlo/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/cutlo/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Cutlo — 本機 AI 去背・商品棚拍工作室與白邊貼紙" />
+  <meta property="og:description" content="零位元組上傳伺服器 — 直接在瀏覽器本機體驗去背、棚拍接觸陰影與 6 色刀模白邊透明 PNG 貼紙匯出。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/cutlo/zh-hant/" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/cutlo.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Cutlo — 本機 AI 去背・商品棚拍工作室與白邊貼紙" />
+  <meta name="twitter:description" content="照片不上傳雲端，於裝置本機快速分離主體。在 iOS、Android 或瀏覽器本機工具中打造接觸陰影、12 款棚拍背景與透明 PNG 刀模貼紙。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/cutlo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
+  <link rel="stylesheet" href="/cutlo/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/cutlo/#app",
+      "name": "Cutlo — 商品攝影去背與貼紙工作室",
+      "alternateName": "Cutlo: Product Photo & Cutout",
+      "applicationCategory": "PhotographyApplication",
+      "operatingSystem": "iOS, Android",
+      "softwareVersion": "1.0.0",
+      "url": "https://devluce-studio.web.app/cutlo/zh-hant/",
+      "image": "https://devluce-studio.web.app/assets/icons/cutlo.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Cutlo（com.devluce.cutlo）是一款全程於裝置本機執行的離線 AI 去背、商品棚拍與刀模貼紙 App（iOS／Android）。不上傳雲端、無須帳號，內建 12 款無縫與質感棚拍背景、接觸陰影與地面倒影、0–28px 6 色白邊透明 PNG 貼紙、2.5 倍放大鏡筆刷、5 張批次套用與本機 JSON 預設組備份。"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/cutlo/#webtool",
+      "name": "Cutlo 瀏覽器本機去背・商品棚拍與刀模貼紙工具",
+      "url": "https://devluce-studio.web.app/cutlo/zh-hant/",
+      "applicationCategory": "PhotographyApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "100% browser-local HTML5 Canvas subject cutout and studio photo compositor with zero server uploads",
+        "Built-in photographic studio samples plus local photo upload with border-seeded segmentation and restore/erase brush",
+        "Product Studio mode with warm cyclorama, sage linen, clay arch, travertine, oak, concrete, white, and alpha PNG backdrops",
+        "1:1, 4:5, and 9:16 ratios with live dual-layer contact shadow, light angle, and floor reflection",
+        "Die-cut transparent PNG sticker mode with 0–24px uniform outline across 6 curated studio colors"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="cutlo">
+  <a class="skip-link" href="#main">跳至主要內容</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/zh-hant/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/cutlo-192.png" alt="" width="192" height="192" />
+          <span>Cutlo</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Cutlo navigation">
+        <a class="v3-nav__link" href="#workbench-tool">網頁工具</a>
+        <a class="v3-nav__link" href="#screens">實機畫面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">核心亮點</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/cutlo/support/">支援</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="cutlo">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/cutlo-192.png" alt="Cutlo app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Cutlo</h1>
+          <p class="v3-app-hero__lead">全程於裝置本機離線去背，零雲端上傳。自由搭配 12 款棚拍背景、雙層接觸陰影與透明 PNG 刀模貼紙，一鍵輸出無浮水印高畫質成品。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">開啟網頁工具</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/cutlo/support/">TestFlight 與支援</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 國語言</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/cutlo-s1.webp" alt="Cutlo main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">瀏覽器互動工具</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<div id="cutlo-tool" class="ct-shell" data-lang="zh-hant" data-mode="studio" data-sample="sneaker" data-bg="cyclorama" data-ratio="1:1" data-shadow="58" data-outline="12" data-ready="false">
+          <div class="ct-head">
+            <div class="ct-head__info">
+              <div class="ct-head__top">
+                <h3 class="ct-head__title">瀏覽器本機去背・商品陰影與刀模貼紙工具</h3>
+                <span class="ct-pill ct-pill--sage">零位元組上傳</span>
+                <span class="ct-pill ct-pill--clay">本機畫布・透明 PNG</span>
+              </div>
+              <p class="ct-head__sub">立即切換內建棚拍範例或開啟自己的照片，於瀏覽器記憶體內完成去背、接觸陰影商品照與刀模貼紙 PNG 匯出。</p>
+            </div>
+            <div class="ct-head__actions">
+              <input class="ct-file-input" type="file" accept="image/png,image/jpeg,image/webp,image/gif" data-role="file-input" aria-label="開啟照片" />
+              <button type="button" class="ct-btn ct-btn--sm" data-role="upload-btn">開啟照片</button>
+              <button type="button" class="ct-btn ct-btn--sm" data-role="before-btn" aria-pressed="false">原圖對照</button>
+            </div>
+          </div>
+
+          <div class="ct-layout">
+            <div class="ct-stage-col">
+              <div class="ct-sample-bar">
+                <div class="ct-sample-group" role="group" aria-label="Studio samples">
+                  <button type="button" class="ct-chip is-active" data-sample-pick="sneaker" aria-pressed="true">運動鞋</button>
+                  <button type="button" class="ct-chip" data-sample-pick="pet" aria-pressed="false">柯基犬</button>
+                  <button type="button" class="ct-chip" data-sample-pick="ceramic" aria-pressed="false">陶藝花器</button>
+                </div>
+                <span class="ct-status-badge" data-role="status-badge" aria-live="polite">本機就緒・外部傳輸 0B</span>
+              </div>
+
+              <div class="ct-stage-frame" data-role="stage-frame">
+                <canvas class="ct-canvas" data-role="canvas" width="600" height="600" aria-label="Cutlo 瀏覽器本機去背・商品棚拍與刀模貼紙工具"></canvas>
+              </div>
+
+              <div class="ct-stage-foot">
+                <span>將照片拖放至畫布或直接貼上・外部傳輸 0 位元組</span>
+              </div>
+            </div>
+
+            <div class="ct-inspector">
+              <div class="ct-mode-tabs" role="tablist" aria-label="Studio modes">
+                <button type="button" class="ct-tab is-active" role="tab" aria-selected="true" data-mode-tab="studio">商品棚拍</button>
+                <button type="button" class="ct-tab" role="tab" aria-selected="false" data-mode-tab="sticker">刀模貼紙</button>
+                <button type="button" class="ct-tab" role="tab" aria-selected="false" data-mode-tab="refine">筆刷修邊</button>
+              </div>
+
+              <div class="ct-panel" data-panel="studio">
+                <div class="ct-field">
+                  <span class="ct-label">棚拍背景</span>
+                  <div class="ct-swatch-grid" role="group" aria-label="棚拍背景">
+                    <button type="button" class="ct-bg-swatch is-active" data-backdrop="cyclorama" aria-pressed="true">
+                      <span class="ct-bg-chip" style="background:linear-gradient(155deg,#FAF6EE,#E8DFD1)"></span>
+                      <span class="ct-bg-name">暖無縫棚</span>
+                    </button>
+                    <button type="button" class="ct-bg-swatch" data-backdrop="sage-linen" aria-pressed="false">
+                      <span class="ct-bg-chip" style="background:linear-gradient(155deg,#D5E3DC,#AFC6BA)"></span>
+                      <span class="ct-bg-name">鼠尾草麻</span>
+                    </button>
+                    <button type="button" class="ct-bg-swatch" data-backdrop="clay-arch" aria-pressed="false">
+                      <span class="ct-bg-chip" style="background:linear-gradient(155deg,#E7CFC0,#C79B82)"></span>
+                      <span class="ct-bg-name">陶土拱門</span>
+                    </button>
+                    <button type="button" class="ct-bg-swatch" data-backdrop="travertine" aria-pressed="false">
+                      <span class="ct-bg-chip" style="background:linear-gradient(155deg,#EFE8DC,#D5C9B6)"></span>
+                      <span class="ct-bg-name">洞石展台</span>
+                    </button>
+                    <button type="button" class="ct-bg-swatch" data-backdrop="oak" aria-pressed="false">
+                      <span class="ct-bg-chip" style="background:linear-gradient(155deg,#E5D0B4,#C19E72)"></span>
+                      <span class="ct-bg-name">原木桌面</span>
+                    </button>
+                    <button type="button" class="ct-bg-swatch" data-backdrop="concrete" aria-pressed="false">
+                      <span class="ct-bg-chip" style="background:linear-gradient(155deg,#E8E5E0,#C8C4BC)"></span>
+                      <span class="ct-bg-name">細緻水泥</span>
+                    </button>
+                    <button type="button" class="ct-bg-swatch" data-backdrop="white" aria-pressed="false">
+                      <span class="ct-bg-chip" style="background:#FFFFFF"></span>
+                      <span class="ct-bg-name">純白</span>
+                    </button>
+                    <button type="button" class="ct-bg-swatch" data-backdrop="transparent" aria-pressed="false">
+                      <span class="ct-bg-chip ct-bg-chip--checker"></span>
+                      <span class="ct-bg-name">透明 PNG</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="ct-field">
+                  <span class="ct-label">畫面比例</span>
+                  <div class="ct-chip-row" role="group" aria-label="畫面比例">
+                    <button type="button" class="ct-chip is-active" data-ratio-pick="1:1" aria-pressed="true">1:1</button>
+                    <button type="button" class="ct-chip" data-ratio-pick="4:5" aria-pressed="false">4:5</button>
+                    <button type="button" class="ct-chip" data-ratio-pick="9:16" aria-pressed="false">9:16</button>
+                  </div>
+                </div>
+
+                <div class="ct-field">
+                  <div class="ct-field__head">
+                    <label class="ct-label" for="cutlo-shadow-slider">接觸陰影</label>
+                    <button type="button" class="ct-btn ct-btn--sm is-active" data-role="shadow-toggle" aria-pressed="true">接觸陰影：開</button>
+                  </div>
+                  <div class="ct-field__head">
+                    <input id="cutlo-shadow-slider" class="ct-slider" type="range" min="0" max="100" step="2" value="58" data-role="shadow-slider" />
+                    <span class="ct-val tabular" data-role="shadow-val">58%</span>
+                  </div>
+                </div>
+
+                <div class="ct-field">
+                  <div class="ct-field__head">
+                    <label class="ct-label" for="cutlo-angle-slider">光線角度</label>
+                    <span class="ct-val tabular" data-role="angle-val">+14°</span>
+                  </div>
+                  <input id="cutlo-angle-slider" class="ct-slider" type="range" min="-45" max="45" step="1" value="14" data-role="angle-slider" />
+                </div>
+
+                <div class="ct-field">
+                  <div class="ct-field__head">
+                    <label class="ct-label" for="cutlo-reflect-slider">地面倒影</label>
+                    <span class="ct-val tabular" data-role="reflect-val">16%</span>
+                  </div>
+                  <input id="cutlo-reflect-slider" class="ct-slider" type="range" min="0" max="35" step="1" value="16" data-role="reflect-slider" />
+                </div>
+              </div>
+
+              <div class="ct-panel" data-panel="sticker" hidden>
+                <div class="ct-field">
+                  <div class="ct-field__head">
+                    <label class="ct-label" for="cutlo-outline-slider">刀模外框寬度</label>
+                    <span class="ct-val tabular" data-role="outline-val">12px</span>
+                  </div>
+                  <input id="cutlo-outline-slider" class="ct-slider" type="range" min="0" max="24" step="1" value="12" data-role="outline-slider" />
+                </div>
+
+                <div class="ct-field">
+                  <span class="ct-label">外框色彩（6 色）</span>
+                  <div class="ct-color-row" role="group" aria-label="外框色彩（6 色）">
+                    <button type="button" class="ct-color-btn is-active" data-sticker-color="#FFFFFF" aria-label="Studio White" aria-pressed="true" style="background:#FFFFFF"></button>
+                    <button type="button" class="ct-color-btn" data-sticker-color="#FAF3E4" aria-label="Warm Cream" aria-pressed="false" style="background:#FAF3E4"></button>
+                    <button type="button" class="ct-color-btn" data-sticker-color="#255E4E" aria-label="Deep Sage" aria-pressed="false" style="background:#255E4E"></button>
+                    <button type="button" class="ct-color-btn" data-sticker-color="#8F3B22" aria-label="Terracotta Clay" aria-pressed="false" style="background:#8F3B22"></button>
+                    <button type="button" class="ct-color-btn" data-sticker-color="#1F1D1A" aria-label="Charcoal Ink" aria-pressed="false" style="background:#1F1D1A"></button>
+                    <button type="button" class="ct-color-btn" data-sticker-color="#CFE5DB" aria-label="Soft Mint" aria-pressed="false" style="background:#CFE5DB"></button>
+                  </div>
+                </div>
+
+                <p class="ct-note">匯出 100% 保留透明通道的 PNG 貼紙（暖灰棋盤格僅供透明預覽）。</p>
+              </div>
+
+              <div class="ct-panel" data-panel="refine" hidden>
+                <div class="ct-field" data-role="upload-cutout-controls" hidden>
+                  <div class="ct-field__head">
+                    <label class="ct-label" for="cutlo-tol-slider">背景分離靈敏度</label>
+                    <span class="ct-val tabular" data-role="tolerance-val">34</span>
+                  </div>
+                  <input id="cutlo-tol-slider" class="ct-slider" type="range" min="10" max="85" step="1" value="34" data-role="tolerance-slider" />
+
+                  <div class="ct-field__head">
+                    <label class="ct-label" for="cutlo-feather-slider">邊緣羽化</label>
+                    <span class="ct-val tabular" data-role="feather-val">1px</span>
+                  </div>
+                  <input id="cutlo-feather-slider" class="ct-slider" type="range" min="0" max="4" step="1" value="1" data-role="feather-slider" />
+                </div>
+
+                <div class="ct-field">
+                  <span class="ct-label">遮罩修邊筆刷</span>
+                  <div class="ct-chip-row" role="group" aria-label="遮罩修邊筆刷">
+                    <button type="button" class="ct-chip" data-brush-mode="restore" aria-pressed="false">復原主體</button>
+                    <button type="button" class="ct-chip is-active" data-brush-mode="erase" aria-pressed="true">擦除背景</button>
+                    <button type="button" class="ct-btn ct-btn--sm" data-role="reset-mask-btn">重設遮罩</button>
+                  </div>
+                </div>
+
+                <div class="ct-field">
+                  <div class="ct-field__head">
+                    <label class="ct-label" for="cutlo-brush-slider">筆刷大小</label>
+                    <span class="ct-val tabular" data-role="brush-size-val">28px</span>
+                  </div>
+                  <input id="cutlo-brush-slider" class="ct-slider" type="range" min="12" max="64" step="2" value="28" data-role="brush-size-slider" />
+                </div>
+
+                <p class="ct-note">直接在畫布上拖曳即可於本機復原邊緣細節或擦除殘留背景。</p>
+              </div>
+
+              <div class="ct-export-bar">
+                <button type="button" class="ct-btn ct-btn--sage ct-export-btn" data-role="download-btn">下載 PNG</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="ct-bridge">
+            <p class="ct-bridge__copy">複雜實景 0.3 秒本機 AI 去背、60fps 2.5 倍放大鏡修邊、一次 5 張批次套用與無浮水印 2048px PNG，請使用 iOS / Android 版 Cutlo。</p>
+            <a class="ct-btn ct-btn--clay ct-btn--sm" href="/cutlo/support/">指南與支援</a>
+          </div>
+
+          <div class="ct-toast" data-role="toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Cutlo 實機畫面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--5">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/cutlo-s1.webp" alt="Cutlo — 0.17 秒本機 AI 去背，即時微調暖無縫棚、接觸陰影與光線角度" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">0.17 秒本機 AI 去背，即時微調暖無縫棚、接觸陰影與光線角度</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/cutlo-s2.webp" alt="Cutlo — 匯出就緒畫面：原圖對照縮圖、地面倒影與無浮水印 2048px PNG" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">匯出就緒畫面：原圖對照縮圖、地面倒影與無浮水印 2048px PNG</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/cutlo-s3.webp" alt="Cutlo — 本機非破壞性專案紀錄，支援一次 5 張批次套用與刀模白邊貼紙" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">本機非破壞性專案紀錄，支援一次 5 張批次套用與刀模白邊貼紙</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/cutlo-s4.webp" alt="Cutlo — 棚拍風格集：收錄 12 款亞麻、陶土拱門與洞石展台背景配方" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">棚拍風格集：收錄 12 款亞麻、陶土拱門與洞石展台背景配方</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/cutlo-s5.webp" alt="Cutlo — 6 國語言介面、PNG／JPG 匯出預設與本機 JSON 預設組備份" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">6 國語言介面、PNG／JPG 匯出預設與本機 JSON 預設組備份</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">核心功能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>本機商品棚拍工作室</h3>
+            <p>一鍵切換 1:1、4:5、3:4、9:16 比例與 12 款棚拍背景，細調雙層接觸陰影（-45° 至 +45°）與地面倒影。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>俐落刀模透明 PNG 貼紙</h3>
+            <p>為去背主體加上 0–28px 均勻外框與 6 款精選色彩，輸出 100% 保留透明通道的 PNG。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>2.5 倍放大鏡與 5 張批次</h3>
+            <p>60fps 圓形放大鏡筆刷精修邊緣細節，一次套用最多 5 張照片並支援本機 JSON 備份。</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/kogvel/zh-hant/">
+            <span class="v3-next-link__label">下一款 App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/kogvel-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Kogvel</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/cutlo/privacy/">隱私權政策</a>
+            <a href="/cutlo/support/">支援</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Cutlo · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">照片不上傳雲端，於裝置本機完成 AI 去背、棚拍接觸陰影與透明 PNG 白邊貼紙。</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/zh-hant/">工作室首頁</a>
+          <a href="/cutlo/privacy/">隱私權政策</a>
+          <a href="/cutlo/support/">支援</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>語言</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="切換語言">
+          <a href="/cutlo/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/cutlo/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/cutlo/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/cutlo/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/cutlo/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <span class="is-active" aria-current="page" data-lang-current="zh-hant">繁體中文</span>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/cutlo/cutlo-engine.js"></script>
+  <script src="/cutlo/cutlo-ui.js"></script>
+</body>
+</html>

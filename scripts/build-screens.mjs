@@ -16,6 +16,17 @@ const MANIFEST_PATH = path.join(REPO_ROOT, "scripts", "i18n", "screen-manifest.j
 const FACTORY = "/Users/devluce/.orca/bots/ceo/factory";
 
 const SOURCES = {
+  cutlo: {
+    hasTool: true,
+    thumbCropRatio: 0.29,
+    screens: [
+      "projects/202612-app-25-utility/captures/store-raw/ios-69-en-s1.png",
+      "projects/202612-app-25-utility/captures/store-raw/ios-69-en-s2.png",
+      "projects/202612-app-25-utility/captures/store-raw/ios-69-en-s3.png",
+      "projects/202612-app-25-utility/captures/store-raw/ios-69-en-s4.png",
+      "projects/202612-app-25-utility/captures/store-raw/ios-69-en-s5.png",
+    ],
+  },
   kogvel: {
     hasTool: true,
     thumbCropRatio: 0.48,

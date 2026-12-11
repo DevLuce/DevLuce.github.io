@@ -1,4 +1,44 @@
 {
+  "cutlo": {
+    "screens": [
+      {
+        "src": "/assets/screens/cutlo-s1.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 13258
+      },
+      {
+        "src": "/assets/screens/cutlo-s2.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 13194
+      },
+      {
+        "src": "/assets/screens/cutlo-s3.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 19202
+      },
+      {
+        "src": "/assets/screens/cutlo-s4.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 21846
+      },
+      {
+        "src": "/assets/screens/cutlo-s5.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 17076
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/cutlo-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 2796
+    }
+  },
   "kogvel": {
     "screens": [
       {

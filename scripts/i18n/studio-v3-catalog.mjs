@@ -7,18 +7,19 @@ export const SCREEN_MANIFEST = JSON.parse(
   fs.readFileSync(path.join(__dirname, "screen-manifest.json"), "utf8")
 );
 
-export const HERO_FEATURED_SLUGS = ["kogvel", "lodara", "celrik", "clovri", "skuro"];
+export const HERO_FEATURED_SLUGS = ["cutlo", "kogvel", "lodara", "celrik", "clovri"];
 
 export const BENTO_FLAGSHIP_SLUGS = [
+  "cutlo",
   "kogvel",
   "krimpo",
   "lodara",
-  "retrohue",
   "celrik",
   "clovri",
 ];
 
 export const WORKBENCH_TOOL_SLUGS = [
+  "cutlo",
   "kogvel",
   "krimpo",
   "lodara",
@@ -39,6 +40,7 @@ export const WORKBENCH_TOOL_SLUGS = [
 ];
 
 export const STUDIO_ORDER_SLUGS = [
+  "cutlo",
   "kogvel",
   "krimpo",
   "lodara",
@@ -66,6 +68,22 @@ export const STUDIO_ORDER_SLUGS = [
 
 /** Per-app signature visual tokens & structural metadata (exact spec §5-1) */
 export const APP_V3_META = {
+  cutlo: {
+    name: "Cutlo",
+    catGroup: "utilities",
+    hasTool: true,
+    wideWorkbench: true,
+    workbenchTheme: "light",
+    bg: "#F6F2EA",
+    surface: "#FFFDF9",
+    accent: "#255E4E",
+    accentInk: "#FFFFFF",
+    ink: "#1E1B18",
+    inkMuted: "#5B544C",
+    isDark: false,
+    bentoSpan: "7",
+    status: "testflight",
+  },
   kogvel: {
     name: "Kogvel",
     catGroup: "games",
@@ -443,11 +461,11 @@ export const STUDIO_UI = {
     indexTitle: "Studio Index",
     indexPreviewHint: "Hover or focus an app to preview its screen",
     filterAria: "Filter apps by category",
-    filterAll: "All (23)",
-    filterTools: "Web Tools (17)",
+    filterAll: "All (24)",
+    filterTools: "Web Tools (18)",
     filterGames: "Games (11)",
-    filterUtil: "Utilities & Study (12)",
-    filterCount: "Showing {n} of 23",
+    filterUtil: "Utilities & Study (13)",
+    filterCount: "Showing {n} of 24",
     tagWebTool: "Web Tool",
     tagMacOS: "macOS",
     tagGame: "Game",
@@ -500,11 +518,11 @@ export const STUDIO_UI = {
     indexTitle: "스튜디오 전체 인덱스",
     indexPreviewHint: "항목에 마우스를 올리면 실제 앱 화면이 표시됩니다",
     filterAria: "카테고리별 앱 필터",
-    filterAll: "전체 (23)",
-    filterTools: "웹 도구 (17)",
+    filterAll: "전체 (24)",
+    filterTools: "웹 도구 (18)",
     filterGames: "게임 (11)",
-    filterUtil: "유틸리티·학습 (12)",
-    filterCount: "23개 중 {n}개 표시",
+    filterUtil: "유틸리티·학습 (13)",
+    filterCount: "24개 중 {n}개 표시",
     tagWebTool: "웹 도구",
     tagMacOS: "macOS",
     tagGame: "게임",
@@ -557,11 +575,11 @@ export const STUDIO_UI = {
     indexTitle: "スタジオ全一覧",
     indexPreviewHint: "項目にカーソルを合わせると実画面を表示します",
     filterAria: "カテゴリーで絞り込み",
-    filterAll: "すべて (23)",
-    filterTools: "Webツール (17)",
+    filterAll: "すべて (24)",
+    filterTools: "Webツール (18)",
     filterGames: "ゲーム (11)",
-    filterUtil: "ツール・学習 (12)",
-    filterCount: "全23件中 {n}件表示",
+    filterUtil: "ツール・学習 (13)",
+    filterCount: "全24件中 {n}件表示",
     tagWebTool: "Webツール",
     tagMacOS: "macOS",
     tagGame: "ゲーム",
@@ -614,11 +632,11 @@ export const STUDIO_UI = {
     indexTitle: "Índice del estudio",
     indexPreviewHint: "Pasa el cursor sobre una app para ver su pantalla",
     filterAria: "Filtrar apps por categoría",
-    filterAll: "Todas (23)",
-    filterTools: "Web Tools (17)",
+    filterAll: "Todas (24)",
+    filterTools: "Web Tools (18)",
     filterGames: "Juegos (11)",
-    filterUtil: "Utilidades y Estudio (12)",
-    filterCount: "{n} de 23 apps",
+    filterUtil: "Utilidades y Estudio (13)",
+    filterCount: "{n} de 24 apps",
     tagWebTool: "Herramienta web",
     tagMacOS: "macOS",
     tagGame: "Juego",
@@ -671,11 +689,11 @@ export const STUDIO_UI = {
     indexTitle: "Studio-Index",
     indexPreviewHint: "Zeile fokussieren oder hovern für die echte Bildschirmvorschau",
     filterAria: "Apps nach Kategorie filtern",
-    filterAll: "Alle (23)",
-    filterTools: "Web-Tools (17)",
+    filterAll: "Alle (24)",
+    filterTools: "Web-Tools (18)",
     filterGames: "Spiele (11)",
-    filterUtil: "Tools & Lernen (12)",
-    filterCount: "{n} von 23 Apps",
+    filterUtil: "Tools & Lernen (13)",
+    filterCount: "{n} von 24 Apps",
     tagWebTool: "Web-Tool",
     tagMacOS: "macOS",
     tagGame: "Spiel",
@@ -728,11 +746,11 @@ export const STUDIO_UI = {
     indexTitle: "工作室完整索引",
     indexPreviewHint: "游標移至項目即可預覽實機介面",
     filterAria: "依分類篩選 App",
-    filterAll: "全部 (23)",
-    filterTools: "網頁工具 (17)",
+    filterAll: "全部 (24)",
+    filterTools: "網頁工具 (18)",
     filterGames: "遊戲 (11)",
-    filterUtil: "工具與學習 (12)",
-    filterCount: "顯示 {n} / 23 款",
+    filterUtil: "工具與學習 (13)",
+    filterCount: "顯示 {n} / 24 款",
     tagWebTool: "網頁工具",
     tagMacOS: "macOS",
     tagGame: "遊戲",
@@ -774,6 +792,110 @@ export const STUDIO_UI = {
  * - features: 3 concise [title, body] highlights for Band D
  */
 export const APP_V3_COPY = {
+  cutlo: {
+    en: {
+      short: "On-device AI photo cutout, product studio shadows, and die-cut PNG stickers.",
+      toolLine: "Local HTML5 Canvas cutout, studio backdrop shadows, and 6-color die-cut PNG stickers.",
+      heroLead: "Remove photo backgrounds on-device with zero cloud uploads. Pair subjects with 12 studio backdrops, grounded contact shadows, and die-cut transparent PNG stickers offline.",
+      captions: [
+        "1-tap on-device cutout (0.17s) with warm cyclorama, contact shadow, and light angle controls",
+        "Export Ready preview with Before/After toggle, floor reflection, and 2048px watermarkless PNG",
+        "Non-destructive Recent Projects history with Batch 5-Photo processing and die-cut stickers",
+        "Studio Lookbook featuring 12 cyclorama, linen, clay arch, and travertine backdrop recipes",
+        "Six-language settings, PNG/JPG export defaults, and local JSON preset backup",
+      ],
+      features: [
+        ["On-Device Product Studio", "Switch 1:1, 4:5, 3:4, and 9:16 ratios across 12 studio backdrops with dual-layer Contact Shadow (-45° to +45°) and subtle Floor Reflection."],
+        ["Crisp Die-Cut PNG Stickers", "Wrap any isolated subject in a smooth 0–28px outline across 6 curated ink & pastel colors and export 100% alpha-preserving PNGs."],
+        ["2.5× Loupe Refine & Batch 5", "Touch up fine edges with a 60fps 2.5× magnifier loupe brush, process up to 5 photos in one batch, and keep local JSON preset backups."],
+      ],
+    },
+    ko: {
+      short: "서버 전송 없이 기기 안에서 완성하는 온디바이스 AI 누끼·상품컷·다이컷 스티커 스튜디오.",
+      toolLine: "브라우저 로컬 배경 분리, 접촉 그림자 상품컷, 6색 다이컷 투명 PNG 스티커 도구.",
+      heroLead: "사진을 서버로 올리지 않고 기기 안에서 1초 만에 배경을 분리하세요. 12종 호리존 스튜디오 배경, 접촉 그림자, 투명 PNG 다이컷 스티커를 오프라인으로 완성합니다.",
+      captions: [
+        "0.17초 온디바이스 누끼, 웜 사이클로라마 배경, 접촉 그림자 및 조명 각도 조절",
+        "전후 비교 썸네일, 바닥 반사, 워터마크 없는 2048px PNG 내보내기 화면",
+        "일괄 5장 자동 가공과 다이컷 스티커·상품컷 비파괴 최근 프로젝트 히스토리",
+        "사이클로라마·세이지 리넨·클레이 아치·트래버틴 등 12종 스튜디오 룩북",
+        "6개 언어 전환, PNG·JPG 기본 출력 설정 및 로컬 JSON 프리셋 백업",
+      ],
+      features: [
+        ["온디바이스 상품컷 스튜디오", "1:1·4:5·3:4·9:16 비율과 12종 스튜디오 배경에 자연스러운 이중 접촉 그림자(-45°~+45°)와 바닥 반사를 조합합니다."],
+        ["선명한 다이컷 투명 스티커", "분리된 피사체에 0~28px 균일 외곽선과 6종 스튜디오 컬러를 입혀 알파 채널이 온전한 투명 PNG로 저장합니다."],
+        ["2.5배 루페 보정 & 일괄 5장", "손가락 위 60fps 2.5배 확대 루페 브러시로 미세 경계를 다듬고 최대 5장 일괄 가공과 로컬 JSON 백업을 지원합니다."],
+      ],
+    },
+    ja: {
+      short: "クラウド送信なしで端末内AI切り抜き・接地影つき商品写真・白フチステッカーを作成。",
+      toolLine: "ブラウザローカル背景分離・スタジオ接地影・6色ダイカット透過PNGステッカーツール。",
+      heroLead: "写真を外部へ送らず端末内で瞬時に背景透過。12種のスタジオ背景、自然な接地影、アルファ透過100%のダイカットPNGステッカーをオフラインで仕上げます。",
+      captions: [
+        "0.17秒の端末内AI切り抜きとウォームホリゾント・接地影・光角コントロール",
+        "前後比較プレビュー、床反射、透かしなし2048px PNG書き出し画面",
+        "最大5枚の一括自動加工と商品写真・白フチステッカーの非破壊ローカル履歴",
+        "ホリゾント・セージリネン・クレイアーチなど12種のスタジオルックブック",
+        "6言語切替・PNG/JPG書き出し既定設定・ローカルJSONプリセットバックアップ",
+      ],
+      features: [
+        ["端末内AI商品写真スタジオ", "1:1・4:5・3:4・9:16比率と12種スタジオ背景に、リアルな接地影（-45°〜+45°）と控えめな床反射を重ねられます。"],
+        ["均一な白フチ透過ステッカー", "0〜28pxの滑らかなフチ幅と厳選6色で、アルファ透過100%のダイカットPNGステッカーをそのまま書き出せます。"],
+        ["2.5倍ルーペ補正＆5枚一括", "指先上の60fps 2.5倍拡大ルーペブラシで細部を整え、最大5枚の一括処理とローカルJSONバックアップに対応します。"],
+      ],
+    },
+    es: {
+      short: "Recorte IA local en el dispositivo, sombras de estudio y stickers PNG troquelados.",
+      toolLine: "Recorte local HTML5 Canvas, fondos con sombra de contacto y stickers PNG de 6 colores.",
+      heroLead: "Quita fondos en tu dispositivo sin subir fotos a la nube. Combina 12 fondos de estudio, sombras de contacto realistas y stickers PNG transparentes totalmente offline.",
+      captions: [
+        "Recorte local en 0,17 s con ciclorama cálido, sombra de contacto y ángulo de luz",
+        "Vista de exportación con Antes/Después, reflejo en suelo y PNG de 2048 px limpio",
+        "Historial local no destructivo con lote de 5 fotos y stickers troquelados",
+        "Lookbook de estudio con 12 recetas de lino salvia, arco de arcilla y travertino",
+        "Ajustes en 6 idiomas, formato PNG/JPG por defecto y copia de seguridad JSON local",
+      ],
+      features: [
+        ["Estudio de Producto Local", "Alterna formatos 1:1, 4:5, 3:4 y 9:16 con 12 fondos de estudio, sombra de contacto (-45° a +45°) y reflejo en suelo."],
+        ["Stickers PNG Troquelados", "Añade un contorno uniforme de 0–28 px en 6 tonos de estudio y guarda PNG con canal alfa íntegro."],
+        ["Lupa 2,5× y Lote de 5 Fotos", "Perfecciona bordes con pincel de lupa 2,5× a 60 fps, procesa 5 fotos juntas y respalda tus ajustes en JSON local."],
+      ],
+    },
+    de: {
+      short: "Lokale KI-Freistellung auf dem Gerät, Kontaktschatten und transparente PNG-Sticker.",
+      toolLine: "Lokales HTML5-Canvas-Studio für Freistellung, Kontaktschatten und 6-Farben-Sticker.",
+      heroLead: "Stelle Motive ohne Cloud-Upload direkt auf dem Gerät frei. Nutze 12 Studiohintergründe, realistische Kontaktschatten und transparente PNG-Stanz-Sticker komplett offline.",
+      captions: [
+        "0,17-Sek.-Freistellung auf dem Gerät mit Hohlkehle, Kontaktschatten und Lichtwinkel",
+        "Export-Ansicht mit Vorher/Nachher-Vorschau, Bodenreflexion und 2048-px-PNG",
+        "Nicht-destruktiver Verlauf mit 5er-Stapelmodus und transparenten Stanz-Stickern",
+        "Studio-Lookbook mit 12 Hintergründen wie Salbei-Leinen, Tonbogen und Travertin",
+        "Sechs Sprachen, PNG/JPG-Standardwerte und lokales JSON-Preset-Backup",
+      ],
+      features: [
+        ["Lokales Produkt-Studio", "Wechsle Formate (1:1, 4:5, 3:4, 9:16) mit 12 Studiohintergründen, Kontaktschatten (-45° bis +45°) und Bodenreflexion."],
+        ["Präzise Stanz-Sticker", "Versehe Motive mit einem 0–28-px-Umriss in 6 Farben und exportiere echte Alpha-PNGs."],
+        ["2,5×-Lupenpinsel & 5er-Stapel", "Verfeinere Kanten mit schwebender 60-fps-Lupe, verarbeite 5 Fotos im Stapel und sichere Presets als lokales JSON."],
+      ],
+    },
+    "zh-hant": {
+      short: "照片不上傳雲端，於裝置本機完成 AI 去背、棚拍接觸陰影與透明 PNG 白邊貼紙。",
+      toolLine: "瀏覽器本機 HTML5 Canvas 去背、棚拍接觸陰影與 6 色刀模透明 PNG 貼紙工具。",
+      heroLead: "全程於裝置本機離線去背，零雲端上傳。自由搭配 12 款棚拍背景、雙層接觸陰影與透明 PNG 刀模貼紙，一鍵輸出無浮水印高畫質成品。",
+      captions: [
+        "0.17 秒本機 AI 去背，即時微調暖無縫棚、接觸陰影與光線角度",
+        "匯出就緒畫面：原圖對照縮圖、地面倒影與無浮水印 2048px PNG",
+        "本機非破壞性專案紀錄，支援一次 5 張批次套用與刀模白邊貼紙",
+        "棚拍風格集：收錄 12 款亞麻、陶土拱門與洞石展台背景配方",
+        "6 國語言介面、PNG／JPG 匯出預設與本機 JSON 預設組備份",
+      ],
+      features: [
+        ["本機商品棚拍工作室", "一鍵切換 1:1、4:5、3:4、9:16 比例與 12 款棚拍背景，細調雙層接觸陰影（-45° 至 +45°）與地面倒影。"],
+        ["俐落刀模透明 PNG 貼紙", "為去背主體加上 0–28px 均勻外框與 6 款精選色彩，輸出 100% 保留透明通道的 PNG。"],
+        ["2.5 倍放大鏡與 5 張批次", "60fps 圓形放大鏡筆刷精修邊緣細節，一次套用最多 5 張照片並支援本機 JSON 備份。"],
+      ],
+    },
+  },
   kogvel: {
     en: {
       short: "Offline portrait gear-mesh tower defense built for one-hand 3-minute runs.",

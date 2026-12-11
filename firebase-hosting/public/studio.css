@@ -167,6 +167,10 @@ html[lang="zh-Hant"] .hub-hero__copy h1 {
   --stage-tint: #261015;
 }
 
+.hardware-stage[data-active-app="cutlo"] {
+  --stage-glow: rgba(37, 94, 78, 0.34);
+  --stage-tint: #232B27;
+}
 .hardware-stage[data-active-app="lodara"] {
   --stage-glow: rgba(255, 182, 72, 0.32);
   --stage-tint: #2A2140;

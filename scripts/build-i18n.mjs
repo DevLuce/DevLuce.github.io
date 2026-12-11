@@ -45,6 +45,7 @@ import { renderCelrik } from "./i18n/apps-13.mjs";
 import { renderLodara, renderLodaraPolicy } from "./i18n/apps-14.mjs";
 import { renderKrimpo } from "./i18n/apps-15.mjs";
 import { renderKogvel } from "./i18n/apps-16.mjs";
+import { renderCutlo } from "./i18n/apps-17.mjs";
 
 const REPO_ROOT = process.cwd();
 const PUBLIC_ROOT = path.join(REPO_ROOT, "firebase-hosting", "public");
@@ -71,6 +72,7 @@ const APP_RENDERERS = {
   celrik: renderCelrik,
   krimpo: renderKrimpo,
   kogvel: renderKogvel,
+  cutlo: renderCutlo,
 };
 
 function writeHtml(relPath, html) {
