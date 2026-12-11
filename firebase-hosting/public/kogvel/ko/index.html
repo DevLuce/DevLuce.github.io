@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kogvel — 톱니바퀴 맞물림 오프라인 기어 타워 디펜스</title>
+  <meta name="description" content="하단 5×4 작업판에 황동 기어를 맞물려 8종 포탑과 5종 보조 기어로 8웨이브를 막는 오프라인 세로 디펜스. 브라우저 30초 기어 데모를 바로 체험하세요." />
+  <meta name="theme-color" content="#0B1628" />
+  <link rel="canonical" href="https://devluce-studio.web.app/kogvel/ko/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/kogvel/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/kogvel/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/kogvel/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/kogvel/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/kogvel/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/kogvel/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/kogvel/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Kogvel — 톱니바퀴 맞물림 오프라인 기어 타워 디펜스" />
+  <meta property="og:description" content="서버 전송 0바이트 — 하단 5×4 코발트 작업판에 12톱니 황동 기어를 맞물려 회전시키고 2× RPM 가속과 성벽 방어를 브라우저에서 바로 체험하세요." />
+  <meta property="og:url" content="https://devluce-studio.web.app/kogvel/ko/" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/kogvel.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Kogvel — 톱니바퀴 맞물림 오프라인 기어 타워 디펜스" />
+  <meta name="twitter:description" content="하단 5×4 작업판에 황동 기어를 맞물려 8종 포탑과 5종 보조 기어로 8웨이브를 막는 오프라인 세로 디펜스. 브라우저 30초 기어 데모를 바로 체험하세요." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/kogvel.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Instrument+Sans:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="/kogvel/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": [
+        "VideoGame",
+        "SoftwareApplication"
+      ],
+      "@id": "https://devluce-studio.web.app/kogvel/#app",
+      "name": "Kogvel — 기어 타워 디펜스",
+      "alternateName": "Kogvel: Gear Tower Defense",
+      "applicationCategory": "GameApplication",
+      "genre": [
+        "Tower Defense",
+        "Strategy"
+      ],
+      "operatingSystem": "iOS, Android",
+      "playMode": "SinglePlayer",
+      "softwareVersion": "1.0.0",
+      "url": "https://devluce-studio.web.app/kogvel/ko/",
+      "image": "https://devluce-studio.web.app/assets/icons/kogvel.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Kogvel(com.devluce.kogvel)은 하단 엄지존 5×4 코발트 작업판에 황동 기어를 맞물려 상단 성벽 포탑을 가속하는 100% 오프라인 세로 타워 디펜스 게임입니다. 12톱니 직교 맞물림과 8종 포탑·5종 보조 기어(Lv.1~4), 12종 태엽 유물 3택1 드래프트, 3개 챕터 각 8웨이브, 데일리 설계도 시드, 엔들리스 오버드라이브, 6종 영구 공방 강화, 9:16 코발트 청사진 포스터 및 로컬 JSON 백업을 지원합니다."
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/kogvel/#webtool",
+      "name": "Kogvel 브라우저 30초 기어 맞물림 데모",
+      "url": "https://devluce-studio.web.app/kogvel/ko/",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "100% client-side HTML5 Canvas 30-second gear-mesh tower defense demo with zero server uploads",
+        "Exact N=12 orthogonal bipartite parity gear meshing across a 5x4 cobalt foundry board",
+        "Interactive click or drag placement and merging for Bolt, Cannon, Frost, Coil, and Overdrive gears",
+        "Real-time BFS power propagation, 1x/2x RPM speed toggle, rampart turret firing, and 30s blueprint summary"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="kogvel">
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ko/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/kogvel-192.png" alt="" width="192" height="192" />
+          <span>Kogvel</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Kogvel navigation">
+        <a class="v3-nav__link" href="#workbench-tool">웹 도구</a>
+        <a class="v3-nav__link" href="#screens">화면</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">핵심 기능</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/kogvel/ko/support/">지원</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="kogvel">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/kogvel-192.png" alt="Kogvel app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Kogvel</h1>
+          <p class="v3-app-hero__lead">화면 하단 엄지존 5×4 코발트 작업판에 황동 기어를 꽂아 60fps로 맞물려 회전시키고, 8종 포탑과 5종 보조 기어로 8웨이브를 돌파하세요.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">웹 도구 실행</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/kogvel/ko/support/">TestFlight · 지원</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6개 언어</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/kogvel-s1.webp" alt="Kogvel main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">브라우저 웹 도구</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<div id="kogvel-demo" class="kg-shell" data-lang="ko" data-rpm="60" data-bots="0" data-powered="0" data-speed="1">
+          <div class="kg-head">
+            <div class="kg-head__info">
+              <div class="kg-head__top">
+                <h3 class="kg-head__title">브라우저 30초 기어 맞물림 데모</h3>
+                <span class="kg-pill kg-pill--cyan">로컬 실행 · 서버 0B</span>
+                <span class="kg-pill kg-pill--brass">12톱니 직교 맞물림</span>
+              </div>
+              <p class="kg-head__sub">황동 구동축 옆에 볼트·캐논·프로스트·코일·증속 기어를 클릭하거나 드래그해 60fps 교대 회전과 미니 웨이브 요격을 체험하세요.</p>
+            </div>
+            <div class="kg-head__actions">
+              <button type="button" class="kg-btn kg-btn--sm" data-role="sample-btn">예시 체인</button>
+              <button type="button" class="kg-btn kg-btn--sm" data-role="sound-btn" aria-pressed="false">사운드 꺼짐</button>
+              <button type="button" class="kg-btn kg-btn--sm" data-role="reset-btn">30초 초기화</button>
+            </div>
+          </div>
+
+          <div class="kg-layout">
+            <div class="kg-stage-col">
+              <div class="kg-canvas-frame">
+                <canvas class="kg-canvas" data-role="canvas" width="540" height="684" aria-label="Kogvel 브라우저 30초 기어 맞물림 데모"></canvas>
+              </div>
+            </div>
+
+            <div class="kg-console">
+              <div class="kg-telemetry" aria-live="polite">
+                <div class="kg-stat">
+                  <span class="kg-stat__label">남은 시간</span>
+                  <span class="kg-stat__value tabular" data-role="stat-timer">30.0s</span>
+                </div>
+                <div class="kg-stat kg-stat--rpm">
+                  <span class="kg-stat__label">체인 RPM</span>
+                  <span class="kg-stat__value tabular" data-role="stat-rpm">60</span>
+                </div>
+                <div class="kg-stat">
+                  <span class="kg-stat__label">봇 격파</span>
+                  <span class="kg-stat__value tabular" data-role="stat-bots">0</span>
+                </div>
+                <div class="kg-stat">
+                  <span class="kg-stat__label">성벽 내구</span>
+                  <span class="kg-stat__value tabular" data-role="stat-hp">100%</span>
+                  <div class="kg-hp-track"><div class="kg-hp-fill" data-role="hp-bar" data-level="ok"></div></div>
+                </div>
+              </div>
+
+              <div class="kg-panel">
+                <div class="kg-panel__head">
+                  <h4 class="kg-panel__title">공방 기어 트레이</h4>
+                  <span class="kg-panel__note">클릭·드래그 배치 · 중첩 머지</span>
+                </div>
+                <div class="kg-gear-grid" role="group" aria-label="공방 기어 트레이">
+                  <button type="button" class="kg-gear-btn is-selected" data-gear-type="bolt" aria-pressed="true">
+                    <span class="kg-gear-swatch kg-gear-swatch--bolt" aria-hidden="true">B</span>
+                    <span class="kg-gear-btn__text">
+                      <span class="kg-gear-btn__name">Bolt</span>
+                      <span class="kg-gear-btn__sub">Fast brass bolts</span>
+                    </span>
+                  </button>
+                  <button type="button" class="kg-gear-btn" data-gear-type="cannon" aria-pressed="false">
+                    <span class="kg-gear-swatch kg-gear-swatch--cannon" aria-hidden="true">C</span>
+                    <span class="kg-gear-btn__text">
+                      <span class="kg-gear-btn__name">Cannon</span>
+                      <span class="kg-gear-btn__sub">Splash blast shell</span>
+                    </span>
+                  </button>
+                  <button type="button" class="kg-gear-btn" data-gear-type="frost" aria-pressed="false">
+                    <span class="kg-gear-swatch kg-gear-swatch--frost" aria-hidden="true">F</span>
+                    <span class="kg-gear-btn__text">
+                      <span class="kg-gear-btn__name">Frost</span>
+                      <span class="kg-gear-btn__sub">Slows bots 45%</span>
+                    </span>
+                  </button>
+                  <button type="button" class="kg-gear-btn" data-gear-type="coil" aria-pressed="false">
+                    <span class="kg-gear-swatch kg-gear-swatch--coil" aria-hidden="true">⚡</span>
+                    <span class="kg-gear-btn__text">
+                      <span class="kg-gear-btn__name">Coil</span>
+                      <span class="kg-gear-btn__sub">3× chain lightning</span>
+                    </span>
+                  </button>
+                  <button type="button" class="kg-gear-btn kg-gear-btn--overdrive" data-gear-type="overdrive" aria-pressed="false">
+                    <span class="kg-gear-swatch kg-gear-swatch--overdrive" aria-hidden="true">»</span>
+                    <span class="kg-gear-btn__text">
+                      <span class="kg-gear-btn__name">Overdrive</span>
+                      <span class="kg-gear-btn__sub">×1.5 downstream RPM</span>
+                    </span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="kg-controls">
+                <button type="button" class="kg-btn kg-btn--speed" data-role="speed-btn" aria-pressed="false">1× RPM</button>
+                <button type="button" class="kg-btn" data-role="remove-btn" aria-pressed="false">분해</button>
+              </div>
+
+              <p class="kg-hint" data-role="hint-bar" aria-live="polite"></p>
+
+              <div class="kg-summary" data-role="summary-card" hidden aria-live="polite">
+                <div class="kg-summary__head">
+                  <h4 class="kg-summary__title">30초 설계도 요약</h4>
+                  <span class="kg-summary__seed">시드 #2026-1211</span>
+                </div>
+                <div class="kg-summary__grid">
+                  <div class="kg-summary__cell">
+                    <span class="kg-summary__val tabular" data-role="summary-peak">60 RPM</span>
+                    <span class="kg-summary__lbl">최대 RPM</span>
+                  </div>
+                  <div class="kg-summary__cell">
+                    <span class="kg-summary__val tabular" data-role="summary-bots">0</span>
+                    <span class="kg-summary__lbl">봇 격파</span>
+                  </div>
+                  <div class="kg-summary__cell">
+                    <span class="kg-summary__val tabular" data-role="summary-gears">0</span>
+                    <span class="kg-summary__lbl">맞물린 기어</span>
+                  </div>
+                </div>
+                <div class="kg-summary__actions">
+                  <button type="button" class="kg-btn kg-btn--brass kg-btn--sm" data-role="replay-btn">다시 30초 체험</button>
+                  <a class="kg-btn kg-btn--sm" href="/kogvel/ko/support/">가이드 · 고객지원</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="kg-bridge">
+            <p class="kg-bridge__copy">8종 포탑 × 5종 보조 기어(Lv.1~4), 12종 태엽 유물, 3개 챕터, 데일리 설계도 시드, 9:16 청사진 공유는 iOS / Android 앱에서 이어가세요.</p>
+            <a class="kg-btn kg-btn--brass kg-btn--sm" href="/kogvel/ko/support/">가이드 · 고객지원</a>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Kogvel 실제 화면</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--5">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/kogvel-s1.webp" alt="Kogvel — 하단 5×4 황동 기어 체인과 312 RPM 성벽 포탑 동시 사격" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">하단 5×4 황동 기어 체인과 312 RPM 성벽 포탑 동시 사격</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/kogvel-s2.webp" alt="Kogvel — 최대 RPM·총 DPS·데일리 시드가 담긴 9:16 코발트 청사진 리포트" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">최대 RPM·총 DPS·데일리 시드가 담긴 9:16 코발트 청사진 리포트</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/kogvel-s3.webp" alt="Kogvel — 데일리 설계도 시드, 3개 챕터 8웨이브 및 엔들리스 오버드라이브" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">데일리 설계도 시드, 3개 챕터 8웨이브 및 엔들리스 오버드라이브</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/kogvel-s4.webp" alt="Kogvel — 설계도 조각으로 강화하는 6종 영구 황동 공방 업그레이드" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">설계도 조각으로 강화하는 6종 영구 황동 공방 업그레이드</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/kogvel-s5.webp" alt="Kogvel — 6개 언어 전환, PCM 사운드·햅틱 설정 및 로컬 JSON 백업·복원" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">6개 언어 전환, PCM 사운드·햅틱 설정 및 로컬 JSON 백업·복원</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">핵심 기능</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>한 손 엄지존 5×4 기어 보드</h3>
+            <p>전장을 가리지 않는 하단 작업판에서 12톱니 직교 맞물림으로 고착 없이 기어를 배치·머지·분해(+70%)합니다.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>8종 포탑 × 5종 보조 오버드라이브</h3>
+            <p>석궁·화염·서리·번개·대포·톱날·레이저·수리 포탑과 증속·증폭·재충전 체인을 Lv.1~4로 진화시키세요.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>12종 태엽 유물 &amp; 데일리 설계도</h3>
+            <p>Wave 2·4·6 유물 3택1 드래프트, 매일 동일 조건 데일리 시드, 9:16 실제 기어 청사진 공유를 오프라인으로 지원합니다.</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/krimpo/ko/">
+            <span class="v3-next-link__label">다음 앱</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/krimpo-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Krimpo</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/kogvel/ko/privacy/">개인정보처리방침</a>
+            <a href="/kogvel/ko/support/">고객지원</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Kogvel · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">하단 5×4 황동 기어 맞물림과 3분 쇼트런을 결합한 오프라인 세로 타워 디펜스.</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/ko/">스튜디오 허브</a>
+          <a href="/kogvel/ko/privacy/">개인정보처리방침</a>
+          <a href="/kogvel/ko/support/">고객지원</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>언어</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="언어 전환">
+          <a href="/kogvel/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <span class="is-active" aria-current="page" data-lang-current="ko">한국어</span>
+          <a href="/kogvel/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/kogvel/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/kogvel/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/kogvel/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/kogvel/kogvel-engine.js"></script>
+  <script src="/kogvel/kogvel-ui.js"></script>
+</body>
+</html>

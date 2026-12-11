@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kogvel — Offline Zahnrad Tower Defense für iOS &amp; Android</title>
+  <meta name="description" content="Kopple Messing-Zahnräder auf dem unteren 5×4-Brett, kombiniere 8 Türme mit 5 Hilfsrädern und halte 8 Wellen offline stand. Jetzt 30-Sek.-Demo testen." />
+  <meta name="theme-color" content="#0B1628" />
+  <link rel="canonical" href="https://devluce-studio.web.app/kogvel/de/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/kogvel/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/kogvel/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/kogvel/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/kogvel/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/kogvel/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/kogvel/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/kogvel/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Kogvel — Offline Zahnrad Tower Defense für iOS &amp; Android" />
+  <meta property="og:description" content="Exakte 12-Zahn-Verzahnung auf dem 5×4-Kobaltbrett bei 60 fps: Bolzen, Kanone, Frost, Spule und Turbo direkt im Browser testen." />
+  <meta property="og:url" content="https://devluce-studio.web.app/kogvel/de/" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/kogvel.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Kogvel — Offline Zahnrad Tower Defense für iOS &amp; Android" />
+  <meta name="twitter:description" content="Kopple Messing-Zahnräder auf dem unteren 5×4-Brett, kombiniere 8 Türme mit 5 Hilfsrädern und halte 8 Wellen offline stand. Jetzt 30-Sek.-Demo testen." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/kogvel.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Instrument+Sans:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" />
+  <link rel="stylesheet" href="/kogvel/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": [
+        "VideoGame",
+        "SoftwareApplication"
+      ],
+      "@id": "https://devluce-studio.web.app/kogvel/#app",
+      "name": "Kogvel: Zahnrad Tower Defense",
+      "alternateName": "Kogvel: Gear Tower Defense",
+      "applicationCategory": "GameApplication",
+      "genre": [
+        "Tower Defense",
+        "Strategy"
+      ],
+      "operatingSystem": "iOS, Android",
+      "playMode": "SinglePlayer",
+      "softwareVersion": "1.0.0",
+      "url": "https://devluce-studio.web.app/kogvel/de/",
+      "image": "https://devluce-studio.web.app/assets/icons/kogvel.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Kogvel (com.devluce.kogvel) ist ein 100% offline spielbares Hochformat-Tower-Defense für iOS und Android mit unterem 5×4-Zahnradbrett und orthogonaler 12-Zahn-Verzahnung. Kombiniere 8 Türme und 5 Hilfsräder (Lv.1–4), wähle 12 Uhrwerk-Relikte, meistere 3 Kapitel, Tages-Seeds, 6 Werkstatt-Upgrades und lokales JSON-Backup."
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/kogvel/#webtool",
+      "name": "Kogvel 30-Sekunden-Browser-Getriebedemo",
+      "url": "https://devluce-studio.web.app/kogvel/de/",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "100% client-side HTML5 Canvas 30-second gear-mesh tower defense demo with zero server uploads",
+        "Exact N=12 orthogonal bipartite parity gear meshing across a 5x4 cobalt foundry board",
+        "Interactive click or drag placement and merging for Bolt, Cannon, Frost, Coil, and Overdrive gears",
+        "Real-time BFS power propagation, 1x/2x RPM speed toggle, rampart turret firing, and 30s blueprint summary"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="kogvel">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/de/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/kogvel-192.png" alt="" width="192" height="192" />
+          <span>Kogvel</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Kogvel navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Web-Tool</a>
+        <a class="v3-nav__link" href="#screens">Screens</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funktionen</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/kogvel/support/">Support</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="kogvel">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/kogvel-192.png" alt="Kogvel app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Kogvel</h1>
+          <p class="v3-app-hero__lead">Kopple Messing-Zahnräder auf dem unteren 5×4-Kobaltbrett bei 60 fps, kombiniere 8 Türme und 5 Hilfsräder und halte 8 Uhrwerk-Wellen offline stand.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Web-Tool starten</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/kogvel/support/">TestFlight &amp; Support</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 Sprachen</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/kogvel-s1.webp" alt="Kogvel main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Interaktives Browser-Tool</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<div id="kogvel-demo" class="kg-shell" data-lang="de" data-rpm="60" data-bots="0" data-powered="0" data-speed="1">
+          <div class="kg-head">
+            <div class="kg-head__info">
+              <div class="kg-head__top">
+                <h3 class="kg-head__title">30-Sekunden-Browser-Getriebedemo</h3>
+                <span class="kg-pill kg-pill--cyan">100% LOKAL · 0B</span>
+                <span class="kg-pill kg-pill--brass">12-ZAHN-KOPPLUNG</span>
+              </div>
+              <p class="kg-head__sub">Klicke oder ziehe Bolzen, Kanone, Frost, Spule und Turbo neben die Antriebswelle und erlebe 60-fps-Verzahnung im Browser.</p>
+            </div>
+            <div class="kg-head__actions">
+              <button type="button" class="kg-btn kg-btn--sm" data-role="sample-btn">Musterkette</button>
+              <button type="button" class="kg-btn kg-btn--sm" data-role="sound-btn" aria-pressed="false">Ton: Aus</button>
+              <button type="button" class="kg-btn kg-btn--sm" data-role="reset-btn">30 s Neustart</button>
+            </div>
+          </div>
+
+          <div class="kg-layout">
+            <div class="kg-stage-col">
+              <div class="kg-canvas-frame">
+                <canvas class="kg-canvas" data-role="canvas" width="540" height="684" aria-label="Kogvel 30-Sekunden-Browser-Getriebedemo"></canvas>
+              </div>
+            </div>
+
+            <div class="kg-console">
+              <div class="kg-telemetry" aria-live="polite">
+                <div class="kg-stat">
+                  <span class="kg-stat__label">Restzeit</span>
+                  <span class="kg-stat__value tabular" data-role="stat-timer">30.0s</span>
+                </div>
+                <div class="kg-stat kg-stat--rpm">
+                  <span class="kg-stat__label">Ketten-RPM</span>
+                  <span class="kg-stat__value tabular" data-role="stat-rpm">60</span>
+                </div>
+                <div class="kg-stat">
+                  <span class="kg-stat__label">Bots gestoppt</span>
+                  <span class="kg-stat__value tabular" data-role="stat-bots">0</span>
+                </div>
+                <div class="kg-stat">
+                  <span class="kg-stat__label">Wall-HP</span>
+                  <span class="kg-stat__value tabular" data-role="stat-hp">100%</span>
+                  <div class="kg-hp-track"><div class="kg-hp-fill" data-role="hp-bar" data-level="ok"></div></div>
+                </div>
+              </div>
+
+              <div class="kg-panel">
+                <div class="kg-panel__head">
+                  <h4 class="kg-panel__title">Werkstatt-Zahnräder</h4>
+                  <span class="kg-panel__note">Klick / Ziehen · Stapeln zum Fusionieren</span>
+                </div>
+                <div class="kg-gear-grid" role="group" aria-label="Werkstatt-Zahnräder">
+                  <button type="button" class="kg-gear-btn is-selected" data-gear-type="bolt" aria-pressed="true">
+                    <span class="kg-gear-swatch kg-gear-swatch--bolt" aria-hidden="true">B</span>
+                    <span class="kg-gear-btn__text">
+                      <span class="kg-gear-btn__name">Bolt</span>
+                      <span class="kg-gear-btn__sub">Fast brass bolts</span>
+                    </span>
+                  </button>
+                  <button type="button" class="kg-gear-btn" data-gear-type="cannon" aria-pressed="false">
+                    <span class="kg-gear-swatch kg-gear-swatch--cannon" aria-hidden="true">C</span>
+                    <span class="kg-gear-btn__text">
+                      <span class="kg-gear-btn__name">Cannon</span>
+                      <span class="kg-gear-btn__sub">Splash blast shell</span>
+                    </span>
+                  </button>
+                  <button type="button" class="kg-gear-btn" data-gear-type="frost" aria-pressed="false">
+                    <span class="kg-gear-swatch kg-gear-swatch--frost" aria-hidden="true">F</span>
+                    <span class="kg-gear-btn__text">
+                      <span class="kg-gear-btn__name">Frost</span>
+                      <span class="kg-gear-btn__sub">Slows bots 45%</span>
+                    </span>
+                  </button>
+                  <button type="button" class="kg-gear-btn" data-gear-type="coil" aria-pressed="false">
+                    <span class="kg-gear-swatch kg-gear-swatch--coil" aria-hidden="true">⚡</span>
+                    <span class="kg-gear-btn__text">
+                      <span class="kg-gear-btn__name">Coil</span>
+                      <span class="kg-gear-btn__sub">3× chain lightning</span>
+                    </span>
+                  </button>
+                  <button type="button" class="kg-gear-btn kg-gear-btn--overdrive" data-gear-type="overdrive" aria-pressed="false">
+                    <span class="kg-gear-swatch kg-gear-swatch--overdrive" aria-hidden="true">»</span>
+                    <span class="kg-gear-btn__text">
+                      <span class="kg-gear-btn__name">Overdrive</span>
+                      <span class="kg-gear-btn__sub">×1.5 downstream RPM</span>
+                    </span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="kg-controls">
+                <button type="button" class="kg-btn kg-btn--speed" data-role="speed-btn" aria-pressed="false">1× RPM</button>
+                <button type="button" class="kg-btn" data-role="remove-btn" aria-pressed="false">Zerlegen</button>
+              </div>
+
+              <p class="kg-hint" data-role="hint-bar" aria-live="polite"></p>
+
+              <div class="kg-summary" data-role="summary-card" hidden aria-live="polite">
+                <div class="kg-summary__head">
+                  <h4 class="kg-summary__title">30-Sek.-Bauplan</h4>
+                  <span class="kg-summary__seed">SEED #2026-1211</span>
+                </div>
+                <div class="kg-summary__grid">
+                  <div class="kg-summary__cell">
+                    <span class="kg-summary__val tabular" data-role="summary-peak">60 RPM</span>
+                    <span class="kg-summary__lbl">Spitzen-RPM</span>
+                  </div>
+                  <div class="kg-summary__cell">
+                    <span class="kg-summary__val tabular" data-role="summary-bots">0</span>
+                    <span class="kg-summary__lbl">Gestoppt</span>
+                  </div>
+                  <div class="kg-summary__cell">
+                    <span class="kg-summary__val tabular" data-role="summary-gears">0</span>
+                    <span class="kg-summary__lbl">Gekoppelt</span>
+                  </div>
+                </div>
+                <div class="kg-summary__actions">
+                  <button type="button" class="kg-btn kg-btn--brass kg-btn--sm" data-role="replay-btn">Nochmal 30 s</button>
+                  <a class="kg-btn kg-btn--sm" href="/kogvel/support/">Hilfe &amp; Support</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="kg-bridge">
+            <p class="kg-bridge__copy">Alle 8 Turm-Zahnräder, 5 Hilfsräder (Lv.1–4), 12 Relikte, 3 Kapitel und der Tages-Seed warten in der iOS-/Android-App.</p>
+            <a class="kg-btn kg-btn--brass kg-btn--sm" href="/kogvel/support/">Hilfe &amp; Support</a>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Einblick in Kogvel</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--5">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/kogvel-s1.webp" alt="Kogvel — Unteres 5×4-Zahnradbrett treibt fünf Walltürme mit 312 RPM an" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Unteres 5×4-Zahnradbrett treibt fünf Walltürme mit 312 RPM an</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/kogvel-s2.webp" alt="Kogvel — 9:16-Kobalt-Bauplan mit Spitzen-RPM, Gesamt-DPS und Tages-Seed" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">9:16-Kobalt-Bauplan mit Spitzen-RPM, Gesamt-DPS und Tages-Seed</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/kogvel-s3.webp" alt="Kogvel — Tages-Seed, drei 8-Wellen-Kapitel und Endlos-Overdrive" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Tages-Seed, drei 8-Wellen-Kapitel und Endlos-Overdrive</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/kogvel-s4.webp" alt="Kogvel — Sechs dauerhafte Messing-Werkstatt-Upgrades mit Bauplan-Splittern" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Sechs dauerhafte Messing-Werkstatt-Upgrades mit Bauplan-Splittern</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/kogvel-s5.webp" alt="Kogvel — Sechs Sprachen, PCM-Ton, Haptik und lokales JSON-Backup" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Sechs Sprachen, PCM-Ton, Haptik und lokales JSON-Backup</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Kernfunktionen</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Einhand-5×4-Zahnradbrett</h3>
+            <p>Stecke, fusioniere und zerlege (+70%) 12-Zahn-Räder mit geschmeidiger Gegenrotation ohne Blockieren.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>8 Türme × 5 Hilfsräder (Lv.1–4)</h3>
+            <p>Verbinde Bolzen, Flamme, Frost, Blitzbogen und Kanone mit Turbo- und Spulen-Ketten für hohe Drehzahl.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>12 Relikte, Tages-Seed &amp; Bauplan</h3>
+            <p>Wähle nach Welle 2, 4 und 6 ein Relikt, spiele identische Tages-Seeds offline und teile deinen 9:16-Bauplan.</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/krimpo/de/">
+            <span class="v3-next-link__label">Nächste App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/krimpo-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Krimpo</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/kogvel/privacy/">Datenschutzerklärung</a>
+            <a href="/kogvel/support/">Support</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Kogvel · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">Offline Hochformat-Tower-Defense mit unterem 5×4-Zahnradbrett für 3-Minuten-Runden.</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/de/">Studio-Hub</a>
+          <a href="/kogvel/privacy/">Datenschutzerklärung</a>
+          <a href="/kogvel/support/">Support</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Sprache</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="Sprachauswahl">
+          <a href="/kogvel/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/kogvel/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/kogvel/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/kogvel/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <span class="is-active" aria-current="page" data-lang-current="de">Deutsch</span>
+          <a href="/kogvel/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/kogvel/kogvel-engine.js"></script>
+  <script src="/kogvel/kogvel-ui.js"></script>
+</body>
+</html>

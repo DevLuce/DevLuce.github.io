@@ -53,6 +53,7 @@ const APP_SLUGS = [
   "celrik",
   "lodara",
   "krimpo",
+  "kogvel",
 ];
 
 const LANG_SEGS = [
@@ -82,6 +83,7 @@ const SKURO_IPHONE_RE = /\biPhone\b/i;
 const CLOVRI_521_RE = /\b(?:Animal\s+Crossing|Stardew\s+Valley|Harvest\s+Moon|Story\s+of\s+Seasons|Minecraft|Terraria|Forager|Hay\s+Day|Dreamdale|Pocket\s+Land|FarmVille|My\s+Dear\s+Farm|Harvest\s+Town|Mini\s+Mini\s+Farm)\b/i;
 const CELRIK_521_RE = /\b(?:FlipaClip|Procreate(?:\s+Dreams)?|Adobe(?:\s+(?:Animate|Fresco))?|RoughAnimator|Animation\s+Desk|Callipeg|ToonSquid|Folioscope|Stick\s+Nodes|Flipnote)\b/i;
 const KRIMPO_521_RE = /\b(?:Dropshelf|Dropover|Yoink|ImageOptim|TinyPNG|TinyJPG|HandBrake|Permute|Dropzone\s+4|PDFgear|Pixelmator|PDF\s+Squeezer|Squash\s+3|PDF\s+Expert|Squoosh|CleanShot|1Password|Bitwarden)\b/i;
+const KOGVEL_521_RE = /\b(?:Bloons|Kingdom\s+Rush|Gear\s+Fight|Plants\s+vs\.?\s+Zombies|Clash\s+Royale|BTD6)\b/i;
 const STUDIO_PROMO_COPY_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|免費|구독\s*없음|엔지니어링\s*원칙|공예|정직한|만듦새|#principles)/i;
 const XSS_RE = /innerHTML|outerHTML|insertAdjacentHTML|document\.write/i;
 
@@ -173,6 +175,9 @@ for (const f of textFiles) {
   }
   if ((rel.startsWith("krimpo/") || HUB_PAGES.includes(rel)) && KRIMPO_521_RE.test(content)) {
     errors.push(`Forbidden Krimpo Apple 5.2.1 trademark found in firebase-hosting/public/${rel}`);
+  }
+  if ((rel.startsWith("kogvel/") || HUB_PAGES.includes(rel)) && KOGVEL_521_RE.test(content)) {
+    errors.push(`Forbidden Kogvel Apple 5.2.1 trademark found in firebase-hosting/public/${rel}`);
   }
   if (SIX_LANG_PAGE_SET.has(rel) && STUDIO_PROMO_COPY_RE.test(content)) {
     errors.push(`Forbidden promo/principles copy found in firebase-hosting/public/${rel}`);
@@ -539,6 +544,7 @@ for (const file of htmlFiles) {
       val.startsWith("celrik://") ||
       val.startsWith("lodara://") ||
       val.startsWith("krimpo://") ||
+      val.startsWith("kogvel://") ||
       val.startsWith("#")
     ) {
       continue;
@@ -677,6 +683,8 @@ for (const relJs of [
   "celrik/celrik-ui.js",
   "krimpo/krimpo-engine.js",
   "krimpo/krimpo-ui.js",
+  "kogvel/kogvel-engine.js",
+  "kogvel/kogvel-ui.js",
 ]) {
   const jsPath = path.join(ROOT, relJs);
   if (!fs.existsSync(jsPath)) {
@@ -703,7 +711,7 @@ if (!ghIndex.includes('<link rel="canonical" href="https://devluce.github.io/">'
 if (!ghIndex.includes("https://apps.apple.com/kr/app/id6799967025")) {
   errors.push("Root index.html missing Today Mound App Store URL");
 }
-if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|clovri|celrik|krimpo|FAQPage)/i.test(ghIndex)) {
+if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|clovri|celrik|krimpo|kogvel|FAQPage)/i.test(ghIndex)) {
   errors.push("Root index.html must not expose factory/legacy app slugs or FAQPage");
 }
 const ghRobots = fs.readFileSync(path.join(REPO_ROOT, "robots.txt"), "utf8").trim();
@@ -726,7 +734,7 @@ if (!fs.existsSync(ghSitemapPath)) {
   if (!ghSitemap.includes("<loc>https://devluce.github.io/</loc>")) {
     errors.push("Root sitemap.xml missing https://devluce.github.io/");
   }
-  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|clovri|celrik|krimpo)/i.test(ghSitemap)) {
+  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|clovri|celrik|krimpo|kogvel)/i.test(ghSitemap)) {
     errors.push("Root sitemap.xml must not include legacy or factory app paths");
   }
 }

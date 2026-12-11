@@ -32,8 +32,17 @@
 }
 
 /* ============================================================
- * 22-APP SIGNATURE PALETTE MAP (exact spec §5-1)
+ * 23-APP SIGNATURE PALETTE MAP (exact spec §5-1)
  * ============================================================ */
+[data-app-skin="kogvel"] {
+  --app-bg: #0B1628;
+  --app-surface: #12233E;
+  --app-accent: #E0A93E;
+  --app-accent-ink: #0B1628;
+  --app-ink: #F4EFE6;
+  --app-ink-muted: #A9BDD6;
+  --app-border: rgba(224, 169, 62, 0.24);
+}
 [data-app-skin="krimpo"] {
   --app-bg: #EBF1F8;
   --app-surface: #FFFFFF;

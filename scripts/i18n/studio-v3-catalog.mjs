@@ -7,18 +7,19 @@ export const SCREEN_MANIFEST = JSON.parse(
   fs.readFileSync(path.join(__dirname, "screen-manifest.json"), "utf8")
 );
 
-export const HERO_FEATURED_SLUGS = ["lodara", "celrik", "clovri", "skuro", "reelyn"];
+export const HERO_FEATURED_SLUGS = ["kogvel", "lodara", "celrik", "clovri", "skuro"];
 
 export const BENTO_FLAGSHIP_SLUGS = [
+  "kogvel",
   "krimpo",
   "lodara",
-  "celrik",
   "retrohue",
+  "celrik",
   "clovri",
-  "skuro",
 ];
 
 export const WORKBENCH_TOOL_SLUGS = [
+  "kogvel",
   "krimpo",
   "lodara",
   "celrik",
@@ -38,6 +39,7 @@ export const WORKBENCH_TOOL_SLUGS = [
 ];
 
 export const STUDIO_ORDER_SLUGS = [
+  "kogvel",
   "krimpo",
   "lodara",
   "celrik",
@@ -64,6 +66,22 @@ export const STUDIO_ORDER_SLUGS = [
 
 /** Per-app signature visual tokens & structural metadata (exact spec §5-1) */
 export const APP_V3_META = {
+  kogvel: {
+    name: "Kogvel",
+    catGroup: "games",
+    hasTool: true,
+    wideWorkbench: true,
+    workbenchTheme: "dark",
+    bg: "#0B1628",
+    surface: "#12233E",
+    accent: "#E0A93E",
+    accentInk: "#0B1628",
+    ink: "#F4EFE6",
+    inkMuted: "#A9BDD6",
+    isDark: true,
+    bentoSpan: "5",
+    status: "testflight",
+  },
   krimpo: {
     name: "Krimpo",
     platform: "macos",
@@ -112,7 +130,7 @@ export const APP_V3_META = {
     ink: "#1A1F25",
     inkMuted: "#59626D",
     isDark: false,
-    bentoSpan: "5",
+    bentoSpan: "6",
     status: "testflight",
   },
   clovri: {
@@ -425,11 +443,11 @@ export const STUDIO_UI = {
     indexTitle: "Studio Index",
     indexPreviewHint: "Hover or focus an app to preview its screen",
     filterAria: "Filter apps by category",
-    filterAll: "All (22)",
-    filterTools: "Web Tools (16)",
-    filterGames: "Games (10)",
+    filterAll: "All (23)",
+    filterTools: "Web Tools (17)",
+    filterGames: "Games (11)",
     filterUtil: "Utilities & Study (12)",
-    filterCount: "Showing {n} of 22",
+    filterCount: "Showing {n} of 23",
     tagWebTool: "Web Tool",
     tagMacOS: "macOS",
     tagGame: "Game",
@@ -482,11 +500,11 @@ export const STUDIO_UI = {
     indexTitle: "스튜디오 전체 인덱스",
     indexPreviewHint: "항목에 마우스를 올리면 실제 앱 화면이 표시됩니다",
     filterAria: "카테고리별 앱 필터",
-    filterAll: "전체 (22)",
-    filterTools: "웹 도구 (16)",
-    filterGames: "게임 (10)",
+    filterAll: "전체 (23)",
+    filterTools: "웹 도구 (17)",
+    filterGames: "게임 (11)",
     filterUtil: "유틸리티·학습 (12)",
-    filterCount: "22개 중 {n}개 표시",
+    filterCount: "23개 중 {n}개 표시",
     tagWebTool: "웹 도구",
     tagMacOS: "macOS",
     tagGame: "게임",
@@ -539,11 +557,11 @@ export const STUDIO_UI = {
     indexTitle: "スタジオ全一覧",
     indexPreviewHint: "項目にカーソルを合わせると実画面を表示します",
     filterAria: "カテゴリーで絞り込み",
-    filterAll: "すべて (22)",
-    filterTools: "Webツール (16)",
-    filterGames: "ゲーム (10)",
+    filterAll: "すべて (23)",
+    filterTools: "Webツール (17)",
+    filterGames: "ゲーム (11)",
     filterUtil: "ツール・学習 (12)",
-    filterCount: "全22件中 {n}件表示",
+    filterCount: "全23件中 {n}件表示",
     tagWebTool: "Webツール",
     tagMacOS: "macOS",
     tagGame: "ゲーム",
@@ -596,11 +614,11 @@ export const STUDIO_UI = {
     indexTitle: "Índice del estudio",
     indexPreviewHint: "Pasa el cursor sobre una app para ver su pantalla",
     filterAria: "Filtrar apps por categoría",
-    filterAll: "Todas (22)",
-    filterTools: "Web Tools (16)",
-    filterGames: "Juegos (10)",
+    filterAll: "Todas (23)",
+    filterTools: "Web Tools (17)",
+    filterGames: "Juegos (11)",
     filterUtil: "Utilidades y Estudio (12)",
-    filterCount: "{n} de 22 apps",
+    filterCount: "{n} de 23 apps",
     tagWebTool: "Herramienta web",
     tagMacOS: "macOS",
     tagGame: "Juego",
@@ -653,11 +671,11 @@ export const STUDIO_UI = {
     indexTitle: "Studio-Index",
     indexPreviewHint: "Zeile fokussieren oder hovern für die echte Bildschirmvorschau",
     filterAria: "Apps nach Kategorie filtern",
-    filterAll: "Alle (22)",
-    filterTools: "Web-Tools (16)",
-    filterGames: "Spiele (10)",
+    filterAll: "Alle (23)",
+    filterTools: "Web-Tools (17)",
+    filterGames: "Spiele (11)",
     filterUtil: "Tools & Lernen (12)",
-    filterCount: "{n} von 22 Apps",
+    filterCount: "{n} von 23 Apps",
     tagWebTool: "Web-Tool",
     tagMacOS: "macOS",
     tagGame: "Spiel",
@@ -710,11 +728,11 @@ export const STUDIO_UI = {
     indexTitle: "工作室完整索引",
     indexPreviewHint: "游標移至項目即可預覽實機介面",
     filterAria: "依分類篩選 App",
-    filterAll: "全部 (22)",
-    filterTools: "網頁工具 (16)",
-    filterGames: "遊戲 (10)",
+    filterAll: "全部 (23)",
+    filterTools: "網頁工具 (17)",
+    filterGames: "遊戲 (11)",
     filterUtil: "工具與學習 (12)",
-    filterCount: "顯示 {n} / 22 款",
+    filterCount: "顯示 {n} / 23 款",
     tagWebTool: "網頁工具",
     tagMacOS: "macOS",
     tagGame: "遊戲",
@@ -756,6 +774,110 @@ export const STUDIO_UI = {
  * - features: 3 concise [title, body] highlights for Band D
  */
 export const APP_V3_COPY = {
+  kogvel: {
+    en: {
+      short: "Offline portrait gear-mesh tower defense built for one-hand 3-minute runs.",
+      toolLine: "30-second HTML5 Canvas 5x4 gear-mesh board with 12-tooth parity interlocking and 2x RPM overdrive.",
+      heroLead: "Snap brass gears onto a bottom 5×4 cobalt board, watch every tooth interlock at 60fps, and power wall turrets across 8 clockwork waves offline.",
+      captions: [
+        "Bottom 5×4 brass gear board driving five rampart turrets at 312 RPM",
+        "9:16 Cobalt Blueprint victory report with Peak RPM, DPS, and Daily Seed",
+        "Daily Clockwork Seed, three 8-wave campaign chapters, and Endless Overdrive",
+        "Six permanent Brass Foundry upgrades forged with Blueprint Shards",
+        "Six-language interface, sound & haptics controls, and local JSON backup",
+      ],
+      features: [
+        ["Bottom-Thumb 5×4 Gear Board", "Place, merge, and salvage 12-tooth brass gears on a one-hand cobalt grid with smooth opposite-direction meshing and zero mechanical jams."],
+        ["8 Turrets × 5 Support Synergies", "Combine Bolt, Flame, Frost, Arc, Cannon, Saw, Prism, and Mender gears with Turbo, Torque, and Coil chains across Lv.1–Lv.4."],
+        ["12 Relics, Daily Seed & Blueprints", "Draft 3-way clockwork relics after Waves 2, 4, and 6, test identical Daily Seeds offline, and export real 9:16 blueprint posters."],
+      ],
+    },
+    ko: {
+      short: "하단 5×4 황동 기어 맞물림과 3분 쇼트런을 결합한 오프라인 세로 타워 디펜스.",
+      toolLine: "12톱니 직교 맞물림 5×4 기어 보드와 2× RPM 가속을 체험하는 30초 HTML5 Canvas 데모.",
+      heroLead: "화면 하단 엄지존 5×4 코발트 작업판에 황동 기어를 꽂아 60fps로 맞물려 회전시키고, 8종 포탑과 5종 보조 기어로 8웨이브를 돌파하세요.",
+      captions: [
+        "하단 5×4 황동 기어 체인과 312 RPM 성벽 포탑 동시 사격",
+        "최대 RPM·총 DPS·데일리 시드가 담긴 9:16 코발트 청사진 리포트",
+        "데일리 설계도 시드, 3개 챕터 8웨이브 및 엔들리스 오버드라이브",
+        "설계도 조각으로 강화하는 6종 영구 황동 공방 업그레이드",
+        "6개 언어 전환, PCM 사운드·햅틱 설정 및 로컬 JSON 백업·복원",
+      ],
+      features: [
+        ["한 손 엄지존 5×4 기어 보드", "전장을 가리지 않는 하단 작업판에서 12톱니 직교 맞물림으로 고착 없이 기어를 배치·머지·분해(+70%)합니다."],
+        ["8종 포탑 × 5종 보조 오버드라이브", "석궁·화염·서리·번개·대포·톱날·레이저·수리 포탑과 증속·증폭·재충전 체인을 Lv.1~4로 진화시키세요."],
+        ["12종 태엽 유물 & 데일리 설계도", "Wave 2·4·6 유물 3택1 드래프트, 매일 동일 조건 데일리 시드, 9:16 실제 기어 청사진 공유를 오프라인으로 지원합니다."],
+      ],
+    },
+    ja: {
+      short: "画面下5×4ボードの真鍮ギア連動で3分間防衛するオフライン縦画面タワーディフェンス。",
+      toolLine: "12歯直交噛み合い5×4ギアボードと2× RPM加速をブラウザで試せる30秒Canvasデモ。",
+      heroLead: "親指エリアの5×4コバルト盤に真鍮ギアを噛み合わせて60fps連動回転。8種砲塔と5種補助ギアを合体し、8ウェーブを守り抜きましょう。",
+      captions: [
+        "画面下5×4ギア連動と312 RPMの城壁砲塔一斉射撃",
+        "最大RPM・総DPS・デイリーシードを記録した9:16設計図レポート",
+        "デイリー設計図シード、全3チャプター各8ウェーブとエンドレス",
+        "設計図のかけらで育てる6種の恒久真鍮工房アップグレード",
+        "6言語切替・PCMサウンド＆触覚設定・ローカルJSONバックアップ",
+      ],
+      features: [
+        ["片手操作の画面下5×4ギア盤", "戦場を隠さない下部ソケットに12歯ギアを引っかかりゼロで噛み合わせ、戦闘中も配置・合体・70%分解できます。"],
+        ["8種砲塔 × 5種補助ギア（Lv.1〜4）", "クロスボウ・大砲・氷結・電撃などの砲塔と増速・増幅・過充電ギアを組み合わせて高RPMチェーンを構築します。"],
+        ["12種遺物・デイリーシード・設計図", "2ウェーブ毎の3択遺物ドラフト、毎日同盤面のデイリーシード、9:16完成ギア設計図の書き出しに対応します。"],
+      ],
+    },
+    es: {
+      short: "Defensa de torres vertical offline con tablero inferior 5×4 de engranajes de latón.",
+      toolLine: "Demo HTML5 Canvas de 30 s con malla ortogonal de 12 dientes en 5×4 y sobrecarga 2× RPM.",
+      heroLead: "Encaja engranajes de latón en el tablero inferior 5×4 a 60 fps, fusiona 8 torretas y 5 piezas de apoyo y resiste 8 oleadas offline en partidas de 3 minutos.",
+      captions: [
+        "Tablero 5×4 de engranajes impulsando cinco torretas de muralla a 312 RPM",
+        "Informe plano cobalto 9:16 con RPM pico, DPS total y Semilla Diaria",
+        "Semilla Diaria, tres capítulos de 8 oleadas y Sobrecarga Infinita",
+        "Seis mejoras permanentes del Taller forjadas con Fragmentos de Plano",
+        "Interfaz en 6 idiomas, audio PCM, háptica y copia de seguridad JSON local",
+      ],
+      features: [
+        ["Tablero 5×4 para una sola mano", "Coloca, fusiona y desarma (+70%) engranajes de 12 dientes sin atascos mecánicos ni tapar la muralla."],
+        ["8 torretas × 5 piezas de apoyo", "Combina Ballesta, Llama, Escarcha, Arco, Cañón y más con cadenas Turbo y Bobina hasta Nv.4."],
+        ["12 reliquias, Semilla Diaria y planos", "Elige reliquias tras las oleadas 2, 4 y 6, compite en Semilla Diaria offline y exporta tu plano 9:16 real."],
+      ],
+    },
+    de: {
+      short: "Offline Hochformat-Tower-Defense mit unterem 5×4-Zahnradbrett für 3-Minuten-Runden.",
+      toolLine: "30-Sek.-HTML5-Canvas-Demo mit 12-Zahn-Verzahnung auf dem 5×4-Brett und 2×-RPM-Tempo.",
+      heroLead: "Kopple Messing-Zahnräder auf dem unteren 5×4-Kobaltbrett bei 60 fps, kombiniere 8 Türme und 5 Hilfsräder und halte 8 Uhrwerk-Wellen offline stand.",
+      captions: [
+        "Unteres 5×4-Zahnradbrett treibt fünf Walltürme mit 312 RPM an",
+        "9:16-Kobalt-Bauplan mit Spitzen-RPM, Gesamt-DPS und Tages-Seed",
+        "Tages-Seed, drei 8-Wellen-Kapitel und Endlos-Overdrive",
+        "Sechs dauerhafte Messing-Werkstatt-Upgrades mit Bauplan-Splittern",
+        "Sechs Sprachen, PCM-Ton, Haptik und lokales JSON-Backup",
+      ],
+      features: [
+        ["Einhand-5×4-Zahnradbrett", "Stecke, fusioniere und zerlege (+70%) 12-Zahn-Räder mit geschmeidiger Gegenrotation ohne Blockieren."],
+        ["8 Türme × 5 Hilfsräder (Lv.1–4)", "Verbinde Bolzen, Flamme, Frost, Blitzbogen und Kanone mit Turbo- und Spulen-Ketten für hohe Drehzahl."],
+        ["12 Relikte, Tages-Seed & Bauplan", "Wähle nach Welle 2, 4 und 6 ein Relikt, spiele identische Tages-Seeds offline und teile deinen 9:16-Bauplan."],
+      ],
+    },
+    "zh-hant": {
+      short: "結合下方 5×4 黃銅齒輪咬合與 3 分鐘單手對局的離線直向塔防遊戲。",
+      toolLine: "在瀏覽器體驗 12 齒正交咬合 5×4 齒輪盤與 2× RPM 超頻的 30 秒 HTML5 Canvas 試玩。",
+      heroLead: "將黃銅齒輪嵌合於下方 5×4 鈷藍工作盤，以 60fps 精準連動驅動城牆砲塔，搭配 8 種砲塔與 5 種輔助齒輪離線守住 8 波攻勢。",
+      captions: [
+        "底部 5×4 黃銅齒輪鏈以 312 RPM 驅動五座城牆砲塔齊射",
+        "收錄最高 RPM、總 DPS 與每日種子的 9:16 鈷藍藍圖報告",
+        "每日藍圖種子、三大章節各 8 波關卡與無盡超頻模式",
+        "使用藍圖碎片升級的 6 項永久黃銅工坊強化",
+        "6 國語言介面、PCM 音效與震動設定及本機 JSON 備份",
+      ],
+      features: [
+        ["單手拇指區 5×4 齒輪盤", "12 齒正交咬合絕不卡死，戰鬥中也能即時放置、合成升級與 70% 返還拆解。"],
+        ["8 種砲塔 × 5 種輔助齒輪", "自由串聯弩箭、火焰、寒霜、電弧、重砲與增速、增幅、蓄能線圈至 Lv.4。"],
+        ["12 種遺物・每日種子・設計圖", "第 2、4、6 波三選一發條遺物，內建離線每日同盤面挑戰與 9:16 藍圖海報輸出。"],
+      ],
+    },
+  },
   krimpo: {
     en: {
       short: "macOS menu bar & edge file shelf for offline image, video, and PDF compression.",

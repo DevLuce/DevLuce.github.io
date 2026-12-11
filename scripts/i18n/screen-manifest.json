@@ -1,4 +1,44 @@
 {
+  "kogvel": {
+    "screens": [
+      {
+        "src": "/assets/screens/kogvel-s1.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 43594
+      },
+      {
+        "src": "/assets/screens/kogvel-s2.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 28058
+      },
+      {
+        "src": "/assets/screens/kogvel-s3.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 19674
+      },
+      {
+        "src": "/assets/screens/kogvel-s4.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 21324
+      },
+      {
+        "src": "/assets/screens/kogvel-s5.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 16930
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/kogvel-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 19216
+    }
+  },
   "krimpo": {
     "screens": [
       {
