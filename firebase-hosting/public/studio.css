@@ -167,6 +167,10 @@ html[lang="zh-Hant"] .hub-hero__copy h1 {
   --stage-tint: #261015;
 }
 
+.hardware-stage[data-active-app="pokbi"] {
+  --stage-glow: rgba(169, 146, 240, 0.36);
+  --stage-tint: #23193E;
+}
 .hardware-stage[data-active-app="cutlo"] {
   --stage-glow: rgba(37, 94, 78, 0.34);
   --stage-tint: #232B27;
@@ -953,6 +957,11 @@ html[lang="zh-Hant"] .hub-hero__copy h1 {
 
 .index-tag--macos {
   background: #1D63DC;
+  color: #FFFFFF;
+}
+
+.index-tag--ios {
+  background: #46338A;
   color: #FFFFFF;
 }
 

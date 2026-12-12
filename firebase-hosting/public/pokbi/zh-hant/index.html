@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pokbi — iPhone 動態島・待機模式與觸覺口袋寵物</title>
+  <meta name="description" content="15 秒孵出你的 iPhone 原生口袋寵物。支援動態島、鎖定畫面一鍵照護、StandBy 夜間寵物房與 5 種觸覺波形，立即在瀏覽器體驗 60 秒孵化預覽。" />
+  <meta name="theme-color" content="#ECE8F8" />
+  <link rel="canonical" href="https://devluce-studio.web.app/pokbi/zh-hant/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/pokbi/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/pokbi/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/pokbi/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/pokbi/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/pokbi/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/pokbi/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/pokbi/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Pokbi — iPhone 動態島・待機模式與觸覺口袋寵物" />
+  <meta property="og:description" content="零位元組上傳 — 在瀏覽器薄荷 LCD 輕敲神秘蛋 3 下孵化夥伴，操作 3 鍵照護並即時切換動態島、StandBy 與桌面小工具預覽，一鍵儲存 9:16 PNG。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/pokbi/zh-hant/" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/pokbi.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Pokbi — iPhone 動態島・待機模式與觸覺口袋寵物" />
+  <meta name="twitter:description" content="15 秒孵出你的 iPhone 原生口袋寵物。支援動態島、鎖定畫面一鍵照護、StandBy 夜間寵物房與 5 種觸覺波形，立即在瀏覽器體驗 60 秒孵化預覽。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/pokbi.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
+  <link rel="stylesheet" href="/pokbi/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/pokbi/#app",
+      "name": "Pokbi — 動態島與鎖定畫面口袋寵物",
+      "alternateName": "Pokbi: Island & StandBy Pet",
+      "applicationCategory": "EntertainmentApplication",
+      "operatingSystem": "iOS 17.0+",
+      "softwareVersion": "1.0.0",
+      "url": "https://devluce-studio.web.app/pokbi/zh-hant/",
+      "image": "https://devluce-studio.web.app/assets/icons/pokbi.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Pokbi（com.devluce.pokbi）是一款專為 iPhone（iOS 17.0+）打造的原生互動口袋寵物夥伴，深度整合動態島、鎖定畫面即時動態、主畫面小型與中型小工具、StandBy 薄荷微光夜間寵物房與 CoreHaptics 精密觸覺回饋。無須帳號登入，輕敲蛋 3 下於 15 秒內孵化，直接從動態島與鎖定畫面一鍵餵食與撫摸，出發 8 小時散步領取歸來禮物，遊玩 3 款 60 秒單手小遊戲，收集 12 隻原創寵物、4 階段進化、12 款配件與 6 款房間主題，並具備離線成長日記與本機 JSON 備份。"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/pokbi/#webtool",
+      "name": "Pokbi 瀏覽器 60 秒口袋寵物孵化與動態島預覽工具",
+      "url": "https://devluce-studio.web.app/pokbi/zh-hant/",
+      "applicationCategory": "EntertainmentApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "100% browser-local 3-tap pocket pet egg hatch inside pastel lavender shell and mint LCD with zero server uploads",
+        "Tactile 3-key care controls (Feed, Pet 28Hz purr, 8-hour Walk countdown and return gift box preview)",
+        "Live synced surface switcher across Shell LCD, Dynamic Island (Compact & Expanded), StandBy nightstand room, and Home Widgets",
+        "6 selectable original pocket pets, 6 costume hats, 3 pixel rooms, optional local Web Audio synth, and 9:16 PNG pet card export"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="pokbi">
+  <a class="skip-link" href="#main">跳至主要內容</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/zh-hant/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/pokbi-192.png" alt="" width="192" height="192" />
+          <span>Pokbi</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Pokbi navigation">
+        <a class="v3-nav__link" href="#workbench-tool">網頁工具</a>
+        <a class="v3-nav__link" href="#screens">實機畫面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">核心亮點</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/pokbi/support/">支援</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="pokbi">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/pokbi-192.png" alt="Pokbi app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Pokbi</h1>
+          <p class="v3-app-hero__lead">輕敲神秘蛋 3 下於 15 秒內孵出你的口袋寵物。在 iPhone 動態島、鎖定畫面、主畫面小工具與 StandBy 夜間寵物房中一鍵餵食撫摸，感受 5 種精密觸覺回饋。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">開啟網頁工具</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/pokbi/support/">TestFlight 與支援</a>
+          </div>
+          <p class="v3-app-hero__meta">iPhone 專用 · iOS 17.0+ · 6 國語言</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/pokbi-s1.webp" alt="Pokbi main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">瀏覽器互動工具</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<div id="pokbi-tool" class="pk-shell" data-lang="zh-hant" data-hatched="false" data-egg-taps="0" data-surface="shell" data-species="mochi-cat" data-hat="beret" data-room="mint-studio" data-walking="false" data-ready="false">
+          <div class="pk-head">
+            <div class="pk-head__info">
+              <div class="pk-head__top">
+                <h3 class="pk-head__title">瀏覽器 60 秒口袋寵物孵化與多畫面即時預覽</h3>
+                <span class="pk-pill pk-pill--mint">零位元組上傳</span>
+                <span class="pk-pill pk-pill--plum">薄荷 LCD・動態島・STANDBY</span>
+              </div>
+              <p class="pk-head__sub">在薄荷 LCD 輕敲神秘蛋 3 下孵出口袋寵物，以圓形 3 鍵體驗餵食、撫摸與 8 小時散步，即時同步預覽 Dynamic Island、StandBy 與主畫面小工具並於本機儲存 9:16 PNG。</p>
+            </div>
+            <div class="pk-head__actions">
+              <button type="button" class="pk-btn pk-btn--sm" data-role="sound-btn" aria-pressed="false">靜音</button>
+              <button type="button" class="pk-btn pk-btn--sm" data-role="reset-btn">重設寵物蛋</button>
+            </div>
+          </div>
+
+          <div class="pk-surface-bar">
+            <div class="pk-surface-tabs" role="tablist" aria-label="iPhone surface preview">
+              <button type="button" class="pk-surface-tab is-active" role="tab" aria-selected="true" data-surface-tab="shell">主機 LCD</button>
+              <button type="button" class="pk-surface-tab" role="tab" aria-selected="false" data-surface-tab="island">Dynamic Island</button>
+              <button type="button" class="pk-surface-tab" role="tab" aria-selected="false" data-surface-tab="standby">StandBy</button>
+              <button type="button" class="pk-surface-tab" role="tab" aria-selected="false" data-surface-tab="widget">桌面小工具</button>
+            </div>
+            <span class="pk-status-badge" data-role="status-badge" aria-live="polite">輕敲蛋 (0/3)・傳輸 0B</span>
+          </div>
+
+          <div class="pk-layout">
+            <div class="pk-stage-col">
+              <div class="pk-device-shell">
+                <div class="pk-shell-topbar">
+                  <div class="pk-stat-pills">
+                    <span class="pk-stat-pill tabular">♥ <span data-role="hearts-val">120</span></span>
+                    <span class="pk-stat-pill tabular" data-role="level-val">LV.01</span>
+                  </div>
+                  <span class="pk-stat-pill pk-stat-pill--walk tabular" data-role="walk-pill">COZY</span>
+                </div>
+
+                <div class="pk-stage-frame">
+                  <canvas class="pk-canvas" data-role="canvas" width="640" height="480" aria-label="Pokbi 瀏覽器 60 秒口袋寵物孵化與動態島預覽工具"></canvas>
+                </div>
+
+                <div class="pk-rubber-keys" role="group" aria-label="Pocket pet 3-key care controls">
+                  <div class="pk-key-wrap">
+                    <button type="button" class="pk-key pk-key--side" data-role="key-feed" aria-label="餵食">o</button>
+                    <span class="pk-key__label">餵食</span>
+                  </div>
+                  <div class="pk-key-wrap">
+                    <button type="button" class="pk-key pk-key--center" data-role="key-pet" aria-label="孵化">O</button>
+                    <span class="pk-key__label pk-key__label--rose" data-role="key-pet-label">孵化</span>
+                  </div>
+                  <div class="pk-key-wrap">
+                    <button type="button" class="pk-key pk-key--side" data-role="key-walk" aria-label="8小時散步">o</button>
+                    <span class="pk-key__label" data-role="key-walk-label">8小時散步</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pk-stage-foot">
+                <span>點擊薄荷 LCD 上的神秘蛋 3 下或按中央玫瑰色按鍵孵化・外部傳輸 0 位元組</span>
+              </div>
+            </div>
+
+            <div class="pk-inspector">
+              <div class="pk-gauges">
+                <div class="pk-gauge-card">
+                  <div class="pk-gauge-head">
+                    <span>飽足度</span>
+                    <span class="pk-gauge-val tabular" data-role="full-val">74%</span>
+                  </div>
+                  <div class="pk-bar">
+                    <div class="pk-bar__fill pk-bar__fill--full" data-role="full-bar" style="width:74%"></div>
+                  </div>
+                </div>
+                <div class="pk-gauge-card">
+                  <div class="pk-gauge-head">
+                    <span>心情</span>
+                    <span class="pk-gauge-val tabular" data-role="mood-val">78%</span>
+                  </div>
+                  <div class="pk-bar">
+                    <div class="pk-bar__fill pk-bar__fill--mood" data-role="mood-bar" style="width:78%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pk-field">
+                <span class="pk-label">選擇口袋寵物（12 隻中精選 6 隻）</span>
+                <div class="pk-chip-grid" role="group" aria-label="選擇口袋寵物（12 隻中精選 6 隻）">
+                  <button type="button" class="pk-chip is-active" data-species-pick="mochi-cat" aria-pressed="true">麻糬貓</button>
+                  <button type="button" class="pk-chip" data-species-pick="yuzu-duck" aria-pressed="false">柚子鴨</button>
+                  <button type="button" class="pk-chip" data-species-pick="bean-shiba" aria-pressed="false">豆柴</button>
+                  <button type="button" class="pk-chip" data-species-pick="star-bunny" aria-pressed="false">星星兔</button>
+                  <button type="button" class="pk-chip" data-species-pick="matcha-frog" aria-pressed="false">抹茶蛙</button>
+                  <button type="button" class="pk-chip" data-species-pick="galaxy-owl" aria-pressed="false">銀河貓頭鷹</button>
+                </div>
+              </div>
+
+              <div class="pk-field">
+                <span class="pk-label">帽子配件</span>
+                <div class="pk-chip-row" role="group" aria-label="帽子配件">
+                  <button type="button" class="pk-chip pk-chip--rose" data-hat-pick="none" aria-pressed="false">無</button>
+                  <button type="button" class="pk-chip pk-chip--rose is-active" data-hat-pick="beret" aria-pressed="true">貝雷帽</button>
+                  <button type="button" class="pk-chip pk-chip--rose" data-hat-pick="ribbon" aria-pressed="false">蝴蝶結</button>
+                  <button type="button" class="pk-chip pk-chip--rose" data-hat-pick="crown" aria-pressed="false">皇冠</button>
+                  <button type="button" class="pk-chip pk-chip--rose" data-hat-pick="sprout" aria-pressed="false">嫩芽</button>
+                  <button type="button" class="pk-chip pk-chip--rose" data-hat-pick="sunglasses" aria-pressed="false">墨鏡</button>
+                  <button type="button" class="pk-chip pk-chip--rose" data-hat-pick="wizard" aria-pressed="false">巫師帽</button>
+                </div>
+              </div>
+
+              <div class="pk-field">
+                <span class="pk-label">像素房間</span>
+                <div class="pk-chip-grid" role="group" aria-label="像素房間">
+                  <button type="button" class="pk-chip is-active" data-room-pick="mint-studio" aria-pressed="true">薄荷工作室</button>
+                  <button type="button" class="pk-chip" data-room-pick="sunlit-window" aria-pressed="false">暖陽窗邊</button>
+                  <button type="button" class="pk-chip" data-room-pick="starlight-camp" aria-pressed="false">星光營地</button>
+                </div>
+              </div>
+
+              <div class="pk-export-bar">
+                <button type="button" class="pk-btn pk-btn--plum" data-role="export-btn">儲存 9:16 寵物卡 PNG</button>
+                <p class="pk-note">透過 HTML5 Canvas 直接在瀏覽器記憶體匯出 720×1280 9:16 成長卡（外部傳輸 0B）。</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pk-bridge">
+            <p class="pk-bridge__copy">前往 iPhone（iOS 17+）體驗真實 28Hz 呼嚕觸覺回饋、12 隻原創寵物 4 階段進化、8 小時動態島散步與 3 款 60 秒單手小遊戲。</p>
+            <a class="pk-btn pk-btn--rose pk-btn--sm" href="/pokbi/support/">iPhone 指南與支援</a>
+          </div>
+
+          <div class="pk-toast" data-role="toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Pokbi 實機畫面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--5">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/pokbi-s1.webp" alt="Pokbi — 粉嫩薰衣草機殼與薄荷 LCD 舞台、圓形 3 鍵操作與 28Hz 呼嚕觸覺回饋" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">粉嫩薰衣草機殼與薄荷 LCD 舞台、圓形 3 鍵操作與 28Hz 呼嚕觸覺回饋</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/pokbi-s2.webp" alt="Pokbi — 免開啟 App 直接點擊餵食與撫摸的動態島與鎖定畫面即時動態" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">免開啟 App 直接點擊餵食與撫摸的動態島與鎖定畫面即時動態</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/pokbi-s3.webp" alt="Pokbi — 收錄 12 隻原創口袋寵物、4 階段進化、12 款配件與 6 種像素房間主題" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">收錄 12 隻原創口袋寵物、4 階段進化、12 款配件與 6 種像素房間主題</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/pokbi-s4.webp" alt="Pokbi — 橫放充電時柔和護眼的 StandBy 薄荷微光夜間寵物房" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">橫放充電時柔和護眼的 StandBy 薄荷微光夜間寵物房</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/pokbi-s5.webp" alt="Pokbi — 7 日肉球印章成長日記、補寫筆記、4 秒復原提示與本機 JSON 備份" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">7 日肉球印章成長日記、補寫筆記、4 秒復原提示與本機 JSON 備份</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">核心功能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>動態島與鎖定畫面一鍵照護</h3>
+            <p>一鍵出發 8 小時散步，直接在動態島與鎖定畫面即時動態點擊餵食與撫摸，歸來領取愛心幣與日記印章（支援所有 iOS 17+ iPhone）。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>StandBy 寵物房與 28Hz 觸覺</h3>
+            <p>擺放小型與中型互動桌面小工具、充電橫放切換薄荷微光 StandBy 房間，並體驗 5 種專屬觸覺波形與 3 款 60 秒單手小遊戲。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>12 隻寵物・4 階段進化・溫柔無壓力</h3>
+            <p>收集 12 隻原創夥伴與 12 款帽子、6 種房間。飽足度停在 15% 溫柔守候，內建 7 日成長日記、9:16 分享卡與本機 JSON 備份。</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/cutlo/zh-hant/">
+            <span class="v3-next-link__label">下一款 App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/cutlo-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Cutlo</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/pokbi/privacy/">隱私權政策</a>
+            <a href="/pokbi/support/">支援</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Pokbi · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">支援動態島、鎖定畫面、主畫面小工具與 StandBy 的 iPhone 原生觸覺口袋寵物。</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/zh-hant/">工作室首頁</a>
+          <a href="/pokbi/privacy/">隱私權政策</a>
+          <a href="/pokbi/support/">支援</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>語言</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="切換語言">
+          <a href="/pokbi/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/pokbi/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/pokbi/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/pokbi/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/pokbi/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <span class="is-active" aria-current="page" data-lang-current="zh-hant">繁體中文</span>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/pokbi/pokbi-engine.js"></script>
+  <script src="/pokbi/pokbi-ui.js"></script>
+</body>
+</html>

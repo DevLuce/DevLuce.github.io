@@ -32,8 +32,17 @@
 }
 
 /* ============================================================
- * 24-APP SIGNATURE PALETTE MAP (exact spec §5-1)
+ * 25-APP SIGNATURE PALETTE MAP (exact spec §5-1)
  * ============================================================ */
+[data-app-skin="pokbi"] {
+  --app-bg: #ECE8F8;
+  --app-surface: #FAF8FF;
+  --app-accent: #46338A;
+  --app-accent-ink: #FFFFFF;
+  --app-ink: #221A3E;
+  --app-ink-muted: #584D7A;
+  --app-border: rgba(70, 51, 138, 0.16);
+}
 [data-app-skin="cutlo"] {
   --app-bg: #F6F2EA;
   --app-surface: #FFFDF9;

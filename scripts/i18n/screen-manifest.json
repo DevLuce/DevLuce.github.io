@@ -1,4 +1,44 @@
 {
+  "pokbi": {
+    "screens": [
+      {
+        "src": "/assets/screens/pokbi-s1.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 16524
+      },
+      {
+        "src": "/assets/screens/pokbi-s2.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 10996
+      },
+      {
+        "src": "/assets/screens/pokbi-s3.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 22732
+      },
+      {
+        "src": "/assets/screens/pokbi-s4.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 12428
+      },
+      {
+        "src": "/assets/screens/pokbi-s5.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 18576
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/pokbi-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 6814
+    }
+  },
   "cutlo": {
     "screens": [
       {

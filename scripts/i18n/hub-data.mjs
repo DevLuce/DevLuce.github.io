@@ -170,8 +170,13 @@ export function renderHubPage(langKey) {
     const appHref = pagePath(slug, langKey);
     const isDual = slug === "retrohue" && s2;
     const isMac = meta.platform === "macos";
+    const isIosOnly = meta.platform === "ios";
     const toneClass = meta.isDark ? "bento-card--dark" : "bento-card--light";
-    const catText = isMac ? `${UI.tagMacOS} · ${categoryLabel(slug, UI)}` : categoryLabel(slug, UI);
+    const catText = isMac
+      ? `${UI.tagMacOS} · ${categoryLabel(slug, UI)}`
+      : isIosOnly
+        ? `${UI.tagIOS} · ${categoryLabel(slug, UI)}`
+        : categoryLabel(slug, UI);
 
     const mediaHtml = isDual
       ? `            <div class="bento-card__media bento-card__media--dual">
@@ -237,13 +242,14 @@ ${mediaHtml}
     const catLbl = categoryLabel(slug, UI);
     const liveBadge = meta.status === "live" ? `<span class="index-tag index-tag--live">${escHtml(UI.tagLive)}</span>` : "";
     const macBadge = meta.platform === "macos" ? `<span class="index-tag index-tag--macos">${escHtml(UI.tagMacOS)}</span>` : "";
+    const iosBadge = meta.platform === "ios" ? `<span class="index-tag index-tag--ios">${escHtml(UI.tagIOS)}</span>` : "";
     const toolBadge = meta.hasTool ? `<span class="index-tag">${escHtml(UI.tagWebTool)}</span>` : "";
     return `            <a class="index-row${idx === 0 ? " is-previewed" : ""}" href="${href}" data-app-cat="${meta.catGroup}" data-has-tool="${meta.hasTool ? "true" : "false"}" data-preview-slug="${slug}" data-preview-name="${escHtml(meta.name)}" data-preview-sub="${escHtml(copy.short)}" data-preview-icon="/assets/icons/${slug}-192.png" data-preview-src="${s1.src}" data-preview-w="${s1.width}" data-preview-h="${s1.height}">
               <img class="v3-app-icon v3-app-icon--sm" src="/assets/icons/${slug}-192.png" alt="${escHtml(meta.name)} icon" width="192" height="192" loading="lazy" decoding="async" />
               <div class="index-row__main">
                 <div class="index-row__top">
                   <span class="index-row__name">${escHtml(meta.name)}</span>
-                  <span class="index-row__tags">${liveBadge}${macBadge}${toolBadge}<span class="index-tag index-tag--muted">${escHtml(catLbl)}</span></span>
+                  <span class="index-row__tags">${liveBadge}${macBadge}${iosBadge}${toolBadge}<span class="index-tag index-tag--muted">${escHtml(catLbl)}</span></span>
                 </div>
                 <p class="index-row__desc">${escHtml(copy.short)}</p>
               </div>

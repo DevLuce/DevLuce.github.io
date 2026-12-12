@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pokbi — Mascota Dynamic Island y StandBy para iPhone</title>
+  <meta name="description" content="Incuba tu mascota en 15 s y cuídala desde Dynamic Island, pantalla de bloqueo, widgets y StandBy con háptica real. Prueba la vista previa local de 60 s." />
+  <meta name="theme-color" content="#ECE8F8" />
+  <link rel="canonical" href="https://devluce-studio.web.app/pokbi/es/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/pokbi/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/pokbi/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/pokbi/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/pokbi/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/pokbi/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/pokbi/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/pokbi/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Pokbi — Mascota Dynamic Island y StandBy para iPhone" />
+  <meta property="og:description" content="0 bytes enviados: toca 3 veces el huevo en el LCD menta, usa los 3 botones de cuidado, cambia entre Dynamic Island y StandBy y guarda una tarjeta 9:16 PNG." />
+  <meta property="og:url" content="https://devluce-studio.web.app/pokbi/es/" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/pokbi.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Pokbi — Mascota Dynamic Island y StandBy para iPhone" />
+  <meta name="twitter:description" content="Incuba tu mascota en 15 s y cuídala desde Dynamic Island, pantalla de bloqueo, widgets y StandBy con háptica real. Prueba la vista previa local de 60 s." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/pokbi.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
+  <link rel="stylesheet" href="/pokbi/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/pokbi/#app",
+      "name": "Pokbi: Mascota Isla y StandBy",
+      "alternateName": "Pokbi: Island & StandBy Pet",
+      "applicationCategory": "EntertainmentApplication",
+      "operatingSystem": "iOS 17.0+",
+      "softwareVersion": "1.0.0",
+      "url": "https://devluce-studio.web.app/pokbi/es/",
+      "image": "https://devluce-studio.web.app/assets/icons/pokbi.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Pokbi (com.devluce.pokbi) es una mascota interactiva de bolsillo nativa para iPhone (iOS 17.0+) diseñada para Dynamic Island, pantalla de bloqueo, widgets de inicio, modo StandBy nocturno y CoreHaptics. Incuba en 15 segundos con 3 toques, cuida con un toque sin abrir la app, realiza paseos de 8 horas con regalos de regreso, juega 3 minijuegos táctiles de 60 s, colecciona 12 mascotas con 4 evoluciones, 12 accesorios y 6 salas, y guarda tu diario local con respaldo JSON."
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/pokbi/#webtool",
+      "name": "Pokbi Vista Previa Local de 60 s: Incubación y Dynamic Island",
+      "url": "https://devluce-studio.web.app/pokbi/es/",
+      "applicationCategory": "EntertainmentApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "100% browser-local 3-tap pocket pet egg hatch inside pastel lavender shell and mint LCD with zero server uploads",
+        "Tactile 3-key care controls (Feed, Pet 28Hz purr, 8-hour Walk countdown and return gift box preview)",
+        "Live synced surface switcher across Shell LCD, Dynamic Island (Compact & Expanded), StandBy nightstand room, and Home Widgets",
+        "6 selectable original pocket pets, 6 costume hats, 3 pixel rooms, optional local Web Audio synth, and 9:16 PNG pet card export"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="pokbi">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/es/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/pokbi-192.png" alt="" width="192" height="192" />
+          <span>Pokbi</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Pokbi navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Herramienta</a>
+        <a class="v3-nav__link" href="#screens">Capturas</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funciones</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/pokbi/support/">Soporte</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="pokbi">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/pokbi-192.png" alt="Pokbi app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Pokbi</h1>
+          <p class="v3-app-hero__lead">Incuba tu mascota de bolsillo en 15 segundos con 3 toques. Aliméntala y acaríciala desde Dynamic Island, pantalla de bloqueo, widgets de inicio y StandBy con 5 patrones hápticos.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Probar herramienta</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/pokbi/support/">TestFlight y soporte</a>
+          </div>
+          <p class="v3-app-hero__meta">iPhone · iOS 17.0+ · 6 idiomas</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/pokbi-s1.webp" alt="Pokbi main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Herramienta interactiva web</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<div id="pokbi-tool" class="pk-shell" data-lang="es" data-hatched="false" data-egg-taps="0" data-surface="shell" data-species="mochi-cat" data-hat="beret" data-room="mint-studio" data-walking="false" data-ready="false">
+          <div class="pk-head">
+            <div class="pk-head__info">
+              <div class="pk-head__top">
+                <h3 class="pk-head__title">Vista previa local de 60 s: incubación y superficies</h3>
+                <span class="pk-pill pk-pill--mint">0 BYTES ENVIADOS</span>
+                <span class="pk-pill pk-pill--plum">LCD MENTA · ISLA · STANDBY</span>
+              </div>
+              <p class="pk-head__sub">Toca tres veces el huevo sobre el LCD menta para incubar tu mascota, usa las 3 teclas táctiles, alterna Dynamic Island, StandBy o Widgets en vivo y exporta tu tarjeta 9:16 PNG en local.</p>
+            </div>
+            <div class="pk-head__actions">
+              <button type="button" class="pk-btn pk-btn--sm" data-role="sound-btn" aria-pressed="false">Silencio</button>
+              <button type="button" class="pk-btn pk-btn--sm" data-role="reset-btn">Reiniciar huevo</button>
+            </div>
+          </div>
+
+          <div class="pk-surface-bar">
+            <div class="pk-surface-tabs" role="tablist" aria-label="iPhone surface preview">
+              <button type="button" class="pk-surface-tab is-active" role="tab" aria-selected="true" data-surface-tab="shell">LCD Carcasa</button>
+              <button type="button" class="pk-surface-tab" role="tab" aria-selected="false" data-surface-tab="island">Dynamic Island</button>
+              <button type="button" class="pk-surface-tab" role="tab" aria-selected="false" data-surface-tab="standby">StandBy</button>
+              <button type="button" class="pk-surface-tab" role="tab" aria-selected="false" data-surface-tab="widget">Widget Inicio</button>
+            </div>
+            <span class="pk-status-badge" data-role="status-badge" aria-live="polite">Toques al huevo (0/3) · 0B enviados</span>
+          </div>
+
+          <div class="pk-layout">
+            <div class="pk-stage-col">
+              <div class="pk-device-shell">
+                <div class="pk-shell-topbar">
+                  <div class="pk-stat-pills">
+                    <span class="pk-stat-pill tabular">♥ <span data-role="hearts-val">120</span></span>
+                    <span class="pk-stat-pill tabular" data-role="level-val">LV.01</span>
+                  </div>
+                  <span class="pk-stat-pill pk-stat-pill--walk tabular" data-role="walk-pill">COZY</span>
+                </div>
+
+                <div class="pk-stage-frame">
+                  <canvas class="pk-canvas" data-role="canvas" width="640" height="480" aria-label="Pokbi Vista Previa Local de 60 s: Incubación y Dynamic Island"></canvas>
+                </div>
+
+                <div class="pk-rubber-keys" role="group" aria-label="Pocket pet 3-key care controls">
+                  <div class="pk-key-wrap">
+                    <button type="button" class="pk-key pk-key--side" data-role="key-feed" aria-label="Comida">o</button>
+                    <span class="pk-key__label">Comida</span>
+                  </div>
+                  <div class="pk-key-wrap">
+                    <button type="button" class="pk-key pk-key--center" data-role="key-pet" aria-label="Incubar">O</button>
+                    <span class="pk-key__label pk-key__label--rose" data-role="key-pet-label">Incubar</span>
+                  </div>
+                  <div class="pk-key-wrap">
+                    <button type="button" class="pk-key pk-key--side" data-role="key-walk" aria-label="Paseo 8h">o</button>
+                    <span class="pk-key__label" data-role="key-walk-label">Paseo 8h</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pk-stage-foot">
+                <span>Toca el huevo 3 veces en el LCD menta o pulsa la tecla central rosa · 0B enviados</span>
+              </div>
+            </div>
+
+            <div class="pk-inspector">
+              <div class="pk-gauges">
+                <div class="pk-gauge-card">
+                  <div class="pk-gauge-head">
+                    <span>Saciedad</span>
+                    <span class="pk-gauge-val tabular" data-role="full-val">74%</span>
+                  </div>
+                  <div class="pk-bar">
+                    <div class="pk-bar__fill pk-bar__fill--full" data-role="full-bar" style="width:74%"></div>
+                  </div>
+                </div>
+                <div class="pk-gauge-card">
+                  <div class="pk-gauge-head">
+                    <span>Ánimo</span>
+                    <span class="pk-gauge-val tabular" data-role="mood-val">78%</span>
+                  </div>
+                  <div class="pk-bar">
+                    <div class="pk-bar__fill pk-bar__fill--mood" data-role="mood-bar" style="width:78%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pk-field">
+                <span class="pk-label">Mascota (6 de 12)</span>
+                <div class="pk-chip-grid" role="group" aria-label="Mascota (6 de 12)">
+                  <button type="button" class="pk-chip is-active" data-species-pick="mochi-cat" aria-pressed="true">Gato Mochi</button>
+                  <button type="button" class="pk-chip" data-species-pick="yuzu-duck" aria-pressed="false">Pato Yuzu</button>
+                  <button type="button" class="pk-chip" data-species-pick="bean-shiba" aria-pressed="false">Shiba Frijol</button>
+                  <button type="button" class="pk-chip" data-species-pick="star-bunny" aria-pressed="false">Conejo Astro</button>
+                  <button type="button" class="pk-chip" data-species-pick="matcha-frog" aria-pressed="false">Rana Matcha</button>
+                  <button type="button" class="pk-chip" data-species-pick="galaxy-owl" aria-pressed="false">Búho Galaxia</button>
+                </div>
+              </div>
+
+              <div class="pk-field">
+                <span class="pk-label">Accesorio</span>
+                <div class="pk-chip-row" role="group" aria-label="Accesorio">
+                  <button type="button" class="pk-chip pk-chip--rose" data-hat-pick="none" aria-pressed="false">Ninguno</button>
+                  <button type="button" class="pk-chip pk-chip--rose is-active" data-hat-pick="beret" aria-pressed="true">Boina</button>
+                  <button type="button" class="pk-chip pk-chip--rose" data-hat-pick="ribbon" aria-pressed="false">Lazo</button>
+                  <button type="button" class="pk-chip pk-chip--rose" data-hat-pick="crown" aria-pressed="false">Corona</button>
+                  <button type="button" class="pk-chip pk-chip--rose" data-hat-pick="sprout" aria-pressed="false">Brote</button>
+                  <button type="button" class="pk-chip pk-chip--rose" data-hat-pick="sunglasses" aria-pressed="false">Gafas</button>
+                  <button type="button" class="pk-chip pk-chip--rose" data-hat-pick="wizard" aria-pressed="false">Mago</button>
+                </div>
+              </div>
+
+              <div class="pk-field">
+                <span class="pk-label">Sala pixelada</span>
+                <div class="pk-chip-grid" role="group" aria-label="Sala pixelada">
+                  <button type="button" class="pk-chip is-active" data-room-pick="mint-studio" aria-pressed="true">Estudio Menta</button>
+                  <button type="button" class="pk-chip" data-room-pick="sunlit-window" aria-pressed="false">Ventana Solar</button>
+                  <button type="button" class="pk-chip" data-room-pick="starlight-camp" aria-pressed="false">Campamento</button>
+                </div>
+              </div>
+
+              <div class="pk-export-bar">
+                <button type="button" class="pk-btn pk-btn--plum" data-role="export-btn">Guardar tarjeta 9:16 PNG</button>
+                <p class="pk-note">Genera una tarjeta vertical 720×1280 PNG directamente en memoria del navegador (0B enviados).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pk-bridge">
+            <p class="pk-bridge__copy">Disfruta ronroneo háptico de 28 Hz, 12 mascotas originales en 4 fases, paseos de 8 horas en Dynamic Island y 3 minijuegos de 60 s en la app nativa para iPhone (iOS 17+).</p>
+            <a class="pk-btn pk-btn--rose pk-btn--sm" href="/pokbi/support/">Guía iPhone y soporte</a>
+          </div>
+
+          <div class="pk-toast" data-role="toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Dentro de Pokbi</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--5">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/pokbi-s1.webp" alt="Pokbi — Carcasa lavanda pastel y LCD menta con 3 teclas táctiles y ronroneo háptico de 28 Hz" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Carcasa lavanda pastel y LCD menta con 3 teclas táctiles y ronroneo háptico de 28 Hz</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/pokbi-s2.webp" alt="Pokbi — Dynamic Island expandida, píldora compacta y actividad en pantalla de bloqueo con 1 toque" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Dynamic Island expandida, píldora compacta y actividad en pantalla de bloqueo con 1 toque</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/pokbi-s3.webp" alt="Pokbi — Estudio de mascotas con 12 especies originales, 4 evoluciones, 12 accesorios y 6 salas" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Estudio de mascotas con 12 especies originales, 4 evoluciones, 12 accesorios y 6 salas</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/pokbi-s4.webp" alt="Pokbi — Habitación nocturna StandBy con brillo menta suave al cargar el iPhone en horizontal" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Habitación nocturna StandBy con brillo menta suave al cargar el iPhone en horizontal</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/pokbi-s5.webp" alt="Pokbi — Diario de crecimiento con sellos de 7 días, notas retroactivas, Deshacer 4 s y respaldo JSON" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Diario de crecimiento con sellos de 7 días, notas retroactivas, Deshacer 4 s y respaldo JSON</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Funciones clave</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Cuidado en Dynamic Island y Bloqueo</h3>
+            <p>Lanza un paseo de 8 horas con un toque y usa Comida o Acariciar directamente desde Dynamic Island y pantalla de bloqueo en cualquier iPhone con iOS 17+.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>StandBy Nocturno y Háptica 28 Hz</h3>
+            <p>Coloca widgets interactivos pequeño o mediano en inicio, disfruta la sala menta StandBy al cargar y siente 5 patrones hápticos más 3 minijuegos de 60 s.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>12 Mascotas, 4 Fases y Cuidado Tranquilo</h3>
+            <p>Colecciona 12 compañeros con 12 gorros y 6 salas. El hambre se detiene al 15 % sin penalizaciones, con tarjetas 9:16 y respaldo JSON local.</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/cutlo/es/">
+            <span class="v3-next-link__label">Siguiente app</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/cutlo-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Cutlo</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/pokbi/privacy/">Política de privacidad</a>
+            <a href="/pokbi/support/">Soporte</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Pokbi · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">Mascota táctil para iPhone en Dynamic Island, pantalla de bloqueo, widgets y StandBy.</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/es/">Estudio</a>
+          <a href="/pokbi/privacy/">Política de privacidad</a>
+          <a href="/pokbi/support/">Soporte</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Idioma</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="Selector de idioma">
+          <a href="/pokbi/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/pokbi/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/pokbi/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <span class="is-active" aria-current="page" data-lang-current="es">Español</span>
+          <a href="/pokbi/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/pokbi/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/pokbi/pokbi-engine.js"></script>
+  <script src="/pokbi/pokbi-ui.js"></script>
+</body>
+</html>

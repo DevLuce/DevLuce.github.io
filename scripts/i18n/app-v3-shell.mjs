@@ -61,6 +61,8 @@ function extractBalancedElement(html, startRegex) {
  */
 function extractToolMarkup(slug, html) {
   switch (slug) {
+    case "pokbi":
+      return extractBalancedElement(html, /<div\s+id="pokbi-tool"[^>]*>/i);
     case "cutlo":
       return extractBalancedElement(html, /<div\s+id="cutlo-tool"[^>]*>/i);
     case "kogvel":
@@ -237,6 +239,7 @@ export function composeAppV3Page(slug, langKey, legacyHtml) {
 
   // Band A CTAs
   const isMac = meta.platform === "macos";
+  const isIosOnly = meta.platform === "ios";
   let heroCtasHtml = "";
   let platformMeta = UI.appMetaPreview;
   if (meta.status === "live" && meta.appStoreUrl && meta.playStoreUrl) {
@@ -247,6 +250,10 @@ export function composeAppV3Page(slug, langKey, legacyHtml) {
     platformMeta = UI.appMetaMac;
     heroCtasHtml = `            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">${escHtml(UI.appCtaTool)}</a>
             <a class="v3-app-btn v3-app-btn--secondary" href="${suppHref}">${escHtml(UI.appCtaMacSupport)}</a>`;
+  } else if (isIosOnly && meta.hasTool) {
+    platformMeta = UI.appMetaIos;
+    heroCtasHtml = `            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">${escHtml(UI.appCtaTool)}</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="${suppHref}">${escHtml(UI.appCtaTestFlight)}</a>`;
   } else if (meta.hasTool) {
     platformMeta = UI.appMetaPreview;
     heroCtasHtml = `            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">${escHtml(UI.appCtaTool)}</a>
