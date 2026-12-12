@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pitch9 — 9th-Inning Baseball Pitch Duel &amp; 2026 ABS Demo</title>
+  <meta name="description" content="Play a 30s 9th-inning 2-out pitch tunnel &amp; 0.1cm ABS strike-zone review demo in your browser, then continue in Pitch9 offline on iOS and Android." />
+  <meta name="theme-color" content="#0C1814" />
+  <link rel="canonical" href="https://devluce-studio.web.app/pitch9/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/pitch9/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/pitch9/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/pitch9/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/pitch9/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/pitch9/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/pitch9/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/pitch9/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Pitch9 — 9th-Inning Baseball Pitch Duel &amp; 2026 ABS Demo" />
+  <meta property="og:description" content="Bottom 9th, 2 outs, runners on 1st &amp; 2nd. Lock your 2x2 guess zone, overturn a -0.4cm borderline slider with 2026 ABS 3D replay, and crush a 154 km/h walk-off locally." />
+  <meta property="og:url" content="https://devluce-studio.web.app/pitch9/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/pitch9.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Pitch9 — 9th-Inning Baseball Pitch Duel &amp; 2026 ABS Demo" />
+  <meta name="twitter:description" content="Play a 30s 9th-inning 2-out pitch tunnel &amp; 0.1cm ABS strike-zone review demo in your browser, then continue in Pitch9 offline on iOS and Android." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/pitch9.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Saira+Condensed:wght@600;700;800&display=swap" />
+  <link rel="stylesheet" href="/pitch9/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": [
+        "VideoGame",
+        "SoftwareApplication"
+      ],
+      "@id": "https://devluce-studio.web.app/pitch9/#app",
+      "name": "Pitch9: Clutch Baseball & ABS",
+      "alternateName": [
+        "피치9",
+        "ピッチ9"
+      ],
+      "applicationCategory": "GameApplication",
+      "genre": [
+        "Sports",
+        "Strategy",
+        "Roguelike"
+      ],
+      "operatingSystem": "iOS, Android",
+      "softwareVersion": "1.0.0",
+      "url": "https://devluce-studio.web.app/pitch9/",
+      "image": "https://devluce-studio.web.app/assets/icons/pitch9.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Pitch9 (com.devluce.pitch9) is a portrait one-hand 9th-inning baseball pitch duel roguelike for iOS and Android built for 3-minute offline runs. Lock a 2x2 Guess Zone and read five live pitch tunnels (4-Seam, Slider, Curveball, Changeup, Splitter) in 0.55 seconds, paint oversized 3x3 strike zones with Tunnel Combos (+35% whiff), tap your cap within 2.0 seconds for 0.1cm 2026 ABS 3D electronic strike-zone replays, draft 24 tactical relics, run the global Daily 9th Seed, and save 9:16 ABS pitch-chart cards with local JSON backup."
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/pitch9/#webtool",
+      "name": "Pitch9 30s ABS & Walk-Off Browser Demo",
+      "url": "https://devluce-studio.web.app/pitch9/",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "100% browser-local bottom 9th 2-out 2x2 Guess Zone batting with 0.55s 60fps pitch tunnel flight and zero server uploads",
+        "Interactive 2026 ABS Cap-Tap Challenge with 0.1cm 3D electronic K-Zone laser replay overturning a -0.4cm borderline slider",
+        "154 km/h 4-seam fastball walk-off swing with live scoreboard flip, ABS pitch-chart summary, and 720x1280 9:16 PNG card export"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="pitch9">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/pitch9-192.png" alt="" width="192" height="192" />
+          <span>Pitch9</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Pitch9 navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Web Tool</a>
+        <a class="v3-nav__link" href="#screens">Screens</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Highlights</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/pitch9/support/">Support</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--dark" data-app-skin="pitch9">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/pitch9-192.png" alt="Pitch9 app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Pitch9</h1>
+          <p class="v3-app-hero__lead">Bottom of the 9th, two outs, down by one. Read 5 pitch tunnels in 0.55s, tap your cap for 0.1cm 2026 ABS 3D strike-zone reviews, and draft 24 tactical relics in 3-minute offline runs.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Try Web Tool</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/pitch9/support/">TestFlight &amp; Support</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS &amp; Android · TestFlight · 6 Languages</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/pitch9-s1.webp" alt="Pitch9 main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--dark" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Interactive Browser Tool</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<div id="pitch9-demo" class="p9-shell" data-lang="en" data-phase="guess" data-guess="" data-abs-overturned="false" data-walkoff="false" data-ready="false">
+          <div class="p9-head">
+            <div class="p9-head__info">
+              <div class="p9-head__top">
+                <h3 class="p9-head__title">30-Second 2026 ABS &amp; Walk-Off Clutch Demo</h3>
+                <span class="p9-pill p9-pill--lime">0 BYTES UPLOADED</span>
+                <span class="p9-pill p9-pill--amber">0.1cm 3D ABS · 60FPS TUNNEL</span>
+              </div>
+              <p class="p9-head__sub">Bottom 9th, 2 outs, runners on 1st &amp; 2nd, down 3–4. Lock a 2×2 guess zone, challenge the -0.4cm borderline slider with a 2026 ABS cap-tap replay, and crush the 154 km/h 4-seam walk-off.</p>
+            </div>
+            <div class="p9-head__actions">
+              <button type="button" class="p9-btn p9-btn--sm" data-role="sound-btn" aria-pressed="false">Sound Off</button>
+              <button type="button" class="p9-btn p9-btn--sm" data-role="reset-btn">Reset At-Bat</button>
+            </div>
+          </div>
+
+          <div class="p9-step-bar" role="status" aria-live="polite">
+            <div class="p9-steps">
+              <span class="p9-step is-active" data-step-pill="1">1 · Lock 2×2</span>
+              <span class="p9-step" data-step-pill="2">2 · ABS 0.4cm</span>
+              <span class="p9-step" data-step-pill="3">3 · 154 Walk-Off</span>
+            </div>
+            <span class="p9-status-badge" data-role="status-badge">Pick a 2×2 Guess Zone to start Pitch 1 · 0B uploaded</span>
+          </div>
+
+          <div class="p9-layout">
+            <div class="p9-stage-col">
+              <div class="p9-canvas-frame">
+                <canvas class="p9-canvas" data-role="canvas" width="540" height="680" aria-label="Pitch9 30s ABS &amp; Walk-Off Browser Demo"></canvas>
+              </div>
+              <div class="p9-stage-foot">
+                <span>Tap any 2×2 quadrant on the K-Zone or click the buttons · Keyboard: 1–4 zone, A = ABS, Space = Swing · 0B uploaded</span>
+              </div>
+            </div>
+
+            <div class="p9-console">
+              <div class="p9-telemetry">
+                <div class="p9-stat">
+                  <span class="p9-stat__label">Situation</span>
+                  <span class="p9-stat__value tabular" data-role="val-inning">BOT 9 · 2 OUT</span>
+                </div>
+                <div class="p9-stat">
+                  <span class="p9-stat__label">Count</span>
+                  <span class="p9-stat__value tabular" data-role="val-count">2-2</span>
+                </div>
+                <div class="p9-stat p9-stat--lime">
+                  <span class="p9-stat__label">ABS Left</span>
+                  <span class="p9-stat__value tabular" data-role="val-abs">×2</span>
+                </div>
+                <div class="p9-stat p9-stat--amber">
+                  <span class="p9-stat__label">Momentum</span>
+                  <span class="p9-stat__value tabular" data-role="val-momentum">+0%</span>
+                </div>
+              </div>
+
+              <div class="p9-panel" data-role="guess-panel">
+                <span class="p9-panel__label">2×2 Guess Zone (Tap Canvas or Quadrant)</span>
+                <div class="p9-quad-grid" role="group" aria-label="2×2 Guess Zone (Tap Canvas or Quadrant)">
+                  <button type="button" class="p9-quad-btn" data-guess-pick="high-in" aria-pressed="false">
+                    <span class="p9-quad-btn__code">1</span>
+                    <span>High-In</span>
+                  </button>
+                  <button type="button" class="p9-quad-btn" data-guess-pick="high-out" aria-pressed="false">
+                    <span class="p9-quad-btn__code">2</span>
+                    <span>High-Out</span>
+                  </button>
+                  <button type="button" class="p9-quad-btn" data-guess-pick="low-in" aria-pressed="false">
+                    <span class="p9-quad-btn__code">3</span>
+                    <span>Low-In</span>
+                  </button>
+                  <button type="button" class="p9-quad-btn" data-guess-pick="low-out" aria-pressed="false">
+                    <span class="p9-quad-btn__code">4</span>
+                    <span>Low-Out</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="p9-action-stack">
+                <button type="button" class="p9-btn p9-btn--clay p9-btn--lg" data-role="start-btn">Lock &amp; Start Pitch 1</button>
+                <button type="button" class="p9-btn p9-btn--abs p9-btn--lg" data-role="abs-btn" hidden>Cap Tap · ABS Challenge</button>
+                <button type="button" class="p9-btn p9-btn--swing p9-btn--lg" data-role="swing-btn" hidden>SWING · 154 km/h</button>
+              </div>
+
+              <div class="p9-result" data-role="result-card" hidden>
+                <div class="p9-result__head">
+                  <h4 class="p9-result__title">Walk-Off Boxscore &amp; ABS Pitch Chart</h4>
+                  <span class="p9-result__score tabular" data-role="res-final-score">P9 5 - 4 CMT</span>
+                </div>
+                <div class="p9-result__grid">
+                  <div class="p9-result__metric">
+                    <span>Exit Velocity</span>
+                    <strong class="tabular" data-role="res-exit-vel">174 km/h</strong>
+                  </div>
+                  <div class="p9-result__metric p9-result__metric--lime">
+                    <span>ABS Overturn</span>
+                    <strong class="tabular" data-role="res-abs-margin">0.4 cm</strong>
+                  </div>
+                  <div class="p9-result__metric p9-result__metric--amber">
+                    <span>Clutch Score</span>
+                    <strong class="tabular" data-role="res-clutch-score">4,820</strong>
+                  </div>
+                </div>
+                <div class="p9-result__actions">
+                  <button type="button" class="p9-btn p9-btn--lime" data-role="export-btn">Save 9:16 ABS Card PNG</button>
+                  <button type="button" class="p9-btn p9-btn--sm" data-role="replay-btn">Play Again (30s)</button>
+                </div>
+                <p class="p9-note">Renders a 720×1280 night-stadium ABS &amp; pitch-chart poster locally via HTML5 Canvas (0B uploaded).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="p9-bridge">
+            <p class="p9-bridge__copy">Continue with 5-stage 3-minute offline runs, 5 pitch tunnels, 3×3 closing pitching with Tunnel Combos (+35% whiff), 24 tactical relics, and the Global Daily 9th Seed on iOS &amp; Android.</p>
+            <a class="p9-btn p9-btn--amber p9-btn--sm" href="/pitch9/support/">Guide &amp; Support</a>
+          </div>
+
+          <div class="p9-toast" data-role="toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Inside Pitch9</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--5">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/pitch9-s1.webp" alt="Pitch9 — Night stadium bottom 9th batting with 2x2 Guess Zone lock and 0.55s live pitch tunnel" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Night stadium bottom 9th batting with 2x2 Guess Zone lock and 0.55s live pitch tunnel</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/pitch9-s2.webp" alt="Pitch9 — 2026 ABS Cap-Tap Challenge 3D electronic K-Zone laser replay overturning a call by 0.3cm" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">2026 ABS Cap-Tap Challenge 3D electronic K-Zone laser replay overturning a call by 0.3cm</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/pitch9-s3.webp" alt="Pitch9 — Oversized 3x3 strike-zone pitching with batter Hot/Cold zones and Tunnel Combo (+35% whiff)" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Oversized 3x3 strike-zone pitching with batter Hot/Cold zones and Tunnel Combo (+35% whiff)</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/pitch9-s4.webp" alt="Pitch9 — Global Daily 9th Seed and 24 pure baseball tactical relics across Batting, Pitching, and ABS" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Global Daily 9th Seed and 24 pure baseball tactical relics across Batting, Pitching, and ABS</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/pitch9-s5.webp" alt="Pitch9 — Broadcast Boxscore Report with 174 km/h exit velocity, ABS pitch chart, and 9:16 share card" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Broadcast Boxscore Report with 174 km/h exit velocity, ABS pitch chart, and 9:16 share card</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Core Highlights</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>2×2 Batting &amp; 5 Pitch Tunnels</h3>
+            <p>Lock your quadrant before release for a larger barrel window, read 4-Seam, Slider, Curveball, Changeup, and Splitter through a 0.55s tunnel, and swing or take with one hand.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>2026 ABS 0.1cm Cap-Tap Reviews</h3>
+            <p>When a borderline pitch lands within 2.5cm of the chalk edge, tap the flashing ABS button within 2.0s for a 3D electronic K-Zone replay—overturns keep your count and grant +20% momentum.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>3×3 Pitching, 24 Relics &amp; Daily 9th</h3>
+            <p>Paint nine oversized zones around Hot and Cold spots for Tunnel Combos (+35% whiff), draft 24 tactical relics, challenge the global Daily 9th Seed, and export 9:16 cards with local JSON backup.</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/pokbi/">
+            <span class="v3-next-link__label">Next in Studio</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/pokbi-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Pokbi</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/pitch9/privacy/">Privacy Policy</a>
+            <a href="/pitch9/support/">Support</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Pitch9 · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">One-hand 9th-inning baseball pitch duel with 5 pitch tunnels, 2026 ABS reviews &amp; 24 relics.</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/">Studio Hub</a>
+          <a href="/pitch9/privacy/">Privacy Policy</a>
+          <a href="/pitch9/support/">Support</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Language</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="Language switcher">
+          <span class="is-active" aria-current="page" data-lang-current="en">English</span>
+          <a href="/pitch9/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/pitch9/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/pitch9/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/pitch9/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/pitch9/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/pitch9/pitch9-engine.js"></script>
+  <script src="/pitch9/pitch9-ui.js"></script>
+</body>
+</html>

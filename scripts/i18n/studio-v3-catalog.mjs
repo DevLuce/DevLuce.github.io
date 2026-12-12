@@ -7,18 +7,19 @@ export const SCREEN_MANIFEST = JSON.parse(
   fs.readFileSync(path.join(__dirname, "screen-manifest.json"), "utf8")
 );
 
-export const HERO_FEATURED_SLUGS = ["pokbi", "cutlo", "kogvel", "lodara", "celrik"];
+export const HERO_FEATURED_SLUGS = ["pitch9", "pokbi", "cutlo", "kogvel", "lodara"];
 
 export const BENTO_FLAGSHIP_SLUGS = [
+  "pitch9",
   "pokbi",
-  "kogvel",
   "cutlo",
   "krimpo",
+  "kogvel",
   "lodara",
-  "celrik",
 ];
 
 export const WORKBENCH_TOOL_SLUGS = [
+  "pitch9",
   "pokbi",
   "cutlo",
   "kogvel",
@@ -41,6 +42,7 @@ export const WORKBENCH_TOOL_SLUGS = [
 ];
 
 export const STUDIO_ORDER_SLUGS = [
+  "pitch9",
   "pokbi",
   "cutlo",
   "kogvel",
@@ -70,6 +72,23 @@ export const STUDIO_ORDER_SLUGS = [
 
 /** Per-app signature visual tokens & structural metadata (exact spec §5-1) */
 export const APP_V3_META = {
+  pitch9: {
+    name: "Pitch9",
+    operatingSystem: "iOS, Android",
+    catGroup: "games",
+    hasTool: true,
+    wideWorkbench: true,
+    workbenchTheme: "dark",
+    bg: "#0C1814",
+    surface: "#132620",
+    accent: "#C8633B",
+    accentInk: "#F7F5EE",
+    ink: "#F7F5EE",
+    inkMuted: "#A9C0B5",
+    isDark: true,
+    bentoSpan: "7",
+    status: "testflight",
+  },
   pokbi: {
     name: "Pokbi",
     platform: "ios",
@@ -85,7 +104,7 @@ export const APP_V3_META = {
     ink: "#221A3E",
     inkMuted: "#584D7A",
     isDark: false,
-    bentoSpan: "7",
+    bentoSpan: "5",
     status: "testflight",
   },
   cutlo: {
@@ -117,7 +136,7 @@ export const APP_V3_META = {
     ink: "#F4EFE6",
     inkMuted: "#A9BDD6",
     isDark: true,
-    bentoSpan: "5",
+    bentoSpan: "6",
     status: "testflight",
   },
   krimpo: {
@@ -481,11 +500,11 @@ export const STUDIO_UI = {
     indexTitle: "Studio Index",
     indexPreviewHint: "Hover or focus an app to preview its screen",
     filterAria: "Filter apps by category",
-    filterAll: "All (25)",
-    filterTools: "Web Tools (19)",
-    filterGames: "Games (12)",
+    filterAll: "All (26)",
+    filterTools: "Web Tools (20)",
+    filterGames: "Games (13)",
     filterUtil: "Utilities & Study (13)",
-    filterCount: "Showing {n} of 25",
+    filterCount: "Showing {n} of 26",
     tagWebTool: "Web Tool",
     tagMacOS: "macOS",
     tagIOS: "iPhone",
@@ -540,11 +559,11 @@ export const STUDIO_UI = {
     indexTitle: "스튜디오 전체 인덱스",
     indexPreviewHint: "항목에 마우스를 올리면 실제 앱 화면이 표시됩니다",
     filterAria: "카테고리별 앱 필터",
-    filterAll: "전체 (25)",
-    filterTools: "웹 도구 (19)",
-    filterGames: "게임 (12)",
+    filterAll: "전체 (26)",
+    filterTools: "웹 도구 (20)",
+    filterGames: "게임 (13)",
     filterUtil: "유틸리티·학습 (13)",
-    filterCount: "25개 중 {n}개 표시",
+    filterCount: "26개 중 {n}개 표시",
     tagWebTool: "웹 도구",
     tagMacOS: "macOS",
     tagIOS: "iPhone",
@@ -599,11 +618,11 @@ export const STUDIO_UI = {
     indexTitle: "スタジオ全一覧",
     indexPreviewHint: "項目にカーソルを合わせると実画面を表示します",
     filterAria: "カテゴリーで絞り込み",
-    filterAll: "すべて (25)",
-    filterTools: "Webツール (19)",
-    filterGames: "ゲーム (12)",
+    filterAll: "すべて (26)",
+    filterTools: "Webツール (20)",
+    filterGames: "ゲーム (13)",
     filterUtil: "ツール・学習 (13)",
-    filterCount: "全25件中 {n}件表示",
+    filterCount: "全26件中 {n}件表示",
     tagWebTool: "Webツール",
     tagMacOS: "macOS",
     tagIOS: "iPhone",
@@ -658,11 +677,11 @@ export const STUDIO_UI = {
     indexTitle: "Índice del estudio",
     indexPreviewHint: "Pasa el cursor sobre una app para ver su pantalla",
     filterAria: "Filtrar apps por categoría",
-    filterAll: "Todas (25)",
-    filterTools: "Web Tools (19)",
-    filterGames: "Juegos (12)",
+    filterAll: "Todas (26)",
+    filterTools: "Web Tools (20)",
+    filterGames: "Juegos (13)",
     filterUtil: "Utilidades y Estudio (13)",
-    filterCount: "{n} de 25 apps",
+    filterCount: "{n} de 26 apps",
     tagWebTool: "Herramienta web",
     tagMacOS: "macOS",
     tagIOS: "iPhone",
@@ -717,11 +736,11 @@ export const STUDIO_UI = {
     indexTitle: "Studio-Index",
     indexPreviewHint: "Zeile fokussieren oder hovern für die echte Bildschirmvorschau",
     filterAria: "Apps nach Kategorie filtern",
-    filterAll: "Alle (25)",
-    filterTools: "Web-Tools (19)",
-    filterGames: "Spiele (12)",
+    filterAll: "Alle (26)",
+    filterTools: "Web-Tools (20)",
+    filterGames: "Spiele (13)",
     filterUtil: "Tools & Lernen (13)",
-    filterCount: "{n} von 25 Apps",
+    filterCount: "{n} von 26 Apps",
     tagWebTool: "Web-Tool",
     tagMacOS: "macOS",
     tagIOS: "iPhone",
@@ -776,11 +795,11 @@ export const STUDIO_UI = {
     indexTitle: "工作室完整索引",
     indexPreviewHint: "游標移至項目即可預覽實機介面",
     filterAria: "依分類篩選 App",
-    filterAll: "全部 (25)",
-    filterTools: "網頁工具 (19)",
-    filterGames: "遊戲 (12)",
+    filterAll: "全部 (26)",
+    filterTools: "網頁工具 (20)",
+    filterGames: "遊戲 (13)",
     filterUtil: "工具與學習 (13)",
-    filterCount: "顯示 {n} / 25 款",
+    filterCount: "顯示 {n} / 26 款",
     tagWebTool: "網頁工具",
     tagMacOS: "macOS",
     tagIOS: "iPhone",
@@ -824,6 +843,110 @@ export const STUDIO_UI = {
  * - features: 3 concise [title, body] highlights for Band D
  */
 export const APP_V3_COPY = {
+  pitch9: {
+    en: {
+      short: "One-hand 9th-inning baseball pitch duel with 5 pitch tunnels, 2026 ABS reviews & 24 relics.",
+      toolLine: "30-second local HTML5 Canvas 2x2 guess zone, 0.4cm 2026 ABS 3D overturn & 154 km/h walk-off.",
+      heroLead: "Bottom of the 9th, two outs, down by one. Read 5 pitch tunnels in 0.55s, tap your cap for 0.1cm 2026 ABS 3D strike-zone reviews, and draft 24 tactical relics in 3-minute offline runs.",
+      captions: [
+        "Night stadium bottom 9th batting with 2x2 Guess Zone lock and 0.55s live pitch tunnel",
+        "2026 ABS Cap-Tap Challenge 3D electronic K-Zone laser replay overturning a call by 0.3cm",
+        "Oversized 3x3 strike-zone pitching with batter Hot/Cold zones and Tunnel Combo (+35% whiff)",
+        "Global Daily 9th Seed and 24 pure baseball tactical relics across Batting, Pitching, and ABS",
+        "Broadcast Boxscore Report with 174 km/h exit velocity, ABS pitch chart, and 9:16 share card",
+      ],
+      features: [
+        ["2×2 Batting & 5 Pitch Tunnels", "Lock your quadrant before release for a larger barrel window, read 4-Seam, Slider, Curveball, Changeup, and Splitter through a 0.55s tunnel, and swing or take with one hand."],
+        ["2026 ABS 0.1cm Cap-Tap Reviews", "When a borderline pitch lands within 2.5cm of the chalk edge, tap the flashing ABS button within 2.0s for a 3D electronic K-Zone replay—overturns keep your count and grant +20% momentum."],
+        ["3×3 Pitching, 24 Relics & Daily 9th", "Paint nine oversized zones around Hot and Cold spots for Tunnel Combos (+35% whiff), draft 24 tactical relics, challenge the global Daily 9th Seed, and export 9:16 cards with local JSON backup."],
+      ],
+    },
+    ko: {
+      short: "세로 한 손 9회말 투구 배합·5구종 피치 터널·0.1cm 2026 ABS 판독·24종 유물 야구 로그라이크.",
+      toolLine: "브라우저 30초 2×2 노림수, -0.4cm 2026 ABS 3D 판독 번복, 154 km/h 끝내기 & 9:16 PNG 저장.",
+      heroLead: "9회말 2아웃 1점 차 극한 승부. 세로 한 손으로 5구종 0.55초 터널을 읽고, 0.1cm 2026 ABS 모자 톡 3D 판독과 24종 전술 유물로 3분 오프라인 끝내기를 완성하세요.",
+      captions: [
+        "야간 구장 9회말 2아웃 2×2 노림수 존 락온과 60fps 5구종 피치 터널 타석",
+        "보더라인 0.3cm 오심을 뒤집는 2026 ABS 모자 톡 3D 전자 K-Zone 리플레이",
+        "타자 핫존·콜드존을 피하는 대형 3×3 마무리 투구 존과 터널 콤보(헛스윙 +35%)",
+        "매일 전 세계 동일 조건의 데일리 9회말 시드와 타격·투구·ABS 24종 전술 유물 도감",
+        "최고 타구속도 174 km/h·ABS 번복 차트·9:16 야간 중계 포스터를 담는 박스스코어",
+      ],
+      features: [
+        ["2×2 노림수 타격 & 5구종 터널", "투구 전 사분면 노림수로 배럴 정타 폭을 넓히고 포심·슬라이더·커브·체인지업·스플리터의 0.55초 궤적을 판독해 한 손으로 스윙 또는 참기를 결정합니다."],
+        ["2026 ABS 0.1cm 모자 톡 판독", "경계선 2.5cm 보더라인 판정 직후 2초간 점등되는 ABS 버튼을 탭하면 0.1cm 3D 전자존 리플레이가 펼쳐지며, 번복 성공 시 기회 유지와 기세 +20% 보너스를 얻습니다."],
+        ["3×3 마무리 투구 · 24종 유물 · 데일리", "9분할 대형 스트라이크존에 동일 터널 구종을 조합해 터널 콤보(헛스윙 +35%)를 발동하고, 24종 유물과 글로벌 데일리 9회말 시드·로컬 JSON 백업을 오프라인으로 즐깁니다."],
+      ],
+    },
+    ja: {
+      short: "片手縦画面で挑む9回裏配球勝負・5球種トンネル・0.1cm 2026 ABS判定・24種遺物の野球ローグライク。",
+      toolLine: "ブラウザ30秒・2×2狙い打ち＆-0.4cm 2026 ABS 3D覆し＆154 km/hサヨナラ打・9:16 PNG保存。",
+      heroLead: "9回裏2アウト1点差の極限打席。縦画面片手で5球種0.55秒トンネルを読み切り、0.1cm精度の2026 ABS電子ゾーン判定と24種戦術遺物で3分オフラインランを制覇します。",
+      captions: [
+        "ナイター球場9回裏2アウトの2×2狙いゾーン固定と0.55秒ピッチトンネル打席",
+        "境界0.3cmの判定を覆す2026 ABSキャップタップ3D電子ゾーンリプレイ",
+        "打者のホット・コールドゾーンを外す大型3×3抑え投球とトンネルコンボ（空振り+35%）",
+        "世界共通デイリー9回裏シードと打撃・投球・ABSの24種戦術遺物図鑑",
+        "打球速度174 km/h・ABS配球チャート・9:16中継ポスター出力のボックススコア",
+      ],
+      features: [
+        ["2×2狙い打ち＆5球種ピッチトンネル", "投球前に狙い象限を固定して芯を広げ、フォーシーム・スライダー・カーブ・チェンジアップ・スプリットの0.55秒軌道を見極めて片手でスイングか見逃しを選びます。"],
+        ["2026 ABS 0.1cmキャップタップ判定", "境界2.5cm以内の際どいコール直後に2秒光るABSボタンをタップ。0.1cm単位の3D電子ゾーンリプレイで判定が覆れば回数維持と勢い+20%を獲得します。"],
+        ["大型3×3配球・24種遺物・デイリー9回裏", "9分割コースの同一トンネル配球でトンネルコンボ（空振り+35%）を発動。24種戦術遺物・毎日共通シード・9:16配球カード・端末内JSONバックアップに対応します。"],
+      ],
+    },
+    es: {
+      short: "Béisbol vertical a una mano en 9ª entrada: 5 pitcheos, reto ABS 2026 de 0.1cm y 24 reliquias.",
+      toolLine: "Demo local HTML5 Canvas de 30s: zona 2×2, reversión 3D ABS 0.4cm y walk-off a 154 km/h.",
+      heroLead: "Novena entrada, dos outs y una carrera abajo. Lee cinco lanzamientos en 0.55s, pide revisión 3D ABS 2026 de 0.1cm al toque de gorra y combina 24 reliquias en partidas offline de 3 minutos.",
+      captions: [
+        "Bateo nocturno en 9ª entrada con cuadrante 2×2 bloqueado y túnel de lanzamiento de 0.55s",
+        "Repetición 3D electrónica ABS 2026 que revierte un canto límite por 0.3cm",
+        "Pitcheo de cierre 3×3 evitando zonas calientes con Tunnel Combo (+35% ponche)",
+        "Semilla Diaria global de 9ª entrada y códice de 24 reliquias de bateo, pitcheo y ABS",
+        "Pizarra final con salida de 174 km/h, gráfico ABS y exportación de tarjeta 9:16",
+      ],
+      features: [
+        ["Bateo 2×2 y Túnel de 5 Pitcheos", "Fija tu cuadrante antes del lanzamiento para ampliar el punto dulce, distingue recta, slider, curva, cambio y splitter en 0.55s y decide con un toque."],
+        ["Reto ABS 2026 de 0.1cm en 3D", "Ante cantos dudosos a 2.5cm del borde, pulsa el botón ABS en 2 segundos para ver la zona 3D a 0.1cm; si se revierte, conservas el reto y ganas +20% de impulso."],
+        ["Zona 3×3, 24 Reliquias y Semilla Diaria", "Combina trayectorias opuestas en 9 casillas para activar Tunnel Combo (+35% ponche), draftea 24 reliquias, juega la Semilla Diaria y guarda respaldo JSON local."],
+      ],
+    },
+    de: {
+      short: "Einhand-Baseball im 9. Inning: 5 Wurftypen, 0,1 cm 2026 ABS-Review & 24 Taktik-Relikte offline.",
+      toolLine: "30s HTML5-Canvas-Demo lokal: 2×2-Zone, 0,4 cm 3D-ABS-Drehung & 154 km/h Walk-Off + 9:16 PNG.",
+      heroLead: "Unteres 9. Inning, zwei Outs, ein Run Rückstand. Lies fünf Wurftypen im 0,55s-Tunnel, fordere 0,1 cm 2026 ABS-3D-Reviews per Kappen-Tipp an und kombiniere 24 Relikte in 3-Minuten-Läufen.",
+      captions: [
+        "Nachtstadion im 9. Inning mit gesperrter 2×2-Ansagezone und 0,55s-Wurftunnel",
+        "2026 ABS-Kappen-Tipp mit 3D-Elektronikzone und Korrektur um 0,3 cm",
+        "Große 3×3-Wurfzone rund um heiße/kalte Felder samt Tunnel-Kombo (+35% Schwungfehler)",
+        "Globaler 9.-Inning-Tages-Seed und Kodex mit 24 Schlag-, Wurf- und ABS-Relikten",
+        "Boxscore-Bericht mit 174 km/h Schlagtempo, ABS-Wurfkarte und 9:16-Export",
+      ],
+      features: [
+        ["2×2-Schlagzone & 5 Wurftypen", "Wähle deinen Quadranten vor dem Abwurf für mehr Trefferfläche, erkenne Fastball, Slider, Curveball, Changeup und Splitter in 0,55s und tippe für Schwung oder Durchlassen."],
+        ["2026 ABS 0,1 cm Kappen-Tipp", "Bei knappen Calls innerhalb von 2,5 cm blinkt der ABS-Button 2 Sekunden lang: Die 3D-Zone misst auf 0,1 cm genau, erhält bei Korrektur deinen Versuch und bringt +20% Momentum."],
+        ["3×3-Wurfzone, 24 Relikte & Tages-Seed", "Nutze neun große Zielzonen für Tunnel-Kombos (+35% Schwungfehler), wähle 24 Taktik-Relikte, spiele den täglichen globalen Seed und sichere lokal als JSON."],
+      ],
+    },
+    "zh-hant": {
+      short: "單手直向九局下投打心理戰：五種球路隧道、0.1cm 2026 ABS 電子好球帶與 24 種戰術遺物。",
+      toolLine: "瀏覽器 30 秒 2×2 猜球、-0.4cm 2026 ABS 3D 改判、154 km/h 再見安打與 9:16 PNG 儲存。",
+      heroLead: "九局下兩出局落後一分。單手直向在 0.55 秒內讀懂五種球路隧道，點擊帽沿觸發 0.1cm 2026 ABS 電子好球帶重播，搭配 24 種戰術遺物三分鐘離線逆轉。",
+      captions: [
+        "夜間球場九局下兩出局 2×2 猜球象限鎖定與 0.55 秒即時球路隧道",
+        "精準改判 0.3cm 邊界球的 2026 ABS 點帽沿 3D 電子好球帶雷射重播",
+        "避開打者熱區的大型 3×3 九宮格關門投球與隧道連擊（揮空率 +35%）",
+        "全球同步每日九局種子與打擊、投球、ABS 共 24 種戰術遺物圖鑑",
+        "整合 174 km/h 擊球初速、ABS 球路圖與 9:16 分享海報的轉播記分板",
+      ],
+      features: [
+        ["2×2 猜球打擊與五種球路隧道", "投球前鎖定象限擴大甜點區，在 0.55 秒內辨識四縫線速球、滑球、曲球、變速球與指叉球，單手一鍵決定揮棒或選球。"],
+        ["2026 ABS 0.1cm 點帽重播挑戰", "邊界 2.5cm 內的關鍵判決出現兩秒 ABS 閃爍鍵，點擊啟動 0.1cm 3D 電子好球帶掃描；改判成功保留次數並獲得 +20% 氣勢加成。"],
+        ["大型 3×3 配球、24 種遺物與每日種子", "運用九宮格進攻冷區並銜接反向隧道觸發連擊（揮空率 +35%），自由構築 24 種遺物、挑戰全球每日九局並支援本機 JSON 備份。"],
+      ],
+    },
+  },
   pokbi: {
     en: {
       short: "Tactile iPhone pocket pet for Dynamic Island, Lock Screen, Home Widgets & StandBy.",
