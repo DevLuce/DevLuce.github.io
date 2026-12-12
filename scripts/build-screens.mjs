@@ -16,17 +16,6 @@ const MANIFEST_PATH = path.join(REPO_ROOT, "scripts", "i18n", "screen-manifest.j
 const FACTORY = "/Users/devluce/.orca/bots/ceo/factory";
 
 const SOURCES = {
-  pitch9: {
-    hasTool: true,
-    thumbCropRatio: 0.23,
-    screens: [
-      "projects/202612-app-27-baseball/captures/store-raw/ios-69-en-s1.png",
-      "projects/202612-app-27-baseball/captures/store-raw/demo-abs-replay-en.png",
-      "projects/202612-app-27-baseball/captures/store-raw/demo-pitching-3x3-en.png",
-      "projects/202612-app-27-baseball/captures/store-raw/ios-69-en-s3.png",
-      "projects/202612-app-27-baseball/captures/store-raw/ios-69-en-s2.png",
-    ],
-  },
   pokbi: {
     hasTool: true,
     thumbCropRatio: 0.44,

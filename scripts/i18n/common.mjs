@@ -27,7 +27,6 @@ export const APP_SLUGS = [
   "kogvel",
   "cutlo",
   "pokbi",
-  "pitch9",
 ];
 
 export const LANGS = [

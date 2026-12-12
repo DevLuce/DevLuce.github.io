@@ -47,7 +47,6 @@ import { renderKrimpo } from "./i18n/apps-15.mjs";
 import { renderKogvel } from "./i18n/apps-16.mjs";
 import { renderCutlo } from "./i18n/apps-17.mjs";
 import { renderPokbi } from "./i18n/apps-18.mjs";
-import { renderPitch9 } from "./i18n/apps-19.mjs";
 
 const REPO_ROOT = process.cwd();
 const PUBLIC_ROOT = path.join(REPO_ROOT, "firebase-hosting", "public");
@@ -76,7 +75,6 @@ const APP_RENDERERS = {
   kogvel: renderKogvel,
   cutlo: renderCutlo,
   pokbi: renderPokbi,
-  pitch9: renderPitch9,
 };
 
 function writeHtml(relPath, html) {

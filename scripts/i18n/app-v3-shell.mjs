@@ -61,8 +61,6 @@ function extractBalancedElement(html, startRegex) {
  */
 function extractToolMarkup(slug, html) {
   switch (slug) {
-    case "pitch9":
-      return extractBalancedElement(html, /<div\s+id="pitch9-demo"[^>]*>/i);
     case "pokbi":
       return extractBalancedElement(html, /<div\s+id="pokbi-tool"[^>]*>/i);
     case "cutlo":

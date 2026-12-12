@@ -1,44 +1,4 @@
 {
-  "pitch9": {
-    "screens": [
-      {
-        "src": "/assets/screens/pitch9-s1.webp",
-        "width": 460,
-        "height": 1000,
-        "bytes": 26554
-      },
-      {
-        "src": "/assets/screens/pitch9-s2.webp",
-        "width": 460,
-        "height": 1000,
-        "bytes": 18470
-      },
-      {
-        "src": "/assets/screens/pitch9-s3.webp",
-        "width": 460,
-        "height": 1000,
-        "bytes": 26360
-      },
-      {
-        "src": "/assets/screens/pitch9-s4.webp",
-        "width": 460,
-        "height": 1000,
-        "bytes": 25970
-      },
-      {
-        "src": "/assets/screens/pitch9-s5.webp",
-        "width": 460,
-        "height": 1000,
-        "bytes": 20640
-      }
-    ],
-    "thumb": {
-      "src": "/assets/screens/pitch9-thumb.webp",
-      "width": 480,
-      "height": 300,
-      "bytes": 7644
-    }
-  },
   "pokbi": {
     "screens": [
       {
