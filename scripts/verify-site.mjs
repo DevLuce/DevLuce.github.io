@@ -56,7 +56,10 @@ const APP_SLUGS = [
   "kogvel",
   "cutlo",
   "pokbi",
+  "floor2d",
 ];
+
+const TERMS_SLUGS = ["floor2d"];
 
 const LANG_SEGS = [
   { seg: "", htmlLang: "en", hreflang: "en" },
@@ -88,6 +91,8 @@ const KRIMPO_521_RE = /\b(?:Dropshelf|Dropover|Yoink|ImageOptim|TinyPNG|TinyJPG|
 const KOGVEL_521_RE = /\b(?:Bloons|Kingdom\s+Rush|Gear\s+Fight|Plants\s+vs\.?\s+Zombies|Clash\s+Royale|BTD6)\b/i;
 const CUTLO_521_RE = /\b(?:Photoroom|Remove\.bg|Canva|Photoshop|Picsart|Lightroom|Pixelmator|Depop|Poshmark|Mercari|eBay|Karrot|KakaoTalk|WhatsApp|Instagram|Apple\s+Vision|Google\s+ML\s+Kit)\b/i;
 const POKBI_521_RE = /(\b(?:Tamagotchi|Pixel\s+Pals|Widgetable|Neko\s+Atsume|Pou)\b|다마고치|たまごっち|ねこあつめ)/i;
+const FLOOR2D_521_RE = /(\b(?:Planner\s*5D|magicplan|Keyplan\s*3D|RoomSketcher|Floor\s+Plan\s+Creator|Live\s+Home\s+3D|Roomle|CubiCasa|Morpholio|Polycam|AutoCAD|SketchUp|Homestyler|RoomScan|Sweet\s+Home\s+3D|IKEA)\b|間取りTouch|오늘의집)/i;
+const FLOOR2D_PROMO_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|免費|할인|\bdiscount\b|\bsale\b|구독\s*없음|무료\s*체험)/i;
 const STUDIO_PROMO_COPY_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|免費|구독\s*없음|엔지니어링\s*원칙|공예|정직한|만듦새|#principles)/i;
 const XSS_RE = /innerHTML|outerHTML|insertAdjacentHTML|document\.write/i;
 
@@ -109,6 +114,7 @@ const APP_LANDING_PAGES = APP_SLUGS.flatMap((slug) =>
 const PRIVACY_SUPPORT_PAGES = APP_SLUGS.flatMap((slug) => [
   `${slug}/privacy/index.html`,
   `${slug}/ko/privacy/index.html`,
+  ...(TERMS_SLUGS.includes(slug) ? [`${slug}/terms/index.html`, `${slug}/ko/terms/index.html`] : []),
   `${slug}/support/index.html`,
   `${slug}/ko/support/index.html`,
 ]);
@@ -189,17 +195,27 @@ for (const f of textFiles) {
   if ((rel.startsWith("pokbi/") || HUB_PAGES.includes(rel)) && POKBI_521_RE.test(content)) {
     errors.push(`Forbidden Pokbi Apple 5.2.1 trademark found in firebase-hosting/public/${rel}`);
   }
+  if ((rel.startsWith("floor2d/") || HUB_PAGES.includes(rel)) && FLOOR2D_521_RE.test(content)) {
+    errors.push(`Forbidden Floor2D Apple 5.2.1 competitor trademark found in firebase-hosting/public/${rel}`);
+  }
+  if (rel.startsWith("floor2d/") && FLOOR2D_PROMO_RE.test(content)) {
+    errors.push(`Forbidden promo/discount/free wording found in firebase-hosting/public/${rel}`);
+  }
   if (SIX_LANG_PAGE_SET.has(rel) && STUDIO_PROMO_COPY_RE.test(content)) {
     errors.push(`Forbidden promo/principles copy found in firebase-hosting/public/${rel}`);
   }
-  if (GLOBAL_IAP_RE.test(content)) {
-    errors.push(`Forbidden IAP/subscription/paid/premium phrase found in firebase-hosting/public/${rel}`);
-  }
-  // Strict standalone "pro" check on non-German HTML pages (German "pro" = preposition "per")
-  if (f.endsWith(".html") && !rel.startsWith("de/") && !rel.includes("/de/")) {
-    const stripped = content.replace(/<script[\s\S]*?<\/script>/gi, "");
-    if (STRICT_PRO_RE.test(stripped)) {
-      errors.push(`Forbidden standalone "Pro" term found in non-DE page ${rel}`);
+  // Free-tier apps (25 apps) and Studio Hub keep strict zero-IAP/Pro policy;
+  // Floor2D is SOP v4.0 paid/IAP flagship (Apple Standard EULA + StoreKit 2 + Data Not Collected).
+  if (!rel.startsWith("floor2d/")) {
+    if (GLOBAL_IAP_RE.test(content)) {
+      errors.push(`Forbidden IAP/subscription/paid/premium phrase found in firebase-hosting/public/${rel}`);
+    }
+    // Strict standalone "pro" check on non-German HTML pages (German "pro" = preposition "per")
+    if (f.endsWith(".html") && !rel.startsWith("de/") && !rel.includes("/de/")) {
+      const stripped = content.replace(/<script[\s\S]*?<\/script>/gi, "");
+      if (STRICT_PRO_RE.test(stripped)) {
+        errors.push(`Forbidden standalone "Pro" term found in non-DE page ${rel}`);
+      }
     }
   }
 }
@@ -557,6 +573,7 @@ for (const file of htmlFiles) {
       val.startsWith("kogvel://") ||
       val.startsWith("cutlo://") ||
       val.startsWith("pokbi://") ||
+      val.startsWith("floor2d://") ||
       val.startsWith("#")
     ) {
       continue;
@@ -701,6 +718,8 @@ for (const relJs of [
   "cutlo/cutlo-ui.js",
   "pokbi/pokbi-engine.js",
   "pokbi/pokbi-ui.js",
+  "floor2d/floor2d-engine.js",
+  "floor2d/floor2d-ui.js",
 ]) {
   const jsPath = path.join(ROOT, relJs);
   if (!fs.existsSync(jsPath)) {
@@ -727,7 +746,7 @@ if (!ghIndex.includes('<link rel="canonical" href="https://devluce.github.io/">'
 if (!ghIndex.includes("https://apps.apple.com/kr/app/id6799967025")) {
   errors.push("Root index.html missing Today Mound App Store URL");
 }
-if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|clovri|celrik|krimpo|kogvel|cutlo|pokbi|FAQPage)/i.test(ghIndex)) {
+if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|clovri|celrik|krimpo|kogvel|cutlo|pokbi|floor2d|FAQPage)/i.test(ghIndex)) {
   errors.push("Root index.html must not expose factory/legacy app slugs or FAQPage");
 }
 const ghRobots = fs.readFileSync(path.join(REPO_ROOT, "robots.txt"), "utf8").trim();
@@ -750,7 +769,7 @@ if (!fs.existsSync(ghSitemapPath)) {
   if (!ghSitemap.includes("<loc>https://devluce.github.io/</loc>")) {
     errors.push("Root sitemap.xml missing https://devluce.github.io/");
   }
-  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|clovri|celrik|krimpo|kogvel|cutlo|pokbi)/i.test(ghSitemap)) {
+  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|clovri|celrik|krimpo|kogvel|cutlo|pokbi|floor2d)/i.test(ghSitemap)) {
     errors.push("Root sitemap.xml must not include legacy or factory app paths");
   }
 }

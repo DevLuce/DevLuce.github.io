@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Floor2D — 2D 방 평면도 CAD &amp; 실치수 가구 배치 계산기</title>
+  <meta name="description" content="브라우저에서 방 치수와 가구 배치, 방문 90° 열림·60cm 통로 충돌을 바로 계산하고 iPhone·iPad Floor2D 앱으로 LiDAR 스캔과 1:50 PDF 도면을 완성하세요." />
+  <meta name="theme-color" content="#F4F2EC" />
+  <link rel="canonical" href="https://devluce-studio.web.app/floor2d/ko/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/floor2d/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/floor2d/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/floor2d/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/floor2d/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/floor2d/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/floor2d/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/floor2d/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Floor2D — 2D 방 평면도 CAD &amp; 실치수 가구 배치 계산기" />
+  <meta property="og:description" content="서버 전송 0바이트 — 30초 만에 실치수 2D 방 평면도를 그리고 가구 드래그·90° 회전·방문 열림 간섭·60cm 통로 경고와 청사진 PNG 저장을 브라우저에서 바로 체험하세요." />
+  <meta property="og:url" content="https://devluce-studio.web.app/floor2d/ko/" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/floor2d.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Floor2D — 2D 방 평면도 CAD &amp; 실치수 가구 배치 계산기" />
+  <meta name="twitter:description" content="브라우저에서 방 치수와 가구 배치, 방문 90° 열림·60cm 통로 충돌을 바로 계산하고 iPhone·iPad Floor2D 앱으로 LiDAR 스캔과 1:50 PDF 도면을 완성하세요." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/floor2d.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="/floor2d/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/floor2d/#app",
+      "name": "Floor2D — 방 평면도·가구 배치 CAD",
+      "alternateName": "Floor2D: LiDAR Plan & CAD",
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Architecture & Interior CAD",
+      "operatingSystem": "iOS 17.0+, iPadOS 17.0+",
+      "softwareVersion": "1.0.0",
+      "url": "https://devluce-studio.web.app/floor2d/ko/",
+      "image": "https://devluce-studio.web.app/assets/icons/floor2d.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Starter Room Access",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "30-Day Moving Pass (Non-Renewing)",
+          "price": "6.99",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Lifetime Pro (One-Time)",
+          "price": "19.99",
+          "priceCurrency": "USD"
+        }
+      ],
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Floor2D(com.devluce.floor2d)는 iPhone과 iPad(iOS/iPadOS 17.0+)용 순정 2D 축척 방 평면도 CAD 및 실치수 가구 배치 플래너입니다. 계정 로그인과 광고 SDK가 전혀 없는 Apple Data Not Collected 로컬 오프라인 앱으로, 사각·L자·다각형 방 제도와 m²·평·畳·sq ft 4단위 자동 환산, 방문 90° 열림 간섭 및 60cm 통로 충돌 실시간 경고, LiDAR 기기 Apple RoomPlan 30초 스캔, Drafting Vellum·Cyanotype Blueprint 테마 전환, 1:50/1:100 축척 건축 PDF와 가구 규격 목록표(BOM) 내보내기를 제공합니다."
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/floor2d/#webtool",
+      "name": "Floor2D 브라우저 30초 2D 방 평면도 & 가구 충돌 시뮬레이터",
+      "url": "https://devluce-studio.web.app/floor2d/ko/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "featureList": [
+        "100% browser-local true-scale 2D room floor plan CAD simulator with zero server uploads",
+        "4-unit automatic area and dimension conversion across m2, Korean pyeong, Japanese tatami, and sq ft",
+        "Real-time 90-degree hinged door swing interference and 60cm (24-inch) minimum walkway collision alerts",
+        "One-tap Drafting Vellum to Cyanotype Blueprint switch and local 1600x1120 PNG blueprint export with BOM"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "DevLuce Studio",
+          "item": "https://devluce-studio.web.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Floor2D",
+          "item": "https://devluce-studio.web.app/floor2d/ko/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="floor2d">
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ko/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/floor2d-192.png" alt="" width="192" height="192" />
+          <span>Floor2D</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Floor2D navigation">
+        <a class="v3-nav__link" href="#workbench-tool">웹 도구</a>
+        <a class="v3-nav__link" href="#screens">화면</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">핵심 기능</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/floor2d/ko/support/">지원</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="floor2d">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/floor2d-192.png" alt="Floor2D app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Floor2D</h1>
+          <p class="v3-app-hero__lead">30초 만에 우리 방 실치수 2D 평면도를 그리고, 침대·소파를 놓는 순간 방문 90° 열림 간섭과 60cm 통로 충돌을 바로 확인하세요. m²·평·畳·sq ft 자동 환산.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">웹 도구 실행</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/floor2d/ko/support/">TestFlight · 지원</a>
+          </div>
+          <p class="v3-app-hero__meta">iPhone · iPad · iOS 17.0+ · 6개 언어</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/floor2d-s1.webp" alt="Floor2D main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">브라우저 웹 도구</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<div id="floor2d-tool" class="f2d-shell" data-lang="ko" data-theme="vellum" data-default-preset="studio6p" data-default-unit="pyeong" data-ready="false">
+          <div class="f2d-head">
+            <div class="f2d-head__info">
+              <div class="f2d-head__top">
+                <h3 class="f2d-head__title">브라우저 30초 2D 방 평면도 · 가구 배치 · 충돌 시뮬레이터</h3>
+                <span class="f2d-pill f2d-pill--local">서버 전송 0B</span>
+                <span class="f2d-pill f2d-pill--cad">실치수 2D CAD · 4단위 환산</span>
+              </div>
+              <p class="f2d-head__sub">6평 원룸·6畳·안방 프리셋과 벽 치수를 조절하고 실치수 가구를 드래그·90° 회전해 방문 90° 열림 간섭과 60cm 통로 충돌을 즉시 확인한 뒤 로컬 청사진 PNG로 저장하세요.</p>
+            </div>
+            <div class="f2d-head__actions">
+              <button type="button" class="f2d-btn f2d-btn--primary f2d-btn--sm" data-role="theme-btn" aria-pressed="false">청사진 모드</button>
+              <button type="button" class="f2d-btn f2d-btn--sm" data-role="reset-btn">도면 초기화</button>
+            </div>
+          </div>
+
+          <div class="f2d-topbar">
+            <div class="f2d-unit-group" role="group" aria-label="Measurement units">
+              <button type="button" class="f2d-seg" data-unit="m2" aria-pressed="false">m²</button>
+              <button type="button" class="f2d-seg" data-unit="pyeong" aria-pressed="false">평</button>
+              <button type="button" class="f2d-seg" data-unit="tatami" aria-pressed="false">畳</button>
+              <button type="button" class="f2d-seg" data-unit="sqft" aria-pressed="false">sq ft</button>
+            </div>
+            <div class="f2d-status-strip">
+              <span class="f2d-area-badge tabular" data-role="area-badge">17.1 m²</span>
+              <span class="f2d-alert-badge tabular" data-role="alert-badge" aria-live="polite">OK</span>
+            </div>
+          </div>
+
+          <div class="f2d-layout">
+            <div class="f2d-stage-col">
+              <div class="f2d-canvas-frame">
+                <canvas class="f2d-canvas" data-role="canvas" width="720" height="540" aria-label="Floor2D 브라우저 30초 2D 방 평면도 &amp; 가구 충돌 시뮬레이터"></canvas>
+              </div>
+
+              <div class="f2d-sel-bar">
+                <div class="f2d-sel-meta">
+                  <span class="f2d-sel-name" data-role="sel-name">퀸 침대</span>
+                  <span class="f2d-sel-dim tabular" data-role="sel-dim">150 cm × 200 cm · 0°</span>
+                </div>
+                <div class="f2d-sel-controls">
+                  <div class="f2d-nudge-pad" role="group" aria-label="Move selected furniture">
+                    <button type="button" class="f2d-btn f2d-btn--sm" data-nudge="left" aria-label="Move left">&larr;</button>
+                    <button type="button" class="f2d-btn f2d-btn--sm" data-nudge="up" aria-label="Move up">&uarr;</button>
+                    <button type="button" class="f2d-btn f2d-btn--sm" data-nudge="down" aria-label="Move down">&darr;</button>
+                    <button type="button" class="f2d-btn f2d-btn--sm" data-nudge="right" aria-label="Move right">&rarr;</button>
+                  </div>
+                  <button type="button" class="f2d-btn f2d-btn--sm" data-role="rotate-btn">90° 회전</button>
+                  <button type="button" class="f2d-btn f2d-btn--sm f2d-btn--danger" data-role="delete-btn">삭제</button>
+                </div>
+              </div>
+
+              <p class="f2d-stage-hint">가구를 드래그해 5cm 자석 스냅 배치 · 실시간 벽 여유 치수선 및 문 간섭·60cm 통로 경고 표시 · 외부 전송 0B</p>
+            </div>
+
+            <div class="f2d-inspector">
+              <div class="f2d-card">
+                <div class="f2d-label">방 프리셋 &amp; 벽 치수</div>
+                <div class="f2d-preset-group" role="group" aria-label="방 프리셋 &amp; 벽 치수">
+                  <button type="button" class="f2d-seg" data-preset="studio6p" aria-pressed="false">6평 원룸</button>
+                  <button type="button" class="f2d-seg" data-preset="tatami6" aria-pressed="false">6畳 룸</button>
+                  <button type="button" class="f2d-seg" data-preset="master" aria-pressed="false">안방</button>
+                  <button type="button" class="f2d-seg" data-preset="studio" aria-pressed="false">스튜디오</button>
+                </div>
+                <div class="f2d-sliders">
+                  <label class="f2d-slider-row">
+                    <span class="f2d-slider-head">
+                      <span>가로 폭</span>
+                      <span class="tabular" data-role="room-w-val">380 cm</span>
+                    </span>
+                    <input type="range" min="220" max="650" step="10" value="380" data-role="room-w" />
+                  </label>
+                  <label class="f2d-slider-row">
+                    <span class="f2d-slider-head">
+                      <span>세로 깊이</span>
+                      <span class="tabular" data-role="room-h-val">450 cm</span>
+                    </span>
+                    <input type="range" min="240" max="700" step="10" value="450" data-role="room-h" />
+                  </label>
+                </div>
+              </div>
+
+              <div class="f2d-card">
+                <div class="f2d-label">실치수 2D 가구 추가</div>
+                <div class="f2d-chip-grid" role="group" aria-label="실치수 2D 가구 추가">
+                  <button type="button" class="f2d-chip" data-add-item="queen-bed"><span>퀸 침대</span><span class="f2d-chip__sub">150×200 cm</span></button>
+                  <button type="button" class="f2d-chip" data-add-item="single-bed"><span>싱글 침대</span><span class="f2d-chip__sub">100×200 cm</span></button>
+                  <button type="button" class="f2d-chip" data-add-item="sofa-3"><span>3인 소파</span><span class="f2d-chip__sub">210×90 cm</span></button>
+                  <button type="button" class="f2d-chip" data-add-item="desk-120"><span>책상 120</span><span class="f2d-chip__sub">120×60 cm</span></button>
+                  <button type="button" class="f2d-chip" data-add-item="wardrobe"><span>2문 옷장</span><span class="f2d-chip__sub">90×60 cm</span></button>
+                  <button type="button" class="f2d-chip" data-add-item="dining-4"><span>4인 식탁</span><span class="f2d-chip__sub">140×80 cm</span></button>
+                </div>
+              </div>
+
+              <div class="f2d-card">
+                <div class="f2d-label">여닫이문 위치 (90° 열림 반경)</div>
+                <div class="f2d-door-row" role="group" aria-label="여닫이문 위치 (90° 열림 반경)">
+                  <button type="button" class="f2d-seg" data-door-edge="bottom" aria-pressed="true">하단</button>
+                  <button type="button" class="f2d-seg" data-door-edge="top" aria-pressed="false">상단</button>
+                  <button type="button" class="f2d-seg" data-door-edge="left" aria-pressed="false">좌측</button>
+                  <button type="button" class="f2d-seg" data-door-edge="right" aria-pressed="false">우측</button>
+                </div>
+              </div>
+
+              <div class="f2d-card">
+                <div class="f2d-label">배치 가구 목록 (BOM)</div>
+                <ul class="f2d-bom-list" data-role="bom-list"></ul>
+              </div>
+
+              <div class="f2d-card">
+                <button type="button" class="f2d-btn f2d-btn--primary f2d-btn--full" data-role="export-btn">로컬 청사진 PNG 저장</button>
+                <p class="f2d-note">1600×1120 건축 타이틀 블록과 가구 목록표(BOM)가 담긴 청사진 PNG를 브라우저 메모리에서 즉시 저장합니다(서버 전송 0B).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="f2d-bridge">
+            <p class="f2d-bridge__copy">LiDAR 탑재 iPhone Pro·iPad Pro 30초 자동 스캔(Apple RoomPlan), L자·12꼭짓점 다각형 벽 편집, 120+ 실치수 가구 도감과 1:50·1:100 축척 건축 PDF는 iOS 17+ Floor2D 앱에서 만나보세요.</p>
+            <a class="f2d-btn f2d-btn--primary f2d-btn--sm" href="/floor2d/ko/support/">iPhone·iPad 가이드</a>
+          </div>
+
+          <div class="f2d-toast" data-role="toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Floor2D 실제 화면</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--5">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/floor2d-s1.webp" alt="Floor2D — 실시간 벽 여유 치수선과 ±1cm 정밀 배치 바가 통합된 Drafting Vellum 2D 제도판" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">실시간 벽 여유 치수선과 ±1cm 정밀 배치 바가 통합된 Drafting Vellum 2D 제도판</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/floor2d-s2.webp" alt="Floor2D — 방문 90° 열림 반경 침범과 60cm 미만 통로를 즉시 알리는 버밀리온 사선 해칭 경고" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">방문 90° 열림 반경 침범과 60cm 미만 통로를 즉시 알리는 버밀리온 사선 해칭 경고</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/floor2d-s3.webp" alt="Floor2D — 시안 치수선과 딥 네이비 대비가 선명한 1탭 Cyanotype Blueprint 다크 청사진 모드" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">시안 치수선과 딥 네이비 대비가 선명한 1탭 Cyanotype Blueprint 다크 청사진 모드</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/floor2d-s4.webp" alt="Floor2D — 침실·거실·서재·주방 등 120+ 실치수 건축 가구 도감과 커스텀 규격 입력" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">침실·거실·서재·주방 등 120+ 실치수 건축 가구 도감과 커스텀 규격 입력</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/floor2d-s5.webp" alt="Floor2D — 1:50·1:100 축척 건축 PDF, 가구 규격 목록표(BOM) 및 9:16 청사진 공유 스튜디오" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">1:50·1:100 축척 건축 PDF, 가구 규격 목록표(BOM) 및 9:16 청사진 공유 스튜디오</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">핵심 기능</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>30초 실치수 2D 제도 &amp; 4단위 환산</h3>
+            <p>사각·L자·12꼭짓점 다각형 벽체와 12cm 건축 이중선, m²·평·畳·sq ft 4단위 자동 환산과 5cm 자석 스냅을 지원합니다.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>방문 90° 열림 &amp; 60cm 통로 즉시 경고</h3>
+            <p>여닫이문 90° 열림 호 침범과 60cm 미만 좁은 동선을 가구 이동 즉시 버밀리온 해칭과 치수 배지로 경고합니다.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>LiDAR 30초 스캔 &amp; 1:50 건축 PDF</h3>
+            <p>LiDAR 탑재 iPhone Pro·iPad Pro에서 Apple RoomPlan으로 30초 스캔하고, 1탭 청사진 전환 및 A4/Letter 축척 PDF·BOM을 로컬 저장합니다.</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/pokbi/ko/">
+            <span class="v3-next-link__label">다음 앱</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/pokbi-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Pokbi</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/floor2d/ko/privacy/">개인정보처리방침</a>
+            <a href="/floor2d/ko/terms/">이용약관</a>
+            <a href="/floor2d/ko/support/">고객지원</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Floor2D · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">방문 90° 간섭·60cm 통로 경고, LiDAR 30초 스캔 및 1:50 PDF를 지원하는 2D 평면도 CAD.</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/ko/">스튜디오 허브</a>
+          <a href="/floor2d/ko/privacy/">개인정보처리방침</a>
+          <a href="/floor2d/ko/terms/">이용약관</a>
+          <a href="/floor2d/ko/support/">고객지원</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>언어</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="언어 전환">
+          <a href="/floor2d/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <span class="is-active" aria-current="page" data-lang-current="ko">한국어</span>
+          <a href="/floor2d/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/floor2d/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/floor2d/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/floor2d/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/floor2d/floor2d-engine.js"></script>
+  <script src="/floor2d/floor2d-ui.js"></script>
+</body>
+</html>

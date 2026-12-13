@@ -16,6 +16,17 @@ const MANIFEST_PATH = path.join(REPO_ROOT, "scripts", "i18n", "screen-manifest.j
 const FACTORY = "/Users/devluce/.orca/bots/ceo/factory";
 
 const SOURCES = {
+  floor2d: {
+    hasTool: true,
+    thumbCropRatio: 0.22,
+    screens: [
+      "projects/202612-app-28-iap/captures/store-raw/ios-iphone-en-01.png",
+      "projects/202612-app-28-iap/captures/store-raw/ios-iphone-en-02.png",
+      "projects/202612-app-28-iap/captures/store-raw/ios-iphone-en-03.png",
+      "projects/202612-app-28-iap/captures/store-raw/ios-iphone-en-04.png",
+      "projects/202612-app-28-iap/captures/store-raw/ios-iphone-en-05.png",
+    ],
+  },
   pokbi: {
     hasTool: true,
     thumbCropRatio: 0.44,

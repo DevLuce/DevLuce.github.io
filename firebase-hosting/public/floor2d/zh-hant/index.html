@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Floor2D — 2D 房間平面圖 CAD 與實尺家具配置模擬器</title>
+  <meta name="description" content="在瀏覽器即時計算房間尺寸、坪數、90° 開門半徑與 60cm 走道寬度，並透過 iPhone 與 iPad 版 Floor2D 離線使用 LiDAR 掃描與 1:50 建築 PDF。" />
+  <meta name="theme-color" content="#F4F2EC" />
+  <link rel="canonical" href="https://devluce-studio.web.app/floor2d/zh-hant/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/floor2d/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/floor2d/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/floor2d/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/floor2d/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/floor2d/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/floor2d/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/floor2d/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Floor2D — 2D 房間平面圖 CAD 與實尺家具配置模擬器" />
+  <meta property="og:description" content="零位元組上傳 — 在瀏覽器即時繪製實尺 2D 房間平面圖，拖曳旋轉家具、檢查 90° 開門干涉與 60cm 走道寬度，一鍵本機儲存藍圖 PNG。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/floor2d/zh-hant/" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/floor2d.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Floor2D — 2D 房間平面圖 CAD 與實尺家具配置模擬器" />
+  <meta name="twitter:description" content="在瀏覽器即時計算房間尺寸、坪數、90° 開門半徑與 60cm 走道寬度，並透過 iPhone 與 iPad 版 Floor2D 離線使用 LiDAR 掃描與 1:50 建築 PDF。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/floor2d.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
+  <link rel="stylesheet" href="/floor2d/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/floor2d/#app",
+      "name": "Floor2D — 平面圖・家具配置 CAD",
+      "alternateName": "Floor2D: LiDAR Plan & CAD",
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Architecture & Interior CAD",
+      "operatingSystem": "iOS 17.0+, iPadOS 17.0+",
+      "softwareVersion": "1.0.0",
+      "url": "https://devluce-studio.web.app/floor2d/zh-hant/",
+      "image": "https://devluce-studio.web.app/assets/icons/floor2d.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Starter Room Access",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "30-Day Moving Pass (Non-Renewing)",
+          "price": "6.99",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Lifetime Pro (One-Time)",
+          "price": "19.99",
+          "priceCurrency": "USD"
+        }
+      ],
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Floor2D（com.devluce.floor2d）是專為 iPhone 與 iPad（iOS/iPadOS 17.0+）打造的實尺 2D 建築平面圖 CAD 與家具配置工具。免帳號、零廣告 SDK 並符合 Apple Data Not Collected 隱私標準，提供矩形、L 型與多邊形空間繪製、m²・坪・畳・sq ft 四單位自動換算、房門 90° 開啟半徑與 60cm 走道即時警示、LiDAR 機型 Apple RoomPlan 30 秒掃描、描圖紙與建築藍圖一鍵切換，以及 1:50／1:100 縮尺向量 PDF 與家具規格清單（BOM）匯出。"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/floor2d/#webtool",
+      "name": "Floor2D 瀏覽器 30 秒 2D 房間平面圖與家具碰撞模擬器",
+      "url": "https://devluce-studio.web.app/floor2d/zh-hant/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "featureList": [
+        "100% browser-local true-scale 2D room floor plan CAD simulator with zero server uploads",
+        "4-unit automatic area and dimension conversion across m2, Korean pyeong, Japanese tatami, and sq ft",
+        "Real-time 90-degree hinged door swing interference and 60cm (24-inch) minimum walkway collision alerts",
+        "One-tap Drafting Vellum to Cyanotype Blueprint switch and local 1600x1120 PNG blueprint export with BOM"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "DevLuce Studio",
+          "item": "https://devluce-studio.web.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Floor2D",
+          "item": "https://devluce-studio.web.app/floor2d/zh-hant/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="floor2d">
+  <a class="skip-link" href="#main">跳至主要內容</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/zh-hant/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/floor2d-192.png" alt="" width="192" height="192" />
+          <span>Floor2D</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Floor2D navigation">
+        <a class="v3-nav__link" href="#workbench-tool">網頁工具</a>
+        <a class="v3-nav__link" href="#screens">實機畫面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">核心亮點</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/floor2d/support/">支援</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="floor2d">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/floor2d-192.png" alt="Floor2D app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Floor2D</h1>
+          <p class="v3-app-hero__lead">30 秒畫出精準實尺 2D 房間平面圖，擺放床與沙發瞬間即時偵測 90° 開門干涉與 60cm 走道寬度，內建 m²・坪自動換算與 iPhone・iPad 離線作業。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">開啟網頁工具</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/floor2d/support/">TestFlight 與支援</a>
+          </div>
+          <p class="v3-app-hero__meta">iPhone 與 iPad · iOS 17.0+ · 6 國語言</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/floor2d-s1.webp" alt="Floor2D main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">瀏覽器互動工具</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<div id="floor2d-tool" class="f2d-shell" data-lang="zh-hant" data-theme="vellum" data-default-preset="studio" data-default-unit="m2" data-ready="false">
+          <div class="f2d-head">
+            <div class="f2d-head__info">
+              <div class="f2d-head__top">
+                <h3 class="f2d-head__title">瀏覽器 30 秒 2D 房間平面圖・家具配置・碰撞模擬器</h3>
+                <span class="f2d-pill f2d-pill--local">零位元組上傳</span>
+                <span class="f2d-pill f2d-pill--cad">實尺 2D CAD・四單位換算</span>
+              </div>
+              <p class="f2d-head__sub">選擇房型預設或調整牆面長寬，拖曳並 90° 旋轉實尺家具，即時偵測 90° 開門半徑干涉與 60cm 走道寬度，一鍵切換藍圖模式並於本機匯出 PNG。</p>
+            </div>
+            <div class="f2d-head__actions">
+              <button type="button" class="f2d-btn f2d-btn--primary f2d-btn--sm" data-role="theme-btn" aria-pressed="false">藍圖模式</button>
+              <button type="button" class="f2d-btn f2d-btn--sm" data-role="reset-btn">重設房間</button>
+            </div>
+          </div>
+
+          <div class="f2d-topbar">
+            <div class="f2d-unit-group" role="group" aria-label="Measurement units">
+              <button type="button" class="f2d-seg" data-unit="m2" aria-pressed="false">m²</button>
+              <button type="button" class="f2d-seg" data-unit="pyeong" aria-pressed="false">평</button>
+              <button type="button" class="f2d-seg" data-unit="tatami" aria-pressed="false">畳</button>
+              <button type="button" class="f2d-seg" data-unit="sqft" aria-pressed="false">sq ft</button>
+            </div>
+            <div class="f2d-status-strip">
+              <span class="f2d-area-badge tabular" data-role="area-badge">17.1 m²</span>
+              <span class="f2d-alert-badge tabular" data-role="alert-badge" aria-live="polite">OK</span>
+            </div>
+          </div>
+
+          <div class="f2d-layout">
+            <div class="f2d-stage-col">
+              <div class="f2d-canvas-frame">
+                <canvas class="f2d-canvas" data-role="canvas" width="720" height="540" aria-label="Floor2D 瀏覽器 30 秒 2D 房間平面圖與家具碰撞模擬器"></canvas>
+              </div>
+
+              <div class="f2d-sel-bar">
+                <div class="f2d-sel-meta">
+                  <span class="f2d-sel-name" data-role="sel-name">雙人床</span>
+                  <span class="f2d-sel-dim tabular" data-role="sel-dim">150 cm × 200 cm · 0°</span>
+                </div>
+                <div class="f2d-sel-controls">
+                  <div class="f2d-nudge-pad" role="group" aria-label="Move selected furniture">
+                    <button type="button" class="f2d-btn f2d-btn--sm" data-nudge="left" aria-label="Move left">&larr;</button>
+                    <button type="button" class="f2d-btn f2d-btn--sm" data-nudge="up" aria-label="Move up">&uarr;</button>
+                    <button type="button" class="f2d-btn f2d-btn--sm" data-nudge="down" aria-label="Move down">&darr;</button>
+                    <button type="button" class="f2d-btn f2d-btn--sm" data-nudge="right" aria-label="Move right">&rarr;</button>
+                  </div>
+                  <button type="button" class="f2d-btn f2d-btn--sm" data-role="rotate-btn">旋轉 90°</button>
+                  <button type="button" class="f2d-btn f2d-btn--sm f2d-btn--danger" data-role="delete-btn">刪除</button>
+                </div>
+              </div>
+
+              <p class="f2d-stage-hint">拖曳家具享 5cm 磁吸對齊・即時牆距標線與開門干涉／60cm 走道警示・外部傳輸 0B</p>
+            </div>
+
+            <div class="f2d-inspector">
+              <div class="f2d-card">
+                <div class="f2d-label">房型預設與尺寸</div>
+                <div class="f2d-preset-group" role="group" aria-label="房型預設與尺寸">
+                  <button type="button" class="f2d-seg" data-preset="studio6p" aria-pressed="false">套房 6 坪</button>
+                  <button type="button" class="f2d-seg" data-preset="tatami6" aria-pressed="false">6 疊房</button>
+                  <button type="button" class="f2d-seg" data-preset="master" aria-pressed="false">主臥室</button>
+                  <button type="button" class="f2d-seg" data-preset="studio" aria-pressed="false">寬敞套房</button>
+                </div>
+                <div class="f2d-sliders">
+                  <label class="f2d-slider-row">
+                    <span class="f2d-slider-head">
+                      <span>寬度</span>
+                      <span class="tabular" data-role="room-w-val">380 cm</span>
+                    </span>
+                    <input type="range" min="220" max="650" step="10" value="380" data-role="room-w" />
+                  </label>
+                  <label class="f2d-slider-row">
+                    <span class="f2d-slider-head">
+                      <span>深度</span>
+                      <span class="tabular" data-role="room-h-val">450 cm</span>
+                    </span>
+                    <input type="range" min="240" max="700" step="10" value="450" data-role="room-h" />
+                  </label>
+                </div>
+              </div>
+
+              <div class="f2d-card">
+                <div class="f2d-label">加入實尺 2D 家具</div>
+                <div class="f2d-chip-grid" role="group" aria-label="加入實尺 2D 家具">
+                  <button type="button" class="f2d-chip" data-add-item="queen-bed"><span>雙人床</span><span class="f2d-chip__sub">150×200 cm</span></button>
+                  <button type="button" class="f2d-chip" data-add-item="single-bed"><span>單人床</span><span class="f2d-chip__sub">100×200 cm</span></button>
+                  <button type="button" class="f2d-chip" data-add-item="sofa-3"><span>三人沙發</span><span class="f2d-chip__sub">210×90 cm</span></button>
+                  <button type="button" class="f2d-chip" data-add-item="desk-120"><span>書桌 120</span><span class="f2d-chip__sub">120×60 cm</span></button>
+                  <button type="button" class="f2d-chip" data-add-item="wardrobe"><span>雙門衣櫃</span><span class="f2d-chip__sub">90×60 cm</span></button>
+                  <button type="button" class="f2d-chip" data-add-item="dining-4"><span>四人餐桌</span><span class="f2d-chip__sub">140×80 cm</span></button>
+                </div>
+              </div>
+
+              <div class="f2d-card">
+                <div class="f2d-label">平開門位置（90° 圓弧）</div>
+                <div class="f2d-door-row" role="group" aria-label="平開門位置（90° 圓弧）">
+                  <button type="button" class="f2d-seg" data-door-edge="bottom" aria-pressed="true">下方</button>
+                  <button type="button" class="f2d-seg" data-door-edge="top" aria-pressed="false">上方</button>
+                  <button type="button" class="f2d-seg" data-door-edge="left" aria-pressed="false">左側</button>
+                  <button type="button" class="f2d-seg" data-door-edge="right" aria-pressed="false">右側</button>
+                </div>
+              </div>
+
+              <div class="f2d-card">
+                <div class="f2d-label">已配置家具清單（BOM）</div>
+                <ul class="f2d-bom-list" data-role="bom-list"></ul>
+              </div>
+
+              <div class="f2d-card">
+                <button type="button" class="f2d-btn f2d-btn--primary f2d-btn--full" data-role="export-btn">本機儲存藍圖 PNG</button>
+                <p class="f2d-note">透過 canvas.toBlob 直接在瀏覽器記憶體產生 1600×1120 含標題欄與家具規格表（BOM）的建築藍圖 PNG（外部傳輸 0B）。</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="f2d-bridge">
+            <p class="f2d-bridge__copy">需要 LiDAR 30 秒 Apple RoomPlan 掃描、L 型與 12 頂點多邊形牆體、120+ 實尺家具圖庫與 1:50／1:100 縮尺建築 PDF 嗎？立即在 iPhone 與 iPad（iOS 17+）使用 Floor2D。</p>
+            <a class="f2d-btn f2d-btn--primary f2d-btn--sm" href="/floor2d/support/">iPhone 與 iPad 指南</a>
+          </div>
+
+          <div class="f2d-toast" data-role="toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Floor2D 實機畫面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--5">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/floor2d-s1.webp" alt="Floor2D — 內建即時牆距標線與 ±1cm 微調工具列的淺色描圖紙（Vellum）2D 製圖畫布" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">內建即時牆距標線與 ±1cm 微調工具列的淺色描圖紙（Vellum）2D 製圖畫布</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/floor2d-s2.webp" alt="Floor2D — 即時標示 90° 開門圓弧侵入與 60cm 狹窄走道的朱紅斜線碰撞警示" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">即時標示 90° 開門圓弧侵入與 60cm 狹窄走道的朱紅斜線碰撞警示</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/floor2d-s3.webp" alt="Floor2D — 一鍵切換深色建築藍圖（Blueprint）風格與高對比青色尺寸標註" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">一鍵切換深色建築藍圖（Blueprint）風格與高對比青色尺寸標註</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/floor2d-s4.webp" alt="Floor2D — 收錄 120+ 實尺建築家具符號與自訂長寬規格的家具圖庫" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">收錄 120+ 實尺建築家具符號與自訂長寬規格的家具圖庫</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/floor2d-s5.webp" alt="Floor2D — 支援 1:50／1:100 縮尺建築 PDF、家具規格清單（BOM）與 9:16 分享藍圖卡" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">支援 1:50／1:100 縮尺建築 PDF、家具規格清單（BOM）與 9:16 分享藍圖卡</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">核心功能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>30 秒實尺 2D 製圖與四單位換算</h3>
+            <p>支援矩形、L 型與 12 頂點多邊形牆體、12cm 雙線建築牆及 m²・坪・畳・sq ft 自動換算與磁吸對齊。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>房門 90° 開啟半徑與 60cm 走道警示</h3>
+            <p>拖曳或旋轉家具當下立即偵測平開門 90° 干涉與低於 60cm 的走道寬度，搬家添購不踩雷。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>LiDAR 30 秒掃描與 1:50 建築 PDF</h3>
+            <p>支援 LiDAR 機型透過 Apple RoomPlan 30 秒掃描轉 2D 平面圖，一鍵切換藍圖模式並離線匯出縮尺 PDF 與 BOM。</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/pokbi/zh-hant/">
+            <span class="v3-next-link__label">下一款 App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/pokbi-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Pokbi</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/floor2d/privacy/">隱私權政策</a>
+            <a href="/floor2d/terms/">使用條款</a>
+            <a href="/floor2d/support/">支援</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Floor2D · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">支援 90° 開門干涉、60cm 走道警示、LiDAR 掃描與 1:50 建築 PDF 的 2D 平面圖 CAD。</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/zh-hant/">工作室首頁</a>
+          <a href="/floor2d/privacy/">隱私權政策</a>
+          <a href="/floor2d/terms/">使用條款</a>
+          <a href="/floor2d/support/">支援</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>語言</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="切換語言">
+          <a href="/floor2d/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/floor2d/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/floor2d/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/floor2d/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/floor2d/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <span class="is-active" aria-current="page" data-lang-current="zh-hant">繁體中文</span>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/floor2d/floor2d-engine.js"></script>
+  <script src="/floor2d/floor2d-ui.js"></script>
+</body>
+</html>

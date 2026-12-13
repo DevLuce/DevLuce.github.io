@@ -1,4 +1,44 @@
 {
+  "floor2d": {
+    "screens": [
+      {
+        "src": "/assets/screens/floor2d-s1.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 16598
+      },
+      {
+        "src": "/assets/screens/floor2d-s2.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 17378
+      },
+      {
+        "src": "/assets/screens/floor2d-s3.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 15008
+      },
+      {
+        "src": "/assets/screens/floor2d-s4.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 18158
+      },
+      {
+        "src": "/assets/screens/floor2d-s5.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 20626
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/floor2d-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 5458
+    }
+  },
   "pokbi": {
     "screens": [
       {

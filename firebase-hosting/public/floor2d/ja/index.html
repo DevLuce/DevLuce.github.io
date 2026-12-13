@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Floor2D — 2D間取り図CAD＆実寸家具配置シミュレーター</title>
+  <meta name="description" content="ブラウザで部屋の縦横寸法・畳数・ドア90°開閉と60cm通路干渉を即チェック・iPhone・iPad版Floor2DでLiDAR採寸と1:50縮尺建築PDFを作成できます。" />
+  <meta name="theme-color" content="#F4F2EC" />
+  <link rel="canonical" href="https://devluce-studio.web.app/floor2d/ja/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/floor2d/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/floor2d/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/floor2d/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/floor2d/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/floor2d/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/floor2d/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/floor2d/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Floor2D — 2D間取り図CAD＆実寸家具配置シミュレーター" />
+  <meta property="og:description" content="サーバー送信0バイト・実寸2D間取り図で家具ドラッグ・90°回転・ドア開閉干渉・60cm通路警告・青写真モード切替とローカルPNG保存を即体験。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/floor2d/ja/" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/floor2d.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Floor2D — 2D間取り図CAD＆実寸家具配置シミュレーター" />
+  <meta name="twitter:description" content="ブラウザで部屋の縦横寸法・畳数・ドア90°開閉と60cm通路干渉を即チェック・iPhone・iPad版Floor2DでLiDAR採寸と1:50縮尺建築PDFを作成できます。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/floor2d.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
+  <link rel="stylesheet" href="/floor2d/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/floor2d/#app",
+      "name": "Floor2D — 間取り図・家具配置CAD",
+      "alternateName": "Floor2D: LiDAR Plan & CAD",
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Architecture & Interior CAD",
+      "operatingSystem": "iOS 17.0+, iPadOS 17.0+",
+      "softwareVersion": "1.0.0",
+      "url": "https://devluce-studio.web.app/floor2d/ja/",
+      "image": "https://devluce-studio.web.app/assets/icons/floor2d.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Starter Room Access",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "30-Day Moving Pass (Non-Renewing)",
+          "price": "6.99",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Lifetime Pro (One-Time)",
+          "price": "19.99",
+          "priceCurrency": "USD"
+        }
+      ],
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Floor2D（com.devluce.floor2d）はiPhone・iPad（iOS/iPadOS 17.0以降）両対応の実寸2D間取り図CAD＆家具配置プランナーです。アカウント不要・広告SDKゼロのApple Data Not Collectedオフライン設計で、m²・畳・坪・sq ftの4単位換算、ドア90°開閉軌跡と60cm通路干渉の即時警告、Apple RoomPlanによるLiDAR 30秒スキャン、製図紙Vellumと青写真Blueprintの1タップ切替、1:50・1:100縮尺PDFおよび家具一覧表（BOM）書き出しに対応します。"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/floor2d/#webtool",
+      "name": "Floor2D ブラウザ30秒2D間取り図・家具配置シミュレーター",
+      "url": "https://devluce-studio.web.app/floor2d/ja/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "featureList": [
+        "100% browser-local true-scale 2D room floor plan CAD simulator with zero server uploads",
+        "4-unit automatic area and dimension conversion across m2, Korean pyeong, Japanese tatami, and sq ft",
+        "Real-time 90-degree hinged door swing interference and 60cm (24-inch) minimum walkway collision alerts",
+        "One-tap Drafting Vellum to Cyanotype Blueprint switch and local 1600x1120 PNG blueprint export with BOM"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "DevLuce Studio",
+          "item": "https://devluce-studio.web.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Floor2D",
+          "item": "https://devluce-studio.web.app/floor2d/ja/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="floor2d">
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/ja/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/floor2d-192.png" alt="" width="192" height="192" />
+          <span>Floor2D</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Floor2D navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Webツール</a>
+        <a class="v3-nav__link" href="#screens">画面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">主な機能</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/floor2d/support/">サポート</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="floor2d">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/floor2d-192.png" alt="Floor2D app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Floor2D</h1>
+          <p class="v3-app-hero__lead">30秒で実寸2D間取り図を作成し、家具を置く瞬間にドア90°開閉干渉と60cm通路幅を自動チェック・m²と畳を同時表示しPro機種ではLiDAR30秒採寸にも対応。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Webツールを開く</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/floor2d/support/">TestFlight・サポート</a>
+          </div>
+          <p class="v3-app-hero__meta">iPhone・iPad・iOS 17.0+・6言語対応</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/floor2d-s1.webp" alt="Floor2D main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">インタラクティブWebツール</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<div id="floor2d-tool" class="f2d-shell" data-lang="ja" data-theme="vellum" data-default-preset="tatami6" data-default-unit="tatami" data-ready="false">
+          <div class="f2d-head">
+            <div class="f2d-head__info">
+              <div class="f2d-head__top">
+                <h3 class="f2d-head__title">ブラウザ30秒・実寸2D間取り図＆家具干渉シミュレーター</h3>
+                <span class="f2d-pill f2d-pill--local">サーバー送信 0B</span>
+                <span class="f2d-pill f2d-pill--cad">実寸2D CAD・4単位換算</span>
+              </div>
+              <p class="f2d-head__sub">6畳ワンルームや寝室の寸法を設定し、実寸家具をドラッグ・90°回転してドア90°開閉軌跡と60cm通路幅の干渉をリアルタイム確認・青写真PNGをローカル保存できます。</p>
+            </div>
+            <div class="f2d-head__actions">
+              <button type="button" class="f2d-btn f2d-btn--primary f2d-btn--sm" data-role="theme-btn" aria-pressed="false">青写真モード</button>
+              <button type="button" class="f2d-btn f2d-btn--sm" data-role="reset-btn">間取りリセット</button>
+            </div>
+          </div>
+
+          <div class="f2d-topbar">
+            <div class="f2d-unit-group" role="group" aria-label="Measurement units">
+              <button type="button" class="f2d-seg" data-unit="m2" aria-pressed="false">m²</button>
+              <button type="button" class="f2d-seg" data-unit="pyeong" aria-pressed="false">평</button>
+              <button type="button" class="f2d-seg" data-unit="tatami" aria-pressed="false">畳</button>
+              <button type="button" class="f2d-seg" data-unit="sqft" aria-pressed="false">sq ft</button>
+            </div>
+            <div class="f2d-status-strip">
+              <span class="f2d-area-badge tabular" data-role="area-badge">17.1 m²</span>
+              <span class="f2d-alert-badge tabular" data-role="alert-badge" aria-live="polite">OK</span>
+            </div>
+          </div>
+
+          <div class="f2d-layout">
+            <div class="f2d-stage-col">
+              <div class="f2d-canvas-frame">
+                <canvas class="f2d-canvas" data-role="canvas" width="720" height="540" aria-label="Floor2D ブラウザ30秒2D間取り図・家具配置シミュレーター"></canvas>
+              </div>
+
+              <div class="f2d-sel-bar">
+                <div class="f2d-sel-meta">
+                  <span class="f2d-sel-name" data-role="sel-name">クイーンベッド</span>
+                  <span class="f2d-sel-dim tabular" data-role="sel-dim">150 cm × 200 cm · 0°</span>
+                </div>
+                <div class="f2d-sel-controls">
+                  <div class="f2d-nudge-pad" role="group" aria-label="Move selected furniture">
+                    <button type="button" class="f2d-btn f2d-btn--sm" data-nudge="left" aria-label="Move left">&larr;</button>
+                    <button type="button" class="f2d-btn f2d-btn--sm" data-nudge="up" aria-label="Move up">&uarr;</button>
+                    <button type="button" class="f2d-btn f2d-btn--sm" data-nudge="down" aria-label="Move down">&darr;</button>
+                    <button type="button" class="f2d-btn f2d-btn--sm" data-nudge="right" aria-label="Move right">&rarr;</button>
+                  </div>
+                  <button type="button" class="f2d-btn f2d-btn--sm" data-role="rotate-btn">90°回転</button>
+                  <button type="button" class="f2d-btn f2d-btn--sm f2d-btn--danger" data-role="delete-btn">削除</button>
+                </div>
+              </div>
+
+              <p class="f2d-stage-hint">家具をドラッグして5cmマグネット配置・リアルタイム余白寸法とドア干渉・60cm通路警告を表示・外部送信0B</p>
+            </div>
+
+            <div class="f2d-inspector">
+              <div class="f2d-card">
+                <div class="f2d-label">部屋プリセット・寸法</div>
+                <div class="f2d-preset-group" role="group" aria-label="部屋プリセット・寸法">
+                  <button type="button" class="f2d-seg" data-preset="studio6p" aria-pressed="false">6坪スタジオ</button>
+                  <button type="button" class="f2d-seg" data-preset="tatami6" aria-pressed="false">6畳ルーム</button>
+                  <button type="button" class="f2d-seg" data-preset="master" aria-pressed="false">主寝室</button>
+                  <button type="button" class="f2d-seg" data-preset="studio" aria-pressed="false">広めワンルーム</button>
+                </div>
+                <div class="f2d-sliders">
+                  <label class="f2d-slider-row">
+                    <span class="f2d-slider-head">
+                      <span>横幅</span>
+                      <span class="tabular" data-role="room-w-val">380 cm</span>
+                    </span>
+                    <input type="range" min="220" max="650" step="10" value="380" data-role="room-w" />
+                  </label>
+                  <label class="f2d-slider-row">
+                    <span class="f2d-slider-head">
+                      <span>奥行</span>
+                      <span class="tabular" data-role="room-h-val">450 cm</span>
+                    </span>
+                    <input type="range" min="240" max="700" step="10" value="450" data-role="room-h" />
+                  </label>
+                </div>
+              </div>
+
+              <div class="f2d-card">
+                <div class="f2d-label">実寸2D家具を追加</div>
+                <div class="f2d-chip-grid" role="group" aria-label="実寸2D家具を追加">
+                  <button type="button" class="f2d-chip" data-add-item="queen-bed"><span>クイーンベッド</span><span class="f2d-chip__sub">150×200 cm</span></button>
+                  <button type="button" class="f2d-chip" data-add-item="single-bed"><span>シングルベッド</span><span class="f2d-chip__sub">100×200 cm</span></button>
+                  <button type="button" class="f2d-chip" data-add-item="sofa-3"><span>3人掛けソファ</span><span class="f2d-chip__sub">210×90 cm</span></button>
+                  <button type="button" class="f2d-chip" data-add-item="desk-120"><span>デスク120</span><span class="f2d-chip__sub">120×60 cm</span></button>
+                  <button type="button" class="f2d-chip" data-add-item="wardrobe"><span>クローゼット</span><span class="f2d-chip__sub">90×60 cm</span></button>
+                  <button type="button" class="f2d-chip" data-add-item="dining-4"><span>4人ダイニング</span><span class="f2d-chip__sub">140×80 cm</span></button>
+                </div>
+              </div>
+
+              <div class="f2d-card">
+                <div class="f2d-label">開き戸の位置（90°軌跡）</div>
+                <div class="f2d-door-row" role="group" aria-label="開き戸の位置（90°軌跡）">
+                  <button type="button" class="f2d-seg" data-door-edge="bottom" aria-pressed="true">下辺</button>
+                  <button type="button" class="f2d-seg" data-door-edge="top" aria-pressed="false">上辺</button>
+                  <button type="button" class="f2d-seg" data-door-edge="left" aria-pressed="false">左辺</button>
+                  <button type="button" class="f2d-seg" data-door-edge="right" aria-pressed="false">右辺</button>
+                </div>
+              </div>
+
+              <div class="f2d-card">
+                <div class="f2d-label">配置家具リスト（BOM）</div>
+                <ul class="f2d-bom-list" data-role="bom-list"></ul>
+              </div>
+
+              <div class="f2d-card">
+                <button type="button" class="f2d-btn f2d-btn--primary f2d-btn--full" data-role="export-btn">青写真PNGをローカル保存</button>
+                <p class="f2d-note">1600×1120の表題欄・家具寸法表（BOM）付き建築PNGをブラウザ内canvas.toBlobで直接保存します（通信0B）。</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="f2d-bridge">
+            <p class="f2d-bridge__copy">LiDAR搭載iPhone Pro・iPad Proでの30秒自動採寸（Apple RoomPlan）、L字・12頂点多角形ルーム、120種以上の建築家具記号と1:50縮尺PDFはiOS 17+版Floor2Dでご利用いただけます。</p>
+            <a class="f2d-btn f2d-btn--primary f2d-btn--sm" href="/floor2d/support/">iPhone・iPadガイド</a>
+          </div>
+
+          <div class="f2d-toast" data-role="toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Floor2D の実画面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--5">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/floor2d-s1.webp" alt="Floor2D — リアルタイム余白寸法線と±1cm微調整バーを備えた製図紙Vellum 2Dキャンバス" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">リアルタイム余白寸法線と±1cm微調整バーを備えた製図紙Vellum 2Dキャンバス</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/floor2d-s2.webp" alt="Floor2D — ドア90°開閉軌跡の干渉と60cm未満の狭い動線を即座に示す赤ハッチング警告" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">ドア90°開閉軌跡の干渉と60cm未満の狭い動線を即座に示す赤ハッチング警告</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/floor2d-s3.webp" alt="Floor2D — シアン寸法線が鮮やかに映える1タップ青写真Blueprintダークモード" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">シアン寸法線が鮮やかに映える1タップ青写真Blueprintダークモード</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/floor2d-s4.webp" alt="Floor2D — 寝室・リビング・書斎を網羅する120種以上の建築家具記号とカスタム寸法" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">寝室・リビング・書斎を網羅する120種以上の建築家具記号とカスタム寸法</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/floor2d-s5.webp" alt="Floor2D — 1:50・1:100縮尺建築PDF、家具寸法一覧表（BOM）、9:16共有カード書き出し" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">1:50・1:100縮尺建築PDF、家具寸法一覧表（BOM）、9:16共有カード書き出し</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">主な機能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>実寸2D間取りCAD・4単位同時換算</h3>
+            <p>長方形・L字・12頂点多角形の壁編集と12cm二重壁線、m²・畳・坪・sq ftの自動換算およびマグネットスナップに対応します。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>ドア90°軌跡＆60cm通路の即時警告</h3>
+            <p>開き戸の90°開閉軌跡への重なりや60cm未満の狭い通路をリアルタイムで赤ハッチング表示し、家具購入の失敗を防ぎます。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>LiDAR30秒自動採寸＆1:50縮尺PDF</h3>
+            <p>LiDAR搭載iPhone Pro・iPad ProのApple RoomPlan採寸、1タップ青写真切替、A4/Letter縮尺PDF・BOM出力をオフライン完結できます。</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/pokbi/ja/">
+            <span class="v3-next-link__label">次のアプリ</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/pokbi-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Pokbi</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/floor2d/privacy/">プライバシーポリシー</a>
+            <a href="/floor2d/terms/">利用規約</a>
+            <a href="/floor2d/support/">サポート</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Floor2D · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">ドア90°開閉干渉・60cm通路警告・LiDAR採寸・1:50 PDFを備えた実寸2D間取りCAD。</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/ja/">スタジオハブ</a>
+          <a href="/floor2d/privacy/">プライバシーポリシー</a>
+          <a href="/floor2d/terms/">利用規約</a>
+          <a href="/floor2d/support/">サポート</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>言語</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="言語切替">
+          <a href="/floor2d/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/floor2d/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <span class="is-active" aria-current="page" data-lang-current="ja">日本語</span>
+          <a href="/floor2d/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/floor2d/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/floor2d/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/floor2d/floor2d-engine.js"></script>
+  <script src="/floor2d/floor2d-ui.js"></script>
+</body>
+</html>

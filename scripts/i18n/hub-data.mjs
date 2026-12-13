@@ -10,6 +10,7 @@ import {
   studioDefaultOgImage,
   privacyPath,
   supportPath,
+  termsPath,
   renderHreflangTags,
   renderOgLocales,
   renderFooterLangBar,
@@ -171,12 +172,15 @@ export function renderHubPage(langKey) {
     const isDual = slug === "retrohue" && s2;
     const isMac = meta.platform === "macos";
     const isIosOnly = meta.platform === "ios";
+    const isIosUniversal = meta.platform === "ios-universal";
     const toneClass = meta.isDark ? "bento-card--dark" : "bento-card--light";
     const catText = isMac
       ? `${UI.tagMacOS} · ${categoryLabel(slug, UI)}`
-      : isIosOnly
-        ? `${UI.tagIOS} · ${categoryLabel(slug, UI)}`
-        : categoryLabel(slug, UI);
+      : isIosUniversal
+        ? `${UI.tagIOSUniversal} · ${categoryLabel(slug, UI)}`
+        : isIosOnly
+          ? `${UI.tagIOS} · ${categoryLabel(slug, UI)}`
+          : categoryLabel(slug, UI);
 
     const mediaHtml = isDual
       ? `            <div class="bento-card__media bento-card__media--dual">
@@ -242,6 +246,7 @@ ${mediaHtml}
     const catLbl = categoryLabel(slug, UI);
     const liveBadge = meta.status === "live" ? `<span class="index-tag index-tag--live">${escHtml(UI.tagLive)}</span>` : "";
     const macBadge = meta.platform === "macos" ? `<span class="index-tag index-tag--macos">${escHtml(UI.tagMacOS)}</span>` : "";
+    const iosUnivBadge = meta.platform === "ios-universal" ? `<span class="index-tag index-tag--ios-univ">${escHtml(UI.tagIOSUniversal)}</span>` : "";
     const iosBadge = meta.platform === "ios" ? `<span class="index-tag index-tag--ios">${escHtml(UI.tagIOS)}</span>` : "";
     const toolBadge = meta.hasTool ? `<span class="index-tag">${escHtml(UI.tagWebTool)}</span>` : "";
     return `            <a class="index-row${idx === 0 ? " is-previewed" : ""}" href="${href}" data-app-cat="${meta.catGroup}" data-has-tool="${meta.hasTool ? "true" : "false"}" data-preview-slug="${slug}" data-preview-name="${escHtml(meta.name)}" data-preview-sub="${escHtml(copy.short)}" data-preview-icon="/assets/icons/${slug}-192.png" data-preview-src="${s1.src}" data-preview-w="${s1.width}" data-preview-h="${s1.height}">
@@ -249,7 +254,7 @@ ${mediaHtml}
               <div class="index-row__main">
                 <div class="index-row__top">
                   <span class="index-row__name">${escHtml(meta.name)}</span>
-                  <span class="index-row__tags">${liveBadge}${macBadge}${iosBadge}${toolBadge}<span class="index-tag index-tag--muted">${escHtml(catLbl)}</span></span>
+                  <span class="index-row__tags">${liveBadge}${macBadge}${iosUnivBadge}${iosBadge}${toolBadge}<span class="index-tag index-tag--muted">${escHtml(catLbl)}</span></span>
                 </div>
                 <p class="index-row__desc">${escHtml(copy.short)}</p>
               </div>
@@ -274,7 +279,7 @@ ${mediaHtml}
                 <span class="footer-legal-row__name">${escHtml(APP_V3_META[slug].name)}</span>
                 <span class="footer-legal-row__links">
                   <a href="${privacyPath(slug, langKey)}">${escHtml(U.privacy)}</a>
-                  <a href="${supportPath(slug, langKey)}">${escHtml(U.support)}</a>
+                  ${APP_V3_META[slug].hasTerms ? `<a href="${termsPath(slug, langKey)}">${escHtml(U.terms)}</a>\n                  ` : ""}<a href="${supportPath(slug, langKey)}">${escHtml(U.support)}</a>
                 </span>
               </div>`
   ).join("\n");

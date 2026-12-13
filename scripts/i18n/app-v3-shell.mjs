@@ -6,6 +6,7 @@ import {
   pagePath,
   privacyPath,
   supportPath,
+  termsPath,
   renderFooterLangBar,
   renderBrandMarkSvg,
   renderStudioFaviconLinks,
@@ -61,6 +62,8 @@ function extractBalancedElement(html, startRegex) {
  */
 function extractToolMarkup(slug, html) {
   switch (slug) {
+    case "floor2d":
+      return extractBalancedElement(html, /<div\s+id="floor2d-tool"[^>]*>/i);
     case "pokbi":
       return extractBalancedElement(html, /<div\s+id="pokbi-tool"[^>]*>/i);
     case "cutlo":
@@ -228,6 +231,7 @@ export function composeAppV3Page(slug, langKey, legacyHtml) {
 
   const hubHref = hubPath(langKey);
   const privHref = privacyPath(slug, langKey);
+  const termsHref = meta.hasTerms ? termsPath(slug, langKey) : "";
   const suppHref = supportPath(slug, langKey);
   const nextHref = pagePath(nextSlug, langKey);
 
@@ -240,6 +244,7 @@ export function composeAppV3Page(slug, langKey, legacyHtml) {
   // Band A CTAs
   const isMac = meta.platform === "macos";
   const isIosOnly = meta.platform === "ios";
+  const isIosUniversal = meta.platform === "ios-universal";
   let heroCtasHtml = "";
   let platformMeta = UI.appMetaPreview;
   if (meta.status === "live" && meta.appStoreUrl && meta.playStoreUrl) {
@@ -250,6 +255,10 @@ export function composeAppV3Page(slug, langKey, legacyHtml) {
     platformMeta = UI.appMetaMac;
     heroCtasHtml = `            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">${escHtml(UI.appCtaTool)}</a>
             <a class="v3-app-btn v3-app-btn--secondary" href="${suppHref}">${escHtml(UI.appCtaMacSupport)}</a>`;
+  } else if (isIosUniversal && meta.hasTool) {
+    platformMeta = UI.appMetaIosUniversal;
+    heroCtasHtml = `            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">${escHtml(UI.appCtaTool)}</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="${suppHref}">${escHtml(UI.appCtaTestFlight)}</a>`;
   } else if (isIosOnly && meta.hasTool) {
     platformMeta = UI.appMetaIos;
     heroCtasHtml = `            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">${escHtml(UI.appCtaTool)}</a>
@@ -391,7 +400,7 @@ ${featuresHtml}
           </a>
           <div class="v3-next-legal">
             <a href="${privHref}">${escHtml(U.privacyPolicy)}</a>
-            <a href="${suppHref}">${escHtml(U.support)}</a>
+            ${termsHref ? `<a href="${termsHref}">${escHtml(U.terms)}</a>\n            ` : ""}<a href="${suppHref}">${escHtml(U.support)}</a>
           </div>
         </div>
       </div>
@@ -408,7 +417,7 @@ ${featuresHtml}
         <div class="v3-footer__inline-links">
           <a href="${hubHref}">${escHtml(U.studioHub)}</a>
           <a href="${privHref}">${escHtml(U.privacyPolicy)}</a>
-          <a href="${suppHref}">${escHtml(U.support)}</a>
+          ${termsHref ? `<a href="${termsHref}">${escHtml(U.terms)}</a>\n          ` : ""}<a href="${suppHref}">${escHtml(U.support)}</a>
           <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
         </div>
       </div>

@@ -1,5 +1,5 @@
 export const SITE_ORIGIN = "https://devluce-studio.web.app";
-export const TODAY = "2026-12-12";
+export const TODAY = "2026-12-13";
 
 export const APP_SLUGS = [
   "swipeclean",
@@ -27,7 +27,10 @@ export const APP_SLUGS = [
   "kogvel",
   "cutlo",
   "pokbi",
+  "floor2d",
 ];
+
+export const TERMS_SLUGS = ["floor2d"];
 
 export const LANGS = [
   { key: "en", htmlLang: "en", hreflang: "en", ogLocale: "en_US", label: "EN", nativeName: "English", pathSeg: "" },
@@ -81,6 +84,10 @@ export function supportPath(slug, langKey) {
   return langKey === "ko" ? `/${slug}/ko/support/` : `/${slug}/support/`;
 }
 
+export function termsPath(slug, langKey) {
+  return langKey === "ko" ? `/${slug}/ko/terms/` : `/${slug}/terms/`;
+}
+
 export function renderHreflangTags(baseSlug) {
   const lines = LANGS.map(
     (l) => `  <link rel="alternate" hreflang="${l.hreflang}" href="${fullUrl(baseSlug, l.key)}" />`
@@ -108,6 +115,7 @@ export const UI_COMMON = {
     studioHub: "Studio Hub",
     privacy: "Privacy",
     privacyPolicy: "Privacy Policy",
+    terms: "Terms",
     support: "Support",
     supportFaq: "Support & FAQ",
     contact: "Support",
@@ -120,6 +128,7 @@ export const UI_COMMON = {
     studioHub: "스튜디오 허브",
     privacy: "개인정보처리방침",
     privacyPolicy: "개인정보처리방침",
+    terms: "이용약관",
     support: "고객지원",
     supportFaq: "고객지원 & FAQ",
     contact: "문의",
@@ -132,6 +141,7 @@ export const UI_COMMON = {
     studioHub: "スタジオハブ",
     privacy: "プライバシー",
     privacyPolicy: "プライバシーポリシー",
+    terms: "利用規約",
     support: "サポート",
     supportFaq: "サポート・FAQ",
     contact: "お問い合わせ",
@@ -144,6 +154,7 @@ export const UI_COMMON = {
     studioHub: "Estudio",
     privacy: "Privacidad",
     privacyPolicy: "Política de privacidad",
+    terms: "Términos",
     support: "Soporte",
     supportFaq: "Soporte y FAQ",
     contact: "Soporte",
@@ -156,6 +167,7 @@ export const UI_COMMON = {
     studioHub: "Studio-Hub",
     privacy: "Datenschutz",
     privacyPolicy: "Datenschutzerklärung",
+    terms: "Nutzungsbedingungen",
     support: "Support",
     supportFaq: "Support & FAQ",
     contact: "Kontakt",
@@ -168,6 +180,7 @@ export const UI_COMMON = {
     studioHub: "工作室首頁",
     privacy: "隱私權",
     privacyPolicy: "隱私權政策",
+    terms: "使用條款",
     support: "支援",
     supportFaq: "支援與常見問題",
     contact: "聯絡支援",

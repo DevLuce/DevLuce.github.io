@@ -965,6 +965,11 @@ html[lang="zh-Hant"] .hub-hero__copy h1 {
   color: #FFFFFF;
 }
 
+.index-tag--ios-univ {
+  background: #163454;
+  color: #FFFFFF;
+}
+
 .index-row__desc {
   margin: 4px 0 0;
   font-size: 0.875rem;

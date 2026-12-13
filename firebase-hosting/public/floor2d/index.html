@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Floor2D — 2D Room Floor Plan CAD &amp; Layout Simulator</title>
+  <meta name="description" content="Test room sizes, 90-degree door swings, and 24-inch walkways in our browser 2D floor plan calculator, then draft or LiDAR-scan offline on iPhone &amp; iPad." />
+  <meta name="theme-color" content="#F4F2EC" />
+  <link rel="canonical" href="https://devluce-studio.web.app/floor2d/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/floor2d/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/floor2d/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/floor2d/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/floor2d/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/floor2d/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/floor2d/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/floor2d/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Floor2D — 2D Room Floor Plan CAD &amp; Layout Simulator" />
+  <meta property="og:description" content="0 bytes uploaded — draw a true-scale 2D room plan in your browser, drag &amp; rotate furniture, check 90-degree door clashes &amp; 60cm walkways, and save a blueprint PNG." />
+  <meta property="og:url" content="https://devluce-studio.web.app/floor2d/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/floor2d.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Floor2D — 2D Room Floor Plan CAD &amp; Layout Simulator" />
+  <meta name="twitter:description" content="Test room sizes, 90-degree door swings, and 24-inch walkways in our browser 2D floor plan calculator, then draft or LiDAR-scan offline on iPhone &amp; iPad." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/floor2d.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
+  <link rel="stylesheet" href="/floor2d/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/floor2d/#app",
+      "name": "Floor2D: LiDAR Plan & CAD",
+      "alternateName": "Floor2D — 방 평면도·가구 배치 CAD",
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Architecture & Interior CAD",
+      "operatingSystem": "iOS 17.0+, iPadOS 17.0+",
+      "softwareVersion": "1.0.0",
+      "url": "https://devluce-studio.web.app/floor2d/",
+      "image": "https://devluce-studio.web.app/assets/icons/floor2d.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Starter Room Access",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "30-Day Moving Pass (Non-Renewing)",
+          "price": "6.99",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Lifetime Pro (One-Time)",
+          "price": "19.99",
+          "priceCurrency": "USD"
+        }
+      ],
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Floor2D (com.devluce.floor2d) is a true-scale 2D architectural floor plan CAD and furniture layout planner for iPhone and iPad (iOS/iPadOS 17.0+). It runs offline with zero accounts, zero advertising SDKs, and Apple App Privacy Data Not Collected. Build rectangular, L-shaped, or custom polygon rooms with automatic area conversion across sq ft, m2, Korean pyeong, and Japanese tatami, test 90-degree door swing interference and 60cm (24in) walkway clearances in real time, scan rooms in 30 seconds via Apple RoomPlan on LiDAR-equipped iPhone Pro and iPad Pro models, switch between Drafting Vellum and Cyanotype Blueprint themes, and export 1:50 or 1:100 scaled PDF plans with an itemized Bill of Furniture (BOM)."
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/floor2d/#webtool",
+      "name": "Floor2D 30-Second Browser 2D Room Floor Plan & Collision Simulator",
+      "url": "https://devluce-studio.web.app/floor2d/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "featureList": [
+        "100% browser-local true-scale 2D room floor plan CAD simulator with zero server uploads",
+        "4-unit automatic area and dimension conversion across m2, Korean pyeong, Japanese tatami, and sq ft",
+        "Real-time 90-degree hinged door swing interference and 60cm (24-inch) minimum walkway collision alerts",
+        "One-tap Drafting Vellum to Cyanotype Blueprint switch and local 1600x1120 PNG blueprint export with BOM"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "DevLuce Studio",
+          "item": "https://devluce-studio.web.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Floor2D",
+          "item": "https://devluce-studio.web.app/floor2d/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="floor2d">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/floor2d-192.png" alt="" width="192" height="192" />
+          <span>Floor2D</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="Floor2D navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Web Tool</a>
+        <a class="v3-nav__link" href="#screens">Screens</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Highlights</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/floor2d/support/">Support</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="floor2d">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/floor2d-192.png" alt="Floor2D app icon" width="192" height="192" fetchpriority="high" />
+          <h1>Floor2D</h1>
+          <p class="v3-app-hero__lead">Draw a true-scale 2D room plan in 30 seconds or scan with LiDAR on iPhone &amp; iPad. Catch 90-degree door swings and tight 24-inch walkways before moving day.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Try Web Tool</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/floor2d/support/">TestFlight &amp; Support</a>
+          </div>
+          <p class="v3-app-hero__meta">iPhone &amp; iPad · iOS 17.0+ · 6 Languages</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/floor2d-s1.webp" alt="Floor2D main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Interactive Browser Tool</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<div id="floor2d-tool" class="f2d-shell" data-lang="en" data-theme="vellum" data-default-preset="master" data-default-unit="sqft" data-ready="false">
+          <div class="f2d-head">
+            <div class="f2d-head__info">
+              <div class="f2d-head__top">
+                <h3 class="f2d-head__title">30-Second Browser 2D Room Floor Plan &amp; Collision Simulator</h3>
+                <span class="f2d-pill f2d-pill--local">0 BYTES UPLOADED</span>
+                <span class="f2d-pill f2d-pill--cad">TRUE-SCALE 2D CAD · 4 UNITS</span>
+              </div>
+              <p class="f2d-head__sub">Pick a room preset or adjust wall dimensions, drag and rotate true-scale furniture, catch 90-degree door swings and narrow 60cm (24in) walkways in real time, and export a local blueprint PNG.</p>
+            </div>
+            <div class="f2d-head__actions">
+              <button type="button" class="f2d-btn f2d-btn--primary f2d-btn--sm" data-role="theme-btn" aria-pressed="false">Blueprint Mode</button>
+              <button type="button" class="f2d-btn f2d-btn--sm" data-role="reset-btn">Reset Room</button>
+            </div>
+          </div>
+
+          <div class="f2d-topbar">
+            <div class="f2d-unit-group" role="group" aria-label="Measurement units">
+              <button type="button" class="f2d-seg" data-unit="m2" aria-pressed="false">m²</button>
+              <button type="button" class="f2d-seg" data-unit="pyeong" aria-pressed="false">평</button>
+              <button type="button" class="f2d-seg" data-unit="tatami" aria-pressed="false">畳</button>
+              <button type="button" class="f2d-seg" data-unit="sqft" aria-pressed="false">sq ft</button>
+            </div>
+            <div class="f2d-status-strip">
+              <span class="f2d-area-badge tabular" data-role="area-badge">17.1 m²</span>
+              <span class="f2d-alert-badge tabular" data-role="alert-badge" aria-live="polite">OK</span>
+            </div>
+          </div>
+
+          <div class="f2d-layout">
+            <div class="f2d-stage-col">
+              <div class="f2d-canvas-frame">
+                <canvas class="f2d-canvas" data-role="canvas" width="720" height="540" aria-label="Floor2D 30-Second Browser 2D Room Floor Plan &amp; Collision Simulator"></canvas>
+              </div>
+
+              <div class="f2d-sel-bar">
+                <div class="f2d-sel-meta">
+                  <span class="f2d-sel-name" data-role="sel-name">Queen Bed</span>
+                  <span class="f2d-sel-dim tabular" data-role="sel-dim">150 cm × 200 cm · 0°</span>
+                </div>
+                <div class="f2d-sel-controls">
+                  <div class="f2d-nudge-pad" role="group" aria-label="Move selected furniture">
+                    <button type="button" class="f2d-btn f2d-btn--sm" data-nudge="left" aria-label="Move left">&larr;</button>
+                    <button type="button" class="f2d-btn f2d-btn--sm" data-nudge="up" aria-label="Move up">&uarr;</button>
+                    <button type="button" class="f2d-btn f2d-btn--sm" data-nudge="down" aria-label="Move down">&darr;</button>
+                    <button type="button" class="f2d-btn f2d-btn--sm" data-nudge="right" aria-label="Move right">&rarr;</button>
+                  </div>
+                  <button type="button" class="f2d-btn f2d-btn--sm" data-role="rotate-btn">90° Rotate</button>
+                  <button type="button" class="f2d-btn f2d-btn--sm f2d-btn--danger" data-role="delete-btn">Delete</button>
+                </div>
+              </div>
+
+              <p class="f2d-stage-hint">Drag furniture on the grid (5cm magnetic snap) · live wall clearances &amp; door-clash hatching update instantly · 0B uploaded</p>
+            </div>
+
+            <div class="f2d-inspector">
+              <div class="f2d-card">
+                <div class="f2d-label">Room Presets &amp; Size</div>
+                <div class="f2d-preset-group" role="group" aria-label="Room Presets &amp; Size">
+                  <button type="button" class="f2d-seg" data-preset="studio6p" aria-pressed="false">6P Studio</button>
+                  <button type="button" class="f2d-seg" data-preset="tatami6" aria-pressed="false">6-Tatami</button>
+                  <button type="button" class="f2d-seg" data-preset="master" aria-pressed="false">Master Bed</button>
+                  <button type="button" class="f2d-seg" data-preset="studio" aria-pressed="false">Open Studio</button>
+                </div>
+                <div class="f2d-sliders">
+                  <label class="f2d-slider-row">
+                    <span class="f2d-slider-head">
+                      <span>Width</span>
+                      <span class="tabular" data-role="room-w-val">380 cm</span>
+                    </span>
+                    <input type="range" min="220" max="650" step="10" value="380" data-role="room-w" />
+                  </label>
+                  <label class="f2d-slider-row">
+                    <span class="f2d-slider-head">
+                      <span>Depth</span>
+                      <span class="tabular" data-role="room-h-val">450 cm</span>
+                    </span>
+                    <input type="range" min="240" max="700" step="10" value="450" data-role="room-h" />
+                  </label>
+                </div>
+              </div>
+
+              <div class="f2d-card">
+                <div class="f2d-label">Add 2D Furniture (Tap to Place)</div>
+                <div class="f2d-chip-grid" role="group" aria-label="Add 2D Furniture (Tap to Place)">
+                  <button type="button" class="f2d-chip" data-add-item="queen-bed"><span>Queen Bed</span><span class="f2d-chip__sub">150×200 cm</span></button>
+                  <button type="button" class="f2d-chip" data-add-item="single-bed"><span>Single Bed</span><span class="f2d-chip__sub">100×200 cm</span></button>
+                  <button type="button" class="f2d-chip" data-add-item="sofa-3"><span>3-Seat Sofa</span><span class="f2d-chip__sub">210×90 cm</span></button>
+                  <button type="button" class="f2d-chip" data-add-item="desk-120"><span>Desk 120</span><span class="f2d-chip__sub">120×60 cm</span></button>
+                  <button type="button" class="f2d-chip" data-add-item="wardrobe"><span>Wardrobe</span><span class="f2d-chip__sub">90×60 cm</span></button>
+                  <button type="button" class="f2d-chip" data-add-item="dining-4"><span>Dining 4P</span><span class="f2d-chip__sub">140×80 cm</span></button>
+                </div>
+              </div>
+
+              <div class="f2d-card">
+                <div class="f2d-label">Hinged Door Edge (90° Swing)</div>
+                <div class="f2d-door-row" role="group" aria-label="Hinged Door Edge (90° Swing)">
+                  <button type="button" class="f2d-seg" data-door-edge="bottom" aria-pressed="true">Bottom</button>
+                  <button type="button" class="f2d-seg" data-door-edge="top" aria-pressed="false">Top</button>
+                  <button type="button" class="f2d-seg" data-door-edge="left" aria-pressed="false">Left</button>
+                  <button type="button" class="f2d-seg" data-door-edge="right" aria-pressed="false">Right</button>
+                </div>
+              </div>
+
+              <div class="f2d-card">
+                <div class="f2d-label">Placed Furniture (BOM)</div>
+                <ul class="f2d-bom-list" data-role="bom-list"></ul>
+              </div>
+
+              <div class="f2d-card">
+                <button type="button" class="f2d-btn f2d-btn--primary f2d-btn--full" data-role="export-btn">Save Blueprint PNG (Local)</button>
+                <p class="f2d-note">Renders a 1600×1120 architectural plan with title block &amp; BOM directly in browser memory via canvas.toBlob (0B uploaded).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="f2d-bridge">
+            <p class="f2d-bridge__copy">Need LiDAR 30-second Apple RoomPlan scanning, L-shaped or 12-corner polygon walls, 120+ CAD furniture symbols, and scaled 1:50/1:100 architectural PDF exports? Open Floor2D on iPhone &amp; iPad (iOS 17+).</p>
+            <a class="f2d-btn f2d-btn--primary f2d-btn--sm" href="/floor2d/support/">iPhone &amp; iPad Guide</a>
+          </div>
+
+          <div class="f2d-toast" data-role="toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Inside Floor2D</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--5">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/floor2d-s1.webp" alt="Floor2D — Drafting Vellum 2D canvas with live wall clearance dimensions and +/-1cm precision bar" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Drafting Vellum 2D canvas with live wall clearance dimensions and +/-1cm precision bar</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/floor2d-s2.webp" alt="Floor2D — Real-time vermilion door-swing overlap hatching and 24-inch walkway clash alerts" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Real-time vermilion door-swing overlap hatching and 24-inch walkway clash alerts</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/floor2d-s3.webp" alt="Floor2D — One-tap Cyanotype Blueprint dark theme with crisp cyan clearance pills" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">One-tap Cyanotype Blueprint dark theme with crisp cyan clearance pills</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/floor2d-s4.webp" alt="Floor2D — 120+ real-size architectural furniture symbols across bedroom, living, office, and dining" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">120+ real-size architectural furniture symbols across bedroom, living, office, and dining</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/floor2d-s5.webp" alt="Floor2D — Export Studio with scaled 1:50/1:100 architectural PDF and itemized Bill of Furniture (BOM)" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Export Studio with scaled 1:50/1:100 architectural PDF and itemized Bill of Furniture (BOM)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Core Highlights</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>True-Scale 2D Drafting &amp; 4 Units</h3>
+            <p>Draft rectangular, L-shaped, or 12-corner polygon rooms with 12cm walls and automatic conversion across sq ft, m², Korean pyeong, and Japanese tatami.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Instant Door &amp; 60cm Walkway Alerts</h3>
+            <p>Spot 90-degree hinged door interference and narrow walkways under 60cm (24in) the moment you drag or rotate any furniture piece.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>LiDAR 30s Scan &amp; 1:50 Architect PDF</h3>
+            <p>Project rooms via Apple RoomPlan on LiDAR-equipped iPhone Pro &amp; iPad Pro, switch Drafting Vellum to Cyanotype Blueprint, and export scaled PDF/BOM offline.</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/pokbi/">
+            <span class="v3-next-link__label">Next in Studio</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/pokbi-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Pokbi</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/floor2d/privacy/">Privacy Policy</a>
+            <a href="/floor2d/terms/">Terms</a>
+            <a href="/floor2d/support/">Support</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Floor2D · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">True-scale 2D room floor plan CAD with door-swing alerts, LiDAR scan &amp; 1:50 PDF.</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/">Studio Hub</a>
+          <a href="/floor2d/privacy/">Privacy Policy</a>
+          <a href="/floor2d/terms/">Terms</a>
+          <a href="/floor2d/support/">Support</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Language</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="Language switcher">
+          <span class="is-active" aria-current="page" data-lang-current="en">English</span>
+          <a href="/floor2d/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/floor2d/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/floor2d/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/floor2d/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/floor2d/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/floor2d/floor2d-engine.js"></script>
+  <script src="/floor2d/floor2d-ui.js"></script>
+</body>
+</html>

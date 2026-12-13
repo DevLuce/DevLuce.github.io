@@ -13,6 +13,7 @@ import path from "node:path";
 
 import {
   APP_SLUGS,
+  TERMS_SLUGS,
   LANGS,
   SITE_ORIGIN,
   TODAY,
@@ -47,6 +48,7 @@ import { renderKrimpo } from "./i18n/apps-15.mjs";
 import { renderKogvel } from "./i18n/apps-16.mjs";
 import { renderCutlo } from "./i18n/apps-17.mjs";
 import { renderPokbi } from "./i18n/apps-18.mjs";
+import { renderFloor2D } from "./i18n/apps-19.mjs";
 
 const REPO_ROOT = process.cwd();
 const PUBLIC_ROOT = path.join(REPO_ROOT, "firebase-hosting", "public");
@@ -75,6 +77,7 @@ const APP_RENDERERS = {
   kogvel: renderKogvel,
   cutlo: renderCutlo,
   pokbi: renderPokbi,
+  floor2d: renderFloor2D,
 };
 
 function writeHtml(relPath, html) {
@@ -273,7 +276,8 @@ const POLICY_REPLACEMENTS = [
 let psCount = 0;
 for (const slug of APP_SLUGS) {
   if (slug === "lodara") continue; // generated above by renderLodaraPolicy
-  for (const section of ["privacy", "support"]) {
+  const sections = TERMS_SLUGS.includes(slug) ? ["privacy", "terms", "support"] : ["privacy", "support"];
+  for (const section of sections) {
     for (const isKo of [false, true]) {
       const rel = isKo ? `${slug}/ko/${section}/index.html` : `${slug}/${section}/index.html`;
       const full = path.join(PUBLIC_ROOT, rel);
@@ -289,15 +293,17 @@ for (const slug of APP_SLUGS) {
       html = html.replace(/<span class="is-active" aria-current="true">KO<\/span>/g, '<span class="is-active" aria-current="page">KO</span>');
       html = html.replace(/(hreflang="ko"[^>]*>)KR(<\/a>)/g, "$1KO$2");
 
-      // Localize Studio Hub nav/breadcrumb links on /ko/ privacy & support pages
+      // Localize Studio Hub nav/breadcrumb links on /ko/ privacy, terms & support pages
       if (isKo) {
         html = html.replace(/(<nav class="nav-links"[^>]*>[\s\S]*?)href="\/"(>[^<]*스튜디오[^<]*<\/a>)/, '$1href="/ko/"$2');
         html = html.replace(/<li><a href="\/">홈<\/a><\/li>/g, '<li><a href="/ko/">홈</a></li>');
       }
 
-      // Scrub legacy IAP/subscription phrases to SOP v3.1/v3.2 positive wording
-      for (const [re, rep] of POLICY_REPLACEMENTS) {
-        html = html.replace(re, rep);
+      // Scrub legacy IAP/subscription phrases on free-tier apps (SOP v3.1/v3.2)
+      if (slug !== "floor2d") {
+        for (const [re, rep] of POLICY_REPLACEMENTS) {
+          html = html.replace(re, rep);
+        }
       }
 
       // Sync shared lang auto-detect, shared CSS, remove header switcher, add footer EN/KO utility bar
@@ -359,9 +365,10 @@ for (const slug of APP_SLUGS) {
   }
 }
 
-// 4c. 10 Apps x 4 Privacy & Support URLs = 40 URLs
+// 4c. Privacy, Terms (where applicable) & Support URLs
 for (const slug of APP_SLUGS) {
-  for (const section of ["privacy", "support"]) {
+  const sections = TERMS_SLUGS.includes(slug) ? ["privacy", "terms", "support"] : ["privacy", "support"];
+  for (const section of sections) {
     const enUrl = `${SITE_ORIGIN}/${slug}/${section}/`;
     const koUrl = `${SITE_ORIGIN}/${slug}/ko/${section}/`;
     const alts = [
