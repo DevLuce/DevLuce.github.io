@@ -235,9 +235,9 @@ export function composeAppV3Page(slug, langKey, legacyHtml) {
   const suppHref = supportPath(slug, langKey);
   const nextHref = pagePath(nextSlug, langKey);
 
-  // Challenge fallback mount for crowngrid & zeroslip
+  // Challenge fallback mount for crowngrid
   const challengeMountHtml =
-    slug === "crowngrid" || slug === "zeroslip"
+    slug === "crowngrid"
       ? `    <div id="challenge-root" class="v3-challenge-root" aria-live="polite"></div>\n`
       : "";
 

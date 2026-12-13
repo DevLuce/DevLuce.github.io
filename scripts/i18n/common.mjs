@@ -4,7 +4,6 @@ export const TODAY = "2026-12-13";
 export const APP_SLUGS = [
   "swipeclean",
   "crowngrid",
-  "zeroslip",
   "studyblock",
   "piprelic",
   "ricoflux",

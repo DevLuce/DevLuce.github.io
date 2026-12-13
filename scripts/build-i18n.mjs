@@ -30,7 +30,7 @@ import {
 } from "./i18n/common.mjs";
 import { renderHubPage } from "./i18n/hub-data.mjs";
 import { composeAppV3Page } from "./i18n/app-v3-shell.mjs";
-import { renderCrownGrid, renderSwipeClean, renderZeroSlip } from "./i18n/apps-1.mjs";
+import { renderCrownGrid, renderSwipeClean } from "./i18n/apps-1.mjs";
 import { renderPipRelic, renderRicoFlux, renderStudyBlock } from "./i18n/apps-2.mjs";
 import { renderLoadRack, renderNeatLoop, renderPeakDeck } from "./i18n/apps-3.mjs";
 import { renderBlindSlot } from "./i18n/apps-4.mjs";
@@ -56,7 +56,6 @@ const PUBLIC_ROOT = path.join(REPO_ROOT, "firebase-hosting", "public");
 const APP_RENDERERS = {
   swipeclean: renderSwipeClean,
   crowngrid: renderCrownGrid,
-  zeroslip: renderZeroSlip,
   studyblock: renderStudyBlock,
   piprelic: renderPipRelic,
   ricoflux: renderRicoFlux,

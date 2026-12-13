@@ -33,7 +33,6 @@ const EXPECTED_APP_ADS_SHA256 = "d8ec45bf618c94d97c00c738bacc94a91a1797cb1c6929f
 const APP_SLUGS = [
   "swipeclean",
   "crowngrid",
-  "zeroslip",
   "studyblock",
   "piprelic",
   "ricoflux",
@@ -78,7 +77,6 @@ const MEDICAL_141_RE = /(\bdementia\b|\balzheimer(?:'?s)?\b|\bcognitive\s+(?:dec
 const STRICT_MEDICAL_RE = /(\bmedical\b|의학|치매\s*예방)/i;
 const GLOBAL_IAP_RE = /(\biap\b|구독|유료|프리미엄|subscription|in-app\s+purchase|paid\s+tier|\bpremium\b|앱 내 결제|인앱 결제|인앱결제|\bpro\s+(tier|plan|version|edition|upgrade|pass|membership)\b)/i;
 const STRICT_PRO_RE = /\bpro\b/i;
-const ZEROSLIP_UNIMPLEMENTED_RE = /(home\s+screen\s+widget|홈\s*화면\s*위젯|홈\s*위젯|효과음|sound\s+effects)/i;
 const AKEFUDA_4PLUS_RE = /\b(sake|alcohol|liquor|bet|gamble|wager|slot|casino|chip|cash|jackpot|gacha)\b/i;
 const NUMDRAFT_521_RE = /\b(SPI|GMAT|GRE|GSAT|SHL|SAT|PSAT|NCS)\b/i;
 const NOTEGRAND_521_RE = /(\b(?:Rhodes|Steinway|Yamaha|Fender|ABRSM|Trinity|Simply\s+Piano|Yousician|Tenuto|Flowkey|Skoove|Trill|Perfect\s+Ear|Earpeggio)\b|로즈(?!우드)|ローズ(?!ウッド))/i;
@@ -204,7 +202,7 @@ for (const f of textFiles) {
   if (SIX_LANG_PAGE_SET.has(rel) && STUDIO_PROMO_COPY_RE.test(content)) {
     errors.push(`Forbidden promo/principles copy found in firebase-hosting/public/${rel}`);
   }
-  // Free-tier apps (25 apps) and Studio Hub keep strict zero-IAP/Pro policy;
+  // Free-tier apps (24 apps) and Studio Hub keep strict zero-IAP/Pro policy;
   // Floor2D is SOP v4.0 paid/IAP flagship (Apple Standard EULA + StoreKit 2 + Data Not Collected).
   if (!rel.startsWith("floor2d/")) {
     if (GLOBAL_IAP_RE.test(content)) {
@@ -502,10 +500,6 @@ for (const file of htmlFiles) {
     errors.push(`${rel}: contains forbidden /vs/ competitor comparison path or link`);
   }
 
-  if (rel.startsWith("zeroslip/") && ZEROSLIP_UNIMPLEMENTED_RE.test(html)) {
-    errors.push(`${rel}: contains forbidden v1.0 unimplemented feature reference`);
-  }
-
   // JSON-LD parsing & schema guardrails
   const ldRegex = /<script\s+type="application\/ld\+json">([\s\S]*?)<\/script>/gi;
   let match;
@@ -555,7 +549,6 @@ for (const file of htmlFiles) {
       val.startsWith("mailto:") ||
       val.startsWith("tel:") ||
       val.startsWith("crowngrid://") ||
-      val.startsWith("zeroslip://") ||
       val.startsWith("neatloop://") ||
       val.startsWith("retrohue://") ||
       val.startsWith("blindslot://") ||
@@ -681,7 +674,6 @@ for (const jsPath of jsFiles) {
 
 for (const relJs of [
   "crowngrid/challenge.js",
-  "zeroslip/challenge.js",
   "loadrack/plate-calc.js",
   "peakdeck/peakdeck-engine.js",
   "peakdeck/peakdeck-ui.js",
@@ -728,9 +720,6 @@ for (const relJs of [
     const js = fs.readFileSync(jsPath, "utf8");
     if (relJs.endsWith("challenge.js") && (!js.includes("textContent") || !js.includes("URLSearchParams"))) {
       errors.push(`${relJs} missing URLSearchParams or safe textContent rendering`);
-    }
-    if (relJs === "zeroslip/challenge.js" && (!js.includes('"USD"') || !js.includes('"KRW"'))) {
-      errors.push(`${relJs} missing strict USD/KRW currency whitelist`);
     }
   }
 }

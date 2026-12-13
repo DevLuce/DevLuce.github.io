@@ -228,14 +228,6 @@ const SOURCES = {
       "design-polish/after/studyblock/05-share-poster.png",
     ],
   },
-  zeroslip: {
-    hasTool: false,
-    screens: [
-      "design-polish/after/zeroslip/01-home-light.png",
-      "design-polish/after/zeroslip/03-core-play.png",
-      "design-polish/after/zeroslip/05-share-poster.png",
-    ],
-  },
   crowngrid: {
     hasTool: false,
     screens: [

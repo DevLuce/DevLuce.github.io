@@ -696,29 +696,6 @@
     ],
     "thumb": null
   },
-  "zeroslip": {
-    "screens": [
-      {
-        "src": "/assets/screens/zeroslip-s1.webp",
-        "width": 460,
-        "height": 996,
-        "bytes": 24058
-      },
-      {
-        "src": "/assets/screens/zeroslip-s2.webp",
-        "width": 460,
-        "height": 996,
-        "bytes": 24950
-      },
-      {
-        "src": "/assets/screens/zeroslip-s3.webp",
-        "width": 460,
-        "height": 818,
-        "bytes": 15838
-      }
-    ],
-    "thumb": null
-  },
   "crowngrid": {
     "screens": [
       {
