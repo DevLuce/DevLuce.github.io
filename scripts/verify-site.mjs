@@ -808,8 +808,155 @@ for (const legacyPage of [
   }
 }
 
+// 8. Deep link .well-known & firebase.json verification
+const DEEPLINK_APPS = [
+  { slug: "crowngrid", pkg: "com.devluce.crowngrid", appId: "79Q32HWWTW.com.devluce.crowngrid" },
+  { slug: "loadrack", pkg: "com.devluce.loadrack", appId: "79Q32HWWTW.com.devluce.loadrack" },
+  { slug: "blindslot", pkg: "com.devluce.blindslot", appId: "79Q32HWWTW.com.devluce.blindslot" },
+];
+const SHA256_COLON_RE = /^([0-9A-F]{2}:){31}[0-9A-F]{2}$/;
+
+// 8-1. assetlinks.json validation
+const assetlinksPath = path.join(ROOT, ".well-known", "assetlinks.json");
+let assetlinksFpCount = 0;
+if (!fs.existsSync(assetlinksPath)) {
+  errors.push("Missing firebase-hosting/public/.well-known/assetlinks.json");
+} else {
+  try {
+    const assetlinks = JSON.parse(fs.readFileSync(assetlinksPath, "utf8"));
+    if (!Array.isArray(assetlinks)) {
+      errors.push("assetlinks.json root must be a JSON array");
+    } else {
+      const seenPkgs = new Set();
+      const globalFps = new Set();
+      for (const entry of assetlinks) {
+        const pkg = entry?.target?.package_name;
+        const rels = Array.isArray(entry?.relation) ? entry.relation : [];
+        const fps = entry?.target?.sha256_cert_fingerprints;
+        if (entry?.target?.namespace !== "android_app" || !pkg) {
+          errors.push("assetlinks.json entry missing android_app target or package_name");
+          continue;
+        }
+        if (!rels.includes("delegate_permission/common.handle_all_urls")) {
+          errors.push(`assetlinks.json ${pkg} missing delegate_permission/common.handle_all_urls relation`);
+        }
+        if (seenPkgs.has(pkg)) {
+          errors.push(`assetlinks.json duplicate package_name: ${pkg}`);
+        }
+        seenPkgs.add(pkg);
+        if (!Array.isArray(fps) || fps.length === 0) {
+          errors.push(`assetlinks.json ${pkg} missing sha256_cert_fingerprints`);
+        } else {
+          const pkgFps = new Set();
+          for (const fp of fps) {
+            assetlinksFpCount++;
+            if (typeof fp !== "string" || !SHA256_COLON_RE.test(fp)) {
+              errors.push(`assetlinks.json ${pkg} invalid SHA-256 fingerprint format: ${fp}`);
+            }
+            if (pkgFps.has(fp) || globalFps.has(fp)) {
+              errors.push(`assetlinks.json duplicate SHA-256 fingerprint: ${fp}`);
+            }
+            pkgFps.add(fp);
+            globalFps.add(fp);
+          }
+        }
+      }
+      for (const app of DEEPLINK_APPS) {
+        if (!seenPkgs.has(app.pkg)) {
+          errors.push(`assetlinks.json missing required package: ${app.pkg}`);
+        }
+      }
+    }
+  } catch (e) {
+    errors.push(`assetlinks.json invalid JSON: ${e.message}`);
+  }
+}
+
+// 8-2. apple-app-site-association validation (UTF-8 without BOM, Team ID 79Q32HWWTW, exclude rules)
+const aasaPath = path.join(ROOT, ".well-known", "apple-app-site-association");
+if (!fs.existsSync(aasaPath)) {
+  errors.push("Missing firebase-hosting/public/.well-known/apple-app-site-association");
+} else {
+  const aasaBuf = fs.readFileSync(aasaPath);
+  if (aasaBuf.length >= 3 && aasaBuf[0] === 0xef && aasaBuf[1] === 0xbb && aasaBuf[2] === 0xbf) {
+    errors.push("apple-app-site-association must be UTF-8 without BOM");
+  }
+  try {
+    const aasa = JSON.parse(aasaBuf.toString("utf8"));
+    const details = aasa?.applinks?.details;
+    if (!Array.isArray(details)) {
+      errors.push("apple-app-site-association missing applinks.details array");
+    } else {
+      for (const app of DEEPLINK_APPS) {
+        const detail = details.find(
+          (d) => (Array.isArray(d?.appIDs) && d.appIDs.includes(app.appId)) || d?.appID === app.appId
+        );
+        if (!detail) {
+          errors.push(`apple-app-site-association missing appID: ${app.appId}`);
+          continue;
+        }
+        const comps = Array.isArray(detail.components) ? detail.components : [];
+        const excludedPaths = comps
+          .filter((c) => c && c.exclude === true && typeof c["/"] === "string")
+          .map((c) => c["/"]);
+        for (const reqExclude of [
+          `/${app.slug}/privacy`,
+          `/${app.slug}/support`,
+          `/${app.slug}/*/privacy`,
+          `/${app.slug}/*/support`,
+        ]) {
+          if (!excludedPaths.some((p) => p.startsWith(reqExclude))) {
+            errors.push(
+              `apple-app-site-association ${app.appId} missing exclude:true rule for ${reqExclude}*`
+            );
+          }
+        }
+      }
+    }
+  } catch (e) {
+    errors.push(`apple-app-site-association invalid JSON: ${e.message}`);
+  }
+}
+
+// 8-3. firebase.json Content-Type: application/json header & zero-redirect check for .well-known
+const firebaseJsonPath = path.join(REPO_ROOT, "firebase.json");
+if (!fs.existsSync(firebaseJsonPath)) {
+  errors.push("Missing root firebase.json");
+} else {
+  try {
+    const fbCfg = JSON.parse(fs.readFileSync(firebaseJsonPath, "utf8"));
+    const headerRules = Array.isArray(fbCfg?.hosting?.headers) ? fbCfg.hosting.headers : [];
+    for (const wellKnownSrc of [
+      "/.well-known/assetlinks.json",
+      "/.well-known/apple-app-site-association",
+    ]) {
+      const rule = headerRules.find((r) => r?.source === wellKnownSrc);
+      const hasJsonContentType =
+        Array.isArray(rule?.headers) &&
+        rule.headers.some(
+          (h) =>
+            typeof h?.key === "string" &&
+            h.key.toLowerCase() === "content-type" &&
+            typeof h?.value === "string" &&
+            h.value.toLowerCase().includes("application/json")
+        );
+      if (!hasJsonContentType) {
+        errors.push(`firebase.json missing Content-Type: application/json header for ${wellKnownSrc}`);
+      }
+    }
+    if (Array.isArray(fbCfg?.hosting?.redirects) && fbCfg.hosting.redirects.length > 0) {
+      errors.push("firebase.json must keep 0 redirects (AASA fails on HTTP 301/302 redirects)");
+    }
+    if (Array.isArray(fbCfg?.hosting?.rewrites) && fbCfg.hosting.rewrites.length > 0) {
+      errors.push("firebase.json must keep 0 rewrites");
+    }
+  } catch (e) {
+    errors.push(`firebase.json invalid JSON: ${e.message}`);
+  }
+}
+
 console.log(
-  `Checked ${htmlFiles.length} HTML pages, ${jsonLdCount} JSON-LD blocks, ${imgCount} <img> tags, ${locSet.size}/${locTotal} sitemap <loc> entries, ${jsFiles.length} JS files, ${webpFiles.length} WebP screenshots, app-ads.txt SHA-256 OK.`
+  `Checked ${htmlFiles.length} HTML pages, ${jsonLdCount} JSON-LD blocks, ${imgCount} <img> tags, ${locSet.size}/${locTotal} sitemap <loc> entries, ${jsFiles.length} JS files, ${webpFiles.length} WebP screenshots, ${assetlinksFpCount} assetlinks SHA-256 fingerprints, AASA + firebase.json headers, app-ads.txt SHA-256 OK.`
 );
 if (warnings.length) {
   console.warn("Warnings:\n- " + warnings.join("\n- "));

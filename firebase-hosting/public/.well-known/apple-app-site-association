@@ -1,0 +1,38 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["79Q32HWWTW.com.devluce.crowngrid"],
+        "components": [
+          { "/": "/crowngrid/privacy*", "exclude": true },
+          { "/": "/crowngrid/support*", "exclude": true },
+          { "/": "/crowngrid/*/privacy*", "exclude": true },
+          { "/": "/crowngrid/*/support*", "exclude": true },
+          { "/": "/crowngrid/*", "?": { "d": "?*", "t": "?*" } },
+          { "/": "/crowngrid", "?": { "d": "?*", "t": "?*" } }
+        ]
+      },
+      {
+        "appIDs": ["79Q32HWWTW.com.devluce.loadrack"],
+        "components": [
+          { "/": "/loadrack/privacy*", "exclude": true },
+          { "/": "/loadrack/support*", "exclude": true },
+          { "/": "/loadrack/*/privacy*", "exclude": true },
+          { "/": "/loadrack/*/support*", "exclude": true },
+          { "/": "/loadrack/routine*" }
+        ]
+      },
+      {
+        "appIDs": ["79Q32HWWTW.com.devluce.blindslot"],
+        "components": [
+          { "/": "/blindslot/privacy*", "exclude": true },
+          { "/": "/blindslot/support*", "exclude": true },
+          { "/": "/blindslot/*/privacy*", "exclude": true },
+          { "/": "/blindslot/*/support*", "exclude": true },
+          { "/": "/blindslot/*", "?": { "d": "?*" } },
+          { "/": "/blindslot", "?": { "d": "?*" } }
+        ]
+      }
+    ]
+  }
+}
