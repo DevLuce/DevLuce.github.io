@@ -1,4 +1,44 @@
 {
+  "invopdf": {
+    "screens": [
+      {
+        "src": "/assets/screens/invopdf-s1.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 28080
+      },
+      {
+        "src": "/assets/screens/invopdf-s2.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 22258
+      },
+      {
+        "src": "/assets/screens/invopdf-s3.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 14510
+      },
+      {
+        "src": "/assets/screens/invopdf-s4.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 21292
+      },
+      {
+        "src": "/assets/screens/invopdf-s5.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 26660
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/invopdf-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 9354
+    }
+  },
   "floor2d": {
     "screens": [
       {

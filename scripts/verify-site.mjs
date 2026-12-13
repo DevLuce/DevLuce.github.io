@@ -56,9 +56,10 @@ const APP_SLUGS = [
   "cutlo",
   "pokbi",
   "floor2d",
+  "invopdf",
 ];
 
-const TERMS_SLUGS = ["floor2d"];
+const TERMS_SLUGS = ["floor2d", "invopdf"];
 
 const LANG_SEGS = [
   { seg: "", htmlLang: "en", hreflang: "en" },
@@ -91,6 +92,9 @@ const CUTLO_521_RE = /\b(?:Photoroom|Remove\.bg|Canva|Photoshop|Picsart|Lightroo
 const POKBI_521_RE = /(\b(?:Tamagotchi|Pixel\s+Pals|Widgetable|Neko\s+Atsume|Pou)\b|다마고치|たまごっち|ねこあつめ)/i;
 const FLOOR2D_521_RE = /(\b(?:Planner\s*5D|magicplan|Keyplan\s*3D|RoomSketcher|Floor\s+Plan\s+Creator|Live\s+Home\s+3D|Roomle|CubiCasa|Morpholio|Polycam|AutoCAD|SketchUp|Homestyler|RoomScan|Sweet\s+Home\s+3D|IKEA)\b|間取りTouch|오늘의집)/i;
 const FLOOR2D_PROMO_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|免費|할인|\bdiscount\b|\bsale\b|구독\s*없음|무료\s*체험)/i;
+const INVOPDF_521_RE = /(\b(?:Invoice\s+Simple|Invoice2go|Billdu|Bookipi|Tiny\s+Invoice|Wave\s+Invoicing|Zoho\s+Invoice|FreshBooks|Square\s+Invoices|QuickBooks|Xero|sevdesk|Paywork)\b|페이워크)/i;
+const INVOPDF_PROMO_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|免費|구독\s*없음|무료\s*체험)/i;
+const INVOPDF_EXT_FONT_RE = /(fonts\.googleapis\.com|fonts\.gstatic\.com|cdn\.jsdelivr\.net)/i;
 const STUDIO_PROMO_COPY_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|免費|구독\s*없음|엔지니어링\s*원칙|공예|정직한|만듦새|#principles)/i;
 const XSS_RE = /innerHTML|outerHTML|insertAdjacentHTML|document\.write/i;
 
@@ -199,12 +203,21 @@ for (const f of textFiles) {
   if (rel.startsWith("floor2d/") && FLOOR2D_PROMO_RE.test(content)) {
     errors.push(`Forbidden promo/discount/free wording found in firebase-hosting/public/${rel}`);
   }
+  if ((rel.startsWith("invopdf/") || HUB_PAGES.includes(rel)) && INVOPDF_521_RE.test(content)) {
+    errors.push(`Forbidden InvoPDF competitor trademark found in firebase-hosting/public/${rel}`);
+  }
+  if (rel.startsWith("invopdf/") && INVOPDF_PROMO_RE.test(content)) {
+    errors.push(`Forbidden promo/free wording found in firebase-hosting/public/${rel}`);
+  }
+  if (rel.startsWith("invopdf/") && INVOPDF_EXT_FONT_RE.test(content)) {
+    errors.push(`Forbidden external CDN font reference found in firebase-hosting/public/${rel}`);
+  }
   if (SIX_LANG_PAGE_SET.has(rel) && STUDIO_PROMO_COPY_RE.test(content)) {
     errors.push(`Forbidden promo/principles copy found in firebase-hosting/public/${rel}`);
   }
   // Free-tier apps (24 apps) and Studio Hub keep strict zero-IAP/Pro policy;
-  // Floor2D is SOP v4.0 paid/IAP flagship (Apple Standard EULA + StoreKit 2 + Data Not Collected).
-  if (!rel.startsWith("floor2d/")) {
+  // Floor2D & InvoPDF are SOP v4.0 paid/IAP flagships (Data Not Collected + /terms/).
+  if (!rel.startsWith("floor2d/") && !rel.startsWith("invopdf/")) {
     if (GLOBAL_IAP_RE.test(content)) {
       errors.push(`Forbidden IAP/subscription/paid/premium phrase found in firebase-hosting/public/${rel}`);
     }
@@ -567,6 +580,7 @@ for (const file of htmlFiles) {
       val.startsWith("cutlo://") ||
       val.startsWith("pokbi://") ||
       val.startsWith("floor2d://") ||
+      val.startsWith("invopdf://") ||
       val.startsWith("#")
     ) {
       continue;
@@ -712,6 +726,8 @@ for (const relJs of [
   "pokbi/pokbi-ui.js",
   "floor2d/floor2d-engine.js",
   "floor2d/floor2d-ui.js",
+  "invopdf/invopdf-engine.js",
+  "invopdf/invopdf-ui.js",
 ]) {
   const jsPath = path.join(ROOT, relJs);
   if (!fs.existsSync(jsPath)) {
@@ -735,7 +751,7 @@ if (!ghIndex.includes('<link rel="canonical" href="https://devluce.github.io/">'
 if (!ghIndex.includes("https://apps.apple.com/kr/app/id6799967025")) {
   errors.push("Root index.html missing Today Mound App Store URL");
 }
-if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|clovri|celrik|krimpo|kogvel|cutlo|pokbi|floor2d|FAQPage)/i.test(ghIndex)) {
+if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|clovri|celrik|krimpo|kogvel|cutlo|pokbi|floor2d|invopdf|FAQPage)/i.test(ghIndex)) {
   errors.push("Root index.html must not expose factory/legacy app slugs or FAQPage");
 }
 const ghRobots = fs.readFileSync(path.join(REPO_ROOT, "robots.txt"), "utf8").trim();
@@ -758,7 +774,7 @@ if (!fs.existsSync(ghSitemapPath)) {
   if (!ghSitemap.includes("<loc>https://devluce.github.io/</loc>")) {
     errors.push("Root sitemap.xml missing https://devluce.github.io/");
   }
-  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|clovri|celrik|krimpo|kogvel|cutlo|pokbi|floor2d)/i.test(ghSitemap)) {
+  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|clovri|celrik|krimpo|kogvel|cutlo|pokbi|floor2d|invopdf)/i.test(ghSitemap)) {
     errors.push("Root sitemap.xml must not include legacy or factory app paths");
   }
 }

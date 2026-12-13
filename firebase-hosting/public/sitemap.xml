@@ -2030,6 +2030,84 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://devluce-studio.web.app/invopdf/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/invopdf/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/invopdf/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/invopdf/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/invopdf/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/invopdf/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/invopdf/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/invopdf/" />
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/invopdf/ko/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/invopdf/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/invopdf/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/invopdf/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/invopdf/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/invopdf/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/invopdf/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/invopdf/" />
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/invopdf/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/invopdf/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/invopdf/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/invopdf/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/invopdf/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/invopdf/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/invopdf/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/invopdf/" />
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/invopdf/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/invopdf/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/invopdf/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/invopdf/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/invopdf/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/invopdf/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/invopdf/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/invopdf/" />
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/invopdf/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/invopdf/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/invopdf/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/invopdf/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/invopdf/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/invopdf/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/invopdf/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/invopdf/" />
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/invopdf/zh-hant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/invopdf/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/invopdf/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/invopdf/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/invopdf/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/invopdf/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/invopdf/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/invopdf/" />
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://devluce-studio.web.app/swipeclean/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/swipeclean/privacy/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/swipeclean/ko/privacy/" />
@@ -2943,6 +3021,60 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/floor2d/support/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/floor2d/ko/support/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/floor2d/support/" />
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/invopdf/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/invopdf/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/invopdf/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/invopdf/privacy/" />
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/invopdf/ko/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/invopdf/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/invopdf/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/invopdf/privacy/" />
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/invopdf/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/invopdf/terms/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/invopdf/ko/terms/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/invopdf/terms/" />
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/invopdf/ko/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/invopdf/terms/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/invopdf/ko/terms/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/invopdf/terms/" />
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/invopdf/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/invopdf/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/invopdf/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/invopdf/support/" />
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/invopdf/ko/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/invopdf/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/invopdf/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/invopdf/support/" />
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

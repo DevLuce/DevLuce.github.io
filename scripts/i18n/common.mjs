@@ -27,9 +27,10 @@ export const APP_SLUGS = [
   "cutlo",
   "pokbi",
   "floor2d",
+  "invopdf",
 ];
 
-export const TERMS_SLUGS = ["floor2d"];
+export const TERMS_SLUGS = ["floor2d", "invopdf"];
 
 export const LANGS = [
   { key: "en", htmlLang: "en", hreflang: "en", ogLocale: "en_US", label: "EN", nativeName: "English", pathSeg: "" },

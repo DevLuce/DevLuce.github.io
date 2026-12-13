@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>InvoPDF — 免登入離線報價單・請款單 PDF 產生器</title>
+  <meta name="description" content="免註冊直接在瀏覽器建立含8碼統編與5%營業稅的A4報價單、請款單與收據PDF。支援 iOS 與 Android 離線向量簽名與工時計費。" />
+  <meta name="theme-color" content="#F7F7F5" />
+  <link rel="canonical" href="https://devluce-studio.web.app/invopdf/zh-hant/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/invopdf/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/invopdf/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/invopdf/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/invopdf/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/invopdf/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/invopdf/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/invopdf/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="InvoPDF — 免登入離線報價單・請款單 PDF 產生器" />
+  <meta property="og:description" content="零位元組上傳 — 內建台灣 8 碼統一編號、營業稅 5%（外加／內含／免稅）與 6 國稅率預設，在瀏覽器 30 秒產生無浮水印 A4／Letter PDF。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/invopdf/zh-hant/" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/invopdf.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="InvoPDF — 免登入離線報價單・請款單 PDF 產生器" />
+  <meta name="twitter:description" content="免註冊直接在瀏覽器建立含8碼統編與5%營業稅的A4報價單、請款單與收據PDF。支援 iOS 與 Android 離線向量簽名與工時計費。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/invopdf.png" />
+  <link rel="stylesheet" href="/invopdf/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/invopdf/#app",
+      "name": "InvoPDF：報價單・請款單・估價單",
+      "alternateName": "InvoPDF: Invoice & Estimate",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Invoicing & Billing",
+      "operatingSystem": "iOS 17.0+, Android 10+",
+      "softwareVersion": "1.0.0",
+      "url": "https://devluce-studio.web.app/invopdf/zh-hant/",
+      "image": "https://devluce-studio.web.app/assets/icons/invopdf.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Starter Access",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "InvoPDF Pro Monthly",
+          "price": "5.99",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "InvoPDF Pro Annual",
+          "price": "24.99",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "InvoPDF Pro Lifetime",
+          "price": "39.99",
+          "priceCurrency": "USD"
+        }
+      ],
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "InvoPDF（com.devluce.invopdf）是支援 iOS 與 Android 的全離線 PDF 報價單、請款單、收據與工時計費工具。免帳號、零廣告與零追蹤（Apple Data Not Collected、Google Play 不收集資料），內建台灣 8 碼統一編號與 5% 營業稅等 6 國稅制與 15 種貨幣整數計算、向量簽名、背景工時計時器與本機 JSON 完整備份。"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/invopdf/#webtool",
+      "name": "InvoPDF 瀏覽器 30 秒 6 國稅率本機 PDF 報價單與請款單產生器",
+      "url": "https://devluce-studio.web.app/invopdf/zh-hant/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "featureList": [
+        "100% browser-local PDF invoice, estimate, and receipt builder with 0 bytes uploaded",
+        "Exact integer minor-unit and basis-points arithmetic across 6 country tax presets (US, KR, JP, DE, ES, TW) and 15 currencies",
+        "Supports KR 10% VAT modes, JP T+13 Qualified Invoice 10%/8% split subtotals, DE §19 UStG small-business toggle, ES IVA/IRPF, and TW 5% Business Tax",
+        "3 editorial templates (Classic Ledger, Oxblood Seal, Executive Carbon) with clean A4/Letter @media print PDF output and local JSON export"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "DevLuce Studio",
+          "item": "https://devluce-studio.web.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "InvoPDF",
+          "item": "https://devluce-studio.web.app/invopdf/zh-hant/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="invopdf">
+  <a class="skip-link" href="#main">跳至主要內容</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/zh-hant/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/invopdf-192.png" alt="" width="192" height="192" />
+          <span>InvoPDF</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="InvoPDF navigation">
+        <a class="v3-nav__link" href="#workbench-tool">網頁工具</a>
+        <a class="v3-nav__link" href="#screens">實機畫面</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">核心亮點</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/invopdf/support/">支援</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="invopdf">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/invopdf-192.png" alt="InvoPDF app icon" width="192" height="192" fetchpriority="high" />
+          <h1>InvoPDF</h1>
+          <p class="v3-app-hero__lead">免註冊、全離線 30 秒在 iOS 與 Android 建立 A4／Letter 報價單、請款單與收據 PDF。內建台灣 8 碼統編與 5% 營業稅、6 國稅制、向量簽名與工時計費。</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">開啟網頁工具</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/invopdf/support/">TestFlight 與支援</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 國語言</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/invopdf-s1.webp" alt="InvoPDF main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">瀏覽器互動工具</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<div id="invopdf-tool" class="inv-shell" data-lang="zh-hant" data-default-country="TW" data-ready="false">
+          <div class="inv-head">
+            <div class="inv-head__info">
+              <div class="inv-head__top">
+                <h3 class="inv-head__title">瀏覽器 30 秒 6 國稅率本機 PDF 報價單・請款單產生器</h3>
+                <span class="inv-pill inv-pill--local">零位元組上傳</span>
+                <span class="inv-pill inv-pill--tax">6 國稅率・整數精準運算</span>
+              </div>
+              <p class="inv-head__sub">內建台灣 8 碼統一編號與 5% 營業稅（外加／內含／免稅）及美、韓、日、德、西稅制預設，即時整數試算並從瀏覽器直接列印無浮水印 A4／Letter PDF。</p>
+            </div>
+            <div class="inv-head__actions">
+              <button type="button" class="inv-btn inv-btn--sm" data-role="json-btn">儲存本機 JSON</button>
+              <button type="button" class="inv-btn inv-btn--sm" data-role="reset-btn">還原範例</button>
+            </div>
+          </div>
+
+          <div class="inv-toolbar">
+            <div class="inv-seg-group" role="group" aria-label="Document type">
+              <button type="button" class="inv-seg inv-seg--seal" data-doctype="invoice" aria-pressed="true">請款單</button>
+              <button type="button" class="inv-seg inv-seg--seal" data-doctype="estimate" aria-pressed="false">報價單</button>
+              <button type="button" class="inv-seg inv-seg--seal" data-doctype="receipt" aria-pressed="false">收據</button>
+            </div>
+
+            <div class="inv-seg-group" role="group" aria-label="6-Country tax preset">
+              <button type="button" class="inv-seg" data-country="US" aria-pressed="false">US · 8.25%</button>
+              <button type="button" class="inv-seg" data-country="KR" aria-pressed="false">KR · 10%</button>
+              <button type="button" class="inv-seg" data-country="JP" aria-pressed="false">JP · 10%/8%</button>
+              <button type="button" class="inv-seg" data-country="DE" aria-pressed="false">DE · §19</button>
+              <button type="button" class="inv-seg" data-country="ES" aria-pressed="false">ES · IVA</button>
+              <button type="button" class="inv-seg" data-country="TW" aria-pressed="false">TW · 5%</button>
+            </div>
+
+            <div class="inv-seg-group" role="group" aria-label="Editorial template">
+              <button type="button" class="inv-seg" data-template="classic" aria-pressed="true">經典帳本</button>
+              <button type="button" class="inv-seg" data-template="oxblood" aria-pressed="false">絳紅印記</button>
+              <button type="button" class="inv-seg" data-template="carbon" aria-pressed="false">曜黑商務</button>
+            </div>
+          </div>
+
+          <div class="inv-split">
+            <div class="inv-editor">
+              <div class="inv-card">
+                <div class="inv-card__title"><span>單據編號與版面</span></div>
+                <div class="inv-grid-3">
+                  <div class="inv-field">
+                    <label for="inv-doc-number">單據編號</label>
+                    <input id="inv-doc-number" class="inv-input tabular" type="text" data-role="doc-number" />
+                  </div>
+                  <div class="inv-field">
+                    <label for="inv-issue-date">開立日期</label>
+                    <input id="inv-issue-date" class="inv-input tabular" type="date" data-role="issue-date" />
+                  </div>
+                  <div class="inv-field">
+                    <label for="inv-due-date">到期日</label>
+                    <input id="inv-due-date" class="inv-input tabular" type="date" data-role="due-date" />
+                  </div>
+                </div>
+                <div class="inv-grid-3" style="margin-top:10px;">
+                  <div class="inv-field">
+                    <label for="inv-currency">幣別（15 種）</label>
+                    <select id="inv-currency" class="inv-select tabular" data-role="currency"></select>
+                  </div>
+                  <div class="inv-field">
+                    <label for="inv-paper">紙張規格</label>
+                    <select id="inv-paper" class="inv-select tabular" data-role="paper">
+                      <option value="a4">A4 (210 × 297 mm)</option>
+                      <option value="letter">US Letter (8.5 × 11 in)</option>
+                    </select>
+                  </div>
+                  <div class="inv-field">
+                    <label for="inv-discount">折讓 (%)</label>
+                    <input id="inv-discount" class="inv-input tabular" type="number" min="0" max="100" step="0.5" value="0" data-role="discount-pct" />
+                  </div>
+                </div>
+              </div>
+
+              <div class="inv-card">
+                <div class="inv-card__title"><span>開立商號與客戶</span></div>
+                <div class="inv-grid-2">
+                  <div class="inv-field">
+                    <label for="inv-issuer-name">商號名稱 / 姓名</label>
+                    <input id="inv-issuer-name" class="inv-input" type="text" data-role="issuer-name" />
+                  </div>
+                  <div class="inv-field">
+                    <label for="inv-issuer-tax" data-role="issuer-tax-label">Tax ID</label>
+                    <input id="inv-issuer-tax" class="inv-input tabular" type="text" data-role="issuer-tax-id" />
+                  </div>
+                  <div class="inv-field">
+                    <label for="inv-client-name">客戶名稱</label>
+                    <input id="inv-client-name" class="inv-input" type="text" data-role="client-name" />
+                  </div>
+                  <div class="inv-field">
+                    <label for="inv-client-tax" data-role="client-tax-label">Client Tax ID</label>
+                    <input id="inv-client-tax" class="inv-input tabular" type="text" data-role="client-tax-id" />
+                  </div>
+                </div>
+              </div>
+
+              <div class="inv-card">
+                <div class="inv-card__title"><span>稅率預設與計稅方式</span></div>
+                <div class="inv-tax-row" data-role="tax-controls"></div>
+              </div>
+
+              <div class="inv-card">
+                <div class="inv-card__title">
+                  <span>明細項目（整數運算）</span>
+                  <button type="button" class="inv-btn inv-btn--sm inv-btn--carbon" data-role="add-item-btn">+ 新增項目</button>
+                </div>
+                <div class="inv-items-list" data-role="items-list"></div>
+              </div>
+
+              <div class="inv-card">
+                <div class="inv-card__title"><span>匯款帳號與備註</span></div>
+                <textarea class="inv-textarea" rows="2" data-role="notes" aria-label="匯款帳號與備註"></textarea>
+              </div>
+            </div>
+
+            <div class="inv-preview-col">
+              <div class="inv-sheet-wrap">
+                <div id="invopdf-print-sheet" class="inv-sheet" data-template="classic" data-paper="a4">
+                  <div class="inv-sheet__spine" aria-hidden="true"></div>
+                  <div class="inv-sheet__header">
+                    <div>
+                      <div class="inv-sheet__issuer-name" data-role="sheet-issuer-name">Northpress Design Studio</div>
+                      <div class="inv-sheet__issuer-meta" data-role="sheet-issuer-tax"></div>
+                    </div>
+                    <div class="inv-sheet__doc-meta">
+                      <div class="inv-sheet__doc-type" data-role="sheet-doc-type">請款單</div>
+                      <div class="inv-sheet__doc-num" data-role="sheet-doc-num">INV-2026-001</div>
+                      <span class="inv-sheet__seal" data-role="sheet-seal">VERIFIED LEDGER</span>
+                    </div>
+                  </div>
+                  <div class="inv-sheet__body">
+                    <div class="inv-sheet__parties">
+                      <div>
+                        <div class="inv-sheet__kicker" data-role="sheet-billto-kicker">Bill To</div>
+                        <div class="inv-sheet__client-name" data-role="sheet-client-name">Harbor &amp; Co. Architecture</div>
+                        <div class="inv-sheet__client-id" data-role="sheet-client-tax"></div>
+                      </div>
+                      <div class="inv-sheet__dates">
+                        <div><span data-role="sheet-issue-label">Issued</span><strong data-role="sheet-issue-val">2026-12-13</strong></div>
+                        <div><span data-role="sheet-due-label">Due</span><strong data-role="sheet-due-val">2026-12-27</strong></div>
+                      </div>
+                    </div>
+
+                    <table class="inv-table">
+                      <thead>
+                        <tr>
+                          <th>項目說明</th>
+                          <th class="is-num">數量</th>
+                          <th class="is-num">單價</th>
+                          <th class="is-num">金額</th>
+                        </tr>
+                      </thead>
+                      <tbody data-role="sheet-tbody"></tbody>
+                    </table>
+
+                    <div class="inv-totals" data-role="sheet-totals"></div>
+                    <div class="inv-sheet__legal-note" data-role="sheet-legal-note" hidden></div>
+                    <div class="inv-sheet__notes" data-role="sheet-notes"></div>
+
+                    <div class="inv-sheet__foot">
+                      <span data-role="sheet-foot-text"></span>
+                      <span class="inv-sheet__sig" data-role="sheet-sig-text"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="inv-preview-actions">
+                <button type="button" class="inv-btn inv-btn--primary" data-role="print-btn">列印 / 儲存 PDF</button>
+                <button type="button" class="inv-btn" data-role="json-btn-alt">儲存本機 JSON</button>
+              </div>
+              <p class="inv-disclaimer">InvoPDF 為離線商務文件製作輔助工具，不提供稅務或會計專業諮詢，亦不代為向稅務機關申報官方電子發票。</p>
+            </div>
+          </div>
+
+          <div class="inv-bridge">
+            <p class="inv-bridge__copy">下載 iOS 與 Android 版 InvoPDF，即可離線儲存客戶與常用項目、手寫向量簽名、專案工時碼表一鍵轉請款明細，並享 8 款專業範本與年度 CSV／PDF 帳本報表。</p>
+            <div class="inv-bridge__actions">
+              <a class="inv-btn inv-btn--primary inv-btn--sm" href="/invopdf/support/">iOS 與 Android 指南</a>
+              <a class="inv-btn inv-btn--sm" href="invopdf://open">invopdf://</a>
+            </div>
+          </div>
+
+          <div class="inv-toast" data-role="toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">InvoPDF 實機畫面</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--5">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/invopdf-s1.webp" alt="InvoPDF — 一目了然掌握本月請款、未收款餘額與報價單一鍵轉請款單的主帳本畫面" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">一目了然掌握本月請款、未收款餘額與報價單一鍵轉請款單的主帳本畫面</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/invopdf-s2.webp" alt="InvoPDF — 支援 A4／Letter 即時預覽、手寫向量簽名與 8 款版面的 Print PDF 工作室" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">支援 A4／Letter 即時預覽、手寫向量簽名與 8 款版面的 Print PDF 工作室</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/invopdf-s3.webp" alt="InvoPDF — 專案背景工時碼表，一鍵將完成的工時紀錄轉入請款明細列" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">專案背景工時碼表，一鍵將完成的工時紀錄轉入請款明細列</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/invopdf-s4.webp" alt="InvoPDF — 按月、按季、按年彙整總請款、已收款、未收款與預估稅額的帳本報表" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">按月、按季、按年彙整總請款、已收款、未收款與預估稅額的帳本報表</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/invopdf-s5.webp" alt="InvoPDF — 支援本機 SQLite 儲存、15 種幣別與完整 JSON 備份的曜黑深色模式" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">支援本機 SQLite 儲存、15 種幣別與完整 JSON 備份的曜黑深色模式</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">核心功能</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>免登入即開即用・印刷級離線 PDF</h3>
+            <p>飛行模式也能流暢製作報價單、請款單與收據，內建手寫向量簽名並透過系統相片選擇器安全加入商號商標。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>台灣 5% 營業稅・6 國稅制與 15 幣別</h3>
+            <p>整數精準運算支援台灣 8 碼統編與 5% 營業稅（外加／內含／免稅）、美、韓、日（T+13 10%/8%）、德（§19 UStG）與西國稅制。</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>工時碼表一鍵計費・資料完全自主</h3>
+            <p>精準記錄專案工時並一鍵帶入請款明細，歷史單據與本機 JSON 完整備份永遠由您自主保存。</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/floor2d/zh-hant/">
+            <span class="v3-next-link__label">下一款 App</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/floor2d-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Floor2D</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/invopdf/privacy/">隱私權政策</a>
+            <a href="/invopdf/terms/">使用條款</a>
+            <a href="/invopdf/support/">支援</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>InvoPDF · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">內建 6 國稅率、向量簽名與工時碼表一鍵轉帳單的全離線 PDF 報價單與請款單工具。</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/zh-hant/">工作室首頁</a>
+          <a href="/invopdf/privacy/">隱私權政策</a>
+          <a href="/invopdf/terms/">使用條款</a>
+          <a href="/invopdf/support/">支援</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>語言</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="切換語言">
+          <a href="/invopdf/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/invopdf/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/invopdf/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/invopdf/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/invopdf/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <span class="is-active" aria-current="page" data-lang-current="zh-hant">繁體中文</span>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/invopdf/invopdf-engine.js"></script>
+  <script src="/invopdf/invopdf-ui.js"></script>
+</body>
+</html>

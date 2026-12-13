@@ -49,6 +49,7 @@ import { renderKogvel } from "./i18n/apps-16.mjs";
 import { renderCutlo } from "./i18n/apps-17.mjs";
 import { renderPokbi } from "./i18n/apps-18.mjs";
 import { renderFloor2D } from "./i18n/apps-19.mjs";
+import { renderInvoPDF } from "./i18n/apps-20.mjs";
 
 const REPO_ROOT = process.cwd();
 const PUBLIC_ROOT = path.join(REPO_ROOT, "firebase-hosting", "public");
@@ -77,6 +78,7 @@ const APP_RENDERERS = {
   cutlo: renderCutlo,
   pokbi: renderPokbi,
   floor2d: renderFloor2D,
+  invopdf: renderInvoPDF,
 };
 
 function writeHtml(relPath, html) {
@@ -299,7 +301,7 @@ for (const slug of APP_SLUGS) {
       }
 
       // Scrub legacy IAP/subscription phrases on free-tier apps (SOP v3.1/v3.2)
-      if (slug !== "floor2d") {
+      if (slug !== "floor2d" && slug !== "invopdf") {
         for (const [re, rep] of POLICY_REPLACEMENTS) {
           html = html.replace(re, rep);
         }

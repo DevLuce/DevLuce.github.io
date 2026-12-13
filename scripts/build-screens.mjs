@@ -16,6 +16,17 @@ const MANIFEST_PATH = path.join(REPO_ROOT, "scripts", "i18n", "screen-manifest.j
 const FACTORY = "/Users/devluce/.orca/bots/ceo/factory";
 
 const SOURCES = {
+  invopdf: {
+    hasTool: true,
+    thumbCropRatio: 0.075,
+    screens: [
+      "projects/202612-app-29-crossplatform-iap/captures/store-raw/ios-en-01.png",
+      "projects/202612-app-29-crossplatform-iap/captures/store-raw/ios-en-02.png",
+      "projects/202612-app-29-crossplatform-iap/captures/store-raw/ios-en-03.png",
+      "projects/202612-app-29-crossplatform-iap/captures/store-raw/ios-en-04.png",
+      "projects/202612-app-29-crossplatform-iap/captures/store-raw/ios-en-05.png",
+    ],
+  },
   floor2d: {
     hasTool: true,
     thumbCropRatio: 0.22,

@@ -32,8 +32,17 @@
 }
 
 /* ============================================================
- * 25-APP SIGNATURE PALETTE MAP (exact spec §5-1)
+ * 26-APP SIGNATURE PALETTE MAP (exact spec §5-1)
  * ============================================================ */
+[data-app-skin="invopdf"] {
+  --app-bg: #F7F7F5;
+  --app-surface: #FFFFFF;
+  --app-accent: #8B1E3F;
+  --app-accent-ink: #FFFFFF;
+  --app-ink: #141517;
+  --app-ink-muted: #52555E;
+  --app-border: rgba(20, 21, 23, 0.14);
+}
 [data-app-skin="floor2d"] {
   --app-bg: #F4F2EC;
   --app-surface: #FCFBF7;

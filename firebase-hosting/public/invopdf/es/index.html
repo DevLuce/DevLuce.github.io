@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>InvoPDF — Generador de Facturas y Presupuestos PDF</title>
+  <meta name="description" content="Crea facturas y presupuestos en PDF con IVA e IRPF directamente en tu navegador sin registro. Disponible en iOS y Android con firma y control de horas." />
+  <meta name="theme-color" content="#F7F7F5" />
+  <link rel="canonical" href="https://devluce-studio.web.app/invopdf/es/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/invopdf/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/invopdf/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/invopdf/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/invopdf/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/invopdf/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/invopdf/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/invopdf/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="InvoPDF — Generador de Facturas y Presupuestos PDF" />
+  <meta property="og:description" content="0 bytes enviados: crea facturas y presupuestos PDF en A4 o Letter con IVA 21%/10%, retención IRPF y 6 perfiles fiscales localmente en tu navegador." />
+  <meta property="og:url" content="https://devluce-studio.web.app/invopdf/es/" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/invopdf.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="InvoPDF — Generador de Facturas y Presupuestos PDF" />
+  <meta name="twitter:description" content="Crea facturas y presupuestos en PDF con IVA e IRPF directamente en tu navegador sin registro. Disponible en iOS y Android con firma y control de horas." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/invopdf.png" />
+  <link rel="stylesheet" href="/invopdf/styles.css" />
+    <link rel="stylesheet" href="/studio-shared.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "whchoi000@gmail.com",
+        "availableLanguage": [
+          "en",
+          "ko",
+          "ja",
+          "es",
+          "de",
+          "zh-Hant"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/invopdf/#app",
+      "name": "InvoPDF: Facturas y Recibos",
+      "alternateName": "InvoPDF: Invoice & Estimate",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Invoicing & Billing",
+      "operatingSystem": "iOS 17.0+, Android 10+",
+      "softwareVersion": "1.0.0",
+      "url": "https://devluce-studio.web.app/invopdf/es/",
+      "image": "https://devluce-studio.web.app/assets/icons/invopdf.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Starter Access",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "InvoPDF Pro Monthly",
+          "price": "5.99",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "InvoPDF Pro Annual",
+          "price": "24.99",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "InvoPDF Pro Lifetime",
+          "price": "39.99",
+          "priceCurrency": "USD"
+        }
+      ],
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "InvoPDF (com.devluce.invopdf) es un estudio local para crear facturas, presupuestos y recibos PDF con control de horas en iOS y Android. Sin cuentas ni SDKs de anuncios (Apple Data Not Collected, Google Play sin recopilación de datos), ofrece IVA 21%/10%, retención IRPF, 6 perfiles fiscales, 15 monedas, firma vectorial, cronómetro y copia JSON local."
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://devluce-studio.web.app/invopdf/#webtool",
+      "name": "InvoPDF Generador Web Local de Facturas y Presupuestos PDF en 30 s",
+      "url": "https://devluce-studio.web.app/invopdf/es/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "featureList": [
+        "100% browser-local PDF invoice, estimate, and receipt builder with 0 bytes uploaded",
+        "Exact integer minor-unit and basis-points arithmetic across 6 country tax presets (US, KR, JP, DE, ES, TW) and 15 currencies",
+        "Supports KR 10% VAT modes, JP T+13 Qualified Invoice 10%/8% split subtotals, DE §19 UStG small-business toggle, ES IVA/IRPF, and TW 5% Business Tax",
+        "3 editorial templates (Classic Ledger, Oxblood Seal, Executive Carbon) with clean A4/Letter @media print PDF output and local JSON export"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "DevLuce Studio",
+          "item": "https://devluce-studio.web.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "InvoPDF",
+          "item": "https://devluce-studio.web.app/invopdf/es/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="v3-app-page" data-app-skin="invopdf">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="v3-header v3-header--app">
+    <div class="v3-container v3-header__inner">
+      <div class="v3-crumb">
+        <a class="v3-crumb__hub" href="/es/">
+          <svg class="v3-brand__svg v3-crumb__mark" width="22" height="22" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="v3-crumb__sep" aria-hidden="true">/</span>
+        <span class="v3-crumb__app">
+          <img class="v3-crumb__icon" src="/assets/icons/invopdf-192.png" alt="" width="192" height="192" />
+          <span>InvoPDF</span>
+        </span>
+      </div>
+      <nav class="v3-nav" aria-label="InvoPDF navigation">
+        <a class="v3-nav__link" href="#workbench-tool">Herramienta</a>
+        <a class="v3-nav__link" href="#screens">Capturas</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="#features">Funciones</a>
+        <a class="v3-nav__link v3-nav__link--desktop" href="/invopdf/support/">Soporte</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
+    <section class="v3-app-hero v3-app-hero--light" data-app-skin="invopdf">
+      <div class="v3-container v3-app-hero__grid">
+        <div class="v3-app-hero__copy">
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/invopdf-192.png" alt="InvoPDF app icon" width="192" height="192" fetchpriority="high" />
+          <h1>InvoPDF</h1>
+          <p class="v3-app-hero__lead">Crea facturas, presupuestos y recibos PDF listos para imprimir sin registro ni conexión en iOS y Android. Incluye IVA e IRPF, 6 perfiles fiscales, firma vectorial y cronómetro.</p>
+          <div class="v3-app-hero__actions">
+            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">Probar herramienta</a>
+            <a class="v3-app-btn v3-app-btn--secondary" href="/invopdf/support/">TestFlight y soporte</a>
+          </div>
+          <p class="v3-app-hero__meta">iOS · Android · TestFlight · 6 idiomas</p>
+        </div>
+
+        <div class="v3-app-hero__stage">
+          <div class="v3-device-frame v3-device-frame--app-hero">
+            <img src="/assets/screens/invopdf-s1.webp" alt="InvoPDF main interface" width="460" height="1000" loading="eager" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAND B: FRAMED INTERACTIVE WEB WORKBENCH -->
+    <section id="workbench-tool" class="v3-workbench-section v3-workbench-section--light" aria-labelledby="workbench-tool-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="workbench-tool-heading">Herramienta interactiva web</h2>
+        </div>
+        <div class="v3-workbench-frame v3-workbench-frame--wide">
+<div id="invopdf-tool" class="inv-shell" data-lang="es" data-default-country="ES" data-ready="false">
+          <div class="inv-head">
+            <div class="inv-head__info">
+              <div class="inv-head__top">
+                <h3 class="inv-head__title">Generador Local de Facturas y Presupuestos PDF en 30 s</h3>
+                <span class="inv-pill inv-pill--local">0 BYTES ENVIADOS</span>
+                <span class="inv-pill inv-pill--tax">6 PAÍSES · IVA E IRPF</span>
+              </div>
+              <p class="inv-head__sub">Configura IVA 21%/10% y retención IRPF (-15%) o cambia entre 6 países, calcula cada línea con precisión entera exacta e imprime tu PDF A4 sin marca de agua desde el navegador.</p>
+            </div>
+            <div class="inv-head__actions">
+              <button type="button" class="inv-btn inv-btn--sm" data-role="json-btn">Guardar JSON</button>
+              <button type="button" class="inv-btn inv-btn--sm" data-role="reset-btn">Restaurar ejemplo</button>
+            </div>
+          </div>
+
+          <div class="inv-toolbar">
+            <div class="inv-seg-group" role="group" aria-label="Document type">
+              <button type="button" class="inv-seg inv-seg--seal" data-doctype="invoice" aria-pressed="true">Factura</button>
+              <button type="button" class="inv-seg inv-seg--seal" data-doctype="estimate" aria-pressed="false">Presupuesto</button>
+              <button type="button" class="inv-seg inv-seg--seal" data-doctype="receipt" aria-pressed="false">Recibo</button>
+            </div>
+
+            <div class="inv-seg-group" role="group" aria-label="6-Country tax preset">
+              <button type="button" class="inv-seg" data-country="US" aria-pressed="false">US · 8.25%</button>
+              <button type="button" class="inv-seg" data-country="KR" aria-pressed="false">KR · 10%</button>
+              <button type="button" class="inv-seg" data-country="JP" aria-pressed="false">JP · 10%/8%</button>
+              <button type="button" class="inv-seg" data-country="DE" aria-pressed="false">DE · §19</button>
+              <button type="button" class="inv-seg" data-country="ES" aria-pressed="false">ES · IVA</button>
+              <button type="button" class="inv-seg" data-country="TW" aria-pressed="false">TW · 5%</button>
+            </div>
+
+            <div class="inv-seg-group" role="group" aria-label="Editorial template">
+              <button type="button" class="inv-seg" data-template="classic" aria-pressed="true">Libro Clásico</button>
+              <button type="button" class="inv-seg" data-template="oxblood" aria-pressed="false">Sello Burdeos</button>
+              <button type="button" class="inv-seg" data-template="carbon" aria-pressed="false">Carbón Ejecutivo</button>
+            </div>
+          </div>
+
+          <div class="inv-split">
+            <div class="inv-editor">
+              <div class="inv-card">
+                <div class="inv-card__title"><span>Documento y Formato</span></div>
+                <div class="inv-grid-3">
+                  <div class="inv-field">
+                    <label for="inv-doc-number">Número</label>
+                    <input id="inv-doc-number" class="inv-input tabular" type="text" data-role="doc-number" />
+                  </div>
+                  <div class="inv-field">
+                    <label for="inv-issue-date">Fecha emisión</label>
+                    <input id="inv-issue-date" class="inv-input tabular" type="date" data-role="issue-date" />
+                  </div>
+                  <div class="inv-field">
+                    <label for="inv-due-date">Vencimiento</label>
+                    <input id="inv-due-date" class="inv-input tabular" type="date" data-role="due-date" />
+                  </div>
+                </div>
+                <div class="inv-grid-3" style="margin-top:10px;">
+                  <div class="inv-field">
+                    <label for="inv-currency">Moneda (15)</label>
+                    <select id="inv-currency" class="inv-select tabular" data-role="currency"></select>
+                  </div>
+                  <div class="inv-field">
+                    <label for="inv-paper">Tamaño papel</label>
+                    <select id="inv-paper" class="inv-select tabular" data-role="paper">
+                      <option value="a4">A4 (210 × 297 mm)</option>
+                      <option value="letter">US Letter (8.5 × 11 in)</option>
+                    </select>
+                  </div>
+                  <div class="inv-field">
+                    <label for="inv-discount">Descuento (%)</label>
+                    <input id="inv-discount" class="inv-input tabular" type="number" min="0" max="100" step="0.5" value="0" data-role="discount-pct" />
+                  </div>
+                </div>
+              </div>
+
+              <div class="inv-card">
+                <div class="inv-card__title"><span>Emisor y Cliente</span></div>
+                <div class="inv-grid-2">
+                  <div class="inv-field">
+                    <label for="inv-issuer-name">Tu empresa / Nombre</label>
+                    <input id="inv-issuer-name" class="inv-input" type="text" data-role="issuer-name" />
+                  </div>
+                  <div class="inv-field">
+                    <label for="inv-issuer-tax" data-role="issuer-tax-label">Tax ID</label>
+                    <input id="inv-issuer-tax" class="inv-input tabular" type="text" data-role="issuer-tax-id" />
+                  </div>
+                  <div class="inv-field">
+                    <label for="inv-client-name">Nombre del cliente</label>
+                    <input id="inv-client-name" class="inv-input" type="text" data-role="client-name" />
+                  </div>
+                  <div class="inv-field">
+                    <label for="inv-client-tax" data-role="client-tax-label">Client Tax ID</label>
+                    <input id="inv-client-tax" class="inv-input tabular" type="text" data-role="client-tax-id" />
+                  </div>
+                </div>
+              </div>
+
+              <div class="inv-card">
+                <div class="inv-card__title"><span>Impuestos y Retención</span></div>
+                <div class="inv-tax-row" data-role="tax-controls"></div>
+              </div>
+
+              <div class="inv-card">
+                <div class="inv-card__title">
+                  <span>Conceptos (cálculo entero)</span>
+                  <button type="button" class="inv-btn inv-btn--sm inv-btn--carbon" data-role="add-item-btn">+ Añadir línea</button>
+                </div>
+                <div class="inv-items-list" data-role="items-list"></div>
+              </div>
+
+              <div class="inv-card">
+                <div class="inv-card__title"><span>Condiciones de pago y notas</span></div>
+                <textarea class="inv-textarea" rows="2" data-role="notes" aria-label="Condiciones de pago y notas"></textarea>
+              </div>
+            </div>
+
+            <div class="inv-preview-col">
+              <div class="inv-sheet-wrap">
+                <div id="invopdf-print-sheet" class="inv-sheet" data-template="classic" data-paper="a4">
+                  <div class="inv-sheet__spine" aria-hidden="true"></div>
+                  <div class="inv-sheet__header">
+                    <div>
+                      <div class="inv-sheet__issuer-name" data-role="sheet-issuer-name">Northpress Design Studio</div>
+                      <div class="inv-sheet__issuer-meta" data-role="sheet-issuer-tax"></div>
+                    </div>
+                    <div class="inv-sheet__doc-meta">
+                      <div class="inv-sheet__doc-type" data-role="sheet-doc-type">Factura</div>
+                      <div class="inv-sheet__doc-num" data-role="sheet-doc-num">INV-2026-001</div>
+                      <span class="inv-sheet__seal" data-role="sheet-seal">VERIFIED LEDGER</span>
+                    </div>
+                  </div>
+                  <div class="inv-sheet__body">
+                    <div class="inv-sheet__parties">
+                      <div>
+                        <div class="inv-sheet__kicker" data-role="sheet-billto-kicker">Bill To</div>
+                        <div class="inv-sheet__client-name" data-role="sheet-client-name">Harbor &amp; Co. Architecture</div>
+                        <div class="inv-sheet__client-id" data-role="sheet-client-tax"></div>
+                      </div>
+                      <div class="inv-sheet__dates">
+                        <div><span data-role="sheet-issue-label">Issued</span><strong data-role="sheet-issue-val">2026-12-13</strong></div>
+                        <div><span data-role="sheet-due-label">Due</span><strong data-role="sheet-due-val">2026-12-27</strong></div>
+                      </div>
+                    </div>
+
+                    <table class="inv-table">
+                      <thead>
+                        <tr>
+                          <th>Concepto</th>
+                          <th class="is-num">Cant.</th>
+                          <th class="is-num">Precio</th>
+                          <th class="is-num">Importe</th>
+                        </tr>
+                      </thead>
+                      <tbody data-role="sheet-tbody"></tbody>
+                    </table>
+
+                    <div class="inv-totals" data-role="sheet-totals"></div>
+                    <div class="inv-sheet__legal-note" data-role="sheet-legal-note" hidden></div>
+                    <div class="inv-sheet__notes" data-role="sheet-notes"></div>
+
+                    <div class="inv-sheet__foot">
+                      <span data-role="sheet-foot-text"></span>
+                      <span class="inv-sheet__sig" data-role="sheet-sig-text"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="inv-preview-actions">
+                <button type="button" class="inv-btn inv-btn--primary" data-role="print-btn">Imprimir / Guardar PDF</button>
+                <button type="button" class="inv-btn" data-role="json-btn-alt">Guardar JSON</button>
+              </div>
+              <p class="inv-disclaimer">InvoPDF es una herramienta local para preparar documentos comerciales. No ofrece asesoramiento fiscal ni contable y no presenta facturas electrónicas ante organismos oficiales.</p>
+            </div>
+          </div>
+
+          <div class="inv-bridge">
+            <p class="inv-bridge__copy">En la app InvoPDF para iOS y Android dispones de directorio de clientes, firma electrónica vectorial, cronómetro de horas facturable en un toque, 8 plantillas e informes anuales CSV/PDF.</p>
+            <div class="inv-bridge__actions">
+              <a class="inv-btn inv-btn--primary inv-btn--sm" href="/invopdf/support/">Guía iOS y Android</a>
+              <a class="inv-btn inv-btn--sm" href="invopdf://open">invopdf://</a>
+            </div>
+          </div>
+
+          <div class="inv-toast" data-role="toast" hidden aria-live="polite"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND C: REAL-SCREEN FILMSTRIP GALLERY -->
+    <section id="screens" class="v3-screens-section" aria-labelledby="screens-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="screens-heading">Dentro de InvoPDF</h2>
+        </div>
+        <div class="v3-filmstrip v3-filmstrip--5">
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/invopdf-s1.webp" alt="InvoPDF — Panel principal con facturación mensual, cobros pendientes y paso de presupuesto a factura" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Panel principal con facturación mensual, cobros pendientes y paso de presupuesto a factura</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/invopdf-s2.webp" alt="InvoPDF — Estudio PDF con vista previa A4/Letter, firma electrónica vectorial y 8 plantillas editoriales" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Estudio PDF con vista previa A4/Letter, firma electrónica vectorial y 8 plantillas editoriales</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/invopdf-s3.webp" alt="InvoPDF — Cronómetro por proyecto en segundo plano con conversión de horas en un toque" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Cronómetro por proyecto en segundo plano con conversión de horas en un toque</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/invopdf-s4.webp" alt="InvoPDF — Informes mensuales, trimestrales y anuales de facturación, cobros e impuestos estimados" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Informes mensuales, trimestrales y anuales de facturación, cobros e impuestos estimados</figcaption>
+          </figure>
+          <figure class="v3-screen-card">
+            <div class="v3-device-frame v3-device-frame--gallery">
+              <img src="/assets/screens/invopdf-s5.webp" alt="InvoPDF — Modo oscuro Carbon Foil con SQLite local, 15 monedas y copia de seguridad JSON" width="460" height="1000" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="v3-screen-card__cap">Modo oscuro Carbon Foil con SQLite local, 15 monedas y copia de seguridad JSON</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND D: 3-COLUMN FEATURE HIGHLIGHTS + NEXT APP -->
+    <section id="features" class="v3-features-section" aria-labelledby="features-heading">
+      <div class="v3-container">
+        <div class="v3-band-head">
+          <h2 id="features-heading">Funciones clave</h2>
+        </div>
+        <div class="v3-features-grid">
+          <article class="v3-feature-col">
+            <h3>Facturas y Presupuestos PDF sin Conexión</h3>
+            <p>Emite facturas, presupuestos y recibos en A4 o Letter incluso en modo avión, con firma vectorial en pantalla y logotipo desde el selector del sistema.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>IVA, IRPF y 6 Perfiles Fiscales Exactos</h3>
+            <p>Preajustes enteros para ES (IVA 21%/10% y retención IRPF), US, KR, JP (10%/8%), DE (MwSt y §19 UStG) y TW con soporte para 15 divisas.</p>
+          </article>
+          <article class="v3-feature-col">
+            <h3>Horas Facturables y Control Local Total</h3>
+            <p>Registra horas trabajadas, conviértelas en líneas de factura con un toque y conserva siempre el historial y las copias JSON locales.</p>
+          </article>
+        </div>
+
+        <div class="v3-next-strip">
+          <a class="v3-next-link" href="/floor2d/es/">
+            <span class="v3-next-link__label">Siguiente app</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/floor2d-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>Floor2D</span>
+            </span>
+          </a>
+          <div class="v3-next-legal">
+            <a href="/invopdf/privacy/">Política de privacidad</a>
+            <a href="/invopdf/terms/">Términos</a>
+            <a href="/invopdf/support/">Soporte</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>InvoPDF · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">Estudio local de facturas, presupuestos PDF, IVA/IRPF, firma vectorial y control de horas.</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/es/">Estudio</a>
+          <a href="/invopdf/privacy/">Política de privacidad</a>
+          <a href="/invopdf/terms/">Términos</a>
+          <a href="/invopdf/support/">Soporte</a>
+          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Idioma</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="Selector de idioma">
+          <a href="/invopdf/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/invopdf/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/invopdf/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <span class="is-active" aria-current="page" data-lang-current="es">Español</span>
+          <a href="/invopdf/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <a href="/invopdf/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/invopdf/invopdf-engine.js"></script>
+  <script src="/invopdf/invopdf-ui.js"></script>
+</body>
+</html>

@@ -62,6 +62,8 @@ function extractBalancedElement(html, startRegex) {
  */
 function extractToolMarkup(slug, html) {
   switch (slug) {
+    case "invopdf":
+      return extractBalancedElement(html, /<div\s+id="invopdf-tool"[^>]*>/i);
     case "floor2d":
       return extractBalancedElement(html, /<div\s+id="floor2d-tool"[^>]*>/i);
     case "pokbi":
@@ -177,18 +179,20 @@ export function composeAppV3Page(slug, langKey, legacyHtml) {
   }
   let headInner = headMatch[1];
 
-  // Ensure Instrument Sans + JetBrains Mono are loaded cleanly for v3 chrome
-  if (!headInner.includes("Instrument+Sans")) {
-    headInner = headInner.replace(
-      /(<link rel="stylesheet" href="\/[^"]+\.css"\s*\/?>)/i,
-      `<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />\n  $1`
-    );
-  }
-  if (langKey === "ko" && !headInner.includes("pretendard")) {
-    headInner = headInner.replace(
-      /(<link rel="stylesheet" href="\/[^"]+\.css"\s*\/?>)/i,
-      `${pretendardLink("ko").trim()}\n  $1`
-    );
+  // Ensure Instrument Sans + JetBrains Mono are loaded cleanly for v3 chrome (unless app forbids external CDN fonts)
+  if (!meta.noExternalFonts) {
+    if (!headInner.includes("Instrument+Sans")) {
+      headInner = headInner.replace(
+        /(<link rel="stylesheet" href="\/[^"]+\.css"\s*\/?>)/i,
+        `<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />\n  $1`
+      );
+    }
+    if (langKey === "ko" && !headInner.includes("pretendard")) {
+      headInner = headInner.replace(
+        /(<link rel="stylesheet" href="\/[^"]+\.css"\s*\/?>)/i,
+        `${pretendardLink("ko").trim()}\n  $1`
+      );
+    }
   }
   // Ensure /studio-shared.css is present as the LAST stylesheet in <head> so v3 shell wins
   headInner = headInner.replace(/^[ \t]*<link rel="stylesheet" href="\/studio-shared\.css"\s*\/?>\r?\n?/gm, "");
