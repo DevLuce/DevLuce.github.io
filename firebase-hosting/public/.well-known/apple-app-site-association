@@ -32,6 +32,17 @@
           { "/": "/blindslot/*", "?": { "d": "?*" } },
           { "/": "/blindslot", "?": { "d": "?*" } }
         ]
+      },
+      {
+        "appIDs": ["79Q32HWWTW.com.devluce.glazesort"],
+        "components": [
+          { "/": "/glazesort/privacy*", "exclude": true },
+          { "/": "/glazesort/support*", "exclude": true },
+          { "/": "/glazesort/*/privacy*", "exclude": true },
+          { "/": "/glazesort/*/support*", "exclude": true },
+          { "/": "/glazesort/*" },
+          { "/": "/glazesort" }
+        ]
       }
     ]
   }

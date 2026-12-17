@@ -341,6 +341,7 @@ export const APP_V3_META = {
     isDark: false,
     bentoSpan: "6",
     status: "testflight",
+    supportEmail: "devluce.studio@gmail.com",
   },
   blindslot: {
     name: "BlindSlot",
@@ -2183,7 +2184,7 @@ export const APP_V3_COPY = {
       features: [
         ["Dual-Coded Glazes & Symbols", "Every color glaze pairs with a crisp embossed symbol so every bead stays distinct in any lighting or color vision."],
         ["Solver-Verified Fair Boards", "Every puzzle is solvable from move one, backed by Safe Branch Rewind if you ever box yourself into a corner."],
-        ["Calm No-Timer Pace", "Large-print controls, warm paper or deep slate themes, and a 3-board morning course with zero countdown pressure."],
+        ["Calm No-Timer Pace", "Large-print controls, Cool Mist light or Deep Mist dark themes, and a 3-board morning course with zero countdown pressure."],
       ],
     },
     ko: {

@@ -813,6 +813,7 @@ const DEEPLINK_APPS = [
   { slug: "crowngrid", pkg: "com.devluce.crowngrid", appId: "79Q32HWWTW.com.devluce.crowngrid" },
   { slug: "loadrack", pkg: "com.devluce.loadrack", appId: "79Q32HWWTW.com.devluce.loadrack" },
   { slug: "blindslot", pkg: "com.devluce.blindslot", appId: "79Q32HWWTW.com.devluce.blindslot" },
+  { slug: "glazesort", pkg: "com.devluce.glazesort", appId: "79Q32HWWTW.com.devluce.glazesort" },
 ];
 const SHA256_COLON_RE = /^([0-9A-F]{2}:){31}[0-9A-F]{2}$/;
 

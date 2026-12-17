@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>개인정보처리방침 — GlazeSort (100% 오프라인 퍼즐)</title>
-  <meta name="description" content="GlazeSort는 스테이지·데일리 인장·백업을 100% 기기 로컬에 저장하며 계정·카메라·마이크·위치 권한이 없습니다. AdMob(G)·UMP·ATT 고지." />
-  <meta name="theme-color" content="#F2EFE9" />
+  <title>개인정보처리방침 — GlazeSort</title>
+  <meta name="description" content="GlazeSort는 플레이·데일리 인장·백업을 100% 기기 로컬에 저장하며, Google AdMob(G)·UMP·ATT 및 Firebase Analytics 처리 내역을 투명하게 안내합니다." />
+  <meta name="theme-color" content="#EEF5FA" />
   <link rel="canonical" href="https://devluce-studio.web.app/glazesort/ko/privacy/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/glazesort/privacy/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/glazesort/ko/privacy/" />
@@ -31,7 +31,7 @@
       </a>
       <nav class="nav-links" aria-label="GlazeSort 탐색">
         <a href="/ko/">스튜디오 허브</a>
-        <a href="/glazesort/ko/">30초 무료 데모</a>
+        <a href="/glazesort/ko/">30초 웹 데모</a>
         <a href="/glazesort/ko/privacy/" aria-current="page">개인정보처리방침</a>
         <a href="/glazesort/ko/support/">고객지원</a>
         <button type="button" class="theme-toggle" data-role="theme-toggle" aria-label="테마 전환" aria-pressed="false">
@@ -54,39 +54,39 @@
       <article class="section">
         <h1>GlazeSort 개인정보처리방침</h1>
         <p class="lead">
-          GlazeSort(<code>com.devluce.glazesort</code>)는 회원가입과 클라우드 서버 없이 100% 기기 로컬에서 오프라인으로 동작합니다.
+          GlazeSort(<code>com.devluce.glazesort</code>)는 회원가입이나 개발사 클라우드 서버 없이 게임 플레이와 진행 기록을 100% 기기 로컬에 저장합니다. 광고 제공 및 익명 앱 분석을 위해 Google AdMob과 Firebase Analytics SDK가 정책에 따라 최소한의 기기 식별자 및 진단 정보를 처리할 수 있습니다.
         </p>
         <div class="meta-line">
-          <span>시행일: 2026년 12월 6일</span>
+          <span>개정일: 2026년 12월 17일</span>
           <span>&middot;</span>
           <span>개발사: DevLuce Studio</span>
           <span>&middot;</span>
-          <span>100% 온디바이스 로컬 저장</span>
+          <span>게임 데이터 100% 기기 로컬 저장</span>
         </div>
 
         <div class="callout callout--brass">
-          <strong>서버 전송 0바이트:</strong> 스테이지 클리어 기록, 아침 3판 데일리 스트릭, 월간 도자기 인장 캘린더, 접근성 설정, JSON 백업 파일 및 <code>devluce-studio.web.app/glazesort/</code> 30초 무료 웹 데모의 9:16 도자기 인장 PNG 생성까지 단 1바이트도 외부 서버로 업로드되지 않습니다.
+          <strong>게임 데이터 100% 온디바이스 로컬 저장:</strong> 스테이지 클리어 기록, 아침 3판 데일리 스트릭, 월간 도자기 인장 캘린더, 접근성 설정, JSON 백업 파일 및 <code>devluce-studio.web.app/glazesort/</code> 30초 웹 데모의 9:16 도자기 인장 PNG 생성은 모두 기기 내부에서만 처리되며 DevLuce Studio 서버로 전송되지 않습니다. 단, 아래 3·4항에 안내된 Google AdMob 및 Firebase Analytics SDK는 광고 송출과 익명 앱 분석을 위해 정책에 따라 최소 기기 식별자·진단 정보를 Google 서버로 암호화 전송할 수 있습니다.
         </div>
 
         <div class="prose">
           <h2>1. 최소 권한 원칙 (계정·카메라·마이크·위치·알림 권한 0건)</h2>
           <ul>
-            <li><strong>사진 보관함 저장(선택):</strong> 사용자가 9:16 도자기 인장 카드를 직접 사진첩에 저장할 때만 접근하며, 기기 외부로 전송되지 않습니다.</li>
+            <li><strong>사진 보관함 저장(선택 · 쓰기 전용):</strong> 사용자가 9:16 도자기 인장 카드를 직접 사진첩에 저장할 때만 쓰기 전용으로 접근하며(Android 10+ MediaStore 쓰기 전용 / iOS 사진 추가 전용), 기존 사진 보관함을 읽거나 외부로 전송하지 않습니다.</li>
             <li><strong>미요청 권한:</strong> 회원가입·로그인, 카메라, 마이크, 위치(GPS), 연락처, 푸시 알림, 클라우드 동기화 권한을 일절 요청하지 않습니다.</li>
           </ul>
 
-          <h2>2. 기기 내 로컬 저장 및 무료 JSON 백업</h2>
-          <p>모든 퍼즐 진행 기록, 데일리 인장, 접근성 설정(양각 문양, 큰 글씨, 다크 모드)은 기기 내부 SQLite에만 저장됩니다. 무료 JSON 백업/복원으로 직접 데이터를 옮기거나 앱 삭제를 통해 즉시 초기화할 수 있습니다.</p>
+          <h2>2. 기기 내 로컬 저장 및 JSON 백업</h2>
+          <p>모든 퍼즐 진행 기록, 데일리 인장, 접근성 설정(양각 문양, 큰 글씨, 다크 모드)은 기기 내부 SQLite에만 저장됩니다. JSON 백업/복원 기능으로 직접 데이터를 옮기거나 앱 삭제를 통해 즉시 초기화할 수 있습니다.</p>
 
           <h2>3. Google AdMob(G 등급) · UMP · ATT 고지</h2>
-          <p>GlazeSort는 결제 장벽이 없는 100% 무료 앱이며, 전체 이용가(<code>MaxAdContentRating.G</code>) 기준 Google AdMob 광고로 투명하게 운영됩니다. 활성 플레이 보드·클리어 인장·설정 화면에는 배너나 판 중간 강제 광고를 표시하지 않으며, 데일리 캘린더·도감 하단 격리 배너, 2~3판 완료 후 쿨다운 전환, 선택형 보상 도우미(+임시 도자기 접시 1칸·무제한 되돌리기·최선 1수 힌트·지난 7일 데일리 소급, 오프라인 무료 폴백)만 적용합니다.</p>
-          <p>EEA·영국·스위스 등 지역 규제가 적용되는 경우 광고 요청 전 Google UMP 동의 절차를 거치며, iOS에서는 ATT(앱 추적 투명성) 동의를 안내합니다. 설정 화면에서 언제든 동의 상태를 변경할 수 있습니다.</p>
+          <p>GlazeSort는 전체 이용가(<code>MaxAdContentRating.G</code>) 기준의 Google AdMob 광고를 탑재하고 있습니다. 활성 플레이 보드·클리어 오버레이·설정 화면에는 배너나 판 중간 강제 광고를 표시하지 않으며, 데일리 캘린더·도감 하단 격리 배너, 2~3판 완료 후 쿨다운 전환, 선택형 보상 도우미(+임시 접시 1칸·무제한 되돌리기·최선 1수 힌트·지난 7일 데일리 소급, 오프라인 폴백 지원)만 적용합니다.</p>
+          <p>광고 제공·빈도 제어·성과 측정을 위해 Google Mobile Ads(AdMob) SDK는 <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google 개인정보처리방침</a>에 따라 기기 광고 식별자(iOS ATT 허용 시 IDFA 또는 Android 광고 ID), 광고 상호작용 및 기본 진단 정보를 전송 중 암호화(HTTPS) 방식으로 처리할 수 있습니다. EEA·영국·스위스 등 지역 규제가 적용되는 경우 광고 요청 전 Google UMP 동의 절차를 거치며, iOS에서는 ATT(앱 추적 투명성) 동의를 안내합니다. 설정 화면에서 언제든 동의 상태를 변경할 수 있습니다.</p>
 
-          <h2>4. Zero-PII 분석 (Firebase Analytics)</h2>
-          <p>앱 안정성과 퍼즐 흐름 개선을 위해 개인식별정보(PII)가 없는 익명 통계(스테이지 완주 여부, 광고 로드 상태 등)만 Firebase Analytics로 기록합니다. 이름·이메일·사진 데이터는 수집하지 않습니다.</p>
+          <h2>4. 익명 앱 분석 및 안정성 진단 (Firebase Analytics)</h2>
+          <p>앱 안정성과 퍼즐 흐름 개선을 위해 Google Analytics for Firebase(GA4)를 사용하여 개인 신원과 연결되지 않은 익명 통계(스테이지 완주 여부, 비정상 종료 진단, 성능 및 광고 로드 상태 등)를 전송 중 암호화 방식으로 처리할 수 있습니다. 이름·이메일·사진·로컬 백업 데이터는 수집하지 않습니다.</p>
 
           <h2>5. 문의처</h2>
-          <p>개인정보 관련 문의는 <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a> 또는 <a href="/glazesort/ko/support/">고객지원 페이지</a>로 연락해 주세요.</p>
+          <p>개인정보 관련 문의는 <a href="mailto:devluce.studio@gmail.com">devluce.studio@gmail.com</a> 또는 <a href="/glazesort/ko/support/">고객지원 페이지</a>로 연락해 주세요.</p>
         </div>
       </article>
     </div>
@@ -98,7 +98,7 @@
         <div class="site-footer__brand"><svg class="v3-footer__mark" width="18" height="18" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>GlazeSort · DevLuce App Studio</div>
         <div class="site-footer__links">
           <a href="/ko/">스튜디오 허브</a>
-          <a href="/glazesort/ko/">30초 무료 데모</a>
+          <a href="/glazesort/ko/">30초 웹 데모</a>
           <a href="/glazesort/privacy/">English Privacy</a>
           <a href="/glazesort/ko/support/">고객지원</a>
         </div>
@@ -115,7 +115,7 @@
       </div>
       <div class="site-footer__copy">
         <span>&copy; 2026 DevLuce Studio. All rights reserved.</span>
-        <span>문의: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+        <span>문의: <a href="mailto:devluce.studio@gmail.com">devluce.studio@gmail.com</a></span>
       </div>
     </div>
   </footer>

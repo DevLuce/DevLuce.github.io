@@ -316,6 +316,7 @@ ${toolHtml}
     )
     .join("\n");
 
+  const contactEmail = meta.supportEmail || "whchoi000@gmail.com";
   const toneClass = meta.isDark ? "v3-app-hero--dark" : "v3-app-hero--light";
   const screensHeading = UI.screensSectionTitle.replace("{name}", meta.name);
 
@@ -422,7 +423,7 @@ ${featuresHtml}
           <a href="${hubHref}">${escHtml(U.studioHub)}</a>
           <a href="${privHref}">${escHtml(U.privacyPolicy)}</a>
           ${termsHref ? `<a href="${termsHref}">${escHtml(U.terms)}</a>\n          ` : ""}<a href="${suppHref}">${escHtml(U.support)}</a>
-          <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>
+          <a href="mailto:${contactEmail}">${contactEmail}</a>
         </div>
       </div>
 ${renderFooterLangBar(slug, langKey)}

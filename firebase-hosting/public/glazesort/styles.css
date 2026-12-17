@@ -1,7 +1,7 @@
-/* GlazeSort — Kyoto Celadon & Smoked Walnut Studio
- * Design Tokens synchronized with 03-design.md:
- *   Light (Default): Warm Washi Alabaster #F2EFE9 · Tray #E6E0D4 · Walnut #4A3B31 · Celadon #1F6E5C · Brass #B58428
- *   Dark (Lacquer): Deep Slate Lacquer #14191D · Tray #1C2329 · Walnut #6E5645 · Celadon #3BB295 (on #14191D) · Brass #E0B05C
+/* GlazeSort — Web Demo & Support Stylesheet
+ * Palette Tokens:
+ *   Light (Default): Surface #F2EFE9 · Tray #E6E0D4 · Accent #4A3B31 · Celadon #1F6E5C · Brass #B58428
+ *   Dark: Slate #14191D · Tray #1C2329 · Accent #6E5645 · Celadon #3BB295 (on #14191D) · Brass #E0B05C
  * Typography: Fraunces (Display/Serif) + Atkinson Hyperlegible (UI/Counters/Body)
  * WCAG AA/AAA · 390px Mobile Safe · Zero CLS
  */

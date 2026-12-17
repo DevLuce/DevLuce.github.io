@@ -38,7 +38,7 @@
       clearSub: "Sorted all 5 kiln-glazed ceramic colors in {moves} moves with zero hints.",
       downloadSealBtn: "Save 9:16 Porcelain Seal PNG",
       playAgainBtn: "Play Again",
-      bridgeCta: "Ready for Focus (7 colors), Master (9 colors), 100+ fair stages, Safe Branch Rewind & Dark Lacquer mode offline? Get GlazeSort 100% free on iOS & Android.",
+      bridgeCta: "Ready for Focus (7 colors), Master (9 colors), 100+ fair stages, Safe Branch Rewind & Deep Mist Dark mode offline? Continue in GlazeSort on iOS & Android.",
       cylinderAria: "Cylinder {idx}: {state}",
       cylinderEmpty: "empty",
       cylinderDone: "completed",
@@ -51,7 +51,7 @@
         movesText: "{count} moves",
         crownText: "No Hint · No Extra Dish",
         courseTag: "Daily Course 1/3 · Same App Seed",
-        inviteLine: "Play today's exact 30-second board free",
+        inviteLine: "Play today's exact 30-second board online",
         verifiedLine: "100% Solvable · Dual-Coded Glaze Beads",
         footerDomain: "devluce-studio.web.app/glazesort",
       },
@@ -77,7 +77,7 @@
       clearSub: "노힌트·무접시로 {moves}수 만에 도자기 유약 5색을 깔끔하게 정렬했습니다.",
       downloadSealBtn: "9:16 도자기 인장 PNG 저장",
       playAgainBtn: "다시 풀기",
-      bridgeCta: "집중(7색)·명품(9색) 데일리 코스, 정규 100스테이지, 막힘 시 안전 분기 복귀와 야간 다크 모드까지 GlazeSort 앱에서 오프라인 100% 무료로 즐겨보세요.",
+      bridgeCta: "집중(7색)·명품(9색) 데일리 코스, 정규 100스테이지, 막힘 시 안전 분기 복귀와 야간 다크 모드까지 GlazeSort 앱에서 오프라인으로 즐겨보세요.",
       cylinderAria: "{idx}번 실린더: {state}",
       cylinderEmpty: "비어 있음",
       cylinderDone: "완성됨",
@@ -90,7 +90,7 @@
         movesText: "{count}수 완주",
         crownText: "노힌트 · 무접시 공정 완주",
         courseTag: "데일리 1/3 · 앱 동일 시드",
-        inviteLine: "오늘의 같은 보드로 30초 무료 체험하기",
+        inviteLine: "오늘의 같은 보드로 30초 웹 체험하기",
         verifiedLine: "100% 해답 보장 · 양각 문양 도자기 구슬",
         footerDomain: "devluce-studio.web.app/glazesort",
       },
@@ -116,7 +116,7 @@
       clearSub: "ノーヒント・{moves}手で5色の釉薬ビーズを美しく仕分けました。",
       downloadSealBtn: "9:16 陶器スタンプPNG保存",
       playAgainBtn: "もう一度遊ぶ",
-      bridgeCta: "集中（7色）・名品（9色）の3問デイリー、厳選100ステージ、安全分岐リワインドと漆ダークモードをGlazeSortアプリで完全無料・オフラインで。",
+      bridgeCta: "集中（7色）・名品（9色）の3問デイリー、厳選100ステージ、安全分岐リワインドとディープミストダークモードをGlazeSortアプリでオフラインで。",
       cylinderAria: "円筒 {idx}: {state}",
       cylinderEmpty: "空",
       cylinderDone: "完成",
@@ -129,7 +129,7 @@
         movesText: "{count}手クリア",
         crownText: "ノーヒント・小皿なし達成",
         courseTag: "デイリー 1/3・アプリ同一シード",
-        inviteLine: "今日の同じ盤面を30秒無料体験",
+        inviteLine: "今日の同じ盤面を30秒Web体験",
         verifiedLine: "100%解ける検証済み・浮き彫り模様ビーズ",
         footerDomain: "devluce-studio.web.app/glazesort",
       },
@@ -155,7 +155,7 @@
       clearSub: "Ordenaste los 5 esmaltes cerámicos en {moves} movimientos sin pistas.",
       downloadSealBtn: "Guardar Sello 9:16 PNG",
       playAgainBtn: "Jugar Otra Vez",
-      bridgeCta: "¿Listo para Enfoque (7 tonos), Maestro (9 tonos), más de 100 niveles justos, Retroceso Seguro y modo Laca Oscura sin conexión? Consigue GlazeSort 100 % gratis en iOS y Android.",
+      bridgeCta: "¿Listo para Enfoque (7 tonos), Maestro (9 tonos), más de 100 niveles justos, Retroceso Seguro y modo oscuro Deep Mist sin conexión? Continúa en GlazeSort para iOS y Android.",
       cylinderAria: "Cilindro {idx}: {state}",
       cylinderEmpty: "vacío",
       cylinderDone: "completado",
@@ -168,7 +168,7 @@
         movesText: "{count} mov.",
         crownText: "Sin Pista · Sin Plato Extra",
         courseTag: "Circuito 1/3 · Misma Semilla",
-        inviteLine: "Juega gratis hoy el mismo tablero en 30 s",
+        inviteLine: "Juega hoy el mismo tablero en 30 s",
         verifiedLine: "100 % Resoluble · Cuentas con Símbolos",
         footerDomain: "devluce-studio.web.app/glazesort",
       },
@@ -194,7 +194,7 @@
       clearSub: "Alle 5 Keramikglasuren in {moves} Zügen ganz ohne Tipp sortiert.",
       downloadSealBtn: "9:16-Porzellanstempel PNG",
       playAgainBtn: "Nochmal spielen",
-      bridgeCta: "Bereit für Fokus (7 Farben), Meister (9 Farben), 100+ faire Level, Sicheren Rücksprung & Schiefer-Dunkelmodus offline? Hol dir GlazeSort 100 % kostenlos für iOS & Android.",
+      bridgeCta: "Bereit für Fokus (7 Farben), Meister (9 Farben), 100+ faire Level, Sicheren Rücksprung & Deep-Mist-Dunkelmodus offline? Spiele GlazeSort auf iOS & Android.",
       cylinderAria: "Zylinder {idx}: {state}",
       cylinderEmpty: "leer",
       cylinderDone: "fertig",
@@ -207,7 +207,7 @@
         movesText: "{count} Züge",
         crownText: "Ohne Tipp · Ohne Extraschale",
         courseTag: "Kurs 1/3 · Identisches Tagesbrett",
-        inviteLine: "Spiele heute gratis dasselbe 30-Sek.-Brett",
+        inviteLine: "Spiele heute dasselbe 30-Sek.-Brett online",
         verifiedLine: "100 % Lösbar · Relief-Symbole auf Keramik",
         footerDomain: "devluce-studio.web.app/glazesort",
       },
@@ -233,7 +233,7 @@
       clearSub: "全程無提示，以 {moves} 步優雅完成 5 種窯燒釉色分類。",
       downloadSealBtn: "儲存 9:16 青瓷印章 PNG",
       playAgainBtn: "再玩一次",
-      bridgeCta: "想離線暢玩專注（7 色）、名品（9 色）每日課程、100+ 公平關卡、安全分歧回溯與深石板漆黑模式？立即免費取得 GlazeSort（iOS 與 Android）。",
+      bridgeCta: "想離線暢玩專注（7 色）、名品（9 色）每日課程、100+ 公平關卡、安全分歧回溯與深霧暗色模式？在 iOS 與 Android 開啟 GlazeSort。",
       cylinderAria: "第 {idx} 號玻璃瓶：{state}",
       cylinderEmpty: "空的",
       cylinderDone: "已完成",
@@ -246,7 +246,7 @@
         movesText: "{count} 步完走",
         crownText: "無提示 · 無臨時瓷盤完走",
         courseTag: "每日課程 1/3 · 同步每日盤面",
-        inviteLine: "免費線上體驗今日同款 30 秒盤面",
+        inviteLine: "線上體驗今日同款 30 秒盤面",
         verifiedLine: "100% 必有解 · 浮雕紋樣陶瓷珠",
         footerDomain: "devluce-studio.web.app/glazesort",
       },
@@ -537,7 +537,7 @@
         : '"Atkinson Hyperlegible", -apple-system, BlinkMacSystemFont, sans-serif';
     const fontDisplay = '"Fraunces", Georgia, ' + fontUi;
 
-    // 1. 100% Opaque Warm Washi Alabaster Canvas (4 square corners opaque)
+    // 1. 100% Opaque Ceramic Alabaster Canvas (4 square corners opaque)
     ctx.fillStyle = "#F2EFE9";
     ctx.fillRect(0, 0, W, H);
 
@@ -596,7 +596,7 @@
     ctx.fillStyle = "#4E585E";
     ctx.fillText(copy.dateStamp, W / 2, padY + 312);
 
-    // 4. Center Ceramic Bead Medallion (5 Warmup Glazes + Smoked Walnut Shelf)
+    // 4. Center Ceramic Bead Medallion (5 Warmup Glazes + Accent Shelf)
     const medW = cardW - 120;
     const medH = 290;
     const medX = W / 2 - medW / 2;
@@ -645,7 +645,7 @@
       drawCanvasEmblem(ctx, glaze.emblem, bx, beadY - 3, 62, glaze.ink);
     }
 
-    // Smoked walnut bar beneath beads
+    // Accent shelf bar beneath beads
     drawRoundedRect(ctx, W / 2 - 310, medY + 218, 620, 26, 13);
     ctx.fillStyle = "#4A3B31";
     ctx.fill();
@@ -937,7 +937,7 @@
 
       btn.appendChild(glass);
 
-      // Smoked walnut wood base
+      // Cylinder base rest
       const walnut = document.createElement("span");
       walnut.className = "cylinder__walnut";
       walnut.setAttribute("aria-hidden", "true");
