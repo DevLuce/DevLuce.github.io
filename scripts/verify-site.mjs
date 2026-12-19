@@ -814,6 +814,7 @@ const DEEPLINK_APPS = [
   { slug: "loadrack", pkg: "com.devluce.loadrack", appId: "79Q32HWWTW.com.devluce.loadrack" },
   { slug: "blindslot", pkg: "com.devluce.blindslot", appId: "79Q32HWWTW.com.devluce.blindslot" },
   { slug: "glazesort", pkg: "com.devluce.glazesort", appId: "79Q32HWWTW.com.devluce.glazesort" },
+  { slug: "ricoflux", pkg: "com.devluce.ricoflux", appId: "79Q32HWWTW.com.devluce.ricoflux" },
 ];
 const SHA256_COLON_RE = /^([0-9A-F]{2}:){31}[0-9A-F]{2}$/;
 

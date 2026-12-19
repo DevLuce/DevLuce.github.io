@@ -431,6 +431,7 @@ export const APP_V3_META = {
     inkMuted: "#B7D1C0",
     isDark: true,
     status: "testflight",
+    supportEmail: "devluce.studio@gmail.com",
   },
   piprelic: {
     name: "PipRelic",
@@ -2590,7 +2591,7 @@ export const APP_V3_COPY = {
       captions: ["Ceramic court wave overview", "2-bounce aim line & 12-ball volley", "Run summary & perk build card"],
       features: [
         ["12 Balls From Wave 1", "Skip slow early turns—launch a full 12-ball volley from the opening wave with crisp 2-bounce aim lines."],
-        ["24 Role-Based Barrage Perks", "Combine split, pierce, burn, and echo perks across four tactical roles to build screen-clearing chains."],
+        ["24 Role-Based Barrage Perks", "Combine split, pierce, blast, and support perks across four tactical roles to build screen-clearing chains."],
         ["Instant Fast-Recall & Offline Play", "Pull balls back mid-flight whenever the angle is spent, with zero energy timers and offline play."],
       ],
     },
@@ -2600,7 +2601,7 @@ export const APP_V3_COPY = {
       captions: ["세라믹 코트 스테이지 홈", "2단 반사 조준 & 12볼 탄막 발사", "런 클리어 시너지 빌드 카드"],
       features: [
         ["첫 웨이브부터 12볼 전개", "지루한 초반 없이 첫 턴부터 12개 볼을 쏘고 2단 반사 조준선으로 틈새 각도를 노립니다."],
-        ["4역할 24종 탄막 시너지", "분열·관통·화염·공명 계열 24개 퍽을 조합해 매 판 다른 탄막 빌드를 완성합니다."],
+        ["4역할 24종 탄막 시너지", "분열·관통·폭발·도움 계열 24개 퍽을 조합해 매 판 다른 탄막 빌드를 완성합니다."],
         ["즉시 회수(Fast-Recall) & 오프라인", "공이 헛돌 때 즉시 회수해 템포를 유지하며 하트 제한 없이 오프라인으로 플레이합니다."],
       ],
     },
@@ -2610,7 +2611,7 @@ export const APP_V3_COPY = {
       captions: ["セラミックコートのホーム画面", "2段反射照準と12球一斉発射", "クリア時のビルド共有カード"],
       features: [
         ["ウェーブ1から12球スタート", "序盤のもたつきを排し、初回から12球と2段反射ラインで精密な隙間ショットを撃ち込めます。"],
-        ["4役割・24種の弾幕シナジー", "分裂・貫通・燃焼・共鳴の24スキルを組み合わせて毎ラン異なる爽快ビルドを構築できます。"],
+        ["4役割・24種の弾幕シナジー", "分裂・貫通・爆発・支援の24スキルを組み合わせて毎ラン異なる爽快ビルドを構築できます。"],
         ["即時回収＆オフライン対応", "いつでもFast-Recallで球を回収でき、スタミナ制限なしのオフラインで快適に遊べます。"],
       ],
     },
@@ -2620,7 +2621,7 @@ export const APP_V3_COPY = {
       captions: ["Vista general de la pista", "Doble rebote y ráfaga de 12 bolas", "Resumen de partida y mejoras"],
       features: [
         ["12 bolas desde el primer turno", "Lanza una ráfaga completa desde el inicio con línea de puntería de doble rebote."],
-        ["24 mejoras tácticas", "Combina división, perforación, fuego y eco en cuatro roles para crear cadenas imparables."],
+        ["24 mejoras tácticas", "Combina división, perforación, explosión y apoyo en cuatro roles para crear cadenas imparables."],
         ["Recogida rápida offline", "Recupera todas las bolas con un toque cuando quieras y juega sin vidas ni conexión."],
       ],
     },
@@ -2630,7 +2631,7 @@ export const APP_V3_COPY = {
       captions: ["Keramikfeld-Startansicht", "Doppelabpraller & 12-Kugel-Salve", "Run-Übersicht & Perk-Build"],
       features: [
         ["12 Kugeln ab Welle 1", "Starte direkt mit voller Salve und nutze präzise 2-fach-Abpralllinien für enge Winkel."],
-        ["24 taktische Salven-Perks", "Kombiniere Splitter-, Durchschlag-, Brand- und Echo-Effekte über vier Rollen."],
+        ["24 taktische Salven-Perks", "Kombiniere Splitter-, Durchschlag-, Explosions- und Support-Effekte über vier Rollen."],
         ["Sofort-Rückruf & Offline-Spiel", "Hole Kugeln per Fast-Recall jederzeit zurück – ganz ohne Energielimit und komplett offline."],
       ],
     },
@@ -2640,7 +2641,7 @@ export const APP_V3_COPY = {
       captions: ["陶瓷球場主畫面", "二段折射瞄準與 12 球齊發", "通關流派組合海報"],
       features: [
         ["第 1 波直接 12 球開局", "省去慢熱前期，第一回合即享 12 球齊發與精準二段折射瞄準線。"],
-        ["四大定位 24 種彈幕流派", "自由搭配分裂、穿透、灼燒與共鳴強化，每局打造不同清場連鎖。"],
+        ["四大定位 24 種彈幕流派", "自由搭配分裂、穿透、爆破與支援強化，每局打造不同清場連鎖。"],
         ["一鍵快速回收與離線暢玩", "球路結束前可隨時快速回收，無體力限制且完全離線運作。"],
       ],
     },

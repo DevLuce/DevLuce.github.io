@@ -49,5 +49,18 @@
         "76:58:DB:2C:30:C3:79:27:6D:B4:41:9A:5C:90:BC:BE:D3:8C:BB:39:B1:A3:D9:EE:3D:E5:41:66:20:5B:CB:5C"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.devluce.ricoflux",
+      "sha256_cert_fingerprints": [
+        "C4:AF:0F:DB:4E:13:51:23:F0:B2:7A:28:93:78:08:A9:EA:85:96:1D:5F:63:B7:2A:FA:25:CA:41:62:E4:4E:B5",
+        "B0:84:A5:0A:34:59:BE:91:7D:BD:F8:49:AE:59:4D:F3:1B:01:87:35:C5:0B:2D:C8:9D:06:CD:66:57:F7:13:D7",
+        "30:FC:B9:3F:A1:C3:72:D1:6D:11:42:FD:CC:96:C0:CD:13:F9:E6:6B:C3:D7:E5:3B:10:40:93:EF:BF:90:B5:DA",
+        "52:81:DF:0F:86:21:D5:5B:C4:28:A2:F0:0C:DB:66:C8:59:FC:9B:D8:97:EC:65:A0:88:43:2E:02:6E:6B:B8:7E"
+      ]
+    }
   }
 ]

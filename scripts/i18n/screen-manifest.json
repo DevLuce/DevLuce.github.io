@@ -673,19 +673,19 @@
         "src": "/assets/screens/ricoflux-s1.webp",
         "width": 460,
         "height": 996,
-        "bytes": 18716
+        "bytes": 23436
       },
       {
         "src": "/assets/screens/ricoflux-s2.webp",
         "width": 460,
         "height": 996,
-        "bytes": 20800
+        "bytes": 27072
       },
       {
         "src": "/assets/screens/ricoflux-s3.webp",
         "width": 460,
         "height": 818,
-        "bytes": 15754
+        "bytes": 21790
       }
     ],
     "thumb": null

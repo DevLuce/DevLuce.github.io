@@ -689,11 +689,11 @@ const RF_DATA = {
     lead: "RicoFlux는 세라믹 코트 위에서 한 손으로 즐기는 오프라인 각도 반사 벽돌깨기 로그라이크입니다. 첫 웨이브부터 12볼로 출발해 2단 반사 조준선으로 틈새를 노리고, 4역할 24종 탄막 스킬을 조합하세요.",
     cta1: "TestFlight & 출시 안내",
     cta2: "개인정보처리방침 보기",
-    roles: ["분열 Split", "관통 Pierce", "폭발 Blast", "지원 Support"],
+    roles: ["분열 Split", "관통 Pierce", "폭발 Blast", "도움 Support"],
     featH2: "지루한 초반도, 답답한 수평 끼임도 제로",
     feats: [
       ["12볼 시작 & 정밀 2단 반사 조준선", "화면 어디든 한 손으로 드래그해 1차 충돌점과 2차 반사 궤적을 미리 보고 발사하세요. 12볼로 시작해 최대 60볼(+분열탄)까지 폭주합니다."],
-      ["4역할 24종 탄막 시너지 (Lv.1 → Lv.3)", "매 웨이브 3택 카드로 분열·관통·폭발·지원 빌드를 강화하며 세라믹 벽돌, +Ball 링, 45° 프리즘 범퍼, 3×3 폭발 상자, 방패 보스를 파괴하세요."],
+      ["4역할 24종 탄막 시너지 (Lv.1 → Lv.3)", "매 웨이브 3택 카드로 분열·관통·폭발·도움 빌드를 강화하며 세라믹 벽돌, +Ball 링, 45° 프리즘 범퍼, 3×3 폭발 상자, 방패 보스를 파괴하세요."],
       ["4중 수평 끼임 방지 60fps 물리", "최소 ±8° 발사 클램핑, 벽 4회 연속 반사 시 자동 하향 편향, 4초 2× / 8초 3× 자동 가속, 0.18초 즉시 회수(Fast-Recall)로 기다림을 없앴습니다."],
       ["20웨이브 · 엔들리스 · 데일리 시드 · 9:16 카드", "20웨이브 클리어 후 엔들리스(W21+)와 YOU vs PAR 데일리 시드에 도전하고, 9:16 콤보 런 카드 공유와 로컬 SQLite 자동 저장·JSON 백업을 누리세요."],
     ],
@@ -806,7 +806,7 @@ export function renderRicoFlux(langKey) {
         name: "DevLuce Studio",
         url: `${SITE_ORIGIN}/`,
         logo: { "@type": "ImageObject", url: `${SITE_ORIGIN}/assets/icons/ricoflux.png`, width: 512, height: 512 },
-        contactPoint: { "@type": "ContactPoint", contactType: "customer support", email: "whchoi000@gmail.com", availableLanguage: ALL_IN_LANGUAGE },
+        contactPoint: { "@type": "ContactPoint", contactType: "customer support", email: "devluce.studio@gmail.com", availableLanguage: ALL_IN_LANGUAGE },
       },
       {
         "@type": "SoftwareApplication",
@@ -956,7 +956,7 @@ ${d.feats.map(([ft, fb]) => `          <div class="feature-row"><h3>${escHtml(ft
 ${renderFooterLangBar("ricoflux", langKey)}
       <div class="site-footer__copy">
         <span>${escHtml(U.allRights)}</span>
-        <span>${escHtml(U.contact)}: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+        <span>${escHtml(U.contact)}: <a href="mailto:devluce.studio@gmail.com">devluce.studio@gmail.com</a></span>
       </div>
     </div>
   </footer>

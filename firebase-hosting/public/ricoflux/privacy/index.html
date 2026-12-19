@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Privacy Policy — RicoFlux (100% Offline &amp; Local)</title>
-  <meta name="description" content="RicoFlux requires zero accounts and zero cloud servers. Read our local SQLite, G-rated AdMob, UMP &amp; Zero-PII privacy policy." />
+  <title>Privacy Policy — RicoFlux</title>
+  <meta name="description" content="RicoFlux stores wave progress, 24-perk codex, and JSON backups locally on-device, with transparent Google AdMob (G), UMP, ATT &amp; Firebase disclosures." />
   <meta name="theme-color" content="#0B1614" />
   <link rel="canonical" href="https://devluce-studio.web.app/ricoflux/privacy/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/ricoflux/privacy/" />
@@ -49,29 +49,39 @@
 
       <article class="section section--tight">
         <h1>Privacy Policy — RicoFlux</h1>
-        <p class="lead">RicoFlux operates completely offline with zero account registration and zero cloud uploads.</p>
+        <p class="lead">RicoFlux (<code>com.devluce.ricoflux</code>) stores all gameplay progress, codex unlocks, and preferences locally on your device with no user account or developer cloud servers. For advertising and anonymous app diagnostics, Google AdMob and Firebase Analytics SDKs may transmit limited device identifiers and diagnostic data encrypted in transit (HTTPS) under Google&rsquo;s privacy policies.</p>
         <div class="meta-line">
-          <span>Effective Date: December 4, 2026</span>
+          <span>Updated: December 19, 2026</span>
           <span>&middot;</span>
-          <span>Developer: DevLuce</span>
+          <span>Developer: DevLuce Studio</span>
           <span>&middot;</span>
           <span>App ID: <code>com.devluce.ricoflux</code></span>
         </div>
 
         <div class="callout callout--volt">
-          <strong>100% Local Storage:</strong> Your wave progress, 24-perk codex, Daily Seed records, and JSON backups stay strictly on your device in local SQLite. DevLuce never collects names, emails, location, or payment details.
+          <strong>On-Device Gameplay Storage:</strong> Your wave progress, 24-perk codex, Daily Seed records, 9:16 Combo Run Cards, preferences, and JSON backups stay strictly local on your device in SQLite and are never uploaded to DevLuce Studio servers. Third-party Google AdMob and Firebase Analytics SDKs transmit only minimal advertising and diagnostic telemetry directly to Google (encrypted in transit via HTTPS) as detailed in Sections 3 and 4.
         </div>
 
         <div class="prose">
-          <h2>1. Advertising, Consent &amp; Diagnostics</h2>
+          <h2>1. Minimal Device Permissions (Zero Accounts, Camera, Mic, or Location)</h2>
+          <p>RicoFlux requires no sign-in and requests zero invasive background permissions:</p>
           <ul>
-            <li><strong>Google AdMob (<code>MaxAdContentRating.G</code>):</strong> Strictly family-safe ads—zero banners or interstitials on the active play board.</li>
-            <li><strong>Google UMP:</strong> Honors GDPR/EEA/UK/US state consent prior to ad initialization; manage anytime in Settings &gt; Privacy Options.</li>
-            <li><strong>iOS ATT:</strong> Never requested on cold start; optionally shown only after your first completed run.</li>
-            <li><strong>Firebase Analytics (Zero-PII):</strong> Anonymous aggregate crash stability and gameplay telemetry with zero personal identifiers.</li>
+            <li><strong>Share &amp; Save Card (Optional, Write-Only):</strong> Triggered only when you explicitly share or save a locally rendered 9:16 Combo Run Card PNG—RicoFlux never reads your photo library.</li>
+            <li><strong>Zero Restricted Permissions:</strong> RicoFlux never requests account registration, camera, microphone, GPS/location, contacts, push notifications, or cloud sync permissions.</li>
           </ul>
-          <h2>2. Contact</h2>
-          <p>Questions about privacy or data removal? Email <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a>.</p>
+
+          <h2>2. Local Persistence &amp; JSON Backup</h2>
+          <p>All wave progress, 24-perk codex unlocks, Daily Seed records, and settings are stored locally in on-device SQLite storage. You can export or restore your local data anytime via <strong>Settings &gt; Back Up My Records</strong> (Merge or Replace mode), or erase it by clearing app data or uninstalling.</p>
+
+          <h2>3. Family-Safe Advertising (Google AdMob, UMP &amp; ATT)</h2>
+          <p>RicoFlux is supported by Google AdMob configured strictly for General Audiences (<code>MaxAdContentRating.G</code>). Active play boards, run results, and settings display zero banners and zero mid-run forced ads; advertising is limited to isolated bottom banners on Home and Codex, capped post-run breaks, and optional voluntary rewarded helpers (1&times; revive, 1&times; perk reroll, daily retry, and 24h court trail themes—with offline fallback when unavailable).</p>
+          <p>To serve, cap, and measure ads, the Google Mobile Ads (AdMob) SDK may collect and transmit (encrypted in transit via HTTPS) device advertising identifiers (such as IDFA on iOS when authorized, or Android Advertising ID), coarse IP-based location, advertising interaction data, and basic diagnostic/crash telemetry under <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google&rsquo;s Privacy Policy</a>. Where required by regional regulations (including EEA, UK, Switzerland, and applicable US states), RicoFlux requests consent via Google UMP (User Messaging Platform) before ad initialization. On iOS, App Tracking Transparency (ATT) lets you decide whether to allow tracking for personalized ads before ad requests, and you can review or update your consent anytime in Settings &gt; Privacy Options.</p>
+
+          <h2>4. Anonymous Diagnostics &amp; Analytics (Firebase Analytics)</h2>
+          <p>RicoFlux uses Google Analytics for Firebase (GA4) to measure anonymous app stability, performance, and gameplay flow diagnostics (such as wave completion counts, crash diagnostics, and ad load health). This telemetry is transmitted encrypted in transit (HTTPS) and is not linked to your personal identity. No names, email addresses, photos, or local JSON backups are ever collected.</p>
+
+          <h2>5. Contact</h2>
+          <p>Questions about privacy or data removal? Email <a href="mailto:devluce.studio@gmail.com">devluce.studio@gmail.com</a> or visit our <a href="/ricoflux/support/">Support</a> page.</p>
         </div>
       </article>
     </div>
@@ -99,8 +109,8 @@
         </nav>
       </div>
       <div class="site-footer__copy">
-        <span>&copy; 2026 DevLuce. All rights reserved.</span>
-        <span>Contact: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+        <span>&copy; 2026 DevLuce Studio. All rights reserved.</span>
+        <span>Contact: <a href="mailto:devluce.studio@gmail.com">devluce.studio@gmail.com</a></span>
       </div>
     </div>
   </footer>

@@ -43,6 +43,17 @@
           { "/": "/glazesort/*" },
           { "/": "/glazesort" }
         ]
+      },
+      {
+        "appIDs": ["79Q32HWWTW.com.devluce.ricoflux"],
+        "components": [
+          { "/": "/ricoflux/privacy*", "exclude": true },
+          { "/": "/ricoflux/support*", "exclude": true },
+          { "/": "/ricoflux/*/privacy*", "exclude": true },
+          { "/": "/ricoflux/*/support*", "exclude": true },
+          { "/": "/ricoflux/*" },
+          { "/": "/ricoflux" }
+        ]
       }
     ]
   }
