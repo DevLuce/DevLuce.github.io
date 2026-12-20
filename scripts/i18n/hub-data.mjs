@@ -174,13 +174,14 @@ export function renderHubPage(langKey) {
     const isIosOnly = meta.platform === "ios";
     const isIosUniversal = meta.platform === "ios-universal";
     const toneClass = meta.isDark ? "bento-card--dark" : "bento-card--light";
-    const catText = isMac
+    const baseCatText = isMac
       ? `${UI.tagMacOS} · ${categoryLabel(slug, UI)}`
       : isIosUniversal
         ? `${UI.tagIOSUniversal} · ${categoryLabel(slug, UI)}`
         : isIosOnly
           ? `${UI.tagIOS} · ${categoryLabel(slug, UI)}`
           : categoryLabel(slug, UI);
+    const catText = meta.status === "live" ? `${UI.tagLive} · ${baseCatText}` : baseCatText;
 
     const mediaHtml = isDual
       ? `            <div class="bento-card__media bento-card__media--dual">
@@ -488,6 +489,7 @@ ${renderFooterLangBar("", langKey)}
     </div>
   </footer>
   <script src="/studio-hub.js" defer></script>
+  <script src="/studio-analytics.js" defer></script>
 </body>
 </html>
 `;

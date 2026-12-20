@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>LoadRack 고객지원 — 원판·워밍업·타이머 &amp; 백업</title>
-  <meta name="description" content="LoadRack IWF 원판·워밍업 램프, 고스트 프리필·스텝 키, -15s/+30s 휴식 타이머, 33패스 근육맵 &amp; 무료 JSON 백업 안내(whchoi000@gmail.com)." />
+  <meta name="description" content="LoadRack IWF 원판·워밍업 램프, 고스트 프리필·스텝 키, -15s/+30s 휴식 타이머, 33패스 근육맵 &amp; 로컬 JSON 백업 안내(whchoi000@gmail.com)." />
   <meta name="theme-color" content="#0F1012" />
   <link rel="canonical" href="https://devluce-studio.web.app/loadrack/ko/support/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/loadrack/support/" />
@@ -61,10 +61,14 @@
 
       <section class="section section--tight">
         <h1>LoadRack 고객지원</h1>
-        <p class="lead">IWF 원판 랙&middot;워밍업 램프, 고스트 프리필&middot;한 손 스텝 키, <code>-15s / +30s</code> 자동 휴식 타이머, 33패스 근육맵, 루틴 코드 및 무료 JSON 백업 안내입니다.</p>
+        <p class="lead">IWF 원판 랙&middot;워밍업 램프, 고스트 프리필&middot;한 손 스텝 키, <code>-15s / +30s</code> 자동 휴식 타이머, 33패스 근육맵, 루틴 코드 및 로컬 JSON 백업 안내입니다.</p>
 
         <div id="launch" class="callout callout--red">
-          <strong>출시 현황 (TestFlight 베타 &middot; 6개 언어):</strong> LoadRack(<code>com.devluce.loadrack</code>)은 한국어&middot;영어&middot;일본어&middot;스페인어&middot;독일어&middot;번체중문 6개 언어로 TestFlight 내부 검증 중입니다. 출시 전에도 <a href="/loadrack/ko/">무료 웹 원판&middot;워밍업 램프&middot;1RM 계산기</a>를 바로 이용하실 수 있습니다.
+          <strong>출시 현황 (Google Play 정식 출시 &middot; 6개 언어):</strong> LoadRack(<code>com.devluce.loadrack</code>)은 한국어&middot;영어&middot;일본어&middot;스페인어&middot;독일어&middot;번체중문 6개 언어로 Google Play에 정식 출시되었습니다(iOS 출시 예정). <a href="/loadrack/ko/">웹 원판&middot;워밍업 램프&middot;1RM 계산기</a>도 브라우저에서 바로 이용하실 수 있습니다.
+          <div class="btn-group" style="margin-top:14px;">
+            <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.devluce.loadrack&amp;referrer=utm_source%3Ddevluce_web%26utm_medium%3Dsupport%26utm_campaign%3Dloadrack" rel="noopener noreferrer" data-analytics-event="store_cta_click" data-app="loadrack" data-store="google_play" data-slot="support">Google Play에서 받기</a>
+            <a class="btn btn--secondary" href="/loadrack/ko/">웹 계산기 열기</a>
+          </div>
         </div>
 
         <div class="callout">
@@ -93,8 +97,8 @@
             <p>2회 이상 세트에 Epley 공식(<code>1RM = 중량 &times; (1 + 횟수 / 30)</code>)을 적용합니다. 덤벨 종목은 한 손 무게만 입력하고 <code>&times;2</code>를 켜면 총 볼륨, 1RM, 33패스 해부학 SVG 근육 히트맵(<code>MuscleHeatmapSvg</code>)에 양손 합산 중량이 자동 반영됩니다.</p>
           </article>
           <article class="faq-item">
-            <h3>오프라인 루틴 공유 코드와 무료 JSON 백업&middot;복원 방법은?</h3>
-            <p>루틴 카드의 공유 버튼으로 오프라인 Base64url 루틴 코드(<code>loadrack://routine?...</code>)를 복사해 파트너와 주고받을 수 있습니다. 기기 이전 시에는 설정 &gt; 무료 로컬 백업(JSON)에서 내보내기 후 새 기기에서 병합 또는 덮어쓰기로 복원하세요.</p>
+            <h3>오프라인 루틴 공유 코드와 로컬 JSON 백업&middot;복원 방법은?</h3>
+            <p>루틴 카드의 공유 버튼으로 오프라인 Base64url 루틴 코드(<code>loadrack://routine?...</code>)를 복사하거나 <a href="/loadrack/ko/routine/">공유 루틴 웹 안내</a>를 통해 파트너와 주고받을 수 있습니다. 기기 이전 시에는 설정 &gt; 로컬 백업(JSON)에서 내보내기 후 새 기기에서 병합 또는 덮어쓰기로 복원하세요.</p>
           </article>
         </div>
       </section>
@@ -128,5 +132,6 @@
       </div>
     </div>
   </footer>
+  <script src="/studio-analytics.js" defer></script>
 </body>
 </html>

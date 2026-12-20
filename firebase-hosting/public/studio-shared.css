@@ -1039,6 +1039,34 @@ body.v3-app-page main {
   text-underline-offset: 0.2em;
 }
 
+.v3-live-cross {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+}
+
+.v3-live-cross__links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.v3-next-link--pill {
+  padding: 6px 14px 6px 8px;
+  border: 1px solid var(--gallery-border);
+  border-radius: 999px;
+  background: var(--gallery-surface);
+  transition: border-color 0.16s ease, transform 0.16s ease;
+}
+
+.v3-next-link--pill:hover {
+  border-color: var(--ink-primary);
+  transform: translateY(-1px);
+  text-decoration: none;
+}
+
 .v3-next-legal {
   display: inline-flex;
   flex-wrap: wrap;

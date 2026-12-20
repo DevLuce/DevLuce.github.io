@@ -110,7 +110,7 @@
       title: function (d, t) {
         return "好友以 " + t + " 通關每日 #" + d + "！快來挑戰刷新紀錄";
       },
-      sub: "無須帳號即可在同一盤面展開計時對戰。可前往 App Store 或 Google Play 免費下載 CrownGrid。",
+      sub: "無須帳號即可在同一盤面展開計時對戰。可前往 App Store 或 Google Play 下載 CrownGrid。",
       openBtn: "在 CrownGrid App 中挑戰",
       iosBtn: "前往 App Store 下載",
       playBtn: "前往 Google Play 下載",
@@ -135,8 +135,8 @@
   var lang = resolveLang();
   var t = COPY[lang] || COPY.en;
   var deepLink = "crowngrid://challenge?d=" + String(day) + "&t=" + String(sec);
-  var appStoreUrl = "https://apps.apple.com/app/id6841664173";
-  var playStoreUrl = "https://play.google.com/store/apps/details?id=com.devluce.crowngrid";
+  var appStoreUrl = "https://apps.apple.com/app/id6841664173?ct=web_crowngrid_challenge_banner&mt=8";
+  var playStoreUrl = "https://play.google.com/store/apps/details?id=com.devluce.crowngrid&referrer=utm_source%3Ddevluce_web%26utm_medium%3Dchallenge_banner%26utm_campaign%3Dcrowngrid";
 
   var section = document.createElement("section");
   section.className = "challenge-wrap";
@@ -191,12 +191,20 @@
   storeBtn.className = "btn btn--slate-ghost";
   storeBtn.setAttribute("href", appStoreUrl);
   storeBtn.setAttribute("rel", "noopener noreferrer");
+  storeBtn.setAttribute("data-analytics-event", "store_cta_click");
+  storeBtn.setAttribute("data-app", "crowngrid");
+  storeBtn.setAttribute("data-store", "app_store");
+  storeBtn.setAttribute("data-slot", "challenge_banner");
   storeBtn.textContent = t.iosBtn;
 
   var playBtn = document.createElement("a");
   playBtn.className = "btn btn--slate-ghost";
   playBtn.setAttribute("href", playStoreUrl);
   playBtn.setAttribute("rel", "noopener noreferrer");
+  playBtn.setAttribute("data-analytics-event", "store_cta_click");
+  playBtn.setAttribute("data-app", "crowngrid");
+  playBtn.setAttribute("data-store", "google_play");
+  playBtn.setAttribute("data-slot", "challenge_banner");
   playBtn.textContent = t.playBtn;
 
   actions.appendChild(openBtn);

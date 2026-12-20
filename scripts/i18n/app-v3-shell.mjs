@@ -1,14 +1,19 @@
 import {
   LANG_MAP,
+  LIVE_APP_SLUGS,
+  SITE_ORIGIN,
   UI_COMMON,
+  appStoreUrlWithAttr,
   escHtml,
   hubPath,
   pagePath,
+  playStoreUrlWithAttr,
   privacyPath,
   supportPath,
   termsPath,
   renderFooterLangBar,
   renderBrandMarkSvg,
+  renderStudioAnalyticsScript,
   renderStudioFaviconLinks,
   renderStudioSharedCss,
   pretendardLink,
@@ -116,7 +121,7 @@ function scrubPromoCopy(str) {
     .replace(/\bWatermark-Offline\b/gi, "Zero Watermark")
     .replace(/\bWatermark-Free\b/gi, "Zero Watermark")
     .replace(/\bwatermark-high-resolution\b/gi, "no-watermark high-resolution")
-    .replace(/\b100%\s+free\b/gi, "offline")
+    .replace(/\b100%\s+free\b/gi, (m) => (m[0] === "F" ? "Offline" : "offline"))
     .replace(/\bcompletely\s+free\b/gi, "offline")
     .replace(/\bdistraction-free\b/gi, "focused")
     .replace(/\bspoiler-free\b/gi, "no-spoiler")
@@ -126,7 +131,8 @@ function scrubPromoCopy(str) {
     .replace(/\bfriction-free\b/gi, "instant")
     .replace(/\bhands-free\b/gi, "automatic")
     .replace(/\bad-free\b/gi, "uninterrupted")
-    .replace(/\bfree\b/gi, "offline")
+    .replace(/\bfree\b/gi, (m) => (m[0] === "F" ? "Offline" : "offline"))
+    .replace(/\b(offline)(\s+\1)+\b/gi, "$1")
     .replace(/무료/g, "오프라인")
     .replace(/無料/g, "オフライン")
     .replace(/gratuito/gi, "offline")
@@ -208,12 +214,21 @@ export function composeAppV3Page(slug, langKey, legacyHtml) {
     /<meta\s+name="theme-color"\s+content="[^"]*"\s*\/?>/i,
     `<meta name="theme-color" content="${meta.bg}" />`
   );
-  // Standardize brand favicon & apple-touch-icon across all 96 app landing pages
+  // Standardize brand favicon & apple-touch-icon across all app landing pages
   headInner = headInner.replace(/^[ \t]*<link\s+rel="(?:icon|apple-touch-icon)"[^>]*>\r?\n?/gim, "");
   headInner = headInner.replace(
     /([ \t]*<script src="\/studio-lang\.js"><\/script>\r?\n)/,
     `$1${renderStudioFaviconLinks()}\n`
   );
+  // Inject iOS Smart App Banner strictly for live iOS apps (never for pending/unapproved iOS apps)
+  headInner = headInner.replace(/^[ \t]*<meta\s+name="apple-itunes-app"[^>]*>\r?\n?/gim, "");
+  if (meta.status === "live" && meta.iosAppId) {
+    const smartBannerTag = `  <meta name="apple-itunes-app" content="app-id=${meta.iosAppId}, app-argument=${SITE_ORIGIN}/${slug}/" />`;
+    headInner = headInner.replace(
+      /(<meta\s+name="theme-color"[^>]*>\r?\n)/i,
+      `$1${smartBannerTag}\n`
+    );
+  }
   // Scrub any legacy promo/free terms from <head> (<title>, <meta description>, JSON-LD)
   headInner = scrubPromoCopy(headInner);
 
@@ -251,10 +266,28 @@ export function composeAppV3Page(slug, langKey, legacyHtml) {
   const isIosUniversal = meta.platform === "ios-universal";
   let heroCtasHtml = "";
   let platformMeta = UI.appMetaPreview;
-  if (meta.status === "live" && meta.appStoreUrl && meta.playStoreUrl) {
-    platformMeta = UI.appMetaLive;
-    heroCtasHtml = `            <a class="v3-app-btn v3-app-btn--primary" href="${meta.appStoreUrl}" rel="noopener noreferrer">${APPLE_SVG}<span>${escHtml(UI.appCtaAppStore)}</span></a>
-            <a class="v3-app-btn v3-app-btn--secondary" href="${meta.playStoreUrl}" rel="noopener noreferrer">${PLAY_SVG}<span>${escHtml(UI.appCtaGooglePlay)}</span></a>`;
+  if (meta.status === "live" && (meta.appStoreUrl || meta.playStoreUrl)) {
+    const ctaParts = [];
+    if (meta.appStoreUrl) {
+      const iosHref = appStoreUrlWithAttr(meta.appStoreUrl, slug, "hero");
+      ctaParts.push(
+        `            <a class="v3-app-btn v3-app-btn--primary" href="${escHtml(iosHref)}" rel="noopener noreferrer" data-analytics-event="store_cta_click" data-app="${slug}" data-store="app_store" data-slot="hero">${APPLE_SVG}<span>${escHtml(UI.appCtaAppStore)}</span></a>`
+      );
+    }
+    if (meta.playStoreUrl) {
+      const playHref = playStoreUrlWithAttr(meta.playStoreUrl, slug, "hero");
+      const btnStyle = meta.appStoreUrl ? "v3-app-btn--secondary" : "v3-app-btn--primary";
+      ctaParts.push(
+        `            <a class="v3-app-btn ${btnStyle}" href="${escHtml(playHref)}" rel="noopener noreferrer" data-analytics-event="store_cta_click" data-app="${slug}" data-store="google_play" data-slot="hero">${PLAY_SVG}<span>${escHtml(UI.appCtaGooglePlay)}</span></a>`
+      );
+    }
+    if (meta.hasTool) {
+      ctaParts.push(
+        `            <a class="v3-app-btn v3-app-btn--secondary" href="#workbench-tool">${escHtml(UI.appCtaTool)}</a>`
+      );
+    }
+    platformMeta = meta.appStoreUrl && meta.playStoreUrl ? UI.appMetaLive : UI.appMetaPlayLive;
+    heroCtasHtml = ctaParts.join("\n");
   } else if (isMac && meta.hasTool) {
     platformMeta = UI.appMetaMac;
     heroCtasHtml = `            <a class="v3-app-btn v3-app-btn--primary" href="#workbench-tool">${escHtml(UI.appCtaTool)}</a>
@@ -319,6 +352,34 @@ ${toolHtml}
   const contactEmail = meta.supportEmail || "whchoi000@gmail.com";
   const toneClass = meta.isDark ? "v3-app-hero--dark" : "v3-app-hero--light";
   const screensHeading = UI.screensSectionTitle.replace("{name}", meta.name);
+
+  const isLiveCrossApp = LIVE_APP_SLUGS.includes(slug);
+  const nextStripPrimaryHtml = isLiveCrossApp
+    ? `<div class="v3-live-cross" aria-label="${escHtml(UI.liveCrossTitle)}">
+            <span class="v3-next-link__label">${escHtml(UI.liveCrossTitle)}</span>
+            <div class="v3-live-cross__links">
+${LIVE_APP_SLUGS.filter((s) => s !== slug)
+  .map((targetSlug) => {
+    const targetMeta = APP_V3_META[targetSlug];
+    return `              <a class="v3-next-link v3-next-link--pill" href="${pagePath(targetSlug, langKey)}">
+                <span class="v3-next-link__app">
+                  <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/${targetSlug}-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+                  <span>${escHtml(targetMeta.name)}</span>
+                </span>
+              </a>`;
+  })
+  .join("\n")}
+            </div>
+          </div>`
+    : `<a class="v3-next-link" href="${nextHref}">
+            <span class="v3-next-link__label">${escHtml(UI.nextInStudio)}</span>
+            <span class="v3-next-link__app">
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/${nextSlug}-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <span>${escHtml(nextMeta.name)}</span>
+            </span>
+          </a>`;
+
+  const allBodyScripts = [bodyScripts, renderStudioAnalyticsScript().trim()].filter(Boolean).join("\n  ");
 
   return `<!DOCTYPE html>
 <html lang="${langObj.htmlLang}">
@@ -396,13 +457,7 @@ ${featuresHtml}
         </div>
 
         <div class="v3-next-strip">
-          <a class="v3-next-link" href="${nextHref}">
-            <span class="v3-next-link__label">${escHtml(UI.nextInStudio)}</span>
-            <span class="v3-next-link__app">
-              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/${nextSlug}-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
-              <span>${escHtml(nextMeta.name)}</span>
-            </span>
-          </a>
+          ${nextStripPrimaryHtml}
           <div class="v3-next-legal">
             <a href="${privHref}">${escHtml(U.privacyPolicy)}</a>
             ${termsHref ? `<a href="${termsHref}">${escHtml(U.terms)}</a>\n            ` : ""}<a href="${suppHref}">${escHtml(U.support)}</a>
@@ -432,7 +487,7 @@ ${renderFooterLangBar(slug, langKey)}
       </div>
     </div>
   </footer>
-  ${bodyScripts}
+  ${allBodyScripts}
 </body>
 </html>
 `;

@@ -806,6 +806,7 @@
     let selectedIdx = null;
     let moves = 0;
     let solved = false;
+    let trackedInteract = false;
     let deadEndInfo = null;
     let lastMovedTo = -1;
 
@@ -1041,9 +1042,28 @@
         lastMovedTo = idx;
         selectedIdx = null;
 
+        if (!trackedInteract) {
+          trackedInteract = true;
+          if (typeof window.devluceTrack === "function") {
+            window.devluceTrack("web_tool_interact", {
+              app: "glazesort",
+              tool: "daily_bead_demo",
+              lang: langKey,
+            });
+          }
+        }
+
         if (engine.isBoardSolved(board)) {
           solved = true;
           deadEndInfo = null;
+          if (typeof window.devluceTrack === "function") {
+            window.devluceTrack("web_tool_complete", {
+              app: "glazesort",
+              tool: "daily_bead_demo",
+              moves: moves,
+              lang: langKey,
+            });
+          }
         } else {
           const diag = engine.diagnoseSafeBranch(history, 12000);
           deadEndInfo = diag.isDeadEnd ? diag : null;
@@ -1080,6 +1100,7 @@
       selectedIdx = null;
       moves = 0;
       solved = false;
+      trackedInteract = false;
       deadEndInfo = null;
       lastMovedTo = -1;
       renderBoard();

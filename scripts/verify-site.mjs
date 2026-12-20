@@ -236,10 +236,12 @@ for (const reqFile of [
   "app-ads.txt",
   "robots.txt",
   "sitemap.xml",
+  "sitemap-live.xml",
   "index.html",
   "studio.css",
   "studio-shared.css",
   "studio-lang.js",
+  "studio-analytics.js",
   "studio-hub.js",
   "favicon.svg",
   "favicon-32x32.png",
@@ -268,6 +270,9 @@ if (!appAdsBuf.toString("utf8").includes("google.com, pub-2052076226310474, DIRE
 const fbRobots = fs.readFileSync(path.join(ROOT, "robots.txt"), "utf8");
 if (!fbRobots.includes(`Sitemap: ${SITE_ORIGIN}/sitemap.xml`)) {
   errors.push("firebase-hosting/public/robots.txt missing Firebase Hosting sitemap URL");
+}
+if (!fbRobots.includes(`Sitemap: ${SITE_ORIGIN}/sitemap-live.xml`)) {
+  errors.push("firebase-hosting/public/robots.txt missing Firebase Hosting sitemap-live.xml URL");
 }
 
 for (const reqPage of REQUIRED_PAGES) {
@@ -562,6 +567,7 @@ for (const file of htmlFiles) {
       val.startsWith("mailto:") ||
       val.startsWith("tel:") ||
       val.startsWith("crowngrid://") ||
+      val.startsWith("loadrack://") ||
       val.startsWith("neatloop://") ||
       val.startsWith("retrohue://") ||
       val.startsWith("blindslot://") ||
@@ -663,6 +669,31 @@ for (const reqPage of REQUIRED_PAGES) {
   }
 }
 
+// 4b. Verify lightweight sitemap-live.xml (Hub + LIVE 3 apps only)
+const sitemapLive = fs.readFileSync(path.join(ROOT, "sitemap-live.xml"), "utf8");
+const liveLocSet = new Set();
+for (const re of [/<loc>([^<]+)<\/loc>/g, /xhtml:link[^>]*href="([^"]+)"/g]) {
+  let m;
+  while ((m = re.exec(sitemapLive)) !== null) {
+    const url = m[1].trim();
+    if (re.source.startsWith("<loc>")) {
+      if (liveLocSet.has(url)) errors.push(`sitemap-live.xml duplicate <loc>: ${url}`);
+      liveLocSet.add(url);
+    }
+    if (!url.startsWith(SITE_ORIGIN) || !url.endsWith("/")) {
+      errors.push(`sitemap-live.xml URL invalid: ${url}`);
+      continue;
+    }
+    const localPath = url.slice(SITE_ORIGIN.length) || "/";
+    if (!resolveInternalPath(localPath, path.join(ROOT, "sitemap-live.xml"))) {
+      errors.push(`sitemap-live.xml URL does not map to local file: ${url}`);
+    }
+  }
+}
+if (liveLocSet.size < 24 || liveLocSet.size > 50) {
+  errors.push(`sitemap-live.xml expected 24..50 URLs, got ${liveLocSet.size}`);
+}
+
 // 5. Screenshot size check (< 100 KB)
 const webpFiles = allFiles.filter((f) => f.endsWith(".webp"));
 for (const wf of webpFiles) {
@@ -689,6 +720,8 @@ for (const jsPath of jsFiles) {
 for (const relJs of [
   "crowngrid/challenge.js",
   "loadrack/plate-calc.js",
+  "loadrack/routine/routine-fallback.js",
+  "studio-analytics.js",
   "peakdeck/peakdeck-engine.js",
   "peakdeck/peakdeck-ui.js",
   "neatloop/neatloop-nl1.js",
@@ -795,6 +828,9 @@ for (const legacyPage of [
   "crowngrid/ko/privacy/index.html",
   "crowngrid/support/index.html",
   "crowngrid/ko/support/index.html",
+  "loadrack/index.html",
+  "loadrack/privacy/index.html",
+  "loadrack/support/index.html",
 ]) {
   const lp = path.join(REPO_ROOT, legacyPage);
   if (!fs.existsSync(lp)) {
@@ -949,8 +985,12 @@ if (!fs.existsSync(firebaseJsonPath)) {
     if (Array.isArray(fbCfg?.hosting?.redirects) && fbCfg.hosting.redirects.length > 0) {
       errors.push("firebase.json must keep 0 redirects (AASA fails on HTTP 301/302 redirects)");
     }
-    if (Array.isArray(fbCfg?.hosting?.rewrites) && fbCfg.hosting.rewrites.length > 0) {
-      errors.push("firebase.json must keep 0 rewrites");
+    if (Array.isArray(fbCfg?.hosting?.rewrites)) {
+      for (const rw of fbCfg.hosting.rewrites) {
+        if (rw?.source !== "/loadrack/routine**" || rw?.destination !== "/loadrack/routine/index.html") {
+          errors.push(`firebase.json unexpected rewrite rule: ${JSON.stringify(rw)}`);
+        }
+      }
     }
   } catch (e) {
     errors.push(`firebase.json invalid JSON: ${e.message}`);

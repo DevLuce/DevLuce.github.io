@@ -839,6 +839,19 @@ h1, h2, h3 {
   color: var(--text-secondary);
 }
 
+.clear-panel__store {
+  margin-top: 14px;
+  display: flex;
+  justify-content: center;
+}
+
+.clear-panel__play-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
 /* Content Sections (GEO Direct Answer, Features, Honest Ads) */
 .section {
   padding: 44px 0;

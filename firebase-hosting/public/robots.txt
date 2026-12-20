@@ -31,4 +31,5 @@ Allow: /
 User-agent: *
 Allow: /
 
+Sitemap: https://devluce-studio.web.app/sitemap-live.xml
 Sitemap: https://devluce-studio.web.app/sitemap.xml

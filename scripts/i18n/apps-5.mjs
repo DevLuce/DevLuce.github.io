@@ -5,6 +5,7 @@ import {
   UI_COMMON,
   escHtml,
   pagePath,
+  playStoreUrlWithAttr,
   fullUrl,
   hubPath,
   privacyPath,
@@ -29,7 +30,7 @@ const GS_DATA = {
     ogDesc: "Play today's exact Morning Daily Warmup ceramic bead sort puzzle in your browser—with embossed Okabe-Ito symbols, Safe Branch Rewind, and 9:16 Porcelain Seal PNG export.",
     navDemo: "30s Web Demo",
     themeAria: "Toggle Cool Mist light or Deep Mist dark theme",
-    badges: ["TestFlight · 6 Languages", "100% Solvable · Zero Timers", "Offline · Local SQLite"],
+    badges: ["Google Play · 6 Languages", "100% Solvable · Zero Timers", "Offline · Local SQLite"],
     h1: "Kiln-Glazed Ceramic Bead Sort — Calm, Clear & 100% Fair.",
     lead: "Play today's Morning Daily Warmup (5 colors) right here in 30 seconds—synced via the exact same mulberry32 seed as the mobile app, with Okabe-Ito colorblind glazes, embossed symbols, zero timers, and 9:16 Porcelain Seal PNG export.",
     courseLabel: "Morning Daily #1 · Warmup (5 Glazes)",
@@ -48,8 +49,9 @@ const GS_DATA = {
     playAgainBtn: "Play Again",
     geoQ: "What is GlazeSort?",
     geoBody: "GlazeSort (com.devluce.glazesort) is an offline ceramic bead color sorting puzzle for iOS and Android designed for eye comfort, colorblind accessibility, and fair play. Instead of neon liquid tubes, GlazeSort arranges kiln-glazed porcelain beads (44–50pt) inside floating 3D glass cylinders on a calm Cool Mist canvas, pairing 10 Okabe-Ito colorblind-safe glazes with crisp 24–28pt embossed symbols and Atkinson Hyperlegible Large Print typography. Every stage across 100 curated levels, endless 101+ boards, and the Morning 3-Stage Daily Course is verified 100% solvable by an A* solver with zero extra slots required, backed by Safe Branch Rewind if you hit a dead end—with zero timers and zero mid-level forced ads.",
-    bridgeCopy: "Cleared Today's Warmup? Continue offline with Focus (7 colors), Master (9 colors), 100+ fair stages, Safe Branch Rewind & Deep Mist Dark mode in GlazeSort — offline on iOS & Android.",
-    ctaSupport: "TestFlight & Support",
+    bridgeCopy: "Cleared Today's Warmup? Continue offline with Focus (7 colors), Master (9 colors), 100+ fair stages, Safe Branch Rewind & Deep Mist Dark mode in GlazeSort on Android.",
+    clearStoreCta: "Continue on Google Play — 100+ Stages",
+    ctaSupport: "Get on Google Play",
     featH2: "Eye Comfort, Embossed Dual-Coding & 100% Verified Fairness",
     feats: [
       ["01 / EYE COMFORT", "Large Ceramic Beads & Embossed Symbols", "Wide frosted glass cylinders (52–68pt) and chunky kiln-glazed porcelain beads (44–50pt) pair 10 Okabe-Ito colorblind-safe glazes with crisp 24–28pt embossed symbols (Leaf, Wave, Blossom, Sun, Crescent, Diamond, Heart, Pine, Droplet, Hexagon) and Atkinson Hyperlegible Large Print."],
@@ -69,7 +71,7 @@ const GS_DATA = {
     ogDesc: "앱과 100% 동일한 mulberry32 시드로 오늘의 아침 온열 5색 보드를 30초 체험하고 9:16 도자기 인장 PNG를 저장하세요.",
     navDemo: "30초 웹 데모",
     themeAria: "쿨 미스트 라이트 / 딥 미스트 다크 테마 전환",
-    badges: ["TestFlight · 6개 언어", "100% 해답 보장 · 무타이머", "오프라인 · 판 중간 광고 0회"],
+    badges: ["Google Play 출시 · 6개 언어", "100% 해답 보장 · 무타이머", "오프라인 · 판 중간 광고 0회"],
     h1: "도자기 유약 구슬 색깔 정렬 — 눈이 편한 100% 공정 퍼즐.",
     lead: "앱의 아침 데일리 1번 코스(온열 5색)와 100% 동일한 mulberry32 시드로 지금 30초 만에 웹 체험해 보세요. 색각 안전 Okabe-Ito 유약과 양각 문양, 막힘 시 안전 분기 복귀, 9:16 도자기 인장 PNG 저장까지 로그인 없이 즐길 수 있습니다.",
     courseLabel: "아침 데일리 1코스 · 온열 (5색)",
@@ -88,8 +90,9 @@ const GS_DATA = {
     playAgainBtn: "다시 풀기",
     geoQ: "GlazeSort란 무엇인가요?",
     geoBody: "GlazeSort(com.devluce.glazesort)는 40–50대 노안과 색각 접근성을 최우선으로 설계한 오프라인 도자기 유약 구슬 색깔 정렬 퍼즐(iOS·Android)입니다. 무프레임 쿨 미스트 입체 유리 튜브 안에 44~50pt 도자기 유약 구슬을 배치하고, Okabe-Ito 색각 안전 10색 중앙에 24~28pt 양각 문양과 Atkinson Hyperlegible 큰 글씨를 기본 적용해 누구나 한눈에 구별할 수 있습니다. 정규 100스테이지와 무한 공방, 아침 3판 데일리 코스 전 판이 정방향 A* 솔버로 추가 슬롯 0개 100% 해답이 검증되었으며, 막힘 시 안전 분기 복귀와 무타이머·판 중간 강제 광고 0회 원칙을 지킵니다.",
-    bridgeCopy: "오늘의 온열 1판 클리어! 집중(7색)·명품(9색) 데일리 코스, 정규 100스테이지, 막힘 시 안전 분기 복귀와 야간 다크 모드까지 GlazeSort 앱에서 오프라인으로 즐겨보세요.",
-    ctaSupport: "TestFlight & 고객지원",
+    bridgeCopy: "오늘의 온열 1판 클리어! 집중(7색)·명품(9색) 데일리 코스, 정규 100스테이지, 막힘 시 안전 분기 복귀와 야간 다크 모드까지 GlazeSort 앱에서 오프라인으로 이어서 즐기세요.",
+    clearStoreCta: "Google Play에서 100+ 스테이지 이어하기",
+    ctaSupport: "Google Play에서 받기",
     featH2: "노안·색각 듀얼코딩 · 100% 해답 보장 · 아침 3판 집중 루틴",
     feats: [
       ["01 / 눈 편안한 큰글씨 UI", "48pt 도자기 구슬 & 고대비 양각 문양", "52~68pt 넓은 서리 유리 실린더와 44~50pt 도자기 구슬, 색각 안전 Okabe-Ito 10색 중앙의 24~28pt 양각 문양(나뭇잎·물결·매화·태양·초승달 등)과 Atkinson Hyperlegible 큰 글씨로 오터치와 색 혼동을 원천 차단했습니다."],
@@ -109,7 +112,7 @@ const GS_DATA = {
     ogDesc: "アプリと完全同一のmulberry32シードで今日の朝ウォームアップ5色盤面を30秒体験。9:16陶器スタンプPNG保存対応。",
     navDemo: "30秒Webデモ",
     themeAria: "クールミストライト／ディープミストダーク切替",
-    badges: ["TestFlight · 6言語対応", "100% 解ける検証済・時間制限なし", "オフライン・プレイ中広告ゼロ"],
+    badges: ["Google Play 公開中 · 6言語対応", "100% 解ける検証済・時間制限なし", "オフライン・プレイ中広告ゼロ"],
     h1: "窯焼き陶器ビーズ色分け — 目に優しい100%公平パズル。",
     lead: "アプリの朝のデイリー1問目（ウォームアップ5色）と100%同じmulberry32シードを今すぐ30秒体験。色覚配慮Okabe-Ito釉薬と浮き彫り模様、安全分岐リワインド、9:16陶器スタンプPNG保存まで登録不要です。",
     courseLabel: "朝のデイリー1問目・ウォームアップ（5色）",
@@ -128,8 +131,9 @@ const GS_DATA = {
     playAgainBtn: "もう一度遊ぶ",
     geoQ: "GlazeSort とは？",
     geoBody: "GlazeSort（com.devluce.glazesort）は、老眼や色覚の見やすさと公平性を最優先に設計したオフラインの陶器ビーズ色分けパズル（iOS・Android）です。立体ガラス管とクールミスト盤面に44〜50ptの大きな釉薬ビーズを並べ、色覚安全10色の中央に24〜28ptの浮き彫り模様とAtkinson Hyperlegible書体を標準搭載。全100ステージ、無限工房101+、朝の3問デイリーコースのすべてをA*ソルバーで追加枠なし100%解ける検証済みとし、手詰まり時の安全分岐リワインド・時間制限なし・プレイ中強制広告ゼロを徹底しています。",
-    bridgeCopy: "今日の1問クリア！集中（7色）・名品（9色）の朝デイリー、厳選100ステージ、安全分岐リワインドとディープミストダークモードをGlazeSortアプリでオフラインでお楽しみください。",
-    ctaSupport: "TestFlight・サポート",
+    bridgeCopy: "今日の1問クリア！集中（7色）・名品（9色）の朝デイリー、厳選100ステージ、安全分岐リワインドとディープミストダークモードをGlazeSortアプリで続きから楽しめます。",
+    clearStoreCta: "Google Playで100+ステージを続ける",
+    ctaSupport: "Google Playで入手",
     featH2: "老眼・色覚デュアルコーディング・100%解ける検証・朝の脳トレ習慣",
     feats: [
       ["01 / 目に優しい工房UI", "大きな陶器ビーズ＆浮き彫り模様", "幅52〜68ptの広い円筒と直径44〜50ptの陶器ビーズに、色覚安全10色＋24〜28ptの浮き彫り模様（葉・波・梅・太陽・三日月など）と大きな文字を組み合わせて見やすさを追求しました。"],
@@ -149,7 +153,7 @@ const GS_DATA = {
     ogDesc: "Juega hoy el calentamiento diario de 5 tonos con la misma semilla mulberry32 de la app, símbolos Okabe-Ito en relieve y sello PNG 9:16.",
     navDemo: "Demo Web 30 s",
     themeAria: "Cambiar entre tema claro Cool Mist y tema oscuro Deep Mist",
-    badges: ["TestFlight · 6 Idiomas", "100 % Resoluble · Sin Reloj", "offline · Cero Anuncios en Partida"],
+    badges: ["Google Play · 6 Idiomas", "100 % Resoluble · Sin Reloj", "Offline · Cero Anuncios en Partida"],
     h1: "Ordena Cuentas de Cerámica — Claro, Tranquilo y 100 % Justo.",
     lead: "Juega en 30 segundos el Calentamiento Matutino de hoy (5 tonos) con exactamente la misma semilla mulberry32 de la app móvil: esmaltes Okabe-Ito, símbolos en relieve, sin reloj y sello cerámico 9:16 en PNG.",
     courseLabel: "Reto Matutino #1 · Calentamiento (5 Tonos)",
@@ -168,8 +172,9 @@ const GS_DATA = {
     playAgainBtn: "Jugar Otra Vez",
     geoQ: "¿Qué es GlazeSort?",
     geoBody: "GlazeSort (com.devluce.glazesort) es un puzzle offline y sin conexión de cuentas de cerámica esmaltada para iOS y Android diseñado para la comodidad visual, la accesibilidad para daltonismo y el juego justo. Sus cilindros amplios de vidrio esmerilado (52–68pt) sobre un lienzo sereno Cool Mist alojan cuentas grandes (44–50pt) en 10 tonos seguros Okabe-Ito con símbolos en relieve de 24–28pt y tipografía Atkinson Hyperlegible. Los 100 niveles, el modo infinito 101+ y el Circuito Matutino de 3 niveles están verificados al 100 % como resolubles con solucionador A* sin huecos extra, con Retroceso Seguro, sin reloj y cero anuncios a mitad de partida.",
-    bridgeCopy: "¿Completaste el calentamiento de hoy? Sigue sin conexión con Enfoque (7 tonos), Maestro (9 tonos), más de 100 niveles justos, Retroceso Seguro y modo oscuro Deep Mist en GlazeSort — offline en iOS y Android.",
-    ctaSupport: "TestFlight y Soporte",
+    bridgeCopy: "¿Completaste el calentamiento de hoy? Sigue sin conexión con Enfoque (7 tonos), Maestro (9 tonos), más de 100 niveles justos, Retroceso Seguro y modo oscuro Deep Mist en GlazeSort.",
+    clearStoreCta: "Seguir en Google Play — 100+ niveles",
+    ctaSupport: "Obtener en Google Play",
     featH2: "Comodidad Visual, Doble Codificación y 100 % Resoluble",
     feats: [
       ["01 / COMODIDAD VISUAL", "Cuentas Grandes y Símbolos en Relieve", "Cilindros amplios (52–68pt) y cuentas de porcelana (44–50pt) combinan 10 esmaltes seguros Okabe-Ito con 10 símbolos nítidos en relieve (Hoja, Ola, Flor, Sol, Luna y más) más modo Letra Grande Atkinson Hyperlegible."],
@@ -189,7 +194,7 @@ const GS_DATA = {
     ogDesc: "Spiele das heutige Morgen-Aufwärmen (5 Farben) mit demselben mulberry32-Seed wie in der App, Okabe-Ito-Relief-Symbolen und 9:16-Porzellanstempel-PNG.",
     navDemo: "30-Sek.-Demo",
     themeAria: "Helles Cool-Mist- oder dunkles Deep-Mist-Design umschalten",
-    badges: ["TestFlight · 6 Sprachen", "100 % Lösbar · Ohne Zeitdruck", "offline · Null Werbung im Level"],
+    badges: ["Google Play · 6 Sprachen", "100 % Lösbar · Ohne Zeitdruck", "Offline · Null Werbung im Level"],
     h1: "Keramik-Perlen Farbsortieren — Klar, Ruhig & 100 % Fair.",
     lead: "Spiele das heutige Morgen-Aufwärmen (5 Farben) in 30 Sekunden direkt hier – mit exakt demselben mulberry32-Seed wie in der App, Okabe-Ito-Farben, Relief-Symbolen, ohne Timer und 9:16-Porzellanstempel-PNG.",
     courseLabel: "Morgen-Kurs #1 · Aufwärmen (5 Farben)",
@@ -208,8 +213,9 @@ const GS_DATA = {
     playAgainBtn: "Nochmal spielen",
     geoQ: "Was ist GlazeSort?",
     geoBody: "GlazeSort (com.devluce.glazesort) ist ein Offline-Keramik-Perlen-Farbsortierspiel für iOS und Android mit Fokus auf Augenfreundlichkeit, Barrierefreiheit und faires Rätseln. Breite Mattglas-Zylinder (52–68pt) auf einer ruhigen Cool-Mist-Fläche halten große glasierte Porzellan-Perlen (44–50pt) in 10 farbfehlsichtfreundlichen Okabe-Ito-Glasuren mit 24–28pt-Relief-Symbolen und Atkinson-Hyperlegible-Großschrift. Alle 100 Level, Endlos-Bretter 101+ und der 3-stufige Morgen-Kurs sind per A*-Solver ohne Zusatzplatz 100 % lösbar geprüft – mit Sicherem Rücksprung, ohne Timer und null Werbung mitten im Level.",
-    bridgeCopy: "Heutiges Aufwärmen gelöst? Spiele offline weiter mit Fokus (7 Farben), Meister (9 Farben), 100+ fairen Leveln, Sicherem Rücksprung & Deep-Mist-Dunkelmodus in GlazeSort — offline für iOS & Android.",
-    ctaSupport: "TestFlight & Support",
+    bridgeCopy: "Heutiges Aufwärmen gelöst? Spiele offline weiter mit Fokus (7 Farben), Meister (9 Farben), 100+ fairen Leveln, Sicherem Rücksprung & Deep-Mist-Dunkelmodus in GlazeSort.",
+    clearStoreCta: "Bei Google Play weiter — 100+ Level",
+    ctaSupport: "Bei Google Play holen",
     featH2: "Große Relief-Symbole, 100 % Lösbar & Ruhiger Morgen-Kurs",
     feats: [
       ["01 / AUGENFREUNDLICH", "Große Keramik-Perlen & Relief-Symbole", "Breite Mattglas-Zylinder (52–68pt) und große Porzellan-Perlen (44–50pt) verbinden 10 Okabe-Ito-Glasuren mit 10 deutlichen Relief-Symbolen (Blatt, Welle, Blüte, Sonne, Sichel usw.) und Atkinson-Hyperlegible-Schrift."],
@@ -229,7 +235,7 @@ const GS_DATA = {
     ogDesc: "與手機 App 採用完全相同的 mulberry32 種子，免登入 30 秒體驗今日晨間暖身 5 色關卡，過關可儲存 9:16 青瓷印章 PNG。",
     navDemo: "30 秒試玩",
     themeAria: "切換清霧淺色或深霧暗色主題",
-    badges: ["TestFlight · 6 國語言", "100% 必有解・不限時", "離線・中途零強制廣告"],
+    badges: ["Google Play 已上架 · 6 國語言", "100% 必有解・不限時", "離線・中途零強制廣告"],
     h1: "窯燒陶瓷珠顏色分類 — 護眼清晰、100% 必有解。",
     lead: "免登入立即試玩今日晨間每日第 1 關（暖身 5 色）——與行動 App 採用完全相同的 mulberry32 種子，內建 Okabe-Ito 色覺安全釉色、立體浮雕紋樣、安全分歧回溯與 9:16 青瓷印章 PNG 儲存。",
     courseLabel: "晨間每日第 1 關・暖身（5 色）",
@@ -248,8 +254,9 @@ const GS_DATA = {
     playAgainBtn: "再玩一次",
     geoQ: "什麼是 GlazeSort？",
     geoBody: "GlazeSort（com.devluce.glazesort）是一款專為老花與色覺友善打造、離線的窯燒陶瓷珠顏色分類益智 App（iOS 與 Android）。無框清霧立體玻璃瓶（52–68pt）搭配 44–50pt 大顆陶瓷珠，結合 10 種 Okabe-Ito 色覺安全釉色、24–28pt 立體浮雕紋樣與 Atkinson Hyperlegible 特大字體。全數 100 道精選關卡、101+ 無限工房與晨間 3 關每日課程皆經 A* 演算法驗證免額外空位 100% 必有解，並內建安全分歧回溯、完全不限時與關卡中途零強制廣告。",
-    bridgeCopy: "完成今日暖身關了嗎？下載 GlazeSort 離線暢玩專注（7 色）、名品（9 色）每日課程、100+ 公平關卡、安全分歧回溯與深霧暗色模式——iOS 與 Android 離線。",
-    ctaSupport: "TestFlight 與支援",
+    bridgeCopy: "完成今日暖身關了嗎？前往 GlazeSort 離線暢玩專注（7 色）、名品（9 色）每日課程、100+ 公平關卡、安全分歧回溯與深霧暗色模式。",
+    clearStoreCta: "前往 Google Play 續玩 100+ 關卡",
+    ctaSupport: "前往 Google Play 下載",
     featH2: "護眼浮雕雙重編碼・100% 必有解驗證・晨間 5 分鐘專注習慣",
     feats: [
       ["01 / 護眼工藝介面", "大顆窯燒陶瓷珠＆立體浮雕紋樣", "加寬玻璃瓶（52–68pt）與大顆陶瓷珠（44–50pt），將 10 種 Okabe-Ito 色覺安全釉色與 10 款清晰浮雕紋樣（樹葉、波浪、梅花、太陽、新月等）及特大字體結合，單手輕點不誤觸。"],
@@ -263,6 +270,9 @@ const GS_DATA = {
   },
 };
 
+const GS_PLAY_BASE = "https://play.google.com/store/apps/details?id=com.devluce.glazesort";
+const PLAY_ICON_SVG = `<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.5.8-.5 1.4v16.8c0 .6.2 1.1.5 1.4l.1.1 9.4-9.4v-.2L3.7 2.1l-.1.1zm12.6 12.6-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1zm-12.5 7 9.9-5.6-3.2-3.2-6.7 8.8zm0-19.6 6.7 8.8 3.2-3.2-9.9-5.6z"/></svg>`;
+
 export function renderGlazeSort(langKey) {
   const D = GS_DATA[langKey];
   const U = UI_COMMON[langKey];
@@ -271,6 +281,7 @@ export function renderGlazeSort(langKey) {
   const appPath = pagePath("glazesort", langKey);
   const privHref = privacyPath("glazesort", langKey);
   const suppHref = supportPath("glazesort", langKey);
+  const clearPlayHref = playStoreUrlWithAttr(GS_PLAY_BASE, "glazesort", "tool_clear");
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -301,6 +312,9 @@ export function renderGlazeSort(langKey) {
         applicationCategory: "GameApplication",
         genre: "Puzzle",
         url: canonUrl,
+        installUrl: GS_PLAY_BASE,
+        downloadUrl: GS_PLAY_BASE,
+        sameAs: [GS_PLAY_BASE],
         image: `${SITE_ORIGIN}/assets/icons/glazesort.png`,
         inLanguage: ALL_IN_LANGUAGE,
         offers: {
@@ -464,6 +478,9 @@ ${JSON.stringify(jsonLd, null, 2)}
               <button type="button" class="btn" data-role="play-again-btn">${escHtml(D.playAgainBtn)}</button>
             </div>
             <p class="clear-panel__bridge">${escHtml(D.bridgeCopy)}</p>
+            <div class="clear-panel__store">
+              <a class="btn btn--celadon clear-panel__play-btn" href="${escHtml(clearPlayHref)}" rel="noopener noreferrer" data-analytics-event="store_cta_click" data-app="glazesort" data-store="google_play" data-slot="tool_clear">${PLAY_ICON_SVG}<span>${escHtml(D.clearStoreCta)}</span></a>
+            </div>
           </div>
         </div>
       </div>

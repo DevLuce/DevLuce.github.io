@@ -3,4 +3,5 @@ Allow: /
 Disallow: /swipeclean/
 Disallow: /crowngrid/
 Disallow: /zeroslip/
+Disallow: /loadrack/
 Sitemap: https://devluce.github.io/sitemap.xml

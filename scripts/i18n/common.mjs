@@ -1,5 +1,7 @@
 export const SITE_ORIGIN = "https://devluce-studio.web.app";
-export const TODAY = "2026-12-13";
+export const TODAY = "2026-12-20";
+
+export const LIVE_APP_SLUGS = ["crowngrid", "loadrack", "glazesort"];
 
 export const APP_SLUGS = [
   "swipeclean",
@@ -188,8 +190,21 @@ export const UI_COMMON = {
   },
 };
 
+export function playStoreUrlWithAttr(baseUrl, appSlug, slot) {
+  const ref = `utm_source%3Ddevluce_web%26utm_medium%3D${encodeURIComponent(slot)}%26utm_campaign%3D${encodeURIComponent(appSlug)}`;
+  return `${baseUrl}${baseUrl.includes("?") ? "&" : "?"}referrer=${ref}`;
+}
+
+export function appStoreUrlWithAttr(baseUrl, appSlug, slot) {
+  return `${baseUrl}${baseUrl.includes("?") ? "&" : "?"}ct=web_${encodeURIComponent(appSlug)}_${encodeURIComponent(slot)}&mt=8`;
+}
+
 export function renderStudioLangScript() {
   return `  <script src="/studio-lang.js"></script>`;
+}
+
+export function renderStudioAnalyticsScript() {
+  return `  <script src="/studio-analytics.js" defer></script>`;
 }
 
 export function renderStudioSharedCss() {

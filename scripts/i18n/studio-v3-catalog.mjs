@@ -7,18 +7,20 @@ export const SCREEN_MANIFEST = JSON.parse(
   fs.readFileSync(path.join(__dirname, "screen-manifest.json"), "utf8")
 );
 
-export const HERO_FEATURED_SLUGS = ["invopdf", "floor2d", "pokbi", "cutlo", "kogvel"];
+export const HERO_FEATURED_SLUGS = ["crowngrid", "loadrack", "glazesort", "invopdf", "floor2d"];
 
 export const BENTO_FLAGSHIP_SLUGS = [
+  "crowngrid",
+  "loadrack",
+  "glazesort",
+  "lodara",
   "invopdf",
   "cutlo",
-  "kogvel",
-  "floor2d",
-  "lodara",
-  "celrik",
 ];
 
 export const WORKBENCH_TOOL_SLUGS = [
+  "loadrack",
+  "glazesort",
   "invopdf",
   "floor2d",
   "pokbi",
@@ -34,15 +36,16 @@ export const WORKBENCH_TOOL_SLUGS = [
   "numdraft",
   "akefuda",
   "foilclash",
-  "glazesort",
   "blindslot",
   "retrohue",
   "neatloop",
   "peakdeck",
-  "loadrack",
 ];
 
 export const STUDIO_ORDER_SLUGS = [
+  "crowngrid",
+  "loadrack",
+  "glazesort",
   "invopdf",
   "floor2d",
   "pokbi",
@@ -58,16 +61,13 @@ export const STUDIO_ORDER_SLUGS = [
   "numdraft",
   "akefuda",
   "foilclash",
-  "glazesort",
   "blindslot",
   "retrohue",
   "neatloop",
   "peakdeck",
-  "loadrack",
   "ricoflux",
   "piprelic",
   "studyblock",
-  "crowngrid",
   "swipeclean",
 ];
 
@@ -340,7 +340,8 @@ export const APP_V3_META = {
     inkMuted: "#43555E",
     isDark: false,
     bentoSpan: "6",
-    status: "testflight",
+    status: "live",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.devluce.glazesort",
     supportEmail: "devluce.studio@gmail.com",
   },
   blindslot: {
@@ -417,7 +418,9 @@ export const APP_V3_META = {
     ink: "#F5F6F8",
     inkMuted: "#B8BEC9",
     isDark: true,
-    status: "testflight",
+    bentoSpan: "5",
+    status: "live",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.devluce.loadrack",
   },
   ricoflux: {
     name: "RicoFlux",
@@ -470,7 +473,9 @@ export const APP_V3_META = {
     ink: "#1B160F",
     inkMuted: "#5E5242",
     isDark: false,
+    bentoSpan: "7",
     status: "live",
+    iosAppId: "6841664173",
     appStoreUrl: "https://apps.apple.com/app/id6841664173",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.devluce.crowngrid",
   },
@@ -542,6 +547,7 @@ export const STUDIO_UI = {
     appCtaMacSupport: "macOS & Support",
     appCtaScreens: "View Screens",
     appMetaLive: "iOS · Android · 6 Languages",
+    appMetaPlayLive: "Android (Google Play) · 6 Languages",
     appMetaPreview: "iOS & Android · TestFlight · 6 Languages",
     appMetaReview: "iOS & Android · 6 Languages",
     appMetaMac: "macOS 14.0+ · Universal · 6 Languages",
@@ -551,6 +557,7 @@ export const STUDIO_UI = {
     screensSectionTitle: "Inside {name}",
     featuresSectionTitle: "Core Highlights",
     nextInStudio: "Next in Studio",
+    liveCrossTitle: "More Live Apps",
   },
   ko: {
     navFeatured: "대표작",
@@ -603,6 +610,7 @@ export const STUDIO_UI = {
     appCtaMacSupport: "macOS · 지원",
     appCtaScreens: "화면 보기",
     appMetaLive: "iOS · Android · 6개 언어",
+    appMetaPlayLive: "Android (Google Play) · 6개 언어",
     appMetaPreview: "iOS · Android · TestFlight · 6개 언어",
     appMetaReview: "iOS · Android · 6개 언어",
     appMetaMac: "macOS 14.0+ · Universal · 6개 언어",
@@ -612,6 +620,7 @@ export const STUDIO_UI = {
     screensSectionTitle: "{name} 실제 화면",
     featuresSectionTitle: "핵심 기능",
     nextInStudio: "다음 앱",
+    liveCrossTitle: "출시된 다른 앱",
   },
   ja: {
     navFeatured: "注目作",
@@ -664,6 +673,7 @@ export const STUDIO_UI = {
     appCtaMacSupport: "macOS・サポート",
     appCtaScreens: "画面を見る",
     appMetaLive: "iOS · Android · 6言語対応",
+    appMetaPlayLive: "Android (Google Play) · 6言語対応",
     appMetaPreview: "iOS · Android · TestFlight · 6言語",
     appMetaReview: "iOS · Android · 6言語対応",
     appMetaMac: "macOS 14.0+ · Universal · 6言語対応",
@@ -673,6 +683,7 @@ export const STUDIO_UI = {
     screensSectionTitle: "{name} の実画面",
     featuresSectionTitle: "主な機能",
     nextInStudio: "次のアプリ",
+    liveCrossTitle: "公開中の他のアプリ",
   },
   es: {
     navFeatured: "Destacadas",
@@ -725,6 +736,7 @@ export const STUDIO_UI = {
     appCtaMacSupport: "macOS y soporte",
     appCtaScreens: "Ver capturas",
     appMetaLive: "iOS · Android · 6 idiomas",
+    appMetaPlayLive: "Android (Google Play) · 6 idiomas",
     appMetaPreview: "iOS · Android · TestFlight · 6 idiomas",
     appMetaReview: "iOS · Android · 6 idiomas",
     appMetaMac: "macOS 14.0+ · Universal · 6 idiomas",
@@ -734,6 +746,7 @@ export const STUDIO_UI = {
     screensSectionTitle: "Dentro de {name}",
     featuresSectionTitle: "Funciones clave",
     nextInStudio: "Siguiente app",
+    liveCrossTitle: "Más apps disponibles",
   },
   de: {
     navFeatured: "Auswahl",
@@ -786,6 +799,7 @@ export const STUDIO_UI = {
     appCtaMacSupport: "macOS & Support",
     appCtaScreens: "Screens ansehen",
     appMetaLive: "iOS · Android · 6 Sprachen",
+    appMetaPlayLive: "Android (Google Play) · 6 Sprachen",
     appMetaPreview: "iOS · Android · TestFlight · 6 Sprachen",
     appMetaReview: "iOS · Android · 6 Sprachen",
     appMetaMac: "macOS 14.0+ · Universal · 6 Sprachen",
@@ -795,6 +809,7 @@ export const STUDIO_UI = {
     screensSectionTitle: "Einblick in {name}",
     featuresSectionTitle: "Kernfunktionen",
     nextInStudio: "Nächste App",
+    liveCrossTitle: "Weitere Live-Apps",
   },
   "zh-hant": {
     navFeatured: "精選",
@@ -847,6 +862,7 @@ export const STUDIO_UI = {
     appCtaMacSupport: "macOS 與支援",
     appCtaScreens: "查看畫面",
     appMetaLive: "iOS · Android · 6 國語言",
+    appMetaPlayLive: "Android (Google Play) · 6 國語言",
     appMetaPreview: "iOS · Android · TestFlight · 6 國語言",
     appMetaReview: "iOS · Android · 6 國語言",
     appMetaMac: "macOS 14.0+ · Universal · 6 國語言",
@@ -856,6 +872,7 @@ export const STUDIO_UI = {
     screensSectionTitle: "{name} 實機畫面",
     featuresSectionTitle: "核心功能",
     nextInStudio: "下一款 App",
+    liveCrossTitle: "其他已上架 App",
   },
 };
 

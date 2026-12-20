@@ -259,6 +259,33 @@
       activeTab: "ramp",
     };
 
+    let trackedInteract = false;
+    const trackedModes = new Set();
+
+    function trackToolAction(action, mode) {
+      if (typeof window.devluceTrack !== "function") return;
+      if (!trackedInteract) {
+        trackedInteract = true;
+        window.devluceTrack("web_tool_interact", {
+          app: "loadrack",
+          tool: "plate_warmup_1rm",
+          action: action,
+          unit: state.unit,
+          lang: lang,
+        });
+      }
+      if (mode && !trackedModes.has(mode)) {
+        trackedModes.add(mode);
+        window.devluceTrack("web_tool_complete", {
+          app: "loadrack",
+          tool: "plate_warmup_1rm",
+          mode: mode,
+          unit: state.unit,
+          lang: lang,
+        });
+      }
+    }
+
     const unitBtns = root.querySelectorAll("[data-unit]");
     const barRow = root.querySelector("#lr-bar-row");
     const presetRow = root.querySelector("#lr-presets");
@@ -290,9 +317,12 @@
     const repsRow = root.querySelector("#lr-reps-row");
     const rmBody = root.querySelector("#lr-rm-tbody");
 
-    function setWorkingAndTarget(weight) {
+    function setWorkingAndTarget(weight, actionName) {
       state.targetWeight = weight;
       state.workingWeight = weight;
+      if (actionName) {
+        trackToolAction(actionName, state.activeTab === "rm" ? "1rm" : "ramp");
+      }
     }
 
     function renderBarBtns() {
@@ -320,7 +350,7 @@
         btn.className = "preset-btn";
         btn.textContent = `${val}${state.unit}`;
         btn.addEventListener("click", () => {
-          setWorkingAndTarget(val);
+          setWorkingAndTarget(val, "preset");
           render();
         });
         presetRow.appendChild(btn);
@@ -344,7 +374,7 @@
         btn.appendChild(sub);
         btn.addEventListener("click", () => {
           const solved = solveGreedy(state.targetWeight, state.barWeight, PLATES[state.unit]);
-          setWorkingAndTarget(Math.round((solved.loaded + p.w * 2) * 100) / 100);
+          setWorkingAndTarget(Math.round((solved.loaded + p.w * 2) * 100) / 100, "plate_tap");
           render();
         });
         plateChips.appendChild(btn);
@@ -360,6 +390,7 @@
         btn.textContent = t.repBtn(r);
         btn.addEventListener("click", () => {
           state.reps = r;
+          trackToolAction("reps", "1rm");
           render();
         });
         repsRow.appendChild(btn);
@@ -606,7 +637,7 @@
     function nudgeWeight(delta) {
       const maxW = state.unit === "kg" ? 500 : 1100;
       const next = Math.min(maxW, Math.max(state.barWeight, Math.round((state.targetWeight + delta) * 100) / 100));
-      setWorkingAndTarget(next);
+      setWorkingAndTarget(next, "step_key");
       render();
     }
 
@@ -629,6 +660,7 @@
         const nextTab = btn.getAttribute("data-panel-tab");
         if (nextTab === "ramp" || nextTab === "rm") {
           state.activeTab = nextTab;
+          trackToolAction("tab_switch", nextTab === "rm" ? "1rm" : "ramp");
           renderTabs();
         }
       });
@@ -656,7 +688,7 @@
     weightInput.addEventListener("input", () => {
       const parsed = parseFloat(weightInput.value);
       if (!Number.isNaN(parsed) && parsed >= 0 && parsed <= 1200) {
-        setWorkingAndTarget(parsed);
+        setWorkingAndTarget(parsed, "weight_input");
         render();
       }
     });

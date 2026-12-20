@@ -13,6 +13,7 @@ import path from "node:path";
 
 import {
   APP_SLUGS,
+  LIVE_APP_SLUGS,
   TERMS_SLUGS,
   LANGS,
   SITE_ORIGIN,
@@ -391,6 +392,47 @@ ${urlBlocks.join("\n")}
 
 fs.writeFileSync(path.join(PUBLIC_ROOT, "sitemap.xml"), sitemapXml, "utf8");
 
+// 5. Generate lightweight sitemap-live.xml (Studio Hub 6 langs + LIVE 3 apps 6 langs + EN/KO privacy/support)
+const liveUrlBlocks = [];
+for (const l of LANGS) {
+  liveUrlBlocks.push(
+    buildSitemapUrlBlock(fullUrl("", l.key), hubAlts, l.key === "en" ? "1.0" : "0.95", "weekly")
+  );
+}
+for (const slug of LIVE_APP_SLUGS) {
+  const appAlts = [
+    ...LANGS.map((l) => ({ hreflang: l.hreflang, href: fullUrl(slug, l.key) })),
+    { hreflang: "x-default", href: fullUrl(slug, "en") },
+  ];
+  for (const l of LANGS) {
+    liveUrlBlocks.push(
+      buildSitemapUrlBlock(fullUrl(slug, l.key), appAlts, l.key === "en" ? "0.95" : "0.9", "weekly")
+    );
+  }
+}
+for (const slug of LIVE_APP_SLUGS) {
+  for (const section of ["privacy", "support"]) {
+    const enUrl = `${SITE_ORIGIN}/${slug}/${section}/`;
+    const koUrl = `${SITE_ORIGIN}/${slug}/ko/${section}/`;
+    const alts = [
+      { hreflang: "en", href: enUrl },
+      { hreflang: "ko", href: koUrl },
+      { hreflang: "x-default", href: enUrl },
+    ];
+    liveUrlBlocks.push(buildSitemapUrlBlock(enUrl, alts, "0.6", "monthly"));
+    liveUrlBlocks.push(buildSitemapUrlBlock(koUrl, alts, "0.6", "monthly"));
+  }
+}
+
+const sitemapLiveXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${liveUrlBlocks.join("\n")}
+</urlset>
+`;
+
+fs.writeFileSync(path.join(PUBLIC_ROOT, "sitemap-live.xml"), sitemapLiveXml, "utf8");
+
 console.log(
-  `Built ${hubCount} hub pages, ${appCount} app pages, synced ${retroCount} RetroHue pages, and wrote sitemap.xml (${urlBlocks.length} URLs).`
+  `Built ${hubCount} hub pages, ${appCount} app pages, synced ${retroCount} RetroHue pages, wrote sitemap.xml (${urlBlocks.length} URLs) and sitemap-live.xml (${liveUrlBlocks.length} URLs).`
 );
