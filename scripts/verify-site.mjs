@@ -986,8 +986,9 @@ if (!fs.existsSync(firebaseJsonPath)) {
       errors.push("firebase.json must keep 0 redirects (AASA fails on HTTP 301/302 redirects)");
     }
     if (Array.isArray(fbCfg?.hosting?.rewrites)) {
+      const allowedSources = new Set(["/loadrack/routine**", "/loadrack/routine/**"]);
       for (const rw of fbCfg.hosting.rewrites) {
-        if (rw?.source !== "/loadrack/routine**" || rw?.destination !== "/loadrack/routine/index.html") {
+        if (!allowedSources.has(rw?.source) || rw?.destination !== "/loadrack/routine/index.html") {
           errors.push(`firebase.json unexpected rewrite rule: ${JSON.stringify(rw)}`);
         }
       }

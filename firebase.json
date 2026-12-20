@@ -11,6 +11,10 @@
       {
         "source": "/loadrack/routine**",
         "destination": "/loadrack/routine/index.html"
+      },
+      {
+        "source": "/loadrack/routine/**",
+        "destination": "/loadrack/routine/index.html"
       }
     ],
     "headers": [
