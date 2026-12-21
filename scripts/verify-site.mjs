@@ -102,6 +102,7 @@ const STANCH_OVERCLAIM_RE = /(unbypass|can.?t be bypassed|impossible to bypass|1
 const STANCH_ANDROID_RE = /(\bAndroid\b|Google\s+Play|안드로이드)/i;
 const STANCH_ANALYTICS_RE = /studio-analytics\.js/i;
 const STANCH_PAID_RE = /(9\.99|49\.99|99\.99|\bStoreKit\b|7-day\s+trial|7일\s*체험|7日間|7\s+días|7\s+Tagen|7\s*天試用|サブスクリプション|suscripci[oó]n|Abonnements?|\bAbo\b|訂閱|購読)/i;
+const STANCH_STALE_NO_ADS_RE = /(Data\s+Not\s+Collected|zero\s+advertising|\bno\s+advertising\b(?!\s+or\s+analytics\s+cookies)|collects?\s+no\s+data|광고\s*없음|모으는\s*정보가\s*없|수집\s*0건|데이터\s*수집\s*제로|Keine\s+Datenerhebung|零蒐集|\[\[AD_DATA_TABLE\]\])/i;
 const STUDIO_PROMO_COPY_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|免費|구독\s*없음|엔지니어링\s*원칙|공예|정직한|만듦새|#principles)/i;
 const XSS_RE = /innerHTML|outerHTML|insertAdjacentHTML|document\.write/i;
 
@@ -251,6 +252,9 @@ for (const f of textFiles) {
   }
   if (rel.startsWith("stanch/") && STANCH_PAID_RE.test(content)) {
     errors.push(`Forbidden paid/subscription/trial copy found on open Stanch v1.0 page ${rel}`);
+  }
+  if (rel.startsWith("stanch/") && STANCH_STALE_NO_ADS_RE.test(content)) {
+    errors.push(`Stale zero-ads / Data Not Collected / unrendered marker found on Stanch page ${rel}`);
   }
   if (SIX_LANG_PAGE_SET.has(rel) && STUDIO_PROMO_COPY_RE.test(content)) {
     errors.push(`Forbidden promo/principles copy found in firebase-hosting/public/${rel}`);

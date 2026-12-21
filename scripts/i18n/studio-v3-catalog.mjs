@@ -923,7 +923,7 @@ export const APP_V3_COPY = {
       features: [
         ["On-Device iPhone Screen Time Shield", "Block 45 betting sites in one tap and choose single betting apps via Apple Screen Time with no VPN and no account."],
         ["60-Second Panic Reset & Official Helplines", "Breathe, press and hold, and reach official helplines in 6 countries directly from the app."],
-        ["Zero Accounts & Local Records", "No server receives app data. Keep savings milestones, urge logs, and local backups on your iPhone."],
+        ["On-Device Records & Local Backup", "Blocking rules, savings milestones, urge logs, and local backups stay on your iPhone with no account required."],
       ],
     },
     ko: {
@@ -940,7 +940,7 @@ export const APP_V3_COPY = {
       features: [
         ["iPhone 스크린 타임 온디바이스 차단", "VPN이나 가입 없이 베팅 사이트 45곳과 내가 고른 베팅 앱을 내 iPhone 안에서 바로 막아요."],
         ["60초 멈춤 및 6개국 공식 상담 전화", "충동이 올 때 60초 호흡과 그라운딩으로 시간을 벌고, 각국 공식 상담 전화로 바로 연결해요."],
-        ["수집 0건 로컬 기록과 백업", "앱 데이터를 받는 서버가 없고, 지킨 돈과 기록·백업 파일은 내 iPhone에 보관돼요."],
+        ["로컬 기록과 백업", "차단 설정, 지킨 돈, 충동 기록과 백업 파일은 가입 없이 내 iPhone에 저장돼요."],
       ],
     },
     ja: {
@@ -957,7 +957,7 @@ export const APP_V3_COPY = {
       features: [
         ["iPhoneスクリーンタイムで端末内ブロック", "VPNもアカウントも不要で、賭けサイト45件と選んだ賭けアプリをiPhoneの中でブロックします。"],
         ["60秒ストップと6か国の公式相談窓口", "賭けたくなった瞬間に60秒止まり、各国の公式相談窓口へすぐ連絡できます。"],
-        ["データ収集ゼロのローカル記録", "記録を受け取るサーバーはなく、守ったお金や記録ファイルはiPhone内に残ります。"],
+        ["端末内の記録とバックアップ", "ブロック設定、守ったお金、衝動の記録とバックアップはアカウントなしでiPhone内に保存されます。"],
       ],
     },
     es: {
@@ -974,7 +974,7 @@ export const APP_V3_COPY = {
       features: [
         ["Bloqueo local con Tiempo de uso", "Bloquea 45 webs de apuestas y las apps que elijas en tu iPhone sin VPN ni perfiles."],
         ["Pausa de 60 s y líneas de ayuda", "Tómate 60 segundos cuando llegue el impulso y accede a líneas oficiales de 6 países."],
-        ["Sin cuenta y datos en tu iPhone", "Sin servidores ni seguimiento; tus registros y copias permanecen en tu dispositivo."],
+        ["Sin cuenta y registros locales", "Tus bloqueos, registros y copias permanecen en tu iPhone sin necesidad de crear una cuenta."],
       ],
     },
     de: {
@@ -991,7 +991,7 @@ export const APP_V3_COPY = {
       features: [
         ["Bildschirmzeit-Schutz auf dem iPhone", "Sperr 45 Wettseiten und einzelne Wett-Apps lokal auf dem iPhone ohne VPN und ohne Konto."],
         ["60-Sek.-Pause und Hilfe-Nummern", "Nimm dir bei Drang 60 Sekunden Zeit und erreiche offizielle Hilfe-Nummern in 6 Ländern."],
-        ["Keine Datenerhebung", "Kein Server empfängt App-Daten; deine Einträge und Backups bleiben auf deinem iPhone."],
+        ["Einträge bleiben auf dem iPhone", "Sperrregeln, geschütztes Geld, Einträge und Backups bleiben ohne Konto auf deinem iPhone."],
       ],
     },
     "zh-hant": {
@@ -1008,7 +1008,7 @@ export const APP_V3_COPY = {
       features: [
         ["iPhone 螢幕使用時間本機封鎖", "不用 VPN 也不用註冊，一鍵封鎖 45 個下注網站並自選要封鎖的下注 App。"],
         ["60 秒暫停與官方求助專線", "衝動來襲時先停 60 秒調整呼吸，也能直接撥打 6 個地區的官方求助專線。"],
-        ["零蒐集與本機紀錄備份", "不設伺服器接收資料，守住的金額、紀錄與備份檔都留在你的 iPhone。"],
+        ["本機紀錄與備份", "封鎖設定、守住的金額、紀錄與備份檔免帳號留在你的 iPhone。"],
       ],
     },
   },

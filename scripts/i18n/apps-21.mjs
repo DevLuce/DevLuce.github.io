@@ -150,9 +150,9 @@ const CHROME = {
       "60-second Panic Reset and direct helpline access",
     ],
     privacyTitle: "Privacy Policy | Stanch",
-    privacyDesc: "Stanch uses Apple Screen Time on-device, collects no data, shares nothing with third parties, and runs its web calculator locally.",
+    privacyDesc: "How Stanch handles data: Screen Time blocking and recovery logs stay on your iPhone; Recovery and Settings show non-personalized Google AdMob banners.",
     supportTitle: "Stanch Support | Help & Official Helplines",
-    supportDesc: "Troubleshooting for Stanch on iPhone: Safari and Private Browsing blocking, app selection, 24-hour wait, 4-digit code, and helplines.",
+    supportDesc: "Stanch iPhone support: Safari and private tab blocking, app selection, 24-hour wait, 4-digit code, reporting ads, and official helplines.",
     effectiveLabel: "Effective date: December 21, 2026",
     supportContactHeading: "Contact DevLuce",
     supportPrivacyNote: "You do not need to include betting amounts or personal records in your email.",
@@ -207,9 +207,9 @@ const CHROME = {
       "60초 멈춤 호흡과 6개국 공식 상담 전화 연결",
     ],
     privacyTitle: "개인정보 처리방침 | Stanch",
-    privacyDesc: "Stanch는 Apple 스크린 타임으로 내 iPhone 안에서만 차단하고 수집·제3자 공유가 없으며 웹 계산기도 브라우저에서만 동작해요.",
+    privacyDesc: "Stanch 개인정보 처리방침: 스크린 타임 차단과 회복 기록은 내 iPhone에만 저장되고, 회복·설정 탭에 비맞춤형 Google AdMob 배너가 표시돼요.",
     supportTitle: "Stanch 고객 지원 | 도움말 및 공식 상담 전화",
-    supportDesc: "Stanch iPhone 차단 문제 해결, Safari 비공개 탭 차단, 앱 선택, 24시간 대기, 6개국 공식 상담 전화 안내.",
+    supportDesc: "Stanch iPhone 지원: Safari 비공개 탭 차단, 앱 선택, 24시간 대기, 4자리 암호, 광고 신고, 6개국 공식 상담 전화 안내.",
     effectiveLabel: "시행일: 2026년 12월 21일",
     supportContactHeading: "DevLuce 문의",
     supportPrivacyNote: "메일 본문에 베팅 금액이나 개인 기록을 적지 않아도 돼요.",
@@ -264,9 +264,9 @@ const CHROME = {
       "60秒ストップの呼吸ガイドと公式相談窓口",
     ],
     privacyTitle: "プライバシーポリシー | Stanch",
-    privacyDesc: "StanchはAppleスクリーンタイムを端末内のみで使用し、データ収集や第三者共有を行いません。Web計算ツールもブラウザ内だけで動作します。",
+    privacyDesc: "Stanchのプライバシーポリシー：スクリーンタイムのブロックや記録はiPhone内のみに保存され、記録・設定タブに非パーソナライズ広告が表示されます。",
     supportTitle: "Stanch サポート | ヘルプと公式相談窓口",
-    supportDesc: "StanchのSafari・プライベートタブ確認、アプリ選択、24時間の待ち時間、4桁の番号、公式相談窓口のご案内。",
+    supportDesc: "Stanchサポート：Safari・プライベートタブ確認、アプリ選択、24時間の待ち時間、広告の報告、公式相談窓口のご案内。",
     effectiveLabel: "施行日：2026年12月21日",
     supportContactHeading: "DevLuceへのお問い合わせ",
     supportPrivacyNote: "メール本文に賭けの金額や個人の記録を書く必要はありません。",
@@ -321,9 +321,9 @@ const CHROME = {
       "Pausa de 60 segundos y acceso directo a líneas de ayuda",
     ],
     privacyTitle: "Política de privacidad | Stanch",
-    privacyDesc: "Stanch usa Tiempo de uso en tu iPhone, no recoge datos ni los comparte con terceros, y su calculadora web se ejecuta en el navegador.",
+    privacyDesc: "Política de privacidad de Stanch: bloqueos y registros locales en tu iPhone; banners no personalizados de Google AdMob en Progreso y Ajustes.",
     supportTitle: "Ayuda de Stanch | Soporte y líneas oficiales",
-    supportDesc: "Ayuda de Stanch para iPhone: bloqueo en Safari y pestañas privadas, selección de apps, espera de 24 horas y líneas oficiales.",
+    supportDesc: "Ayuda de Stanch para iPhone: Safari y pestañas privadas, selección de apps, espera de 24 horas, denuncia de anuncios y líneas oficiales.",
     effectiveLabel: "Fecha de vigencia: 21 de diciembre de 2026",
     supportContactHeading: "Contactar con DevLuce",
     supportPrivacyNote: "No hace falta incluir cantidades apostadas ni registros personales en tu correo.",
@@ -378,9 +378,9 @@ const CHROME = {
       "60-Sekunden-Pause und direkter Zugriff auf Hilfe-Nummern",
     ],
     privacyTitle: "Datenschutzerklärung | Stanch",
-    privacyDesc: "Stanch nutzt Apples Bildschirmzeit lokal auf dem iPhone, erhebt keine Daten und teilt nichts mit Dritten. Der Webrechner läuft lokal.",
+    privacyDesc: "Datenschutz bei Stanch: Sperren und Einträge bleiben auf deinem iPhone; Verlauf und Optionen zeigen nicht personalisierte Google-AdMob-Banner.",
     supportTitle: "Stanch Hilfe | Support & offizielle Hilfe-Nummern",
-    supportDesc: "Hilfe zu Stanch auf dem iPhone: Safari-Sperre und private Tabs, App-Auswahl, 24-Stunden-Wartezeit und Hilfe-Nummern.",
+    supportDesc: "Stanch Hilfe für iPhone: Safari und private Tabs, App-Auswahl, 24-Stunden-Wartezeit, Anzeigen melden und offizielle Hilfe-Nummern.",
     effectiveLabel: "Stand: 21. Dezember 2026",
     supportContactHeading: "Kontakt zu DevLuce",
     supportPrivacyNote: "Du musst in deiner E-Mail keine Wettbeträge oder Einträge angeben.",
@@ -435,9 +435,9 @@ const CHROME = {
       "60 秒暫停呼吸引導與官方求助專線",
     ],
     privacyTitle: "隱私權政策 | Stanch",
-    privacyDesc: "Stanch 僅在你的 iPhone 本機使用 Apple 螢幕使用時間，不蒐集也不分享資料，網頁試算亦完全在瀏覽器內執行。",
+    privacyDesc: "Stanch 隱私權政策：螢幕使用時間封鎖與紀錄留在 iPhone 本機，復原與設定分頁顯示非個人化 Google AdMob 橫幅廣告。",
     supportTitle: "Stanch 支援 | 常見問題與官方求助專線",
-    supportDesc: "Stanch iPhone 支援：Safari 與私密瀏覽封鎖確認、App 選擇、24 小時等待、4 位數密碼與官方求助專線。",
+    supportDesc: "Stanch iPhone 支援：Safari 私密分頁封鎖、App 選擇、24 小時等待、廣告檢舉與 6 地區官方求助專線。",
     effectiveLabel: "生效日期：2026 年 12 月 21 日",
     supportContactHeading: "聯絡 DevLuce",
     supportPrivacyNote: "來信不需要附上你的下注金額或個人紀錄。",
@@ -469,18 +469,56 @@ function formatInlineMarkdown(text) {
   const escaped = escHtml(text);
   return escaped
     .replace(/`([^`]+)`/g, "<code>$1</code>")
+    .replace(
+      /(https:\/\/policies\.google\.com\/(?:privacy|technologies\/partner-sites))/g,
+      `<a href="$1" rel="noopener noreferrer">$1</a>`
+    )
     .replace(/\bwhchoi000@gmail\.com\b/g, `<a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a>`)
-    .replace(/\bncpgambling\.org\/chat\b/g, `<a href="https://www.ncpgambling.org/chat" rel="noopener noreferrer">ncpgambling.org/chat</a>`)
-    .replace(/\breportaproblem\.apple\.com\b/g, `<a href="https://reportaproblem.apple.com" rel="noopener noreferrer">reportaproblem.apple.com</a>`);
+    .replace(/\bncpgambling\.org\/chat\b/g, `<a href="https://www.ncpgambling.org/chat" rel="noopener noreferrer">ncpgambling.org/chat</a>`);
 }
 
-function renderPrivacyBlock(raw) {
+function renderAdDataTable(jKey) {
+  const tbl = STANCH_DATA.adData.tables[jKey];
+  const thead = tbl.cols.map((col) => `                  <th>${escHtml(col)}</th>`).join("\n");
+  const tbody = tbl.rows
+    .map(
+      (row) => `                <tr>
+                  <td>${escHtml(row[0])}</td>
+                  <td>${escHtml(row[1])}</td>
+                  <td>${escHtml(row[2])}</td>
+                </tr>`
+    )
+    .join("\n");
+  return `          <div class="st-table-wrap">
+            <table class="st-ad-table">
+              <thead>
+                <tr>
+${thead}
+                </tr>
+              </thead>
+              <tbody>
+${tbody}
+              </tbody>
+            </table>
+            <p class="st-table-source">${escHtml(STANCH_DATA.adData.source)}</p>
+          </div>`;
+}
+
+function renderPrivacyBlock(raw, jKey) {
   const parts = String(raw).split(/\n\n+/);
   const headingRaw = (parts[0] || "").replace(/^##\s*/, "").trim();
   const bodyParts = parts.slice(1);
+  const marker = STANCH_DATA.adData.marker;
+  const rendered = bodyParts.map((p) => {
+    const trimmed = p.trim();
+    if (trimmed === marker) {
+      return renderAdDataTable(jKey);
+    }
+    return `          <p>${formatInlineMarkdown(trimmed)}</p>`;
+  });
   return `        <section class="st-doc-section">
           <h2>${escHtml(headingRaw)}</h2>
-${bodyParts.map((p) => `          <p>${formatInlineMarkdown(p.trim())}</p>`).join("\n")}
+${rendered.join("\n")}
         </section>`;
 }
 
@@ -814,16 +852,16 @@ ${stepsHtml}
         </div>
         <div class="st-tier-grid">
           <div class="st-tier-card">
-            <span class="st-tier-tag">${escHtml(C.tierBasicLabel)}</span>
-            <p style="margin:0;color:var(--st-ink);">${escHtml(D.p_basic)}</p>
+            <span class="st-tier-tag">${escHtml(D.p_block_h)}</span>
+            <p style="margin:0;color:var(--st-ink);">${escHtml(D.p_block)}</p>
           </div>
           <div class="st-tier-card st-tier-card--accent">
-            <span class="st-tier-tag">${escHtml(C.tierProLabel)}</span>
-            <p style="margin:0;color:var(--st-ink);">${escHtml(D.p_pro)}</p>
+            <span class="st-tier-tag">${escHtml(D.p_pause_h)}</span>
+            <p style="margin:0;color:var(--st-ink);">${escHtml(D.p_pause)}</p>
           </div>
         </div>
         <div class="st-price-box">
-          ${escHtml(D.p_price)}
+          ${escHtml(D.p_ads)}
         </div>
         <div class="st-screens" id="screens">
 ${screensHtml}
@@ -887,8 +925,22 @@ export function renderStanchPolicy(section, langKey) {
 
   if (section === "privacy") {
     const P = STANCH_DATA.privacy[jKey];
-    const sectionKeys = ["screen", "local", "none", "keep", "contact", "site", "control", "adult", "med", "mail"];
-    const sectionsHtml = sectionKeys.map((k) => renderPrivacyBlock(P[k])).join("\n");
+    const sectionKeys = [
+      "screen",
+      "local",
+      "none",
+      "ads",
+      "adsdata",
+      "adschoice",
+      "keep",
+      "contact",
+      "site",
+      "control",
+      "adult",
+      "med",
+      "mail",
+    ];
+    const sectionsHtml = sectionKeys.map((k) => renderPrivacyBlock(P[k], jKey)).join("\n");
 
     return `<!DOCTYPE html>
 <html lang="${langObj.htmlLang}">
@@ -942,10 +994,10 @@ ${renderFooter(langKey, C, "privacy")}
 `;
   }
 
-  // Support page (pinned emergency help at top + 5 items + contact + privacy note, ZERO FAQPage JSON-LD)
+  // Support page (pinned emergency help at top + 6 items + contact + privacy note, ZERO FAQPage JSON-LD)
   const S = STANCH_DATA.support[jKey];
-  const urgentItem = S.items[5];
-  const otherItems = S.items.slice(0, 5);
+  const urgentItem = S.items[S.items.length - 1];
+  const otherItems = S.items.slice(0, -1);
   const itemsHtml = otherItems
     .map(
       (item) => `        <section class="st-doc-section">

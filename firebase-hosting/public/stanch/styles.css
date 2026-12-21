@@ -979,9 +979,65 @@ body.st-page {
 }
 
 .st-doc-section p {
-  margin: 0;
+  margin: 0 0 12px;
   color: var(--st-muted);
   font-size: 0.95rem;
+}
+
+.st-doc-section p:last-child {
+  margin-bottom: 0;
+}
+
+.st-table-wrap {
+  margin: 14px 0;
+  overflow-x: auto;
+  border: 1px solid var(--st-border);
+  border-radius: var(--st-radius-sm);
+  background: var(--st-bg);
+}
+
+.st-ad-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.87rem;
+}
+
+.st-ad-table th,
+.st-ad-table td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--st-border);
+  vertical-align: top;
+}
+
+.st-ad-table th {
+  background: var(--st-elevated);
+  color: var(--st-ink);
+  font-weight: 700;
+  font-size: 0.81rem;
+  white-space: nowrap;
+}
+
+.st-ad-table td {
+  color: var(--st-muted);
+}
+
+.st-ad-table td:first-child {
+  color: var(--st-ink);
+  font-weight: 600;
+}
+
+.st-ad-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.st-table-source {
+  margin: 0 !important;
+  padding: 8px 12px;
+  border-top: 1px solid var(--st-border);
+  font-family: var(--st-font-mono);
+  font-size: 0.76rem !important;
+  color: var(--st-subtle) !important;
 }
 
 .st-doc-section code {

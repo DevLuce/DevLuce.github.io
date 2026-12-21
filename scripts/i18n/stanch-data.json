@@ -98,7 +98,7 @@
    "s4n": "Choose your betting app",
    "s4": "Tap Choose an app, search for it in Apple's list, check it and tap Done. Pick single apps. A whole category can block score apps too.",
    "s5n": "Close Safari and open it again",
-   "s5": "Pages that were already open can stay on screen until Safari restarts. Blocked betting sites are blocked in Private Browsing tabs too.",
+   "s5": "Pages that were already open can stay on screen until Safari restarts. Blocked betting sites won't open in Private Browsing tabs either.",
    "s6n": "Lock Screen Time with someone you trust",
    "s6": "On iOS 27, open Settings > Screen Time > Passcode & Management > Lock Screen Time Settings. Let the other person type a code you don't know.",
    "g_limit": "No blocker stops everything. You can still remove Stanch's Screen Time access in iPhone Settings, and on some iOS versions that works without the code. The point is to give you time before you bet.",
@@ -121,9 +121,11 @@
    "c_cta": "Keep this money with Stanch",
    "c_err": "Enter a number above 0.",
    "p_h2": "What you get",
-   "p_basic": "Shield & blocking: 45 betting sites (including Safari Private Browsing tabs), up to 50 chosen apps, 5 custom sites, optional 24-hour wait before turning the shield off, and game-day automatic blocking.",
-   "p_pro": "Pause & recovery: 60s Panic Reset, official helplines in 6 countries, savings and bet-day log, local backup, a 4-digit code kept by someone you trust, and Home and Lock Screen widgets.",
-   "p_price": "All features listed above are included in Stanch with no account, no paywall, and no ads.",
+   "p_block_h": "Block",
+   "p_block": "45 betting sites (in Safari private tabs too), up to 50 apps you choose, 5 more sites of your own, game-day blocking, and an optional 24-hour wait before the shield turns off.",
+   "p_pause_h": "Pause and keep track",
+   "p_pause": "60s Panic Reset, official helplines in 6 countries, your savings and bet-day log, a code kept by someone you trust, Home and Lock Screen widgets, and backup.",
+   "p_ads": "Every feature above is included, and you don't need an account. The Recovery and Settings tabs show Google banner ads that are not personalized. The Shield tab, 60s Panic Reset, helplines and widgets never show ads.",
    "h_h2": "Talk to someone now",
    "h": "In the US, call or text 1-800-MY-RESET (1-800-697-3738) or chat at ncpgambling.org/chat. Confidential, 24/7. In danger right now? Call your local emergency number.",
    "foot": "Stanch is a self-control tool for adults, not a medical service.",
@@ -148,7 +150,7 @@
    "s4n": "베팅 앱 고르기",
    "s4": "‘앱 고르기’를 누르고 Apple 목록에서 앱을 찾아 체크한 뒤 ‘완료’를 눌러요. 카테고리를 통째로 고르면 스코어 앱도 막힐 수 있으니 하나씩 골라 주세요.",
    "s5n": "Safari를 닫았다가 다시 열기",
-   "s5": "이미 열려 있던 페이지는 Safari를 다시 열 때까지 남아 있을 수 있어요. Safari 비공개 탭에서도 차단한 베팅 사이트는 정상적으로 막혀요.",
+   "s5": "이미 열려 있던 페이지는 Safari를 다시 열 때까지 남아 있을 수 있어요. 막은 베팅 사이트는 비공개 탭에서도 차단돼요.",
    "s6n": "믿는 사람과 스크린 타임 잠그기",
    "s6": "iOS 27에서는 ‘설정 > 스크린 타임 > 암호 및 관리 > 스크린 타임 설정 잠그기’로 가요. 내가 모르는 암호를 상대가 넣게 해 주세요.",
    "g_limit": "모든 걸 막아 주는 앱은 없어요. iPhone 설정에서 Stanch의 스크린 타임 허용을 끌 수 있고, iOS 버전에 따라 암호 없이도 꺼질 수 있어요. 그래도 베팅하기 전에 생각할 시간을 벌어 줘요.",
@@ -171,9 +173,11 @@
    "c_cta": "Stanch로 이 돈 지키기",
    "c_err": "0보다 큰 숫자를 적어 주세요.",
    "p_h2": "무엇을 할 수 있나요?",
-   "p_basic": "차단 및 방어: 베팅 사이트 45곳(Safari 비공개 탭 포함), 베팅 앱 50개까지, 원하는 사이트 5곳 추가, 끄기 전 24시간 기다리기, 경기일 자동 차단.",
-   "p_pro": "멈춤과 기록: 60초 멈춤, 6개국 공식 상담 전화, 지킨 돈과 베팅 기록, 로컬 백업 파일, 믿는 사람이 정하는 4자리 암호, 홈·잠금 화면 위젯.",
-   "p_price": "위 기능은 모두 Stanch에 기본으로 열려 있어요. 가입, 결제 장벽, 광고가 없어요.",
+   "p_block_h": "막기",
+   "p_block": "베팅 사이트 45곳(Safari 비공개 탭 포함), 직접 고른 앱 50개까지, 원하는 사이트 5곳 추가, 경기일 자동 차단, 원할 때 켜는 24시간 기다리기.",
+   "p_pause_h": "멈추고 기록하기",
+   "p_pause": "60초 멈춤, 6개 나라 공식 상담 전화, 지킨 돈과 기록, 믿는 사람이 정하는 암호, 홈 화면과 잠금 화면 위젯, 기록 파일 저장.",
+   "p_ads": "위 기능은 가입 없이 모두 쓸 수 있어요. 회복 탭과 설정 탭에는 개인 맞춤이 아닌 Google 배너 광고가 나와요. 방패 탭, 60초 멈춤, 상담 전화, 위젯에는 광고를 넣지 않아요.",
    "h_h2": "지금 이야기할 사람이 필요하다면",
    "h": "한국도박문제예방치유원 1336으로 전화하세요. 매일 09:00~22:00에 받아요. 지금 위험하다면 가까운 긴급 번호로 바로 전화하세요.",
    "foot": "Stanch는 성인이 스스로 조절하도록 돕는 도구이고, 의료 서비스가 아니에요.",
@@ -198,7 +202,7 @@
    "s4n": "賭けアプリを選ぶ",
    "s4": "「アプリを選ぶ」を押し、Appleの一覧で探してチェックを入れ、「完了」を押します。カテゴリごと選ぶとスコアアプリも使えなくなることがあるため、ひとつずつ選んでください。",
    "s5n": "Safariを閉じて開き直す",
-   "s5": "すでに開いていたページは、Safariを開き直すまで残ることがあります。プライベートブラウズのタブでも、ブロックした賭けサイトは開けません。",
+   "s5": "すでに開いていたページは、Safariを開き直すまで残ることがあります。プライベートタブでも、ブロックした賭けサイトは開けません。",
    "s6n": "信頼できる人とスクリーンタイムをロックする",
    "s6": "iOS 27では「設定 > スクリーンタイム > パスコードと管理 > スクリーンタイム設定をロック」を開きます。自分が知らないパスコードを相手に入れてもらいましょう。",
    "g_limit": "すべてを防げるアプリはありません。iPhoneの設定でStanchの許可をオフにでき、iOSのバージョンによってはパスコードなしでもオフになります。それでも、賭ける前に考える時間ができます。",
@@ -221,9 +225,11 @@
    "c_cta": "Stanchでこのお金を守る",
    "c_err": "0より大きい数字を入力してください。",
    "p_h2": "できること",
-   "p_basic": "ブロックと制限：賭けサイト45件（Safariのプライベートタブも含む）、賭けアプリ50個まで、追加サイト5件、オフにする前の24時間の待ち時間、試合の日の自動ブロック。",
-   "p_pro": "ストップと記録：60秒ストップ、6か国の公的・公式相談窓口、守ったお金と記録、ローカルバックアップ、信頼できる人が決める4桁の番号、ホーム・ロック画面ウィジェット。",
-   "p_price": "上記の機能はすべてStanchに含まれています。登録・課金壁・広告はありません。",
+   "p_block_h": "ブロック",
+   "p_block": "賭けサイト45件（Safariのプライベートタブも含む）、自分で選んだアプリ50個まで、追加のサイト5件、試合の日の自動ブロック、必要な時にオンにする24時間の待ち時間。",
+   "p_pause_h": "ストップと記録",
+   "p_pause": "60秒ストップ、6か国の公的・公式の相談窓口、守ったお金と記録、信頼できる人が決める番号、ホーム画面とロック画面のウィジェット、記録ファイルの保存。",
+   "p_ads": "上の機能は、登録なしですべて使えます。「記録」と「設定」のタブに、パーソナライズされないGoogleのバナー広告が出ます。「シールド」タブ、60秒ストップ、相談窓口、ウィジェットには広告を出しません。",
    "h_h2": "今すぐだれかと話したいとき",
    "h": "ギャンブル依存症予防回復支援センターのサポートコール 0120-683-705（24時間365日）に電話できます。今すぐ危険がある時は、お住まいの地域の緊急番号に電話してください。",
    "foot": "Stanchは大人が自分で管理するためのツールで、医療サービスではありません。",
@@ -248,7 +254,7 @@
    "s4n": "Elige tu app de apuestas",
    "s4": "Toca Elegir una app, búscala en la lista de Apple, márcala y toca OK. Elige apps sueltas: una categoría entera puede bloquear también tus apps de resultados.",
    "s5n": "Cierra Safari y vuelve a abrirlo",
-   "s5": "Las páginas que ya estaban abiertas pueden seguir en pantalla hasta que reinicies Safari. Las webs bloqueadas también se bloquean en pestañas de navegación privada.",
+   "s5": "Las páginas que ya estaban abiertas pueden seguir en pantalla hasta que reinicies Safari. Las webs bloqueadas tampoco se abren en pestañas privadas.",
    "s6n": "Bloquea Tiempo de uso con alguien de confianza",
    "s6": "En iOS 27, abre Ajustes > Tiempo de uso > Código y gestión > Bloquear ajustes de “Tiempo de uso”. Deja que la otra persona ponga un código que tú no sepas.",
    "g_limit": "Ninguna app lo bloquea todo. Aún puedes quitar el permiso de Stanch en Ajustes y, en algunas versiones de iOS, sin el código. La idea es darte tiempo antes de apostar.",
@@ -271,9 +277,11 @@
    "c_cta": "Quédate este dinero con Stanch",
    "c_err": "Escribe un número mayor que 0.",
    "p_h2": "Qué incluye",
-   "p_basic": "Bloqueo y control: 45 webs de apuestas (también en pestañas privadas de Safari), hasta 50 apps, 5 webs adicionales, espera opcional de 24 horas antes de desactivar y bloqueo en días de partido.",
-   "p_pro": "Pausa y seguimiento: pausa de 60 s, líneas de ayuda oficiales de 6 países, dinero protegido, registros, copia local, código de 4 cifras con alguien de confianza y widgets.",
-   "p_price": "Todas estas funciones están incluidas en Stanch, sin cuenta, sin muro de pago y sin anuncios.",
+   "p_block_h": "Bloqueo",
+   "p_block": "45 webs de apuestas (también en pestañas privadas de Safari), hasta 50 apps que elijas, 5 webs más, bloqueo en días de partido y 24 horas de espera opcionales antes de desactivar.",
+   "p_pause_h": "Pausa y registro",
+   "p_pause": "La pausa de 60 s, líneas de ayuda oficiales de 6 países, tu dinero protegido y tus registros, un código que guarda alguien de confianza, widgets y copia de tus registros.",
+   "p_ads": "Todas estas funciones están incluidas y no necesitas cuenta. Las pestañas Progreso y Ajustes muestran banners de Google no personalizados. La pestaña Escudo, la pausa de 60 s, las líneas de ayuda y los widgets nunca muestran anuncios.",
    "h_h2": "Habla con alguien ahora",
    "h": "En España puedes llamar a FEJAR, 900 200 225. Si corres peligro ahora, llama al número de emergencias de tu zona.",
    "foot": "Stanch es una herramienta de autocontrol para adultos, no un servicio médico.",
@@ -298,7 +306,7 @@
    "s4n": "Deine Wett-App auswählen",
    "s4": "Tippe auf „App auswählen“, such die App in Apples Liste, setz den Haken und tippe auf „Fertig“. Wähle einzelne Apps. Eine ganze Kategorie sperrt vielleicht auch Ergebnis-Apps.",
    "s5n": "Safari schließen und neu öffnen",
-   "s5": "Seiten, die schon offen waren, können sichtbar bleiben, bis Safari neu startet. Gesperrte Wettseiten werden auch in privaten Tabs blockiert.",
+   "s5": "Seiten, die schon offen waren, können sichtbar bleiben, bis Safari neu startet. Gesperrte Wettseiten gehen auch in privaten Tabs nicht auf.",
    "s6n": "Bildschirmzeit mit einer Vertrauensperson sperren",
    "s6": "Öffne in iOS 27 Einstellungen > Bildschirmzeit > Code & Verwaltung > Einstellungen für Bildschirmzeit sperren. Lass die andere Person einen Code eingeben, den du nicht kennst.",
    "g_limit": "Keine App sperrt alles. Du kannst Stanch den Zugriff in den iPhone-Einstellungen entziehen, in manchen iOS-Versionen auch ohne Code. Es geht darum, dir vor der Wette Zeit zu geben.",
@@ -321,9 +329,11 @@
    "c_cta": "Dieses Geld mit Stanch behalten",
    "c_err": "Gib eine Zahl über 0 ein.",
    "p_h2": "Das ist drin",
-   "p_basic": "Sperre & Schutz: 45 Wettseiten (auch in privaten Safari-Tabs), bis zu 50 Apps, 5 eigene Seiten, optionale 24 Stunden Wartezeit vor dem Abschalten und automatischer Schutz am Spieltag.",
-   "p_pro": "Pause & Verlauf: 60-Sek.-Pause, offizielle Hilfe-Nummern in 6 Ländern, geschütztes Geld, Einträge, lokales Backup, 4-stelliger Code bei einer Vertrauensperson und Widgets.",
-   "p_price": "Alle oben genannten Funktionen sind in Stanch enthalten – ohne Konto, ohne Bezahlschranke und ohne Werbung.",
+   "p_block_h": "Sperren",
+   "p_block": "45 Wettseiten (auch in privaten Safari-Tabs), bis zu 50 Apps deiner Wahl, 5 weitere Seiten, Schutz am Spieltag und auf Wunsch 24 Stunden Wartezeit vor dem Abschalten.",
+   "p_pause_h": "Pause und Verlauf",
+   "p_pause": "60-Sek.-Pause, offizielle Hilfe-Nummern in 6 Ländern, dein geschütztes Geld und deine Einträge, ein Code bei deiner Vertrauensperson, Widgets und Backup.",
+   "p_ads": "Alle diese Funktionen sind enthalten, ein Konto brauchst du nicht. In den Tabs „Verlauf“ und „Optionen“ siehst du Banner von Google, die nicht personalisiert sind. Der Tab „Schutz“, die 60-Sek.-Pause, die Hilfe-Nummern und die Widgets zeigen nie Werbung.",
    "h_h2": "Jetzt mit jemandem reden",
    "h": "Check dein Spiel erreichst du unter 0800 1 37 27 00. Mo–Do 10–22 Uhr, Fr–So 10–18 Uhr, außer am 24. und 31. Dezember. Akut in Gefahr? Ruf sofort den Notruf an.",
    "foot": "Stanch ist ein Werkzeug zur Selbstkontrolle für Erwachsene, kein medizinischer Dienst.",
@@ -348,7 +358,7 @@
    "s4n": "選擇你的下注 App",
    "s4": "點「選擇 App」，在 Apple 的清單找到它，勾選後點「完成」。請一個一個選，選整個類別可能連比分 App 也會被封鎖。",
    "s5n": "關掉 Safari 再重新打開",
-   "s5": "原本就開著的頁面，可能要等 Safari 重新打開才會被封鎖。在 Safari 私密瀏覽分頁中，被封鎖的下注網站同樣會被擋下。",
+   "s5": "原本就開著的頁面，可能要等 Safari 重新打開才會被封鎖。被封鎖的下注網站，用私密分頁也打不開。",
    "s6n": "和信任的人一起鎖定「螢幕使用時間」",
    "s6": "在 iOS 27 前往「設定 > 螢幕使用時間 > 密碼與管理 > 鎖定螢幕使用時間設定」，請對方輸入一組你不知道的密碼。",
    "g_limit": "沒有 App 能擋下一切。你還是可以在 iPhone 的「設定」取消 Stanch 的允許，有些 iOS 版本甚至不需要密碼。它的用處，是在下注前幫你爭取時間。",
@@ -371,9 +381,11 @@
    "c_cta": "用 Stanch 守住這筆錢",
    "c_err": "請輸入大於 0 的數字。",
    "p_h2": "可以做什麼",
-   "p_basic": "封鎖與防護：45 個下注網站（包含 Safari 私密瀏覽分頁）、最多 50 個 App、自訂 5 個網站、關閉前等待 24 小時，以及比賽日自動防護。",
-   "p_pro": "暫停與紀錄：60 秒暫停、6 個地區官方求助專線、守住的錢與紀錄、本機備份檔、由信任的人設定的 4 位數密碼，以及主畫面與鎖定畫面小工具。",
-   "p_price": "以上所有功能都已包含在 Stanch 內，免帳號、沒有付費牆，也沒有廣告。",
+   "p_block_h": "封鎖",
+   "p_block": "45 個下注網站（用 Safari 私密分頁也打不開）、最多 50 個你選的 App、再加 5 個網站、比賽日自動防護，以及可自行開啟的 24 小時等待。",
+   "p_pause_h": "暫停與紀錄",
+   "p_pause": "60 秒暫停、6 個地區的官方求助專線、守住的錢和紀錄、由信任的人設定的密碼、主畫面和鎖定畫面小工具，還有備份檔。",
+   "p_ads": "以上功能不用註冊就能全部使用。「復原」和「設定」分頁會顯示 Google 的非個人化橫幅廣告。「防護」分頁、60 秒暫停、求助專線和小工具都不放廣告。",
    "h_h2": "現在就想找人聊聊",
    "h": "在台灣可撥打衛生福利部 1925 安心專線（全年 24 小時）。如果現在有危險，請立刻撥打當地的緊急電話。",
    "foot": "Stanch 是幫助成人自我控制的工具，不是醫療服務。",
@@ -387,7 +399,10 @@
    "intro": "This policy covers the Stanch iPhone app and this website. Stanch is made by DevLuce.",
    "screen": "## Apple Screen Time (Family Controls)\n\nStanch uses Apple's Screen Time frameworks (`FamilyControls`, `ManagedSettings` and `DeviceActivity`) only for self-control features you turn on yourself: blocking apps, blocking betting websites, scheduled blocking and the optional waiting time. Apple gives us private tokens instead of app names, so Stanch cannot see your full app list or your browsing history. We never use Screen Time data for advertising and never share it with anyone.",
    "local": "## What stays on your iPhone\n\nYour answers, weekly amount, savings, bet and urge records, blocked sites, chosen apps, schedules and the name and number of a trusted person are stored on your iPhone, inside the app and its private App Group.",
-   "none": "## What we collect\n\nNothing. We run no server that receives data from the app. There is no account, no advertising, no analytics service and no tracking.",
+   "none": "## What we receive\n\nWe run no server that receives data from the app. There is no account and no analytics service of our own. We never receive your blocks, records, answers or amounts.",
+   "ads": "## Ads from Google AdMob\n\nThe Recovery and Settings tabs in the main app show banner ads from Google AdMob. The ads help cover the cost of running Stanch. Every ad request asks for ads that are not personalized. We do not ask for permission to track you and do not use your advertising identifier (IDFA).\n\nThe Shield tab, 60s Panic Reset, helplines, setup screens, widgets and block screens never show ads. We do not send Google your bets, urges, amounts, blocked sites, chosen apps or any Screen Time data.",
+   "adsdata": "## What Google may process\n\nGoogle provides the ads. It may use the data below to show, limit, measure and analyze ads and to ask for consent where required. The request also tells Google which app is showing the ad.\n\n[[AD_DATA_TABLE]]\n\nGoogle handles and keeps this data under its own policy: https://policies.google.com/privacy and https://policies.google.com/technologies/partner-sites",
+   "adschoice": "## Your ad choices\n\nIn the European Economic Area, the UK and Switzerland, Stanch asks for your choice before any ad is requested. Where this applies, you can change it later in the app under Settings > Ad privacy choices. Whatever you choose, we only request ads that are not personalized. To report an ad, tap the icon in its corner or email us.",
    "keep": "## Copies you control\n\nIf you back up your iPhone to iCloud or a computer, the backup may include Stanch data. If you save a backup file or send a message from the app, you choose where it goes. A backup file contains your betting records, so keep it private. The 4-digit code (stored in scrambled form) and the 24-hour waiting time are kept in the iPhone Keychain and may remain there after you delete the app.",
    "contact": "## When you contact us\n\nIf you email us, we receive your address and your message and use them only to reply. Calls, texts and chats with a helpline are handled by that organization under its own policy.",
    "site": "## This website\n\nThe calculator runs in your browser. What you type is not sent or saved. The site is hosted on Google Firebase Hosting, which may process technical data such as your IP address to deliver and protect the site. We set no advertising or analytics cookies.",
@@ -401,13 +416,16 @@
    "intro": "이 방침은 iPhone 앱 Stanch와 이 웹사이트에 적용돼요. Stanch는 DevLuce가 만들어요.",
    "screen": "## Apple 스크린 타임(Family Controls)\n\nStanch는 직접 켠 자기 조절 기능(앱 차단, 베팅 사이트 차단, 시간대별 차단, 선택형 기다리기)에만 Apple의 스크린 타임 프레임워크(`FamilyControls`, `ManagedSettings`, `DeviceActivity`)를 써요. Apple은 앱 이름 대신 알아볼 수 없는 토큰을 주기 때문에, Stanch는 설치된 앱 전체 목록이나 방문 기록을 볼 수 없어요. 스크린 타임 정보를 광고에 쓰거나 다른 곳에 넘기지 않아요.",
    "local": "## iPhone에 남는 정보\n\n답변, 일주일 금액, 지킨 돈, 베팅과 충동 기록, 막은 사이트, 고른 앱, 정해 둔 시간, 믿는 사람의 이름과 전화번호는 내 iPhone의 앱과 앱 전용 저장 공간(App Group)에 저장돼요.",
-   "none": "## 저희가 모으는 정보\n\n없어요. 앱의 정보를 받는 서버를 운영하지 않아요. 가입, 광고, 분석 서비스, 추적도 없어요.",
+   "none": "## 저희가 받는 정보\n\n앱의 정보를 받는 서버를 운영하지 않아요. 가입도, 저희가 쓰는 분석 서비스도 없어요. 차단 설정, 기록, 답변, 금액은 저희에게 오지 않아요.",
+   "ads": "## Google AdMob 광고\n\n메인 앱의 회복 탭과 설정 탭에는 Google AdMob 배너 광고가 나와요. Stanch를 운영하는 데 드는 비용을 광고로 충당해요. 광고는 항상 개인 맞춤이 아닌 것으로만 요청해요. 추적 허용을 묻지 않고, 광고 식별자(IDFA)도 쓰지 않아요.\n\n방패 탭, 60초 멈춤, 상담 전화, 처음 설정 화면, 위젯, 차단 화면에는 광고가 없어요. 베팅과 충동 기록, 금액, 막은 사이트, 고른 앱, 스크린 타임 정보는 Google에 보내지 않아요.",
+   "adsdata": "## Google이 처리할 수 있는 정보\n\n광고는 Google이 제공해요. Google은 광고를 보여 주고, 반복 횟수를 조절하고, 성과를 재고 분석하는 데 아래 정보를 쓸 수 있어요. 동의가 필요한 곳에서 동의를 물을 때도 써요. 어떤 앱에서 광고를 요청했는지도 Google에 전달돼요.\n\n[[AD_DATA_TABLE]]\n\nGoogle은 이 정보를 Google의 방침에 따라 처리하고 보관해요: https://policies.google.com/privacy , https://policies.google.com/technologies/partner-sites",
+   "adschoice": "## 광고 선택\n\n유럽 경제 지역, 영국, 스위스에서는 광고를 요청하기 전에 먼저 선택을 물어봐요. 해당 지역에서는 앱의 ‘설정 > 광고 개인정보 설정’에서 나중에 바꿀 수 있어요. 무엇을 고르든 개인 맞춤이 아닌 광고만 요청해요. 광고를 신고하려면 광고 모서리의 아이콘을 누르거나 이메일로 알려 주세요.",
    "keep": "## 직접 관리하는 사본\n\niPhone을 iCloud나 컴퓨터에 백업하면 Stanch의 정보가 함께 들어갈 수 있어요. 기록 파일을 저장하거나 앱에서 문자를 보낼 때는 어디로 보낼지 직접 정해요. 기록 파일에는 베팅 기록이 들어 있으니 남이 못 보는 곳에 보관하세요. 4자리 암호(알아볼 수 없게 바꾼 값)와 24시간 기다리기 시각은 iPhone 키체인에 저장되고, 앱을 지운 뒤에도 남아 있을 수 있어요.",
    "contact": "## 문의할 때\n\n이메일을 보내면 주소와 내용을 받고, 답장하는 데만 써요. 상담 전화, 문자, 채팅은 해당 기관이 그 기관의 방침에 따라 처리해요.",
    "site": "## 이 웹사이트\n\n계산기는 브라우저 안에서만 움직여요. 적은 내용은 보내거나 저장하지 않아요. 사이트는 Google Firebase Hosting에서 운영하고, 사이트를 보여 주고 보호하기 위해 IP 주소 같은 기술 정보가 처리될 수 있어요. 광고나 분석용 쿠키는 쓰지 않아요.",
    "control": "## 직접 관리하기\n\n앱의 ‘설정 > 모두 지우기’에서 기록을 지울 수 있어요. 24시간 기다리기나 4자리 암호가 켜져 있는 동안에는, 기다리기를 건너뛰는 데 쓰이지 않도록 잠시 막혀 있어요. iPhone 설정에서 스크린 타임 허용을 언제든 끌 수 있고, 그러면 차단도 멈춰요.",
    "adult": "## 이용 대상\n\nStanch는 자신의 베팅을 줄이고 싶은 성인을 위한 앱이에요. 자녀 관리나 감시용 앱이 아니에요.",
-   "med": "## 의료 서비스가 아니에요\n\nStanch는 스스로 조절하고 지출을 알아보도록 돕는 도구예요. 의료 서비스가 아니고, 전문가의 도움을 대신하지 않아요. 한국도박문제예방치유원 1336은 매일 09:00~22:00에 전화를 받아요. 앱의 상담 전화 연결은 언제든 바로 열 수 있어요.",
+   "med": "## 의료 서비스가 아니에요\n\nStanch는 스스로 조절하고 지출을 알아보도록 돕는 도구예요. 의료 서비스가 아니고, 전문가의 도움을 대신하지 않아요. 한국도박문제예방치유원 1336은 매일 09:00~22:00에 전화를 받아요. 앱에서 상담 전화로 언제든 바로 연결할 수 있어요.",
    "mail": "## 문의\n\nwhchoi000@gmail.com"
   },
   "ja": {
@@ -415,7 +433,10 @@
    "intro": "このポリシーは、iPhoneアプリ「Stanch」とこのWebサイトに適用されます。StanchはDevLuceが提供しています。",
    "screen": "## Appleのスクリーンタイム（Family Controls）\n\nStanchは、ご自分でオンにした自己管理機能（アプリのブロック、賭けサイトのブロック、時間帯ごとのブロック、任意の待ち時間）のためだけに、Appleのスクリーンタイムの仕組み（`FamilyControls`、`ManagedSettings`、`DeviceActivity`）を使います。Appleからはアプリ名ではなく中身のわからないトークンが渡されるため、アプリの一覧や閲覧履歴をStanchが見ることはできません。スクリーンタイムの情報を広告に使ったり、他者に渡したりすることはありません。",
    "local": "## iPhoneの中に残る情報\n\n回答、1週間の金額、守ったお金、賭けや衝動の記録、ブロックしたサイト、選んだアプリ、時間の設定、信頼できる人の名前と電話番号は、iPhoneの中のアプリと専用の保存領域（App Group）に保存されます。",
-   "none": "## 私たちが集める情報\n\nありません。アプリの情報を受け取るサーバーは運営していません。アカウント、広告、分析サービス、追跡もありません。",
+   "none": "## 私たちが受け取る情報\n\nアプリの情報を受け取るサーバーは運営していません。アカウントも、私たちが使う分析サービスもありません。ブロック設定、記録、回答、金額が私たちに届くことはありません。",
+   "ads": "## Google AdMobの広告\n\nメインアプリの「記録」と「設定」のタブに、Google AdMobのバナー広告が出ます。広告はStanchの運営費にあてています。広告は、常にパーソナライズされないものだけをリクエストします。トラッキングの許可は求めず、広告識別子（IDFA）も使いません。\n\n「シールド」タブ、60秒ストップ、相談窓口、初期設定の画面、ウィジェット、ブロック画面には広告がありません。賭けや衝動の記録、金額、ブロックしたサイト、選んだアプリ、スクリーンタイムの情報をGoogleに送ることはありません。",
+   "adsdata": "## Googleが扱うことのある情報\n\n広告はGoogleが提供しています。Googleは、広告の表示、表示回数の調整、効果の測定と分析、必要な地域での同意の確認のために、次の情報を使うことがあります。どのアプリが広告をリクエストしたかもGoogleに伝わります。\n\n[[AD_DATA_TABLE]]\n\nGoogleはこれらの情報を自社のポリシーに従って扱い、保管します：https://policies.google.com/privacy 、 https://policies.google.com/technologies/partner-sites",
+   "adschoice": "## 広告の選択\n\n欧州経済領域、英国、スイスでは、広告をリクエストする前に選択をお聞きします。対象の地域では、アプリの「設定 > 広告のプライバシー設定」であとから変更できます。どれを選んでも、パーソナライズされない広告だけをリクエストします。広告を報告するには、広告の隅のアイコンを押すか、メールでお知らせください。",
    "keep": "## ご自分で管理するコピー\n\niPhoneをiCloudやコンピュータにバックアップすると、Stanchの情報が含まれることがあります。記録ファイルの保存やメッセージの送信では、送り先をご自分で選びます。記録ファイルには賭けの記録が入っているため、人に見られない場所に保管してください。4桁の番号（読めない形に変換した値）と24時間の待ち時間はiPhoneのキーチェーンに保存され、アプリを削除したあとも残ることがあります。",
    "contact": "## お問い合わせ\n\nメールをいただいた場合、アドレスと内容を受け取り、返信のためだけに使います。相談窓口への電話、メッセージ、チャットは、各機関がそれぞれの方針に従って扱います。",
    "site": "## このWebサイト\n\n計算はブラウザの中だけで行われます。入力内容は送信も保存もしません。サイトはGoogle Firebase Hostingで運営しており、表示と保護のためにIPアドレスなどの技術情報が処理されることがあります。広告や分析のためのCookieは使いません。",
@@ -429,13 +450,16 @@
    "intro": "Esta política se aplica a la app Stanch para iPhone y a este sitio web. Stanch es un producto de DevLuce.",
    "screen": "## Tiempo de uso de Apple (Family Controls)\n\nStanch usa las herramientas de Tiempo de uso de Apple (`FamilyControls`, `ManagedSettings` y `DeviceActivity`) solo para las funciones de autocontrol que tú activas: bloquear apps, bloquear webs de apuestas, bloquear por horario y la espera opcional. Apple nos da identificadores privados en lugar de nombres de apps, así que Stanch no puede ver tu lista completa de apps ni tu historial de navegación. Nunca usamos esos datos para publicidad ni los compartimos.",
    "local": "## Lo que se queda en tu iPhone\n\nTus respuestas, tu gasto semanal, el dinero protegido, los registros de apuestas e impulsos, las webs bloqueadas, las apps elegidas, los horarios y el nombre y teléfono de tu persona de confianza se guardan en tu iPhone, dentro de la app y de su espacio privado (App Group).",
-   "none": "## Lo que recogemos\n\nNada. No tenemos ningún servidor que reciba datos de la app. No hay cuenta, publicidad, servicio de análisis ni seguimiento.",
+   "none": "## Lo que recibimos nosotros\n\nNo tenemos ningún servidor que reciba datos de la app. No hay cuenta ni un servicio de análisis propio. Nunca recibimos tus bloqueos, registros, respuestas ni cantidades.",
+   "ads": "## Anuncios de Google AdMob\n\nLas pestañas Progreso y Ajustes de la app principal muestran banners de Google AdMob. Los anuncios ayudan a cubrir los costes de Stanch. Siempre pedimos anuncios no personalizados. No te pedimos permiso para rastrearte ni usamos tu identificador de publicidad (IDFA).\n\nLa pestaña Escudo, la pausa de 60 s, las líneas de ayuda, las pantallas de inicio, los widgets y las pantallas de bloqueo no muestran anuncios. No enviamos a Google tus apuestas, impulsos, cantidades, webs bloqueadas, apps elegidas ni datos de Tiempo de uso.",
+   "adsdata": "## Lo que puede tratar Google\n\nGoogle proporciona los anuncios. Puede usar los datos siguientes para mostrarlos, limitar su repetición, medirlos, analizarlos y pedir el consentimiento donde haga falta. La solicitud también le indica a Google qué app muestra el anuncio.\n\n[[AD_DATA_TABLE]]\n\nGoogle trata y conserva estos datos según su propia política: https://policies.google.com/privacy y https://policies.google.com/technologies/partner-sites",
+   "adschoice": "## Tus opciones sobre anuncios\n\nEn el Espacio Económico Europeo, el Reino Unido y Suiza, Stanch te pregunta antes de pedir ningún anuncio. En esas zonas puedes cambiar tu elección en la app, en Ajustes > Privacidad de los anuncios. Elijas lo que elijas, solo pedimos anuncios no personalizados. Para denunciar un anuncio, toca el icono de su esquina o escríbenos.",
    "keep": "## Copias que controlas tú\n\nSi haces una copia de seguridad del iPhone en iCloud o en un ordenador, puede incluir datos de Stanch. Si guardas una copia de tus registros o envías un mensaje desde la app, tú eliges el destino. La copia contiene tus registros de apuestas, así que guárdala en un lugar privado. El código de 4 cifras (guardado en forma ilegible) y la espera de 24 horas se guardan en el llavero del iPhone y pueden seguir ahí después de borrar la app.",
    "contact": "## Cuando nos escribes\n\nSi nos envías un correo, recibimos tu dirección y tu mensaje, y los usamos solo para responder. Las llamadas, los mensajes y los chats con una línea de ayuda los gestiona esa organización según su propia política.",
    "site": "## Este sitio web\n\nLa calculadora funciona en tu navegador. Lo que escribes no se envía ni se guarda. El sitio está alojado en Google Firebase Hosting, que puede tratar datos técnicos como tu dirección IP para mostrarlo y protegerlo. No usamos cookies de publicidad ni de análisis.",
    "control": "## Tú decides\n\nPuedes borrar tus registros en la app, en Ajustes > Borrar todo. Mientras haya una espera de 24 horas o un código de 4 cifras activo, esta opción queda en pausa para que no sirva para saltarse la espera. Puedes quitar el permiso de Tiempo de uso cuando quieras en los Ajustes del iPhone. En ese caso, el bloqueo se detiene.",
    "adult": "## Para adultos\n\nStanch es para adultos que quieren limitar sus propias apuestas. No es una app de control parental ni de vigilancia.",
-   "med": "## No es un servicio médico\n\nStanch es una herramienta de autocontrol y de conciencia del gasto. No es un servicio médico ni sustituye el apoyo profesional. En España puedes llamar a FEJAR, 900 200 225. Las líneas de ayuda están abiertas directamente en la app.",
+   "med": "## No es un servicio médico\n\nStanch es una herramienta de autocontrol y de conciencia del gasto. No es un servicio médico ni sustituye el apoyo profesional. En España puedes llamar a FEJAR, 900 200 225. Puedes abrir las líneas de ayuda directamente en la app.",
    "mail": "## Contacto\n\nwhchoi000@gmail.com"
   },
   "de": {
@@ -443,7 +467,10 @@
    "intro": "Diese Erklärung gilt für die iPhone-App Stanch und diese Website. Stanch wird von DevLuce angeboten.",
    "screen": "## Apples Bildschirmzeit (Family Controls)\n\nStanch nutzt Apples Bildschirmzeit-Schnittstellen (`FamilyControls`, `ManagedSettings` und `DeviceActivity`) nur für Funktionen zur Selbstkontrolle, die du selbst einschaltest: Apps sperren, Wettseiten sperren, Sperrzeiten und die freiwillige Wartezeit. Apple gibt uns statt App-Namen nur nicht lesbare Kennungen. Stanch sieht deshalb weder deine vollständige App-Liste noch deinen Browserverlauf. Wir nutzen diese Daten nie für Werbung und geben sie nicht weiter.",
    "local": "## Was auf deinem iPhone bleibt\n\nDeine Antworten, dein Wochenbetrag, das geschützte Geld, Einträge zu Wetten und Drang, gesperrte Seiten, gewählte Apps, Zeiten sowie Name und Nummer deiner Vertrauensperson werden auf deinem iPhone gespeichert, in der App und ihrem privaten Speicherbereich (App Group).",
-   "none": "## Was wir erheben\n\nNichts. Wir betreiben keinen Server, der Daten aus der App empfängt. Es gibt kein Konto, keine Werbung, keinen Analysedienst und kein Tracking.",
+   "none": "## Was wir selbst erhalten\n\nWir betreiben keinen Server, der Daten aus der App empfängt. Es gibt kein Konto und keinen eigenen Analysedienst. Deine Sperren, Einträge, Antworten und Beträge erreichen uns nie.",
+   "ads": "## Werbung von Google AdMob\n\nIn den Tabs „Verlauf“ und „Optionen“ der Haupt-App siehst du Banner von Google AdMob. Die Werbung hilft, die Kosten von Stanch zu decken. Wir fordern immer nur nicht personalisierte Werbung an. Wir fragen nicht nach einer Tracking-Erlaubnis und nutzen deine Werbe-ID (IDFA) nicht.\n\nDer Tab „Schutz“, die 60-Sek.-Pause, die Hilfe-Nummern, die Einrichtung, die Widgets und die Sperrbildschirme von Stanch zeigen keine Werbung. Wir senden Google weder deine Wetten, Einträge zum Drang oder Beträge noch gesperrte Seiten, gewählte Apps oder Daten der Bildschirmzeit.",
+   "adsdata": "## Was Google verarbeiten kann\n\nDie Werbung kommt von Google. Google kann die folgenden Daten nutzen, um Anzeigen auszuliefern, ihre Häufigkeit zu begrenzen, sie zu messen und auszuwerten und, wo nötig, deine Einwilligung einzuholen. Google erfährt durch die Anfrage auch, welche App die Anzeige zeigt.\n\n[[AD_DATA_TABLE]]\n\nGoogle verarbeitet und speichert diese Daten nach eigenen Regeln: https://policies.google.com/privacy und https://policies.google.com/technologies/partner-sites",
+   "adschoice": "## Deine Wahl bei Werbung\n\nIm Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz fragt Stanch nach deiner Wahl, bevor Werbung angefordert wird. Dort kannst du sie später in der App unter Optionen > Datenschutz bei Werbung ändern. Egal, was du wählst: Wir fordern nur nicht personalisierte Werbung an. Um eine Anzeige zu melden, tippe auf das Symbol in ihrer Ecke oder schreib uns.",
    "keep": "## Kopien, die du selbst verwaltest\n\nWenn du dein iPhone in iCloud oder auf einem Computer sicherst, können Stanch-Daten enthalten sein. Wenn du eine Backup-Datei speicherst oder aus der App eine Nachricht sendest, bestimmst du das Ziel. Die Backup-Datei enthält deine Wetteinträge, bewahr sie also privat auf. Der 4-stellige Code (in unlesbarer Form) und die 24-Stunden-Wartezeit liegen im Schlüsselbund des iPhone und können dort auch nach dem Löschen der App bleiben.",
    "contact": "## Wenn du uns schreibst\n\nSchreibst du uns eine E-Mail, erhalten wir deine Adresse und deine Nachricht und nutzen sie nur für die Antwort. Anrufe, Nachrichten und Chats mit einer Hilfe-Nummer verarbeitet die jeweilige Organisation nach ihren eigenen Regeln.",
    "site": "## Diese Website\n\nDer Rechner läuft in deinem Browser. Deine Eingaben werden weder gesendet noch gespeichert. Die Website liegt bei Google Firebase Hosting. Dort können technische Daten wie deine IP-Adresse verarbeitet werden, um die Seite auszuliefern und zu schützen. Wir setzen keine Werbe- oder Analyse-Cookies.",
@@ -457,7 +484,10 @@
    "intro": "本政策適用於 iPhone App「Stanch」與這個網站。Stanch 由 DevLuce 提供。",
    "screen": "## Apple「螢幕使用時間」（Family Controls）\n\nStanch 只在你自己開啟的自我控制功能中使用 Apple 的「螢幕使用時間」架構（`FamilyControls`、`ManagedSettings`、`DeviceActivity`），包括封鎖 App、封鎖下注網站、依時段封鎖，以及可選的等待時間。Apple 提供的是無法辨識的代碼，不是 App 名稱，所以 Stanch 看不到你的完整 App 清單，也看不到瀏覽紀錄。我們不會把這些資料用於廣告，也不會提供給任何人。",
    "local": "## 留在 iPhone 裡的資料\n\n你的回答、每週金額、守住的錢、下注與衝動紀錄、封鎖的網站、選擇的 App、時段設定，以及你信任的人的姓名和電話，都存在你的 iPhone，也就是 App 和它專用的儲存空間（App Group）裡。",
-   "none": "## 我們蒐集的資料\n\n沒有。我們沒有接收 App 資料的伺服器，也沒有帳號、廣告、分析服務或追蹤。",
+   "none": "## 我們會收到的資料\n\n我們沒有接收 App 資料的伺服器，也沒有帳號或自己的分析服務。你的封鎖設定、紀錄、回答和金額都不會傳給我們。",
+   "ads": "## Google AdMob 廣告\n\n主 App 的「復原」和「設定」分頁會顯示 Google AdMob 橫幅廣告，用來支應 Stanch 的營運費用。我們一律只要求非個人化廣告，不會要求追蹤權限，也不使用廣告識別碼（IDFA）。\n\n「防護」分頁、60 秒暫停、求助專線、初次設定畫面、小工具和封鎖畫面都沒有廣告。我們不會把下注與衝動紀錄、金額、封鎖的網站、選擇的 App 或「螢幕使用時間」資料傳給 Google。",
+   "adsdata": "## Google 可能處理的資料\n\n廣告由 Google 提供。Google 可能使用下列資料來顯示廣告、控制重複次數、衡量和分析成效，並在需要的地區徵求同意。廣告要求也會讓 Google 知道是哪個 App 在顯示廣告。\n\n[[AD_DATA_TABLE]]\n\nGoogle 依照自己的政策處理和保存這些資料：https://policies.google.com/privacy 、 https://policies.google.com/technologies/partner-sites",
+   "adschoice": "## 你的廣告選擇\n\n在歐洲經濟區、英國和瑞士，Stanch 會先詢問你的選擇，才會要求廣告。在這些地區，之後可以到 App 的「設定 > 廣告隱私設定」更改。無論怎麼選，我們都只要求非個人化廣告。如果要檢舉廣告，請點廣告角落的圖示，或寄電子郵件給我們。",
    "keep": "## 由你管理的副本\n\n如果把 iPhone 備份到 iCloud 或電腦，備份可能包含 Stanch 的資料。儲存備份檔或從 App 傳送訊息時，要送到哪裡由你決定。備份檔包含下注紀錄，請存放在私人的地方。4 位數密碼（以無法讀取的形式保存）和 24 小時等待時間存在 iPhone 的鑰匙圈，刪除 App 後可能仍會保留。",
    "contact": "## 與我們聯絡時\n\n如果你寄電子郵件給我們，我們會收到你的地址和內容，並只用來回覆。與求助專線的通話、簡訊和聊天，由各機構依照自己的政策處理。",
    "site": "## 這個網站\n\n計算工具只在你的瀏覽器裡執行。你輸入的內容不會傳送，也不會儲存。網站由 Google Firebase Hosting 代管，為了顯示和保護網站，可能會處理 IP 位址等技術資料。我們不使用廣告或分析 Cookie。",
@@ -473,7 +503,7 @@
    "items": [
     {
      "h": "A betting site still opens",
-     "p": "Close Safari completely and open it again. Then check in Stanch that the shield is on and that Screen Time access is allowed. The default list has 45 sites, and you can add up to 5 more sites in Stanch."
+     "p": "Close Safari completely and open it again. Then check in Stanch that the shield is on and that Screen Time access is allowed. The list has 45 sites, so a site outside the list will open. You can add up to 5 more in Stanch."
     },
     {
      "h": "A score or news app got blocked",
@@ -481,15 +511,19 @@
     },
     {
      "h": "I want to turn the shield off",
-     "p": "You can turn the shield off right away, or turn on the optional 24-hour wait. When a 24-hour wait ends, confirm within one hour. Otherwise the shield stays on."
+     "p": "It turns off right away unless you turned on the 24-hour wait. With the wait on, confirm within one hour after it ends. Otherwise the shield stays on."
     },
     {
      "h": "We forgot the 4-digit code",
      "p": "Tap Forgot the code? in Stanch. After 24 hours you have one hour to remove the code."
     },
     {
-     "h": "Does blocking work in Safari Private Browsing?",
-     "p": "Safari Private Browsing tabs can still be opened, and the betting sites you block in Stanch are blocked inside Private Browsing tabs too."
+     "h": "Does it work in Safari private tabs?",
+     "p": "Yes. You can still open a private tab, but the betting sites you block won't open in it."
+    },
+    {
+     "h": "I saw an ad I don't want here",
+     "p": "Ads appear only on the Recovery and Settings tabs. We block gambling and social casino ad categories, but one can slip through. Tap the icon in the corner of the ad to report it, or email us a screenshot so we can block that advertiser."
     },
     {
      "h": "I need help right now",
@@ -502,7 +536,7 @@
    "items": [
     {
      "h": "베팅 사이트가 아직 열려요",
-     "p": "Safari를 완전히 닫았다가 다시 열어 주세요. 그다음 Stanch에서 차단이 켜져 있고 스크린 타임이 허용돼 있는지 확인해요. 기본 목록은 45곳이고, Stanch에서 원하는 사이트 5곳을 더 넣을 수 있어요."
+     "p": "Safari를 완전히 닫았다가 다시 열어 주세요. 그다음 Stanch에서 차단이 켜져 있고 스크린 타임이 허용돼 있는지 확인해요. 목록은 45곳이라 목록에 없는 사이트는 열려요. Stanch에서 5곳까지 더 넣을 수 있어요."
     },
     {
      "h": "스코어나 뉴스 앱이 막혔어요",
@@ -510,15 +544,19 @@
     },
     {
      "h": "차단을 끄고 싶어요",
-     "p": "차단은 바로 끌 수도 있고, 선택 기능인 24시간 기다리기를 켜 둘 수도 있어요. 24시간 기다리기를 켠 경우 시간이 끝난 뒤 1시간 안에 확인해야 꺼지고, 그냥 두면 계속 막아요."
+     "p": "24시간 기다리기를 켜지 않았다면 바로 꺼져요. 켜 두었다면 24시간이 지난 뒤 1시간 안에 확인해야 꺼지고, 그냥 두면 계속 막아요."
     },
     {
      "h": "4자리 암호를 잊었어요",
      "p": "Stanch에서 암호를 잊었다고 누르면 24시간 뒤 1시간 동안 암호를 지울 수 있어요."
     },
     {
-     "h": "Safari 비공개 탭에서도 차단이 되나요?",
-     "p": "Safari 비공개 탭 자체는 열 수 있지만, 비공개 탭 안에서도 Stanch로 막은 베팅 사이트가 정상적으로 차단돼요."
+     "h": "Safari 비공개 탭에서도 막히나요?",
+     "p": "네. 비공개 탭은 열 수 있지만, 그 안에서도 막은 베팅 사이트는 차단돼요."
+    },
+    {
+     "h": "보고 싶지 않은 광고가 나왔어요",
+     "p": "광고는 회복 탭과 설정 탭에만 나와요. 도박과 소셜 카지노 광고는 막아 두지만 가끔 새어 나올 수 있어요. 광고 모서리의 아이콘을 눌러 신고하거나, 화면을 찍어 이메일로 보내 주시면 그 광고주를 막을게요."
     },
     {
      "h": "지금 도움이 필요해요",
@@ -531,7 +569,7 @@
    "items": [
     {
      "h": "賭けサイトがまだ開く",
-     "p": "Safariを完全に閉じて開き直してください。次に、Stanchでブロックがオンになっていること、スクリーンタイムが許可されていることを確認します。初期一覧は45件で、Stanch内でさらに5件まで追加できます。"
+     "p": "Safariを完全に閉じて開き直してください。次に、Stanchでブロックがオンになっていること、スクリーンタイムが許可されていることを確認します。一覧は45件なので、載っていないサイトは開きます。Stanchでさらに5件まで追加できます。"
     },
     {
      "h": "スコアやニュースのアプリがブロックされた",
@@ -539,15 +577,19 @@
     },
     {
      "h": "ブロックをオフにしたい",
-     "p": "ブロックはすぐにオフにでき、任意の24時間の待ち時間をオンにすることもできます。待ち時間をオンにした場合は、24時間後に1時間以内で確認するとオフになり、何もしなければブロックが続きます。"
+     "p": "24時間の待ち時間をオンにしていなければ、すぐにオフになります。オンの場合は、24時間たったあと1時間以内に確認するとオフになり、何もしなければブロックが続きます。"
     },
     {
      "h": "4桁の番号を忘れた",
      "p": "Stanchで番号を忘れた場合の案内を押すと、24時間後から1時間の間に番号を消せます。"
     },
     {
-     "h": "Safariのプライベートブラウズでもブロックされますか？",
-     "p": "Safariのプライベートタブ自体は開けますが、そのタブ内でもStanchでブロックした賭けサイトは開けません。"
+     "h": "Safariのプライベートタブでもブロックされますか？",
+     "p": "はい。プライベートタブは開けますが、その中でもブロックした賭けサイトは開けません。"
+    },
+    {
+     "h": "見たくない広告が出た",
+     "p": "広告は「記録」と「設定」のタブだけに出ます。ギャンブルとソーシャルカジノの広告は止めていますが、まれに表示されることがあります。広告の隅のアイコンから報告するか、画面の画像をメールで送ってください。その広告主をブロックします。"
     },
     {
      "h": "今すぐ助けが必要",
@@ -560,7 +602,7 @@
    "items": [
     {
      "h": "Una web de apuestas sigue abriéndose",
-     "p": "Cierra Safari por completo y vuelve a abrirlo. Después comprueba en Stanch que el bloqueo está activo y que Tiempo de uso tiene permiso. La lista incluye 45 webs y puedes añadir hasta 5 más en Stanch."
+     "p": "Cierra Safari por completo y vuelve a abrirlo. Después comprueba en Stanch que el bloqueo está activo y que Tiempo de uso tiene permiso. La lista tiene 45 webs; las que no están en ella se abrirán. Puedes añadir hasta 5 más en Stanch."
     },
     {
      "h": "Se ha bloqueado una app de resultados o noticias",
@@ -568,15 +610,19 @@
     },
     {
      "h": "Quiero desactivar el bloqueo",
-     "p": "Puedes desactivar el bloqueo al momento o activar la espera opcional de 24 horas. Cuando termina la espera de 24 horas, tienes una hora para confirmarlo; si no, el bloqueo sigue activo."
+     "p": "Se desactiva al momento, salvo que hayas activado las 24 horas de espera. En ese caso, confírmalo en la hora siguiente al final de la espera. Si no, el bloqueo sigue activo."
     },
     {
      "h": "Hemos olvidado el código de 4 cifras",
      "p": "En Stanch, toca la opción de código olvidado. Pasadas 24 horas, tienes una hora para quitarlo."
     },
     {
-     "h": "¿Funciona el bloqueo en la navegación privada de Safari?",
-     "p": "Las pestañas de navegación privada de Safari siguen pudiendo abrirse, pero las webs de apuestas bloqueadas en Stanch también se bloquean dentro de ellas."
+     "h": "¿Funciona en las pestañas privadas de Safari?",
+     "p": "Sí. Puedes abrir una pestaña privada, pero las webs de apuestas bloqueadas tampoco se abren en ella."
+    },
+    {
+     "h": "He visto un anuncio que no quiero aquí",
+     "p": "Los anuncios solo aparecen en Progreso y Ajustes. Bloqueamos las categorías de apuestas y casino social, pero alguno puede colarse. Toca el icono de la esquina del anuncio para denunciarlo o envíanos una captura y bloquearemos a ese anunciante."
     },
     {
      "h": "Necesito ayuda ahora",
@@ -589,7 +635,7 @@
    "items": [
     {
      "h": "Eine Wettseite geht noch auf",
-     "p": "Schließ Safari komplett und öffne es neu. Prüf dann in Stanch, ob der Schutz an ist und der Zugriff auf die Bildschirmzeit erlaubt ist. Auf der Liste stehen 45 Seiten, und du kannst in Stanch bis zu 5 weitere hinzufügen."
+     "p": "Schließ Safari komplett und öffne es neu. Prüf dann in Stanch, ob der Schutz an ist und der Zugriff auf die Bildschirmzeit erlaubt ist. Auf der Liste stehen 45 Seiten, andere Seiten gehen weiter auf. In Stanch kannst du bis zu 5 weitere hinzufügen."
     },
     {
      "h": "Eine Ergebnis- oder News-App ist gesperrt",
@@ -597,15 +643,19 @@
     },
     {
      "h": "Ich will den Schutz ausschalten",
-     "p": "Du kannst den Schutz sofort ausschalten oder die optionale 24-Stunden-Wartezeit aktivieren. Ist sie aktiv, wartest du 24 Stunden und bestätigst innerhalb einer Stunde; sonst bleibt der Schutz an."
+     "p": "Er geht sofort aus, wenn du die 24 Stunden Wartezeit nicht eingeschaltet hast. Ist sie an, bestätigst du das Abschalten innerhalb einer Stunde nach ihrem Ende. Sonst bleibt der Schutz an."
     },
     {
      "h": "Wir haben den 4-stelligen Code vergessen",
      "p": "Tippe in Stanch auf die Option für den vergessenen Code. Nach 24 Stunden hast du eine Stunde, um ihn zu entfernen."
     },
     {
-     "h": "Funktioniert die Sperre auch im privaten Modus von Safari?",
-     "p": "Private Tabs in Safari lassen sich weiter öffnen, aber die über Stanch gesperrten Wettseiten werden auch in privaten Tabs blockiert."
+     "h": "Klappt das auch in privaten Safari-Tabs?",
+     "p": "Ja. Private Tabs lassen sich öffnen, aber gesperrte Wettseiten gehen auch dort nicht auf."
+    },
+    {
+     "h": "Ich habe eine unpassende Anzeige gesehen",
+     "p": "Werbung erscheint nur unter „Verlauf“ und „Optionen“. Wir sperren die Kategorien Glücksspiel und Social Casino, trotzdem kann einmal etwas durchrutschen. Tippe zum Melden auf das Symbol in der Ecke der Anzeige oder schick uns einen Screenshot, dann sperren wir den Anbieter."
     },
     {
      "h": "Ich brauche jetzt Hilfe",
@@ -618,7 +668,7 @@
    "items": [
     {
      "h": "下注網站還是打得開",
-     "p": "請完全關掉 Safari 再重新打開，然後在 Stanch 確認防護已開啟，而且已允許「螢幕使用時間」。預設清單有 45 個網站，你也可以在 Stanch 內再加入最多 5 個自訂網站。"
+     "p": "請完全關掉 Safari 再重新打開，然後在 Stanch 確認防護已開啟，而且已允許「螢幕使用時間」。清單有 45 個網站，不在清單上的網站仍然打得開。你可以在 Stanch 再加最多 5 個。"
     },
     {
      "h": "比分或新聞 App 被封鎖了",
@@ -626,15 +676,19 @@
     },
     {
      "h": "我想關閉防護",
-     "p": "你可以立即關閉防護，或開啟可選的 24 小時等待。開啟等待後，必須在 24 小時結束後的 1 小時內確認；如果沒有確認，防護會繼續開著。"
+     "p": "如果沒有開啟 24 小時等待，會馬上關閉。如果有開啟，請在 24 小時結束後的 1 小時內確認。如果沒有確認，防護會繼續開著。"
     },
     {
      "h": "忘記 4 位數密碼",
      "p": "在 Stanch 點忘記密碼的選項，24 小時後會有 1 小時可以移除密碼。"
     },
     {
-     "h": "Safari 私密瀏覽分頁也會封鎖嗎？",
-     "p": "Safari 的私密瀏覽分頁本身仍可開啟，但在私密分頁內，透過 Stanch 封鎖的下注網站同樣會被阻擋。"
+     "h": "用 Safari 私密分頁也會封鎖嗎？",
+     "p": "會。私密分頁可以打開，但被封鎖的下注網站在裡面一樣打不開。"
+    },
+    {
+     "h": "看到不想看的廣告",
+     "p": "廣告只會出現在「復原」和「設定」分頁。我們封鎖了賭博和社交賭場類廣告，但偶爾還是可能漏掉。請點廣告角落的圖示檢舉，或把截圖寄給我們，我們會封鎖該廣告主。"
     },
     {
      "h": "我現在就需要幫助",
@@ -718,7 +772,7 @@
        "@type": "HowToStep",
        "position": 5,
        "name": "Close Safari and open it again",
-       "text": "Pages that were already open can stay on screen until Safari restarts. Blocked betting sites are blocked in Private Browsing tabs too.",
+       "text": "Pages that were already open can stay on screen until Safari restarts. Blocked betting sites won't open in Private Browsing tabs either.",
        "url": "https://devluce-studio.web.app/stanch/#step-5"
       },
       {
@@ -806,7 +860,7 @@
        "@type": "HowToStep",
        "position": 5,
        "name": "Safari를 닫았다가 다시 열기",
-       "text": "이미 열려 있던 페이지는 Safari를 다시 열 때까지 남아 있을 수 있어요. Safari 비공개 탭에서도 차단한 베팅 사이트는 정상적으로 막혀요.",
+       "text": "이미 열려 있던 페이지는 Safari를 다시 열 때까지 남아 있을 수 있어요. 막은 베팅 사이트는 비공개 탭에서도 차단돼요.",
        "url": "https://devluce-studio.web.app/stanch/ko/#step-5"
       },
       {
@@ -894,7 +948,7 @@
        "@type": "HowToStep",
        "position": 5,
        "name": "Safariを閉じて開き直す",
-       "text": "すでに開いていたページは、Safariを開き直すまで残ることがあります。プライベートブラウズのタブでも、ブロックした賭けサイトは開けません。",
+       "text": "すでに開いていたページは、Safariを開き直すまで残ることがあります。プライベートタブでも、ブロックした賭けサイトは開けません。",
        "url": "https://devluce-studio.web.app/stanch/ja/#step-5"
       },
       {
@@ -982,7 +1036,7 @@
        "@type": "HowToStep",
        "position": 5,
        "name": "Cierra Safari y vuelve a abrirlo",
-       "text": "Las páginas que ya estaban abiertas pueden seguir en pantalla hasta que reinicies Safari. Las webs bloqueadas también se bloquean en pestañas de navegación privada.",
+       "text": "Las páginas que ya estaban abiertas pueden seguir en pantalla hasta que reinicies Safari. Las webs bloqueadas tampoco se abren en pestañas privadas.",
        "url": "https://devluce-studio.web.app/stanch/es/#step-5"
       },
       {
@@ -1070,7 +1124,7 @@
        "@type": "HowToStep",
        "position": 5,
        "name": "Safari schließen und neu öffnen",
-       "text": "Seiten, die schon offen waren, können sichtbar bleiben, bis Safari neu startet. Gesperrte Wettseiten werden auch in privaten Tabs blockiert.",
+       "text": "Seiten, die schon offen waren, können sichtbar bleiben, bis Safari neu startet. Gesperrte Wettseiten gehen auch in privaten Tabs nicht auf.",
        "url": "https://devluce-studio.web.app/stanch/de/#step-5"
       },
       {
@@ -1158,7 +1212,7 @@
        "@type": "HowToStep",
        "position": 5,
        "name": "關掉 Safari 再重新打開",
-       "text": "原本就開著的頁面，可能要等 Safari 重新打開才會被封鎖。在 Safari 私密瀏覽分頁中，被封鎖的下注網站同樣會被擋下。",
+       "text": "原本就開著的頁面，可能要等 Safari 重新打開才會被封鎖。被封鎖的下注網站，用私密分頁也打不開。",
        "url": "https://devluce-studio.web.app/stanch/zh-hant/#step-5"
       },
       {
@@ -1172,5 +1226,276 @@
     }
    ]
   }
+ },
+ "adData": {
+  "status": "confirmed",
+  "marker": "[[AD_DATA_TABLE]]",
+  "tables": {
+   "en": {
+    "cols": [
+     "Data",
+     "Examples",
+     "What it is used for"
+    ],
+    "rows": [
+     [
+      "Approximate location",
+      "Area estimated from your IP address",
+      "Ads, measurement, analytics, consent message"
+     ],
+     [
+      "Device identifiers",
+      "Identifiers other than the IDFA",
+      "Limiting repeats, measurement, analytics"
+     ],
+     [
+      "Ad data",
+      "Which ads were shown",
+      "Ads, measurement, analytics"
+     ],
+     [
+      "Interactions",
+      "App opens, taps on ads",
+      "Ads, measurement, analytics, consent message"
+     ],
+     [
+      "Performance data",
+      "Launch time, energy use",
+      "Ads, measurement, analytics, consent message"
+     ],
+     [
+      "Other technical data",
+      "Technical status of the ad software",
+      "Ads, measurement, analytics"
+     ],
+     [
+      "Crash logs",
+      "Errors in the ad software",
+      "Turned off in Stanch"
+     ]
+    ]
+   },
+   "ko": {
+    "cols": [
+     "정보",
+     "예",
+     "쓰는 곳"
+    ],
+    "rows": [
+     [
+      "대략적인 위치",
+      "IP 주소로 어림한 지역",
+      "광고 표시, 측정, 분석, 동의 안내"
+     ],
+     [
+      "기기 식별 정보",
+      "IDFA가 아닌 식별자",
+      "반복 횟수 조절, 측정, 분석"
+     ],
+     [
+      "광고 정보",
+      "어떤 광고가 나왔는지",
+      "광고 표시, 측정, 분석"
+     ],
+     [
+      "사용 동작",
+      "앱 실행, 광고를 누른 기록",
+      "광고 표시, 측정, 분석, 동의 안내"
+     ],
+     [
+      "성능 정보",
+      "실행 시간, 전력 사용",
+      "광고 표시, 측정, 분석, 동의 안내"
+     ],
+     [
+      "그 밖의 기술 정보",
+      "광고 프로그램의 작동 상태",
+      "광고 표시, 측정, 분석"
+     ],
+     [
+      "충돌 기록",
+      "광고 프로그램의 오류",
+      "Stanch에서 꺼 두었어요"
+     ]
+    ]
+   },
+   "ja": {
+    "cols": [
+     "情報",
+     "例",
+     "使い道"
+    ],
+    "rows": [
+     [
+      "おおよその位置",
+      "IPアドレスから推定した地域",
+      "広告の表示、測定、分析、同意の案内"
+     ],
+     [
+      "デバイスの識別情報",
+      "IDFA以外の識別子",
+      "表示回数の調整、測定、分析"
+     ],
+     [
+      "広告の情報",
+      "表示された広告",
+      "広告の表示、測定、分析"
+     ],
+     [
+      "操作",
+      "アプリの起動、広告のタップ",
+      "広告の表示、測定、分析、同意の案内"
+     ],
+     [
+      "パフォーマンス情報",
+      "起動時間、電力の使用",
+      "広告の表示、測定、分析、同意の案内"
+     ],
+     [
+      "その他の技術情報",
+      "広告プログラムの動作状況",
+      "広告の表示、測定、分析"
+     ],
+     [
+      "クラッシュの記録",
+      "広告プログラムのエラー",
+      "Stanchではオフにしています"
+     ]
+    ]
+   },
+   "es": {
+    "cols": [
+     "Datos",
+     "Ejemplos",
+     "Para qué se usan"
+    ],
+    "rows": [
+     [
+      "Ubicación aproximada",
+      "Zona estimada a partir de tu dirección IP",
+      "Anuncios, medición, análisis y aviso de consentimiento"
+     ],
+     [
+      "Identificadores del dispositivo",
+      "Identificadores distintos del IDFA",
+      "Limitar repeticiones, medición y análisis"
+     ],
+     [
+      "Datos de anuncios",
+      "Qué anuncios se han mostrado",
+      "Anuncios, medición y análisis"
+     ],
+     [
+      "Interacciones",
+      "Aperturas de la app, toques en anuncios",
+      "Anuncios, medición, análisis y aviso de consentimiento"
+     ],
+     [
+      "Datos de rendimiento",
+      "Tiempo de inicio, consumo de energía",
+      "Anuncios, medición, análisis y aviso de consentimiento"
+     ],
+     [
+      "Otros datos técnicos",
+      "Estado técnico del software de anuncios",
+      "Anuncios, medición y análisis"
+     ],
+     [
+      "Registros de fallos",
+      "Errores del software de anuncios",
+      "Desactivado en Stanch"
+     ]
+    ]
+   },
+   "de": {
+    "cols": [
+     "Daten",
+     "Beispiele",
+     "Wofür"
+    ],
+    "rows": [
+     [
+      "Ungefährer Standort",
+      "Aus deiner IP-Adresse geschätzte Region",
+      "Werbung, Messung, Analyse, Einwilligungsabfrage"
+     ],
+     [
+      "Gerätekennungen",
+      "Andere Kennungen als die IDFA",
+      "Wiederholungen begrenzen, Messung, Analyse"
+     ],
+     [
+      "Anzeigendaten",
+      "Welche Anzeigen gezeigt wurden",
+      "Werbung, Messung, Analyse"
+     ],
+     [
+      "Interaktionen",
+      "App-Starts, Tippen auf Anzeigen",
+      "Werbung, Messung, Analyse, Einwilligungsabfrage"
+     ],
+     [
+      "Leistungsdaten",
+      "Startzeit, Energieverbrauch",
+      "Werbung, Messung, Analyse, Einwilligungsabfrage"
+     ],
+     [
+      "Weitere technische Daten",
+      "Technischer Zustand der Werbesoftware",
+      "Werbung, Messung, Analyse"
+     ],
+     [
+      "Absturzberichte",
+      "Fehler der Werbesoftware",
+      "In Stanch ausgeschaltet"
+     ]
+    ]
+   },
+   "zh-Hant": {
+    "cols": [
+     "資料",
+     "例子",
+     "用途"
+    ],
+    "rows": [
+     [
+      "大略位置",
+      "依 IP 位址估計的地區",
+      "顯示廣告、衡量成效、分析、同意訊息"
+     ],
+     [
+      "裝置識別資料",
+      "IDFA 以外的識別碼",
+      "控制重複次數、衡量成效、分析"
+     ],
+     [
+      "廣告資料",
+      "顯示過哪些廣告",
+      "顯示廣告、衡量成效、分析"
+     ],
+     [
+      "互動",
+      "開啟 App、點按廣告",
+      "顯示廣告、衡量成效、分析、同意訊息"
+     ],
+     [
+      "效能資料",
+      "啟動時間、耗電量",
+      "顯示廣告、衡量成效、分析、同意訊息"
+     ],
+     [
+      "其他技術資料",
+      "廣告軟體的運作狀態",
+      "顯示廣告、衡量成效、分析"
+     ],
+     [
+      "當機紀錄",
+      "廣告軟體的錯誤",
+      "已在 Stanch 關閉"
+     ]
+    ]
+   }
+  },
+  "source": "GoogleMobileAds 13.13.0, UserMessagingPlatform 3.1.0"
  }
 }
