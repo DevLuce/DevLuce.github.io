@@ -1,0 +1,1404 @@
+{
+ "urls": {
+  "en": {
+   "home": "https://devluce-studio.web.app/stanch/",
+   "privacy": "https://devluce-studio.web.app/stanch/privacy/",
+   "support": "https://devluce-studio.web.app/stanch/support/"
+  },
+  "ko": {
+   "home": "https://devluce-studio.web.app/stanch/ko/",
+   "privacy": "https://devluce-studio.web.app/stanch/ko/privacy/",
+   "support": "https://devluce-studio.web.app/stanch/ko/support/"
+  },
+  "ja": {
+   "home": "https://devluce-studio.web.app/stanch/ja/",
+   "privacy": "https://devluce-studio.web.app/stanch/ja/privacy/",
+   "support": "https://devluce-studio.web.app/stanch/ja/support/"
+  },
+  "es": {
+   "home": "https://devluce-studio.web.app/stanch/es/",
+   "privacy": "https://devluce-studio.web.app/stanch/es/privacy/",
+   "support": "https://devluce-studio.web.app/stanch/es/support/"
+  },
+  "de": {
+   "home": "https://devluce-studio.web.app/stanch/de/",
+   "privacy": "https://devluce-studio.web.app/stanch/de/privacy/",
+   "support": "https://devluce-studio.web.app/stanch/de/support/"
+  },
+  "zh-Hant": {
+   "home": "https://devluce-studio.web.app/stanch/zh-hant/",
+   "privacy": "https://devluce-studio.web.app/stanch/zh-hant/privacy/",
+   "support": "https://devluce-studio.web.app/stanch/zh-hant/support/"
+  }
+ },
+ "appStore": "https://apps.apple.com/app/id6850015667",
+ "domains": [
+  "draftkings.com",
+  "fanduel.com",
+  "betmgm.com",
+  "espnbet.com",
+  "caesars.com",
+  "bet365.com",
+  "sportsbook.fanatics.com",
+  "betrivers.com",
+  "hardrock.bet",
+  "ballybet.com",
+  "betway.com",
+  "unibet.com",
+  "borgataonline.com",
+  "betparx.com",
+  "thescore.bet",
+  "prizepicks.com",
+  "underdogfantasy.com",
+  "betr.app",
+  "fliff.com",
+  "thrillzz.com",
+  "rebet.app",
+  "chalkboard.io",
+  "dabble.com",
+  "parlayplay.io",
+  "boomfantasy.com",
+  "stake.com",
+  "stake.us",
+  "bovada.lv",
+  "betonline.ag",
+  "mybookie.ag",
+  "betus.com.pa",
+  "sportsbetting.ag",
+  "cloudbet.com",
+  "roobet.com",
+  "rollbit.com",
+  "bc.game",
+  "pinnacle.com",
+  "kalshi.com",
+  "polymarket.com",
+  "1xbet.com",
+  "williamhill.com",
+  "ladbrokes.com",
+  "paddypower.com",
+  "skybet.com",
+  "betfair.com"
+ ],
+ "copy": {
+  "en": {
+   "title": "How to Block Gambling Sites on iPhone | Stanch",
+   "desc": "Block 45 betting sites and the sportsbook app you keep opening, step by step on iPhone. See what a year of betting costs you, worked out on your device.",
+   "h1": "How to block gambling sites on iPhone",
+   "lead": "Stanch blocks 45 betting sites in one tap and the betting app you choose, using iPhone Screen Time. It takes about two minutes, with no VPN and no account.",
+   "cta": "Get Stanch on the App Store",
+   "cta_pre": "Coming to the App Store",
+   "g_h2": "Block betting sites and apps in 6 steps",
+   "g_intro": "You need an iPhone with iOS 17 or later.",
+   "s1n": "Install Stanch",
+   "s1": "Get Stanch from the App Store and open it. The 60-second check is optional.",
+   "s2n": "Allow Screen Time",
+   "s2": "Tap Allow Screen Time, then confirm with Face ID or your passcode. Blocking runs on your iPhone, not on a server.",
+   "s3n": "Block 45 betting sites",
+   "s3": "Tap Block these sites. The list covers sportsbooks, pick'em sites and prediction markets, mostly in North America.",
+   "s4n": "Choose your betting app",
+   "s4": "Tap Choose an app, search for it in Apple's list, check it and tap Done. Pick single apps. A whole category can block score apps too.",
+   "s5n": "Close Safari and open it again",
+   "s5": "Pages that were already open can stay on screen until Safari restarts.",
+   "s6n": "Lock Screen Time with someone you trust",
+   "s6": "On iOS 27, open Settings > Screen Time > Passcode & Management > Lock Screen Time Settings. Let the other person type a code you don't know.",
+   "g_limit": "No blocker stops everything. You can still remove Stanch's Screen Time access in iPhone Settings, and on some iOS versions that works without the code. The point is to give you time before you bet.",
+   "m_h2": "Block a site with iPhone settings alone",
+   "m26": "iOS 26: Settings > Screen Time > Content & Privacy Restrictions, turn it on, then App Store, Media, Web, & Games > Web Content > Limit Adult Websites. Under Never Allow, tap Add Website and enter the address.",
+   "m27": "iOS 27: Apple changed the Screen Time menus, so your screens may look different from the path above.",
+   "m_note": "You add sites one at a time this way, and apps need their own limit.",
+   "x_h2": "Close the account too",
+   "x": "A block works better when the account is closed. Look for self-exclusion or account closure on the betting site, or ask your state or national regulator about its self-exclusion list.",
+   "c_h2": "What does betting cost you in a year?",
+   "c_q1": "How much does betting cost you in a typical week?",
+   "c_h1": "Count the money you don't get back. A rough number is fine.",
+   "c_q2": "How many months has this been going on?",
+   "c_q3": "What would you rather pay for? (optional)",
+   "c_q3h": "Enter its price",
+   "c_year": "In one year",
+   "c_past": "So far",
+   "c_goal": "Weeks of not betting to cover it",
+   "c_note": "Your weekly amount × 52. This is an estimate, worked out in this browser. Nothing you type is sent or saved.",
+   "c_cta": "Keep this money with Stanch",
+   "c_err": "Enter a number above 0.",
+   "p_h2": "What you get",
+   "p_basic": "In the basic app: 45 betting sites, 1 app, 60s Panic Reset, official helplines, your savings and bet-day log, and backup.",
+   "p_pro": "With Stanch Pro: up to 50 apps, 5 more sites, a 24-hour wait before turning the shield off, game-day blocking, a code kept by someone you trust, and widgets.",
+   "p_price": "US App Store prices: $9.99 a month or $49.99 a year, each with a 7-day trial, or $99.99 once. Monthly and yearly plans renew until you cancel. Prices differ by country and are shown in the app before you buy.",
+   "h_h2": "Talk to someone now",
+   "h": "In the US, call or text 1-800-MY-RESET (1-800-697-3738) or chat at ncpgambling.org/chat. Confidential, 24/7. In danger right now? Call your local emergency number.",
+   "foot": "Stanch is a self-control tool for adults, not a medical service.",
+   "list_h2": "The 45 sites Stanch blocks",
+   "list": "These names belong to their owners. They are listed only so you can check what gets blocked."
+  },
+  "ko": {
+   "title": "아이폰 도박 사이트 차단하는 방법 | Stanch",
+   "desc": "아이폰에서 베팅 사이트 45곳과 자꾸 여는 베팅 앱을 막는 방법을 순서대로 알려 드려요. 1년에 얼마가 나가는지도 이 브라우저에서 바로 계산해요.",
+   "h1": "아이폰에서 도박 사이트 막는 방법",
+   "lead": "Stanch는 iPhone의 스크린 타임으로 베팅 사이트 45곳과 내가 고른 베팅 앱을 막아요. 2분쯤 걸리고, VPN이나 가입은 필요 없어요.",
+   "cta": "App Store에서 Stanch 받기",
+   "cta_pre": "App Store 출시 준비 중",
+   "g_h2": "여섯 단계로 베팅 사이트와 앱 막기",
+   "g_intro": "iOS 17 이상 iPhone이 필요해요.",
+   "s1n": "Stanch 설치하기",
+   "s1": "App Store에서 Stanch를 받아 열어요. 60초 체크는 건너뛰어도 돼요.",
+   "s2n": "스크린 타임 허용하기",
+   "s2": "‘스크린 타임 허용하기’를 누르고 Face ID나 암호로 확인해요. 차단은 서버가 아니라 내 iPhone에서 돼요.",
+   "s3n": "베팅 사이트 45곳 막기",
+   "s3": "‘이 사이트들 막기’를 눌러요. 북미의 스포츠 베팅·예측 시장 사이트가 많고, 국내 사이트는 목록에 없어요.",
+   "s4n": "베팅 앱 고르기",
+   "s4": "‘앱 고르기’를 누르고 Apple 목록에서 앱을 찾아 체크한 뒤 ‘완료’를 눌러요. 카테고리를 통째로 고르면 스코어 앱도 막힐 수 있으니 하나씩 골라 주세요.",
+   "s5n": "Safari를 닫았다가 다시 열기",
+   "s5": "이미 열려 있던 페이지는 Safari를 다시 열 때까지 남아 있을 수 있어요.",
+   "s6n": "믿는 사람과 스크린 타임 잠그기",
+   "s6": "iOS 27에서는 ‘설정 > 스크린 타임 > 암호 및 관리 > 스크린 타임 설정 잠그기’로 가요. 내가 모르는 암호를 상대가 넣게 해 주세요.",
+   "g_limit": "모든 걸 막아 주는 앱은 없어요. iPhone 설정에서 Stanch의 스크린 타임 허용을 끌 수 있고, iOS 버전에 따라 암호 없이도 꺼질 수 있어요. 그래도 베팅하기 전에 생각할 시간을 벌어 줘요.",
+   "m_h2": "iPhone 설정만으로 사이트 막기",
+   "m26": "iOS 26: ‘설정 > 스크린 타임 > 콘텐츠 및 개인정보 보호 제한’을 켜고, ‘App Store, 미디어 웹 및 게임 > 웹 콘텐츠 > 성인 웹사이트 제한’을 골라요. ‘허용 안 함’ 아래 ‘웹사이트 추가’를 눌러 주소를 넣어요.",
+   "m27": "iOS 27: 스크린 타임 메뉴가 바뀌어서 위 순서와 화면이 다를 수 있어요.",
+   "m_note": "이 방법은 사이트를 하나씩 넣어야 하고, 앱은 따로 제한해야 해요.",
+   "x_h2": "계정도 함께 닫기",
+   "x": "계정까지 닫으면 더 오래 지킬 수 있어요. 이용하던 사이트에서 이용 제한이나 탈퇴 메뉴를 찾아보세요.",
+   "c_h2": "베팅으로 1년에 얼마가 나갈까요?",
+   "c_q1": "보통 일주일에 베팅으로 얼마를 잃나요?",
+   "c_h1": "돌려받지 못한 돈만 세어 주세요. 대략이면 돼요.",
+   "c_q2": "몇 달째 하고 있나요?",
+   "c_q3": "그 돈으로 하고 싶은 게 있나요? (선택)",
+   "c_q3h": "금액을 적어 주세요",
+   "c_year": "1년이면",
+   "c_past": "지금까지",
+   "c_goal": "베팅을 쉬면 모이는 데 걸리는 기간(주)",
+   "c_note": "일주일 금액에 52를 곱한 어림값이에요. 이 브라우저 안에서만 계산하고, 적은 내용은 보내거나 저장하지 않아요.",
+   "c_cta": "Stanch로 이 돈 지키기",
+   "c_err": "0보다 큰 숫자를 적어 주세요.",
+   "p_h2": "무엇을 할 수 있나요?",
+   "p_basic": "기본 기능: 베팅 사이트 45곳, 앱 1개, 60초 멈춤, 공식 상담 전화, 지킨 돈과 기록, 기록 파일 저장.",
+   "p_pro": "Stanch Pro: 앱 50개까지, 사이트 5곳 추가, 끄기 전 24시간 기다리기, 경기일 차단, 믿는 사람이 정하는 암호, 위젯.",
+   "p_price": "미국 App Store 기준 월 $9.99, 연 $49.99(둘 다 7일 체험), 평생 $99.99예요. 월간과 연간은 해지할 때까지 자동으로 갱신돼요. 나라마다 금액이 다르고, 결제하기 전에 앱에서 보여 드려요.",
+   "h_h2": "지금 이야기할 사람이 필요하다면",
+   "h": "한국도박문제예방치유원 1336으로 전화하세요. 매일 09:00~22:00에 받아요. 지금 위험하다면 가까운 긴급 번호로 바로 전화하세요.",
+   "foot": "Stanch는 성인이 스스로 조절하도록 돕는 도구이고, 의료 서비스가 아니에요.",
+   "list_h2": "Stanch가 막는 사이트 45곳",
+   "list": "이름은 각 회사의 것이에요. 무엇이 막히는지 확인할 수 있게 적었어요."
+  },
+  "ja": {
+   "title": "iPhoneでギャンブルサイトをブロックする方法 | Stanch",
+   "desc": "iPhoneで賭けサイト45件と、つい開いてしまう賭けアプリをブロックする手順を紹介します。1年で減るお金も、このブラウザの中で計算できます。",
+   "h1": "iPhoneでギャンブルサイトをブロックする方法",
+   "lead": "StanchはiPhoneのスクリーンタイムを使い、賭けサイト45件と自分で選んだ賭けアプリをブロックします。約2分で終わり、VPNも登録もいりません。",
+   "cta": "App StoreでStanchを入手",
+   "cta_pre": "App Storeで公開準備中",
+   "g_h2": "賭けサイトとアプリを6ステップでブロック",
+   "g_intro": "iOS 17以降のiPhoneが必要です。",
+   "s1n": "Stanchを入れる",
+   "s1": "App StoreからStanchを入れて開きます。60秒チェックはあとでもかまいません。",
+   "s2n": "スクリーンタイムを許可する",
+   "s2": "「スクリーンタイムを許可」を押し、Face IDかパスコードで確認します。ブロックはサーバーではなくiPhoneの中で行われます。",
+   "s3n": "賭けサイト45件をブロックする",
+   "s3": "「これらのサイトをブロック」を押します。北米のスポーツベットや予測市場のサイトが中心で、日本の公営競技のサイトは入っていません。",
+   "s4n": "賭けアプリを選ぶ",
+   "s4": "「アプリを選ぶ」を押し、Appleの一覧で探してチェックを入れ、「完了」を押します。カテゴリごと選ぶとスコアアプリも使えなくなることがあるため、ひとつずつ選んでください。",
+   "s5n": "Safariを閉じて開き直す",
+   "s5": "すでに開いていたページは、Safariを開き直すまで残ることがあります。",
+   "s6n": "信頼できる人とスクリーンタイムをロックする",
+   "s6": "iOS 27では「設定 > スクリーンタイム > パスコードと管理 > スクリーンタイム設定をロック」を開きます。自分が知らないパスコードを相手に入れてもらいましょう。",
+   "g_limit": "すべてを防げるアプリはありません。iPhoneの設定でStanchの許可をオフにでき、iOSのバージョンによってはパスコードなしでもオフになります。それでも、賭ける前に考える時間ができます。",
+   "m_h2": "iPhoneの設定だけでサイトをブロックする",
+   "m26": "iOS 26：「設定 > スクリーンタイム > コンテンツとプライバシーの制限」をオンにし、「App Store、メディア、Web、およびゲーム > Webコンテンツ > 成人向けWebサイトを制限」を選びます。「常に許可しない」の「Webサイトを追加」でアドレスを入力します。",
+   "m27": "iOS 27：スクリーンタイムのメニューが変わったため、上の手順と画面が違うことがあります。",
+   "m_note": "この方法ではサイトを1件ずつ追加し、アプリは別に制限します。",
+   "x_h2": "アカウントも閉じる",
+   "x": "アカウントも閉じると、離れた状態を続けやすくなります。利用していたサイトで、利用制限や退会の手続きを確認してください。",
+   "c_h2": "賭けで1年にいくら減る？",
+   "c_q1": "ふだん1週間に、賭けでいくら減りますか？",
+   "c_h1": "戻ってこなかった分だけで、だいたいの金額で大丈夫です。",
+   "c_q2": "何か月くらい続いていますか？",
+   "c_q3": "そのお金でしたいことはありますか？（任意）",
+   "c_q3h": "金額を入力",
+   "c_year": "1年で",
+   "c_past": "これまでに",
+   "c_goal": "賭けを休んで貯まるまでの週数",
+   "c_note": "1週間の金額を52倍した、おおよその金額です。計算はこのブラウザの中だけで行い、入力内容は送信も保存もしません。",
+   "c_cta": "Stanchでこのお金を守る",
+   "c_err": "0より大きい数字を入力してください。",
+   "p_h2": "できること",
+   "p_basic": "基本機能：賭けサイト45件、アプリ1つ、60秒ストップ、公的・公式の相談窓口、守ったお金と記録、記録ファイルの保存。",
+   "p_pro": "Stanch Pro：アプリ50個まで、サイトをさらに5件、オフにする前の24時間の待ち時間、試合の日のブロック、信頼できる人が決める番号、ウィジェット。",
+   "p_price": "米国のApp Storeでは月$9.99、年$49.99（どちらも7日間の体験付き）、買い切り$99.99です。月間と年間は解約するまで自動で更新されます。価格は国によって異なり、購入前にアプリで確認できます。",
+   "h_h2": "今すぐだれかと話したいとき",
+   "h": "ギャンブル依存症予防回復支援センターのサポートコール 0120-683-705（24時間365日）に電話できます。今すぐ危険がある時は、お住まいの地域の緊急番号に電話してください。",
+   "foot": "Stanchは大人が自分で管理するためのツールで、医療サービスではありません。",
+   "list_h2": "Stanchがブロックする45サイト",
+   "list": "名称は各社のものです。何がブロックされるかを確認できるように掲載しています。"
+  },
+  "es": {
+   "title": "Cómo bloquear webs de apuestas en iPhone | Stanch",
+   "desc": "Bloquea 45 webs de apuestas y la app que más abres, paso a paso en tu iPhone. Calcula en este navegador lo que te cuesta apostar durante un año.",
+   "h1": "Cómo bloquear webs de apuestas en el iPhone",
+   "lead": "Stanch bloquea 45 webs de apuestas con un toque y la app de apuestas que elijas, usando Tiempo de uso del iPhone. Tardas unos dos minutos, sin VPN y sin cuenta.",
+   "cta": "Descargar Stanch en el App Store",
+   "cta_pre": "Próximamente en el App Store",
+   "g_h2": "Bloquea webs y apps de apuestas en 6 pasos",
+   "g_intro": "Necesitas un iPhone con iOS 17 o posterior.",
+   "s1n": "Instala Stanch",
+   "s1": "Descarga Stanch del App Store y ábrela. El cuestionario de 60 segundos es opcional.",
+   "s2n": "Permite Tiempo de uso",
+   "s2": "Toca Permitir Tiempo de uso y confirma con Face ID o tu código. El bloqueo funciona en tu iPhone, no en un servidor.",
+   "s3n": "Bloquea 45 webs de apuestas",
+   "s3": "Toca Bloquear estas webs. La lista incluye casas de apuestas y mercados de predicción, sobre todo de Norteamérica.",
+   "s4n": "Elige tu app de apuestas",
+   "s4": "Toca Elegir una app, búscala en la lista de Apple, márcala y toca OK. Elige apps sueltas: una categoría entera puede bloquear también tus apps de resultados.",
+   "s5n": "Cierra Safari y vuelve a abrirlo",
+   "s5": "Las páginas que ya estaban abiertas pueden seguir en pantalla hasta que reinicies Safari.",
+   "s6n": "Bloquea Tiempo de uso con alguien de confianza",
+   "s6": "En iOS 27, abre Ajustes > Tiempo de uso > Código y gestión > Bloquear ajustes de “Tiempo de uso”. Deja que la otra persona ponga un código que tú no sepas.",
+   "g_limit": "Ninguna app lo bloquea todo. Aún puedes quitar el permiso de Stanch en Ajustes y, en algunas versiones de iOS, sin el código. La idea es darte tiempo antes de apostar.",
+   "m_h2": "Bloquea una web solo con los ajustes del iPhone",
+   "m26": "iOS 26: Ajustes > Tiempo de uso > Restricciones de contenido y privacidad. Actívalas y ve a App Store, contenido, web y juegos > Contenido web > Limitar webs para adultos. En No permitir nunca, toca Añadir sitio web y escribe la dirección.",
+   "m27": "iOS 27: Apple ha cambiado los menús de Tiempo de uso, así que tus pantallas pueden ser distintas.",
+   "m_note": "Así añades las webs una a una, y las apps se limitan aparte.",
+   "x_h2": "Cierra también la cuenta",
+   "x": "El bloqueo funciona mejor si cierras la cuenta. Busca la autoexclusión o el cierre de cuenta en la web de apuestas, o consulta el registro de autoexclusión de tu país.",
+   "c_h2": "¿Cuánto te cuesta apostar en un año?",
+   "c_q1": "¿Cuánto te cuestan las apuestas en una semana normal?",
+   "c_h1": "Cuenta solo lo que no recuperas. Vale una cifra aproximada.",
+   "c_q2": "¿Cuántos meses llevas así?",
+   "c_q3": "¿En qué preferirías gastarlo? (opcional)",
+   "c_q3h": "Escribe su precio",
+   "c_year": "En un año",
+   "c_past": "Hasta ahora",
+   "c_goal": "Semanas sin apostar para pagarlo",
+   "c_note": "Tu gasto semanal × 52. Es una estimación hecha en este navegador. Lo que escribes no se envía ni se guarda.",
+   "c_cta": "Quédate este dinero con Stanch",
+   "c_err": "Escribe un número mayor que 0.",
+   "p_h2": "Qué incluye",
+   "p_basic": "En la app básica: 45 webs de apuestas, 1 app, la pausa de 60 s, las líneas de ayuda oficiales, tu dinero protegido, tus registros y la copia.",
+   "p_pro": "Con Stanch Pro: hasta 50 apps, 5 webs más, 24 horas de espera antes de desactivar, bloqueo en días de partido, un código que guarda alguien de confianza y widgets.",
+   "p_price": "Precios del App Store de EE. UU.: 9,99 $ al mes o 49,99 $ al año, ambos con 7 días de prueba, o 99,99 $ una sola vez. Los planes mensual y anual se renuevan hasta que canceles. El precio cambia según el país y aparece en la app antes de comprar.",
+   "h_h2": "Habla con alguien ahora",
+   "h": "En España puedes llamar a FEJAR, 900 200 225. Si corres peligro ahora, llama al número de emergencias de tu zona.",
+   "foot": "Stanch es una herramienta de autocontrol para adultos, no un servicio médico.",
+   "list_h2": "Las 45 webs que bloquea Stanch",
+   "list": "Los nombres pertenecen a sus dueños. Aparecen aquí para que veas qué se bloquea."
+  },
+  "de": {
+   "title": "Glücksspielseiten auf dem iPhone sperren | Stanch",
+   "desc": "Sperr 45 Wettseiten und die Wett-App, die du ständig öffnest, Schritt für Schritt auf dem iPhone. Was kostet dich ein Jahr Wetten? Rechne es hier aus.",
+   "h1": "Glücksspielseiten auf dem iPhone sperren",
+   "lead": "Stanch sperrt 45 Wettseiten mit einem Tippen und dazu die Wett-App deiner Wahl, über die Bildschirmzeit deines iPhone. Das dauert etwa zwei Minuten, ohne VPN und ohne Konto.",
+   "cta": "Stanch im App Store laden",
+   "cta_pre": "Bald im App Store",
+   "g_h2": "Wettseiten und Wett-Apps in 6 Schritten sperren",
+   "g_intro": "Du brauchst ein iPhone mit iOS 17 oder neuer.",
+   "s1n": "Stanch installieren",
+   "s1": "Lade Stanch aus dem App Store und öffne die App. Der 60-Sekunden-Check ist freiwillig.",
+   "s2n": "Bildschirmzeit erlauben",
+   "s2": "Tippe auf „Bildschirmzeit erlauben“ und bestätige mit Face ID oder Code. Gesperrt wird auf deinem iPhone, nicht auf einem Server.",
+   "s3n": "45 Wettseiten sperren",
+   "s3": "Tippe auf „Diese Seiten sperren“. Auf der Liste stehen Sportwetten- und Prognoseseiten, vor allem aus Nordamerika.",
+   "s4n": "Deine Wett-App auswählen",
+   "s4": "Tippe auf „App auswählen“, such die App in Apples Liste, setz den Haken und tippe auf „Fertig“. Wähle einzelne Apps. Eine ganze Kategorie sperrt vielleicht auch Ergebnis-Apps.",
+   "s5n": "Safari schließen und neu öffnen",
+   "s5": "Seiten, die schon offen waren, können sichtbar bleiben, bis Safari neu startet.",
+   "s6n": "Bildschirmzeit mit einer Vertrauensperson sperren",
+   "s6": "Öffne in iOS 27 Einstellungen > Bildschirmzeit > Code & Verwaltung > Einstellungen für Bildschirmzeit sperren. Lass die andere Person einen Code eingeben, den du nicht kennst.",
+   "g_limit": "Keine App sperrt alles. Du kannst Stanch den Zugriff in den iPhone-Einstellungen entziehen, in manchen iOS-Versionen auch ohne Code. Es geht darum, dir vor der Wette Zeit zu geben.",
+   "m_h2": "Eine Seite nur mit den iPhone-Einstellungen sperren",
+   "m26": "iOS 26: Einstellungen > Bildschirmzeit > Beschränkungen einschalten, dann App Store, Medien, Web & Spiele > Webinhalt > Nur jugendfreie Websites. Tippe unter „Nie erlauben“ auf „Website hinzufügen“ und gib die Adresse ein.",
+   "m27": "iOS 27: Apple hat die Menüs der Bildschirmzeit geändert. Deine Ansicht kann vom Weg oben abweichen.",
+   "m_note": "So fügst du jede Seite einzeln hinzu, Apps begrenzt du getrennt.",
+   "x_h2": "Auch das Konto schließen",
+   "x": "Die Sperre hilft mehr, wenn auch das Konto zu ist. Such beim Anbieter nach Selbstsperre oder Kontoschließung. In Deutschland gibt es dafür das Sperrsystem OASIS.",
+   "c_h2": "Was kostet dich Wetten im Jahr?",
+   "c_q1": "Wie viel kostet dich das Wetten in einer normalen Woche?",
+   "c_h1": "Zähl nur, was nicht zurückkommt. Ungefähr reicht.",
+   "c_q2": "Seit wie vielen Monaten geht das so?",
+   "c_q3": "Wofür hättest du das Geld lieber? (optional)",
+   "c_q3h": "Preis eingeben",
+   "c_year": "In einem Jahr",
+   "c_past": "Bis jetzt",
+   "c_goal": "Wochen ohne Wette, bis es reicht",
+   "c_note": "Dein Wochenbetrag × 52. Das ist eine Schätzung, berechnet in diesem Browser. Deine Eingaben werden weder gesendet noch gespeichert.",
+   "c_cta": "Dieses Geld mit Stanch behalten",
+   "c_err": "Gib eine Zahl über 0 ein.",
+   "p_h2": "Das ist drin",
+   "p_basic": "In der Basis-App: 45 Wettseiten, 1 App, die 60-Sek.-Pause, offizielle Hilfe-Nummern, dein geschütztes Geld, deine Einträge und das Backup.",
+   "p_pro": "Mit Stanch Pro: bis zu 50 Apps, 5 weitere Seiten, 24 Stunden Wartezeit vor dem Abschalten, Schutz am Spieltag, ein Code bei deiner Vertrauensperson und Widgets.",
+   "p_price": "Preise im US-App-Store: 9,99 $ im Monat oder 49,99 $ im Jahr, jeweils mit 7 Tagen Testzeit, oder einmalig 99,99 $. Monats- und Jahresabo verlängern sich, bis du kündigst. Preise unterscheiden sich je nach Land und stehen vor dem Kauf in der App.",
+   "h_h2": "Jetzt mit jemandem reden",
+   "h": "Check dein Spiel erreichst du unter 0800 1 37 27 00. Mo–Do 10–22 Uhr, Fr–So 10–18 Uhr, außer am 24. und 31. Dezember. Akut in Gefahr? Ruf sofort den Notruf an.",
+   "foot": "Stanch ist ein Werkzeug zur Selbstkontrolle für Erwachsene, kein medizinischer Dienst.",
+   "list_h2": "Diese 45 Seiten sperrt Stanch",
+   "list": "Die Namen gehören ihren Inhabern. Sie stehen hier, damit du siehst, was gesperrt wird."
+  },
+  "zh-Hant": {
+   "title": "iPhone 封鎖賭博網站的方法 | Stanch",
+   "desc": "一步一步教你在 iPhone 封鎖 45 個下注網站，以及常打開的下注 App。也能在這個瀏覽器裡算出一年會少掉多少錢。",
+   "h1": "如何在 iPhone 封鎖賭博網站",
+   "lead": "Stanch 透過 iPhone 的「螢幕使用時間」，點一下就能封鎖 45 個下注網站，還有你選的下注 App。大約兩分鐘就能完成，不用 VPN，也不用註冊。",
+   "cta": "到 App Store 下載 Stanch",
+   "cta_pre": "即將在 App Store 推出",
+   "g_h2": "6 個步驟封鎖下注網站和 App",
+   "g_intro": "需要 iOS 17 或以上版本的 iPhone。",
+   "s1n": "安裝 Stanch",
+   "s1": "從 App Store 下載 Stanch 並打開。60 秒檢查可以略過。",
+   "s2n": "允許「螢幕使用時間」",
+   "s2": "點「允許『螢幕使用時間』」，再用 Face ID 或密碼確認。封鎖在你的 iPhone 上進行，不經過伺服器。",
+   "s3n": "封鎖 45 個下注網站",
+   "s3": "點「封鎖這些網站」。清單以北美的運動下注和預測市場網站為主，不包含台灣本地的網站。",
+   "s4n": "選擇你的下注 App",
+   "s4": "點「選擇 App」，在 Apple 的清單找到它，勾選後點「完成」。請一個一個選，選整個類別可能連比分 App 也會被封鎖。",
+   "s5n": "關掉 Safari 再重新打開",
+   "s5": "原本就開著的頁面，可能要等 Safari 重新打開才會被封鎖。",
+   "s6n": "和信任的人一起鎖定「螢幕使用時間」",
+   "s6": "在 iOS 27 前往「設定 > 螢幕使用時間 > 密碼與管理 > 鎖定螢幕使用時間設定」，請對方輸入一組你不知道的密碼。",
+   "g_limit": "沒有 App 能擋下一切。你還是可以在 iPhone 的「設定」取消 Stanch 的允許，有些 iOS 版本甚至不需要密碼。它的用處，是在下注前幫你爭取時間。",
+   "m_h2": "只用 iPhone 設定封鎖網站",
+   "m26": "iOS 26：前往「設定 > 螢幕使用時間 > 內容與隱私權限制」並開啟，再點「App Store、媒體、網頁與遊戲 > 網頁內容 > 限制成人網站」。在「永不允許」下方點「加入網站」，輸入網址。",
+   "m27": "iOS 27：「螢幕使用時間」的選單已經改版，畫面可能和上面的步驟不同。",
+   "m_note": "這個方法要一個一個加入網站，App 也要另外限制。",
+   "x_h2": "帳號也一起關閉",
+   "x": "把帳號也關掉，會更容易遠離。請到你使用的網站尋找自我限制或關閉帳號的選項。",
+   "c_h2": "下注一年會花掉你多少錢？",
+   "c_q1": "平常一週，你會因為下注少掉多少錢？",
+   "c_h1": "只算沒拿回來的錢，大概就好。",
+   "c_q2": "這樣持續幾個月了？",
+   "c_q3": "你更想把錢花在什麼地方？（選填）",
+   "c_q3h": "輸入金額",
+   "c_year": "一年下來",
+   "c_past": "到目前為止",
+   "c_goal": "不下注幾週就能存到",
+   "c_note": "以每週金額乘以 52 估算，只在這個瀏覽器裡計算。你輸入的內容不會傳送，也不會儲存。",
+   "c_cta": "用 Stanch 守住這筆錢",
+   "c_err": "請輸入大於 0 的數字。",
+   "p_h2": "可以做什麼",
+   "p_basic": "基本功能：45 個下注網站、1 個 App、60 秒暫停、官方求助專線、守住的錢和紀錄、備份檔。",
+   "p_pro": "Stanch Pro：最多 50 個 App、再加 5 個網站、關閉前等待 24 小時、比賽日防護、由信任的人設定的密碼，還有小工具。",
+   "p_price": "美國 App Store 價格為每月 $9.99 或每年 $49.99（都附 7 天試用），或一次付清 $99.99。每月和每年方案會自動續訂，直到取消。各地價格不同，購買前會在 App 內顯示。",
+   "h_h2": "現在就想找人聊聊",
+   "h": "在台灣可撥打衛生福利部 1925 安心專線（全年 24 小時）。如果現在有危險，請立刻撥打當地的緊急電話。",
+   "foot": "Stanch 是幫助成人自我控制的工具，不是醫療服務。",
+   "list_h2": "Stanch 封鎖的 45 個網站",
+   "list": "名稱屬於各自的擁有者，列在這裡只是讓你確認會封鎖哪些網站。"
+  }
+ },
+ "privacy": {
+  "en": {
+   "title": "Privacy Policy",
+   "intro": "This policy covers the Stanch iPhone app and this website. Stanch is made by DevLuce.",
+   "screen": "## Apple Screen Time (Family Controls)\n\nStanch uses Apple's Screen Time frameworks (`FamilyControls`, `ManagedSettings` and `DeviceActivity`) only for self-control features you turn on yourself: blocking apps, blocking betting websites, scheduled blocking and the optional waiting time. Apple gives us private tokens instead of app names, so Stanch cannot see your full app list or your browsing history. We never use Screen Time data for advertising and never share it with anyone.",
+   "local": "## What stays on your iPhone\n\nYour answers, weekly amount, savings, bet and urge records, blocked sites, chosen apps, schedules and the name and number of a trusted person are stored on your iPhone, inside the app and its private App Group.",
+   "none": "## What we collect\n\nNothing. We run no server that receives data from the app. There is no account, no advertising, no analytics service and no tracking.",
+   "keep": "## Copies you control\n\nIf you back up your iPhone to iCloud or a computer, the backup may include Stanch data. If you save a backup file or send a message from the app, you choose where it goes. A backup file contains your betting records, so keep it private. The 4-digit code (stored in scrambled form) and the 24-hour waiting time are kept in the iPhone Keychain and may remain there after you delete the app.",
+   "buy": "## Purchases\n\nApple processes all payments. The app checks your purchase through Apple's StoreKit. We do not receive your card number or your name from a purchase.",
+   "contact": "## When you contact us\n\nIf you email us, we receive your address and your message and use them only to reply. Calls, texts and chats with a helpline are handled by that organization under its own policy.",
+   "site": "## This website\n\nThe calculator runs in your browser. What you type is not sent or saved. The site is hosted on Google Firebase Hosting, which may process technical data such as your IP address to deliver and protect the site. We set no advertising or analytics cookies.",
+   "control": "## Your control\n\nYou can delete your records in the app under Settings > Delete everything. While a 24-hour wait or a 4-digit code is on, this is paused so it cannot be used to skip the wait. You can remove Screen Time access at any time in iPhone Settings. Blocking then stops.",
+   "adult": "## Adults\n\nStanch is meant for adults who want to limit their own betting. It is not a parental control or monitoring app.",
+   "med": "## Not a medical service\n\nStanch is a self-control and spending-awareness tool. It is not a medical service and does not replace professional support. In the US, the National Problem Gambling Helpline is 1-800-MY-RESET (1-800-697-3738), by call or text, or at ncpgambling.org/chat. Helplines open in the app without a subscription.",
+   "mail": "## Contact\n\nwhchoi000@gmail.com"
+  },
+  "ko": {
+   "title": "개인정보 처리방침",
+   "intro": "이 방침은 iPhone 앱 Stanch와 이 웹사이트에 적용돼요. Stanch는 DevLuce가 만들어요.",
+   "screen": "## Apple 스크린 타임(Family Controls)\n\nStanch는 직접 켠 자기 조절 기능(앱 차단, 베팅 사이트 차단, 시간대별 차단, 선택형 기다리기)에만 Apple의 스크린 타임 프레임워크(`FamilyControls`, `ManagedSettings`, `DeviceActivity`)를 써요. Apple은 앱 이름 대신 알아볼 수 없는 토큰을 주기 때문에, Stanch는 설치된 앱 전체 목록이나 방문 기록을 볼 수 없어요. 스크린 타임 정보를 광고에 쓰거나 다른 곳에 넘기지 않아요.",
+   "local": "## iPhone에 남는 정보\n\n답변, 일주일 금액, 지킨 돈, 베팅과 충동 기록, 막은 사이트, 고른 앱, 정해 둔 시간, 믿는 사람의 이름과 전화번호는 내 iPhone의 앱과 앱 전용 저장 공간(App Group)에 저장돼요.",
+   "none": "## 저희가 모으는 정보\n\n없어요. 앱의 정보를 받는 서버를 운영하지 않아요. 가입, 광고, 분석 서비스, 추적도 없어요.",
+   "keep": "## 직접 관리하는 사본\n\niPhone을 iCloud나 컴퓨터에 백업하면 Stanch의 정보가 함께 들어갈 수 있어요. 기록 파일을 저장하거나 앱에서 문자를 보낼 때는 어디로 보낼지 직접 정해요. 기록 파일에는 베팅 기록이 들어 있으니 남이 못 보는 곳에 보관하세요. 4자리 암호(알아볼 수 없게 바꾼 값)와 24시간 기다리기 시각은 iPhone 키체인에 저장되고, 앱을 지운 뒤에도 남아 있을 수 있어요.",
+   "buy": "## 구매\n\n결제는 모두 Apple이 처리해요. 앱은 Apple의 StoreKit으로 구매 여부만 확인해요. 카드 번호나 구매자 이름은 저희에게 오지 않아요.",
+   "contact": "## 문의할 때\n\n이메일을 보내면 주소와 내용을 받고, 답장하는 데만 써요. 상담 전화, 문자, 채팅은 해당 기관이 그 기관의 방침에 따라 처리해요.",
+   "site": "## 이 웹사이트\n\n계산기는 브라우저 안에서만 움직여요. 적은 내용은 보내거나 저장하지 않아요. 사이트는 Google Firebase Hosting에서 운영하고, 사이트를 보여 주고 보호하기 위해 IP 주소 같은 기술 정보가 처리될 수 있어요. 광고나 분석용 쿠키는 쓰지 않아요.",
+   "control": "## 직접 관리하기\n\n앱의 ‘설정 > 모두 지우기’에서 기록을 지울 수 있어요. 24시간 기다리기나 4자리 암호가 켜져 있는 동안에는, 기다리기를 건너뛰는 데 쓰이지 않도록 잠시 막혀 있어요. iPhone 설정에서 스크린 타임 허용을 언제든 끌 수 있고, 그러면 차단도 멈춰요.",
+   "adult": "## 이용 대상\n\nStanch는 자신의 베팅을 줄이고 싶은 성인을 위한 앱이에요. 자녀 관리나 감시용 앱이 아니에요.",
+   "med": "## 의료 서비스가 아니에요\n\nStanch는 스스로 조절하고 지출을 알아보도록 돕는 도구예요. 의료 서비스가 아니고, 전문가의 도움을 대신하지 않아요. 한국도박문제예방치유원 1336은 매일 09:00~22:00에 전화를 받아요. 앱의 상담 전화 연결은 구독하지 않아도 쓸 수 있어요.",
+   "mail": "## 문의\n\nwhchoi000@gmail.com"
+  },
+  "ja": {
+   "title": "プライバシーポリシー",
+   "intro": "このポリシーは、iPhoneアプリ「Stanch」とこのWebサイトに適用されます。StanchはDevLuceが提供しています。",
+   "screen": "## Appleのスクリーンタイム（Family Controls）\n\nStanchは、ご自分でオンにした自己管理機能（アプリのブロック、賭けサイトのブロック、時間帯ごとのブロック、任意の待ち時間）のためだけに、Appleのスクリーンタイムの仕組み（`FamilyControls`、`ManagedSettings`、`DeviceActivity`）を使います。Appleからはアプリ名ではなく中身のわからないトークンが渡されるため、アプリの一覧や閲覧履歴をStanchが見ることはできません。スクリーンタイムの情報を広告に使ったり、他者に渡したりすることはありません。",
+   "local": "## iPhoneの中に残る情報\n\n回答、1週間の金額、守ったお金、賭けや衝動の記録、ブロックしたサイト、選んだアプリ、時間の設定、信頼できる人の名前と電話番号は、iPhoneの中のアプリと専用の保存領域（App Group）に保存されます。",
+   "none": "## 私たちが集める情報\n\nありません。アプリの情報を受け取るサーバーは運営していません。アカウント、広告、分析サービス、追跡もありません。",
+   "keep": "## ご自分で管理するコピー\n\niPhoneをiCloudやコンピュータにバックアップすると、Stanchの情報が含まれることがあります。記録ファイルの保存やメッセージの送信では、送り先をご自分で選びます。記録ファイルには賭けの記録が入っているため、人に見られない場所に保管してください。4桁の番号（読めない形に変換した値）と24時間の待ち時間はiPhoneのキーチェーンに保存され、アプリを削除したあとも残ることがあります。",
+   "buy": "## 購入\n\n支払いはすべてAppleが処理します。アプリはAppleのStoreKitで購入状況を確認します。カード番号や購入者の名前が私たちに届くことはありません。",
+   "contact": "## お問い合わせ\n\nメールをいただいた場合、アドレスと内容を受け取り、返信のためだけに使います。相談窓口への電話、メッセージ、チャットは、各機関がそれぞれの方針に従って扱います。",
+   "site": "## このWebサイト\n\n計算はブラウザの中だけで行われます。入力内容は送信も保存もしません。サイトはGoogle Firebase Hostingで運営しており、表示と保護のためにIPアドレスなどの技術情報が処理されることがあります。広告や分析のためのCookieは使いません。",
+   "control": "## ご自分での管理\n\nアプリの「設定 > すべて削除」で記録を削除できます。24時間の待ち時間や4桁の番号がオンの間は、待ち時間を飛ばすために使われないよう、一時的に使えなくなります。スクリーンタイムの許可はiPhoneの設定でいつでもオフにでき、その場合はブロックも止まります。",
+   "adult": "## 対象\n\nStanchは、自分の賭けを減らしたい大人のためのアプリです。子どもの管理や監視のためのアプリではありません。",
+   "med": "## 医療サービスではありません\n\nStanchは自己管理と支出の把握を助けるツールです。医療サービスではなく、専門家による支援の代わりにはなりません。ギャンブル依存症予防回復支援センターのサポートコールは0120-683-705（24時間365日）です。アプリの相談窓口は、購入しなくても使えます。",
+   "mail": "## お問い合わせ先\n\nwhchoi000@gmail.com"
+  },
+  "es": {
+   "title": "Política de privacidad",
+   "intro": "Esta política se aplica a la app Stanch para iPhone y a este sitio web. Stanch es un producto de DevLuce.",
+   "screen": "## Tiempo de uso de Apple (Family Controls)\n\nStanch usa las herramientas de Tiempo de uso de Apple (`FamilyControls`, `ManagedSettings` y `DeviceActivity`) solo para las funciones de autocontrol que tú activas: bloquear apps, bloquear webs de apuestas, bloquear por horario y la espera opcional. Apple nos da identificadores privados en lugar de nombres de apps, así que Stanch no puede ver tu lista completa de apps ni tu historial de navegación. Nunca usamos esos datos para publicidad ni los compartimos.",
+   "local": "## Lo que se queda en tu iPhone\n\nTus respuestas, tu gasto semanal, el dinero protegido, los registros de apuestas e impulsos, las webs bloqueadas, las apps elegidas, los horarios y el nombre y teléfono de tu persona de confianza se guardan en tu iPhone, dentro de la app y de su espacio privado (App Group).",
+   "none": "## Lo que recogemos\n\nNada. No tenemos ningún servidor que reciba datos de la app. No hay cuenta, publicidad, servicio de análisis ni seguimiento.",
+   "keep": "## Copias que controlas tú\n\nSi haces una copia de seguridad del iPhone en iCloud o en un ordenador, puede incluir datos de Stanch. Si guardas una copia de tus registros o envías un mensaje desde la app, tú eliges el destino. La copia contiene tus registros de apuestas, así que guárdala en un lugar privado. El código de 4 cifras (guardado en forma ilegible) y la espera de 24 horas se guardan en el llavero del iPhone y pueden seguir ahí después de borrar la app.",
+   "buy": "## Compras\n\nApple procesa todos los pagos. La app comprueba tu compra con StoreKit de Apple. No recibimos tu número de tarjeta ni tu nombre.",
+   "contact": "## Cuando nos escribes\n\nSi nos envías un correo, recibimos tu dirección y tu mensaje, y los usamos solo para responder. Las llamadas, los mensajes y los chats con una línea de ayuda los gestiona esa organización según su propia política.",
+   "site": "## Este sitio web\n\nLa calculadora funciona en tu navegador. Lo que escribes no se envía ni se guarda. El sitio está alojado en Google Firebase Hosting, que puede tratar datos técnicos como tu dirección IP para mostrarlo y protegerlo. No usamos cookies de publicidad ni de análisis.",
+   "control": "## Tú decides\n\nPuedes borrar tus registros en la app, en Ajustes > Borrar todo. Mientras haya una espera de 24 horas o un código de 4 cifras activo, esta opción queda en pausa para que no sirva para saltarse la espera. Puedes quitar el permiso de Tiempo de uso cuando quieras en los Ajustes del iPhone. En ese caso, el bloqueo se detiene.",
+   "adult": "## Para adultos\n\nStanch es para adultos que quieren limitar sus propias apuestas. No es una app de control parental ni de vigilancia.",
+   "med": "## No es un servicio médico\n\nStanch es una herramienta de autocontrol y de conciencia del gasto. No es un servicio médico ni sustituye el apoyo profesional. En España puedes llamar a FEJAR, 900 200 225. Las líneas de ayuda están disponibles en la app sin suscripción.",
+   "mail": "## Contacto\n\nwhchoi000@gmail.com"
+  },
+  "de": {
+   "title": "Datenschutzerklärung",
+   "intro": "Diese Erklärung gilt für die iPhone-App Stanch und diese Website. Stanch wird von DevLuce angeboten.",
+   "screen": "## Apples Bildschirmzeit (Family Controls)\n\nStanch nutzt Apples Bildschirmzeit-Schnittstellen (`FamilyControls`, `ManagedSettings` und `DeviceActivity`) nur für Funktionen zur Selbstkontrolle, die du selbst einschaltest: Apps sperren, Wettseiten sperren, Sperrzeiten und die freiwillige Wartezeit. Apple gibt uns statt App-Namen nur nicht lesbare Kennungen. Stanch sieht deshalb weder deine vollständige App-Liste noch deinen Browserverlauf. Wir nutzen diese Daten nie für Werbung und geben sie nicht weiter.",
+   "local": "## Was auf deinem iPhone bleibt\n\nDeine Antworten, dein Wochenbetrag, das geschützte Geld, Einträge zu Wetten und Drang, gesperrte Seiten, gewählte Apps, Zeiten sowie Name und Nummer deiner Vertrauensperson werden auf deinem iPhone gespeichert, in der App und ihrem privaten Speicherbereich (App Group).",
+   "none": "## Was wir erheben\n\nNichts. Wir betreiben keinen Server, der Daten aus der App empfängt. Es gibt kein Konto, keine Werbung, keinen Analysedienst und kein Tracking.",
+   "keep": "## Kopien, die du selbst verwaltest\n\nWenn du dein iPhone in iCloud oder auf einem Computer sicherst, können Stanch-Daten enthalten sein. Wenn du eine Backup-Datei speicherst oder aus der App eine Nachricht sendest, bestimmst du das Ziel. Die Backup-Datei enthält deine Wetteinträge, bewahr sie also privat auf. Der 4-stellige Code (in unlesbarer Form) und die 24-Stunden-Wartezeit liegen im Schlüsselbund des iPhone und können dort auch nach dem Löschen der App bleiben.",
+   "buy": "## Käufe\n\nApple wickelt alle Zahlungen ab. Die App prüft deinen Kauf über Apples StoreKit. Wir erhalten weder deine Kartennummer noch deinen Namen.",
+   "contact": "## Wenn du uns schreibst\n\nSchreibst du uns eine E-Mail, erhalten wir deine Adresse und deine Nachricht und nutzen sie nur für die Antwort. Anrufe, Nachrichten und Chats mit einer Hilfe-Nummer verarbeitet die jeweilige Organisation nach ihren eigenen Regeln.",
+   "site": "## Diese Website\n\nDer Rechner läuft in deinem Browser. Deine Eingaben werden weder gesendet noch gespeichert. Die Website liegt bei Google Firebase Hosting. Dort können technische Daten wie deine IP-Adresse verarbeitet werden, um die Seite auszuliefern und zu schützen. Wir setzen keine Werbe- oder Analyse-Cookies.",
+   "control": "## Deine Kontrolle\n\nDu kannst deine Einträge in der App unter Optionen > Alles löschen entfernen. Solange eine 24-Stunden-Wartezeit oder ein 4-stelliger Code aktiv ist, ist das gesperrt, damit sich die Wartezeit so nicht umgehen lässt. Den Zugriff auf die Bildschirmzeit kannst du jederzeit in den iPhone-Einstellungen entziehen. Dann endet auch die Sperre.",
+   "adult": "## Für Erwachsene\n\nStanch richtet sich an Erwachsene, die ihr eigenes Wetten begrenzen möchten. Es ist keine Kindersicherung und keine Überwachungs-App.",
+   "med": "## Kein medizinischer Dienst\n\nStanch hilft bei der Selbstkontrolle und macht Ausgaben sichtbar. Es ist kein medizinischer Dienst und ersetzt keine professionelle Hilfe. Check dein Spiel erreichst du unter 0800 1 37 27 00. Die Hilfe-Nummern sind in der App ohne Abo verfügbar.",
+   "mail": "## Kontakt\n\nwhchoi000@gmail.com"
+  },
+  "zh-Hant": {
+   "title": "隱私權政策",
+   "intro": "本政策適用於 iPhone App「Stanch」與這個網站。Stanch 由 DevLuce 提供。",
+   "screen": "## Apple「螢幕使用時間」（Family Controls）\n\nStanch 只在你自己開啟的自我控制功能中使用 Apple 的「螢幕使用時間」架構（`FamilyControls`、`ManagedSettings`、`DeviceActivity`），包括封鎖 App、封鎖下注網站、依時段封鎖，以及可選的等待時間。Apple 提供的是無法辨識的代碼，不是 App 名稱，所以 Stanch 看不到你的完整 App 清單，也看不到瀏覽紀錄。我們不會把這些資料用於廣告，也不會提供給任何人。",
+   "local": "## 留在 iPhone 裡的資料\n\n你的回答、每週金額、守住的錢、下注與衝動紀錄、封鎖的網站、選擇的 App、時段設定，以及你信任的人的姓名和電話，都存在你的 iPhone，也就是 App 和它專用的儲存空間（App Group）裡。",
+   "none": "## 我們蒐集的資料\n\n沒有。我們沒有接收 App 資料的伺服器，也沒有帳號、廣告、分析服務或追蹤。",
+   "keep": "## 由你管理的副本\n\n如果把 iPhone 備份到 iCloud 或電腦，備份可能包含 Stanch 的資料。儲存備份檔或從 App 傳送訊息時，要送到哪裡由你決定。備份檔包含下注紀錄，請存放在私人的地方。4 位數密碼（以無法讀取的形式保存）和 24 小時等待時間存在 iPhone 的鑰匙圈，刪除 App 後可能仍會保留。",
+   "buy": "## 購買\n\n所有付款都由 Apple 處理。App 透過 Apple 的 StoreKit 確認購買狀態。我們不會收到你的卡號或姓名。",
+   "contact": "## 與我們聯絡時\n\n如果你寄電子郵件給我們，我們會收到你的地址和內容，並只用來回覆。與求助專線的通話、簡訊和聊天，由各機構依照自己的政策處理。",
+   "site": "## 這個網站\n\n計算工具只在你的瀏覽器裡執行。你輸入的內容不會傳送，也不會儲存。網站由 Google Firebase Hosting 代管，為了顯示和保護網站，可能會處理 IP 位址等技術資料。我們不使用廣告或分析 Cookie。",
+   "control": "## 由你決定\n\n你可以在 App 的「設定 > 全部刪除」刪除紀錄。在 24 小時等待或 4 位數密碼開啟期間，這個功能會暫停，避免被用來跳過等待。你隨時可以在 iPhone 的「設定」取消「螢幕使用時間」的允許，封鎖也會隨之停止。",
+   "adult": "## 適用對象\n\nStanch 適合想減少自己下注的成人。它不是家長監護或監控 App。",
+   "med": "## 不是醫療服務\n\nStanch 是幫助自我控制、看清花費的工具，不是醫療服務，也不能取代專業協助。在台灣可撥打衛生福利部 1925 安心專線（全年 24 小時）。App 內的求助專線不用訂閱就能使用。",
+   "mail": "## 聯絡我們\n\nwhchoi000@gmail.com"
+  }
+ },
+ "support": {
+  "en": {
+   "title": "Stanch Support",
+   "items": [
+    {
+     "h": "A betting site still opens",
+     "p": "Close Safari completely and open it again. Then check in Stanch that the shield is on and that Screen Time access is allowed. The list has 45 sites, so a site outside the list will open. With Pro you can add 5 more."
+    },
+    {
+     "h": "A score or news app got blocked",
+     "p": "You may have picked a whole category. Open the app list in Stanch, clear the category and pick single apps."
+    },
+    {
+     "h": "I want to turn the shield off",
+     "p": "In the basic app it turns off right away. With Pro there is a 24-hour wait. When it ends, confirm within one hour. Otherwise the shield stays on."
+    },
+    {
+     "h": "We forgot the 4-digit code",
+     "p": "Tap Forgot the code? in Stanch. After 24 hours you have one hour to remove the code."
+    },
+    {
+     "h": "Cancel or restore a purchase",
+     "p": "Cancel in iPhone Settings > your name > Subscriptions, at least 24 hours before the trial or period ends. Deleting the app does not cancel it. To get Pro back on another iPhone, tap Restore Purchases. Refunds are handled by Apple at reportaproblem.apple.com."
+    },
+    {
+     "h": "I need help right now",
+     "p": "In the US, call or text 1-800-MY-RESET (1-800-697-3738) or chat at ncpgambling.org/chat, 24/7. In danger? Call your local emergency number."
+    }
+   ]
+  },
+  "ko": {
+   "title": "Stanch 고객 지원",
+   "items": [
+    {
+     "h": "베팅 사이트가 아직 열려요",
+     "p": "Safari를 완전히 닫았다가 다시 열어 주세요. 그다음 Stanch에서 차단이 켜져 있고 스크린 타임이 허용돼 있는지 확인해요. 목록은 45곳이라 목록에 없는 사이트는 열려요. Pro에서는 5곳을 더 넣을 수 있어요."
+    },
+    {
+     "h": "스코어나 뉴스 앱이 막혔어요",
+     "p": "카테고리를 통째로 골랐을 수 있어요. Stanch의 앱 목록에서 카테고리를 풀고 앱을 하나씩 골라 주세요."
+    },
+    {
+     "h": "차단을 끄고 싶어요",
+     "p": "기본 기능에서는 바로 꺼져요. Pro에서는 24시간을 기다린 뒤 1시간 안에 확인해야 꺼지고, 그냥 두면 계속 막아요."
+    },
+    {
+     "h": "4자리 암호를 잊었어요",
+     "p": "Stanch에서 암호를 잊었다고 누르면 24시간 뒤 1시간 동안 암호를 지울 수 있어요."
+    },
+    {
+     "h": "구독을 해지하거나 구매를 복원하고 싶어요",
+     "p": "체험이나 이용 기간이 끝나기 24시간 전까지 iPhone ‘설정 > 내 이름 > 구독’에서 해지해요. 앱을 지워도 구독은 해지되지 않아요. 다른 iPhone에서는 ‘구매 복원’을 눌러요. 환불은 Apple의 reportaproblem.apple.com에서 신청해요."
+    },
+    {
+     "h": "지금 도움이 필요해요",
+     "p": "한국도박문제예방치유원 1336이 매일 09:00~22:00에 전화를 받아요. 지금 위험하다면 가까운 긴급 번호로 전화하세요."
+    }
+   ]
+  },
+  "ja": {
+   "title": "Stanch サポート",
+   "items": [
+    {
+     "h": "賭けサイトがまだ開く",
+     "p": "Safariを完全に閉じて開き直してください。次に、Stanchでブロックがオンになっていること、スクリーンタイムが許可されていることを確認します。一覧は45件なので、載っていないサイトは開きます。Proではさらに5件追加できます。"
+    },
+    {
+     "h": "スコアやニュースのアプリがブロックされた",
+     "p": "カテゴリごと選んだ可能性があります。Stanchのアプリ一覧でカテゴリを外し、アプリをひとつずつ選んでください。"
+    },
+    {
+     "h": "ブロックをオフにしたい",
+     "p": "基本機能ではすぐにオフになります。Proでは24時間待ったあと、1時間以内に確認するとオフになります。何もしなければブロックが続きます。"
+    },
+    {
+     "h": "4桁の番号を忘れた",
+     "p": "Stanchで番号を忘れた場合の案内を押すと、24時間後から1時間の間に番号を消せます。"
+    },
+    {
+     "h": "解約や購入の復元",
+     "p": "体験や期間が終わる24時間前までに、iPhoneの「設定 > 自分の名前 > サブスクリプション」で解約します。アプリを削除しても解約にはなりません。別のiPhoneでは「購入を復元」を押してください。返金はAppleのreportaproblem.apple.comで申請します。"
+    },
+    {
+     "h": "今すぐ助けが必要",
+     "p": "ギャンブル依存症予防回復支援センターのサポートコール 0120-683-705（24時間365日）に電話できます。危険がある時は、お住まいの地域の緊急番号に電話してください。"
+    }
+   ]
+  },
+  "es": {
+   "title": "Ayuda de Stanch",
+   "items": [
+    {
+     "h": "Una web de apuestas sigue abriéndose",
+     "p": "Cierra Safari por completo y vuelve a abrirlo. Después comprueba en Stanch que el bloqueo está activo y que Tiempo de uso tiene permiso. La lista tiene 45 webs; las que no están en ella se abrirán. Con Pro puedes añadir 5 más."
+    },
+    {
+     "h": "Se ha bloqueado una app de resultados o noticias",
+     "p": "Quizá elegiste una categoría entera. Abre la lista de apps en Stanch, quita la categoría y elige apps sueltas."
+    },
+    {
+     "h": "Quiero desactivar el bloqueo",
+     "p": "En la app básica se desactiva al momento. Con Pro hay 24 horas de espera y luego una hora para confirmarlo. Si no, el bloqueo sigue activo."
+    },
+    {
+     "h": "Hemos olvidado el código de 4 cifras",
+     "p": "En Stanch, toca la opción de código olvidado. Pasadas 24 horas, tienes una hora para quitarlo."
+    },
+    {
+     "h": "Cancelar o restaurar una compra",
+     "p": "Cancela en Ajustes del iPhone > tu nombre > Suscripciones, al menos 24 horas antes de que acabe la prueba o el periodo. Borrar la app no cancela la suscripción. En otro iPhone, toca Restaurar compras. Los reembolsos los gestiona Apple en reportaproblem.apple.com."
+    },
+    {
+     "h": "Necesito ayuda ahora",
+     "p": "En España puedes llamar a FEJAR, 900 200 225. Si corres peligro, llama al número de emergencias de tu zona."
+    }
+   ]
+  },
+  "de": {
+   "title": "Stanch Hilfe",
+   "items": [
+    {
+     "h": "Eine Wettseite geht noch auf",
+     "p": "Schließ Safari komplett und öffne es neu. Prüf dann in Stanch, ob der Schutz an ist und der Zugriff auf die Bildschirmzeit erlaubt ist. Auf der Liste stehen 45 Seiten, andere Seiten gehen weiter auf. Mit Pro kannst du 5 weitere hinzufügen."
+    },
+    {
+     "h": "Eine Ergebnis- oder News-App ist gesperrt",
+     "p": "Vielleicht hast du eine ganze Kategorie gewählt. Öffne die App-Liste in Stanch, entferne die Kategorie und wähle einzelne Apps."
+    },
+    {
+     "h": "Ich will den Schutz ausschalten",
+     "p": "In der Basis-App geht er sofort aus. Mit Pro wartest du 24 Stunden und bestätigst dann innerhalb einer Stunde. Sonst bleibt der Schutz an."
+    },
+    {
+     "h": "Wir haben den 4-stelligen Code vergessen",
+     "p": "Tippe in Stanch auf die Option für den vergessenen Code. Nach 24 Stunden hast du eine Stunde, um ihn zu entfernen."
+    },
+    {
+     "h": "Kauf kündigen oder wiederherstellen",
+     "p": "Kündige in den iPhone-Einstellungen > dein Name > Abonnements, mindestens 24 Stunden vor Ende der Testzeit oder Laufzeit. Das Löschen der App kündigt das Abo nicht. Auf einem anderen iPhone tippst du auf „Käufe wiederherstellen“. Erstattungen bearbeitet Apple unter reportaproblem.apple.com."
+    },
+    {
+     "h": "Ich brauche jetzt Hilfe",
+     "p": "Check dein Spiel erreichst du unter 0800 1 37 27 00. Mo–Do 10–22 Uhr, Fr–So 10–18 Uhr, außer am 24. und 31. Dezember. In Gefahr? Ruf sofort den Notruf an."
+    }
+   ]
+  },
+  "zh-Hant": {
+   "title": "Stanch 支援",
+   "items": [
+    {
+     "h": "下注網站還是打得開",
+     "p": "請完全關掉 Safari 再重新打開，然後在 Stanch 確認防護已開啟，而且已允許「螢幕使用時間」。清單有 45 個網站，不在清單上的網站仍然打得開。使用 Pro 可以再加 5 個。"
+    },
+    {
+     "h": "比分或新聞 App 被封鎖了",
+     "p": "你可能選了整個類別。請打開 Stanch 的 App 清單，取消類別，再一個一個選 App。"
+    },
+    {
+     "h": "我想關閉防護",
+     "p": "基本功能會馬上關閉。使用 Pro 要先等 24 小時，再於 1 小時內確認。如果沒有確認，防護會繼續開著。"
+    },
+    {
+     "h": "忘記 4 位數密碼",
+     "p": "在 Stanch 點忘記密碼的選項，24 小時後會有 1 小時可以移除密碼。"
+    },
+    {
+     "h": "取消訂閱或恢復購買",
+     "p": "請在試用或本期結束至少 24 小時前，到 iPhone「設定 > 你的姓名 > 訂閱項目」取消。刪除 App 不會取消訂閱。換 iPhone 時，請點「恢復購買」。退款由 Apple 在 reportaproblem.apple.com 處理。"
+    },
+    {
+     "h": "我現在就需要幫助",
+     "p": "在台灣可撥打衛生福利部 1925 安心專線（全年 24 小時）。如果有危險，請立刻撥打當地的緊急電話。"
+    }
+   ]
+  }
+ },
+ "jsonld": {
+  "en": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "SoftwareApplication",
+     "@id": "https://devluce-studio.web.app/stanch/#app",
+     "name": "Stanch",
+     "alternateName": "Stanch: Gambling Blocker",
+     "description": "Stanch blocks 45 betting sites in one tap and the betting app you choose, using iPhone Screen Time. It takes about two minutes, with no VPN and no account.",
+     "applicationCategory": "HealthApplication",
+     "operatingSystem": "iOS 17.0 or later",
+     "softwareVersion": "1.0.0",
+     "inLanguage": "en",
+     "url": "https://devluce-studio.web.app/stanch/",
+     "image": "https://devluce-studio.web.app/stanch/og/stanch-en.png",
+     "downloadUrl": "https://apps.apple.com/app/id6850015667",
+     "installUrl": "https://apps.apple.com/app/id6850015667",
+     "publisher": {
+      "@type": "Organization",
+      "name": "DevLuce",
+      "url": "https://devluce-studio.web.app/"
+     },
+     "offers": [
+      {
+       "@type": "Offer",
+       "name": "Stanch",
+       "price": "0",
+       "priceCurrency": "USD"
+      },
+      {
+       "@type": "Offer",
+       "name": "Stanch Pro Monthly",
+       "price": "9.99",
+       "priceCurrency": "USD",
+       "category": "subscription",
+       "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "9.99",
+        "priceCurrency": "USD",
+        "billingDuration": 1,
+        "unitCode": "MON"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Stanch Pro Yearly",
+       "price": "49.99",
+       "priceCurrency": "USD",
+       "category": "subscription",
+       "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "49.99",
+        "priceCurrency": "USD",
+        "billingDuration": 1,
+        "unitCode": "ANN"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Stanch Pro Lifetime",
+       "price": "99.99",
+       "priceCurrency": "USD"
+      }
+     ]
+    },
+    {
+     "@type": "HowTo",
+     "@id": "https://devluce-studio.web.app/stanch/#guide",
+     "name": "Block betting sites and apps in 6 steps",
+     "description": "You need an iPhone with iOS 17 or later.",
+     "inLanguage": "en",
+     "totalTime": "PT2M",
+     "tool": [
+      {
+       "@type": "HowToTool",
+       "name": "iPhone (iOS 17+)"
+      }
+     ],
+     "step": [
+      {
+       "@type": "HowToStep",
+       "position": 1,
+       "name": "Install Stanch",
+       "text": "Get Stanch from the App Store and open it. The 60-second check is optional.",
+       "url": "https://devluce-studio.web.app/stanch/#step-1"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 2,
+       "name": "Allow Screen Time",
+       "text": "Tap Allow Screen Time, then confirm with Face ID or your passcode. Blocking runs on your iPhone, not on a server.",
+       "url": "https://devluce-studio.web.app/stanch/#step-2"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 3,
+       "name": "Block 45 betting sites",
+       "text": "Tap Block these sites. The list covers sportsbooks, pick'em sites and prediction markets, mostly in North America.",
+       "url": "https://devluce-studio.web.app/stanch/#step-3"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 4,
+       "name": "Choose your betting app",
+       "text": "Tap Choose an app, search for it in Apple's list, check it and tap Done. Pick single apps. A whole category can block score apps too.",
+       "url": "https://devluce-studio.web.app/stanch/#step-4"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 5,
+       "name": "Close Safari and open it again",
+       "text": "Pages that were already open can stay on screen until Safari restarts.",
+       "url": "https://devluce-studio.web.app/stanch/#step-5"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 6,
+       "name": "Lock Screen Time with someone you trust",
+       "text": "On iOS 27, open Settings > Screen Time > Passcode & Management > Lock Screen Time Settings. Let the other person type a code you don't know.",
+       "url": "https://devluce-studio.web.app/stanch/#step-6"
+      }
+     ]
+    }
+   ]
+  },
+  "ko": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "SoftwareApplication",
+     "@id": "https://devluce-studio.web.app/stanch/ko/#app",
+     "name": "Stanch",
+     "alternateName": "Stanch: Gambling Blocker",
+     "description": "Stanch는 iPhone의 스크린 타임으로 베팅 사이트 45곳과 내가 고른 베팅 앱을 막아요. 2분쯤 걸리고, VPN이나 가입은 필요 없어요.",
+     "applicationCategory": "HealthApplication",
+     "operatingSystem": "iOS 17.0 or later",
+     "softwareVersion": "1.0.0",
+     "inLanguage": "ko",
+     "url": "https://devluce-studio.web.app/stanch/ko/",
+     "image": "https://devluce-studio.web.app/stanch/og/stanch-ko.png",
+     "downloadUrl": "https://apps.apple.com/app/id6850015667",
+     "installUrl": "https://apps.apple.com/app/id6850015667",
+     "publisher": {
+      "@type": "Organization",
+      "name": "DevLuce",
+      "url": "https://devluce-studio.web.app/"
+     },
+     "offers": [
+      {
+       "@type": "Offer",
+       "name": "Stanch",
+       "price": "0",
+       "priceCurrency": "USD"
+      },
+      {
+       "@type": "Offer",
+       "name": "Stanch Pro Monthly",
+       "price": "9.99",
+       "priceCurrency": "USD",
+       "category": "subscription",
+       "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "9.99",
+        "priceCurrency": "USD",
+        "billingDuration": 1,
+        "unitCode": "MON"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Stanch Pro Yearly",
+       "price": "49.99",
+       "priceCurrency": "USD",
+       "category": "subscription",
+       "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "49.99",
+        "priceCurrency": "USD",
+        "billingDuration": 1,
+        "unitCode": "ANN"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Stanch Pro Lifetime",
+       "price": "99.99",
+       "priceCurrency": "USD"
+      }
+     ]
+    },
+    {
+     "@type": "HowTo",
+     "@id": "https://devluce-studio.web.app/stanch/ko/#guide",
+     "name": "여섯 단계로 베팅 사이트와 앱 막기",
+     "description": "iOS 17 이상 iPhone이 필요해요.",
+     "inLanguage": "ko",
+     "totalTime": "PT2M",
+     "tool": [
+      {
+       "@type": "HowToTool",
+       "name": "iPhone (iOS 17+)"
+      }
+     ],
+     "step": [
+      {
+       "@type": "HowToStep",
+       "position": 1,
+       "name": "Stanch 설치하기",
+       "text": "App Store에서 Stanch를 받아 열어요. 60초 체크는 건너뛰어도 돼요.",
+       "url": "https://devluce-studio.web.app/stanch/ko/#step-1"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 2,
+       "name": "스크린 타임 허용하기",
+       "text": "‘스크린 타임 허용하기’를 누르고 Face ID나 암호로 확인해요. 차단은 서버가 아니라 내 iPhone에서 돼요.",
+       "url": "https://devluce-studio.web.app/stanch/ko/#step-2"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 3,
+       "name": "베팅 사이트 45곳 막기",
+       "text": "‘이 사이트들 막기’를 눌러요. 북미의 스포츠 베팅·예측 시장 사이트가 많고, 국내 사이트는 목록에 없어요.",
+       "url": "https://devluce-studio.web.app/stanch/ko/#step-3"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 4,
+       "name": "베팅 앱 고르기",
+       "text": "‘앱 고르기’를 누르고 Apple 목록에서 앱을 찾아 체크한 뒤 ‘완료’를 눌러요. 카테고리를 통째로 고르면 스코어 앱도 막힐 수 있으니 하나씩 골라 주세요.",
+       "url": "https://devluce-studio.web.app/stanch/ko/#step-4"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 5,
+       "name": "Safari를 닫았다가 다시 열기",
+       "text": "이미 열려 있던 페이지는 Safari를 다시 열 때까지 남아 있을 수 있어요.",
+       "url": "https://devluce-studio.web.app/stanch/ko/#step-5"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 6,
+       "name": "믿는 사람과 스크린 타임 잠그기",
+       "text": "iOS 27에서는 ‘설정 > 스크린 타임 > 암호 및 관리 > 스크린 타임 설정 잠그기’로 가요. 내가 모르는 암호를 상대가 넣게 해 주세요.",
+       "url": "https://devluce-studio.web.app/stanch/ko/#step-6"
+      }
+     ]
+    }
+   ]
+  },
+  "ja": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "SoftwareApplication",
+     "@id": "https://devluce-studio.web.app/stanch/ja/#app",
+     "name": "Stanch",
+     "alternateName": "Stanch: Gambling Blocker",
+     "description": "StanchはiPhoneのスクリーンタイムを使い、賭けサイト45件と自分で選んだ賭けアプリをブロックします。約2分で終わり、VPNも登録もいりません。",
+     "applicationCategory": "HealthApplication",
+     "operatingSystem": "iOS 17.0 or later",
+     "softwareVersion": "1.0.0",
+     "inLanguage": "ja",
+     "url": "https://devluce-studio.web.app/stanch/ja/",
+     "image": "https://devluce-studio.web.app/stanch/og/stanch-ja.png",
+     "downloadUrl": "https://apps.apple.com/app/id6850015667",
+     "installUrl": "https://apps.apple.com/app/id6850015667",
+     "publisher": {
+      "@type": "Organization",
+      "name": "DevLuce",
+      "url": "https://devluce-studio.web.app/"
+     },
+     "offers": [
+      {
+       "@type": "Offer",
+       "name": "Stanch",
+       "price": "0",
+       "priceCurrency": "USD"
+      },
+      {
+       "@type": "Offer",
+       "name": "Stanch Pro Monthly",
+       "price": "9.99",
+       "priceCurrency": "USD",
+       "category": "subscription",
+       "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "9.99",
+        "priceCurrency": "USD",
+        "billingDuration": 1,
+        "unitCode": "MON"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Stanch Pro Yearly",
+       "price": "49.99",
+       "priceCurrency": "USD",
+       "category": "subscription",
+       "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "49.99",
+        "priceCurrency": "USD",
+        "billingDuration": 1,
+        "unitCode": "ANN"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Stanch Pro Lifetime",
+       "price": "99.99",
+       "priceCurrency": "USD"
+      }
+     ]
+    },
+    {
+     "@type": "HowTo",
+     "@id": "https://devluce-studio.web.app/stanch/ja/#guide",
+     "name": "賭けサイトとアプリを6ステップでブロック",
+     "description": "iOS 17以降のiPhoneが必要です。",
+     "inLanguage": "ja",
+     "totalTime": "PT2M",
+     "tool": [
+      {
+       "@type": "HowToTool",
+       "name": "iPhone (iOS 17+)"
+      }
+     ],
+     "step": [
+      {
+       "@type": "HowToStep",
+       "position": 1,
+       "name": "Stanchを入れる",
+       "text": "App StoreからStanchを入れて開きます。60秒チェックはあとでもかまいません。",
+       "url": "https://devluce-studio.web.app/stanch/ja/#step-1"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 2,
+       "name": "スクリーンタイムを許可する",
+       "text": "「スクリーンタイムを許可」を押し、Face IDかパスコードで確認します。ブロックはサーバーではなくiPhoneの中で行われます。",
+       "url": "https://devluce-studio.web.app/stanch/ja/#step-2"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 3,
+       "name": "賭けサイト45件をブロックする",
+       "text": "「これらのサイトをブロック」を押します。北米のスポーツベットや予測市場のサイトが中心で、日本の公営競技のサイトは入っていません。",
+       "url": "https://devluce-studio.web.app/stanch/ja/#step-3"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 4,
+       "name": "賭けアプリを選ぶ",
+       "text": "「アプリを選ぶ」を押し、Appleの一覧で探してチェックを入れ、「完了」を押します。カテゴリごと選ぶとスコアアプリも使えなくなることがあるため、ひとつずつ選んでください。",
+       "url": "https://devluce-studio.web.app/stanch/ja/#step-4"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 5,
+       "name": "Safariを閉じて開き直す",
+       "text": "すでに開いていたページは、Safariを開き直すまで残ることがあります。",
+       "url": "https://devluce-studio.web.app/stanch/ja/#step-5"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 6,
+       "name": "信頼できる人とスクリーンタイムをロックする",
+       "text": "iOS 27では「設定 > スクリーンタイム > パスコードと管理 > スクリーンタイム設定をロック」を開きます。自分が知らないパスコードを相手に入れてもらいましょう。",
+       "url": "https://devluce-studio.web.app/stanch/ja/#step-6"
+      }
+     ]
+    }
+   ]
+  },
+  "es": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "SoftwareApplication",
+     "@id": "https://devluce-studio.web.app/stanch/es/#app",
+     "name": "Stanch",
+     "alternateName": "Stanch: Gambling Blocker",
+     "description": "Stanch bloquea 45 webs de apuestas con un toque y la app de apuestas que elijas, usando Tiempo de uso del iPhone. Tardas unos dos minutos, sin VPN y sin cuenta.",
+     "applicationCategory": "HealthApplication",
+     "operatingSystem": "iOS 17.0 or later",
+     "softwareVersion": "1.0.0",
+     "inLanguage": "es",
+     "url": "https://devluce-studio.web.app/stanch/es/",
+     "image": "https://devluce-studio.web.app/stanch/og/stanch-es.png",
+     "downloadUrl": "https://apps.apple.com/app/id6850015667",
+     "installUrl": "https://apps.apple.com/app/id6850015667",
+     "publisher": {
+      "@type": "Organization",
+      "name": "DevLuce",
+      "url": "https://devluce-studio.web.app/"
+     },
+     "offers": [
+      {
+       "@type": "Offer",
+       "name": "Stanch",
+       "price": "0",
+       "priceCurrency": "USD"
+      },
+      {
+       "@type": "Offer",
+       "name": "Stanch Pro Monthly",
+       "price": "9.99",
+       "priceCurrency": "USD",
+       "category": "subscription",
+       "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "9.99",
+        "priceCurrency": "USD",
+        "billingDuration": 1,
+        "unitCode": "MON"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Stanch Pro Yearly",
+       "price": "49.99",
+       "priceCurrency": "USD",
+       "category": "subscription",
+       "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "49.99",
+        "priceCurrency": "USD",
+        "billingDuration": 1,
+        "unitCode": "ANN"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Stanch Pro Lifetime",
+       "price": "99.99",
+       "priceCurrency": "USD"
+      }
+     ]
+    },
+    {
+     "@type": "HowTo",
+     "@id": "https://devluce-studio.web.app/stanch/es/#guide",
+     "name": "Bloquea webs y apps de apuestas en 6 pasos",
+     "description": "Necesitas un iPhone con iOS 17 o posterior.",
+     "inLanguage": "es",
+     "totalTime": "PT2M",
+     "tool": [
+      {
+       "@type": "HowToTool",
+       "name": "iPhone (iOS 17+)"
+      }
+     ],
+     "step": [
+      {
+       "@type": "HowToStep",
+       "position": 1,
+       "name": "Instala Stanch",
+       "text": "Descarga Stanch del App Store y ábrela. El cuestionario de 60 segundos es opcional.",
+       "url": "https://devluce-studio.web.app/stanch/es/#step-1"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 2,
+       "name": "Permite Tiempo de uso",
+       "text": "Toca Permitir Tiempo de uso y confirma con Face ID o tu código. El bloqueo funciona en tu iPhone, no en un servidor.",
+       "url": "https://devluce-studio.web.app/stanch/es/#step-2"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 3,
+       "name": "Bloquea 45 webs de apuestas",
+       "text": "Toca Bloquear estas webs. La lista incluye casas de apuestas y mercados de predicción, sobre todo de Norteamérica.",
+       "url": "https://devluce-studio.web.app/stanch/es/#step-3"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 4,
+       "name": "Elige tu app de apuestas",
+       "text": "Toca Elegir una app, búscala en la lista de Apple, márcala y toca OK. Elige apps sueltas: una categoría entera puede bloquear también tus apps de resultados.",
+       "url": "https://devluce-studio.web.app/stanch/es/#step-4"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 5,
+       "name": "Cierra Safari y vuelve a abrirlo",
+       "text": "Las páginas que ya estaban abiertas pueden seguir en pantalla hasta que reinicies Safari.",
+       "url": "https://devluce-studio.web.app/stanch/es/#step-5"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 6,
+       "name": "Bloquea Tiempo de uso con alguien de confianza",
+       "text": "En iOS 27, abre Ajustes > Tiempo de uso > Código y gestión > Bloquear ajustes de “Tiempo de uso”. Deja que la otra persona ponga un código que tú no sepas.",
+       "url": "https://devluce-studio.web.app/stanch/es/#step-6"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "SoftwareApplication",
+     "@id": "https://devluce-studio.web.app/stanch/de/#app",
+     "name": "Stanch",
+     "alternateName": "Stanch: Gambling Blocker",
+     "description": "Stanch sperrt 45 Wettseiten mit einem Tippen und dazu die Wett-App deiner Wahl, über die Bildschirmzeit deines iPhone. Das dauert etwa zwei Minuten, ohne VPN und ohne Konto.",
+     "applicationCategory": "HealthApplication",
+     "operatingSystem": "iOS 17.0 or later",
+     "softwareVersion": "1.0.0",
+     "inLanguage": "de",
+     "url": "https://devluce-studio.web.app/stanch/de/",
+     "image": "https://devluce-studio.web.app/stanch/og/stanch-de.png",
+     "downloadUrl": "https://apps.apple.com/app/id6850015667",
+     "installUrl": "https://apps.apple.com/app/id6850015667",
+     "publisher": {
+      "@type": "Organization",
+      "name": "DevLuce",
+      "url": "https://devluce-studio.web.app/"
+     },
+     "offers": [
+      {
+       "@type": "Offer",
+       "name": "Stanch",
+       "price": "0",
+       "priceCurrency": "USD"
+      },
+      {
+       "@type": "Offer",
+       "name": "Stanch Pro Monthly",
+       "price": "9.99",
+       "priceCurrency": "USD",
+       "category": "subscription",
+       "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "9.99",
+        "priceCurrency": "USD",
+        "billingDuration": 1,
+        "unitCode": "MON"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Stanch Pro Yearly",
+       "price": "49.99",
+       "priceCurrency": "USD",
+       "category": "subscription",
+       "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "49.99",
+        "priceCurrency": "USD",
+        "billingDuration": 1,
+        "unitCode": "ANN"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Stanch Pro Lifetime",
+       "price": "99.99",
+       "priceCurrency": "USD"
+      }
+     ]
+    },
+    {
+     "@type": "HowTo",
+     "@id": "https://devluce-studio.web.app/stanch/de/#guide",
+     "name": "Wettseiten und Wett-Apps in 6 Schritten sperren",
+     "description": "Du brauchst ein iPhone mit iOS 17 oder neuer.",
+     "inLanguage": "de",
+     "totalTime": "PT2M",
+     "tool": [
+      {
+       "@type": "HowToTool",
+       "name": "iPhone (iOS 17+)"
+      }
+     ],
+     "step": [
+      {
+       "@type": "HowToStep",
+       "position": 1,
+       "name": "Stanch installieren",
+       "text": "Lade Stanch aus dem App Store und öffne die App. Der 60-Sekunden-Check ist freiwillig.",
+       "url": "https://devluce-studio.web.app/stanch/de/#step-1"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 2,
+       "name": "Bildschirmzeit erlauben",
+       "text": "Tippe auf „Bildschirmzeit erlauben“ und bestätige mit Face ID oder Code. Gesperrt wird auf deinem iPhone, nicht auf einem Server.",
+       "url": "https://devluce-studio.web.app/stanch/de/#step-2"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 3,
+       "name": "45 Wettseiten sperren",
+       "text": "Tippe auf „Diese Seiten sperren“. Auf der Liste stehen Sportwetten- und Prognoseseiten, vor allem aus Nordamerika.",
+       "url": "https://devluce-studio.web.app/stanch/de/#step-3"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 4,
+       "name": "Deine Wett-App auswählen",
+       "text": "Tippe auf „App auswählen“, such die App in Apples Liste, setz den Haken und tippe auf „Fertig“. Wähle einzelne Apps. Eine ganze Kategorie sperrt vielleicht auch Ergebnis-Apps.",
+       "url": "https://devluce-studio.web.app/stanch/de/#step-4"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 5,
+       "name": "Safari schließen und neu öffnen",
+       "text": "Seiten, die schon offen waren, können sichtbar bleiben, bis Safari neu startet.",
+       "url": "https://devluce-studio.web.app/stanch/de/#step-5"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 6,
+       "name": "Bildschirmzeit mit einer Vertrauensperson sperren",
+       "text": "Öffne in iOS 27 Einstellungen > Bildschirmzeit > Code & Verwaltung > Einstellungen für Bildschirmzeit sperren. Lass die andere Person einen Code eingeben, den du nicht kennst.",
+       "url": "https://devluce-studio.web.app/stanch/de/#step-6"
+      }
+     ]
+    }
+   ]
+  },
+  "zh-Hant": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "SoftwareApplication",
+     "@id": "https://devluce-studio.web.app/stanch/zh-hant/#app",
+     "name": "Stanch",
+     "alternateName": "Stanch: Gambling Blocker",
+     "description": "Stanch 透過 iPhone 的「螢幕使用時間」，點一下就能封鎖 45 個下注網站，還有你選的下注 App。大約兩分鐘就能完成，不用 VPN，也不用註冊。",
+     "applicationCategory": "HealthApplication",
+     "operatingSystem": "iOS 17.0 or later",
+     "softwareVersion": "1.0.0",
+     "inLanguage": "zh-Hant",
+     "url": "https://devluce-studio.web.app/stanch/zh-hant/",
+     "image": "https://devluce-studio.web.app/stanch/og/stanch-zh-hant.png",
+     "downloadUrl": "https://apps.apple.com/app/id6850015667",
+     "installUrl": "https://apps.apple.com/app/id6850015667",
+     "publisher": {
+      "@type": "Organization",
+      "name": "DevLuce",
+      "url": "https://devluce-studio.web.app/"
+     },
+     "offers": [
+      {
+       "@type": "Offer",
+       "name": "Stanch",
+       "price": "0",
+       "priceCurrency": "USD"
+      },
+      {
+       "@type": "Offer",
+       "name": "Stanch Pro Monthly",
+       "price": "9.99",
+       "priceCurrency": "USD",
+       "category": "subscription",
+       "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "9.99",
+        "priceCurrency": "USD",
+        "billingDuration": 1,
+        "unitCode": "MON"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Stanch Pro Yearly",
+       "price": "49.99",
+       "priceCurrency": "USD",
+       "category": "subscription",
+       "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "49.99",
+        "priceCurrency": "USD",
+        "billingDuration": 1,
+        "unitCode": "ANN"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Stanch Pro Lifetime",
+       "price": "99.99",
+       "priceCurrency": "USD"
+      }
+     ]
+    },
+    {
+     "@type": "HowTo",
+     "@id": "https://devluce-studio.web.app/stanch/zh-hant/#guide",
+     "name": "6 個步驟封鎖下注網站和 App",
+     "description": "需要 iOS 17 或以上版本的 iPhone。",
+     "inLanguage": "zh-Hant",
+     "totalTime": "PT2M",
+     "tool": [
+      {
+       "@type": "HowToTool",
+       "name": "iPhone (iOS 17+)"
+      }
+     ],
+     "step": [
+      {
+       "@type": "HowToStep",
+       "position": 1,
+       "name": "安裝 Stanch",
+       "text": "從 App Store 下載 Stanch 並打開。60 秒檢查可以略過。",
+       "url": "https://devluce-studio.web.app/stanch/zh-hant/#step-1"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 2,
+       "name": "允許「螢幕使用時間」",
+       "text": "點「允許『螢幕使用時間』」，再用 Face ID 或密碼確認。封鎖在你的 iPhone 上進行，不經過伺服器。",
+       "url": "https://devluce-studio.web.app/stanch/zh-hant/#step-2"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 3,
+       "name": "封鎖 45 個下注網站",
+       "text": "點「封鎖這些網站」。清單以北美的運動下注和預測市場網站為主，不包含台灣本地的網站。",
+       "url": "https://devluce-studio.web.app/stanch/zh-hant/#step-3"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 4,
+       "name": "選擇你的下注 App",
+       "text": "點「選擇 App」，在 Apple 的清單找到它，勾選後點「完成」。請一個一個選，選整個類別可能連比分 App 也會被封鎖。",
+       "url": "https://devluce-studio.web.app/stanch/zh-hant/#step-4"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 5,
+       "name": "關掉 Safari 再重新打開",
+       "text": "原本就開著的頁面，可能要等 Safari 重新打開才會被封鎖。",
+       "url": "https://devluce-studio.web.app/stanch/zh-hant/#step-5"
+      },
+      {
+       "@type": "HowToStep",
+       "position": 6,
+       "name": "和信任的人一起鎖定「螢幕使用時間」",
+       "text": "在 iOS 27 前往「設定 > 螢幕使用時間 > 密碼與管理 > 鎖定螢幕使用時間設定」，請對方輸入一組你不知道的密碼。",
+       "url": "https://devluce-studio.web.app/stanch/zh-hant/#step-6"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -7,6 +7,38 @@
       "**/.git/**",
       "**/node_modules/**"
     ],
+    "redirects": [
+      {
+        "source": "/stanch/en",
+        "destination": "/stanch/",
+        "type": 301
+      },
+      {
+        "source": "/stanch/en/",
+        "destination": "/stanch/",
+        "type": 301
+      },
+      {
+        "source": "/stanch/en/privacy",
+        "destination": "/stanch/privacy/",
+        "type": 301
+      },
+      {
+        "source": "/stanch/en/privacy/",
+        "destination": "/stanch/privacy/",
+        "type": 301
+      },
+      {
+        "source": "/stanch/en/support",
+        "destination": "/stanch/support/",
+        "type": 301
+      },
+      {
+        "source": "/stanch/en/support/",
+        "destination": "/stanch/support/",
+        "type": 301
+      }
+    ],
     "rewrites": [
       {
         "source": "/loadrack/routine**",

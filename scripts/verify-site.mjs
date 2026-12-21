@@ -57,9 +57,11 @@ const APP_SLUGS = [
   "pokbi",
   "floor2d",
   "invopdf",
+  "stanch",
 ];
 
 const TERMS_SLUGS = ["floor2d", "invopdf"];
+const SIX_LANG_POLICY_SLUGS = ["stanch"];
 
 const LANG_SEGS = [
   { seg: "", htmlLang: "en", hreflang: "en" },
@@ -95,6 +97,10 @@ const FLOOR2D_PROMO_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|免�
 const INVOPDF_521_RE = /(\b(?:Invoice\s+Simple|Invoice2go|Billdu|Bookipi|Tiny\s+Invoice|Wave\s+Invoicing|Zoho\s+Invoice|FreshBooks|Square\s+Invoices|QuickBooks|Xero|sevdesk|Paywork)\b|페이워크)/i;
 const INVOPDF_PROMO_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|免費|구독\s*없음|무료\s*체험)/i;
 const INVOPDF_EXT_FONT_RE = /(fonts\.googleapis\.com|fonts\.gstatic\.com|cdn\.jsdelivr\.net)/i;
+const STANCH_521_RE = /\b(?:Gamban|BetBlocker|GamBlock|Bet\s+Breaker|Cashed\s+Out|Evive|Quittr|Opal|I\s+Am\s+Sober|ScreenZen|Unchaind)\b/i;
+const STANCH_OVERCLAIM_RE = /(unbypass|can.?t be bypassed|impossible to bypass|100%\s+block|절대\s*우회\s*불가|완벽\s*차단|完全に防|unmöglich|imposible|萬無一失)/i;
+const STANCH_ANDROID_RE = /(\bAndroid\b|Google\s+Play|안드로이드)/i;
+const STANCH_ANALYTICS_RE = /studio-analytics\.js/i;
 const STUDIO_PROMO_COPY_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|免費|구독\s*없음|엔지니어링\s*원칙|공예|정직한|만듦새|#principles)/i;
 const XSS_RE = /innerHTML|outerHTML|insertAdjacentHTML|document\.write/i;
 
@@ -113,16 +119,31 @@ const EXPECTED_HUB_H1 = {
 const APP_LANDING_PAGES = APP_SLUGS.flatMap((slug) =>
   LANG_SEGS.map((l) => (l.seg ? `${slug}/${l.seg}/index.html` : `${slug}/index.html`))
 );
-const PRIVACY_SUPPORT_PAGES = APP_SLUGS.flatMap((slug) => [
-  `${slug}/privacy/index.html`,
-  `${slug}/ko/privacy/index.html`,
-  ...(TERMS_SLUGS.includes(slug) ? [`${slug}/terms/index.html`, `${slug}/ko/terms/index.html`] : []),
-  `${slug}/support/index.html`,
-  `${slug}/ko/support/index.html`,
-]);
+const PRIVACY_SUPPORT_PAGES = APP_SLUGS.flatMap((slug) => {
+  if (SIX_LANG_POLICY_SLUGS.includes(slug)) {
+    return LANG_SEGS.flatMap((l) => [
+      l.seg ? `${slug}/${l.seg}/privacy/index.html` : `${slug}/privacy/index.html`,
+      l.seg ? `${slug}/${l.seg}/support/index.html` : `${slug}/support/index.html`,
+    ]);
+  }
+  return [
+    `${slug}/privacy/index.html`,
+    `${slug}/ko/privacy/index.html`,
+    ...(TERMS_SLUGS.includes(slug) ? [`${slug}/terms/index.html`, `${slug}/ko/terms/index.html`] : []),
+    `${slug}/support/index.html`,
+    `${slug}/ko/support/index.html`,
+  ];
+});
+
+const SIX_LANG_POLICY_PAGES = SIX_LANG_POLICY_SLUGS.flatMap((slug) =>
+  LANG_SEGS.flatMap((l) => [
+    l.seg ? `${slug}/${l.seg}/privacy/index.html` : `${slug}/privacy/index.html`,
+    l.seg ? `${slug}/${l.seg}/support/index.html` : `${slug}/support/index.html`,
+  ])
+);
 
 const REQUIRED_PAGES = [...HUB_PAGES, ...APP_LANDING_PAGES, ...PRIVACY_SUPPORT_PAGES];
-const SIX_LANG_PAGE_SET = new Set([...HUB_PAGES, ...APP_LANDING_PAGES]);
+const SIX_LANG_PAGE_SET = new Set([...HUB_PAGES, ...APP_LANDING_PAGES, ...SIX_LANG_POLICY_PAGES]);
 
 function walk(dir, out = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -212,12 +233,27 @@ for (const f of textFiles) {
   if (rel.startsWith("invopdf/") && INVOPDF_EXT_FONT_RE.test(content)) {
     errors.push(`Forbidden external CDN font reference found in firebase-hosting/public/${rel}`);
   }
+  if ((rel.startsWith("stanch/") || HUB_PAGES.includes(rel)) && STANCH_521_RE.test(content)) {
+    errors.push(`Forbidden Stanch competitor name found in firebase-hosting/public/${rel}`);
+  }
+  if (rel.startsWith("stanch/") && STANCH_OVERCLAIM_RE.test(content)) {
+    errors.push(`Forbidden Stanch bypass overclaim found in firebase-hosting/public/${rel}`);
+  }
+  if (rel.startsWith("stanch/") && STANCH_ANDROID_RE.test(content)) {
+    errors.push(`Forbidden Android/Google Play reference on iOS-only Stanch page ${rel}`);
+  }
+  if (rel.startsWith("stanch/") && STANCH_ANALYTICS_RE.test(content)) {
+    errors.push(`Forbidden analytics script on privacy-sensitive Stanch page ${rel}`);
+  }
+  if (rel.startsWith("stanch/") && INVOPDF_EXT_FONT_RE.test(content)) {
+    errors.push(`Forbidden external CDN font reference on Stanch page ${rel}`);
+  }
   if (SIX_LANG_PAGE_SET.has(rel) && STUDIO_PROMO_COPY_RE.test(content)) {
     errors.push(`Forbidden promo/principles copy found in firebase-hosting/public/${rel}`);
   }
   // Free-tier apps (24 apps) and Studio Hub keep strict zero-IAP/Pro policy;
-  // Floor2D & InvoPDF are SOP v4.0 paid/IAP flagships (Data Not Collected + /terms/).
-  if (!rel.startsWith("floor2d/") && !rel.startsWith("invopdf/")) {
+  // Floor2D, InvoPDF & Stanch are SOP v4.0 paid/IAP flagships (Data Not Collected).
+  if (!rel.startsWith("floor2d/") && !rel.startsWith("invopdf/") && !rel.startsWith("stanch/")) {
     if (GLOBAL_IAP_RE.test(content)) {
       errors.push(`Forbidden IAP/subscription/paid/premium phrase found in firebase-hosting/public/${rel}`);
     }
@@ -530,7 +566,7 @@ for (const file of htmlFiles) {
       if (/aggregateRating/i.test(serialized)) {
         errors.push(`${rel}: JSON-LD contains forbidden aggregateRating`);
       }
-      if (/"@type"\s*:\s*"HowTo"/i.test(serialized)) {
+      if (/"@type"\s*:\s*"HowTo"/i.test(serialized) && !rel.startsWith("stanch/")) {
         errors.push(`${rel}: JSON-LD contains deprecated HowTo schema`);
       }
       if (/"@type"\s*:\s*"FAQPage"/i.test(serialized)) {
@@ -587,6 +623,7 @@ for (const file of htmlFiles) {
       val.startsWith("pokbi://") ||
       val.startsWith("floor2d://") ||
       val.startsWith("invopdf://") ||
+      val.startsWith("stanch://") ||
       val.startsWith("#")
     ) {
       continue;
@@ -761,6 +798,7 @@ for (const relJs of [
   "floor2d/floor2d-ui.js",
   "invopdf/invopdf-engine.js",
   "invopdf/invopdf-ui.js",
+  "stanch/stanch-calc.js",
 ]) {
   const jsPath = path.join(ROOT, relJs);
   if (!fs.existsSync(jsPath)) {
@@ -784,7 +822,7 @@ if (!ghIndex.includes('<link rel="canonical" href="https://devluce.github.io/">'
 if (!ghIndex.includes("https://apps.apple.com/kr/app/id6799967025")) {
   errors.push("Root index.html missing Today Mound App Store URL");
 }
-if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|clovri|celrik|krimpo|kogvel|cutlo|pokbi|floor2d|invopdf|FAQPage)/i.test(ghIndex)) {
+if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|clovri|celrik|krimpo|kogvel|cutlo|pokbi|floor2d|invopdf|stanch|FAQPage)/i.test(ghIndex)) {
   errors.push("Root index.html must not expose factory/legacy app slugs or FAQPage");
 }
 const ghRobots = fs.readFileSync(path.join(REPO_ROOT, "robots.txt"), "utf8").trim();
@@ -807,7 +845,7 @@ if (!fs.existsSync(ghSitemapPath)) {
   if (!ghSitemap.includes("<loc>https://devluce.github.io/</loc>")) {
     errors.push("Root sitemap.xml missing https://devluce.github.io/");
   }
-  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|clovri|celrik|krimpo|kogvel|cutlo|pokbi|floor2d|invopdf)/i.test(ghSitemap)) {
+  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|clovri|celrik|krimpo|kogvel|cutlo|pokbi|floor2d|invopdf|stanch)/i.test(ghSitemap)) {
     errors.push("Root sitemap.xml must not include legacy or factory app paths");
   }
 }
@@ -982,8 +1020,29 @@ if (!fs.existsSync(firebaseJsonPath)) {
         errors.push(`firebase.json missing Content-Type: application/json header for ${wellKnownSrc}`);
       }
     }
-    if (Array.isArray(fbCfg?.hosting?.redirects) && fbCfg.hosting.redirects.length > 0) {
-      errors.push("firebase.json must keep 0 redirects (AASA fails on HTTP 301/302 redirects)");
+    if (Array.isArray(fbCfg?.hosting?.redirects)) {
+      const allowedRedirects = new Map([
+        ["/stanch/en", "/stanch/"],
+        ["/stanch/en/", "/stanch/"],
+        ["/stanch/en/privacy", "/stanch/privacy/"],
+        ["/stanch/en/privacy/", "/stanch/privacy/"],
+        ["/stanch/en/support", "/stanch/support/"],
+        ["/stanch/en/support/", "/stanch/support/"],
+      ]);
+      for (const rd of fbCfg.hosting.redirects) {
+        if (
+          !allowedRedirects.has(rd?.source) ||
+          allowedRedirects.get(rd.source) !== rd?.destination ||
+          rd?.type !== 301
+        ) {
+          errors.push(`firebase.json unexpected redirect rule (AASA must stay redirect-free): ${JSON.stringify(rd)}`);
+        }
+      }
+      if (!fbCfg.hosting.redirects.some((r) => r?.source === "/stanch/en/" && r?.destination === "/stanch/" && r?.type === 301)) {
+        errors.push("firebase.json missing required /stanch/en/ -> /stanch/ 301 redirect");
+      }
+    } else {
+      errors.push("firebase.json missing required /stanch/en/ -> /stanch/ 301 redirect");
     }
     if (Array.isArray(fbCfg?.hosting?.rewrites)) {
       const allowedSources = new Set(["/loadrack/routine**", "/loadrack/routine/**"]);

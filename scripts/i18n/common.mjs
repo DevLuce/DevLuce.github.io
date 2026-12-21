@@ -1,5 +1,5 @@
 export const SITE_ORIGIN = "https://devluce-studio.web.app";
-export const TODAY = "2026-12-20";
+export const TODAY = "2026-12-21";
 
 export const LIVE_APP_SLUGS = ["crowngrid", "loadrack", "glazesort"];
 
@@ -30,9 +30,11 @@ export const APP_SLUGS = [
   "pokbi",
   "floor2d",
   "invopdf",
+  "stanch",
 ];
 
 export const TERMS_SLUGS = ["floor2d", "invopdf"];
+export const SIX_LANG_POLICY_SLUGS = ["stanch"];
 
 export const LANGS = [
   { key: "en", htmlLang: "en", hreflang: "en", ogLocale: "en_US", label: "EN", nativeName: "English", pathSeg: "" },
@@ -79,10 +81,18 @@ export function studioDefaultOgImage(langKey) {
 }
 
 export function privacyPath(slug, langKey) {
+  if (SIX_LANG_POLICY_SLUGS.includes(slug)) {
+    const seg = LANG_MAP[langKey]?.pathSeg;
+    return seg ? `/${slug}/${seg}/privacy/` : `/${slug}/privacy/`;
+  }
   return langKey === "ko" ? `/${slug}/ko/privacy/` : `/${slug}/privacy/`;
 }
 
 export function supportPath(slug, langKey) {
+  if (SIX_LANG_POLICY_SLUGS.includes(slug)) {
+    const seg = LANG_MAP[langKey]?.pathSeg;
+    return seg ? `/${slug}/${seg}/support/` : `/${slug}/support/`;
+  }
   return langKey === "ko" ? `/${slug}/ko/support/` : `/${slug}/support/`;
 }
 
@@ -229,9 +239,13 @@ export function renderFooterLangBar(baseSlug, currentLang, options = {}) {
   const list = koOnly ? LANGS.filter((l) => l.key === "en" || l.key === "ko") : LANGS;
   const items = list.map((l) => {
     const href = section
-      ? l.key === "ko"
-        ? `/${baseSlug}/ko/${section}/`
-        : `/${baseSlug}/${section}/`
+      ? koOnly
+        ? l.key === "ko"
+          ? `/${baseSlug}/ko/${section}/`
+          : `/${baseSlug}/${section}/`
+        : l.pathSeg
+          ? `/${baseSlug}/${l.pathSeg}/${section}/`
+          : `/${baseSlug}/${section}/`
       : pagePath(baseSlug, l.key);
     if (l.key === currentLang) {
       return `          <span class="is-active" aria-current="page" data-lang-current="${l.key}">${l.nativeName}</span>`;

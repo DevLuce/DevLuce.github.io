@@ -15,6 +15,7 @@ import {
   APP_SLUGS,
   LIVE_APP_SLUGS,
   TERMS_SLUGS,
+  SIX_LANG_POLICY_SLUGS,
   LANGS,
   SITE_ORIGIN,
   TODAY,
@@ -51,6 +52,7 @@ import { renderCutlo } from "./i18n/apps-17.mjs";
 import { renderPokbi } from "./i18n/apps-18.mjs";
 import { renderFloor2D } from "./i18n/apps-19.mjs";
 import { renderInvoPDF } from "./i18n/apps-20.mjs";
+import { renderStanch, renderStanchPolicy } from "./i18n/apps-21.mjs";
 
 const REPO_ROOT = process.cwd();
 const PUBLIC_ROOT = path.join(REPO_ROOT, "firebase-hosting", "public");
@@ -121,6 +123,18 @@ for (const lang of LANGS) {
 for (const section of ["privacy", "support"]) {
   writeHtml(`lodara/${section}/index.html`, renderLodaraPolicy(section, "en"));
   writeHtml(`lodara/ko/${section}/index.html`, renderLodaraPolicy(section, "ko"));
+}
+
+// 2c. Stanch (#30) — standalone 6-language × 3-page (18 pages) renderer:
+// 6 landing pages + 6 privacy pages + 6 support pages, zero analytics scripts, zero external CDN fonts.
+for (const lang of LANGS) {
+  writeHtml(htmlRelPath("stanch", lang.key), renderStanch(lang.key));
+  appCount++;
+  const seg = lang.pathSeg;
+  for (const section of ["privacy", "support"]) {
+    const rel = seg ? `stanch/${seg}/${section}/index.html` : `stanch/${section}/index.html`;
+    writeHtml(rel, renderStanchPolicy(section, lang.key));
+  }
 }
 
 // Helper: idempotently ensure /studio-lang.js (after hreflang), /studio-shared.css (after page CSS),
@@ -277,7 +291,7 @@ const POLICY_REPLACEMENTS = [
 
 let psCount = 0;
 for (const slug of APP_SLUGS) {
-  if (slug === "lodara") continue; // generated above by renderLodaraPolicy
+  if (slug === "lodara" || slug === "stanch") continue; // generated above by standalone renderers
   const sections = TERMS_SLUGS.includes(slug) ? ["privacy", "terms", "support"] : ["privacy", "support"];
   for (const section of sections) {
     for (const isKo of [false, true]) {
@@ -370,16 +384,31 @@ for (const slug of APP_SLUGS) {
 // 4c. Privacy, Terms (where applicable) & Support URLs
 for (const slug of APP_SLUGS) {
   const sections = TERMS_SLUGS.includes(slug) ? ["privacy", "terms", "support"] : ["privacy", "support"];
+  const isSixLangPolicy = SIX_LANG_POLICY_SLUGS.includes(slug);
   for (const section of sections) {
-    const enUrl = `${SITE_ORIGIN}/${slug}/${section}/`;
-    const koUrl = `${SITE_ORIGIN}/${slug}/ko/${section}/`;
-    const alts = [
-      { hreflang: "en", href: enUrl },
-      { hreflang: "ko", href: koUrl },
-      { hreflang: "x-default", href: enUrl },
-    ];
-    urlBlocks.push(buildSitemapUrlBlock(enUrl, alts, "0.6", "monthly"));
-    urlBlocks.push(buildSitemapUrlBlock(koUrl, alts, "0.6", "monthly"));
+    if (isSixLangPolicy) {
+      const alts = [
+        ...LANGS.map((l) => ({
+          hreflang: l.hreflang,
+          href: l.pathSeg ? `${SITE_ORIGIN}/${slug}/${l.pathSeg}/${section}/` : `${SITE_ORIGIN}/${slug}/${section}/`,
+        })),
+        { hreflang: "x-default", href: `${SITE_ORIGIN}/${slug}/${section}/` },
+      ];
+      for (const l of LANGS) {
+        const loc = l.pathSeg ? `${SITE_ORIGIN}/${slug}/${l.pathSeg}/${section}/` : `${SITE_ORIGIN}/${slug}/${section}/`;
+        urlBlocks.push(buildSitemapUrlBlock(loc, alts, "0.6", "monthly"));
+      }
+    } else {
+      const enUrl = `${SITE_ORIGIN}/${slug}/${section}/`;
+      const koUrl = `${SITE_ORIGIN}/${slug}/ko/${section}/`;
+      const alts = [
+        { hreflang: "en", href: enUrl },
+        { hreflang: "ko", href: koUrl },
+        { hreflang: "x-default", href: enUrl },
+      ];
+      urlBlocks.push(buildSitemapUrlBlock(enUrl, alts, "0.6", "monthly"));
+      urlBlocks.push(buildSitemapUrlBlock(koUrl, alts, "0.6", "monthly"));
+    }
   }
 }
 

@@ -1,4 +1,44 @@
 {
+  "stanch": {
+    "screens": [
+      {
+        "src": "/assets/screens/stanch-s1.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 17730
+      },
+      {
+        "src": "/assets/screens/stanch-s2.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 25044
+      },
+      {
+        "src": "/assets/screens/stanch-s3.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 14268
+      },
+      {
+        "src": "/assets/screens/stanch-s4.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 11172
+      },
+      {
+        "src": "/assets/screens/stanch-s5.webp",
+        "width": 460,
+        "height": 1000,
+        "bytes": 15482
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/stanch-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 6292
+    }
+  },
   "invopdf": {
     "screens": [
       {

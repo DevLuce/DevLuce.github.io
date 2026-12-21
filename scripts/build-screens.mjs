@@ -16,6 +16,17 @@ const MANIFEST_PATH = path.join(REPO_ROOT, "scripts", "i18n", "screen-manifest.j
 const FACTORY = "/Users/devluce/.orca/bots/ceo/factory";
 
 const SOURCES = {
+  stanch: {
+    hasTool: true,
+    thumbCropRatio: 0.12,
+    screens: [
+      "projects/202612-app-30-bet-recovery/captures/qa/store-raw/en-01c-shield-on.png",
+      "projects/202612-app-30-bet-recovery/captures/qa/store-raw/en-02-widgets-home-classic.png",
+      "projects/202612-app-30-bet-recovery/captures/qa/store-raw/en-03-permission.png",
+      "projects/202612-app-30-bet-recovery/captures/qa/store-raw/en-04-game-days.png",
+      "projects/202612-app-30-bet-recovery/captures/qa/store-raw/en-05-pause.png",
+    ],
+  },
   invopdf: {
     hasTool: true,
     thumbCropRatio: 0.075,
