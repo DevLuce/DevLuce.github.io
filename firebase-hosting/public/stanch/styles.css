@@ -714,7 +714,7 @@ body.st-page {
   padding: 22px 24px;
 }
 
-.st-tier-card--pro {
+.st-tier-card--accent {
   border-color: rgba(16, 185, 129, 0.42);
 }
 
@@ -732,7 +732,7 @@ body.st-page {
   color: var(--st-muted);
 }
 
-.st-tier-card--pro .st-tier-tag {
+.st-tier-card--accent .st-tier-tag {
   background: var(--st-emerald-tint);
   color: var(--st-emerald-text);
 }

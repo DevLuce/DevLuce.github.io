@@ -39,7 +39,6 @@ const STANCH_DATA = JSON.parse(fs.readFileSync(path.join(__dirname, "stanch-data
 const SUPPORT_EMAIL = "whchoi000@gmail.com";
 const APPLE_ID = "6850015667";
 const APP_STORE_URL = STANCH_DATA.appStore;
-const APPLE_EULA_URL = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/";
 const EFFECTIVE_DATE = "2026-12-21";
 
 const APPLE_SVG = `<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg>`;
@@ -127,13 +126,13 @@ const CHROME = {
     unitMonths: "{n} mo",
     unitCount: "{n}×",
     unitWeeks: "{n} wk",
-    tierBasicLabel: "Basic App",
-    tierProLabel: "Stanch Pro",
+    tierBasicLabel: "Shield & Blocking",
+    tierProLabel: "Pause, Recovery & Widgets",
     primaryCallLabel: "Call 1-800-MY-RESET",
     primaryCallHref: "tel:+18006973738",
     primaryWebLabel: "Open online chat",
     primaryWebHref: "https://www.ncpgambling.org/chat",
-    dirTitle: "Official helplines in 6 countries (no subscription needed)",
+    dirTitle: "Official helplines in 6 countries",
     colCountry: "Country",
     colOrg: "Service",
     colHours: "Hours",
@@ -153,12 +152,11 @@ const CHROME = {
     privacyTitle: "Privacy Policy | Stanch",
     privacyDesc: "Stanch uses Apple Screen Time on-device, collects no data, shares nothing with third parties, and runs its web calculator locally.",
     supportTitle: "Stanch Support | Help & Official Helplines",
-    supportDesc: "Troubleshooting for Stanch on iPhone: Safari blocking, app selection, 24-hour wait, subscriptions, and official helplines.",
+    supportDesc: "Troubleshooting for Stanch on iPhone: Safari and Private Browsing blocking, app selection, 24-hour wait, 4-digit code, and helplines.",
     effectiveLabel: "Effective date: December 21, 2026",
     supportContactHeading: "Contact DevLuce",
     supportPrivacyNote: "You do not need to include betting amounts or personal records in your email.",
     supportVersion: "App version: 1.0.0 · iOS 17.0+",
-    eulaLabel: "Apple Standard EULA",
     backToGuide: "Back to Stanch",
     footerTagline: "On-device sports betting blocker for iPhone.",
     sep: " · ",
@@ -185,13 +183,13 @@ const CHROME = {
     unitMonths: "{n}개월",
     unitCount: "{n}회",
     unitWeeks: "{n}주",
-    tierBasicLabel: "기본 기능",
-    tierProLabel: "Stanch Pro",
+    tierBasicLabel: "차단 및 방어",
+    tierProLabel: "멈춤 · 기록 · 위젯",
     primaryCallLabel: "1336 전화하기 (09:00–22:00)",
     primaryCallHref: "tel:1336",
     primaryWebLabel: "한국도박문제예방치유원",
     primaryWebHref: "https://www.kcgp.or.kr",
-    dirTitle: "6개국 공식 상담 전화 (구독하지 않아도 이용 가능)",
+    dirTitle: "6개국 공식 상담 전화",
     colCountry: "국가",
     colOrg: "기관",
     colHours: "운영 시간",
@@ -211,12 +209,11 @@ const CHROME = {
     privacyTitle: "개인정보 처리방침 | Stanch",
     privacyDesc: "Stanch는 Apple 스크린 타임으로 내 iPhone 안에서만 차단하고 수집·제3자 공유가 없으며 웹 계산기도 브라우저에서만 동작해요.",
     supportTitle: "Stanch 고객 지원 | 도움말 및 공식 상담 전화",
-    supportDesc: "Stanch iPhone 차단 문제 해결, 앱 선택, 24시간 대기, 구독 관리, 6개국 공식 상담 전화 안내.",
+    supportDesc: "Stanch iPhone 차단 문제 해결, Safari 비공개 탭 차단, 앱 선택, 24시간 대기, 6개국 공식 상담 전화 안내.",
     effectiveLabel: "시행일: 2026년 12월 21일",
     supportContactHeading: "DevLuce 문의",
     supportPrivacyNote: "메일 본문에 베팅 금액이나 개인 기록을 적지 않아도 돼요.",
     supportVersion: "앱 버전: 1.0.0 · iOS 17.0 이상",
-    eulaLabel: "Apple 표준 이용약관",
     backToGuide: "Stanch 메인으로",
     footerTagline: "iPhone 스크린 타임 기반 온디바이스 도박 차단 도구.",
     sep: " · ",
@@ -243,13 +240,13 @@ const CHROME = {
     unitMonths: "{n}か月",
     unitCount: "{n}回",
     unitWeeks: "{n}週",
-    tierBasicLabel: "基本機能",
-    tierProLabel: "Stanch Pro",
+    tierBasicLabel: "ブロックと制限",
+    tierProLabel: "ストップ・記録・ウィジェット",
     primaryCallLabel: "0120-683-705 に電話する",
     primaryCallHref: "tel:0120683705",
     primaryWebLabel: "支援センターを開く",
     primaryWebHref: "https://www.gaprsc.or.jp",
-    dirTitle: "6か国の公的・公式相談窓口（購入しなくても利用可能）",
+    dirTitle: "6か国の公的・公式相談窓口",
     colCountry: "国・地域",
     colOrg: "機関",
     colHours: "受付時間",
@@ -269,12 +266,11 @@ const CHROME = {
     privacyTitle: "プライバシーポリシー | Stanch",
     privacyDesc: "StanchはAppleスクリーンタイムを端末内のみで使用し、データ収集や第三者共有を行いません。Web計算ツールもブラウザ内だけで動作します。",
     supportTitle: "Stanch サポート | ヘルプと公式相談窓口",
-    supportDesc: "StanchのSafariブロック確認、アプリ選択、24時間の待ち時間、サブスクリプション管理、公式相談窓口のご案内。",
+    supportDesc: "StanchのSafari・プライベートタブ確認、アプリ選択、24時間の待ち時間、4桁の番号、公式相談窓口のご案内。",
     effectiveLabel: "施行日：2026年12月21日",
     supportContactHeading: "DevLuceへのお問い合わせ",
     supportPrivacyNote: "メール本文に賭けの金額や個人の記録を書く必要はありません。",
     supportVersion: "アプリバージョン：1.0.0・iOS 17.0以降",
-    eulaLabel: "Apple標準利用規約",
     backToGuide: "Stanchトップへ戻る",
     footerTagline: "iPhoneスクリーンタイムを使った自己管理ツール。",
     sep: "・",
@@ -301,13 +297,13 @@ const CHROME = {
     unitMonths: "{n} meses",
     unitCount: "{n}×",
     unitWeeks: "{n} sem.",
-    tierBasicLabel: "App básica",
-    tierProLabel: "Stanch Pro",
+    tierBasicLabel: "Bloqueo y control",
+    tierProLabel: "Pausa, registro y widgets",
     primaryCallLabel: "Llamar a FEJAR 900 200 225",
     primaryCallHref: "tel:900200225",
     primaryWebLabel: "Abrir fejar.org",
     primaryWebHref: "https://fejar.org",
-    dirTitle: "Líneas oficiales en 6 países (disponibles sin suscripción)",
+    dirTitle: "Líneas oficiales en 6 países",
     colCountry: "País",
     colOrg: "Organización",
     colHours: "Horario",
@@ -327,12 +323,11 @@ const CHROME = {
     privacyTitle: "Política de privacidad | Stanch",
     privacyDesc: "Stanch usa Tiempo de uso en tu iPhone, no recoge datos ni los comparte con terceros, y su calculadora web se ejecuta en el navegador.",
     supportTitle: "Ayuda de Stanch | Soporte y líneas oficiales",
-    supportDesc: "Ayuda de Stanch para iPhone: bloqueo en Safari, selección de apps, espera de 24 horas, suscripciones y líneas oficiales.",
+    supportDesc: "Ayuda de Stanch para iPhone: bloqueo en Safari y pestañas privadas, selección de apps, espera de 24 horas y líneas oficiales.",
     effectiveLabel: "Fecha de vigencia: 21 de diciembre de 2026",
     supportContactHeading: "Contactar con DevLuce",
     supportPrivacyNote: "No hace falta incluir cantidades apostadas ni registros personales en tu correo.",
     supportVersion: "Versión de la app: 1.0.0 · iOS 17.0+",
-    eulaLabel: "EULA estándar de Apple",
     backToGuide: "Volver a Stanch",
     footerTagline: "Herramienta local de autocontrol para iPhone.",
     sep: " · ",
@@ -359,13 +354,13 @@ const CHROME = {
     unitMonths: "{n} Mon.",
     unitCount: "{n}×",
     unitWeeks: "{n} Wo.",
-    tierBasicLabel: "Basis-App",
-    tierProLabel: "Stanch Pro",
+    tierBasicLabel: "Sperre & Schutz",
+    tierProLabel: "Pause, Verlauf & Widgets",
     primaryCallLabel: "0800 1 37 27 00 anrufen",
     primaryCallHref: "tel:08001372700",
     primaryWebLabel: "check-dein-spiel.de öffnen",
     primaryWebHref: "https://www.check-dein-spiel.de",
-    dirTitle: "Offizielle Hilfe-Nummern in 6 Ländern (ohne Abo nutzbar)",
+    dirTitle: "Offizielle Hilfe-Nummern in 6 Ländern",
     colCountry: "Land",
     colOrg: "Beratungsstelle",
     colHours: "Zeiten",
@@ -385,12 +380,11 @@ const CHROME = {
     privacyTitle: "Datenschutzerklärung | Stanch",
     privacyDesc: "Stanch nutzt Apples Bildschirmzeit lokal auf dem iPhone, erhebt keine Daten und teilt nichts mit Dritten. Der Webrechner läuft lokal.",
     supportTitle: "Stanch Hilfe | Support & offizielle Hilfe-Nummern",
-    supportDesc: "Hilfe zu Stanch auf dem iPhone: Safari-Sperre, App-Auswahl, 24-Stunden-Wartezeit, Abo-Verwaltung und Hilfe-Nummern.",
+    supportDesc: "Hilfe zu Stanch auf dem iPhone: Safari-Sperre und private Tabs, App-Auswahl, 24-Stunden-Wartezeit und Hilfe-Nummern.",
     effectiveLabel: "Stand: 21. Dezember 2026",
     supportContactHeading: "Kontakt zu DevLuce",
     supportPrivacyNote: "Du musst in deiner E-Mail keine Wettbeträge oder Einträge angeben.",
     supportVersion: "App-Version: 1.0.0 · iOS 17.0+",
-    eulaLabel: "Apple Standard-EULA",
     backToGuide: "Zurück zu Stanch",
     footerTagline: "Werkzeug zur Selbstkontrolle auf dem iPhone.",
     sep: " · ",
@@ -417,13 +411,13 @@ const CHROME = {
     unitMonths: "{n} 個月",
     unitCount: "{n} 次",
     unitWeeks: "{n} 週",
-    tierBasicLabel: "基本功能",
-    tierProLabel: "Stanch Pro",
+    tierBasicLabel: "封鎖與防護",
+    tierProLabel: "暫停、紀錄與小工具",
     primaryCallLabel: "撥打 1925 安心專線（24 小時）",
     primaryCallHref: "tel:1925",
     primaryWebLabel: "衛生福利部資訊",
     primaryWebHref: "https://dep.mohw.gov.tw",
-    dirTitle: "6 個國家與地區官方求助專線（不用訂閱即可使用）",
+    dirTitle: "6 個國家與地區官方求助專線",
     colCountry: "地區",
     colOrg: "服務機構",
     colHours: "服務時間",
@@ -443,12 +437,11 @@ const CHROME = {
     privacyTitle: "隱私權政策 | Stanch",
     privacyDesc: "Stanch 僅在你的 iPhone 本機使用 Apple 螢幕使用時間，不蒐集也不分享資料，網頁試算亦完全在瀏覽器內執行。",
     supportTitle: "Stanch 支援 | 常見問題與官方求助專線",
-    supportDesc: "Stanch iPhone 支援：Safari 封鎖確認、App 選擇、24 小時等待、訂閱管理與 6 地區官方求助專線。",
+    supportDesc: "Stanch iPhone 支援：Safari 與私密瀏覽封鎖確認、App 選擇、24 小時等待、4 位數密碼與官方求助專線。",
     effectiveLabel: "生效日期：2026 年 12 月 21 日",
     supportContactHeading: "聯絡 DevLuce",
     supportPrivacyNote: "來信不需要附上你的下注金額或個人紀錄。",
     supportVersion: "App 版本：1.0.0 · iOS 17.0+",
-    eulaLabel: "Apple 標準使用條款",
     backToGuide: "返回 Stanch 主頁",
     footerTagline: "iPhone 螢幕使用時間本機自我控制工具。",
     sep: " · ",
@@ -824,7 +817,7 @@ ${stepsHtml}
             <span class="st-tier-tag">${escHtml(C.tierBasicLabel)}</span>
             <p style="margin:0;color:var(--st-ink);">${escHtml(D.p_basic)}</p>
           </div>
-          <div class="st-tier-card st-tier-card--pro">
+          <div class="st-tier-card st-tier-card--accent">
             <span class="st-tier-tag">${escHtml(C.tierProLabel)}</span>
             <p style="margin:0;color:var(--st-ink);">${escHtml(D.p_pro)}</p>
           </div>
@@ -894,7 +887,7 @@ export function renderStanchPolicy(section, langKey) {
 
   if (section === "privacy") {
     const P = STANCH_DATA.privacy[jKey];
-    const sectionKeys = ["screen", "local", "none", "keep", "buy", "contact", "site", "control", "adult", "med", "mail"];
+    const sectionKeys = ["screen", "local", "none", "keep", "contact", "site", "control", "adult", "med", "mail"];
     const sectionsHtml = sectionKeys.map((k) => renderPrivacyBlock(P[k])).join("\n");
 
     return `<!DOCTYPE html>
@@ -1010,7 +1003,6 @@ ${itemsHtml}
         <p style="margin:0;font-size:0.86rem;color:var(--st-muted);">${escHtml(C.supportVersion)}</p>
         <div style="display:flex;flex-wrap:wrap;gap:14px;font-size:0.9rem;margin-top:4px;">
           <a href="${privacyPath("stanch", langKey)}">${escHtml(U.privacyPolicy)}</a>
-          <a href="${APPLE_EULA_URL}" rel="noopener noreferrer">${escHtml(C.eulaLabel)}</a>
           <a href="${APP_STORE_URL}" rel="noopener noreferrer">App Store</a>
         </div>
       </section>

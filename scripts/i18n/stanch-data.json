@@ -98,7 +98,7 @@
    "s4n": "Choose your betting app",
    "s4": "Tap Choose an app, search for it in Apple's list, check it and tap Done. Pick single apps. A whole category can block score apps too.",
    "s5n": "Close Safari and open it again",
-   "s5": "Pages that were already open can stay on screen until Safari restarts.",
+   "s5": "Pages that were already open can stay on screen until Safari restarts. Blocked betting sites are blocked in Private Browsing tabs too.",
    "s6n": "Lock Screen Time with someone you trust",
    "s6": "On iOS 27, open Settings > Screen Time > Passcode & Management > Lock Screen Time Settings. Let the other person type a code you don't know.",
    "g_limit": "No blocker stops everything. You can still remove Stanch's Screen Time access in iPhone Settings, and on some iOS versions that works without the code. The point is to give you time before you bet.",
@@ -121,9 +121,9 @@
    "c_cta": "Keep this money with Stanch",
    "c_err": "Enter a number above 0.",
    "p_h2": "What you get",
-   "p_basic": "In the basic app: 45 betting sites, 1 app, 60s Panic Reset, official helplines, your savings and bet-day log, and backup.",
-   "p_pro": "With Stanch Pro: up to 50 apps, 5 more sites, a 24-hour wait before turning the shield off, game-day blocking, a code kept by someone you trust, and widgets.",
-   "p_price": "US App Store prices: $9.99 a month or $49.99 a year, each with a 7-day trial, or $99.99 once. Monthly and yearly plans renew until you cancel. Prices differ by country and are shown in the app before you buy.",
+   "p_basic": "Shield & blocking: 45 betting sites (including Safari Private Browsing tabs), up to 50 chosen apps, 5 custom sites, optional 24-hour wait before turning the shield off, and game-day automatic blocking.",
+   "p_pro": "Pause & recovery: 60s Panic Reset, official helplines in 6 countries, savings and bet-day log, local backup, a 4-digit code kept by someone you trust, and Home and Lock Screen widgets.",
+   "p_price": "All features listed above are included in Stanch with no account, no paywall, and no ads.",
    "h_h2": "Talk to someone now",
    "h": "In the US, call or text 1-800-MY-RESET (1-800-697-3738) or chat at ncpgambling.org/chat. Confidential, 24/7. In danger right now? Call your local emergency number.",
    "foot": "Stanch is a self-control tool for adults, not a medical service.",
@@ -148,7 +148,7 @@
    "s4n": "베팅 앱 고르기",
    "s4": "‘앱 고르기’를 누르고 Apple 목록에서 앱을 찾아 체크한 뒤 ‘완료’를 눌러요. 카테고리를 통째로 고르면 스코어 앱도 막힐 수 있으니 하나씩 골라 주세요.",
    "s5n": "Safari를 닫았다가 다시 열기",
-   "s5": "이미 열려 있던 페이지는 Safari를 다시 열 때까지 남아 있을 수 있어요.",
+   "s5": "이미 열려 있던 페이지는 Safari를 다시 열 때까지 남아 있을 수 있어요. Safari 비공개 탭에서도 차단한 베팅 사이트는 정상적으로 막혀요.",
    "s6n": "믿는 사람과 스크린 타임 잠그기",
    "s6": "iOS 27에서는 ‘설정 > 스크린 타임 > 암호 및 관리 > 스크린 타임 설정 잠그기’로 가요. 내가 모르는 암호를 상대가 넣게 해 주세요.",
    "g_limit": "모든 걸 막아 주는 앱은 없어요. iPhone 설정에서 Stanch의 스크린 타임 허용을 끌 수 있고, iOS 버전에 따라 암호 없이도 꺼질 수 있어요. 그래도 베팅하기 전에 생각할 시간을 벌어 줘요.",
@@ -171,9 +171,9 @@
    "c_cta": "Stanch로 이 돈 지키기",
    "c_err": "0보다 큰 숫자를 적어 주세요.",
    "p_h2": "무엇을 할 수 있나요?",
-   "p_basic": "기본 기능: 베팅 사이트 45곳, 앱 1개, 60초 멈춤, 공식 상담 전화, 지킨 돈과 기록, 기록 파일 저장.",
-   "p_pro": "Stanch Pro: 앱 50개까지, 사이트 5곳 추가, 끄기 전 24시간 기다리기, 경기일 차단, 믿는 사람이 정하는 암호, 위젯.",
-   "p_price": "미국 App Store 기준 월 $9.99, 연 $49.99(둘 다 7일 체험), 평생 $99.99예요. 월간과 연간은 해지할 때까지 자동으로 갱신돼요. 나라마다 금액이 다르고, 결제하기 전에 앱에서 보여 드려요.",
+   "p_basic": "차단 및 방어: 베팅 사이트 45곳(Safari 비공개 탭 포함), 베팅 앱 50개까지, 원하는 사이트 5곳 추가, 끄기 전 24시간 기다리기, 경기일 자동 차단.",
+   "p_pro": "멈춤과 기록: 60초 멈춤, 6개국 공식 상담 전화, 지킨 돈과 베팅 기록, 로컬 백업 파일, 믿는 사람이 정하는 4자리 암호, 홈·잠금 화면 위젯.",
+   "p_price": "위 기능은 모두 Stanch에 기본으로 열려 있어요. 가입, 결제 장벽, 광고가 없어요.",
    "h_h2": "지금 이야기할 사람이 필요하다면",
    "h": "한국도박문제예방치유원 1336으로 전화하세요. 매일 09:00~22:00에 받아요. 지금 위험하다면 가까운 긴급 번호로 바로 전화하세요.",
    "foot": "Stanch는 성인이 스스로 조절하도록 돕는 도구이고, 의료 서비스가 아니에요.",
@@ -198,7 +198,7 @@
    "s4n": "賭けアプリを選ぶ",
    "s4": "「アプリを選ぶ」を押し、Appleの一覧で探してチェックを入れ、「完了」を押します。カテゴリごと選ぶとスコアアプリも使えなくなることがあるため、ひとつずつ選んでください。",
    "s5n": "Safariを閉じて開き直す",
-   "s5": "すでに開いていたページは、Safariを開き直すまで残ることがあります。",
+   "s5": "すでに開いていたページは、Safariを開き直すまで残ることがあります。プライベートブラウズのタブでも、ブロックした賭けサイトは開けません。",
    "s6n": "信頼できる人とスクリーンタイムをロックする",
    "s6": "iOS 27では「設定 > スクリーンタイム > パスコードと管理 > スクリーンタイム設定をロック」を開きます。自分が知らないパスコードを相手に入れてもらいましょう。",
    "g_limit": "すべてを防げるアプリはありません。iPhoneの設定でStanchの許可をオフにでき、iOSのバージョンによってはパスコードなしでもオフになります。それでも、賭ける前に考える時間ができます。",
@@ -221,9 +221,9 @@
    "c_cta": "Stanchでこのお金を守る",
    "c_err": "0より大きい数字を入力してください。",
    "p_h2": "できること",
-   "p_basic": "基本機能：賭けサイト45件、アプリ1つ、60秒ストップ、公的・公式の相談窓口、守ったお金と記録、記録ファイルの保存。",
-   "p_pro": "Stanch Pro：アプリ50個まで、サイトをさらに5件、オフにする前の24時間の待ち時間、試合の日のブロック、信頼できる人が決める番号、ウィジェット。",
-   "p_price": "米国のApp Storeでは月$9.99、年$49.99（どちらも7日間の体験付き）、買い切り$99.99です。月間と年間は解約するまで自動で更新されます。価格は国によって異なり、購入前にアプリで確認できます。",
+   "p_basic": "ブロックと制限：賭けサイト45件（Safariのプライベートタブも含む）、賭けアプリ50個まで、追加サイト5件、オフにする前の24時間の待ち時間、試合の日の自動ブロック。",
+   "p_pro": "ストップと記録：60秒ストップ、6か国の公的・公式相談窓口、守ったお金と記録、ローカルバックアップ、信頼できる人が決める4桁の番号、ホーム・ロック画面ウィジェット。",
+   "p_price": "上記の機能はすべてStanchに含まれています。登録・課金壁・広告はありません。",
    "h_h2": "今すぐだれかと話したいとき",
    "h": "ギャンブル依存症予防回復支援センターのサポートコール 0120-683-705（24時間365日）に電話できます。今すぐ危険がある時は、お住まいの地域の緊急番号に電話してください。",
    "foot": "Stanchは大人が自分で管理するためのツールで、医療サービスではありません。",
@@ -248,7 +248,7 @@
    "s4n": "Elige tu app de apuestas",
    "s4": "Toca Elegir una app, búscala en la lista de Apple, márcala y toca OK. Elige apps sueltas: una categoría entera puede bloquear también tus apps de resultados.",
    "s5n": "Cierra Safari y vuelve a abrirlo",
-   "s5": "Las páginas que ya estaban abiertas pueden seguir en pantalla hasta que reinicies Safari.",
+   "s5": "Las páginas que ya estaban abiertas pueden seguir en pantalla hasta que reinicies Safari. Las webs bloqueadas también se bloquean en pestañas de navegación privada.",
    "s6n": "Bloquea Tiempo de uso con alguien de confianza",
    "s6": "En iOS 27, abre Ajustes > Tiempo de uso > Código y gestión > Bloquear ajustes de “Tiempo de uso”. Deja que la otra persona ponga un código que tú no sepas.",
    "g_limit": "Ninguna app lo bloquea todo. Aún puedes quitar el permiso de Stanch en Ajustes y, en algunas versiones de iOS, sin el código. La idea es darte tiempo antes de apostar.",
@@ -271,9 +271,9 @@
    "c_cta": "Quédate este dinero con Stanch",
    "c_err": "Escribe un número mayor que 0.",
    "p_h2": "Qué incluye",
-   "p_basic": "En la app básica: 45 webs de apuestas, 1 app, la pausa de 60 s, las líneas de ayuda oficiales, tu dinero protegido, tus registros y la copia.",
-   "p_pro": "Con Stanch Pro: hasta 50 apps, 5 webs más, 24 horas de espera antes de desactivar, bloqueo en días de partido, un código que guarda alguien de confianza y widgets.",
-   "p_price": "Precios del App Store de EE. UU.: 9,99 $ al mes o 49,99 $ al año, ambos con 7 días de prueba, o 99,99 $ una sola vez. Los planes mensual y anual se renuevan hasta que canceles. El precio cambia según el país y aparece en la app antes de comprar.",
+   "p_basic": "Bloqueo y control: 45 webs de apuestas (también en pestañas privadas de Safari), hasta 50 apps, 5 webs adicionales, espera opcional de 24 horas antes de desactivar y bloqueo en días de partido.",
+   "p_pro": "Pausa y seguimiento: pausa de 60 s, líneas de ayuda oficiales de 6 países, dinero protegido, registros, copia local, código de 4 cifras con alguien de confianza y widgets.",
+   "p_price": "Todas estas funciones están incluidas en Stanch, sin cuenta, sin muro de pago y sin anuncios.",
    "h_h2": "Habla con alguien ahora",
    "h": "En España puedes llamar a FEJAR, 900 200 225. Si corres peligro ahora, llama al número de emergencias de tu zona.",
    "foot": "Stanch es una herramienta de autocontrol para adultos, no un servicio médico.",
@@ -298,7 +298,7 @@
    "s4n": "Deine Wett-App auswählen",
    "s4": "Tippe auf „App auswählen“, such die App in Apples Liste, setz den Haken und tippe auf „Fertig“. Wähle einzelne Apps. Eine ganze Kategorie sperrt vielleicht auch Ergebnis-Apps.",
    "s5n": "Safari schließen und neu öffnen",
-   "s5": "Seiten, die schon offen waren, können sichtbar bleiben, bis Safari neu startet.",
+   "s5": "Seiten, die schon offen waren, können sichtbar bleiben, bis Safari neu startet. Gesperrte Wettseiten werden auch in privaten Tabs blockiert.",
    "s6n": "Bildschirmzeit mit einer Vertrauensperson sperren",
    "s6": "Öffne in iOS 27 Einstellungen > Bildschirmzeit > Code & Verwaltung > Einstellungen für Bildschirmzeit sperren. Lass die andere Person einen Code eingeben, den du nicht kennst.",
    "g_limit": "Keine App sperrt alles. Du kannst Stanch den Zugriff in den iPhone-Einstellungen entziehen, in manchen iOS-Versionen auch ohne Code. Es geht darum, dir vor der Wette Zeit zu geben.",
@@ -321,9 +321,9 @@
    "c_cta": "Dieses Geld mit Stanch behalten",
    "c_err": "Gib eine Zahl über 0 ein.",
    "p_h2": "Das ist drin",
-   "p_basic": "In der Basis-App: 45 Wettseiten, 1 App, die 60-Sek.-Pause, offizielle Hilfe-Nummern, dein geschütztes Geld, deine Einträge und das Backup.",
-   "p_pro": "Mit Stanch Pro: bis zu 50 Apps, 5 weitere Seiten, 24 Stunden Wartezeit vor dem Abschalten, Schutz am Spieltag, ein Code bei deiner Vertrauensperson und Widgets.",
-   "p_price": "Preise im US-App-Store: 9,99 $ im Monat oder 49,99 $ im Jahr, jeweils mit 7 Tagen Testzeit, oder einmalig 99,99 $. Monats- und Jahresabo verlängern sich, bis du kündigst. Preise unterscheiden sich je nach Land und stehen vor dem Kauf in der App.",
+   "p_basic": "Sperre & Schutz: 45 Wettseiten (auch in privaten Safari-Tabs), bis zu 50 Apps, 5 eigene Seiten, optionale 24 Stunden Wartezeit vor dem Abschalten und automatischer Schutz am Spieltag.",
+   "p_pro": "Pause & Verlauf: 60-Sek.-Pause, offizielle Hilfe-Nummern in 6 Ländern, geschütztes Geld, Einträge, lokales Backup, 4-stelliger Code bei einer Vertrauensperson und Widgets.",
+   "p_price": "Alle oben genannten Funktionen sind in Stanch enthalten – ohne Konto, ohne Bezahlschranke und ohne Werbung.",
    "h_h2": "Jetzt mit jemandem reden",
    "h": "Check dein Spiel erreichst du unter 0800 1 37 27 00. Mo–Do 10–22 Uhr, Fr–So 10–18 Uhr, außer am 24. und 31. Dezember. Akut in Gefahr? Ruf sofort den Notruf an.",
    "foot": "Stanch ist ein Werkzeug zur Selbstkontrolle für Erwachsene, kein medizinischer Dienst.",
@@ -348,7 +348,7 @@
    "s4n": "選擇你的下注 App",
    "s4": "點「選擇 App」，在 Apple 的清單找到它，勾選後點「完成」。請一個一個選，選整個類別可能連比分 App 也會被封鎖。",
    "s5n": "關掉 Safari 再重新打開",
-   "s5": "原本就開著的頁面，可能要等 Safari 重新打開才會被封鎖。",
+   "s5": "原本就開著的頁面，可能要等 Safari 重新打開才會被封鎖。在 Safari 私密瀏覽分頁中，被封鎖的下注網站同樣會被擋下。",
    "s6n": "和信任的人一起鎖定「螢幕使用時間」",
    "s6": "在 iOS 27 前往「設定 > 螢幕使用時間 > 密碼與管理 > 鎖定螢幕使用時間設定」，請對方輸入一組你不知道的密碼。",
    "g_limit": "沒有 App 能擋下一切。你還是可以在 iPhone 的「設定」取消 Stanch 的允許，有些 iOS 版本甚至不需要密碼。它的用處，是在下注前幫你爭取時間。",
@@ -371,9 +371,9 @@
    "c_cta": "用 Stanch 守住這筆錢",
    "c_err": "請輸入大於 0 的數字。",
    "p_h2": "可以做什麼",
-   "p_basic": "基本功能：45 個下注網站、1 個 App、60 秒暫停、官方求助專線、守住的錢和紀錄、備份檔。",
-   "p_pro": "Stanch Pro：最多 50 個 App、再加 5 個網站、關閉前等待 24 小時、比賽日防護、由信任的人設定的密碼，還有小工具。",
-   "p_price": "美國 App Store 價格為每月 $9.99 或每年 $49.99（都附 7 天試用），或一次付清 $99.99。每月和每年方案會自動續訂，直到取消。各地價格不同，購買前會在 App 內顯示。",
+   "p_basic": "封鎖與防護：45 個下注網站（包含 Safari 私密瀏覽分頁）、最多 50 個 App、自訂 5 個網站、關閉前等待 24 小時，以及比賽日自動防護。",
+   "p_pro": "暫停與紀錄：60 秒暫停、6 個地區官方求助專線、守住的錢與紀錄、本機備份檔、由信任的人設定的 4 位數密碼，以及主畫面與鎖定畫面小工具。",
+   "p_price": "以上所有功能都已包含在 Stanch 內，免帳號、沒有付費牆，也沒有廣告。",
    "h_h2": "現在就想找人聊聊",
    "h": "在台灣可撥打衛生福利部 1925 安心專線（全年 24 小時）。如果現在有危險，請立刻撥打當地的緊急電話。",
    "foot": "Stanch 是幫助成人自我控制的工具，不是醫療服務。",
@@ -389,12 +389,11 @@
    "local": "## What stays on your iPhone\n\nYour answers, weekly amount, savings, bet and urge records, blocked sites, chosen apps, schedules and the name and number of a trusted person are stored on your iPhone, inside the app and its private App Group.",
    "none": "## What we collect\n\nNothing. We run no server that receives data from the app. There is no account, no advertising, no analytics service and no tracking.",
    "keep": "## Copies you control\n\nIf you back up your iPhone to iCloud or a computer, the backup may include Stanch data. If you save a backup file or send a message from the app, you choose where it goes. A backup file contains your betting records, so keep it private. The 4-digit code (stored in scrambled form) and the 24-hour waiting time are kept in the iPhone Keychain and may remain there after you delete the app.",
-   "buy": "## Purchases\n\nApple processes all payments. The app checks your purchase through Apple's StoreKit. We do not receive your card number or your name from a purchase.",
    "contact": "## When you contact us\n\nIf you email us, we receive your address and your message and use them only to reply. Calls, texts and chats with a helpline are handled by that organization under its own policy.",
    "site": "## This website\n\nThe calculator runs in your browser. What you type is not sent or saved. The site is hosted on Google Firebase Hosting, which may process technical data such as your IP address to deliver and protect the site. We set no advertising or analytics cookies.",
    "control": "## Your control\n\nYou can delete your records in the app under Settings > Delete everything. While a 24-hour wait or a 4-digit code is on, this is paused so it cannot be used to skip the wait. You can remove Screen Time access at any time in iPhone Settings. Blocking then stops.",
    "adult": "## Adults\n\nStanch is meant for adults who want to limit their own betting. It is not a parental control or monitoring app.",
-   "med": "## Not a medical service\n\nStanch is a self-control and spending-awareness tool. It is not a medical service and does not replace professional support. In the US, the National Problem Gambling Helpline is 1-800-MY-RESET (1-800-697-3738), by call or text, or at ncpgambling.org/chat. Helplines open in the app without a subscription.",
+   "med": "## Not a medical service\n\nStanch is a self-control and spending-awareness tool. It is not a medical service and does not replace professional support. In the US, the National Problem Gambling Helpline is 1-800-MY-RESET (1-800-697-3738), by call or text, or at ncpgambling.org/chat. Helplines open directly in the app.",
    "mail": "## Contact\n\nwhchoi000@gmail.com"
   },
   "ko": {
@@ -404,12 +403,11 @@
    "local": "## iPhone에 남는 정보\n\n답변, 일주일 금액, 지킨 돈, 베팅과 충동 기록, 막은 사이트, 고른 앱, 정해 둔 시간, 믿는 사람의 이름과 전화번호는 내 iPhone의 앱과 앱 전용 저장 공간(App Group)에 저장돼요.",
    "none": "## 저희가 모으는 정보\n\n없어요. 앱의 정보를 받는 서버를 운영하지 않아요. 가입, 광고, 분석 서비스, 추적도 없어요.",
    "keep": "## 직접 관리하는 사본\n\niPhone을 iCloud나 컴퓨터에 백업하면 Stanch의 정보가 함께 들어갈 수 있어요. 기록 파일을 저장하거나 앱에서 문자를 보낼 때는 어디로 보낼지 직접 정해요. 기록 파일에는 베팅 기록이 들어 있으니 남이 못 보는 곳에 보관하세요. 4자리 암호(알아볼 수 없게 바꾼 값)와 24시간 기다리기 시각은 iPhone 키체인에 저장되고, 앱을 지운 뒤에도 남아 있을 수 있어요.",
-   "buy": "## 구매\n\n결제는 모두 Apple이 처리해요. 앱은 Apple의 StoreKit으로 구매 여부만 확인해요. 카드 번호나 구매자 이름은 저희에게 오지 않아요.",
    "contact": "## 문의할 때\n\n이메일을 보내면 주소와 내용을 받고, 답장하는 데만 써요. 상담 전화, 문자, 채팅은 해당 기관이 그 기관의 방침에 따라 처리해요.",
    "site": "## 이 웹사이트\n\n계산기는 브라우저 안에서만 움직여요. 적은 내용은 보내거나 저장하지 않아요. 사이트는 Google Firebase Hosting에서 운영하고, 사이트를 보여 주고 보호하기 위해 IP 주소 같은 기술 정보가 처리될 수 있어요. 광고나 분석용 쿠키는 쓰지 않아요.",
    "control": "## 직접 관리하기\n\n앱의 ‘설정 > 모두 지우기’에서 기록을 지울 수 있어요. 24시간 기다리기나 4자리 암호가 켜져 있는 동안에는, 기다리기를 건너뛰는 데 쓰이지 않도록 잠시 막혀 있어요. iPhone 설정에서 스크린 타임 허용을 언제든 끌 수 있고, 그러면 차단도 멈춰요.",
    "adult": "## 이용 대상\n\nStanch는 자신의 베팅을 줄이고 싶은 성인을 위한 앱이에요. 자녀 관리나 감시용 앱이 아니에요.",
-   "med": "## 의료 서비스가 아니에요\n\nStanch는 스스로 조절하고 지출을 알아보도록 돕는 도구예요. 의료 서비스가 아니고, 전문가의 도움을 대신하지 않아요. 한국도박문제예방치유원 1336은 매일 09:00~22:00에 전화를 받아요. 앱의 상담 전화 연결은 구독하지 않아도 쓸 수 있어요.",
+   "med": "## 의료 서비스가 아니에요\n\nStanch는 스스로 조절하고 지출을 알아보도록 돕는 도구예요. 의료 서비스가 아니고, 전문가의 도움을 대신하지 않아요. 한국도박문제예방치유원 1336은 매일 09:00~22:00에 전화를 받아요. 앱의 상담 전화 연결은 언제든 바로 열 수 있어요.",
    "mail": "## 문의\n\nwhchoi000@gmail.com"
   },
   "ja": {
@@ -419,12 +417,11 @@
    "local": "## iPhoneの中に残る情報\n\n回答、1週間の金額、守ったお金、賭けや衝動の記録、ブロックしたサイト、選んだアプリ、時間の設定、信頼できる人の名前と電話番号は、iPhoneの中のアプリと専用の保存領域（App Group）に保存されます。",
    "none": "## 私たちが集める情報\n\nありません。アプリの情報を受け取るサーバーは運営していません。アカウント、広告、分析サービス、追跡もありません。",
    "keep": "## ご自分で管理するコピー\n\niPhoneをiCloudやコンピュータにバックアップすると、Stanchの情報が含まれることがあります。記録ファイルの保存やメッセージの送信では、送り先をご自分で選びます。記録ファイルには賭けの記録が入っているため、人に見られない場所に保管してください。4桁の番号（読めない形に変換した値）と24時間の待ち時間はiPhoneのキーチェーンに保存され、アプリを削除したあとも残ることがあります。",
-   "buy": "## 購入\n\n支払いはすべてAppleが処理します。アプリはAppleのStoreKitで購入状況を確認します。カード番号や購入者の名前が私たちに届くことはありません。",
    "contact": "## お問い合わせ\n\nメールをいただいた場合、アドレスと内容を受け取り、返信のためだけに使います。相談窓口への電話、メッセージ、チャットは、各機関がそれぞれの方針に従って扱います。",
    "site": "## このWebサイト\n\n計算はブラウザの中だけで行われます。入力内容は送信も保存もしません。サイトはGoogle Firebase Hostingで運営しており、表示と保護のためにIPアドレスなどの技術情報が処理されることがあります。広告や分析のためのCookieは使いません。",
    "control": "## ご自分での管理\n\nアプリの「設定 > すべて削除」で記録を削除できます。24時間の待ち時間や4桁の番号がオンの間は、待ち時間を飛ばすために使われないよう、一時的に使えなくなります。スクリーンタイムの許可はiPhoneの設定でいつでもオフにでき、その場合はブロックも止まります。",
    "adult": "## 対象\n\nStanchは、自分の賭けを減らしたい大人のためのアプリです。子どもの管理や監視のためのアプリではありません。",
-   "med": "## 医療サービスではありません\n\nStanchは自己管理と支出の把握を助けるツールです。医療サービスではなく、専門家による支援の代わりにはなりません。ギャンブル依存症予防回復支援センターのサポートコールは0120-683-705（24時間365日）です。アプリの相談窓口は、購入しなくても使えます。",
+   "med": "## 医療サービスではありません\n\nStanchは自己管理と支出の把握を助けるツールです。医療サービスではなく、専門家による支援の代わりにはなりません。ギャンブル依存症予防回復支援センターのサポートコールは0120-683-705（24時間365日）です。アプリの相談窓口はいつでも開けます。",
    "mail": "## お問い合わせ先\n\nwhchoi000@gmail.com"
   },
   "es": {
@@ -434,12 +431,11 @@
    "local": "## Lo que se queda en tu iPhone\n\nTus respuestas, tu gasto semanal, el dinero protegido, los registros de apuestas e impulsos, las webs bloqueadas, las apps elegidas, los horarios y el nombre y teléfono de tu persona de confianza se guardan en tu iPhone, dentro de la app y de su espacio privado (App Group).",
    "none": "## Lo que recogemos\n\nNada. No tenemos ningún servidor que reciba datos de la app. No hay cuenta, publicidad, servicio de análisis ni seguimiento.",
    "keep": "## Copias que controlas tú\n\nSi haces una copia de seguridad del iPhone en iCloud o en un ordenador, puede incluir datos de Stanch. Si guardas una copia de tus registros o envías un mensaje desde la app, tú eliges el destino. La copia contiene tus registros de apuestas, así que guárdala en un lugar privado. El código de 4 cifras (guardado en forma ilegible) y la espera de 24 horas se guardan en el llavero del iPhone y pueden seguir ahí después de borrar la app.",
-   "buy": "## Compras\n\nApple procesa todos los pagos. La app comprueba tu compra con StoreKit de Apple. No recibimos tu número de tarjeta ni tu nombre.",
    "contact": "## Cuando nos escribes\n\nSi nos envías un correo, recibimos tu dirección y tu mensaje, y los usamos solo para responder. Las llamadas, los mensajes y los chats con una línea de ayuda los gestiona esa organización según su propia política.",
    "site": "## Este sitio web\n\nLa calculadora funciona en tu navegador. Lo que escribes no se envía ni se guarda. El sitio está alojado en Google Firebase Hosting, que puede tratar datos técnicos como tu dirección IP para mostrarlo y protegerlo. No usamos cookies de publicidad ni de análisis.",
    "control": "## Tú decides\n\nPuedes borrar tus registros en la app, en Ajustes > Borrar todo. Mientras haya una espera de 24 horas o un código de 4 cifras activo, esta opción queda en pausa para que no sirva para saltarse la espera. Puedes quitar el permiso de Tiempo de uso cuando quieras en los Ajustes del iPhone. En ese caso, el bloqueo se detiene.",
    "adult": "## Para adultos\n\nStanch es para adultos que quieren limitar sus propias apuestas. No es una app de control parental ni de vigilancia.",
-   "med": "## No es un servicio médico\n\nStanch es una herramienta de autocontrol y de conciencia del gasto. No es un servicio médico ni sustituye el apoyo profesional. En España puedes llamar a FEJAR, 900 200 225. Las líneas de ayuda están disponibles en la app sin suscripción.",
+   "med": "## No es un servicio médico\n\nStanch es una herramienta de autocontrol y de conciencia del gasto. No es un servicio médico ni sustituye el apoyo profesional. En España puedes llamar a FEJAR, 900 200 225. Las líneas de ayuda están abiertas directamente en la app.",
    "mail": "## Contacto\n\nwhchoi000@gmail.com"
   },
   "de": {
@@ -449,12 +445,11 @@
    "local": "## Was auf deinem iPhone bleibt\n\nDeine Antworten, dein Wochenbetrag, das geschützte Geld, Einträge zu Wetten und Drang, gesperrte Seiten, gewählte Apps, Zeiten sowie Name und Nummer deiner Vertrauensperson werden auf deinem iPhone gespeichert, in der App und ihrem privaten Speicherbereich (App Group).",
    "none": "## Was wir erheben\n\nNichts. Wir betreiben keinen Server, der Daten aus der App empfängt. Es gibt kein Konto, keine Werbung, keinen Analysedienst und kein Tracking.",
    "keep": "## Kopien, die du selbst verwaltest\n\nWenn du dein iPhone in iCloud oder auf einem Computer sicherst, können Stanch-Daten enthalten sein. Wenn du eine Backup-Datei speicherst oder aus der App eine Nachricht sendest, bestimmst du das Ziel. Die Backup-Datei enthält deine Wetteinträge, bewahr sie also privat auf. Der 4-stellige Code (in unlesbarer Form) und die 24-Stunden-Wartezeit liegen im Schlüsselbund des iPhone und können dort auch nach dem Löschen der App bleiben.",
-   "buy": "## Käufe\n\nApple wickelt alle Zahlungen ab. Die App prüft deinen Kauf über Apples StoreKit. Wir erhalten weder deine Kartennummer noch deinen Namen.",
    "contact": "## Wenn du uns schreibst\n\nSchreibst du uns eine E-Mail, erhalten wir deine Adresse und deine Nachricht und nutzen sie nur für die Antwort. Anrufe, Nachrichten und Chats mit einer Hilfe-Nummer verarbeitet die jeweilige Organisation nach ihren eigenen Regeln.",
    "site": "## Diese Website\n\nDer Rechner läuft in deinem Browser. Deine Eingaben werden weder gesendet noch gespeichert. Die Website liegt bei Google Firebase Hosting. Dort können technische Daten wie deine IP-Adresse verarbeitet werden, um die Seite auszuliefern und zu schützen. Wir setzen keine Werbe- oder Analyse-Cookies.",
    "control": "## Deine Kontrolle\n\nDu kannst deine Einträge in der App unter Optionen > Alles löschen entfernen. Solange eine 24-Stunden-Wartezeit oder ein 4-stelliger Code aktiv ist, ist das gesperrt, damit sich die Wartezeit so nicht umgehen lässt. Den Zugriff auf die Bildschirmzeit kannst du jederzeit in den iPhone-Einstellungen entziehen. Dann endet auch die Sperre.",
    "adult": "## Für Erwachsene\n\nStanch richtet sich an Erwachsene, die ihr eigenes Wetten begrenzen möchten. Es ist keine Kindersicherung und keine Überwachungs-App.",
-   "med": "## Kein medizinischer Dienst\n\nStanch hilft bei der Selbstkontrolle und macht Ausgaben sichtbar. Es ist kein medizinischer Dienst und ersetzt keine professionelle Hilfe. Check dein Spiel erreichst du unter 0800 1 37 27 00. Die Hilfe-Nummern sind in der App ohne Abo verfügbar.",
+   "med": "## Kein medizinischer Dienst\n\nStanch hilft bei der Selbstkontrolle und macht Ausgaben sichtbar. Es ist kein medizinischer Dienst und ersetzt keine professionelle Hilfe. Check dein Spiel erreichst du unter 0800 1 37 27 00. Die Hilfe-Nummern lassen sich in der App direkt öffnen.",
    "mail": "## Kontakt\n\nwhchoi000@gmail.com"
   },
   "zh-Hant": {
@@ -464,12 +459,11 @@
    "local": "## 留在 iPhone 裡的資料\n\n你的回答、每週金額、守住的錢、下注與衝動紀錄、封鎖的網站、選擇的 App、時段設定，以及你信任的人的姓名和電話，都存在你的 iPhone，也就是 App 和它專用的儲存空間（App Group）裡。",
    "none": "## 我們蒐集的資料\n\n沒有。我們沒有接收 App 資料的伺服器，也沒有帳號、廣告、分析服務或追蹤。",
    "keep": "## 由你管理的副本\n\n如果把 iPhone 備份到 iCloud 或電腦，備份可能包含 Stanch 的資料。儲存備份檔或從 App 傳送訊息時，要送到哪裡由你決定。備份檔包含下注紀錄，請存放在私人的地方。4 位數密碼（以無法讀取的形式保存）和 24 小時等待時間存在 iPhone 的鑰匙圈，刪除 App 後可能仍會保留。",
-   "buy": "## 購買\n\n所有付款都由 Apple 處理。App 透過 Apple 的 StoreKit 確認購買狀態。我們不會收到你的卡號或姓名。",
    "contact": "## 與我們聯絡時\n\n如果你寄電子郵件給我們，我們會收到你的地址和內容，並只用來回覆。與求助專線的通話、簡訊和聊天，由各機構依照自己的政策處理。",
    "site": "## 這個網站\n\n計算工具只在你的瀏覽器裡執行。你輸入的內容不會傳送，也不會儲存。網站由 Google Firebase Hosting 代管，為了顯示和保護網站，可能會處理 IP 位址等技術資料。我們不使用廣告或分析 Cookie。",
    "control": "## 由你決定\n\n你可以在 App 的「設定 > 全部刪除」刪除紀錄。在 24 小時等待或 4 位數密碼開啟期間，這個功能會暫停，避免被用來跳過等待。你隨時可以在 iPhone 的「設定」取消「螢幕使用時間」的允許，封鎖也會隨之停止。",
    "adult": "## 適用對象\n\nStanch 適合想減少自己下注的成人。它不是家長監護或監控 App。",
-   "med": "## 不是醫療服務\n\nStanch 是幫助自我控制、看清花費的工具，不是醫療服務，也不能取代專業協助。在台灣可撥打衛生福利部 1925 安心專線（全年 24 小時）。App 內的求助專線不用訂閱就能使用。",
+   "med": "## 不是醫療服務\n\nStanch 是幫助自我控制、看清花費的工具，不是醫療服務，也不能取代專業協助。在台灣可撥打衛生福利部 1925 安心專線（全年 24 小時）。App 內的求助專線隨時都能直接使用。",
    "mail": "## 聯絡我們\n\nwhchoi000@gmail.com"
   }
  },
@@ -479,7 +473,7 @@
    "items": [
     {
      "h": "A betting site still opens",
-     "p": "Close Safari completely and open it again. Then check in Stanch that the shield is on and that Screen Time access is allowed. The list has 45 sites, so a site outside the list will open. With Pro you can add 5 more."
+     "p": "Close Safari completely and open it again. Then check in Stanch that the shield is on and that Screen Time access is allowed. The default list has 45 sites, and you can add up to 5 more sites in Stanch."
     },
     {
      "h": "A score or news app got blocked",
@@ -487,15 +481,15 @@
     },
     {
      "h": "I want to turn the shield off",
-     "p": "In the basic app it turns off right away. With Pro there is a 24-hour wait. When it ends, confirm within one hour. Otherwise the shield stays on."
+     "p": "You can turn the shield off right away, or turn on the optional 24-hour wait. When a 24-hour wait ends, confirm within one hour. Otherwise the shield stays on."
     },
     {
      "h": "We forgot the 4-digit code",
      "p": "Tap Forgot the code? in Stanch. After 24 hours you have one hour to remove the code."
     },
     {
-     "h": "Cancel or restore a purchase",
-     "p": "Cancel in iPhone Settings > your name > Subscriptions, at least 24 hours before the trial or period ends. Deleting the app does not cancel it. To get Pro back on another iPhone, tap Restore Purchases. Refunds are handled by Apple at reportaproblem.apple.com."
+     "h": "Does blocking work in Safari Private Browsing?",
+     "p": "Safari Private Browsing tabs can still be opened, and the betting sites you block in Stanch are blocked inside Private Browsing tabs too."
     },
     {
      "h": "I need help right now",
@@ -508,7 +502,7 @@
    "items": [
     {
      "h": "베팅 사이트가 아직 열려요",
-     "p": "Safari를 완전히 닫았다가 다시 열어 주세요. 그다음 Stanch에서 차단이 켜져 있고 스크린 타임이 허용돼 있는지 확인해요. 목록은 45곳이라 목록에 없는 사이트는 열려요. Pro에서는 5곳을 더 넣을 수 있어요."
+     "p": "Safari를 완전히 닫았다가 다시 열어 주세요. 그다음 Stanch에서 차단이 켜져 있고 스크린 타임이 허용돼 있는지 확인해요. 기본 목록은 45곳이고, Stanch에서 원하는 사이트 5곳을 더 넣을 수 있어요."
     },
     {
      "h": "스코어나 뉴스 앱이 막혔어요",
@@ -516,15 +510,15 @@
     },
     {
      "h": "차단을 끄고 싶어요",
-     "p": "기본 기능에서는 바로 꺼져요. Pro에서는 24시간을 기다린 뒤 1시간 안에 확인해야 꺼지고, 그냥 두면 계속 막아요."
+     "p": "차단은 바로 끌 수도 있고, 선택 기능인 24시간 기다리기를 켜 둘 수도 있어요. 24시간 기다리기를 켠 경우 시간이 끝난 뒤 1시간 안에 확인해야 꺼지고, 그냥 두면 계속 막아요."
     },
     {
      "h": "4자리 암호를 잊었어요",
      "p": "Stanch에서 암호를 잊었다고 누르면 24시간 뒤 1시간 동안 암호를 지울 수 있어요."
     },
     {
-     "h": "구독을 해지하거나 구매를 복원하고 싶어요",
-     "p": "체험이나 이용 기간이 끝나기 24시간 전까지 iPhone ‘설정 > 내 이름 > 구독’에서 해지해요. 앱을 지워도 구독은 해지되지 않아요. 다른 iPhone에서는 ‘구매 복원’을 눌러요. 환불은 Apple의 reportaproblem.apple.com에서 신청해요."
+     "h": "Safari 비공개 탭에서도 차단이 되나요?",
+     "p": "Safari 비공개 탭 자체는 열 수 있지만, 비공개 탭 안에서도 Stanch로 막은 베팅 사이트가 정상적으로 차단돼요."
     },
     {
      "h": "지금 도움이 필요해요",
@@ -537,7 +531,7 @@
    "items": [
     {
      "h": "賭けサイトがまだ開く",
-     "p": "Safariを完全に閉じて開き直してください。次に、Stanchでブロックがオンになっていること、スクリーンタイムが許可されていることを確認します。一覧は45件なので、載っていないサイトは開きます。Proではさらに5件追加できます。"
+     "p": "Safariを完全に閉じて開き直してください。次に、Stanchでブロックがオンになっていること、スクリーンタイムが許可されていることを確認します。初期一覧は45件で、Stanch内でさらに5件まで追加できます。"
     },
     {
      "h": "スコアやニュースのアプリがブロックされた",
@@ -545,15 +539,15 @@
     },
     {
      "h": "ブロックをオフにしたい",
-     "p": "基本機能ではすぐにオフになります。Proでは24時間待ったあと、1時間以内に確認するとオフになります。何もしなければブロックが続きます。"
+     "p": "ブロックはすぐにオフにでき、任意の24時間の待ち時間をオンにすることもできます。待ち時間をオンにした場合は、24時間後に1時間以内で確認するとオフになり、何もしなければブロックが続きます。"
     },
     {
      "h": "4桁の番号を忘れた",
      "p": "Stanchで番号を忘れた場合の案内を押すと、24時間後から1時間の間に番号を消せます。"
     },
     {
-     "h": "解約や購入の復元",
-     "p": "体験や期間が終わる24時間前までに、iPhoneの「設定 > 自分の名前 > サブスクリプション」で解約します。アプリを削除しても解約にはなりません。別のiPhoneでは「購入を復元」を押してください。返金はAppleのreportaproblem.apple.comで申請します。"
+     "h": "Safariのプライベートブラウズでもブロックされますか？",
+     "p": "Safariのプライベートタブ自体は開けますが、そのタブ内でもStanchでブロックした賭けサイトは開けません。"
     },
     {
      "h": "今すぐ助けが必要",
@@ -566,7 +560,7 @@
    "items": [
     {
      "h": "Una web de apuestas sigue abriéndose",
-     "p": "Cierra Safari por completo y vuelve a abrirlo. Después comprueba en Stanch que el bloqueo está activo y que Tiempo de uso tiene permiso. La lista tiene 45 webs; las que no están en ella se abrirán. Con Pro puedes añadir 5 más."
+     "p": "Cierra Safari por completo y vuelve a abrirlo. Después comprueba en Stanch que el bloqueo está activo y que Tiempo de uso tiene permiso. La lista incluye 45 webs y puedes añadir hasta 5 más en Stanch."
     },
     {
      "h": "Se ha bloqueado una app de resultados o noticias",
@@ -574,15 +568,15 @@
     },
     {
      "h": "Quiero desactivar el bloqueo",
-     "p": "En la app básica se desactiva al momento. Con Pro hay 24 horas de espera y luego una hora para confirmarlo. Si no, el bloqueo sigue activo."
+     "p": "Puedes desactivar el bloqueo al momento o activar la espera opcional de 24 horas. Cuando termina la espera de 24 horas, tienes una hora para confirmarlo; si no, el bloqueo sigue activo."
     },
     {
      "h": "Hemos olvidado el código de 4 cifras",
      "p": "En Stanch, toca la opción de código olvidado. Pasadas 24 horas, tienes una hora para quitarlo."
     },
     {
-     "h": "Cancelar o restaurar una compra",
-     "p": "Cancela en Ajustes del iPhone > tu nombre > Suscripciones, al menos 24 horas antes de que acabe la prueba o el periodo. Borrar la app no cancela la suscripción. En otro iPhone, toca Restaurar compras. Los reembolsos los gestiona Apple en reportaproblem.apple.com."
+     "h": "¿Funciona el bloqueo en la navegación privada de Safari?",
+     "p": "Las pestañas de navegación privada de Safari siguen pudiendo abrirse, pero las webs de apuestas bloqueadas en Stanch también se bloquean dentro de ellas."
     },
     {
      "h": "Necesito ayuda ahora",
@@ -595,7 +589,7 @@
    "items": [
     {
      "h": "Eine Wettseite geht noch auf",
-     "p": "Schließ Safari komplett und öffne es neu. Prüf dann in Stanch, ob der Schutz an ist und der Zugriff auf die Bildschirmzeit erlaubt ist. Auf der Liste stehen 45 Seiten, andere Seiten gehen weiter auf. Mit Pro kannst du 5 weitere hinzufügen."
+     "p": "Schließ Safari komplett und öffne es neu. Prüf dann in Stanch, ob der Schutz an ist und der Zugriff auf die Bildschirmzeit erlaubt ist. Auf der Liste stehen 45 Seiten, und du kannst in Stanch bis zu 5 weitere hinzufügen."
     },
     {
      "h": "Eine Ergebnis- oder News-App ist gesperrt",
@@ -603,15 +597,15 @@
     },
     {
      "h": "Ich will den Schutz ausschalten",
-     "p": "In der Basis-App geht er sofort aus. Mit Pro wartest du 24 Stunden und bestätigst dann innerhalb einer Stunde. Sonst bleibt der Schutz an."
+     "p": "Du kannst den Schutz sofort ausschalten oder die optionale 24-Stunden-Wartezeit aktivieren. Ist sie aktiv, wartest du 24 Stunden und bestätigst innerhalb einer Stunde; sonst bleibt der Schutz an."
     },
     {
      "h": "Wir haben den 4-stelligen Code vergessen",
      "p": "Tippe in Stanch auf die Option für den vergessenen Code. Nach 24 Stunden hast du eine Stunde, um ihn zu entfernen."
     },
     {
-     "h": "Kauf kündigen oder wiederherstellen",
-     "p": "Kündige in den iPhone-Einstellungen > dein Name > Abonnements, mindestens 24 Stunden vor Ende der Testzeit oder Laufzeit. Das Löschen der App kündigt das Abo nicht. Auf einem anderen iPhone tippst du auf „Käufe wiederherstellen“. Erstattungen bearbeitet Apple unter reportaproblem.apple.com."
+     "h": "Funktioniert die Sperre auch im privaten Modus von Safari?",
+     "p": "Private Tabs in Safari lassen sich weiter öffnen, aber die über Stanch gesperrten Wettseiten werden auch in privaten Tabs blockiert."
     },
     {
      "h": "Ich brauche jetzt Hilfe",
@@ -624,7 +618,7 @@
    "items": [
     {
      "h": "下注網站還是打得開",
-     "p": "請完全關掉 Safari 再重新打開，然後在 Stanch 確認防護已開啟，而且已允許「螢幕使用時間」。清單有 45 個網站，不在清單上的網站仍然打得開。使用 Pro 可以再加 5 個。"
+     "p": "請完全關掉 Safari 再重新打開，然後在 Stanch 確認防護已開啟，而且已允許「螢幕使用時間」。預設清單有 45 個網站，你也可以在 Stanch 內再加入最多 5 個自訂網站。"
     },
     {
      "h": "比分或新聞 App 被封鎖了",
@@ -632,15 +626,15 @@
     },
     {
      "h": "我想關閉防護",
-     "p": "基本功能會馬上關閉。使用 Pro 要先等 24 小時，再於 1 小時內確認。如果沒有確認，防護會繼續開著。"
+     "p": "你可以立即關閉防護，或開啟可選的 24 小時等待。開啟等待後，必須在 24 小時結束後的 1 小時內確認；如果沒有確認，防護會繼續開著。"
     },
     {
      "h": "忘記 4 位數密碼",
      "p": "在 Stanch 點忘記密碼的選項，24 小時後會有 1 小時可以移除密碼。"
     },
     {
-     "h": "取消訂閱或恢復購買",
-     "p": "請在試用或本期結束至少 24 小時前，到 iPhone「設定 > 你的姓名 > 訂閱項目」取消。刪除 App 不會取消訂閱。換 iPhone 時，請點「恢復購買」。退款由 Apple 在 reportaproblem.apple.com 處理。"
+     "h": "Safari 私密瀏覽分頁也會封鎖嗎？",
+     "p": "Safari 的私密瀏覽分頁本身仍可開啟，但在私密分頁內，透過 Stanch 封鎖的下注網站同樣會被阻擋。"
     },
     {
      "h": "我現在就需要幫助",
@@ -672,48 +666,11 @@
       "name": "DevLuce",
       "url": "https://devluce-studio.web.app/"
      },
-     "offers": [
-      {
-       "@type": "Offer",
-       "name": "Stanch",
-       "price": "0",
-       "priceCurrency": "USD"
-      },
-      {
-       "@type": "Offer",
-       "name": "Stanch Pro Monthly",
-       "price": "9.99",
-       "priceCurrency": "USD",
-       "category": "subscription",
-       "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "price": "9.99",
-        "priceCurrency": "USD",
-        "billingDuration": 1,
-        "unitCode": "MON"
-       }
-      },
-      {
-       "@type": "Offer",
-       "name": "Stanch Pro Yearly",
-       "price": "49.99",
-       "priceCurrency": "USD",
-       "category": "subscription",
-       "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "price": "49.99",
-        "priceCurrency": "USD",
-        "billingDuration": 1,
-        "unitCode": "ANN"
-       }
-      },
-      {
-       "@type": "Offer",
-       "name": "Stanch Pro Lifetime",
-       "price": "99.99",
-       "priceCurrency": "USD"
-      }
-     ]
+     "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+     }
     },
     {
      "@type": "HowTo",
@@ -761,7 +718,7 @@
        "@type": "HowToStep",
        "position": 5,
        "name": "Close Safari and open it again",
-       "text": "Pages that were already open can stay on screen until Safari restarts.",
+       "text": "Pages that were already open can stay on screen until Safari restarts. Blocked betting sites are blocked in Private Browsing tabs too.",
        "url": "https://devluce-studio.web.app/stanch/#step-5"
       },
       {
@@ -797,48 +754,11 @@
       "name": "DevLuce",
       "url": "https://devluce-studio.web.app/"
      },
-     "offers": [
-      {
-       "@type": "Offer",
-       "name": "Stanch",
-       "price": "0",
-       "priceCurrency": "USD"
-      },
-      {
-       "@type": "Offer",
-       "name": "Stanch Pro Monthly",
-       "price": "9.99",
-       "priceCurrency": "USD",
-       "category": "subscription",
-       "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "price": "9.99",
-        "priceCurrency": "USD",
-        "billingDuration": 1,
-        "unitCode": "MON"
-       }
-      },
-      {
-       "@type": "Offer",
-       "name": "Stanch Pro Yearly",
-       "price": "49.99",
-       "priceCurrency": "USD",
-       "category": "subscription",
-       "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "price": "49.99",
-        "priceCurrency": "USD",
-        "billingDuration": 1,
-        "unitCode": "ANN"
-       }
-      },
-      {
-       "@type": "Offer",
-       "name": "Stanch Pro Lifetime",
-       "price": "99.99",
-       "priceCurrency": "USD"
-      }
-     ]
+     "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+     }
     },
     {
      "@type": "HowTo",
@@ -886,7 +806,7 @@
        "@type": "HowToStep",
        "position": 5,
        "name": "Safari를 닫았다가 다시 열기",
-       "text": "이미 열려 있던 페이지는 Safari를 다시 열 때까지 남아 있을 수 있어요.",
+       "text": "이미 열려 있던 페이지는 Safari를 다시 열 때까지 남아 있을 수 있어요. Safari 비공개 탭에서도 차단한 베팅 사이트는 정상적으로 막혀요.",
        "url": "https://devluce-studio.web.app/stanch/ko/#step-5"
       },
       {
@@ -922,48 +842,11 @@
       "name": "DevLuce",
       "url": "https://devluce-studio.web.app/"
      },
-     "offers": [
-      {
-       "@type": "Offer",
-       "name": "Stanch",
-       "price": "0",
-       "priceCurrency": "USD"
-      },
-      {
-       "@type": "Offer",
-       "name": "Stanch Pro Monthly",
-       "price": "9.99",
-       "priceCurrency": "USD",
-       "category": "subscription",
-       "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "price": "9.99",
-        "priceCurrency": "USD",
-        "billingDuration": 1,
-        "unitCode": "MON"
-       }
-      },
-      {
-       "@type": "Offer",
-       "name": "Stanch Pro Yearly",
-       "price": "49.99",
-       "priceCurrency": "USD",
-       "category": "subscription",
-       "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "price": "49.99",
-        "priceCurrency": "USD",
-        "billingDuration": 1,
-        "unitCode": "ANN"
-       }
-      },
-      {
-       "@type": "Offer",
-       "name": "Stanch Pro Lifetime",
-       "price": "99.99",
-       "priceCurrency": "USD"
-      }
-     ]
+     "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+     }
     },
     {
      "@type": "HowTo",
@@ -1011,7 +894,7 @@
        "@type": "HowToStep",
        "position": 5,
        "name": "Safariを閉じて開き直す",
-       "text": "すでに開いていたページは、Safariを開き直すまで残ることがあります。",
+       "text": "すでに開いていたページは、Safariを開き直すまで残ることがあります。プライベートブラウズのタブでも、ブロックした賭けサイトは開けません。",
        "url": "https://devluce-studio.web.app/stanch/ja/#step-5"
       },
       {
@@ -1047,48 +930,11 @@
       "name": "DevLuce",
       "url": "https://devluce-studio.web.app/"
      },
-     "offers": [
-      {
-       "@type": "Offer",
-       "name": "Stanch",
-       "price": "0",
-       "priceCurrency": "USD"
-      },
-      {
-       "@type": "Offer",
-       "name": "Stanch Pro Monthly",
-       "price": "9.99",
-       "priceCurrency": "USD",
-       "category": "subscription",
-       "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "price": "9.99",
-        "priceCurrency": "USD",
-        "billingDuration": 1,
-        "unitCode": "MON"
-       }
-      },
-      {
-       "@type": "Offer",
-       "name": "Stanch Pro Yearly",
-       "price": "49.99",
-       "priceCurrency": "USD",
-       "category": "subscription",
-       "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "price": "49.99",
-        "priceCurrency": "USD",
-        "billingDuration": 1,
-        "unitCode": "ANN"
-       }
-      },
-      {
-       "@type": "Offer",
-       "name": "Stanch Pro Lifetime",
-       "price": "99.99",
-       "priceCurrency": "USD"
-      }
-     ]
+     "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+     }
     },
     {
      "@type": "HowTo",
@@ -1136,7 +982,7 @@
        "@type": "HowToStep",
        "position": 5,
        "name": "Cierra Safari y vuelve a abrirlo",
-       "text": "Las páginas que ya estaban abiertas pueden seguir en pantalla hasta que reinicies Safari.",
+       "text": "Las páginas que ya estaban abiertas pueden seguir en pantalla hasta que reinicies Safari. Las webs bloqueadas también se bloquean en pestañas de navegación privada.",
        "url": "https://devluce-studio.web.app/stanch/es/#step-5"
       },
       {
@@ -1172,48 +1018,11 @@
       "name": "DevLuce",
       "url": "https://devluce-studio.web.app/"
      },
-     "offers": [
-      {
-       "@type": "Offer",
-       "name": "Stanch",
-       "price": "0",
-       "priceCurrency": "USD"
-      },
-      {
-       "@type": "Offer",
-       "name": "Stanch Pro Monthly",
-       "price": "9.99",
-       "priceCurrency": "USD",
-       "category": "subscription",
-       "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "price": "9.99",
-        "priceCurrency": "USD",
-        "billingDuration": 1,
-        "unitCode": "MON"
-       }
-      },
-      {
-       "@type": "Offer",
-       "name": "Stanch Pro Yearly",
-       "price": "49.99",
-       "priceCurrency": "USD",
-       "category": "subscription",
-       "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "price": "49.99",
-        "priceCurrency": "USD",
-        "billingDuration": 1,
-        "unitCode": "ANN"
-       }
-      },
-      {
-       "@type": "Offer",
-       "name": "Stanch Pro Lifetime",
-       "price": "99.99",
-       "priceCurrency": "USD"
-      }
-     ]
+     "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+     }
     },
     {
      "@type": "HowTo",
@@ -1261,7 +1070,7 @@
        "@type": "HowToStep",
        "position": 5,
        "name": "Safari schließen und neu öffnen",
-       "text": "Seiten, die schon offen waren, können sichtbar bleiben, bis Safari neu startet.",
+       "text": "Seiten, die schon offen waren, können sichtbar bleiben, bis Safari neu startet. Gesperrte Wettseiten werden auch in privaten Tabs blockiert.",
        "url": "https://devluce-studio.web.app/stanch/de/#step-5"
       },
       {
@@ -1297,48 +1106,11 @@
       "name": "DevLuce",
       "url": "https://devluce-studio.web.app/"
      },
-     "offers": [
-      {
-       "@type": "Offer",
-       "name": "Stanch",
-       "price": "0",
-       "priceCurrency": "USD"
-      },
-      {
-       "@type": "Offer",
-       "name": "Stanch Pro Monthly",
-       "price": "9.99",
-       "priceCurrency": "USD",
-       "category": "subscription",
-       "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "price": "9.99",
-        "priceCurrency": "USD",
-        "billingDuration": 1,
-        "unitCode": "MON"
-       }
-      },
-      {
-       "@type": "Offer",
-       "name": "Stanch Pro Yearly",
-       "price": "49.99",
-       "priceCurrency": "USD",
-       "category": "subscription",
-       "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "price": "49.99",
-        "priceCurrency": "USD",
-        "billingDuration": 1,
-        "unitCode": "ANN"
-       }
-      },
-      {
-       "@type": "Offer",
-       "name": "Stanch Pro Lifetime",
-       "price": "99.99",
-       "priceCurrency": "USD"
-      }
-     ]
+     "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+     }
     },
     {
      "@type": "HowTo",
@@ -1386,7 +1158,7 @@
        "@type": "HowToStep",
        "position": 5,
        "name": "關掉 Safari 再重新打開",
-       "text": "原本就開著的頁面，可能要等 Safari 重新打開才會被封鎖。",
+       "text": "原本就開著的頁面，可能要等 Safari 重新打開才會被封鎖。在 Safari 私密瀏覽分頁中，被封鎖的下注網站同樣會被擋下。",
        "url": "https://devluce-studio.web.app/stanch/zh-hant/#step-5"
       },
       {

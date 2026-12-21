@@ -81,7 +81,6 @@ export const APP_V3_META = {
     operatingSystem: "iOS 17.0+",
     catGroup: "utilities",
     hasTool: true,
-    noOffers: true,
     noExternalFonts: true,
     wideWorkbench: true,
     workbenchTheme: "dark",

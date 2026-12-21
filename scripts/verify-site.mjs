@@ -101,6 +101,7 @@ const STANCH_521_RE = /\b(?:Gamban|BetBlocker|GamBlock|Bet\s+Breaker|Cashed\s+Ou
 const STANCH_OVERCLAIM_RE = /(unbypass|can.?t be bypassed|impossible to bypass|100%\s+block|절대\s*우회\s*불가|완벽\s*차단|完全に防|unmöglich|imposible|萬無一失)/i;
 const STANCH_ANDROID_RE = /(\bAndroid\b|Google\s+Play|안드로이드)/i;
 const STANCH_ANALYTICS_RE = /studio-analytics\.js/i;
+const STANCH_PAID_RE = /(9\.99|49\.99|99\.99|\bStoreKit\b|7-day\s+trial|7일\s*체험|7日間|7\s+días|7\s+Tagen|7\s*天試用|サブスクリプション|suscripci[oó]n|Abonnements?|\bAbo\b|訂閱|購読)/i;
 const STUDIO_PROMO_COPY_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|免費|구독\s*없음|엔지니어링\s*원칙|공예|정직한|만듦새|#principles)/i;
 const XSS_RE = /innerHTML|outerHTML|insertAdjacentHTML|document\.write/i;
 
@@ -248,12 +249,15 @@ for (const f of textFiles) {
   if (rel.startsWith("stanch/") && INVOPDF_EXT_FONT_RE.test(content)) {
     errors.push(`Forbidden external CDN font reference on Stanch page ${rel}`);
   }
+  if (rel.startsWith("stanch/") && STANCH_PAID_RE.test(content)) {
+    errors.push(`Forbidden paid/subscription/trial copy found on open Stanch v1.0 page ${rel}`);
+  }
   if (SIX_LANG_PAGE_SET.has(rel) && STUDIO_PROMO_COPY_RE.test(content)) {
     errors.push(`Forbidden promo/principles copy found in firebase-hosting/public/${rel}`);
   }
-  // Free-tier apps (24 apps) and Studio Hub keep strict zero-IAP/Pro policy;
-  // Floor2D, InvoPDF & Stanch are SOP v4.0 paid/IAP flagships (Data Not Collected).
-  if (!rel.startsWith("floor2d/") && !rel.startsWith("invopdf/") && !rel.startsWith("stanch/")) {
+  // Free-tier apps (25 apps including Stanch v1.0) and Studio Hub keep strict zero-IAP/Pro policy;
+  // Floor2D & InvoPDF are SOP v4.0 paid/IAP flagships (Data Not Collected + /terms/).
+  if (!rel.startsWith("floor2d/") && !rel.startsWith("invopdf/")) {
     if (GLOBAL_IAP_RE.test(content)) {
       errors.push(`Forbidden IAP/subscription/paid/premium phrase found in firebase-hosting/public/${rel}`);
     }
