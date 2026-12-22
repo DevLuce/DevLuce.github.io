@@ -62,5 +62,18 @@
         "52:81:DF:0F:86:21:D5:5B:C4:28:A2:F0:0C:DB:66:C8:59:FC:9B:D8:97:EC:65:A0:88:43:2E:02:6E:6B:B8:7E"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.devluce.numdraft",
+      "sha256_cert_fingerprints": [
+        "70:8B:03:DB:93:1A:86:53:3A:DF:C3:19:B4:73:22:70:62:58:96:EA:C7:C9:AF:23:D4:29:A0:04:7A:14:5A:9B",
+        "D7:BA:19:11:A8:83:ED:F7:64:3D:10:CD:78:BB:80:C5:7F:EA:0B:D8:7E:9B:80:EF:7F:82:EF:8C:7A:A1:93:FE",
+        "5F:0D:E8:12:6A:C5:12:F4:F8:19:E1:01:C6:49:63:D0:D5:62:32:2D:39:26:74:0B:48:C1:59:7E:0C:3C:A0:C1",
+        "52:61:C2:55:78:98:A7:86:BC:8C:35:D5:BC:1E:7B:32:E6:EE:5B:48:0D:19:76:A3:4B:E7:71:4D:E8:B1:07:43"
+      ]
+    }
   }
 ]

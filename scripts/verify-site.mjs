@@ -898,6 +898,7 @@ const DEEPLINK_APPS = [
   { slug: "glazesort", pkg: "com.devluce.glazesort", appId: "79Q32HWWTW.com.devluce.glazesort" },
   { slug: "ricoflux", pkg: "com.devluce.ricoflux", appId: "79Q32HWWTW.com.devluce.ricoflux" },
 ];
+const ANDROID_ONLY_ASSETLINKS_PKGS = ["com.devluce.numdraft"];
 const SHA256_COLON_RE = /^([0-9A-F]{2}:){31}[0-9A-F]{2}$/;
 
 // 8-1. assetlinks.json validation
@@ -948,6 +949,11 @@ if (!fs.existsSync(assetlinksPath)) {
       for (const app of DEEPLINK_APPS) {
         if (!seenPkgs.has(app.pkg)) {
           errors.push(`assetlinks.json missing required package: ${app.pkg}`);
+        }
+      }
+      for (const pkg of ANDROID_ONLY_ASSETLINKS_PKGS) {
+        if (!seenPkgs.has(pkg)) {
+          errors.push(`assetlinks.json missing required Android-only package: ${pkg}`);
         }
       }
     }

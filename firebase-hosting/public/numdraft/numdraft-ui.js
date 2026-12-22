@@ -56,7 +56,7 @@
       cardPctLabel: "EST. PERCENTILE",
       cardPaceLabel: "AVG PACE / QUESTION",
       cardBreakdown: "5-CATEGORY ACCURACY & PACE",
-      cardInvite: "Try today's free 2-min check with finger scratchpad",
+      cardInvite: "Try today's 2-min check with finger scratchpad",
       cardFooter: "devluce-studio.web.app/numdraft",
     },
     ko: {
@@ -105,7 +105,7 @@
       cardPctLabel: "추정 백분위",
       cardPaceLabel: "문항당 평균 속도",
       cardBreakdown: "5대 핵심 영역 정오표 & 소요 시간",
-      cardInvite: "무계정 2분 무료 수리 진단 & 손가락 계산 연습장",
+      cardInvite: "무계정 2분 수리 진단 · 손가락 계산 연습장",
       cardFooter: "devluce-studio.web.app/numdraft",
     },
     ja: {
@@ -154,7 +154,7 @@
       cardPctLabel: "推定パーセンタイル",
       cardPaceLabel: "1問あたり平均時間",
       cardBreakdown: "5分野 正誤＆ペース内訳",
-      cardInvite: "登録不要・2分無料診断＆画面手書き計算メモ",
+      cardInvite: "登録不要・2分診断＆画面手書き計算メモ",
       cardFooter: "devluce-studio.web.app/numdraft",
     },
     es: {
@@ -203,7 +203,7 @@
       cardPctLabel: "PERCENTIL EST.",
       cardPaceLabel: "RITMO MEDIO / PREG.",
       cardBreakdown: "PRECISIÓN Y RITMO EN 5 ÁREAS",
-      cardInvite: "Test gratuito de 2 min con borrador táctil en pantalla",
+      cardInvite: "Test rápido de 2 min con borrador táctil en pantalla",
       cardFooter: "devluce-studio.web.app/numdraft",
     },
     de: {
@@ -252,7 +252,7 @@
       cardPctLabel: "SCHÄTZ-PERZENTIL",
       cardPaceLabel: "TEMPO PRO FRAGE",
       cardBreakdown: "5 BEREICHE · GENAUIGKEIT & TEMPO",
-      cardInvite: "Gratis 2-Min-Check mit Finger-Schmierzettel im Browser",
+      cardInvite: "2-Min-Check mit Finger-Schmierzettel im Browser",
       cardFooter: "devluce-studio.web.app/numdraft",
     },
     "zh-hant": {
@@ -301,7 +301,7 @@
       cardPctLabel: "預估百分位",
       cardPaceLabel: "單題平均耗時",
       cardBreakdown: "5 大核心題型正確率與配速",
-      cardInvite: "免註冊 2 分鐘免費線上診斷與螢幕手寫草稿紙",
+      cardInvite: "免註冊 2 分鐘線上診斷與螢幕手寫草稿紙",
       cardFooter: "devluce-studio.web.app/numdraft",
     },
   };

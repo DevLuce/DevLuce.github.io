@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Privacy Policy — NumDraft (Offline Numerical Aptitude)</title>
-  <meta name="description" content="NumDraft keeps drill history, weakness heatmaps, and backups 100% on-device with zero accounts, zero paywalls, and G-rated AdMob, UMP &amp; ATT." />
+  <title>Privacy Policy — NumDraft</title>
+  <meta name="description" content="NumDraft stores drill history, mistake queues, and JSON backups in local SQLite, with transparent Google AdMob (G) and Firebase Analytics notices." />
   <meta name="theme-color" content="#F3F6F9" />
   <link rel="canonical" href="https://devluce-studio.web.app/numdraft/privacy/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/numdraft/privacy/" />
@@ -54,40 +54,40 @@
       <article class="section">
         <h1>NumDraft Privacy Policy</h1>
         <p class="lead">
-          NumDraft (<code>com.devluce.numdraft</code>) operates 100% locally on your device with zero account registration, zero phone numbers, zero cloud servers, and zero paywalls.
+          NumDraft (<code>com.devluce.numdraft</code>) stores your drill history, automatic mistake review queue, scratchpad strokes, JSON backups, and app settings exclusively in on-device local SQLite storage with no user accounts or developer servers. Advertising delivery (Google AdMob, General Audiences G rating) and anonymous usage statistics (Firebase Analytics) are transmitted through Google SDKs over encrypted HTTPS connections.
         </p>
         <div class="meta-line">
-          <span>Effective Date: December 7, 2026</span>
-          <span>&middot;</span>
+          <span>Updated: December 22, 2026</span>
+          <span>·</span>
           <span>Developer: DevLuce Studio</span>
-          <span>&middot;</span>
-          <span>100% On-Device Local Storage</span>
+          <span>·</span>
+          <span>App ID: <code>com.devluce.numdraft</code></span>
         </div>
 
         <div class="callout callout--teal">
-          <strong>Zero Server Uploads &amp; Zero Spam Pledge:</strong> Your drill history, 10-topic weakness heatmap, automatic mistake review queue, scratchpad drawings, JSON backups, and 2-minute browser diagnostic sessions on <code>devluce-studio.web.app/numdraft/</code> stay strictly on your device. NumDraft never asks for your name, email, or phone number, and is 100% free ($0) for all ages (4+/G).
+          <strong>Local Study Storage vs. Google SDK HTTPS Telemetry:</strong> Your drill history, 10-topic weakness heatmap, automatic mistake review queue, scratchpad strokes, JSON backups, settings, and 2-minute browser check sessions on <code>devluce-studio.web.app/numdraft/</code> stay strictly in on-device local SQLite (or browser memory) and are never uploaded to DevLuce Studio servers. Separate from your local study data, Google AdMob (General Audiences, G) and Firebase Analytics SDKs transmit limited advertising and anonymous diagnostic signals to Google over encrypted HTTPS as detailed in Sections 3 and 4.
         </div>
 
         <div class="prose">
           <h2>1. Minimal Device Permissions (Zero Accounts, Phone, Camera, Mic, or Location)</h2>
-          <p>NumDraft requests zero invasive background permissions and requires zero sign-in:</p>
+          <p>NumDraft requires no sign-in and requests no invasive background permissions:</p>
           <ul>
-            <li><strong>Photo Library Save (Optional):</strong> Requested only when you explicitly choose to save a 9:16 Swiss Score Card PNG to your photo gallery.</li>
+            <li><strong>Photo Library Save (Optional, Write-Only):</strong> Requested only when you explicitly choose to save a 9:16 Swiss Score Card PNG to your photo gallery. NumDraft never reads your existing photos.</li>
             <li><strong>Zero Restricted Permissions:</strong> NumDraft never requests account login, phone number, email address, camera, microphone, GPS/location, contacts, push notifications, or cloud sync permissions.</li>
           </ul>
 
-          <h2>2. Local Persistence &amp; Free JSON Backup</h2>
-          <p>All session scores, per-question pacing records, Daily 10-Question calendar stamps, mistake review items, and theme settings are stored locally in on-device SQLite storage. You can export or restore your local progress anytime via free JSON backup, or erase it by clearing app data or uninstalling.</p>
+          <h2>2. On-Device Local SQLite Storage and JSON Backup</h2>
+          <p>All session scores, per-question pacing records, Daily 10-Question calendar stamps, automatic mistake review queue items, scratchpad strokes, and theme preferences are stored exclusively in on-device local SQLite storage. You can export or restore your local study progress anytime via local JSON backup, or erase it by clearing app data or uninstalling.</p>
 
-          <h2>3. Family-Safe Advertising (AdMob G-Rated, UMP &amp; ATT)</h2>
-          <p>NumDraft is 100% free ($0) and supported transparently by Google AdMob configured strictly for General Audiences (<code>MaxAdContentRating.G</code>). Active drill desks, scratchpad overlays, result cards, and settings display zero banner ads and zero mid-drill forced interruptions; advertising is limited to isolated quiet banners on the Weakness Heatmap/Daily and 10-Formula Codex screens, spaced cooldown breaks only after finishing a complete drill set, and 3 optional voluntary rewards (full-set 3-step formula explanation packs after 3 free daily explanations, targeted 10-question weakness drills, and 20-question pace reports or daily retries—with free offline fallback).</p>
-          <p>Where required by regional regulations (including EEA, UK, and Switzerland), NumDraft requests consent via Google UMP (User Messaging Platform) before ad requests. On iOS, App Tracking Transparency (ATT) lets you choose whether to allow personalized ads, and you can review your preference anytime in NumDraft Settings.</p>
+          <h2>3. Family-Safe Advertising (Google AdMob G-Rated and UMP Consent)</h2>
+          <p>NumDraft displays advertising via Google AdMob configured strictly for General Audiences (<code>MaxAdContentRating.G</code>). Active drill desks, scratchpad overlays, score cards, and settings display zero banners and zero mid-drill interruptions; advertising is limited to isolated quiet banners on the Weakness Heatmap/Daily and 10-Formula Codex screens, spaced cooldown breaks only after finishing a complete drill set, and 3 optional voluntary rewards (full-set 3-step formula explanation packs, targeted 10-question weakness drills, and 20-question pace reports or daily retries, with offline fallback when unavailable).</p>
+          <p>To deliver, frequency-cap, and measure ads, the Google Mobile Ads (AdMob) SDK may collect and transmit over encrypted HTTPS connections device advertising identifiers (such as Android Advertising ID), coarse IP-based location, ad interaction data, and basic diagnostic telemetry under <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a>. Where required by regional regulations (including EEA, UK, Switzerland, and applicable US states), NumDraft requests consent via Google UMP (User Messaging Platform) before ad requests, and you can review or update your privacy preference anytime in NumDraft Settings.</p>
 
-          <h2>4. Zero-PII Analytics &amp; Independent Tool Notice</h2>
-          <p>NumDraft uses Firebase Analytics solely for anonymous stability and learning flow diagnostics (such as drill completion health and ad load reliability). No personal identifiers are ever collected. NumDraft is an independent quantitative, logical, and data-interpretation practice tool not affiliated with or endorsed by any testing organization or employer.</p>
+          <h2>4. Anonymous Usage Statistics (Firebase Analytics) and Independent Tool Notice</h2>
+          <p>NumDraft uses Google Analytics for Firebase to measure anonymous app stability, performance, and learning-flow diagnostics (such as drill completion health, crash diagnostics, and ad load reliability). This telemetry is transmitted over encrypted HTTPS and is not linked to your personal identity. No names, email addresses, phone numbers, scratchpad drawings, or local JSON backups are ever collected. NumDraft is an independent quantitative, logical, and data-interpretation practice tool not affiliated with or endorsed by any testing organization or employer.</p>
 
           <h2>5. Contact</h2>
-          <p>For privacy questions, email <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a> or visit our <a href="/numdraft/support/">Help &amp; Support</a> page.</p>
+          <p>For privacy or data questions, email <a href="mailto:devluce.studio@gmail.com">devluce.studio@gmail.com</a> or visit our <a href="/numdraft/support/">Help and Support</a> page.</p>
         </div>
       </article>
     </div>
@@ -115,8 +115,8 @@
         </nav>
       </div>
       <div class="site-footer__copy">
-        <span>&copy; 2026 DevLuce Studio. All rights reserved.</span>
-        <span>Contact: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+        <span>© 2026 DevLuce Studio. All rights reserved.</span>
+        <span>Contact: <a href="mailto:devluce.studio@gmail.com">devluce.studio@gmail.com</a></span>
       </div>
     </div>
   </footer>

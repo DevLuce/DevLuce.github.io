@@ -316,6 +316,7 @@ export const APP_V3_META = {
     isDark: false,
     bentoSpan: "6",
     status: "testflight",
+    supportEmail: "devluce.studio@gmail.com",
   },
   akefuda: {
     name: "AkeFuda",

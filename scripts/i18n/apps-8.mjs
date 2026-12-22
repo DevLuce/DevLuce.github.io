@@ -31,7 +31,7 @@ const ND_DATA = {
     navDemo: "2-Min Web Check",
     themeAria: "Toggle Crisp Drafting Vellum light or Midnight Blueprint dark theme",
     badges: [
-      "Coming Soon · TestFlight · 6 Languages",
+      "Preparing for Release · 6 Languages",
       "1-Tap Finger Scratchpad · 35% Ghost Ink",
       "Offline · Local SQLite",
     ],
@@ -51,7 +51,7 @@ const ND_DATA = {
     geoQ: "What is NumDraft?",
     geoBody: "NumDraft (com.devluce.numdraft) is an offline numerical reasoning, quantitative logic, and data interpretation aptitude trainer for iOS and Android. Designed with clean Swiss millimeter drafting geometry, NumDraft uses a deterministic mulberry32 mathematical engine across 10 core exam categories and 32 parametric variants to generate endless verified questions with zero typos, 4 realistic trap choices, and 3-step formula explanations. Its signature 1-tap translucent Tracing Scratchpad lets learners write equations directly over word problems and 4×3 data tables with 3 ink colors and 35% ghost-ink persistence after closing. Paired with a 60-second precision pace bar, Daily 10-Question Seed Challenges, a 10-topic weakness heatmap, an automatic mistake review queue, and 9:16 score cards, NumDraft runs completely offline with local storage and zero mid-drill ads.",
     bridgeCopy: "5-question check complete! Continue in NumDraft for endless 10-category × 32-variant drills, Daily 10-Question Seeds, 10-topic Weakness Heatmaps, Auto Mistake Queue, and the 10-Formula Codex, running offline on device.",
-    ctaSupport: "TestFlight & Support",
+    ctaSupport: "Release Info & Support",
     featH2: "1-Tap Finger Scratchpad, 0% Typo Math Engine & 60s Precision Pace Ruler",
     feats: [
       ["01 / TRACING SCRATCHPAD", "Draw Directly Over Tables & Keep 35% Ghost Ink", "Tap once to open a smooth translucent drafting overlay right over any word problem or 4×3 table. Write with Graphite, Prussian Blue, or Signal Orange—when you tap Done, your work stays subtly visible at 35% ghost ink so you can pick ①–⑤ immediately."],
@@ -60,7 +60,7 @@ const ND_DATA = {
       ["04 / DAILY SEEDS & 9:16 CARDS", "Daily 10-Question Global Seed · 10-Formula Codex", "Challenge the global Daily 10-Question mulberry32 seed with a monthly stamp calendar, review mental math shortcuts in the 10-Formula Codex, switch between Drafting Light & Blueprint Dark themes, and export 1080×1920 9:16 score cards."],
     ],
     honestH2: "Zero Account · Zero Mid-Drill Ads · offline Independent Trainer",
-    honestBody: "NumDraft is offline ($0) with zero accounts, zero phone numbers, and for all ages (4+/G). Active drill desks, scratchpad overlays, score cards, and settings display zero banners and zero mid-drill interruptions. Supported transparently by G-rated Google AdMob banners isolated only to the Stats/Daily and 10-Formula Codex screens, spaced breaks after complete sets, and 3 voluntary rewards (extra full-set 3-step explanation packs, targeted 10-question weakness drills, and 20-question pace reports or daily retries—with offline fallback). NumDraft is an independent practice tool not affiliated with or endorsed by any testing organization or employer.",
+    honestBody: "NumDraft is an offline trainer with zero accounts, zero phone numbers, and for all ages (4+/G). Active drill desks, scratchpad overlays, score cards, and settings display zero banners and zero mid-drill interruptions. Supported transparently by G-rated Google AdMob banners isolated only to the Stats/Daily and 10-Formula Codex screens, spaced breaks after complete sets, and 3 voluntary rewards (extra full-set 3-step explanation packs, targeted 10-question weakness drills, and 20-question pace reports or daily retries—with offline fallback). NumDraft is an independent practice tool not affiliated with or endorsed by any testing organization or employer.",
     footerTag: "Swiss Millimeter Drafting Numerical Aptitude Trainer · 1-Tap Finger Scratchpad · Offline.",
   },
   ko: {
@@ -73,7 +73,7 @@ const ND_DATA = {
     navDemo: "2분 진단",
     themeAria: "스위스 제도지 라이트 / 야간 청사진 다크 테마 전환",
     badges: [
-      "출시 예정 · TestFlight · 6개 언어",
+      "출시 준비 중 · 6개 언어",
       "1탭 손가락 연습장 · 35% 고스트 잉크",
       "오프라인 · 로컬 SQLite",
     ],
@@ -93,7 +93,7 @@ const ND_DATA = {
     geoQ: "NumDraft(넘드래프트)란 무엇인가요?",
     geoBody: "NumDraft(com.devluce.numdraft)는 회원가입, 전화번호 입력, 오프라인으로 이용하는 수리·추리·자료해석 적성검사 무한 드릴 앱(iOS·Android)입니다. 스위스 밀리미터 제도지 인터페이스 위에 10대 출제 유형×32종 변형의 결정론 mulberry32 수학 엔진을 탑재해 오타 0%의 검산 완료 문항과 함정 보기 4개, 3단 공식 해설을 무한 생성합니다. 문제와 4×3 자료표 바로 위에 손가락으로 식을 쓰고 닫은 뒤에도 35% 고스트 잉크로 확인할 수 있는 1탭 반투명 계산 연습장, 60초 눈금자 페이스 바, 매일 동일 시드 10문항 챌린지, 10유형 약점 히트맵, 자동 오답 복습 큐, 10대 공식 도감, 9:16 성적표 저장을 제공하며 풀이 중 배너·강제 광고 0회를 유지합니다.",
     bridgeCopy: "2분 5문항 진단 완료! NumDraft 앱에서 회원가입·10유형×32변형 무한 드릴, 매일 10문항 챌린지, 10유형 약점 히트맵, 자동 오답 복습 큐, 10대 공식 도감을 오프라인으로 이어가세요.",
-    ctaSupport: "TestFlight & 고객지원",
+    ctaSupport: "출시 안내 & 고객지원",
     featH2: "1탭 손가락 계산 연습장 · 오타 0% 수학 엔진 · 60초 정밀 눈금자",
     feats: [
       ["01 / 반투명 손가락 연습장", "자료표 위 1초 필기 & 35% 고스트 잉크 잔류", "상단 연습장 버튼을 한 번 누르면 문제와 4×3 수치 표 바로 위에 3색 펜(그래파이트·프러시안 블루·시그널 오렌지) 트레이싱 레이어가 열립니다. 완료로 닫아도 필기가 35%로 남아 계산 결과를 보며 ①~⑤를 즉시 탭할 수 있습니다."],
@@ -102,7 +102,7 @@ const ND_DATA = {
       ["04 / 데일리 10문항 & 9:16 성적표", "매일 글로벌 동일 시드 · 10대 공식 도감 · 로컬 백업", "매일 동일 mulberry32 시드 10문항 챌린지(월간 스탬프 캘린더), 10초 단축 암산 공식 도감, 제도지 라이트/청사진 다크 2테마, 1080×1920 9:16 스위스 모의 성적표 PNG 저장과 JSON 백업을 지원합니다."],
     ],
     honestH2: "무계정 · 풀이 중 광고 0회 · 독립 수험 훈련 도구 선언",
-    honestBody: "NumDraft는 회원가입·전화번호·오프라인($0)로 이용하는 전체 이용가(4+/G) 오프라인 앱입니다. 문제 풀이 데스크, 손가락 연습장, 성적표, 설정 화면에는 배너와 풀이 중 강제 광고가 전혀 노출되지 않습니다(0회). 약점 히트맵/데일리 및 10대 공식 도감 하단 격리 배너(G등급 AdMob), 전체 세트 완주 후 쿨다운 전환, 자발적 선택 보상형 3종(일 3회 후 세트 전체 3단 해설 팩·최약 2유형 10문항 처방·20문항 페이스 리포트/데일리 재도전, 오프라인 폴백)으로 투명하게 운영합니다. NumDraft는 독립 학습 도구이며 어떠한 특정 시험 주관 기관·기업·공식 시험 브랜드와도 제휴하지 않습니다.",
+    honestBody: "NumDraft는 회원가입·전화번호 없이 오프라인으로 이용하는 전체 이용가(4+/G) 앱입니다. 문제 풀이 데스크, 손가락 연습장, 성적표, 설정 화면에는 배너와 풀이 중 강제 광고가 전혀 노출되지 않습니다(0회). 약점 히트맵/데일리 및 10대 공식 도감 하단 격리 배너(G등급 AdMob), 전체 세트 완주 후 쿨다운 전환, 자발적 선택 보상형 3종(일 3회 후 세트 전체 3단 해설 팩·최약 2유형 10문항 처방·20문항 페이스 리포트/데일리 재도전, 오프라인 폴백)으로 투명하게 운영합니다. NumDraft는 독립 학습 도구이며 어떠한 특정 시험 주관 기관·기업·공식 시험 브랜드와도 제휴하지 않습니다.",
     footerTag: "스위스 제도지 수리·추리 인적성 무한 드릴 · 1탭 손가락 연습장 · 오프라인.",
   },
   ja: {
@@ -115,7 +115,7 @@ const ND_DATA = {
     navDemo: "2分5問診断",
     themeAria: "製図ライト／夜間青写真ダークテーマ切替",
     badges: [
-      "まもなく配信 · TestFlight · 6言語",
+      "配信準備中 · 6言語",
       "画面手書き計算メモ・35%ゴースト",
       "オフライン・端末内完結",
     ],
@@ -135,7 +135,7 @@ const ND_DATA = {
     geoQ: "NumDraft（ナムドラフト）とは？",
     geoBody: "NumDraft（com.devluce.numdraft）は、会員登録なし・電話番号不要・営業電話ゼロ・課金なしのオフライン完結の非言語・数的推理・資料解釈の適性検査対策アプリ（iOS・Android）です。10分野×32パターンの決定論数学エンジン（mulberry32）が毎問すべて自動検算済みの問題と3段階公式解説を無限生成するため、誤植ゼロ・問題枯渇ゼロを実現します。問題文や4×3データ表の上に指で直接途中式を書ける半透明「1タップ計算メモ」（3色ペン・閉じた後も35%残るゴーストインク機能）、60秒精密ルーラーペースバー、毎日同シード10問チャレンジ、10分野弱点ヒートマップ、自動間違い復習キュー、9:16成績カード保存を搭載し、解答中のバナー・強制広告ゼロで集中して学習できます。",
     bridgeCopy: "2分5問診断完了！アプリ版 NumDraft なら、会員登録なし・営業電話ゼロで10分野×32パターンの無限演習、毎日10問チャレンジ、弱点ヒートマップ、自動間違い復習キュー、10大公式図鑑までオフラインでじっくり演習できます。",
-    ctaSupport: "TestFlight・サポート",
+    ctaSupport: "配信案内・サポート",
     featH2: "1タップ手書き計算メモ・誤植ゼロ数学エンジン・60秒ルーラーペース計",
     feats: [
       ["01 / 半透明手書き計算メモ", "問題や4×3データ表の上に直接書けて35%残存", "ボタン1タップで問題文・表の上に滑らかな半透明メモ層を展開。3色ペン（グラファイト・プルシアンブルー・シグナルオレンジ）で途中式を書き、閉じた後も35%ゴーストインクを見ながら5択を即タップできます。"],
@@ -144,7 +144,7 @@ const ND_DATA = {
       ["04 / 毎日10問＆9:16成績カード", "世界共通シード毎日10問・10大公式図鑑・バックアップ", "毎日同シード10問チャレンジ（スタンプカレンダー）、10秒時短暗算公式図鑑、製図ライト／青写真ダーク2テーマ、1080×1920模擬成績カードPNG保存とJSONバックアップに対応します。"],
     ],
     honestH2: "登録不要・解答中広告ゼロ・独立学習ツール宣言",
-    honestBody: "NumDraftは個人情報の入力も課金壁も一切ないオフライン（$0）・全年齢（4+/G）オフラインアプリです。解答画面・計算メモ・成績画面・設定ではバナーも強制広告もゼロ（0回）。統計・公式図鑑下部の隔離バナー（G指定AdMob）、1セット完走後のクールダウン、任意の選択報酬3種（1日3回後の全解説パック・弱点2分野10問処方・20問ペース詳細レポート／毎日再挑戦、オフラインフォールバック）のみで運営しています。免責事項：NumDraftは独立した学習ツールであり、特定の試験実施機関・採用企業・公式試験ブランドとは一切提携・関係ありません。",
+    honestBody: "NumDraftは個人情報の入力も課金壁も一切ない全年齢（4+/G）オフラインアプリです。解答画面・計算メモ・成績画面・設定ではバナーも強制広告もゼロ（0回）。統計・公式図鑑下部の隔離バナー（G指定AdMob）、1セット完走後のクールダウン、任意の選択報酬3種（1日3回後の全解説パック・弱点2分野10問処方・20問ペース詳細レポート／毎日再挑戦、オフラインフォールバック）のみで運営しています。免責事項：NumDraftは独立した学習ツールであり、特定の試験実施機関・採用企業・公式試験ブランドとは一切提携・関係ありません。",
     footerTag: "スイス製図デザイン非言語・適性検査ドリル・1タップ手書き計算メモ・オフライン。",
   },
   es: {
@@ -157,7 +157,7 @@ const ND_DATA = {
     navDemo: "Test Web 2 Min",
     themeAria: "Cambiar entre tema claro Papel Milimetrado y oscuro Plano Nocturno",
     badges: [
-      "Próximamente · TestFlight · 6 Idiomas",
+      "Próximamente · 6 Idiomas",
       "Borrador Táctil · Tinta Fantasma 35 %",
       "Offline · SQLite Local",
     ],
@@ -177,7 +177,7 @@ const ND_DATA = {
     geoQ: "¿Qué es NumDraft?",
     geoBody: "NumDraft (com.devluce.numdraft) es un entrenador offline y sin cuenta de cálculo numérico, razonamiento lógico e interpretación de tablas para iOS y Android. Inspirado en papel milimetrado de precisión suizo, emplea un motor matemático determinista mulberry32 con 10 categorías y 32 variantes para generar preguntas verificadas sin erratas, 4 distractores realistas y explicaciones en 3 pasos. Su borrador táctil translúcido en 1 toque permite escribir sobre tablas 4×3 en 3 colores y conserva tinta fantasma al 35 % tras cerrarlo, junto con regla de ritmo de 60 s, reto diario de 10 preguntas, mapa de puntos débiles, cola automática de errores y tarjetas 9:16—en modo offline.",
     bridgeCopy: "¡Diagnóstico de 5 preguntas completado! Sigue en la app NumDraft con ejercicios infinitos de 10 categorías × 32 variantes, Reto Diario de 10 preguntas, Mapa de Puntos Débiles, Cola de Errores y Códice de 10 Fórmulas—offline.",
-    ctaSupport: "TestFlight y Soporte",
+    ctaSupport: "Soporte e Información",
     featH2: "Borrador Táctil 1 Toque, Motor 0 % Erratas y Regla de Ritmo de 60 s",
     feats: [
       ["01 / BORRADOR TRANSLÚCIDO", "Escribe Sobre Tablas y Conserva 35 % Tinta Fantasma", "Toca una vez para abrir una capa translúcida directamente sobre el enunciado y la tabla 4×3 con 3 colores (Grafito, Azul Prusia y Naranja Señal). Al cerrar, tus notas siguen visibles al 35 % para elegir tu opción al instante."],
@@ -186,7 +186,7 @@ const ND_DATA = {
       ["04 / RETO DIARIO Y 9:16 PNG", "Semilla Global Diaria · Códice de 10 Fórmulas · Offline", "Compite contra tu marca en el Reto Diario de 10 preguntas, consulta atajos en el Códice de 10 Fórmulas, alterna tema claro/plano nocturno y exporta tarjetas 1080×1920 PNG."],
     ],
     honestH2: "Sin Cuenta · Cero Anuncios al Resolver · Herramienta Independiente offline",
-    honestBody: "NumDraft es offline ($0), sin cuentas ni muros de pago para todas las edades (4+/G). La mesa de ejercicios, el borrador, los resultados y los ajustes nunca muestran banners ni anuncios forzados a mitad del test. Solo incluye banners silenciosos aptos para todo público (G) en estadísticas y códice, pausas espaciadas al terminar un bloque y 3 recompensas opcionales con respaldo offline gratuito. Aviso: NumDraft es una herramienta independiente de entrenamiento numérico y no está afiliada ni avalada por ningún organismo oficial de evaluación ni empresa.",
+    honestBody: "NumDraft es offline, sin cuentas ni muros de pago para todas las edades (4+/G). La mesa de ejercicios, el borrador, los resultados y los ajustes nunca muestran banners ni anuncios forzados a mitad del test. Solo incluye banners silenciosos aptos para todo público (G) en estadísticas y códice, pausas espaciadas al terminar un bloque y 3 recompensas opcionales con respaldo offline. Aviso: NumDraft es una herramienta independiente de entrenamiento numérico y no está afiliada ni avalada por ningún organismo oficial de evaluación ni empresa.",
     footerTag: "Test Psicotécnicos Numéricos · Borrador Táctil 1 Toque · offline.",
   },
   de: {
@@ -199,7 +199,7 @@ const ND_DATA = {
     navDemo: "2-Min Web-Check",
     themeAria: "Helles Millimeterpapier oder dunkles Blaupausen-Design umschalten",
     badges: [
-      "Bald verfügbar · TestFlight · 6 Sprachen",
+      "Bald verfügbar · 6 Sprachen",
       "1-Tap-Schmierzettel · 35 % Geister-Tinte",
       "Offline · Lokal gespeichert",
     ],
@@ -219,7 +219,7 @@ const ND_DATA = {
     geoQ: "Was ist NumDraft?",
     geoBody: "NumDraft (com.devluce.numdraft) ist ein Offline-Trainer ohne Konto für Zahlenlogik, Textaufgaben und Tabellenauswertung im Einstellungstest (iOS & Android). Im Design von Schweizer Millimeterpapier erzeugt die deterministische mulberry32-Mathe-Engine über 10 Themen und 32 Varianten endlose automatisch geprüfte Aufgaben ohne Tippfehler, mit 4 Fangantworten und 3-Schritt-Formelerklärungen. Der halbtransparente 1-Tap-Finger-Schmierzettel lässt dich direkt über Texten und 4×3-Tabellen in 3 Farben rechnen und zeigt nach dem Schließen 35 % Geister-Tinte – ergänzt um 60-Sekunden-Tempolineal, tägliche 10-Fragen-Challenge, Schwächen-Heatmap, automatische Fehler-Warteschlange und 9:16-Karten ohne Werbung beim Lösen.",
     bridgeCopy: "5-Fragen-Check abgeschlossen! Trainiere in der NumDraft-App weiter mit endlosen Aufgaben (10 Themen × 32 Varianten), täglicher 10-Fragen-Challenge, Schwächen-Heatmap, Fehler-Warteschlange und 10-Formel-Kodex – offline.",
-    ctaSupport: "TestFlight & Support",
+    ctaSupport: "Infos & Support",
     featH2: "1-Tap-Schmierzettel, 0 %-Fehler-Engine & 60-Sekunden-Tempolineal",
     feats: [
       ["01 / FINGER-SCHMIERZETTEL", "Direkt Über Tabellen Rechnen & 35 % Geister-Tinte", "Ein Tipp öffnet eine transparente Zeichenfolie direkt über Aufgabe und 4×3-Tabelle mit 3 Farben (Graphit, Preußischblau, Signalorange). Nach dem Schließen bleiben Notizen mit 35 % sichtbar für die sofortige Antwortwahl."],
@@ -228,7 +228,7 @@ const ND_DATA = {
       ["04 / TAGES-SEED & 9:16 PNG", "Tägliche 10-Fragen-Challenge · 10-Formel-Kodex", "Meistere die weltweite Tages-Challenge mit Monatskalender, schlage Rechentricks im 10-Formel-Kodex nach, wechsle zwischen hellem Papier und Blaupause und exportiere 1080×1920-Karten."],
     ],
     honestH2: "Ohne Konto · Null Werbung beim Lösen · Unabhängiger-Trainer",
-    honestBody: "NumDraft ist dauerhaft ($0) ohne Konto und ohne Bezahlschranke für alle Altersgruppen (4+/G). Aufgabenblatt, Schmierzettel, Ergebnis und Einstellungen zeigen null Banner und null Unterbrechungen beim Lösen. Finanziert über ruhige AdMob-Banner (G) nur in Statistik und Kodex, eine Pause erst nach einem abgeschlossenen Set sowie 3 freiwillige Boni mit m Offline-Fallback. Hinweis: NumDraft ist ein unabhängiges Trainingswerkzeug und steht in keiner Verbindung zu bestimmten Prüfungsinstitutionen oder Arbeitgebern.",
+    honestBody: "NumDraft läuft offline ohne Konto und ohne Bezahlschranke für alle Altersgruppen (4+/G). Aufgabenblatt, Schmierzettel, Ergebnis und Einstellungen zeigen null Banner und null Unterbrechungen beim Lösen. Finanziert über ruhige AdMob-Banner (G) nur in Statistik und Kodex, eine Pause erst nach einem abgeschlossenen Set sowie 3 freiwillige Boni mit Offline-Fallback. Hinweis: NumDraft ist ein unabhängiges Trainingswerkzeug und steht in keiner Verbindung zu bestimmten Prüfungsinstitutionen oder Arbeitgebern.",
     footerTag: "Schweizer Millimeter-Mathe-Trainer · 1-Tap-Schmierzettel · offline.",
   },
   "zh-hant": {
@@ -241,7 +241,7 @@ const ND_DATA = {
     navDemo: "2 分鐘診斷",
     themeAria: "切換製圖淺色或藍圖深色主題",
     badges: [
-      "即將推出 · TestFlight · 6 國語言",
+      "即將推出 · 6 國語言",
       "一鍵螢幕草稿紙・35% 筆跡保留",
       "離線運作・本機 SQLite",
     ],
@@ -261,7 +261,7 @@ const ND_DATA = {
     geoQ: "什麼是 NumDraft？",
     geoBody: "NumDraft（com.devluce.numdraft）是一款免註冊、免填電話、零付費牆且 離線的數理邏輯與圖表判讀適性測驗訓練 App（iOS 與 Android）。以瑞士精密方格製圖紙美學打造，內建 10 大核心題型 × 32 種變體的決定論 mulberry32 數學引擎，自動驗算零誤植題目、4 個誘答選項與 3 步驟公式詳解。獨家一鍵半透明螢幕手寫草稿紙支援 3 色畫筆，收合後筆跡以 35% 保留於題目與 4×3 數據表上方便立即選答；並結合 60 秒精密尺規配速條、每日全球同種子 10 題挑戰、10 大弱點熱力圖、自動錯題複習佇列、10 大公式圖鑑與 9:16 成績單，作答中零橫幅零強制廣告。",
     bridgeCopy: "2 分鐘 5 題診斷完成！在 NumDraft App 中免註冊無限練習 10 大題型 × 32 種變體、每日 10 題挑戰、10 大弱點熱力圖、自動錯題佇列與 10 大速算公式圖鑑——離線。",
-    ctaSupport: "TestFlight 與支援",
+    ctaSupport: "支援與資訊",
     featH2: "一鍵螢幕草稿紙・零誤植數學引擎・60 秒精密尺規配速",
     feats: [
       ["01 / 半透明螢幕草稿紙", "直接在數據表上列式・收合保留 35% 柔和筆跡", "點擊按鈕即於題目與 4×3 數據表上方展開 3 色（石墨灰・普魯士藍・訊號橘）半透明手寫層；點擊完成後筆跡仍以 35% 留存，對照算式立即點擊 ①–⑤ 選項。"],
@@ -270,7 +270,7 @@ const ND_DATA = {
       ["04 / 每日挑戰與 9:16 成績單", "全球同種子每日 10 題・10 大速算公式圖鑑", "挑戰每日同種子 10 題並收集月曆印章、查閱 10 大公式速算技巧、切換製圖淺色／藍圖深色主題，並一鍵匯出 1080×1920 9:16 成績單 PNG 與本機 JSON 備份。"],
     ],
     honestH2: "免註冊・作答中零廣告・獨立自我訓練工具聲明",
-    honestBody: "NumDraft 完全（$0）、免帳號、零付費牆，適合全年齡（4+/G）安心使用。作答畫面、手寫草稿紙、成績單與設定皆不放置橫幅或中途強制廣告；僅於統計與公式圖鑑頁底部配置靜音全齡安全（G 級）AdMob 橫幅、整組完成後冷卻插頁，以及 3 種完全自願的獎勵影片（離線自動替代）。免責聲明：NumDraft 為獨立的數理邏輯與圖表判讀自我訓練工具，與任何特定測驗主辦單位、企業或官方考試品牌皆無合作、隸屬或背書關係。",
+    honestBody: "NumDraft 免帳號、零付費牆，適合全年齡（4+/G）安心使用。作答畫面、手寫草稿紙、成績單與設定皆不放置橫幅或中途強制廣告；僅於統計與公式圖鑑頁底部配置靜音全齡安全（G 級）AdMob 橫幅、整組完成後冷卻插頁，以及 3 種完全自願的獎勵影片（離線自動替代）。免責聲明：NumDraft 為獨立的數理邏輯與圖表判讀自我訓練工具，與任何特定測驗主辦單位、企業或官方考試品牌皆無合作、隸屬或背書關係。",
     footerTag: "瑞士製圖數理邏輯適性測驗・一鍵螢幕手寫草稿紙・離線。",
   },
 };
@@ -301,7 +301,7 @@ export function renderNumDraft(langKey) {
         contactPoint: {
           "@type": "ContactPoint",
           contactType: "customer support",
-          email: "whchoi000@gmail.com",
+          email: "devluce.studio@gmail.com",
           availableLanguage: ALL_IN_LANGUAGE,
         },
       },
@@ -438,7 +438,7 @@ ${JSON.stringify(jsonLd, null, 2)}
               <span data-role="pace-label">60s PACE RULER</span>
               <span>
                 <span class="pace-strip__timer tabular" data-role="q-timer">00:00</span>
-                &middot;
+                ·
                 <span class="tabular" data-role="total-timer">0s</span>
               </span>
             </div>
@@ -568,7 +568,7 @@ ${D.feats
 ${renderFooterLangBar("numdraft", langKey)}
       <div class="site-footer__copy">
         <span>${escHtml(U.allRights)}</span>
-        <span>${escHtml(U.contact)}: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+        <span>${escHtml(U.contact)}: <a href="mailto:devluce.studio@gmail.com">devluce.studio@gmail.com</a></span>
       </div>
     </div>
   </footer>
