@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Rankrail — App Store、Google Play 與 Product Hunt 排名雷達</title>
+  <meta name="description" content="以原生 Apple 應用、三款線上工具與 MCP 伺服器同步追蹤 App Store 榜單、Google Play 排名、ASO 關鍵字與 Product Hunt 發佈。" />
+  <meta name="theme-color" content="#F6F7F9" />
+  <link rel="canonical" href="https://devluce-studio.web.app/rankrail/zh-hant/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/rankrail/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/rankrail/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/rankrail/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/rankrail/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/rankrail/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/rankrail/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/rankrail/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Rankrail — App Store、Google Play 與 Product Hunt 排名雷達" />
+  <meta property="og:description" content="以原生 Apple 應用、三款線上工具與 MCP 伺服器同步追蹤 App Store 榜單、Google Play 排名、ASO 關鍵字與 Product Hunt 發佈。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/rankrail/zh-hant/" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:image" content="https://devluce-studio.web.app/rankrail/og/web-og-1200x630.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Rankrail — App Store、Google Play 與 Product Hunt 排名雷達" />
+  <meta name="twitter:description" content="以原生 Apple 應用、三款線上工具與 MCP 伺服器同步追蹤 App Store 榜單、Google Play 排名、ASO 關鍵字與 Product Hunt 發佈。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/rankrail/og/web-og-1200x630.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Geist+Mono:wght@500;600;700&family=Manrope:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="/studio-shared.css" />
+  <link rel="stylesheet" href="/rankrail/styles.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://devluce-studio.web.app/#organization",
+      "name": "DevLuce Studio",
+      "url": "https://devluce-studio.web.app/",
+      "email": "devluce.studio@gmail.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://devluce-studio.web.app/icon-512.png",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://devluce-studio.web.app/rankrail/#app",
+      "name": "Rankrail",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "iOS 17+, iPadOS 17+, macOS 14+",
+      "softwareVersion": "1.0.0",
+      "url": "https://devluce-studio.web.app/rankrail/zh-hant/",
+      "image": "https://devluce-studio.web.app/rankrail/og/web-og-1200x630.png",
+      "inLanguage": [
+        "en",
+        "ko",
+        "ja",
+        "es",
+        "de",
+        "zh-Hant"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://devluce-studio.web.app/#organization"
+      },
+      "description": "Rankrail 整合 iOS、iPadOS、macOS 原生應用、三款瀏覽器工具與 stdio MCP 伺服器（rankrail-mcp），以共享快取架構追蹤 App Store、Google Play 與 Product Hunt 排名，零帳號、零廣告 SDK、零追蹤 SDK。"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "DevLuce Studio",
+          "item": "https://devluce-studio.web.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Rankrail",
+          "item": "https://devluce-studio.web.app/rankrail/zh-hant/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="rr-page" data-app-skin="rankrail">
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <div class="rr-ticker" aria-label="3-Channel Telemetry Strip">
+    <div class="rr-ticker__inner">
+      <div class="rr-ticker__track">
+        <span class="rr-ticker__item"><span class="rr-dot rr-dot--apple" aria-hidden="true"></span><span>APP STORE</span><span class="rr-ticker__muted">175 COUNTRIES</span><span class="rr-ticker__up">TOP 100 / GENRE 99</span></span>
+        <span class="rr-ticker__item"><span class="rr-dot rr-dot--play" aria-hidden="true"></span><span>GOOGLE PLAY</span><span class="rr-ticker__muted">REGIONAL CHARTS</span><span class="rr-ticker__up">TOP 50</span></span>
+        <span class="rr-ticker__item"><span class="rr-dot rr-dot--ph" aria-hidden="true"></span><span>PRODUCT HUNT</span><span class="rr-ticker__muted">DAILY LAUNCHES</span><span class="rr-ticker__hot">STEALTH 00–04 PT</span></span>
+      </div>
+      <span class="rr-ticker__muted">ZERO LOGIN · LOCAL BACKUP · MCP STDIO</span>
+    </div>
+  </div>
+  <header class="rr-header">
+    <div class="rr-wrap rr-header__inner">
+      <div class="rr-crumb">
+        <a class="rr-crumb__hub" href="/zh-hant/">
+          <svg class="v3-brand__svg" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <span>DevLuce</span>
+        </a>
+        <span class="rr-crumb__sep" aria-hidden="true">/</span>
+        <a class="rr-crumb__app" href="/rankrail/zh-hant/">
+          <img class="rr-crumb__icon" src="/assets/icons/rankrail-192.png" alt="Rankrail icon" width="192" height="192" />
+          <span>Rankrail</span>
+        </a>
+      </div>
+      <nav class="rr-nav" aria-label="Rankrail navigation">
+        <a class="rr-nav__link" href="#workbench-tool">線上工具</a>
+        <a class="rr-nav__link rr-nav__link--desktop" href="#pillars">核心功能</a>
+        <a class="rr-nav__link rr-nav__link--desktop" href="#mcp">MCP</a>
+        <a class="rr-nav__link rr-nav__link--desktop" href="/rankrail/support/">支援</a>
+        <button type="button" class="rr-theme-btn" data-rr-theme-toggle aria-pressed="false" aria-label="Toggle Blueprint Terminal dark theme">TERMINAL</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="rr-hero" aria-labelledby="rr-h1">
+      <div class="rr-wrap rr-hero__grid">
+        <div>
+          <div class="rr-eyebrow">
+            <span class="rr-dot rr-dot--apple" aria-hidden="true"></span>
+            <span class="rr-dot rr-dot--play" aria-hidden="true"></span>
+            <span class="rr-dot rr-dot--ph" aria-hidden="true"></span>
+            <span>三通道獨立開發成長終端</span>
+          </div>
+          <h1 id="rr-h1">App Store、Google Play 與 Product Hunt 匯聚於單一軌道</h1>
+          <p class="rr-hero__sub">免登入即可追蹤 175 國榜單、使用 2x2 關鍵字機會象限、裝置端翻譯評論，並透過 MCP 串接 AI 工作流。</p>
+          <div class="rr-cta-row">
+            <a class="rr-btn rr-btn--primary" href="#workbench-tool">開啟三款線上工具</a>
+            <a class="rr-btn" href="/rankrail/zh-hant/tools/charts/">三通道榜單</a>
+            <a class="rr-btn" href="#mcp">MCP 設定</a>
+          </div>
+          <div class="rr-release-strip" role="note">
+            <strong>APPLE UNIVERSAL 上架準備中</strong>
+            <span>iOS 17+、iPadOS 17+ 與 macOS 14+ 原生應用正在準備發佈。三款瀏覽器線上工具免登入即可立即體驗。</span>
+          </div>
+        </div>
+
+        <aside class="rr-terminal" aria-label="三通道即時行情預覽">
+          <div class="rr-terminal__bar">
+            <span class="rr-terminal__brand">
+              <img src="/rankrail/assets/splash-mark-512.png" alt="Rankrail rail mark" width="512" height="512" />
+              <span>三通道即時行情預覽</span>
+            </span>
+            <span class="rr-ticker__up">LIVE RAIL</span>
+          </div>
+          <table class="rr-terminal__table">
+            <thead>
+              <tr>
+                <th>應用 / 新品</th>
+                <th>通道</th>
+                <th class="rr-terminal__num">排名</th>
+                <th class="rr-terminal__num">24H</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Productivity · US</strong><div class="rr-app-cell__dev">App Store Top 100</div></td>
+                <td><span class="rr-dot rr-dot--apple" title="App Store"></span></td>
+                <td class="rr-terminal__num">#14</td>
+                <td class="rr-terminal__num"><span class="rr-delta rr-delta--up">+18▲</span></td>
+              </tr>
+              <tr>
+                <td><strong>Utilities · KR</strong><div class="rr-app-cell__dev">Google Play Top 50</div></td>
+                <td><span class="rr-dot rr-dot--play" title="Google Play"></span></td>
+                <td class="rr-terminal__num">#09</td>
+                <td class="rr-terminal__num"><span class="rr-delta rr-delta--up">+11▲</span></td>
+              </tr>
+              <tr>
+                <td><strong>Daily Launch · Global</strong><div class="rr-app-cell__dev">Product Hunt Board</div></td>
+                <td><span class="rr-dot rr-dot--ph" title="Product Hunt"></span></td>
+                <td class="rr-terminal__num">#02</td>
+                <td class="rr-terminal__num"><span class="rr-delta rr-delta--new">418▲</span></td>
+              </tr>
+              <tr>
+                <td><strong>Keyword Quadrant · JP</strong><div class="rr-app-cell__dev">INT 74 · DIF 28</div></td>
+                <td><span class="rr-dot rr-dot--apple" title="App Store"></span></td>
+                <td class="rr-terminal__num">SW</td>
+                <td class="rr-terminal__num"><span class="rr-delta rr-delta--up">OPP 82</span></td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="rr-terminal__foot">
+            <span>175 國 APP STORE · PLAY TOP 50 · PH 4H 隱匿時段</span>
+            <span>com.devluce.rankrail</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="rr-band" aria-label="產品簡介">
+      <div class="rr-wrap">
+        <div class="rr-geo">
+          <span class="rr-geo__label">產品簡介</span>
+          Rankrail 整合 iOS、iPadOS、macOS 原生應用、三款瀏覽器工具與 stdio MCP 伺服器（rankrail-mcp），以共享快取架構追蹤 App Store、Google Play 與 Product Hunt 排名，零帳號、零廣告 SDK、零追蹤 SDK。
+        </div>
+      </div>
+    </section>
+
+    <section class="rr-band rr-band--surface" id="workbench-tool" aria-labelledby="rr-tools-heading">
+      <div class="rr-wrap">
+        <div class="rr-sec-head">
+          <h2 id="rr-tools-heading"><span class="rr-sec-head__num">01</span>三款即時瀏覽器工具</h2>
+          <p>直接在瀏覽器開啟三通道全球榜單、App Store 39 國跨區索引表與雙商店中繼資料檢查器。</p>
+        </div>
+        <div class="rr-tools-grid">
+          <article class="rr-tool-card">
+            <div>
+              <div class="rr-tool-card__top">
+                <span class="rr-tool-card__idx">TOOL 01</span>
+                <span class="rr-badge">LIVE RSS + API</span>
+              </div>
+              <h3>三通道全球榜單與新品探索器</h3>
+              <p>免登入瀏覽各國 App Store 即時榜單、Google Play 與 Product Hunt 每日新品排行，並支援自訂 Rankrail API 端點。</p>
+            </div>
+            <div class="rr-tool-card__foot">
+              <span class="rr-mono" style="font-size:11.5px;color:var(--rr-muted);">/rankrail/zh-hant/tools/charts/</span>
+              <a class="rr-btn rr-btn--primary rr-btn--sm" href="/rankrail/zh-hant/tools/charts/">開啟工具</a>
+            </div>
+          </article>
+          <article class="rr-tool-card">
+            <div>
+              <div class="rr-tool-card__top">
+                <span class="rr-tool-card__idx">TOOL 02</span>
+                <span class="rr-badge">0B STATIC JS</span>
+              </div>
+              <h3>App Store 39 國跨區索引對照表</h3>
+              <p>選擇 39 個國家或反向查詢語系，立即查看 App Store 同時收錄的主要與次要語系及總關鍵字字元上限。</p>
+            </div>
+            <div class="rr-tool-card__foot">
+              <span class="rr-mono" style="font-size:11.5px;color:var(--rr-muted);">/rankrail/zh-hant/tools/localizations/</span>
+              <a class="rr-btn rr-btn--primary rr-btn--sm" href="/rankrail/zh-hant/tools/localizations/">開啟工具</a>
+            </div>
+          </article>
+          <article class="rr-tool-card">
+            <div>
+              <div class="rr-tool-card__top">
+                <span class="rr-tool-card__idx">TOOL 03</span>
+                <span class="rr-badge">0B STATIC JS</span>
+              </div>
+              <h3>雙商店 6 語系中繼資料檢查器</h3>
+              <p>即時驗證 App Store（標題 30、副標題 30、宣傳 170、關鍵字 100 字元、說明 4000）與 Google Play（30/80/4000）上限，標示重複字詞並一鍵最佳化。</p>
+            </div>
+            <div class="rr-tool-card__foot">
+              <span class="rr-mono" style="font-size:11.5px;color:var(--rr-muted);">/rankrail/zh-hant/tools/metadata-linter/</span>
+              <a class="rr-btn rr-btn--primary rr-btn--sm" href="/rankrail/zh-hant/tools/metadata-linter/">開啟工具</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="rr-band" id="pillars" aria-labelledby="rr-pillars-heading">
+      <div class="rr-wrap">
+        <div class="rr-sec-head">
+          <h2 id="rr-pillars-heading"><span class="rr-sec-head__num">02</span>四大核心能力</h2>
+          <p>以瑞士行情表般的精準版面掌握每日排名與關鍵字動向。</p>
+        </div>
+        <div class="rr-pillars">
+          <article class="rr-pillar">
+            <div class="rr-pillar__k">01</div>
+            <h3>三通道全球榜單雷達</h3>
+            <p>無須商店帳號密碼，同步監控 App Store 175 國、Google Play 與 Product Hunt 排名。</p>
+          </article>
+          <article class="rr-pillar">
+            <div class="rr-pillar__k">02</div>
+            <h3>2x2 關鍵字機會象限</h3>
+            <p>視覺化關注度與難度分數、檢視前 10 競品並檢查 App Store 100 字元上限。</p>
+          </article>
+          <article class="rr-pillar">
+            <div class="rr-pillar__k">03</div>
+            <h3>裝置端評論翻譯與卡片</h3>
+            <p>使用 Apple Translation 本機翻譯各國評論，匯出 16:9 與 1:1 里程碑卡片。</p>
+          </article>
+          <article class="rr-pillar">
+            <div class="rr-pillar__k">04</div>
+            <h3>內建 MCP 與三款線上工具</h3>
+            <p>透過 rankrail-mcp 連接 Claude Desktop、Cursor、Antigravity，並直接在瀏覽器使用線上工具。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="rr-band rr-band--surface" id="mcp" aria-labelledby="rr-mcp-heading">
+      <div class="rr-wrap">
+        <div class="rr-sec-head">
+          <h2 id="rr-mcp-heading"><span class="rr-sec-head__num">03</span>專為 AI 代理打造的內建 MCP 伺服器</h2>
+          <span class="rr-badge rr-badge--accent">rankrail-mcp · Node 22 stdio</span>
+        </div>
+        <div class="rr-mcp" data-rr-mcp>
+          <div>
+            <p style="margin:0 0 12px;color:var(--rr-secondary);">在 macOS 一鍵複製設定 JSON，即可在 AI 助理中查詢三通道榜單、關鍵字分數、歷史排名、多國評論與本機中繼資料檢查。</p>
+            <p class="rr-mono" style="margin:0;font-size:12px;color:var(--rr-muted);">內建 6 項 stdio 工具：get_charts · analyze_keyword · get_rank_history · get_global_reviews · get_ph_launches · lint_store_metadata</p>
+          </div>
+          <div class="rr-mcp__code-box">
+            <div class="rr-mcp__tabs">
+              <div class="rr-seg" role="group" aria-label="MCP Client">
+                <button type="button" class="rr-seg__btn" data-rr-mcp-client="claude" aria-pressed="true">Claude Desktop</button>
+                <button type="button" class="rr-seg__btn" data-rr-mcp-client="cursor" aria-pressed="false">Cursor</button>
+                <button type="button" class="rr-seg__btn" data-rr-mcp-client="antigravity" aria-pressed="false">Antigravity</button>
+              </div>
+              <button type="button" class="rr-btn rr-btn--primary rr-btn--sm" data-rr-mcp-copy data-copied-label="已複製">複製 JSON</button>
+            </div>
+            <pre class="rr-code" data-rr-mcp-code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="rr-band" aria-labelledby="rr-priv-heading">
+      <div class="rr-wrap">
+        <div class="rr-sec-head">
+          <h2 id="rr-priv-heading"><span class="rr-sec-head__num">04</span>隱私與技術支援</h2>
+          <a class="rr-mono" style="font-size:13px;color:var(--rr-accent);" href="mailto:devluce.studio@gmail.com">devluce.studio@gmail.com</a>
+        </div>
+        <div class="rr-pillars">
+          <article class="rr-pillar">
+            <h3>隱私權政策</h3>
+            <p style="margin-bottom:12px;">Rankrail 1.0.0 不要求註冊帳號，亦不含廣告聯播網或追蹤 SDK。僅在您主動開啟推播提醒時，才使用匿名裝置識別碼與 APNs 權杖提供通知功能；選用 Apple Ads 憑證僅保存於本機 Keychain。</p>
+            <a class="rr-btn rr-btn--sm" href="/rankrail/privacy/">隱私權政策</a>
+          </article>
+          <article class="rr-pillar">
+            <h3>支援</h3>
+            <p style="margin-bottom:12px;">如需推播設定、macOS MCP 串接或 JSON 備份還原協助，請聯繫 devluce.studio@gmail.com。</p>
+            <a class="rr-btn rr-btn--sm" href="/rankrail/support/">支援</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer v3-footer">
+    <div class="v3-container">
+      <div class="v3-footer__grid v3-footer__grid--app">
+        <div>
+          <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Rankrail · DevLuce Studio</span></div>
+          <p class="v3-footer__tagline">App Store、Google Play 與 Product Hunt 三通道排名雷達與 ASO 線上工具。</p>
+        </div>
+        <div class="v3-footer__inline-links">
+          <a href="/zh-hant/">工作室首頁</a>
+          <a href="/rankrail/zh-hant/">Rankrail</a>
+          <a href="/rankrail/zh-hant/tools/charts/">三通道榜單</a>
+          <a href="/rankrail/zh-hant/tools/localizations/">39 國跨區索引</a>
+          <a href="/rankrail/zh-hant/tools/metadata-linter/">中繼資料檢查器</a>
+          <a href="/rankrail/privacy/">隱私權政策</a>
+          <a href="/rankrail/support/">支援</a>
+          <a href="mailto:devluce.studio@gmail.com">devluce.studio@gmail.com</a>
+        </div>
+      </div>
+      <div class="site-footer__lang" data-lang-switcher>
+        <span class="site-footer__lang-label">
+          <svg class="site-footer__lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>語言</span>
+        </span>
+        <nav class="lang-switch lang-switch--footer" aria-label="切換語言">
+          <a href="/rankrail/" hreflang="en" lang="en" data-lang-choice="en">English</a>
+          <a href="/rankrail/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+          <a href="/rankrail/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+          <a href="/rankrail/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+          <a href="/rankrail/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+          <span class="is-active" aria-current="page" data-lang-current="zh-hant">繁體中文</span>
+        </nav>
+      </div>
+      <div class="site-footer__copy v3-footer__copy">
+        <span>© 2026 DevLuce Studio. 保留所有權利。</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/rankrail/rankrail-landing.js" defer></script>
+</body>
+</html>

@@ -34,6 +34,15 @@
 /* ============================================================
  * 26-APP SIGNATURE PALETTE MAP (exact spec §5-1)
  * ============================================================ */
+[data-app-skin="rankrail"] {
+  --app-bg: #F6F7F9;
+  --app-surface: #FFFFFF;
+  --app-accent: #C2410C;
+  --app-accent-ink: #FFFFFF;
+  --app-ink: #0F172A;
+  --app-ink-muted: #475569;
+  --app-border: #DDE2EA;
+}
 [data-app-skin="stanch"] {
   --app-bg: #0B0F14;
   --app-surface: #141A22;

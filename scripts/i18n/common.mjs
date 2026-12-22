@@ -1,5 +1,5 @@
 export const SITE_ORIGIN = "https://devluce-studio.web.app";
-export const TODAY = "2026-12-22";
+export const TODAY = "2026-12-23";
 
 export const LIVE_APP_SLUGS = ["crowngrid", "loadrack", "glazesort", "numdraft"];
 
@@ -31,6 +31,7 @@ export const APP_SLUGS = [
   "floor2d",
   "invopdf",
   "stanch",
+  "rankrail",
 ];
 
 export const TERMS_SLUGS = ["floor2d", "invopdf"];

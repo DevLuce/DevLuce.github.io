@@ -53,6 +53,13 @@ import { renderPokbi } from "./i18n/apps-18.mjs";
 import { renderFloor2D } from "./i18n/apps-19.mjs";
 import { renderInvoPDF } from "./i18n/apps-20.mjs";
 import { renderStanch, renderStanchPolicy } from "./i18n/apps-21.mjs";
+import {
+  RANKRAIL_TOOLS,
+  rankrailToolPath,
+  renderRankrail,
+  renderRankrailPolicy,
+  renderRankrailTool,
+} from "./i18n/apps-22.mjs";
 
 const REPO_ROOT = process.cwd();
 const PUBLIC_ROOT = path.join(REPO_ROOT, "firebase-hosting", "public");
@@ -135,6 +142,20 @@ for (const lang of LANGS) {
     const rel = seg ? `stanch/${seg}/${section}/index.html` : `stanch/${section}/index.html`;
     writeHtml(rel, renderStanchPolicy(section, lang.key));
   }
+}
+
+// 2d. Rankrail (#31) — standalone 6-language landing + EN/KO privacy & support + 3×6 interactive web tools (28 pages)
+for (const lang of LANGS) {
+  writeHtml(htmlRelPath("rankrail", lang.key), renderRankrail(lang.key));
+  appCount++;
+  for (const toolId of RANKRAIL_TOOLS) {
+    const toolRel = `${rankrailToolPath(toolId, lang.key).slice(1)}index.html`;
+    writeHtml(toolRel, renderRankrailTool(toolId, lang.key));
+  }
+}
+for (const section of ["privacy", "support"]) {
+  writeHtml(`rankrail/${section}/index.html`, renderRankrailPolicy(section, "en"));
+  writeHtml(`rankrail/ko/${section}/index.html`, renderRankrailPolicy(section, "ko"));
 }
 
 // Helper: idempotently ensure /studio-lang.js (after hreflang), /studio-shared.css (after page CSS),
@@ -291,7 +312,7 @@ const POLICY_REPLACEMENTS = [
 
 let psCount = 0;
 for (const slug of APP_SLUGS) {
-  if (slug === "lodara" || slug === "stanch") continue; // generated above by standalone renderers
+  if (slug === "lodara" || slug === "stanch" || slug === "rankrail") continue; // generated above by standalone renderers
   const sections = TERMS_SLUGS.includes(slug) ? ["privacy", "terms", "support"] : ["privacy", "support"];
   for (const section of sections) {
     for (const isKo of [false, true]) {
@@ -409,6 +430,24 @@ for (const slug of APP_SLUGS) {
       urlBlocks.push(buildSitemapUrlBlock(enUrl, alts, "0.6", "monthly"));
       urlBlocks.push(buildSitemapUrlBlock(koUrl, alts, "0.6", "monthly"));
     }
+  }
+}
+
+// 4d. Rankrail 3 Interactive Web Tools × 6 languages (18 URLs)
+for (const toolId of RANKRAIL_TOOLS) {
+  const toolAlts = [
+    ...LANGS.map((l) => ({ hreflang: l.hreflang, href: `${SITE_ORIGIN}${rankrailToolPath(toolId, l.key)}` })),
+    { hreflang: "x-default", href: `${SITE_ORIGIN}${rankrailToolPath(toolId, "en")}` },
+  ];
+  for (const l of LANGS) {
+    urlBlocks.push(
+      buildSitemapUrlBlock(
+        `${SITE_ORIGIN}${rankrailToolPath(toolId, l.key)}`,
+        toolAlts,
+        l.key === "en" ? "0.9" : "0.85",
+        "weekly"
+      )
+    );
   }
 }
 
