@@ -7,20 +7,21 @@ export const SCREEN_MANIFEST = JSON.parse(
   fs.readFileSync(path.join(__dirname, "screen-manifest.json"), "utf8")
 );
 
-export const HERO_FEATURED_SLUGS = ["crowngrid", "loadrack", "glazesort", "stanch", "invopdf"];
+export const HERO_FEATURED_SLUGS = ["crowngrid", "loadrack", "glazesort", "numdraft", "stanch"];
 
 export const BENTO_FLAGSHIP_SLUGS = [
   "crowngrid",
   "loadrack",
   "glazesort",
+  "numdraft",
   "stanch",
   "invopdf",
-  "cutlo",
 ];
 
 export const WORKBENCH_TOOL_SLUGS = [
   "loadrack",
   "glazesort",
+  "numdraft",
   "stanch",
   "invopdf",
   "floor2d",
@@ -34,7 +35,6 @@ export const WORKBENCH_TOOL_SLUGS = [
   "skuro",
   "reelyn",
   "notegrand",
-  "numdraft",
   "akefuda",
   "foilclash",
   "blindslot",
@@ -47,6 +47,7 @@ export const STUDIO_ORDER_SLUGS = [
   "crowngrid",
   "loadrack",
   "glazesort",
+  "numdraft",
   "stanch",
   "invopdf",
   "floor2d",
@@ -60,7 +61,6 @@ export const STUDIO_ORDER_SLUGS = [
   "skuro",
   "reelyn",
   "notegrand",
-  "numdraft",
   "akefuda",
   "foilclash",
   "blindslot",
@@ -113,7 +113,7 @@ export const APP_V3_META = {
     ink: "#141517",
     inkMuted: "#52555E",
     isDark: false,
-    bentoSpan: "7",
+    bentoSpan: "6",
     status: "testflight",
   },
   floor2d: {
@@ -315,7 +315,8 @@ export const APP_V3_META = {
     inkMuted: "#475260",
     isDark: false,
     bentoSpan: "6",
-    status: "testflight",
+    status: "live",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.devluce.numdraft",
     supportEmail: "devluce.studio@gmail.com",
   },
   akefuda: {

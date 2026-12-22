@@ -5,6 +5,7 @@ import {
   UI_COMMON,
   escHtml,
   pagePath,
+  playStoreUrlWithAttr,
   fullUrl,
   hubPath,
   privacyPath,
@@ -31,7 +32,7 @@ const ND_DATA = {
     navDemo: "2-Min Web Check",
     themeAria: "Toggle Crisp Drafting Vellum light or Midnight Blueprint dark theme",
     badges: [
-      "Preparing for Release · 6 Languages",
+      "Google Play · 6 Languages",
       "1-Tap Finger Scratchpad · 35% Ghost Ink",
       "Offline · Local SQLite",
     ],
@@ -50,8 +51,9 @@ const ND_DATA = {
     replayBtn: "Try Fresh 5-Question Set",
     geoQ: "What is NumDraft?",
     geoBody: "NumDraft (com.devluce.numdraft) is an offline numerical reasoning, quantitative logic, and data interpretation aptitude trainer for iOS and Android. Designed with clean Swiss millimeter drafting geometry, NumDraft uses a deterministic mulberry32 mathematical engine across 10 core exam categories and 32 parametric variants to generate endless verified questions with zero typos, 4 realistic trap choices, and 3-step formula explanations. Its signature 1-tap translucent Tracing Scratchpad lets learners write equations directly over word problems and 4×3 data tables with 3 ink colors and 35% ghost-ink persistence after closing. Paired with a 60-second precision pace bar, Daily 10-Question Seed Challenges, a 10-topic weakness heatmap, an automatic mistake review queue, and 9:16 score cards, NumDraft runs completely offline with local storage and zero mid-drill ads.",
-    bridgeCopy: "5-question check complete! Continue in NumDraft for endless 10-category × 32-variant drills, Daily 10-Question Seeds, 10-topic Weakness Heatmaps, Auto Mistake Queue, and the 10-Formula Codex, running offline on device.",
-    ctaSupport: "Release Info & Support",
+    bridgeCopy: "5-question check complete! Continue in NumDraft on Google Play for endless 10-category × 32-variant drills, Daily 10-Question Seeds, 10-topic Weakness Heatmaps, Auto Mistake Queue, and the 10-Formula Codex, running offline on device.",
+    reportStoreCta: "Continue on Google Play — Endless Drills",
+    ctaSupport: "Get on Google Play",
     featH2: "1-Tap Finger Scratchpad, 0% Typo Math Engine & 60s Precision Pace Ruler",
     feats: [
       ["01 / TRACING SCRATCHPAD", "Draw Directly Over Tables & Keep 35% Ghost Ink", "Tap once to open a smooth translucent drafting overlay right over any word problem or 4×3 table. Write with Graphite, Prussian Blue, or Signal Orange—when you tap Done, your work stays subtly visible at 35% ghost ink so you can pick ①–⑤ immediately."],
@@ -73,7 +75,7 @@ const ND_DATA = {
     navDemo: "2분 진단",
     themeAria: "스위스 제도지 라이트 / 야간 청사진 다크 테마 전환",
     badges: [
-      "출시 준비 중 · 6개 언어",
+      "Google Play 출시 · 6개 언어",
       "1탭 손가락 연습장 · 35% 고스트 잉크",
       "오프라인 · 로컬 SQLite",
     ],
@@ -92,8 +94,9 @@ const ND_DATA = {
     replayBtn: "새 5문항 다시 풀기",
     geoQ: "NumDraft(넘드래프트)란 무엇인가요?",
     geoBody: "NumDraft(com.devluce.numdraft)는 회원가입, 전화번호 입력, 오프라인으로 이용하는 수리·추리·자료해석 적성검사 무한 드릴 앱(iOS·Android)입니다. 스위스 밀리미터 제도지 인터페이스 위에 10대 출제 유형×32종 변형의 결정론 mulberry32 수학 엔진을 탑재해 오타 0%의 검산 완료 문항과 함정 보기 4개, 3단 공식 해설을 무한 생성합니다. 문제와 4×3 자료표 바로 위에 손가락으로 식을 쓰고 닫은 뒤에도 35% 고스트 잉크로 확인할 수 있는 1탭 반투명 계산 연습장, 60초 눈금자 페이스 바, 매일 동일 시드 10문항 챌린지, 10유형 약점 히트맵, 자동 오답 복습 큐, 10대 공식 도감, 9:16 성적표 저장을 제공하며 풀이 중 배너·강제 광고 0회를 유지합니다.",
-    bridgeCopy: "2분 5문항 진단 완료! NumDraft 앱에서 회원가입·10유형×32변형 무한 드릴, 매일 10문항 챌린지, 10유형 약점 히트맵, 자동 오답 복습 큐, 10대 공식 도감을 오프라인으로 이어가세요.",
-    ctaSupport: "출시 안내 & 고객지원",
+    bridgeCopy: "2분 5문항 진단 완료! Google Play의 NumDraft 앱에서 10유형×32변형 무한 드릴, 매일 10문항 챌린지, 10유형 약점 히트맵, 자동 오답 복습 큐, 10대 공식 도감을 오프라인으로 이어가세요.",
+    reportStoreCta: "Google Play에서 무한 드릴 이어하기",
+    ctaSupport: "Google Play에서 받기",
     featH2: "1탭 손가락 계산 연습장 · 오타 0% 수학 엔진 · 60초 정밀 눈금자",
     feats: [
       ["01 / 반투명 손가락 연습장", "자료표 위 1초 필기 & 35% 고스트 잉크 잔류", "상단 연습장 버튼을 한 번 누르면 문제와 4×3 수치 표 바로 위에 3색 펜(그래파이트·프러시안 블루·시그널 오렌지) 트레이싱 레이어가 열립니다. 완료로 닫아도 필기가 35%로 남아 계산 결과를 보며 ①~⑤를 즉시 탭할 수 있습니다."],
@@ -115,7 +118,7 @@ const ND_DATA = {
     navDemo: "2分5問診断",
     themeAria: "製図ライト／夜間青写真ダークテーマ切替",
     badges: [
-      "配信準備中 · 6言語",
+      "Google Play 公開中 · 6言語対応",
       "画面手書き計算メモ・35%ゴースト",
       "オフライン・端末内完結",
     ],
@@ -134,8 +137,9 @@ const ND_DATA = {
     replayBtn: "新しい5問に挑戦",
     geoQ: "NumDraft（ナムドラフト）とは？",
     geoBody: "NumDraft（com.devluce.numdraft）は、会員登録なし・電話番号不要・営業電話ゼロ・課金なしのオフライン完結の非言語・数的推理・資料解釈の適性検査対策アプリ（iOS・Android）です。10分野×32パターンの決定論数学エンジン（mulberry32）が毎問すべて自動検算済みの問題と3段階公式解説を無限生成するため、誤植ゼロ・問題枯渇ゼロを実現します。問題文や4×3データ表の上に指で直接途中式を書ける半透明「1タップ計算メモ」（3色ペン・閉じた後も35%残るゴーストインク機能）、60秒精密ルーラーペースバー、毎日同シード10問チャレンジ、10分野弱点ヒートマップ、自動間違い復習キュー、9:16成績カード保存を搭載し、解答中のバナー・強制広告ゼロで集中して学習できます。",
-    bridgeCopy: "2分5問診断完了！アプリ版 NumDraft なら、会員登録なし・営業電話ゼロで10分野×32パターンの無限演習、毎日10問チャレンジ、弱点ヒートマップ、自動間違い復習キュー、10大公式図鑑までオフラインでじっくり演習できます。",
-    ctaSupport: "配信案内・サポート",
+    bridgeCopy: "2分5問診断完了！Google Playの NumDraft アプリなら、会員登録なしで10分野×32パターンの無限演習、毎日10問チャレンジ、弱点ヒートマップ、自動間違い復習キュー、10大公式図鑑までオフラインでじっくり演習できます。",
+    reportStoreCta: "Google Playで無限演習を続ける",
+    ctaSupport: "Google Playで入手",
     featH2: "1タップ手書き計算メモ・誤植ゼロ数学エンジン・60秒ルーラーペース計",
     feats: [
       ["01 / 半透明手書き計算メモ", "問題や4×3データ表の上に直接書けて35%残存", "ボタン1タップで問題文・表の上に滑らかな半透明メモ層を展開。3色ペン（グラファイト・プルシアンブルー・シグナルオレンジ）で途中式を書き、閉じた後も35%ゴーストインクを見ながら5択を即タップできます。"],
@@ -157,7 +161,7 @@ const ND_DATA = {
     navDemo: "Test Web 2 Min",
     themeAria: "Cambiar entre tema claro Papel Milimetrado y oscuro Plano Nocturno",
     badges: [
-      "Próximamente · 6 Idiomas",
+      "Google Play · 6 Idiomas",
       "Borrador Táctil · Tinta Fantasma 35 %",
       "Offline · SQLite Local",
     ],
@@ -176,8 +180,9 @@ const ND_DATA = {
     replayBtn: "Nuevo Set de 5 Preguntas",
     geoQ: "¿Qué es NumDraft?",
     geoBody: "NumDraft (com.devluce.numdraft) es un entrenador offline y sin cuenta de cálculo numérico, razonamiento lógico e interpretación de tablas para iOS y Android. Inspirado en papel milimetrado de precisión suizo, emplea un motor matemático determinista mulberry32 con 10 categorías y 32 variantes para generar preguntas verificadas sin erratas, 4 distractores realistas y explicaciones en 3 pasos. Su borrador táctil translúcido en 1 toque permite escribir sobre tablas 4×3 en 3 colores y conserva tinta fantasma al 35 % tras cerrarlo, junto con regla de ritmo de 60 s, reto diario de 10 preguntas, mapa de puntos débiles, cola automática de errores y tarjetas 9:16—en modo offline.",
-    bridgeCopy: "¡Diagnóstico de 5 preguntas completado! Sigue en la app NumDraft con ejercicios infinitos de 10 categorías × 32 variantes, Reto Diario de 10 preguntas, Mapa de Puntos Débiles, Cola de Errores y Códice de 10 Fórmulas—offline.",
-    ctaSupport: "Soporte e Información",
+    bridgeCopy: "¡Diagnóstico de 5 preguntas completado! Sigue en la app NumDraft en Google Play con ejercicios infinitos de 10 categorías × 32 variantes, Reto Diario de 10 preguntas, Mapa de Puntos Débiles, Cola de Errores y Códice de 10 Fórmulas—offline.",
+    reportStoreCta: "Seguir en Google Play — Ejercicios infinitos",
+    ctaSupport: "Obtener en Google Play",
     featH2: "Borrador Táctil 1 Toque, Motor 0 % Erratas y Regla de Ritmo de 60 s",
     feats: [
       ["01 / BORRADOR TRANSLÚCIDO", "Escribe Sobre Tablas y Conserva 35 % Tinta Fantasma", "Toca una vez para abrir una capa translúcida directamente sobre el enunciado y la tabla 4×3 con 3 colores (Grafito, Azul Prusia y Naranja Señal). Al cerrar, tus notas siguen visibles al 35 % para elegir tu opción al instante."],
@@ -199,7 +204,7 @@ const ND_DATA = {
     navDemo: "2-Min Web-Check",
     themeAria: "Helles Millimeterpapier oder dunkles Blaupausen-Design umschalten",
     badges: [
-      "Bald verfügbar · 6 Sprachen",
+      "Google Play · 6 Sprachen",
       "1-Tap-Schmierzettel · 35 % Geister-Tinte",
       "Offline · Lokal gespeichert",
     ],
@@ -218,8 +223,9 @@ const ND_DATA = {
     replayBtn: "Neue 5 Fragen starten",
     geoQ: "Was ist NumDraft?",
     geoBody: "NumDraft (com.devluce.numdraft) ist ein Offline-Trainer ohne Konto für Zahlenlogik, Textaufgaben und Tabellenauswertung im Einstellungstest (iOS & Android). Im Design von Schweizer Millimeterpapier erzeugt die deterministische mulberry32-Mathe-Engine über 10 Themen und 32 Varianten endlose automatisch geprüfte Aufgaben ohne Tippfehler, mit 4 Fangantworten und 3-Schritt-Formelerklärungen. Der halbtransparente 1-Tap-Finger-Schmierzettel lässt dich direkt über Texten und 4×3-Tabellen in 3 Farben rechnen und zeigt nach dem Schließen 35 % Geister-Tinte – ergänzt um 60-Sekunden-Tempolineal, tägliche 10-Fragen-Challenge, Schwächen-Heatmap, automatische Fehler-Warteschlange und 9:16-Karten ohne Werbung beim Lösen.",
-    bridgeCopy: "5-Fragen-Check abgeschlossen! Trainiere in der NumDraft-App weiter mit endlosen Aufgaben (10 Themen × 32 Varianten), täglicher 10-Fragen-Challenge, Schwächen-Heatmap, Fehler-Warteschlange und 10-Formel-Kodex – offline.",
-    ctaSupport: "Infos & Support",
+    bridgeCopy: "5-Fragen-Check abgeschlossen! Trainiere in der NumDraft-App bei Google Play weiter mit endlosen Aufgaben (10 Themen × 32 Varianten), täglicher 10-Fragen-Challenge, Schwächen-Heatmap, Fehler-Warteschlange und 10-Formel-Kodex – offline.",
+    reportStoreCta: "Bei Google Play weiter — Endlose Drills",
+    ctaSupport: "Bei Google Play holen",
     featH2: "1-Tap-Schmierzettel, 0 %-Fehler-Engine & 60-Sekunden-Tempolineal",
     feats: [
       ["01 / FINGER-SCHMIERZETTEL", "Direkt Über Tabellen Rechnen & 35 % Geister-Tinte", "Ein Tipp öffnet eine transparente Zeichenfolie direkt über Aufgabe und 4×3-Tabelle mit 3 Farben (Graphit, Preußischblau, Signalorange). Nach dem Schließen bleiben Notizen mit 35 % sichtbar für die sofortige Antwortwahl."],
@@ -241,7 +247,7 @@ const ND_DATA = {
     navDemo: "2 分鐘診斷",
     themeAria: "切換製圖淺色或藍圖深色主題",
     badges: [
-      "即將推出 · 6 國語言",
+      "Google Play 已上架 · 6 國語言",
       "一鍵螢幕草稿紙・35% 筆跡保留",
       "離線運作・本機 SQLite",
     ],
@@ -260,8 +266,9 @@ const ND_DATA = {
     replayBtn: "再做一組新 5 題",
     geoQ: "什麼是 NumDraft？",
     geoBody: "NumDraft（com.devluce.numdraft）是一款免註冊、免填電話、零付費牆且 離線的數理邏輯與圖表判讀適性測驗訓練 App（iOS 與 Android）。以瑞士精密方格製圖紙美學打造，內建 10 大核心題型 × 32 種變體的決定論 mulberry32 數學引擎，自動驗算零誤植題目、4 個誘答選項與 3 步驟公式詳解。獨家一鍵半透明螢幕手寫草稿紙支援 3 色畫筆，收合後筆跡以 35% 保留於題目與 4×3 數據表上方便立即選答；並結合 60 秒精密尺規配速條、每日全球同種子 10 題挑戰、10 大弱點熱力圖、自動錯題複習佇列、10 大公式圖鑑與 9:16 成績單，作答中零橫幅零強制廣告。",
-    bridgeCopy: "2 分鐘 5 題診斷完成！在 NumDraft App 中免註冊無限練習 10 大題型 × 32 種變體、每日 10 題挑戰、10 大弱點熱力圖、自動錯題佇列與 10 大速算公式圖鑑——離線。",
-    ctaSupport: "支援與資訊",
+    bridgeCopy: "2 分鐘 5 題診斷完成！在 Google Play 的 NumDraft App 中免註冊無限練習 10 大題型 × 32 種變體、每日 10 題挑戰、10 大弱點熱力圖、自動錯題佇列與 10 大速算公式圖鑑——離線運作。",
+    reportStoreCta: "前往 Google Play 續練無限題庫",
+    ctaSupport: "前往 Google Play 下載",
     featH2: "一鍵螢幕草稿紙・零誤植數學引擎・60 秒精密尺規配速",
     feats: [
       ["01 / 半透明螢幕草稿紙", "直接在數據表上列式・收合保留 35% 柔和筆跡", "點擊按鈕即於題目與 4×3 數據表上方展開 3 色（石墨灰・普魯士藍・訊號橘）半透明手寫層；點擊完成後筆跡仍以 35% 留存，對照算式立即點擊 ①–⑤ 選項。"],
@@ -275,6 +282,9 @@ const ND_DATA = {
   },
 };
 
+const ND_PLAY_BASE = "https://play.google.com/store/apps/details?id=com.devluce.numdraft";
+const PLAY_ICON_SVG = `<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.5.8-.5 1.4v16.8c0 .6.2 1.1.5 1.4l.1.1 9.4-9.4v-.2L3.7 2.1l-.1.1zm12.6 12.6-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1zm-12.5 7 9.9-5.6-3.2-3.2-6.7 8.8zm0-19.6 6.7 8.8 3.2-3.2-9.9-5.6z"/></svg>`;
+
 export function renderNumDraft(langKey) {
   const D = ND_DATA[langKey];
   const U = UI_COMMON[langKey];
@@ -283,6 +293,7 @@ export function renderNumDraft(langKey) {
   const appPath = pagePath("numdraft", langKey);
   const privHref = privacyPath("numdraft", langKey);
   const suppHref = supportPath("numdraft", langKey);
+  const reportPlayHref = playStoreUrlWithAttr(ND_PLAY_BASE, "numdraft", "tool_report");
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -313,6 +324,9 @@ export function renderNumDraft(langKey) {
         operatingSystem: "iOS, Android",
         applicationCategory: "EducationalApplication",
         url: canonUrl,
+        installUrl: ND_PLAY_BASE,
+        downloadUrl: ND_PLAY_BASE,
+        sameAs: [ND_PLAY_BASE],
         image: `${SITE_ORIGIN}/assets/icons/numdraft.png`,
         inLanguage: ALL_IN_LANGUAGE,
         offers: {
@@ -510,6 +524,9 @@ ${JSON.stringify(jsonLd, null, 2)}
               <button type="button" class="btn" data-role="replay-btn">${escHtml(D.replayBtn)}</button>
             </div>
             <p class="report-bridge">${escHtml(D.bridgeCopy)}</p>
+            <div class="report-store">
+              <a class="btn btn--prussian report-store__play-btn" href="${escHtml(reportPlayHref)}" rel="noopener noreferrer" data-analytics-event="store_cta_click" data-app="numdraft" data-store="google_play" data-slot="tool_report">${PLAY_ICON_SVG}<span>${escHtml(D.reportStoreCta)}</span></a>
+            </div>
           </div>
 
           <div class="demo-toast" data-role="demo-toast" hidden aria-live="polite"></div>

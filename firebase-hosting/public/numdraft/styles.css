@@ -1083,6 +1083,23 @@ a:hover {
   color: var(--text-secondary);
 }
 
+.report-store {
+  margin-top: 14px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.report-store__play-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.report-store__play-btn:hover {
+  text-decoration: none;
+}
+
 .demo-toast {
   margin-top: 12px;
   padding: 9px 13px;

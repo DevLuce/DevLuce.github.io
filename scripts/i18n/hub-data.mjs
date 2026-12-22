@@ -5,6 +5,7 @@ import {
   UI_COMMON,
   escHtml,
   pagePath,
+  playStoreUrlWithAttr,
   fullUrl,
   hubPath,
   studioDefaultOgImage,
@@ -136,6 +137,12 @@ export function renderHubPage(langKey) {
             name: APP_V3_META[slug].name,
             operatingSystem: APP_V3_META[slug].operatingSystem || "iOS, Android",
             url: fullUrl(slug, langKey),
+            ...(APP_V3_META[slug].status === "live" && APP_V3_META[slug].playStoreUrl
+              ? {
+                  installUrl: APP_V3_META[slug].playStoreUrl,
+                  sameAs: [APP_V3_META[slug].playStoreUrl],
+                }
+              : {}),
             inLanguage: ALL_IN_LANGUAGE,
             ...(APP_V3_META[slug].noOffers ? {} : { offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }),
             description: APP_V3_COPY[slug][langKey].short,
@@ -211,6 +218,7 @@ export function renderHubPage(langKey) {
               <div class="bento-card__actions">
                 <a class="v3-pill-btn v3-pill-btn--accent" href="${appHref}">${escHtml(UI.openLabel)}</a>
                 ${meta.hasTool ? `<a class="v3-pill-btn v3-pill-btn--ghost" href="${appHref}#workbench-tool">${escHtml(UI.appNavTool)}</a>` : ""}
+                ${meta.status === "live" && meta.playStoreUrl ? `<a class="v3-pill-btn v3-pill-btn--ghost" href="${escHtml(playStoreUrlWithAttr(meta.playStoreUrl, slug, "hub_bento"))}" rel="noopener noreferrer" data-analytics-event="store_cta_click" data-app="${slug}" data-store="google_play" data-slot="hub_bento">${escHtml(UI.appCtaGooglePlay)}</a>` : ""}
               </div>
             </div>
 ${mediaHtml}
