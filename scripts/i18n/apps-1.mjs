@@ -27,7 +27,7 @@ const PLAY_SVG = `<svg class="btn__svg" viewBox="0 0 24 24" fill="currentColor" 
 const SC_DATA = {
   en: {
     appName: "SwipeClean: Photo Cleaner",
-    title: "SwipeClean — offline On-Device Swipe Photo Cleaner",
+    title: "SwipeClean — On-Device Swipe Photo Cleaner",
     desc: "Clean 100 photos daily with zero mid-swipe ads and 100% on-device privacy. Group similar shots, scrub large videos & review before deleting.",
     nav: ["Features", "Screenshots", "FAQ"],
     metaSub: "By DevLuce · iOS 15.1+ & Android 10+ · v1.0.0",
@@ -159,7 +159,7 @@ const SC_DATA = {
   },
   es: {
     appName: "SwipeClean: Limpiar Fotos",
-    title: "SwipeClean — Limpiador de Fotos offline y Local",
+    title: "SwipeClean — Limpiador de Fotos Local",
     desc: "Limpia 100 fotos al día sin anuncios al deslizar y 100 % en tu dispositivo. Agrupa similares, revisa videos grandes y papelera segura.",
     nav: ["Funciones", "Capturas", "FAQ"],
     metaSub: "Por DevLuce · iOS 15.1+ y Android 10+ · v1.0.0",
@@ -203,7 +203,7 @@ const SC_DATA = {
   },
   de: {
     appName: "SwipeClean: Fotos Aufräumen",
-    title: "SwipeClean — offline Foto-Cleaner Lokal",
+    title: "SwipeClean — Lokaler Foto-Cleaner",
     desc: "100 Fotos täglich aufräumen ohne Werbung beim Wischen & 100 % lokal. Ähnliche Fotos gruppieren, große Videos prüfen & sicher löschen.",
     nav: ["Funktionen", "Screenshots", "FAQ"],
     metaSub: "Von DevLuce · iOS 15.1+ & Android 10+ · v1.0.0",
@@ -316,12 +316,16 @@ export function renderSwipeClean(langKey) {
         "@id": `${SITE_ORIGIN}/swipeclean/#app`,
         name: d.appName,
         alternateName: "SwipeClean",
+        identifier: "com.devluce.swipeclean",
         applicationCategory: "UtilitiesApplication",
         operatingSystem: "iOS 15.1+, Android 10+",
         softwareVersion: "1.0.0",
         inLanguage: ALL_IN_LANGUAGE,
         url: canon,
+        installUrl: ["https://apps.apple.com/app/id6841495548", "https://play.google.com/store/apps/details?id=com.devluce.swipeclean"],
         downloadUrl: ["https://apps.apple.com/app/id6841495548", "https://play.google.com/store/apps/details?id=com.devluce.swipeclean"],
+        sameAs: ["https://apps.apple.com/app/id6841495548", "https://play.google.com/store/apps/details?id=com.devluce.swipeclean"],
+        image: `${SITE_ORIGIN}/swipeclean/assets/icon-512.png`,
         screenshot: [1, 2, 3, 4, 5].map((n) => `${SITE_ORIGIN}/swipeclean/assets/screenshots/${shotDir}/0${n}.webp`),
         offers: { "@type": "Offer", price: "0", priceCurrency: "USD", availability: "https://schema.org/InStock" },
         publisher: { "@id": `${SITE_ORIGIN}/#organization` },

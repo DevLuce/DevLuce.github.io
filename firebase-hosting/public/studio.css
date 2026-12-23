@@ -211,6 +211,10 @@ html[lang="zh-Hant"] .hub-hero__copy h1 {
   --stage-glow: rgba(250, 204, 21, 0.24);
   --stage-tint: #2E1065;
 }
+.hardware-stage[data-active-app="swipeclean"] {
+  --stage-glow: rgba(10, 132, 114, 0.28);
+  --stage-tint: #0F2622;
+}
 .hardware-stage[data-active-app="retrohue"] {
   --stage-glow: rgba(232, 155, 76, 0.26);
   --stage-tint: #1E1813;
