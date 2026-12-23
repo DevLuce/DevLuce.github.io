@@ -1153,6 +1153,27 @@ h1, h2, h3 {
   margin-top: 14px;
 }
 
+.result-store {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1.5px dashed var(--border-subtle);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.result-store__play-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.result-store__play-btn:hover {
+  text-decoration: none;
+}
+
 .skin-select {
   display: inline-flex;
   align-items: center;

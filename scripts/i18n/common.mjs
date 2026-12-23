@@ -1,7 +1,7 @@
 export const SITE_ORIGIN = "https://devluce-studio.web.app";
 export const TODAY = "2026-12-23";
 
-export const LIVE_APP_SLUGS = ["crowngrid", "loadrack", "glazesort", "numdraft"];
+export const LIVE_APP_SLUGS = ["crowngrid", "loadrack", "glazesort", "numdraft", "blindslot"];
 
 export const APP_SLUGS = [
   "swipeclean",

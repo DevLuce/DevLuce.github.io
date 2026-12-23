@@ -105,7 +105,8 @@
       posterBlindTierTag: "BLIND {count} // S\u2013D TIERS",
       posterBracketRankTag: "{size}-BRACKET // CHAMPION",
       posterBracketTierTag: "{size}-BRACKET // S\u2013D TIERS",
-      posterFooterNote: "100% FREE OFFLINE RANKING"
+      posterFooterNote: "OFFLINE BLIND RANKING",
+      playStoreCta: "Play 45 Decks Offline — Google Play"
     },
     ko: {
       dailyPrefix: "오늘의",
@@ -171,7 +172,8 @@
       posterBlindTierTag: "블라인드 {count} // S\u2013D 티어표",
       posterBracketRankTag: "{size}강 토너먼트 // 우승",
       posterBracketTierTag: "{size}강 토너먼트 // S\u2013D 티어표",
-      posterFooterNote: "100% 무료 \u00b7 오프라인 블라인드 랭킹"
+      posterFooterNote: "오프라인 블라인드 랭킹",
+      playStoreCta: "Google Play에서 45종 덱 오프라인 플레이"
     },
     ja: {
       dailyPrefix: "今日の",
@@ -237,7 +239,8 @@
       posterBlindTierTag: "ブラインド{count} // S\u301cDティア表",
       posterBracketRankTag: "{size}強大会 // 優勝",
       posterBracketTierTag: "{size}強大会 // S\u301cDティア表",
-      posterFooterNote: "完全無料 \u00b7 オフラインランキング"
+      posterFooterNote: "オフラインランキング",
+      playStoreCta: "Google Playで45デッキをオフライン体験"
     },
     es: {
       dailyPrefix: "DIARIO",
@@ -303,7 +306,8 @@
       posterBlindTierTag: "CIEGO {count} // TIERS S\u2013D",
       posterBracketRankTag: "TORNEO {size} // CAMPE\u00d3N",
       posterBracketTierTag: "TORNEO {size} // TIERS S\u2013D",
-      posterFooterNote: "100 % GRATIS \u00b7 RANKING OFFLINE"
+      posterFooterNote: "RANKING OFFLINE",
+      playStoreCta: "Juega 45 mazos offline — Google Play"
     },
     de: {
       dailyPrefix: "TAGES",
@@ -369,7 +373,8 @@
       posterBlindTierTag: "BLIND {count} // S\u2013D TIERS",
       posterBracketRankTag: "{size}ER-TURNIER // SIEGER",
       posterBracketTierTag: "{size}ER-TURNIER // S\u2013D TIERS",
-      posterFooterNote: "100 % GRATIS \u00b7 OFFLINE-RANGLISTE"
+      posterFooterNote: "OFFLINE-RANGLISTE",
+      playStoreCta: "45 Decks offline spielen — Google Play"
     },
     "zh-hant": {
       dailyPrefix: "每日",
@@ -435,7 +440,8 @@
       posterBlindTierTag: "盲排 {count} // S\u2013D 層級表",
       posterBracketRankTag: "{size} 強錦標賽 // 冠軍",
       posterBracketTierTag: "{size} 強錦標賽 // S\u2013D 層級表",
-      posterFooterNote: "100% 免費 \u00b7 離線盲排排行榜"
+      posterFooterNote: "離線盲排排行榜",
+      playStoreCta: "前往 Google Play 離線暢玩 45 款牌組"
     }
   };
 
@@ -670,7 +676,7 @@
 
     // Sub-note outside frame
     ctx.fillStyle = subText;
-    var footerNoteText = opts.footerNote || "100% FREE OFFLINE RANKING";
+    var footerNoteText = opts.footerNote || "OFFLINE BLIND RANKING";
     var footerNoteSize = fitText(footerNoteText, W - 168, 20, "700", displayFont);
     ctx.font = "700 " + footerNoteSize + "px " + displayFont;
     ctx.fillText(footerNoteText, 84, 1862);
@@ -1070,6 +1076,17 @@
 
       targetEl.appendChild(actions);
       targetEl.appendChild(copyFeedback);
+
+      var storeRow = el("div", "result-store");
+      var playLink = el("a", "btn btn--cobalt result-store__play-btn", S.playStoreCta);
+      playLink.href = "https://play.google.com/store/apps/details?id=com.devluce.blindslot&referrer=utm_source%3Ddevluce_web%26utm_medium%3Dtool_report%26utm_campaign%3Dblindslot";
+      playLink.rel = "noopener noreferrer";
+      playLink.setAttribute("data-analytics-event", "store_cta_click");
+      playLink.setAttribute("data-app", "blindslot");
+      playLink.setAttribute("data-store", "google_play");
+      playLink.setAttribute("data-slot", "tool_report");
+      storeRow.appendChild(playLink);
+      targetEl.appendChild(storeRow);
     }
 
     function renderBlind() {

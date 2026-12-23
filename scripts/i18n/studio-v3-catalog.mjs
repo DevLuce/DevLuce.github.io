@@ -7,15 +7,15 @@ export const SCREEN_MANIFEST = JSON.parse(
   fs.readFileSync(path.join(__dirname, "screen-manifest.json"), "utf8")
 );
 
-export const HERO_FEATURED_SLUGS = ["crowngrid", "loadrack", "glazesort", "numdraft", "stanch"];
+export const HERO_FEATURED_SLUGS = ["crowngrid", "loadrack", "glazesort", "numdraft", "blindslot"];
 
 export const BENTO_FLAGSHIP_SLUGS = [
   "crowngrid",
   "loadrack",
   "glazesort",
   "numdraft",
+  "blindslot",
   "stanch",
-  "invopdf",
 ];
 
 export const WORKBENCH_TOOL_SLUGS = [
@@ -23,6 +23,7 @@ export const WORKBENCH_TOOL_SLUGS = [
   "loadrack",
   "glazesort",
   "numdraft",
+  "blindslot",
   "stanch",
   "invopdf",
   "floor2d",
@@ -38,7 +39,6 @@ export const WORKBENCH_TOOL_SLUGS = [
   "notegrand",
   "akefuda",
   "foilclash",
-  "blindslot",
   "retrohue",
   "neatloop",
   "peakdeck",
@@ -49,6 +49,7 @@ export const STUDIO_ORDER_SLUGS = [
   "loadrack",
   "glazesort",
   "numdraft",
+  "blindslot",
   "rankrail",
   "stanch",
   "invopdf",
@@ -65,7 +66,6 @@ export const STUDIO_ORDER_SLUGS = [
   "notegrand",
   "akefuda",
   "foilclash",
-  "blindslot",
   "retrohue",
   "neatloop",
   "peakdeck",
@@ -403,7 +403,10 @@ export const APP_V3_META = {
     ink: "#FAF8FF",
     inkMuted: "#D7C9F2",
     isDark: true,
-    status: "testflight",
+    bentoSpan: "6",
+    status: "live",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.devluce.blindslot",
+    supportEmail: "devluce.studio@gmail.com",
   },
   retrohue: {
     name: "RetroHue",

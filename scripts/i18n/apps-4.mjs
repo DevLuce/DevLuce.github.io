@@ -5,6 +5,7 @@ import {
   UI_COMMON,
   escHtml,
   pagePath,
+  playStoreUrlWithAttr,
   fullUrl,
   hubPath,
   privacyPath,
@@ -29,7 +30,7 @@ const BS_DATA = {
     ogDesc: "Play today's Daily Blind 5, accept friend ?d= rebuttal challenges, and build 16-bracket S-D tier list PNGs in your browser with zero login.",
     navTool: "Web Tool",
     themeAria: "Toggle light or dark risograph theme",
-    badges: ["TestFlight · 6 Languages", "Zero Mid-Round Ads", "offline · Zero Login · Offline"],
+    badges: ["Google Play · 6 Languages", "Zero Mid-Round Ads", "Zero Login · Offline"],
     h1: "Blind Rank 1–5 & 16-Bracket — Zero Mid-Round Ads.",
     lead: "Draw mystery cards one by one and stamp them into slots 01–05 without knowing what comes next—or run a 16-item knockout bracket and export a crisp S–D Tier List PNG directly in your browser.",
     tabBlind: "Daily Blind 5",
@@ -50,8 +51,8 @@ const BS_DATA = {
     customStart: "Start Custom Bracket",
     geoQ: "What is BlindSlot?",
     geoBody: "BlindSlot (com.devluce.blindslot) is an offline, zero-login blind ranking (1–5 and 1–10), 16-item tournament bracket, and S-to-D tier list app for iOS and Android. Launching straight into today's Daily Blind 5 stage with zero mid-round ads, BlindSlot lets players draw mystery cards one at a time, lock slots without knowing what comes next, use an optional once-per-round 1-Swap Rescue, flip any result into an S–D Tier List in one tap, explore 45 original curated decks or build unlimited custom photo decks locally, export 9:16 Risograph result posters, and challenge friends with offline same-order codes that compute your exact Match %.",
-    bridgeCopy: "Want 45 original decks, unlimited custom photo decks, Blind 10, Daily Streaks & 9:16 Risograph posters offline? Get BlindSlot — offline on iOS & Android.",
-    ctaSupport: "TestFlight & Support",
+    bridgeCopy: "Want 45 original decks, unlimited custom photo decks, Blind 10, Daily Streaks & 9:16 Risograph posters offline? Get BlindSlot on Google Play.",
+    ctaSupport: "Get on Google Play",
     featH2: "3 Modes, 45 Original Decks & Offline Rebuttal Duels",
     feats: [
       ["01 / ZERO MID-ADS", "0-Second Daily Blind 5 & Blind 10", "Jump straight into today's global Daily Blind 5 seed with zero login wall and zero banners or popups mid-round. Lock mystery cards into slots 01–05 (or 01–10) and use the optional once-per-round 1-Swap Rescue if a surprise favorite drops late."],
@@ -71,9 +72,9 @@ const BS_DATA = {
     ogDesc: "로그인 없이 바로 즐기는 오늘의 Daily Blind 5, 친구 ?d= 반박 챌린지, 16강 이상형 월드컵 & S–D 티어표 PNG 생성기.",
     navTool: "웹 도구",
     themeAria: "라이트/다크 리소그래프 테마 전환",
-    badges: ["TestFlight · 6개 언어", "플레이 중 광고 0건", "· 로그인 0초 · 오프라인"],
+    badges: ["Google Play 출시 · 6개 언어", "플레이 중 광고 0건", "로그인 0초 · 오프라인"],
     h1: "블라인드 랭킹 1–5 & 16강 월드컵 — 플레이 중 광고 0건.",
-    lead: "다음 항목을 모르는 상태로 미스터리 카드를 1장씩 뽑아 1~5번 슬롯에 즉시 꽂아 보세요. 친구와 같은 순서로 붙는 ?d= 반박 링크, 16강 이상형 월드컵, S–D 티어표 PNG 저장까지 로그인 없이 입니다.",
+    lead: "다음 항목을 모르는 상태로 미스터리 카드를 1장씩 뽑아 1~5번 슬롯에 즉시 꽂아 보세요. 친구와 같은 순서로 붙는 ?d= 반박 링크, 16강 이상형 월드컵, S–D 티어표 PNG 저장까지 로그인 없이 브라우저에서 바로 이용할 수 있습니다.",
     tabBlind: "Daily Blind 5",
     tabBlindTag: "?d= 반박",
     tabBracket: "16강 월드컵 & 티어표",
@@ -92,8 +93,8 @@ const BS_DATA = {
     customStart: "커스텀 월드컵 시작",
     geoQ: "BlindSlot이란 무엇인가요?",
     geoBody: "BlindSlot(com.devluce.blindslot)은 회원가입 없이 3초 만에 시작하고 플레이 도중 광고 0건을 지키는 오프라인 블라인드 랭킹(1–5 / 1–10), 16강 이상형 월드컵, S–D 티어표 앱(iOS·Android)입니다. 매일 전 세계 동일 순서로 출제되는 Daily Blind 5, 10슬롯 Blind 10, 16강 토너먼트와 1탭 S–D 티어표 전환을 제공하며, 45개 오리지널 덱과 무제한 내 사진 커스텀 덱, 자발적 1회 슬롯 스왑, 9:16 리소그래프 결과 포스터 및 친구와 같은 순서로 대결해 일치율(%)을 비교하는 오프라인 챌린지 코드를 지원합니다.",
-    bridgeCopy: "45개 꿀잼 덱, 내 앨범 사진 커스텀 덱, Blind 10, 데일리 스트릭과 9:16 리소그래프 포스터를 오프라인으로 즐기세요. BlindSlot iOS / Android 오프라인.",
-    ctaSupport: "TestFlight & 고객지원",
+    bridgeCopy: "45개 오리지널 덱, 내 앨범 사진 커스텀 덱, Blind 10, 데일리 스트릭과 9:16 리소그래프 포스터를 오프라인으로 즐기세요. Google Play에서 BlindSlot을 받아보세요.",
+    ctaSupport: "Google Play에서 받기",
     featH2: "3대 플레이 모드 · 45개 오리지널 덱 · 동일 순서 반박 대결",
     feats: [
       ["01 / 플레이 중 광고 0건", "0초 직진입 Daily Blind 5 & Blind 10", "회원가입이나 라운드 중 배너·전면 광고 없이 오늘의 Daily Blind 5 무대로 바로 진입합니다. 1장씩 추첨되는 카드를 01~05(또는 01~10) 슬롯에 스탬프처럼 잠그고, 후회될 땐 라운드당 1회 스왑으로 만회하세요."],
@@ -113,9 +114,9 @@ const BS_DATA = {
     ogDesc: "登録不要で今すぐ遊べる今日のDaily Blind 5、同一シード?d=対戦コード、16強トーナメント＆S–Dティア表PNG出力。",
     navTool: "Webツール",
     themeAria: "ライト／ダークテーマ切替",
-    badges: ["TestFlight · 6言語対応", "プレイ中広告ゼロ", "100%  · 登録不要 · オフライン"],
+    badges: ["Google Play 公開中 · 6言語対応", "プレイ中広告ゼロ", "登録不要 · オフライン"],
     h1: "ブラインド順位1–5＆16強大会 — プレイ中広告ゼロ。",
-    lead: "次のお題が見えない状態で1枚ずつカードを引き、01〜05のスロットへ直感配置。友達と同じ順番で競う?d=対戦リンクや16強トーナメント＆S〜Dティア表PNG保存まで登録不要でです。",
+    lead: "次のお題が見えない状態で1枚ずつカードを引き、01〜05のスロットへ直感配置。友達と同じ順番で競う?d=対戦リンクや16強トーナメント＆S〜Dティア表PNG保存まで登録不要でブラウザから楽しめます。",
     tabBlind: "Daily Blind 5",
     tabBlindTag: "?d= 対戦",
     tabBracket: "16強大会＆ティア表",
@@ -133,9 +134,9 @@ const BS_DATA = {
     customItemsPh: "4〜16項目を1行に1つずつ入力...",
     customStart: "カスタム大会を開始",
     geoQ: "BlindSlot とは？",
-    geoBody: "BlindSlot（com.devluce.blindslot）は、登録不要で起動3秒から遊べ、プレイ中の広告ゼロを徹底したオフラインのブラインドランキング（1–5／1–10）・16強トーナメント・S〜Dティア表アプリ（iOS／Android）です。毎日世界共通シードで出題されるDaily Blind 5、10枠のBlind 10、ワンタップS〜Dティア表変換、厳選45オリジナルデッキと無制限の写真カスタムデッキ、9:16リソグラフ結果ポスター、友達と同一順で一致率（%）を比べるオフライン対戦コードをすべてで提供します。",
-    bridgeCopy: "厳選45デッキ・アルバム写真カスタムデッキ・Blind 10・連続記録・9:16ポスターをオフラインで楽しもう。BlindSlot iOS / Android オフライン。",
-    ctaSupport: "TestFlight・サポート",
+    geoBody: "BlindSlot（com.devluce.blindslot）は、登録不要で起動3秒から遊べ、プレイ中の広告ゼロを徹底したオフラインのブラインドランキング（1–5／1–10）・16強トーナメント・S〜Dティア表アプリ（iOS／Android）です。毎日世界共通シードで出題されるDaily Blind 5、10枠のBlind 10、ワンタップS〜Dティア表変換、厳選45オリジナルデッキと無制限の写真カスタムデッキ、9:16リソグラフ結果ポスター、友達と同一順で一致率（%）を比べるオフライン対戦コードを端末内完結で提供します。",
+    bridgeCopy: "厳選45デッキ・アルバム写真カスタムデッキ・Blind 10・連続記録・9:16ポスターをオフラインで楽しもう。Google PlayでBlindSlotを入手できます。",
+    ctaSupport: "Google Playで入手",
     featH2: "3モード・厳選45デッキ・同一シード対戦コード",
     feats: [
       ["01 / プレイ中広告ゼロ", "起動即プレイのDaily Blind 5＆Blind 10", "登録画面もラウンド途中のバナー・強制広告も一切なし。次が見えない緊張感のまま01〜05（または01〜10）へ配置し、迷った時は1ラウンド1回限定の入替で挽回できます。"],
@@ -155,7 +156,7 @@ const BS_DATA = {
     ogDesc: "Juega el Daily Blind 5 de hoy, acepta retos ?d= en igual orden y exporta tu Tier List S-D en PNG y sin registro.",
     navTool: "Herramienta Web",
     themeAria: "Cambiar tema claro u oscuro",
-    badges: ["TestFlight · 6 Idiomas", "Cero Anuncios al Jugar", "offline · Sin Registro · Offline"],
+    badges: ["Google Play · 6 Idiomas", "Cero Anuncios al Jugar", "Sin Registro · Offline"],
     h1: "Ranking Ciego 1–5 y Torneo de 16 — Cero Anuncios al Jugar.",
     lead: "Saca cartas misteriosas una por una sin saber cuál sigue y fíjalas del 01 al 05, o juega un torneo de 16 y descarga tu Tier List S–D en PNG directo desde tu navegador.",
     tabBlind: "Daily Blind 5",
@@ -176,8 +177,8 @@ const BS_DATA = {
     customStart: "Iniciar torneo propio",
     geoQ: "¿Qué es BlindSlot?",
     geoBody: "BlindSlot (com.devluce.blindslot) es una app offline y sin registro de ranking ciego (1–5 y 1–10), torneo de 16 y tier list S–D offline para iOS y Android. Entra directo al Daily Blind 5 diario sin anuncios en partida, fija cartas misteriosas sin conocer la siguiente, usa 1 intercambio opcional por ronda, cambia cualquier resultado a Tier List S–D en un toque, explora 45 mazos originales o crea mazos ilimitados con tus fotos, exporta pósters 9:16 y desafía amigos con códigos offline de igual orden y % de coincidencia.",
-    bridgeCopy: "¿Quieres 45 mazos originales, mazos ilimitados con tus fotos, Blind 10, rachas diarias y pósters 9:16 sin conexión? Consigue BlindSlot — offline en iOS y Android.",
-    ctaSupport: "TestFlight y Soporte",
+    bridgeCopy: "¿Quieres 45 mazos originales, mazos ilimitados con tus fotos, Blind 10, rachas diarias y pósters 9:16 sin conexión? Consigue BlindSlot en Google Play.",
+    ctaSupport: "Obtener en Google Play",
     featH2: "3 Modos, 45 Mazos Originales y Retos en Igual Orden",
     feats: [
       ["01 / CERO ANUNCIOS AL JUGAR", "Daily Blind 5 y Blind 10 al instante", "Empieza el Daily Blind 5 global en 3 segundos sin registro ni banners durante la ronda. Bloquea cartas del 01 al 05 (o 01–10) y usa el intercambio 1× opcional si llega tu favorito al final."],
@@ -191,13 +192,13 @@ const BS_DATA = {
   },
   de: {
     appName: "BlindSlot: Blind Ranking Spiel",
-    webToolName: "BlindSlot r Daily Blind 5 & 16er-Turnier Generator",
+    webToolName: "BlindSlot Daily Blind 5 & 16er-Turnier Generator",
     title: "BlindSlot — Blind Ranking 1-5, 16er-Turnier & Tier List",
     desc: "Spiele Daily Blind 5, 16er-Turniere & S-D-Tier-Lists im Browser oder offline auf iOS & Android – ganz ohne Werbung mitten im Zug.",
     ogDesc: "Spiele das heutige Daily Blind 5, nimm ?d=-Vergleichscodes an und exportiere S-D-Tier-List-PNGs ohne Anmeldung.",
     navTool: "Web-Tool",
     themeAria: "Helles oder dunkles Risografie-Design umschalten",
-    badges: ["TestFlight · 6 Sprachen", "Keine Werbung im Zug", "offline · Ohne Login · Offline"],
+    badges: ["Google Play · 6 Sprachen", "Keine Werbung im Zug", "Ohne Login · Offline"],
     h1: "Blind Ranking 1–5 & 16er-Turnier — Ohne Werbung im Zug.",
     lead: "Ziehe Überraschungskarten nacheinander ohne Vorschau auf die Plätze 01–05 – oder starte ein 16er-K.-o.-Turnier und lade deine S–D-Tier-List als PNG direkt im Browser herunter.",
     tabBlind: "Daily Blind 5",
@@ -218,8 +219,8 @@ const BS_DATA = {
     customStart: "Eigenes Turnier starten",
     geoQ: "Was ist BlindSlot?",
     geoBody: "BlindSlot (com.devluce.blindslot) ist eine Offline-App ohne Anmeldung für Blind Ranking (1–5 und 1–10), 16er-Turniere und S–D-Tier-Lists auf iOS und Android. Ohne Werbung mitten im Zug ziehst du Überraschungskarten einzeln auf die Plätze 01–05 oder 01–10, nutzt optional einmal je Runde den 1×-Tausch, wechselst mit einem Tipp zur S–D-Tier-List, spielst 45 originale Decks oder unbegrenzte eigene Fotodecks lokal, exportierst 9:16-Risografie-Poster und forderst Freunde per Offline-Vergleichscode inklusive Match-% heraus.",
-    bridgeCopy: "Lust auf 45 originale Decks, unbegrenzte Fotodecks, Blind 10, Daily-Streaks & 9:16-Risografie-Poster offline? Hol dir BlindSlot — offline für iOS & Android.",
-    ctaSupport: "TestFlight & Support",
+    bridgeCopy: "Lust auf 45 originale Decks, unbegrenzte Fotodecks, Blind 10, Daily-Streaks & 9:16-Risografie-Poster offline? Hol dir BlindSlot bei Google Play.",
+    ctaSupport: "Bei Google Play holen",
     featH2: "3 Modi, 45 Originale Decks & Gleiche-Reihenfolge-Duell",
     feats: [
       ["01 / KEINE WERBUNG IM ZUG", "Sofortstart in Daily Blind 5 & Blind 10", "Starte direkt in die heutige globale Daily-Blind-5-Runde ohne Login, ohne Banner und ohne Popups. Verankere Karten auf 01–05 (oder 01–10) und nutze bei Bedarf einmal pro Runde den 1×-Tausch."],
@@ -239,7 +240,7 @@ const BS_DATA = {
     ogDesc: "免登入暢玩今日 Daily Blind 5、好友 ?d= 同序反駁挑戰與 16 強淘汰賽 S-D 層級表 PNG 下載。",
     navTool: "網頁工具",
     themeAria: "切換淺色或深色孔版印刷主題",
-    badges: ["TestFlight · 6 國語言", "遊玩過程零廣告", "離線 · 免登入 · 離線"],
+    badges: ["Google Play 已上架 · 6 國語言", "遊玩過程零廣告", "免登入 · 離線"],
     h1: "盲排 1–5 與 16 強錦標賽 — 遊玩過程零廣告。",
     lead: "在完全不知道下一張的前提下逐一抽出神秘卡片，直接蓋章鎖定 01–05 名次；或開啟 16 強二選一淘汰賽，在瀏覽器免上傳一鍵下載 S–D 層級表 PNG。",
     tabBlind: "Daily Blind 5",
@@ -260,8 +261,8 @@ const BS_DATA = {
     customStart: "開始自訂錦標賽",
     geoQ: "什麼是 BlindSlot？",
     geoBody: "BlindSlot（com.devluce.blindslot）是一款免登入、遊玩過程完全零廣告的 離線盲排排行榜（1–5／1–10）、16 強錦標賽與 S–D 層級表 App（iOS 與 Android）。開啟即進入每日全球同序的 Daily Blind 5，支援 10 格 Blind 10、每回合自願 1 次交換槽位、一鍵切換 S–D 層級表、45 款原創牌組與無限相簿照片自訂牌組、9:16 孔版印刷結果海報，以及免伺服器計算一致率（%）的好友同序反駁代碼。",
-    bridgeCopy: "想離線暢玩 45 款原創牌組、無限自訂照片牌組、Blind 10、每日連勝與 9:16 孔版印刷海報？立即體驗 BlindSlot（iOS / Android）。",
-    ctaSupport: "TestFlight 與支援",
+    bridgeCopy: "想離線暢玩 45 款原創牌組、無限自訂照片牌組、Blind 10、每日連勝與 9:16 孔版印刷海報？立即前往 Google Play 下載 BlindSlot。",
+    ctaSupport: "前往 Google Play 下載",
     featH2: "3 大模式・45 款原創牌組・離線同序反駁對決",
     feats: [
       ["01 / 遊玩零廣告", "開啟即玩 Daily Blind 5 與 Blind 10", "無雜亂首頁與途中插播廣告，直接挑戰今日全球相同順序的 Daily Blind 5。將神秘卡片逐張排入 01–05（或 01–10），壓軸最愛晚到時還可用每回合 1 次交換補救。"],
@@ -275,6 +276,8 @@ const BS_DATA = {
   },
 };
 
+const BS_PLAY_BASE = "https://play.google.com/store/apps/details?id=com.devluce.blindslot";
+
 export function renderBlindSlot(langKey) {
   const D = BS_DATA[langKey];
   const U = UI_COMMON[langKey];
@@ -283,6 +286,7 @@ export function renderBlindSlot(langKey) {
   const appPath = pagePath("blindslot", langKey);
   const privHref = privacyPath("blindslot", langKey);
   const suppHref = supportPath("blindslot", langKey);
+  const bridgePlayHref = playStoreUrlWithAttr(BS_PLAY_BASE, "blindslot", "tool_bridge");
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -301,7 +305,7 @@ export function renderBlindSlot(langKey) {
         contactPoint: {
           "@type": "ContactPoint",
           contactType: "customer support",
-          email: "whchoi000@gmail.com",
+          email: "devluce.studio@gmail.com",
           availableLanguage: ALL_IN_LANGUAGE,
         },
       },
@@ -312,6 +316,9 @@ export function renderBlindSlot(langKey) {
         operatingSystem: "iOS, Android",
         applicationCategory: "EntertainmentApplication",
         url: canonUrl,
+        installUrl: BS_PLAY_BASE,
+        downloadUrl: BS_PLAY_BASE,
+        sameAs: [BS_PLAY_BASE],
         image: `${SITE_ORIGIN}/assets/icons/blindslot.png`,
         inLanguage: ALL_IN_LANGUAGE,
         offers: {
@@ -528,7 +535,7 @@ ${JSON.stringify(jsonLd, null, 2)}
         <div class="app-bridge">
           <p>${escHtml(D.bridgeCopy)}</p>
           <div class="app-bridge__actions">
-            <a class="btn btn--marigold" href="${suppHref}">${escHtml(D.ctaSupport)}</a>
+            <a class="btn btn--marigold" href="${escHtml(bridgePlayHref)}" rel="noopener noreferrer" data-analytics-event="store_cta_click" data-app="blindslot" data-store="google_play" data-slot="tool_bridge">${escHtml(D.ctaSupport)}</a>
             <a class="btn" href="${privHref}">${escHtml(U.privacyPolicy)}</a>
           </div>
         </div>
@@ -569,7 +576,7 @@ ${D.feats
 ${renderFooterLangBar("blindslot", langKey)}
       <div class="site-footer__copy">
         <span>${escHtml(U.allRights)}</span>
-        <span>${escHtml(U.contact)}: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
+        <span>${escHtml(U.contact)}: <a href="mailto:devluce.studio@gmail.com">devluce.studio@gmail.com</a></span>
       </div>
     </div>
   </footer>

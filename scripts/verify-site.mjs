@@ -759,8 +759,8 @@ for (const re of [/<loc>([^<]+)<\/loc>/g, /xhtml:link[^>]*href="([^"]+)"/g]) {
     }
   }
 }
-if (liveLocSet.size < 24 || liveLocSet.size > 50) {
-  errors.push(`sitemap-live.xml expected 24..50 URLs, got ${liveLocSet.size}`);
+if (liveLocSet.size < 24 || liveLocSet.size > 80) {
+  errors.push(`sitemap-live.xml expected 24..80 URLs, got ${liveLocSet.size}`);
 }
 
 // 5. Screenshot size check (< 100 KB)
