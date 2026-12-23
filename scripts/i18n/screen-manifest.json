@@ -5,14 +5,14 @@
         "src": "/assets/screens/rankrail-s1.webp",
         "width": 1000,
         "height": 525,
-        "bytes": 36864
+        "bytes": 15278
       }
     ],
     "thumb": {
       "src": "/assets/screens/rankrail-thumb.webp",
       "width": 480,
       "height": 300,
-      "bytes": 17408
+      "bytes": 6330
     }
   },
   "stanch": {
