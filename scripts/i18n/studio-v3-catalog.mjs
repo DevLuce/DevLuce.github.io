@@ -7,7 +7,7 @@ export const SCREEN_MANIFEST = JSON.parse(
   fs.readFileSync(path.join(__dirname, "screen-manifest.json"), "utf8")
 );
 
-export const HERO_FEATURED_SLUGS = ["crowngrid", "loadrack", "glazesort", "numdraft", "blindslot"];
+export const HERO_FEATURED_SLUGS = ["crowngrid", "loadrack", "glazesort", "numdraft", "blindslot", "swipeclean"];
 
 export const BENTO_FLAGSHIP_SLUGS = [
   "crowngrid",
@@ -15,7 +15,7 @@ export const BENTO_FLAGSHIP_SLUGS = [
   "glazesort",
   "numdraft",
   "blindslot",
-  "stanch",
+  "swipeclean",
 ];
 
 export const WORKBENCH_TOOL_SLUGS = [
@@ -50,6 +50,7 @@ export const STUDIO_ORDER_SLUGS = [
   "glazesort",
   "numdraft",
   "blindslot",
+  "swipeclean",
   "rankrail",
   "stanch",
   "invopdf",
@@ -72,7 +73,6 @@ export const STUDIO_ORDER_SLUGS = [
   "ricoflux",
   "piprelic",
   "studyblock",
-  "swipeclean",
 ];
 
 /** Per-app signature visual tokens & structural metadata (exact spec §5-1) */
@@ -541,7 +541,11 @@ export const APP_V3_META = {
     ink: "#0F1D1B",
     inkMuted: "#3E5955",
     isDark: false,
-    status: "review",
+    bentoSpan: "6",
+    status: "live",
+    iosAppId: "6841495548",
+    appStoreUrl: "https://apps.apple.com/app/id6841495548",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.devluce.swipeclean",
   },
 };
 
@@ -3150,7 +3154,6 @@ export const APP_V3_COPY = {
 };
 
 export function getNextSlug(slug) {
-  if (slug === "swipeclean") return "pokbi";
   const idx = STUDIO_ORDER_SLUGS.indexOf(slug);
   if (idx === -1) return STUDIO_ORDER_SLUGS[0];
   return STUDIO_ORDER_SLUGS[(idx + 1) % STUDIO_ORDER_SLUGS.length];
