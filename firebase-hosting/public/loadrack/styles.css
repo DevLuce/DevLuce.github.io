@@ -250,11 +250,25 @@ h3 { font-size: 1.12rem; font-weight: 700; margin-bottom: 8px; }
   padding-top: 14px;
   border-top: 1px solid var(--border-subtle);
   display: flex;
-  justify-content: stretch;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tool-store-cta__label {
+  margin: 0;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.tool-store-cta__btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
 .tool-store-cta__btn {
-  width: 100%;
+  flex: 1 1 150px;
   text-decoration: none;
 }
 

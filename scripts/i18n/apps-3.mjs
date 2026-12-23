@@ -5,6 +5,7 @@ import {
   UI_COMMON,
   escHtml,
   pagePath,
+  appStoreUrlWithAttr,
   playStoreUrlWithAttr,
   fullUrl,
   hubPath,
@@ -28,7 +29,7 @@ const LR_DATA = {
     title: "LoadRack — IWF Plate, Warm-Up Ramp & 1RM Calc",
     desc: "Calculate IWF barbell plates, 4-step warm-up ramps & Epley 1RM online. LoadRack: zero-login offline gym log with -15s/+30s timer.",
     navTool: "Calculator & App",
-    badges: ["Google Play · 6 Languages", "Live IWF Plate & Warm-Up Tool", "Zero Login · Offline"],
+    badges: ["App Store & Google Play · 6 Languages", "Live IWF Plate & Warm-Up Tool", "Zero Login · Offline"],
     h1: "IWF Plate Rack, Warm-Up Ramp & 1RM Calculator — offline.",
     lead: "Enter any target weight in kg or lb, pick your barbell (20/15/10 kg or 45/35/25 lb), dial loads with one-hand step keys (-5/-2.5/+2.5/+5 kg · -10/-5/+5/+10 lb), build a 3-to-4-step progressive warm-up ramp, and check your Epley 1RM directly in your browser.",
     targetWeightLabel: "Target barbell weight",
@@ -46,10 +47,10 @@ const LR_DATA = {
     rmCols: ["Target", "% 1RM", "Est. Load", "Rack"],
     geoQ: "What is LoadRack?",
     geoBody: "LoadRack (com.devluce.loadrack) is an offline, zero-login gym workout log and interactive IWF color barbell plate & warm-up ramp calculator for iOS and Android. Calculate exact per-side barbell plates (20/15/10 kg and 45/35/25 lb bars), auto-generate 3-to-4-step warm-up ramps (Bar, 50%, 75%, 90%) with 1-tap atomic insert and 5-second Undo, log unlimited custom splits with previous-session ghost prefill (PREV 80×8) and one-hand step keys (-5/-2.5/+2.5/+5 kg), run an auto-start zero-drift -15s/+30s offline rest timer, and track 30-day volume, Big 3 totals, and a 33-path front/back anatomical SVG muscle heatmap—with JSON backup.",
-    bridgeCopy: "Need this offline in a basement gym with ghost prefill, one-hand step keys & a zero-drift -15s/+30s auto-start rest timer? Get LoadRack on Google Play.",
-    rampStoreCta: "Insert Warm-Up in 1 Tap — Google Play",
-    rmStoreCta: "Track 1RM & PRs Offline — Google Play",
-    ctaLaunch: "Get on Google Play",
+    bridgeCopy: "Need this offline in a basement gym with ghost prefill, one-hand step keys & a zero-drift -15s/+30s auto-start rest timer? Get LoadRack on the App Store or Google Play.",
+    rampCtaLabel: "Insert all warm-up sets in 1 tap in LoadRack",
+    rmCtaLabel: "Track 1RM & PRs offline in LoadRack",
+    ctaLaunch: "App Store & Google Play",
     featH2: "Built for basement gyms — 100% offline",
     feats: [
       ["IWF Plate Rack & 1-Tap Warm-Up Ramp", "Launch the interactive IWF 7-color plate rack (25 Red, 20 Blue, 15 Yellow, 10 Green, 5 Chalk, 2.5 Black, 1.25 Silver) from any barbell lift, auto-calculate 3-to-4-step warm-up ramps (Bar, 50%, 75%, 90%), and insert all warm-up sets atomically in 1 tap with 5-second Undo."],
@@ -67,7 +68,7 @@ const LR_DATA = {
     title: "LoadRack — IWF 원판·워밍업 램프·1RM 계산기",
     desc: "IWF 컬러 바벨 원판 조합, 4단계 워밍업 램프, Epley 1RM을 계산하세요. 로그인 0초·한 손 스텝 키·-15s/+30s 타이머·33부위 근육맵.",
     navTool: "계산기 & 앱",
-    badges: ["Google Play 출시 · 6개 언어", "인터랙티브 IWF 원판·워밍업 도구", "로그인 0초 · 오프라인 · 로컬 SQLite"],
+    badges: ["App Store · Google Play 출시 · 6개 언어", "인터랙티브 IWF 원판·워밍업 도구", "로그인 0초 · 오프라인 · 로컬 SQLite"],
     h1: "IWF 원판 랙 · 워밍업 램프 · 1RM 계산기 — 오프라인.",
     lead: "아래 웹 계산기에서 kg/lb 단위와 바벨(20/15/10kg · 45/35/25lb)을 고르고 한 손 스텝 키(-5/-2.5/+2.5/+5kg · -10/-5/+5/+10lb)로 중량을 조절해 보세요. 편측 IWF 7색 원판 조합, 3~4단계 워밍업 램프, Epley 1RM을 로그인 없이 즉시 계산합니다.",
     targetWeightLabel: "목표 바벨 중량",
@@ -85,10 +86,10 @@ const LR_DATA = {
     rmCols: ["목표", "% 1RM", "추정 중량", "적재"],
     geoQ: "LoadRack이란 무엇인가요?",
     geoBody: "LoadRack(com.devluce.loadrack)은 회원가입 없이 0초 만에 시작하는 오프라인 헬스 운동 기록 및 IWF 컬러 바벨 원판·워밍업 램프 계산기 앱입니다. 편측 7색 원판 조합(20/15/10kg · 45/35/25lb)과 3~4단계 워밍업 램프(빈 봉·50%·75%·90%) 1탭 삽입, 직전 세션 고스트 프리필(PREV 80×8)과 한 손 스텝 키(-5/-2.5/+2.5/+5kg), 자동 시작 0초 오차 휴식 타이머(-15s/+30s), 전면/후면 33패스 해부학 근육 히트맵, 96종목, JSON 백업을 기기 로컬에 제공합니다.",
-    bridgeCopy: "지하 헬스장 오프라인에서 고스트 프리필·한 손 스텝 키·자동 휴식 타이머(-15s/+30s)를 쓰고 싶다면 Google Play에서 LoadRack을 받아보세요.",
-    rampStoreCta: "워밍업 1탭 자동 입력 — Google Play",
-    rmStoreCta: "1RM·PR 오프라인 기록 — Google Play",
-    ctaLaunch: "Google Play에서 받기",
+    bridgeCopy: "지하 헬스장 오프라인에서 고스트 프리필·한 손 스텝 키·자동 휴식 타이머(-15s/+30s)를 쓰고 싶다면 App Store 또는 Google Play에서 LoadRack을 받아보세요.",
+    rampCtaLabel: "LoadRack 앱에서 워밍업 1탭 자동 입력",
+    rmCtaLabel: "LoadRack 앱에서 1RM·PR 오프라인 기록",
+    ctaLaunch: "App Store · Google Play",
     featH2: "지하 헬스장 100% 오프라인 실전 설계",
     feats: [
       ["IWF 원판 랙 & 1탭 워밍업 램프", "바벨 종목에서 IWF 7색 원판 랙(25 레드·20 블루·15 옐로우·10 그린·5 화이트·2.5 블랙·1.25 실버)과 3~4단계 워밍업 램프를 즉시 산출하고 1탭으로 일괄 삽입하세요(5초 Undo)."],
@@ -106,7 +107,7 @@ const LR_DATA = {
     title: "LoadRack — IWF プレート・ウォームアップ・1RM計算",
     desc: "IWFカラーバーベルプレート構成・4段階ウォームアップ・Epley 1RMを計算。登録ゼロ・片手ステップキー・-15s/+30sタイマー・33部位筋肉マップ。",
     navTool: "計算機＆アプリ",
-    badges: ["Google Play 公開中・6言語", "IWFプレート＆ウォームアップ計算", "登録不要・オフライン"],
+    badges: ["App Store・Google Play 公開中・6言語", "IWFプレート＆ウォームアップ計算", "登録不要・オフライン"],
     h1: "IWF プレートラック・ウォームアップ・1RM計算機 — オフライン。",
     lead: "目標重量（kg / lb）とバー（20/15/10kg・45/35/25lb）を選び、片手ステップキー（-5/-2.5/+2.5/+5kg）で微調整。片側IWF 7色プレート構成、3〜4段階ウォームアップ、Epley 1RMを登録不要で即算出します。",
     targetWeightLabel: "目標バーベル重量",
@@ -124,10 +125,10 @@ const LR_DATA = {
     rmCols: ["目標", "% 1RM", "推定重量", "適用"],
     geoQ: "LoadRack とは？",
     geoBody: "LoadRack（com.devluce.loadrack）は登録不要・オフラインのオフライン筋トレ記録＆IWFカラープレート・ウォームアップ計算機アプリです。片側IWF 7色プレート構成、3〜4段階ウォームアップ1タップ挿入、前回ゴースト入力（PREV 80×8）と片手ステップキー（-5/-2.5/+2.5/+5kg）、-15s/+30s自動休憩タイマー、前後33パス解剖学筋肉ヒートマップ、96種目、JSONバックアップを端末内完結で提供します。",
-    bridgeCopy: "電波の届かない地下ジムでも前回ゴースト入力・片手ステップキー・-15s/+30s自動タイマーを使いたいなら Google Play で LoadRack を入手できます。",
-    rampStoreCta: "ウォームアップを1タップ挿入 — Google Play",
-    rmStoreCta: "1RM・PRをオフライン記録 — Google Play",
-    ctaLaunch: "Google Playで入手",
+    bridgeCopy: "電波の届かない地下ジムでも前回ゴースト入力・片手ステップキー・-15s/+30s自動タイマーを使いたいなら App Store・Google Play で LoadRack を入手できます。",
+    rampCtaLabel: "LoadRackアプリでウォームアップを1タップ挿入",
+    rmCtaLabel: "LoadRackアプリで1RM・PRをオフライン記録",
+    ctaLaunch: "App Store・Google Play",
     featH2: "地下ジム特化の完全オフライン設計",
     feats: [
       ["IWF プレートラック＆1タップ・ウォームアップ", "IWF 7色カラープレート構成と3〜4段階ウォームアップランプ（バー・50%・75%・90%）を自動計算し、アプリ内で1タップ一括挿入（5秒Undo対応）。"],
@@ -145,7 +146,7 @@ const LR_DATA = {
     title: "LoadRack — Calculadora de Discos IWF y 1RM",
     desc: "Calcula discos IWF por lado, rampas de calentamiento de 4 pasos y 1RM Epley online. Diario de gimnasio offline con temporizador -15s/+30s.",
     navTool: "Calculadora y App",
-    badges: ["Google Play · 6 Idiomas", "Calculadora IWF y Calentamiento", "Sin Cuenta · Offline"],
+    badges: ["App Store y Google Play · 6 Idiomas", "Calculadora IWF y Calentamiento", "Sin Cuenta · Offline"],
     h1: "Discos IWF, Rampa de Calentamiento y 1RM — offline.",
     lead: "Introduce tu peso objetivo en kg o lb, elige barra (20/15/10 kg o 45/35/25 lb), ajusta con teclas a una mano (-5/-2.5/+2.5/+5 kg), genera una rampa de 3–4 pasos y estima tu 1RM Epley al instante.",
     targetWeightLabel: "Peso objetivo en barra",
@@ -163,10 +164,10 @@ const LR_DATA = {
     rmCols: ["Meta", "% 1RM", "Carga est.", "Barra"],
     geoQ: "¿Qué es LoadRack?",
     geoBody: "LoadRack (com.devluce.loadrack) es un diario de pesas Offline y sin registro con calculadora interactiva de discos IWF a color, rampa de calentamiento (Barra, 50%, 75%, 90%), prefijado fantasma (PREV 80×8), teclas a una mano (-5/-2.5/+2.5/+5 kg), temporizador automático -15s/+30s sin desfase, mapa muscular anatómico de 33 zonas, 96 ejercicios y respaldo JSON gratuito.",
-    bridgeCopy: "¿Lo necesitas sin señal en tu gimnasio con prefijado fantasma, teclas a una mano y temporizador -15s/+30s? Consigue LoadRack en Google Play.",
-    rampStoreCta: "Insertar calentamiento en 1 toque — Google Play",
-    rmStoreCta: "Registra tu 1RM y PRs offline — Google Play",
-    ctaLaunch: "Obtener en Google Play",
+    bridgeCopy: "¿Lo necesitas sin señal en tu gimnasio con prefijado fantasma, teclas a una mano y temporizador -15s/+30s? Consigue LoadRack en App Store o Google Play.",
+    rampCtaLabel: "Inserta el calentamiento en 1 toque en LoadRack",
+    rmCtaLabel: "Registra tu 1RM y PRs offline en LoadRack",
+    ctaLaunch: "App Store y Google Play",
     featH2: "Diseñado para gimnasios sin cobertura — 100 % offline",
     feats: [
       ["Discos IWF y Rampa de Calentamiento en 1 Toque", "Visualiza discos IWF de 7 colores por lado y genera rampas progresivas de 3–4 pasos (Barra, 50%, 75%, 90%) insertables en 1 toque con deshacer de 5 segundos."],
@@ -184,7 +185,7 @@ const LR_DATA = {
     title: "LoadRack — IWF-Scheiben-, Aufwärm- & 1RM-Rechner",
     desc: "IWF-Hantelscheiben je Seite, 4-Stufen-Aufwärmrampe & Epley-1RM online berechnen. Kontofreies Offline-Gym-Log mit -15s/+30s Timer.",
     navTool: "Rechner & App",
-    badges: ["Google Play · 6 Sprachen", "Live IWF- & Aufwärmrechner", "Kein Konto · Offline"],
+    badges: ["App Store & Google Play · 6 Sprachen", "Live IWF- & Aufwärmrechner", "Kein Konto · Offline"],
     h1: "IWF-Scheibenrechner, Aufwärmrampe & 1RM — offline.",
     lead: "Zielgewicht in kg oder lb eingeben, Stange wählen (20/15/10 kg oder 45/35/25 lb), mit Einhand-Tasten (-5/-2,5/+2,5/+5 kg) feinjustieren und Aufwärmrampe plus Epley-1RM sofort im Browser berechnen.",
     targetWeightLabel: "Zielgewicht Langhantel",
@@ -202,10 +203,10 @@ const LR_DATA = {
     rmCols: ["Ziel", "% 1RM", "Schätzlast", "Stange"],
     geoQ: "Was ist LoadRack?",
     geoBody: "LoadRack (com.devluce.loadrack) ist ein 100 % s, kontofreies Offline-Krafttraining-Logbuch mit interaktivem IWF-Farbscheibenrechner, 3–4-stufiger Aufwärmrampe (Stange, 50%, 75%, 90%), Ghost-Prefill (PREV 80×8), Einhand-Schritttasten (-5/-2,5/+2,5/+5 kg), automatischem driftfreiem -15s/+30s Pausentimer, 33-Pfad-Muskel-Heatmap, 96 Übungen und lokalem JSON-Backup.",
-    bridgeCopy: "Du brauchst das offline im Keller-Gym mit Ghost-Prefill, Einhand-Tasten & -15s/+30s Auto-Timer? Hol dir LoadRack bei Google Play.",
-    rampStoreCta: "Aufwärmsätze per 1 Tipp — Google Play",
-    rmStoreCta: "1RM & PRs offline erfassen — Google Play",
-    ctaLaunch: "Bei Google Play holen",
+    bridgeCopy: "Du brauchst das offline im Keller-Gym mit Ghost-Prefill, Einhand-Tasten & -15s/+30s Auto-Timer? Hol dir LoadRack im App Store oder bei Google Play.",
+    rampCtaLabel: "Aufwärmsätze per 1 Tipp in LoadRack einfügen",
+    rmCtaLabel: "1RM & PRs offline in LoadRack erfassen",
+    ctaLaunch: "App Store & Google Play",
     featH2: "Gebaut für Keller-Gyms — 100 % offline",
     feats: [
       ["IWF-Scheibenrack & 1-Tap-Aufwärmrampe", "Berechne IWF-7-Farben-Scheiben je Seite und 3–4-stufige Aufwärmrampen (Stange, 50%, 75%, 90%) und füge sie in der App per 1 Tipp oben ein (5-Sek-Undo)."],
@@ -223,7 +224,7 @@ const LR_DATA = {
     title: "LoadRack — IWF 彩色槓片、暖身組與 1RM 計算機",
     desc: "線上計算 IWF 槓片組合、4 階段暖身斜坡與 Epley 1RM。免登入離線重訓紀錄，內建單手微調鍵、-15s/+30s 計時器與 33 部位肌群圖。",
     navTool: "計算機與 App",
-    badges: ["Google Play 已上架 · 6 語言", "互動 IWF 槓片與暖身計算", "免登入 · 離線"],
+    badges: ["App Store・Google Play 已上架 · 6 語言", "互動 IWF 槓片與暖身計算", "免登入 · 離線"],
     h1: "IWF 槓片架・暖身組斜坡・1RM 計算機 — 離線。",
     lead: "輸入目標重量（kg / lb）、選擇槓鈴（20/15/10 kg 或 45/35/25 lb），用單手微調鍵（-5/-2.5/+2.5/+5 kg）調整重量，立即顯示單邊 IWF 7 色槓片組合、3–4 階段暖身組與 Epley 1RM。",
     targetWeightLabel: "目標槓鈴重量",
@@ -241,10 +242,10 @@ const LR_DATA = {
     rmCols: ["目標", "% 1RM", "預估重量", "套用"],
     geoQ: "什麼是 LoadRack？",
     geoBody: "LoadRack（com.devluce.loadrack）是一款免登入、離線的離線重訓紀錄與互動式 IWF 彩色槓片、暖身組斜坡與 1RM 計算機 App。支援單邊 7 色槓片計算、3–4 階段暖身斜坡一鍵插入、上次紀錄灰階預填（PREV 80×8）與單手微調鍵（-5/-2.5/+2.5/+5 kg）、自動啟動零誤差 -15s/+30s 組間計時器、正背面 33 路徑解剖學肌群熱力圖、96 種動作與本機 JSON 備份。",
-    bridgeCopy: "想在無訊號地下室健身房使用上次預填、單手微調鍵與 -15s/+30s 自動計時器？立即前往 Google Play 取得 LoadRack。",
-    rampStoreCta: "一鍵匯入暖身組 — Google Play",
-    rmStoreCta: "離線紀錄 1RM 與 PR — Google Play",
-    ctaLaunch: "前往 Google Play 下載",
+    bridgeCopy: "想在無訊號地下室健身房使用上次預填、單手微調鍵與 -15s/+30s 自動計時器？立即前往 App Store 或 Google Play 取得 LoadRack。",
+    rampCtaLabel: "在 LoadRack App 中一鍵匯入暖身組",
+    rmCtaLabel: "在 LoadRack App 中離線紀錄 1RM 與 PR",
+    ctaLaunch: "App Store 與 Google Play",
     featH2: "為地下室健身房打造 — 100% 離線",
     feats: [
       ["IWF 彩色槓片架與一鍵暖身斜坡", "從任何槓鈴動作呼叫 IWF 7 色槓片架並自動算出 3–4 階段暖身組（空槓・50%・75%・90%），一鍵批量插入且支援 5 秒復原。"],
@@ -258,7 +259,9 @@ const LR_DATA = {
   },
 };
 
+const LR_IOS_BASE = "https://apps.apple.com/app/id6842466492";
 const LR_PLAY_BASE = "https://play.google.com/store/apps/details?id=com.devluce.loadrack";
+const LR_APPLE_SVG = `<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg>`;
 const LR_PLAY_SVG = `<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.5.8-.5 1.4v16.8c0 .6.2 1.1.5 1.4l.1.1 9.4-9.4v-.2L3.7 2.1l-.1.1zm12.6 12.6-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1-.1-.1zm-12.5 7 9.9-5.6-3.2-3.2-6.7 8.8zm0-19.6 6.7 8.8 3.2-3.2-9.9-5.6z"/></svg>`;
 
 export function renderLoadRack(langKey) {
@@ -266,7 +269,9 @@ export function renderLoadRack(langKey) {
   const U = UI_COMMON[langKey];
   const l = LANG_MAP[langKey];
   const canon = fullUrl("loadrack", langKey);
+  const rampIosHref = appStoreUrlWithAttr(LR_IOS_BASE, "loadrack", "tool_ramp");
   const rampPlayHref = playStoreUrlWithAttr(LR_PLAY_BASE, "loadrack", "tool_ramp");
+  const rmIosHref = appStoreUrlWithAttr(LR_IOS_BASE, "loadrack", "tool_rm");
   const rmPlayHref = playStoreUrlWithAttr(LR_PLAY_BASE, "loadrack", "tool_rm");
 
   const jsonLd = {
@@ -296,13 +301,14 @@ export function renderLoadRack(langKey) {
         "@type": "SoftwareApplication",
         "@id": `${SITE_ORIGIN}/loadrack/#app`,
         name: d.appName,
+        identifier: "com.devluce.loadrack",
         applicationCategory: "HealthApplication",
         operatingSystem: "iOS 15.1+, Android 10+",
         inLanguage: ALL_IN_LANGUAGE,
         url: canon,
-        installUrl: LR_PLAY_BASE,
-        downloadUrl: LR_PLAY_BASE,
-        sameAs: [LR_PLAY_BASE],
+        installUrl: [LR_IOS_BASE, LR_PLAY_BASE],
+        downloadUrl: [LR_IOS_BASE, LR_PLAY_BASE],
+        sameAs: [LR_IOS_BASE, LR_PLAY_BASE],
         image: `${SITE_ORIGIN}/assets/icons/loadrack.png`,
         description: d.desc,
         offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
@@ -445,7 +451,11 @@ ${JSON.stringify(jsonLd, null, 2)}
               <div id="lr-ramp-list" class="ramp-list"></div>
               <p class="ramp-note">${escHtml(d.rampNote)}</p>
               <div class="tool-store-cta">
-                <a class="btn btn--primary tool-store-cta__btn" href="${escHtml(rampPlayHref)}" rel="noopener noreferrer" data-analytics-event="store_cta_click" data-app="loadrack" data-store="google_play" data-slot="tool_ramp">${LR_PLAY_SVG}<span>${escHtml(d.rampStoreCta)}</span></a>
+                <p class="tool-store-cta__label">${escHtml(d.rampCtaLabel)}</p>
+                <div class="tool-store-cta__btns">
+                  <a class="btn btn--primary tool-store-cta__btn" href="${escHtml(rampIosHref)}" rel="noopener noreferrer" data-analytics-event="store_cta_click" data-app="loadrack" data-store="app_store" data-slot="tool_ramp">${LR_APPLE_SVG}<span>App Store</span></a>
+                  <a class="btn btn--secondary tool-store-cta__btn" href="${escHtml(rampPlayHref)}" rel="noopener noreferrer" data-analytics-event="store_cta_click" data-app="loadrack" data-store="google_play" data-slot="tool_ramp">${LR_PLAY_SVG}<span>Google Play</span></a>
+                </div>
               </div>
             </div>
 
@@ -468,7 +478,11 @@ ${d.rmCols.map((c) => `                    <th scope="col">${escHtml(c)}</th>`).
                 <tbody id="lr-rm-tbody"></tbody>
               </table>
               <div class="tool-store-cta">
-                <a class="btn btn--primary tool-store-cta__btn" href="${escHtml(rmPlayHref)}" rel="noopener noreferrer" data-analytics-event="store_cta_click" data-app="loadrack" data-store="google_play" data-slot="tool_rm">${LR_PLAY_SVG}<span>${escHtml(d.rmStoreCta)}</span></a>
+                <p class="tool-store-cta__label">${escHtml(d.rmCtaLabel)}</p>
+                <div class="tool-store-cta__btns">
+                  <a class="btn btn--primary tool-store-cta__btn" href="${escHtml(rmIosHref)}" rel="noopener noreferrer" data-analytics-event="store_cta_click" data-app="loadrack" data-store="app_store" data-slot="tool_rm">${LR_APPLE_SVG}<span>App Store</span></a>
+                  <a class="btn btn--secondary tool-store-cta__btn" href="${escHtml(rmPlayHref)}" rel="noopener noreferrer" data-analytics-event="store_cta_click" data-app="loadrack" data-store="google_play" data-slot="tool_rm">${LR_PLAY_SVG}<span>Google Play</span></a>
+                </div>
               </div>
             </div>
           </section>

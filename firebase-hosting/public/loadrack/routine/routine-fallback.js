@@ -15,7 +15,7 @@
     ? {
         sharedReady: "공유된 LoadRack 루틴 코드가 감지되었습니다",
         defaultTitle: "LoadRack 공유 루틴",
-        defaultSub: "앱이 설치되어 있다면 아래 버튼으로 바로 불러오고, 미설치 상태라면 Google Play에서 LoadRack을 설치한 뒤 링크를 다시 열어주세요.",
+        defaultSub: "앱이 설치되어 있다면 아래 버튼으로 바로 불러오고, 미설치 상태라면 App Store 또는 Google Play에서 LoadRack을 설치한 뒤 링크를 다시 열어주세요.",
         openApp: "LoadRack 앱에서 루틴 열기",
         copyCode: "루틴 코드 복사",
         copied: "루틴 코드를 복사했습니다",
@@ -25,7 +25,7 @@
     : {
         sharedReady: "Shared LoadRack routine detected",
         defaultTitle: "LoadRack Shared Routine",
-        defaultSub: "If LoadRack is installed, open this routine directly in the app. Otherwise install LoadRack on Google Play and tap the link again.",
+        defaultSub: "If LoadRack is installed, open this routine directly in the app. Otherwise install LoadRack on the App Store or Google Play and tap the link again.",
         openApp: "Open Routine in LoadRack",
         copyCode: "Copy Routine Code",
         copied: "Routine code copied",

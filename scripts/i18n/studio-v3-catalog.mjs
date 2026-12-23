@@ -466,6 +466,8 @@ export const APP_V3_META = {
     isDark: true,
     bentoSpan: "5",
     status: "live",
+    iosAppId: "6842466492",
+    appStoreUrl: "https://apps.apple.com/app/id6842466492",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.devluce.loadrack",
   },
   ricoflux: {
