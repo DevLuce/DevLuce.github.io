@@ -10,6 +10,7 @@
 
   var LANG = root.getAttribute("data-lang") || "en";
   var API_KEY_STORAGE = "rankrail-api-base";
+  var DEFAULT_API_BASE = (root.getAttribute("data-api-base") || "https://rankrail-api.aevobrain.workers.dev").replace(/\/+$/, "");
 
   var COPY = {
     en: {
@@ -24,7 +25,7 @@
       refresh: "Refresh",
       apiToggle: "API Endpoint",
       apiLabel: "Custom Rankrail Backend URL (optional)",
-      apiPh: "https://rankrail-api.workers.dev or http://127.0.0.1:8787",
+      apiPh: "https://rankrail-api.aevobrain.workers.dev",
       apiSave: "Connect",
       apiClear: "Reset",
       colRank: "#",
@@ -75,7 +76,7 @@
       refresh: "새로고침",
       apiToggle: "API 연결",
       apiLabel: "Rankrail 백엔드 API 주소 (선택)",
-      apiPh: "https://rankrail-api.workers.dev 또는 http://127.0.0.1:8787",
+      apiPh: "https://rankrail-api.aevobrain.workers.dev",
       apiSave: "연결",
       apiClear: "초기화",
       colRank: "순위",
@@ -126,7 +127,7 @@
       refresh: "更新",
       apiToggle: "API設定",
       apiLabel: "カスタムRankrail API URL（任意）",
-      apiPh: "https://rankrail-api.workers.dev または http://127.0.0.1:8787",
+      apiPh: "https://rankrail-api.aevobrain.workers.dev",
       apiSave: "接続",
       apiClear: "リセット",
       colRank: "順位",
@@ -177,7 +178,7 @@
       refresh: "Actualizar",
       apiToggle: "Endpoint API",
       apiLabel: "URL de backend Rankrail (opcional)",
-      apiPh: "https://rankrail-api.workers.dev o http://127.0.0.1:8787",
+      apiPh: "https://rankrail-api.aevobrain.workers.dev",
       apiSave: "Conectar",
       apiClear: "Restablecer",
       colRank: "#",
@@ -228,7 +229,7 @@
       refresh: "Neu laden",
       apiToggle: "API-Endpunkt",
       apiLabel: "Eigene Rankrail-Backend-URL (optional)",
-      apiPh: "https://rankrail-api.workers.dev oder http://127.0.0.1:8787",
+      apiPh: "https://rankrail-api.aevobrain.workers.dev",
       apiSave: "Verbinden",
       apiClear: "Zurücksetzen",
       colRank: "#",
@@ -279,7 +280,7 @@
       refresh: "重新整理",
       apiToggle: "API 端點",
       apiLabel: "自訂 Rankrail 後端網址（選填）",
-      apiPh: "https://rankrail-api.workers.dev 或 http://127.0.0.1:8787",
+      apiPh: "https://rankrail-api.aevobrain.workers.dev",
       apiSave: "連線",
       apiClear: "重設",
       colRank: "排名",
@@ -489,7 +490,18 @@
     } catch (_) {
       // Ignore
     }
-    return "";
+    return DEFAULT_API_BASE;
+  }
+
+  function resolveInitialCountry() {
+    try {
+      var params = new URLSearchParams(window.location.search);
+      var cc = (params.get("country") || "").trim().toLowerCase();
+      if (/^[a-z]{2}$/.test(cc)) return cc;
+    } catch (_) {
+      // Ignore
+    }
+    return "us";
   }
 
   function showToast(msg) {
@@ -504,14 +516,16 @@
 
   var state = {
     channel: "appstore",
-    country: LANG === "ko" ? "kr" : LANG === "ja" ? "jp" : LANG === "de" ? "de" : LANG === "es" ? "es" : LANG === "zh-hant" ? "tw" : "us",
+    country: resolveInitialCountry(),
     category: "overall",
     listType: "popular",
     query: "",
     apiBase: resolveInitialApiBase(),
     showApiDrawer: false,
     loading: false,
-    sourceLabel: T.srcSnapshot,
+    sourceLabel: T.srcLiveApi,
+    apiStealth: null,
+    apiMode: null,
     items: [],
     selectedId: null,
   };
@@ -568,21 +582,35 @@
         .then(function (data) {
           var raw = data.items || data.launches || data.entries || [];
           if (!Array.isArray(raw) || raw.length === 0) throw new Error("Empty API response");
+          state.apiStealth = typeof data.is_stealth_window === "boolean" ? data.is_stealth_window : null;
+          state.apiMode = data.mode || null;
           state.items = raw.map(function (it, idx) {
             var r = Number(it.rank || idx + 1);
-            var id = String(it.external_id || it.externalId || it.slug || it.id || idx + 1);
+            var id = String(it.ext_id || it.external_id || it.externalId || it.slug || it.id || idx + 1);
+            var cleanTagline = it.tagline
+              ? String(it.tagline).replace(/\s*Discussion\s*\|\s*Link\s*$/i, "").trim()
+              : "";
+            var devText = state.channel === "producthunt"
+              ? (cleanTagline || String(it.developer || ""))
+              : String(it.developer || it.artist || cleanTagline || "");
+            var catText = state.channel === "producthunt"
+              ? (it.developer ? String(it.developer) : "Product Hunt")
+              : String(it.category || (state.category === "overall" ? T.catOverall : state.category));
+            var spark = seedSpark(r, id);
+            var deltaVal = typeof it.delta === "number" ? it.delta : 0;
             return {
               rank: r,
               id: id,
               name: String(it.name || it.title || "Untitled"),
-              dev: String(it.developer || it.tagline || it.artist || ""),
-              cat: String(it.category || state.category),
-              icon: it.icon_url || it.iconUrl || "",
-              delta: typeof it.delta === "number" ? it.delta : 0,
-              votes: it.votes || it.votes_count || null,
-              comments: it.comments || it.comments_count || null,
-              spark: seedSpark(r, id),
-              url: it.store_url || it.url || "",
+              dev: devText,
+              cat: catText,
+              icon: it.icon || it.icon_url || it.iconUrl || "",
+              delta: deltaVal,
+              votes: typeof it.votes === "number" ? it.votes : typeof it.votes_count === "number" ? it.votes_count : null,
+              comments: typeof it.comments === "number" ? it.comments : typeof it.comments_count === "number" ? it.comments_count : null,
+              featuredAt: it.featured_at || null,
+              spark: spark,
+              url: it.url || it.store_url || "",
             };
           });
           state.sourceLabel = T.srcLiveApi;
@@ -861,7 +889,7 @@
             class: "rr-btn rr-btn--sm",
             text: T.apiClear,
             onclick: function () {
-              state.apiBase = "";
+              state.apiBase = DEFAULT_API_BASE;
               try { window.localStorage.removeItem(API_KEY_STORAGE); } catch (_) {}
               loadData();
             },
@@ -942,12 +970,18 @@
             ? el("img", { class: "rr-app-cell__icon", src: item.icon, alt: "", width: "34", height: "34", loading: "lazy" })
             : el("span", { class: "rr-app-cell__monogram", text: item.name.slice(0, 2).toUpperCase() });
 
+          var isStealthNow = state.apiStealth !== null ? state.apiStealth : pt.isStealth;
           var deltaNode;
           if (state.channel === "producthunt") {
-            var voteTxt = pt.isStealth
-              ? "HIDDEN · +" + (item.comments || 0) + " " + T.metricComments
-              : String(item.votes || 0) + "▲ · " + String(item.comments || 0) + " " + T.metricComments;
-            deltaNode = el("span", { class: pt.isStealth ? "rr-badge rr-badge--warn" : "rr-delta rr-delta--new", text: voteTxt });
+            if (isStealthNow) {
+              var stealthTxt = item.comments !== null ? "HIDDEN · +" + item.comments + " " + T.metricComments : "STEALTH · ATOM";
+              deltaNode = el("span", { class: "rr-badge rr-badge--warn", text: stealthTxt });
+            } else if (item.votes !== null) {
+              var voteTxt = String(item.votes) + "▲ · " + String(item.comments || 0) + " " + T.metricComments;
+              deltaNode = el("span", { class: "rr-delta rr-delta--new", text: voteTxt });
+            } else {
+              deltaNode = el("span", { class: "rr-badge rr-badge--up", text: (state.apiMode ? String(state.apiMode).toUpperCase() : "ATOM") + " · D1" });
+            }
           } else if (item.delta > 0) {
             deltaNode = el("span", { class: "rr-delta rr-delta--up", text: "+" + item.delta + "▲" });
           } else if (item.delta < 0) {
@@ -956,7 +990,7 @@
             deltaNode = el("span", { class: "rr-mono", style: "color:var(--rr-muted);font-size:12px;", text: "—" });
           }
 
-          var rankDisplay = state.channel === "producthunt" && pt.isStealth ? "SHUF" : "#" + String(item.rank).padStart(2, "0");
+          var rankDisplay = state.channel === "producthunt" && isStealthNow ? "SHUF" : "#" + String(item.rank).padStart(2, "0");
 
           var tr = el(
             "tr",

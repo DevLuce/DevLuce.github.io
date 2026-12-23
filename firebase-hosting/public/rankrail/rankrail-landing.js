@@ -49,7 +49,7 @@
             command: "npx",
             args: ["-y", "rankrail-mcp"],
             env: {
-              RANKRAIL_API_BASE: "https://rankrail-api.workers.dev"
+              RANKRAIL_API_BASE: "https://rankrail-api.aevobrain.workers.dev"
             }
           }
         }
@@ -64,7 +64,7 @@
             command: "npx",
             args: ["-y", "rankrail-mcp"],
             env: {
-              RANKRAIL_API_BASE: "http://127.0.0.1:8787"
+              RANKRAIL_API_BASE: "https://rankrail-api.aevobrain.workers.dev"
             }
           }
         }
@@ -79,7 +79,7 @@
             command: "node",
             args: ["packages/rankrail-mcp/dist/index.js"],
             env: {
-              RANKRAIL_API_BASE: "http://127.0.0.1:8787"
+              RANKRAIL_API_BASE: "https://rankrail-api.aevobrain.workers.dev"
             }
           }
         }

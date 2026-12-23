@@ -30,6 +30,7 @@ import {
 
 const SUPPORT_EMAIL = "devluce.studio@gmail.com";
 const OG_IMAGE = `${SITE_ORIGIN}/rankrail/og/web-og-1200x630.png`;
+const RANKRAIL_API_BASE = "https://rankrail-api.aevobrain.workers.dev";
 const EFFECTIVE_DATE_EN = "December 23, 2026";
 const EFFECTIVE_DATE_KO = "2026년 12월 23일";
 
@@ -1306,7 +1307,7 @@ ${langPillsHtml}
 
     <section class="rr-tool-main">
       <div class="rr-wrap">
-        <div id="rr-tool-root" data-tool="${toolId}" data-lang="${langKey}"></div>
+        <div id="rr-tool-root" data-tool="${toolId}" data-lang="${langKey}"${toolId === "charts" ? ` data-api-base="${RANKRAIL_API_BASE}"` : ""}></div>
         <noscript>
           <div class="rr-panel">JavaScript is required to run this interactive Rankrail browser tool.</div>
         </noscript>
