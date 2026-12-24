@@ -53,6 +53,34 @@
       listPopular: "Popular Apps",
       listGrossing: "Top Grossing",
       listDaily: "Daily Launches",
+      listRising: "Rising",
+      risingWindow: "Window",
+      risingWin24h: "24h",
+      risingWin7d: "7d",
+      risingNewBadge: "NEW",
+      risingNewEntry: "Entered the chart",
+      risingTabAll: "All",
+      risingTabMovers: "Movers",
+      risingTabNew: "New",
+      risingColChange: "Jump / Status",
+      risingColMove: "Move",
+      risingCollectingTitle: "Still collecting data",
+      risingCollectingBody: "Rising apps show up after we check this chart once more. Check back later.",
+      risingEmptyTitle: "No snapshots for this market yet",
+      risingEmptyBody: "Choose an active storefront below to inspect live rising apps right now.",
+      risingCalmTitle: "No big moves right now",
+      risingCalmBody: "No app jumped up or joined the chart. Check back later.",
+      risingErrorTitle: "Could not load live rising feed",
+      risingErrorBody: "The Rankrail API did not respond in time. Try refreshing in a moment.",
+      risingReadyCountries: "Available now in",
+      risingSwitch7dBtn: "Show 7 Days",
+      risingPartialBanner: "Partial {window} window ({hours}h collected so far) — compared against {baseline}.",
+      risingSummaryBanner: "{movers} movers · {newEntries} new entries · Compared against {baseline}.",
+      risingInspectorMove: "Rank Movement",
+      risingInspectorBaseline: "Baseline snapshot",
+      risingInspectorNewNote: "Entered the chart at #{rank}",
+      risingInspectorVotes: "Vote gain",
+      risingInspectorComments: "Comment gain",
       catOverall: "Overall",
       catProd: "Productivity",
       catUtil: "Utilities",
@@ -104,6 +132,34 @@
       listPopular: "인기 차트",
       listGrossing: "매출 상위",
       listDaily: "오늘의 런치",
+      listRising: "급상승",
+      risingWindow: "기간",
+      risingWin24h: "24시간",
+      risingWin7d: "7일",
+      risingNewBadge: "NEW",
+      risingNewEntry: "차트에 새로 등장",
+      risingTabAll: "전체",
+      risingTabMovers: "급상승",
+      risingTabNew: "신규 진입",
+      risingColChange: "상승 폭",
+      risingColMove: "순위 이동",
+      risingCollectingTitle: "기록을 모으는 중이에요",
+      risingCollectingBody: "이 차트를 한 번 더 확인하면 오른 앱이 보여요. 조금 뒤에 다시 봐 주세요.",
+      risingEmptyTitle: "이 국가의 비교 기록이 아직 없어요",
+      risingEmptyBody: "아래에서 지금 바로 급상승 차트를 볼 수 있는 국가를 골라 보세요.",
+      risingCalmTitle: "큰 변동이 없어요",
+      risingCalmBody: "크게 오르거나 새로 들어온 앱이 없어요. 조금 뒤에 다시 봐 주세요.",
+      risingErrorTitle: "급상승 차트를 불러오지 못했어요",
+      risingErrorBody: "잠시 후 다시 시도해 주세요.",
+      risingReadyCountries: "바로 볼 수 있는 국가",
+      risingSwitch7dBtn: "7일로 보기",
+      risingPartialBanner: "{window} 기준 초기 수집 구간({hours}시간 누적)이에요. 비교 기준 시각: {baseline}",
+      risingSummaryBanner: "급상승 {movers}개 · 신규 진입 {newEntries}개 · 비교 기준: {baseline}",
+      risingInspectorMove: "순위 변동",
+      risingInspectorBaseline: "비교 기준 시각",
+      risingInspectorNewNote: "#{rank}위로 차트에 새로 등장했어요",
+      risingInspectorVotes: "추천 변화",
+      risingInspectorComments: "댓글 변화",
       catOverall: "종합",
       catProd: "생산성",
       catUtil: "유틸리티",
@@ -155,6 +211,34 @@
       listPopular: "人気チャート",
       listGrossing: "売上上位",
       listDaily: "本日のローンチ",
+      listRising: "急上昇",
+      risingWindow: "期間",
+      risingWin24h: "24時間",
+      risingWin7d: "7日間",
+      risingNewBadge: "NEW",
+      risingNewEntry: "新たにランクイン",
+      risingTabAll: "すべて",
+      risingTabMovers: "急上昇",
+      risingTabNew: "新規",
+      risingColChange: "上昇幅",
+      risingColMove: "順位変動",
+      risingCollectingTitle: "記録を集めています",
+      risingCollectingBody: "もう一度ランキングを確認すると表示されます。少し後にまた見てください。",
+      risingEmptyTitle: "この地域の比較記録はまだありません",
+      risingEmptyBody: "下の対応地域を選ぶと、今すぐ急上昇チャートを確認できます。",
+      risingCalmTitle: "大きな動きはありません",
+      risingCalmBody: "大きく上がったアプリも新しく入ったアプリもありません。後でまた見てください。",
+      risingErrorTitle: "急上昇チャートを取得できませんでした",
+      risingErrorBody: "少し待ってから再読み込みしてください。",
+      risingReadyCountries: "すぐ見られる国・地域",
+      risingSwitch7dBtn: "7日間で見る",
+      risingPartialBanner: "{window}の初期計測区間（{hours}時間分）です。比較基準：{baseline}",
+      risingSummaryBanner: "急上昇 {movers}件・新規 {newEntries}件・比較基準：{baseline}",
+      risingInspectorMove: "順位変動",
+      risingInspectorBaseline: "比較基準時刻",
+      risingInspectorNewNote: "#{rank}位で新たにランクイン",
+      risingInspectorVotes: "票の変化",
+      risingInspectorComments: "コメント変化",
       catOverall: "総合",
       catProd: "仕事効率化",
       catUtil: "ユーティリティ",
@@ -206,6 +290,34 @@
       listPopular: "Apps populares",
       listGrossing: "Mayores ingresos",
       listDaily: "Lanzamientos del día",
+      listRising: "En alza",
+      risingWindow: "Ventana",
+      risingWin24h: "24 h",
+      risingWin7d: "7 días",
+      risingNewBadge: "NEW",
+      risingNewEntry: "Entra en la lista",
+      risingTabAll: "Todo",
+      risingTabMovers: "Subidas",
+      risingTabNew: "Nuevas",
+      risingColChange: "Subida",
+      risingColMove: "Cambio",
+      risingCollectingTitle: "Aún reunimos datos",
+      risingCollectingBody: "Verás las apps en alza cuando revisemos esta lista otra vez. Vuelve más tarde.",
+      risingEmptyTitle: "Sin capturas para este país aún",
+      risingEmptyBody: "Elige abajo una tienda activa para ver las apps en alza ahora mismo.",
+      risingCalmTitle: "Sin grandes cambios",
+      risingCalmBody: "Ninguna app subió mucho ni entró en la lista. Vuelve más tarde.",
+      risingErrorTitle: "No se pudo cargar la lista en alza",
+      risingErrorBody: "La API de Rankrail no respondió a tiempo. Intenta actualizar en unos segundos.",
+      risingReadyCountries: "Ya disponible en",
+      risingSwitch7dBtn: "Ver 7 días",
+      risingPartialBanner: "Ventana parcial de {window} ({hours} h recopiladas) — comparado con {baseline}.",
+      risingSummaryBanner: "{movers} subidas · {newEntries} nuevas · Comparado con {baseline}.",
+      risingInspectorMove: "Cambio de puesto",
+      risingInspectorBaseline: "Referencia de comparación",
+      risingInspectorNewNote: "Entra en la lista en #{rank}",
+      risingInspectorVotes: "Votos ganados",
+      risingInspectorComments: "Comentarios",
       catOverall: "General",
       catProd: "Productividad",
       catUtil: "Utilidades",
@@ -257,6 +369,34 @@
       listPopular: "Beliebte Apps",
       listGrossing: "Umsatzstärkste",
       listDaily: "Tages-Launches",
+      listRising: "Aufsteiger",
+      risingWindow: "Zeitraum",
+      risingWin24h: "24 Std.",
+      risingWin7d: "7 Tage",
+      risingNewBadge: "NEW",
+      risingNewEntry: "Neu in den Charts",
+      risingTabAll: "Alle",
+      risingTabMovers: "Aufsteiger",
+      risingTabNew: "Neu",
+      risingColChange: "Sprung",
+      risingColMove: "Verlauf",
+      risingCollectingTitle: "Wir sammeln noch Daten",
+      risingCollectingBody: "Nach der nächsten Prüfung siehst du hier Aufsteiger. Schau später wieder vorbei.",
+      risingEmptyTitle: "Noch keine Daten für diesen Markt",
+      risingEmptyBody: "Wähle unten ein aktives Land, um sofort aktuelle Aufsteiger zu sehen.",
+      risingCalmTitle: "Keine großen Sprünge",
+      risingCalmBody: "Keine App ist stark gestiegen oder neu dabei. Schau später wieder.",
+      risingErrorTitle: "Aufsteiger konnten nicht geladen werden",
+      risingErrorBody: "Die Rankrail-API hat nicht rechtzeitig geantwortet. Bitte kurz neu laden.",
+      risingReadyCountries: "Schon verfügbar in",
+      risingSwitch7dBtn: "7 Tage zeigen",
+      risingPartialBanner: "Teil-Zeitraum {window} ({hours} Std. erfasst) — Vergleichsbasis: {baseline}.",
+      risingSummaryBanner: "{movers} Aufsteiger · {newEntries} neu · Vergleichsbasis: {baseline}.",
+      risingInspectorMove: "Rang-Bewegung",
+      risingInspectorBaseline: "Vergleichszeitpunkt",
+      risingInspectorNewNote: "Neu eingestiegen auf #{rank}",
+      risingInspectorVotes: "Stimmen-Zuwachs",
+      risingInspectorComments: "Kommentare",
       catOverall: "Gesamt",
       catProd: "Produktivität",
       catUtil: "Dienstprogramme",
@@ -308,6 +448,34 @@
       listPopular: "熱門排行",
       listGrossing: "暢銷排行",
       listDaily: "每日新品",
+      listRising: "飆升",
+      risingWindow: "區間",
+      risingWin24h: "24 小時",
+      risingWin7d: "7 天",
+      risingNewBadge: "NEW",
+      risingNewEntry: "剛進入榜單",
+      risingTabAll: "全部",
+      risingTabMovers: "飆升",
+      risingTabNew: "新進榜",
+      risingColChange: "升幅",
+      risingColMove: "排名變動",
+      risingCollectingTitle: "正在收集紀錄",
+      risingCollectingBody: "再檢查一次這份榜單後，就會顯示上升的 App。請稍後再來看看。",
+      risingEmptyTitle: "此地區尚無比較紀錄",
+      risingEmptyBody: "請從下方選擇已有資料的地區，立即查看飆升榜單。",
+      risingCalmTitle: "目前沒有明顯變動",
+      risingCalmBody: "沒有大幅上升或新進榜的 App，請稍後再來看看。",
+      risingErrorTitle: "無法讀取飆升榜單",
+      risingErrorBody: "Rankrail API 暫時沒有回應，請稍後重新整理。",
+      risingReadyCountries: "可立即查看的地區",
+      risingSwitch7dBtn: "看近 7 天",
+      risingPartialBanner: "{window} 初期累積區間（已記錄 {hours} 小時）— 比較基準：{baseline}。",
+      risingSummaryBanner: "飆升 {movers} 款 · 新進榜 {newEntries} 款 · 比較基準：{baseline}。",
+      risingInspectorMove: "排名變動",
+      risingInspectorBaseline: "比較基準時間",
+      risingInspectorNewNote: "以第 #{rank} 名剛進入榜單",
+      risingInspectorVotes: "票數增幅",
+      risingInspectorComments: "評論增幅",
       catOverall: "總榜",
       catProd: "生產力",
       catUtil: "工具程式",
@@ -331,6 +499,7 @@
     { code: "de", label: "DE · Germany" },
     { code: "fr", label: "FR · France" },
     { code: "es", label: "ES · Spain" },
+    { code: "it", label: "IT · Italy" },
     { code: "tw", label: "TW · Taiwan" },
     { code: "ca", label: "CA · Canada" },
     { code: "au", label: "AU · Australia" },
@@ -518,6 +687,111 @@
     return "us";
   }
 
+  function resolveInitialChannel() {
+    try {
+      var params = new URLSearchParams(window.location.search);
+      var ch = (params.get("channel") || params.get("platform") || "").trim().toLowerCase();
+      if (ch === "appstore" || ch === "play" || ch === "producthunt") return ch;
+    } catch (_) {
+      // Ignore
+    }
+    return "appstore";
+  }
+
+  function resolveInitialListType(channel) {
+    try {
+      var params = new URLSearchParams(window.location.search);
+      var lt = (params.get("list") || "").trim().toLowerCase();
+      if (lt === "rising") return "rising";
+      if (channel === "producthunt" && lt === "daily") return "daily";
+      if (channel !== "producthunt" && (lt === "popular" || lt === "grossing")) return lt;
+    } catch (_) {
+      // Ignore
+    }
+    return channel === "producthunt" ? "daily" : "popular";
+  }
+
+  function resolveInitialWindow() {
+    try {
+      var params = new URLSearchParams(window.location.search);
+      var w = (params.get("window") || "").trim().toLowerCase();
+      if (w === "24h" || w === "7d") return w;
+    } catch (_) {
+      // Ignore
+    }
+    return "24h";
+  }
+
+  function formatBaselineTime(iso) {
+    if (!iso) return "";
+    try {
+      var d = new Date(iso);
+      if (isNaN(d.getTime())) return String(iso);
+      var locale = LANG === "zh-hant" ? "zh-TW" : LANG;
+      return new Intl.DateTimeFormat(locale, {
+        month: "short",
+        day: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+      }).format(d);
+    } catch (_) {
+      return String(iso).slice(0, 16).replace("T", " ") + " UTC";
+    }
+  }
+
+  function orderReadyCountries(list) {
+    if (!Array.isArray(list)) return [];
+    var priority = ["us", "kr", "jp", "gb", "de", "tw", "fr", "es", "ca", "au", "it", "br", "in", "mx", "nl", "sg"];
+    var seen = {};
+    var clean = [];
+    for (var i = 0; i < list.length; i++) {
+      var cc = String(list[i] || "").trim().toLowerCase();
+      if (!cc || cc === "global" || seen[cc]) continue;
+      seen[cc] = true;
+      clean.push(cc);
+    }
+    clean.sort(function (a, b) {
+      var ia = priority.indexOf(a);
+      var ib = priority.indexOf(b);
+      if (ia === -1 && ib === -1) return a < b ? -1 : a > b ? 1 : 0;
+      if (ia === -1) return 1;
+      if (ib === -1) return -1;
+      return ia - ib;
+    });
+    return clean;
+  }
+
+  function countryLabelFor(code) {
+    var lower = String(code || "").toLowerCase();
+    for (var i = 0; i < COUNTRIES.length; i++) {
+      if (COUNTRIES[i].code === lower) return COUNTRIES[i].label;
+    }
+    return lower.toUpperCase();
+  }
+
+  function makeAppIconNode(item, size) {
+    var px = size || 38;
+    var cls = size === 48 ? "rr-app-cell__icon rr-app-cell__icon--lg" : "rr-app-cell__icon";
+    var monoCls = size === 48 ? "rr-app-cell__monogram rr-app-cell__monogram--lg" : "rr-app-cell__monogram";
+    var monogram = (item.name || "AP").slice(0, 2).toUpperCase();
+    if (!item.icon) {
+      return el("span", { class: monoCls, text: monogram });
+    }
+    var img = el("img", {
+      class: cls,
+      src: item.icon,
+      alt: "",
+      width: String(px),
+      height: String(px),
+      loading: "lazy",
+    });
+    img.addEventListener("error", function () {
+      var fallback = el("span", { class: monoCls, text: monogram });
+      if (img.parentNode) img.parentNode.replaceChild(fallback, img);
+    });
+    return img;
+  }
+
   function showToast(msg) {
     var existing = document.querySelector(".rr-toast");
     if (existing) existing.remove();
@@ -528,11 +802,15 @@
     }, 2000);
   }
 
+  var initialChannel = resolveInitialChannel();
   var state = {
-    channel: "appstore",
+    channel: initialChannel,
     country: resolveInitialCountry(),
     category: "overall",
-    listType: "popular",
+    listType: resolveInitialListType(initialChannel),
+    risingWindow: resolveInitialWindow(),
+    risingFilter: "all",
+    risingMeta: null,
     query: "",
     apiBase: resolveInitialApiBase(),
     showApiDrawer: false,
@@ -542,6 +820,7 @@
     apiMode: null,
     items: [],
     selectedId: null,
+    reqSeq: 0,
   };
 
   function seedSpark(rank, id) {
@@ -565,9 +844,126 @@
     });
   }
 
+  function loadRisingData(seq) {
+    var base = state.apiBase || DEFAULT_API_BASE;
+    var isPh = state.channel === "producthunt";
+    var cc = isPh ? "global" : state.country;
+    var cat = isPh ? "daily" : "overall";
+    var chartType = isPh ? "ph_daily" : ["fr", "ee"].join("");
+    var endpoint =
+      base +
+      "/api-rising?platform=" +
+      encodeURIComponent(state.channel) +
+      "&country=" +
+      encodeURIComponent(cc) +
+      "&category=" +
+      encodeURIComponent(cat) +
+      "&type=" +
+      encodeURIComponent(chartType) +
+      "&window=" +
+      encodeURIComponent(state.risingWindow) +
+      "&limit=50";
+
+    fetchWithTimeout(endpoint, 7000)
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        if (seq !== state.reqSeq) return;
+        var status = String(data.status || "empty");
+        state.apiStealth = typeof data.is_stealth_window === "boolean" ? data.is_stealth_window : null;
+        state.apiMode = "rising";
+        state.risingMeta = {
+          status: status,
+          window: data.window || state.risingWindow,
+          actualWindowHours: typeof data.actual_window_hours === "number" ? data.actual_window_hours : null,
+          isPartialWindow: Boolean(data.is_partial_window),
+          latestCapturedAt: data.latest_captured_at || null,
+          baselineCapturedAt: data.baseline_captured_at || null,
+          moversCount: typeof data.movers_count === "number" ? data.movers_count : Array.isArray(data.movers) ? data.movers.length : 0,
+          newEntriesCount: typeof data.new_entries_count === "number" ? data.new_entries_count : Array.isArray(data.new_entries) ? data.new_entries.length : 0,
+          readyCountries: Array.isArray(data.ready_countries) ? data.ready_countries : [],
+          minDelta: typeof data.min_delta === "number" ? data.min_delta : 5,
+        };
+
+        var raw = Array.isArray(data.items) && data.items.length
+          ? data.items
+          : [].concat(Array.isArray(data.movers) ? data.movers : [], Array.isArray(data.new_entries) ? data.new_entries : []);
+
+        state.items = raw.map(function (it, idx) {
+          var r = Number(it.curr_rank || it.rank || idx + 1);
+          var prevR = typeof it.prev_rank === "number" ? it.prev_rank : null;
+          var isNew = Boolean(it.is_new || it.kind === "new_entry");
+          var deltaVal = typeof it.delta === "number" ? it.delta : (prevR !== null ? prevR - r : null);
+          var id = String(it.ext_id || it.external_id || it.slug || it.id || idx + 1);
+          var cleanTagline = it.tagline
+            ? String(it.tagline).replace(/\s*Discussion\s*\|\s*Link\s*$/i, "").trim()
+            : "";
+          var devText = isPh
+            ? (cleanTagline || String(it.developer || ""))
+            : String(it.developer || it.artist || cleanTagline || "");
+          var catText = isPh
+            ? (it.developer ? String(it.developer) : "Product Hunt")
+            : String(it.genre || it.category || T.catOverall);
+          return {
+            rank: r,
+            prevRank: prevR,
+            kind: isNew ? "new_entry" : "mover",
+            isNew: isNew,
+            id: id,
+            name: String(it.name || it.title || "Untitled"),
+            dev: devText,
+            cat: catText,
+            icon: it.icon || it.icon_url || it.iconUrl || "",
+            delta: deltaVal,
+            votes: typeof it.votes === "number" ? it.votes : null,
+            votesDelta: typeof it.votes_delta === "number" ? it.votes_delta : null,
+            comments: typeof it.comments === "number" ? it.comments : null,
+            commentsDelta: typeof it.comments_delta === "number" ? it.comments_delta : null,
+            spark: prevR !== null ? [prevR, r] : null,
+            url: it.url || it.store_url || "",
+          };
+        });
+
+        state.risingFilter = "all";
+        state.sourceLabel = T.srcLiveApi;
+        state.selectedId = state.items[0] ? state.items[0].id : null;
+        state.loading = false;
+        render();
+      })
+      .catch(function () {
+        if (seq !== state.reqSeq) return;
+        state.risingMeta = {
+          status: "error",
+          window: state.risingWindow,
+          actualWindowHours: null,
+          isPartialWindow: false,
+          latestCapturedAt: null,
+          baselineCapturedAt: null,
+          moversCount: 0,
+          newEntriesCount: 0,
+          readyCountries: [],
+        };
+        state.items = [];
+        state.selectedId = null;
+        state.sourceLabel = T.srcLiveApi;
+        state.loading = false;
+        render();
+      });
+  }
+
   function loadData() {
+    var seq = ++state.reqSeq;
     state.loading = true;
     render();
+
+    if (state.listType === "rising") {
+      loadRisingData(seq);
+      return;
+    }
+
+    state.risingMeta = null;
 
     if (state.apiBase) {
       var endpoint = "";
@@ -594,6 +990,7 @@
           return res.json();
         })
         .then(function (data) {
+          if (seq !== state.reqSeq) return;
           var raw = data.items || data.launches || data.entries || [];
           if (!Array.isArray(raw) || raw.length === 0) throw new Error("Empty API response");
           state.apiStealth = typeof data.is_stealth_window === "boolean" ? data.is_stealth_window : null;
@@ -633,15 +1030,16 @@
           render();
         })
         .catch(function () {
-          loadPublicOrFallback(true);
+          if (seq !== state.reqSeq) return;
+          loadPublicOrFallback(true, seq);
         });
       return;
     }
 
-    loadPublicOrFallback(false);
+    loadPublicOrFallback(false, seq);
   }
 
-  function loadPublicOrFallback(apiFailed) {
+  function loadPublicOrFallback(apiFailed, seq) {
     if (state.channel === "appstore") {
       var rssFeed = state.listType === "grossing" ? "topgrossingapplications" : "top" + ["fr", "ee"].join("") + "applications";
       var genreSeg = state.category !== "overall" ? "/genre=" + encodeURIComponent(state.category) : "";
@@ -660,6 +1058,7 @@
           return res.json();
         })
         .then(function (json) {
+          if (seq !== state.reqSeq) return;
           var entries = (json && json.feed && json.feed.entry) || [];
           if (!Array.isArray(entries) || entries.length === 0) throw new Error("Empty RSS");
           state.items = entries.map(function (e, idx) {
@@ -692,6 +1091,7 @@
           render();
         })
         .catch(function () {
+          if (seq !== state.reqSeq) return;
           state.items = SNAPSHOT_APPLE.overall.slice();
           state.sourceLabel = T.srcFallback;
           state.selectedId = state.items[0].id;
@@ -729,11 +1129,22 @@
     return T.chApple;
   }
 
-  function render() {
-    root.replaceChildren();
-    var pt = getPtStatus();
+  function switchChannel(nextChannel) {
+    state.channel = nextChannel;
+    if (nextChannel === "producthunt") {
+      if (state.listType !== "rising") state.listType = "daily";
+    } else if (state.listType === "daily") {
+      state.listType = "popular";
+    }
+    loadData();
+  }
+
+  function getFilteredItems() {
     var q = state.query.trim().toLowerCase();
-    var filtered = state.items.filter(function (it) {
+    var isRising = state.listType === "rising";
+    return state.items.filter(function (it) {
+      if (isRising && state.risingFilter === "movers" && it.isNew) return false;
+      if (isRising && state.risingFilter === "new" && !it.isNew) return false;
       if (!q) return true;
       return (
         it.name.toLowerCase().indexOf(q) !== -1 ||
@@ -742,15 +1153,13 @@
         it.cat.toLowerCase().indexOf(q) !== -1
       );
     });
+  }
 
-    var selected = null;
-    for (var s = 0; s < filtered.length; s++) {
-      if (filtered[s].id === state.selectedId) {
-        selected = filtered[s];
-        break;
-      }
-    }
-    if (!selected && filtered.length) selected = filtered[0];
+  function render() {
+    root.replaceChildren();
+    var pt = getPtStatus();
+    var isRising = state.listType === "rising";
+    var filtered = getFilteredItems();
 
     // KPI Strip
     var kpiRow = el("div", { class: "rr-kpi-row" }, [
@@ -764,7 +1173,7 @@
       ]),
       el("div", { class: "rr-kpi" }, [
         el("div", { class: "rr-kpi__label", text: T.kpiShown }),
-        el("div", { class: "rr-kpi__val", text: String(filtered.length) }),
+        el("div", { class: "rr-kpi__val", id: "rr-kpi-shown", text: String(filtered.length) }),
       ]),
       el("div", { class: "rr-kpi" }, [
         el("div", { class: "rr-kpi__label", text: T.kpiSource }),
@@ -779,19 +1188,19 @@
         type: "button",
         class: "rr-seg__btn",
         "aria-pressed": state.channel === "appstore" ? "true" : "false",
-        onclick: function () { state.channel = "appstore"; loadData(); },
+        onclick: function () { switchChannel("appstore"); },
       }, [el("span", { class: "rr-dot rr-dot--apple", style: "margin-right:6px;" }), T.chApple]),
       el("button", {
         type: "button",
         class: "rr-seg__btn",
         "aria-pressed": state.channel === "play" ? "true" : "false",
-        onclick: function () { state.channel = "play"; loadData(); },
+        onclick: function () { switchChannel("play"); },
       }, [el("span", { class: "rr-dot rr-dot--play", style: "margin-right:6px;" }), T.chPlay]),
       el("button", {
         type: "button",
         class: "rr-seg__btn",
         "aria-pressed": state.channel === "producthunt" ? "true" : "false",
-        onclick: function () { state.channel = "producthunt"; loadData(); },
+        onclick: function () { switchChannel("producthunt"); },
       }, [el("span", { class: "rr-dot rr-dot--ph", style: "margin-right:6px;" }), T.chPh]),
     ]);
 
@@ -800,6 +1209,16 @@
     ];
 
     if (state.channel !== "producthunt") {
+      var hasCountry = false;
+      for (var ci = 0; ci < COUNTRIES.length; ci++) {
+        if (COUNTRIES[ci].code === state.country) { hasCountry = true; break; }
+      }
+      var countryOpts = COUNTRIES.map(function (c) {
+        return el("option", { value: c.code, selected: c.code === state.country, text: c.label });
+      });
+      if (!hasCountry) {
+        countryOpts.unshift(el("option", { value: state.country, selected: true, text: state.country.toUpperCase() }));
+      }
       var countrySel = el(
         "select",
         {
@@ -807,38 +1226,76 @@
           "aria-label": T.country,
           onchange: function (ev) { state.country = ev.target.value; loadData(); },
         },
-        COUNTRIES.map(function (c) {
-          return el("option", { value: c.code, selected: c.code === state.country, text: c.label });
-        })
+        countryOpts
       );
       controlsChildren.push(el("div", { class: "rr-field" }, [el("span", { class: "rr-label", text: T.country }), countrySel]));
 
-      var catSel = el(
-        "select",
-        {
-          class: "rr-select",
-          "aria-label": T.category,
-          onchange: function (ev) { state.category = ev.target.value; loadData(); },
-        },
-        CATEGORIES.map(function (c) {
-          return el("option", { value: c.id, selected: c.id === state.category, text: c.label });
-        })
-      );
-      controlsChildren.push(el("div", { class: "rr-field" }, [el("span", { class: "rr-label", text: T.category }), catSel]));
+      if (!isRising) {
+        var catSel = el(
+          "select",
+          {
+            class: "rr-select",
+            "aria-label": T.category,
+            onchange: function (ev) { state.category = ev.target.value; loadData(); },
+          },
+          CATEGORIES.map(function (c) {
+            return el("option", { value: c.id, selected: c.id === state.category, text: c.label });
+          })
+        );
+        controlsChildren.push(el("div", { class: "rr-field" }, [el("span", { class: "rr-label", text: T.category }), catSel]));
+      }
+    }
 
-      var listSel = el(
-        "select",
-        {
-          class: "rr-select",
-          "aria-label": T.listType,
-          onchange: function (ev) { state.listType = ev.target.value; loadData(); },
-        },
-        [
+    var listOptions = state.channel === "producthunt"
+      ? [
+          el("option", { value: "daily", selected: state.listType === "daily", text: T.listDaily }),
+          el("option", { value: "rising", selected: state.listType === "rising", text: T.listRising }),
+        ]
+      : [
           el("option", { value: "popular", selected: state.listType === "popular", text: T.listPopular }),
           el("option", { value: "grossing", selected: state.listType === "grossing", text: T.listGrossing }),
-        ]
-      );
-      controlsChildren.push(el("div", { class: "rr-field" }, [el("span", { class: "rr-label", text: T.listType }), listSel]));
+          el("option", { value: "rising", selected: state.listType === "rising", text: T.listRising }),
+        ];
+
+    var listSel = el(
+      "select",
+      {
+        class: "rr-select",
+        "aria-label": T.listType,
+        onchange: function (ev) { state.listType = ev.target.value; loadData(); },
+      },
+      listOptions
+    );
+    controlsChildren.push(el("div", { class: "rr-field" }, [el("span", { class: "rr-label", text: T.listType }), listSel]));
+
+    if (isRising) {
+      var winSeg = el("div", { class: "rr-seg rr-seg--compact", role: "group", "aria-label": T.risingWindow }, [
+        el("button", {
+          type: "button",
+          class: "rr-seg__btn",
+          "aria-pressed": state.risingWindow === "24h" ? "true" : "false",
+          text: T.risingWin24h,
+          onclick: function () {
+            if (state.risingWindow !== "24h") {
+              state.risingWindow = "24h";
+              loadData();
+            }
+          },
+        }),
+        el("button", {
+          type: "button",
+          class: "rr-seg__btn",
+          "aria-pressed": state.risingWindow === "7d" ? "true" : "false",
+          text: T.risingWin7d,
+          onclick: function () {
+            if (state.risingWindow !== "7d") {
+              state.risingWindow = "7d";
+              loadData();
+            }
+          },
+        }),
+      ]);
+      controlsChildren.push(el("div", { class: "rr-field" }, [el("span", { class: "rr-label", text: T.risingWindow }), winSeg]));
     }
 
     var searchInput = el("input", {
@@ -913,26 +1370,129 @@
 
     root.appendChild(el("div", { class: "rr-panel" }, panelNodes));
 
-    // Stealth / Channel Honesty Banner
-    if (state.channel === "producthunt") {
-      root.appendChild(
-        el("div", {
-          class: pt.isStealth ? "rr-banner rr-banner--stealth" : "rr-banner",
-          text: pt.isStealth ? T.stealthBanner : T.stealthInactive.replace("{time}", pt.time),
-        })
-      );
-    } else {
-      root.appendChild(
-        el("div", {
-          class: "rr-banner",
-          text: state.channel === "appstore" ? T.noteAppleLimit : T.notePlayLimit,
-        })
-      );
+    // Stealth / Rising Honesty Banner
+    if (isRising && state.risingMeta && state.risingMeta.status === "ok") {
+      var meta = state.risingMeta;
+      var baseText = formatBaselineTime(meta.baselineCapturedAt);
+      if (state.channel === "producthunt" && (state.apiStealth === true || (state.apiStealth === null && pt.isStealth))) {
+        root.appendChild(el("div", { class: "rr-banner rr-banner--stealth", text: T.stealthBanner }));
+      }
+      if (meta.isPartialWindow && baseText) {
+        var winLabel = state.risingWindow === "7d" ? T.risingWin7d : T.risingWin24h;
+        var hrs = meta.actualWindowHours !== null ? String(Math.round(meta.actualWindowHours * 10) / 10) : "?";
+        root.appendChild(
+          el("div", {
+            class: "rr-banner rr-banner--stealth",
+            text: T.risingPartialBanner
+              .replace("{window}", winLabel)
+              .replace("{hours}", hrs)
+              .replace("{baseline}", baseText),
+          })
+        );
+      } else if (baseText) {
+        root.appendChild(
+          el("div", {
+            class: "rr-banner",
+            text: T.risingSummaryBanner
+              .replace("{movers}", String(meta.moversCount))
+              .replace("{newEntries}", String(meta.newEntriesCount))
+              .replace("{baseline}", baseText),
+          })
+        );
+      }
+    } else if (!isRising) {
+      if (state.channel === "producthunt") {
+        root.appendChild(
+          el("div", {
+            class: pt.isStealth ? "rr-banner rr-banner--stealth" : "rr-banner",
+            text: pt.isStealth ? T.stealthBanner : T.stealthInactive.replace("{time}", pt.time),
+          })
+        );
+      } else {
+        root.appendChild(
+          el("div", {
+            class: "rr-banner",
+            text: state.channel === "appstore" ? T.noteAppleLimit : T.notePlayLimit,
+          })
+        );
+      }
     }
 
     var splitContainer = el("div", { class: "rr-split rr-split--charts", id: "rr-charts-split" });
     root.appendChild(splitContainer);
     renderTableOnly();
+  }
+
+  function renderRisingStatusCard(meta) {
+    var status = meta ? meta.status : "empty";
+    var title = T.risingEmptyTitle;
+    var body = T.risingEmptyBody;
+    if (status === "collecting") {
+      title = T.risingCollectingTitle;
+      body = T.risingCollectingBody;
+    } else if (status === "calm") {
+      title = T.risingCalmTitle;
+      body = T.risingCalmBody;
+    } else if (status === "error") {
+      title = T.risingErrorTitle;
+      body = T.risingErrorBody;
+    }
+
+    var children = [
+      el("h3", { class: "rr-rising-state__title", text: title }),
+      el("p", { class: "rr-rising-state__body", text: body }),
+    ];
+
+    if (status === "calm" && state.risingWindow === "24h") {
+      children.push(
+        el("div", { class: "rr-rising-state__actions" }, [
+          el("button", {
+            type: "button",
+            class: "rr-btn rr-btn--primary rr-btn--sm",
+            text: T.risingSwitch7dBtn,
+            onclick: function () {
+              state.risingWindow = "7d";
+              loadData();
+            },
+          }),
+        ])
+      );
+    } else if (status === "error") {
+      children.push(
+        el("div", { class: "rr-rising-state__actions" }, [
+          el("button", {
+            type: "button",
+            class: "rr-btn rr-btn--primary rr-btn--sm",
+            text: T.refresh,
+            onclick: loadData,
+          }),
+        ])
+      );
+    }
+
+    var ready = state.channel === "producthunt" ? [] : orderReadyCountries(meta && meta.readyCountries);
+    if (ready.length > 0) {
+      var chips = ready.map(function (cc) {
+        return el("button", {
+          type: "button",
+          class: "rr-chip rr-chip-btn rr-mono",
+          "aria-label": countryLabelFor(cc),
+          text: cc.toUpperCase(),
+          onclick: function () {
+            state.country = cc;
+            loadData();
+          },
+        });
+      });
+      children.push(
+        el("div", { class: "rr-rising-state__ready" }, [
+          el("div", { class: "rr-label", text: T.risingReadyCountries }),
+          el("div", { class: "rr-chip-list" }, chips),
+        ])
+      );
+    }
+
+    return el("div", { class: "rr-rising-state" }, children);
   }
 
   function renderTableOnly() {
@@ -941,16 +1501,11 @@
     split.replaceChildren();
 
     var pt = getPtStatus();
-    var q = state.query.trim().toLowerCase();
-    var filtered = state.items.filter(function (it) {
-      if (!q) return true;
-      return (
-        it.name.toLowerCase().indexOf(q) !== -1 ||
-        it.dev.toLowerCase().indexOf(q) !== -1 ||
-        it.id.toLowerCase().indexOf(q) !== -1 ||
-        it.cat.toLowerCase().indexOf(q) !== -1
-      );
-    });
+    var isRising = state.listType === "rising";
+    var filtered = getFilteredItems();
+
+    var kpiShownNode = document.getElementById("rr-kpi-shown");
+    if (kpiShownNode) kpiShownNode.textContent = String(filtered.length);
 
     var selected = null;
     for (var s = 0; s < filtered.length; s++) {
@@ -961,115 +1516,258 @@
     }
     if (!selected && filtered.length) selected = filtered[0];
 
-    var tbody = el("tbody");
-    if (state.loading) {
-      tbody.appendChild(
-        el("tr", null, [
-          el("td", { colspan: "5", style: "padding:24px;text-align:center;color:var(--rr-muted);", text: T.loading }),
-        ])
-      );
-    } else if (filtered.length === 0) {
-      tbody.appendChild(
-        el("tr", null, [
-          el("td", { colspan: "5", style: "padding:24px;text-align:center;color:var(--rr-muted);", text: T.empty }),
-        ])
-      );
+    var leftColumn;
+    var isNonOkRising = isRising && !state.loading && state.risingMeta && state.risingMeta.status !== "ok";
+
+    if (isNonOkRising) {
+      leftColumn = el("div", { class: "rr-panel" }, [renderRisingStatusCard(state.risingMeta)]);
     } else {
-      var color = channelColor();
-      for (var i = 0; i < filtered.length; i++) {
-        (function (item) {
-          var isSel = selected && selected.id === item.id;
-          var iconNode = item.icon
-            ? el("img", { class: "rr-app-cell__icon", src: item.icon, alt: "", width: "34", height: "34", loading: "lazy" })
-            : el("span", { class: "rr-app-cell__monogram", text: item.name.slice(0, 2).toUpperCase() });
+      var leftParts = [];
+      if (isRising && !state.loading && state.items.length > 0) {
+        var moversTotal = 0;
+        var newTotal = 0;
+        for (var k = 0; k < state.items.length; k++) {
+          if (state.items[k].isNew) newTotal++;
+          else moversTotal++;
+        }
+        if (moversTotal > 0 && newTotal > 0) {
+          leftParts.push(
+            el("div", { class: "rr-rising-subbar" }, [
+              el("div", { class: "rr-seg rr-seg--compact", role: "group", "aria-label": T.listRising }, [
+                el("button", {
+                  type: "button",
+                  class: "rr-seg__btn",
+                  "aria-pressed": state.risingFilter === "all" ? "true" : "false",
+                  text: T.risingTabAll + " (" + state.items.length + ")",
+                  onclick: function () { state.risingFilter = "all"; renderTableOnly(); },
+                }),
+                el("button", {
+                  type: "button",
+                  class: "rr-seg__btn",
+                  "aria-pressed": state.risingFilter === "movers" ? "true" : "false",
+                  text: T.risingTabMovers + " (" + moversTotal + ")",
+                  onclick: function () { state.risingFilter = "movers"; renderTableOnly(); },
+                }),
+                el("button", {
+                  type: "button",
+                  class: "rr-seg__btn",
+                  "aria-pressed": state.risingFilter === "new" ? "true" : "false",
+                  text: T.risingTabNew + " (" + newTotal + ")",
+                  onclick: function () { state.risingFilter = "new"; renderTableOnly(); },
+                }),
+              ]),
+            ])
+          );
+        }
+      }
 
-          var isStealthNow = state.apiStealth !== null ? state.apiStealth : pt.isStealth;
-          var deltaNode;
-          if (state.channel === "producthunt") {
-            if (isStealthNow) {
-              var stealthTxt = item.comments !== null ? "HIDDEN · +" + item.comments + " " + T.metricComments : "STEALTH · ATOM";
-              deltaNode = el("span", { class: "rr-badge rr-badge--warn", text: stealthTxt });
-            } else if (item.votes !== null) {
-              var voteTxt = String(item.votes) + "▲ · " + String(item.comments || 0) + " " + T.metricComments;
-              deltaNode = el("span", { class: "rr-delta rr-delta--new", text: voteTxt });
+      var tbody = el("tbody");
+      if (state.loading) {
+        tbody.appendChild(
+          el("tr", null, [
+            el("td", { colspan: "5", style: "padding:24px;text-align:center;color:var(--rr-muted);", text: T.loading }),
+          ])
+        );
+      } else if (filtered.length === 0) {
+        tbody.appendChild(
+          el("tr", null, [
+            el("td", { colspan: "5", style: "padding:24px;text-align:center;color:var(--rr-muted);", text: T.empty }),
+          ])
+        );
+      } else {
+        var color = channelColor();
+        var isStealthNow = state.apiStealth !== null ? state.apiStealth : pt.isStealth;
+        for (var i = 0; i < filtered.length; i++) {
+          (function (item) {
+            var isSel = selected && selected.id === item.id;
+            var iconNode = makeAppIconNode(item, 38);
+
+            var deltaNode;
+            var fifthCellNode;
+
+            if (isRising) {
+              if (item.isNew) {
+                deltaNode = el("span", { class: "rr-delta rr-delta--new", text: T.risingNewBadge });
+                fifthCellNode = el("span", { class: "rr-rising-sub", text: T.risingNewEntry });
+              } else {
+                var movePath = item.prevRank !== null ? "#" + item.prevRank + " → #" + item.rank : "#" + item.rank;
+                var deltaText = item.delta !== null && item.delta > 0
+                  ? "+" + item.delta + " ▲"
+                  : item.votesDelta !== null && item.votesDelta > 0
+                  ? "+" + item.votesDelta + " ▲"
+                  : "▲";
+                deltaNode = el("div", { class: "rr-rising-cell" }, [
+                  el("span", { class: "rr-delta rr-delta--up", text: deltaText }),
+                  el("span", { class: "rr-rising-path rr-mono", text: movePath }),
+                ]);
+                fifthCellNode = item.spark
+                  ? createSparkSvg(item.spark, "#15803D", true)
+                  : el("span", { class: "rr-mono", style: "color:var(--rr-muted);font-size:12px;", text: "—" });
+              }
             } else {
-              deltaNode = el("span", { class: "rr-badge rr-badge--up", text: (state.apiMode ? String(state.apiMode).toUpperCase() : "ATOM") + " · D1" });
+              if (state.channel === "producthunt") {
+                if (isStealthNow) {
+                  var stealthTxt = item.comments !== null ? "HIDDEN · +" + item.comments + " " + T.metricComments : "STEALTH · ATOM";
+                  deltaNode = el("span", { class: "rr-badge rr-badge--warn", text: stealthTxt });
+                } else if (item.votes !== null) {
+                  var voteTxt = String(item.votes) + "▲ · " + String(item.comments || 0) + " " + T.metricComments;
+                  deltaNode = el("span", { class: "rr-delta rr-delta--new", text: voteTxt });
+                } else {
+                  deltaNode = el("span", { class: "rr-badge rr-badge--up", text: (state.apiMode ? String(state.apiMode).toUpperCase() : "ATOM") + " · D1" });
+                }
+              } else if (item.delta > 0) {
+                deltaNode = el("span", { class: "rr-delta rr-delta--up", text: "+" + item.delta + "▲" });
+              } else if (item.delta < 0) {
+                deltaNode = el("span", { class: "rr-delta rr-delta--down", text: String(item.delta) + "▼" });
+              } else {
+                deltaNode = el("span", { class: "rr-mono", style: "color:var(--rr-muted);font-size:12px;", text: "—" });
+              }
+              fifthCellNode = createSparkSvg(item.spark, color, state.channel !== "producthunt");
             }
-          } else if (item.delta > 0) {
-            deltaNode = el("span", { class: "rr-delta rr-delta--up", text: "+" + item.delta + "▲" });
-          } else if (item.delta < 0) {
-            deltaNode = el("span", { class: "rr-delta rr-delta--down", text: String(item.delta) + "▼" });
-          } else {
-            deltaNode = el("span", { class: "rr-mono", style: "color:var(--rr-muted);font-size:12px;", text: "—" });
-          }
 
-          var rankDisplay = state.channel === "producthunt" && isStealthNow ? "SHUF" : "#" + String(item.rank).padStart(2, "0");
+            var rankDisplay = state.channel === "producthunt" && isStealthNow ? "SHUF" : "#" + String(item.rank).padStart(2, "0");
 
-          var tr = el(
-            "tr",
-            {
-              class: isSel ? "is-selected" : "",
-              style: "cursor:pointer;",
-              onclick: function () {
-                state.selectedId = item.id;
-                renderTableOnly();
+            var tr = el(
+              "tr",
+              {
+                class: isSel ? "is-selected" : "",
+                style: "cursor:pointer;",
+                onclick: function () {
+                  state.selectedId = item.id;
+                  renderTableOnly();
+                },
               },
-            },
-            [
-              el("td", { class: "rr-rank-num", text: rankDisplay }),
-              el("td", null, [
-                el("div", { class: "rr-app-cell" }, [
-                  iconNode,
-                  el("div", null, [
-                    el("div", { class: "rr-app-cell__name", text: item.name }),
-                    el("div", { class: "rr-app-cell__dev", text: item.dev }),
+              [
+                el("td", { class: "rr-rank-num", text: rankDisplay }),
+                el("td", null, [
+                  el("div", { class: "rr-app-cell" }, [
+                    iconNode,
+                    el("div", { style: "min-width:0;" }, [
+                      el("div", { class: "rr-app-cell__name", text: item.name }),
+                      el("div", { class: "rr-app-cell__dev", text: item.dev }),
+                    ]),
                   ]),
                 ]),
-              ]),
-              el("td", null, [el("span", { class: "rr-badge", text: item.cat })]),
-              el("td", null, [deltaNode]),
-              el("td", null, [createSparkSvg(item.spark, color, state.channel !== "producthunt")]),
-            ]
-          );
-          tbody.appendChild(tr);
-        })(filtered[i]);
+                el("td", null, [el("span", { class: "rr-badge", text: item.cat })]),
+                el("td", null, [deltaNode]),
+                el("td", null, [fifthCellNode]),
+              ]
+            );
+            tbody.appendChild(tr);
+          })(filtered[i]);
+        }
       }
-    }
 
-    var tableWrap = el("div", { class: "rr-table-wrap" }, [
-      el("table", { class: "rr-table" }, [
-        el("thead", null, [
-          el("tr", null, [
-            el("th", { text: T.colRank }),
-            el("th", { text: T.colApp }),
-            el("th", { text: T.colCat }),
-            el("th", { text: T.colDelta }),
-            el("th", { text: T.colTrend }),
+      leftParts.push(
+        el("div", { class: "rr-table-wrap" }, [
+          el("table", { class: "rr-table rr-table--charts" }, [
+            el("thead", null, [
+              el("tr", null, [
+                el("th", { text: T.colRank }),
+                el("th", { text: T.colApp }),
+                el("th", { text: T.colCat }),
+                el("th", { text: isRising ? T.risingColChange : T.colDelta }),
+                el("th", { text: isRising ? T.risingColMove : T.colTrend }),
+              ]),
+            ]),
+            tbody,
           ]),
-        ]),
-        tbody,
-      ]),
-    ]);
+        ])
+      );
+      leftColumn = el("div", null, leftParts);
+    }
 
     // Right Inspector Panel
     var inspectorBody = [];
     if (!selected) {
       inspectorBody.push(el("p", { style: "margin:0;color:var(--rr-muted);", text: T.inspectorEmpty }));
     } else {
+      var badgeItems = [
+        el("span", { class: "rr-badge rr-badge--accent", text: channelName() + " · #" + selected.rank }),
+      ];
+      if (isRising) {
+        if (selected.isNew) {
+          badgeItems.push(el("span", { class: "rr-delta rr-delta--new", text: T.risingNewBadge }));
+        } else if (selected.delta !== null && selected.delta > 0) {
+          badgeItems.push(el("span", { class: "rr-delta rr-delta--up", text: "+" + selected.delta + " ▲" }));
+        }
+      }
+
       inspectorBody.push(
-        el("div", { style: "display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;" }, [
-          el("span", { class: "rr-badge rr-badge--accent", text: channelName() + " · #" + selected.rank }),
+        el("div", { style: "display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:12px;" }, [
+          el("div", { style: "display:flex;align-items:center;gap:6px;flex-wrap:wrap;" }, badgeItems),
           el("span", { class: "rr-mono", style: "font-size:11.5px;color:var(--rr-muted);", text: selected.id }),
         ])
       );
-      inspectorBody.push(el("h3", { style: "margin:0 0 4px;font-family:var(--rr-font-display);font-size:19px;", text: selected.name }));
-      inspectorBody.push(el("p", { style: "margin:0 0 14px;color:var(--rr-secondary);font-size:13.5px;", text: selected.dev }));
+
       inspectorBody.push(
-        el("div", { class: "rr-inspector-trend" }, [
-          el("div", { class: "rr-label", style: "margin-bottom:8px;", text: T.colTrend }),
-          createSparkSvg(selected.spark, channelColor(), state.channel !== "producthunt", true),
+        el("div", { class: "rr-inspector-head" }, [
+          makeAppIconNode(selected, 48),
+          el("div", { style: "min-width:0;" }, [
+            el("h3", { style: "margin:0 0 3px;font-family:var(--rr-font-display);font-size:18px;line-height:1.25;", text: selected.name }),
+            el("p", { style: "margin:0;color:var(--rr-secondary);font-size:13.5px;", text: selected.dev }),
+          ]),
         ])
       );
+
+      if (isRising) {
+        var risingBoxNodes = [
+          el("div", { class: "rr-label", style: "margin-bottom:8px;", text: T.risingInspectorMove }),
+        ];
+        if (selected.isNew) {
+          risingBoxNodes.push(
+            el("div", { class: "rr-inspector-move" }, [
+              el("span", { class: "rr-delta rr-delta--new", text: T.risingNewBadge }),
+              el("span", { style: "font-size:13.5px;font-weight:600;color:var(--rr-ink);", text: T.risingInspectorNewNote.replace("{rank}", String(selected.rank)) }),
+            ])
+          );
+        } else {
+          var moveSummary = selected.prevRank !== null ? "#" + selected.prevRank + " → #" + selected.rank : "#" + selected.rank;
+          risingBoxNodes.push(
+            el("div", { class: "rr-inspector-move" }, [
+              el("span", { class: "rr-mono", style: "font-size:18px;font-weight:700;color:var(--rr-ink);", text: moveSummary }),
+              selected.delta !== null && selected.delta > 0
+                ? el("span", { class: "rr-delta rr-delta--up", text: "+" + selected.delta + " ▲" })
+                : null,
+            ])
+          );
+          if (selected.spark) {
+            risingBoxNodes.push(createSparkSvg(selected.spark, "#15803D", true, true));
+          }
+        }
+        if (selected.votesDelta !== null && selected.votesDelta > 0) {
+          risingBoxNodes.push(
+            el("div", { class: "rr-inspector-meta" }, [
+              el("span", { text: T.risingInspectorVotes }),
+              el("span", { class: "rr-mono", text: "+" + selected.votesDelta }),
+            ])
+          );
+        }
+        if (selected.commentsDelta !== null && selected.commentsDelta > 0) {
+          risingBoxNodes.push(
+            el("div", { class: "rr-inspector-meta" }, [
+              el("span", { text: T.risingInspectorComments }),
+              el("span", { class: "rr-mono", text: "+" + selected.commentsDelta }),
+            ])
+          );
+        }
+        if (state.risingMeta && state.risingMeta.baselineCapturedAt) {
+          risingBoxNodes.push(
+            el("div", { class: "rr-inspector-meta" }, [
+              el("span", { text: T.risingInspectorBaseline }),
+              el("span", { class: "rr-mono", text: formatBaselineTime(state.risingMeta.baselineCapturedAt) }),
+            ])
+          );
+        }
+        inspectorBody.push(el("div", { class: "rr-inspector-trend" }, risingBoxNodes));
+      } else {
+        inspectorBody.push(
+          el("div", { class: "rr-inspector-trend" }, [
+            el("div", { class: "rr-label", style: "margin-bottom:8px;", text: T.colTrend }),
+            createSparkSvg(selected.spark, channelColor(), state.channel !== "producthunt", true),
+          ])
+        );
+      }
 
       var actions = el("div", { style: "display:flex;flex-wrap:wrap;gap:8px;" }, [
         selected.url
@@ -1103,7 +1801,7 @@
       el("div", null, inspectorBody),
     ]);
 
-    split.appendChild(tableWrap);
+    split.appendChild(leftColumn);
     split.appendChild(inspector);
   }
 
