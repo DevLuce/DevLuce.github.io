@@ -20,21 +20,30 @@ import {
 } from "./common.mjs";
 
 /* ============================================================
- * 28. RANKRAIL (App #31 — App Store, Google Play & Product Hunt Radar)
+ * 28. RANKRAIL (App #31 — Sculpted Ceramic & Vermilion / Apple HIG v9)
  * Standalone 6-language landing (6) + EN/KO Privacy & Support (4)
  * + 3 Interactive Web Tools × 6 languages (18) = 28 pages.
- * Archetype 3: Swiss Market Ticker & Editorial Broadsheet
  * Compliance: devluce.studio@gmail.com only, zero devluce.github.io,
- *   zero /vs/, zero FAQPage, zero price/promo words, zero 3P trademarks.
+ *   zero /vs/, zero FAQPage, zero price/promo/Pro/subscription words,
+ *   zero 3P competitor trademarks, plain v3 UX copy across all 6 locales.
  * ============================================================ */
 
 const SUPPORT_EMAIL = "devluce.studio@gmail.com";
 const OG_IMAGE = `${SITE_ORIGIN}/rankrail/og/web-og-1200x630.png`;
 const RANKRAIL_API_BASE = "https://rankrail-api.aevobrain.workers.dev";
-const EFFECTIVE_DATE_EN = "December 23, 2026";
-const EFFECTIVE_DATE_KO = "2026년 12월 23일";
+const EFFECTIVE_DATE_EN = "December 24, 2026";
+const EFFECTIVE_DATE_KO = "2026년 12월 24일";
 
 export const RANKRAIL_TOOLS = ["charts", "localizations", "metadata-linter"];
+
+const SHORT_LANG_LABELS = {
+  en: "EN",
+  ko: "KO",
+  ja: "JA",
+  es: "ES",
+  de: "DE",
+  "zh-hant": "繁",
+};
 
 export function rankrailToolPath(toolId, langKey) {
   const seg = LANG_MAP[langKey]?.pathSeg;
@@ -79,348 +88,363 @@ function renderToolFooterLangBar(toolId, currentLang) {
   ].join("\n");
 }
 
+function renderHeaderLangNav(langKey, activeCtx, policySection) {
+  const U = UI_COMMON[langKey] || UI_COMMON.en;
+  const targetLangs = activeCtx === "policy" ? LANGS.filter((l) => l.key === "en" || l.key === "ko") : LANGS;
+  const links = targetLangs.map((l) => {
+    let href = pagePath("rankrail", l.key);
+    if (activeCtx === "policy" && policySection) {
+      href = l.key === "ko" ? `/rankrail/ko/${policySection}/` : `/rankrail/${policySection}/`;
+    } else if (RANKRAIL_TOOLS.includes(activeCtx)) {
+      href = rankrailToolPath(activeCtx, l.key);
+    }
+    const shortLbl = SHORT_LANG_LABELS[l.key] || l.label;
+    if (l.key === langKey) {
+      return `          <span class="rr-lang-nav__item" aria-current="page">${escHtml(shortLbl)}</span>`;
+    }
+    return `          <a class="rr-lang-nav__item" href="${href}" hreflang="${l.hreflang}" lang="${l.htmlLang}" data-lang-choice="${l.key}">${escHtml(shortLbl)}</a>`;
+  });
+  return `        <div class="rr-lang-nav" data-lang-switcher aria-label="${escHtml(U.langAria)}">
+${links.join("\n")}
+        </div>`;
+}
+
+const TOOL_ICONS = {
+  charts: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>`,
+  localizations: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>`,
+  "metadata-linter": `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>`,
+};
+
 const LANDING_DATA = {
   en: {
-    title: "Rankrail — App Store, Google Play & Product Hunt Radar",
-    desc: "Monitor App Store charts, Google Play rankings, ASO keywords, and Product Hunt launches in one native Apple app, live web tools, and MCP server.",
-    eyebrow: "3-CHANNEL INDIE GROWTH TERMINAL",
-    h1: "App Store, Google Play & Product Hunt on One Rail",
-    sub: "Track global charts across 175 countries, map keyword opportunities on a 2x2 radar, translate reviews on device, and wire live ranking data straight into your AI agents via MCP.",
-    geoLabel: "PRODUCT OVERVIEW",
-    geo: "Rankrail is a native iOS, iPadOS, and macOS rank tracking and ASO intelligence workspace with three browser-based tools and a stdio MCP server (rankrail-mcp). It combines Apple App Store charts (Top 100 overall, Top 99 genre), Google Play Top 50 rankings, and daily Product Hunt launch velocity via a rate-limited shared cache backend with zero user accounts, zero ad networks, and local JSON backup.",
-    ctaPrimary: "Open 3 Live Web Tools",
+    title: "Rankrail — App Store, Google Play & Product Hunt Ranks",
+    desc: "Track your apps across App Store, Google Play, and Product Hunt in a calm Apple app, three browser tools, and an MCP server.",
+    h1: "Track your app ranks without the noise.",
+    sub: "Check App Store, Google Play, and Product Hunt in one calm Apple workspace. Three tabs—Apps, Charts, Settings—plus a clear Keyword Table, Text Check, and browser tools ready right now.",
+    ctaPrimary: "Open Browser Tools",
     ctaSecondary: "MCP Setup",
-    releaseLabel: "APPLE UNIVERSAL STATUS",
-    releaseText: "iOS 17+ · iPadOS 17+ · macOS 14+ Universal app is in release preparation. Use all 3 browser tools immediately with zero login.",
+    releaseText: "iOS 17+, iPadOS 17+, and macOS 14+ native apps are currently in TestFlight and release preparation. All three browser tools are live right now without signing in.",
+    navShowcase: "App",
     navTools: "Web Tools",
-    navPillars: "Features",
     navMcp: "MCP",
     navSupport: "Support",
-    secToolsNum: "01",
-    secToolsTitle: "3 Live Browser Tools",
-    secToolsSub: "Run global chart lookups, 39-country cross-indexing matrices, and dual-store metadata checks directly in your browser.",
-    launchTool: "Open Tool",
-    secPillarsNum: "02",
-    secPillarsTitle: "Core Capabilities",
-    secPillarsSub: "Designed around Swiss ticker precision for daily market scans.",
-    pillars: [
+    themeDark: "Dark",
+    themeLight: "Light",
+    macAlt: "Rankrail macOS 3-column workspace showing Apps list and Keywords table",
+    heroPhoneAlt: "Rankrail iOS Keywords table with Popularity and Difficulty columns",
+    secShowcaseTitle: "Three tabs on iPhone, three columns on Mac",
+    secShowcaseSub: "Everything you need for a daily rank check—Apps, Charts, and Settings—kept clear and fast without clutter.",
+    showcaseCards: [
       {
-        title: "3-Channel Global Radar",
-        body: "Follow App Store (175 storefronts), Google Play, and Product Hunt launches side by side without console passwords or login walls.",
+        pill: "Apps & Ranks",
+        title: "Daily ranks by country",
+        body: "See your tracked apps, daily movement, and country-by-country trend charts at a glance. No store console login required.",
+        img: "/rankrail/assets/screens/detail-ranks-ko.webp",
+        alt: "Rankrail Ranks detail screen showing country breakdown and trend chart",
       },
       {
-        title: "2x2 Keyword Opportunity Lab",
-        body: "Score keyword interest and objective difficulty, inspect competing titles, and lint App Store 100-character limits in seconds.",
+        pill: "Keywords & Text Check",
+        title: "Popularity, Difficulty, and Text Check",
+        body: "Sort keywords by Rank, Popularity, or Easiest. Open the Keyword Map or send words straight into the 100-character Text Check.",
+        img: "/rankrail/assets/screens/detail-keywords-en.webp",
+        alt: "Rankrail Keywords table screen showing Rank, Popularity, and Difficulty bars",
       },
       {
-        title: "On-Device Reviews & Milestone Cards",
-        body: "Translate international user reviews locally with Apple Translation and export 16:9 or 1:1 Launch Milestone Ticker Cards.",
-      },
-      {
-        title: "Built-In MCP & Live Web Tools",
-        body: "Connect Claude Desktop, Cursor, or Antigravity via rankrail-mcp, or open three browser utilities directly on desktop and mobile.",
+        pill: "Charts & Reviews",
+        title: "3-channel charts and on-device reviews",
+        body: "Browse App Store, Google Play, and Product Hunt launches side by side, and translate global user reviews locally on device.",
+        img: "/rankrail/assets/screens/charts-ph-en.webp",
+        alt: "Rankrail Charts screen showing daily Product Hunt launches",
       },
     ],
-    secMcpNum: "03",
-    mcpHeading: "Native MCP Server for AI Workflows",
-    mcpBody: "Copy a single JSON snippet on macOS to query live 3-channel charts, keyword difficulty, rank history, global reviews, Product Hunt launches, and local metadata linting from any MCP-compatible assistant.",
-    mcpCopy: "Copy JSON",
+    secToolsTitle: "Three browser tools ready right now",
+    secToolsSub: "Explore live charts, check 39-country App Store search indexing, and check store text limits straight from your browser.",
+    launchTool: "Open Tool",
+    mcpHeading: "Connect Rankrail to your AI assistant",
+    mcpBody: "Paste one setup snippet on macOS to query charts, keyword Popularity and Difficulty, rank history, global reviews, Product Hunt launches, and store text checks via stdio MCP.",
+    mcpCopy: "Copy Setup",
     mcpCopied: "Copied",
-    mcpToolsNote: "Includes 6 stdio tools: get_charts · analyze_keyword · get_rank_history · get_global_reviews · get_ph_launches · lint_store_metadata",
-    secPrivNum: "04",
     secPrivTitle: "Privacy & Support",
-    privacySummary: "Rankrail 1.0.0 requires no account and includes no ad SDKs or user-tracking frameworks. Watchlists stay local on device; optional APNs push alerts use only an anonymous device ID and push token strictly for alert delivery. Optional Apple Ads credentials stay exclusively in your local Keychain.",
-    supportSummary: "Need help with watchlist grouping, APNs alerts, macOS MCP setup, or JSON backup restore? Contact DevLuce Studio at devluce.studio@gmail.com.",
-    footerTagline: "3-channel App Store, Google Play & Product Hunt rank radar and ASO web tools.",
-    terminalTitle: "LIVE 3-CHANNEL TICKER PREVIEW",
-    terminalCols: ["APP / LAUNCH", "CH", "RANK", "24H"],
-    terminalFoot: "175 APP STORE · PLAY TOP 50 · PH STEALTH 4H READY",
+    privacySummary: "Rankrail requires no account and includes zero tracking frameworks. Your apps and keywords stay locally on device; optional push alerts use only an anonymous device ID and push token strictly to deliver alerts.",
+    supportSummary: "Questions about tracking apps, push alerts, macOS MCP setup, or backup files? Email DevLuce Studio at devluce.studio@gmail.com.",
+    geo: "Rankrail is a native iOS, iPadOS, and macOS app rank and keyword tracker paired with three browser tools and a stdio MCP server (rankrail-mcp). It brings together App Store charts across 175 countries, Google Play Top 50 rankings, and daily Product Hunt launches with local backup and on-device review translation.",
+    footerTagline: "App Store, Google Play, and Product Hunt rank tracker with browser ASO tools.",
   },
   ko: {
-    title: "Rankrail — App Store·Google Play·Product Hunt 통합 레이더",
-    desc: "App Store 차트, Google Play 순위, ASO 키워드 사분면, Product Hunt 런치를 네이티브 앱·웹 도구 3종·MCP 서버로 한 번에 추적하세요.",
-    eyebrow: "3채널 인디 그로스 터미널",
-    h1: "App Store·Google Play·Product Hunt를 하나의 레일에",
-    sub: "175개국 글로벌 차트, 2x2 키워드 기회 사분면, 온디바이스 리뷰 번역, 그리고 AI 에이전트용 내장 MCP 서버까지 계정 없이 바로 시작하세요.",
-    geoLabel: "제품 개요",
-    geo: "Rankrail은 Apple App Store(종합 Top 100·장르 Top 99), Google Play(Top 50), Product Hunt 일간 런치 순위를 단일 공유 캐시 백엔드로 통합 추적하는 iOS·iPadOS·macOS 네이티브 앱, 브라우저 웹 도구 3종 및 stdio MCP 서버(rankrail-mcp) 제품군입니다. 계정 가입, 광고 SDK, 추적 SDK 없이 로컬 JSON 백업과 온디바이스 번역을 제공합니다.",
-    ctaPrimary: "웹 도구 3종 바로 열기",
+    title: "Rankrail — App Store, Google Play, Product Hunt 순위 앱",
+    desc: "내 앱 순위, 3채널 차트, 키워드 표와 문구 검사까지. iOS, iPadOS, macOS 네이티브 앱과 바로 쓰는 웹 도구 3종을 만나 보세요.",
+    h1: "내 앱의 스토어 순위를 매일 차분하게 확인해요.",
+    sub: "App Store, Google Play, Product Hunt를 앱, 차트, 설정 3개 탭으로 정리했어요. 키워드 표, 문구 검사, 다국가 리뷰 번역과 브라우저 웹 도구 3종을 로그인 없이 바로 쓸 수 있어요.",
+    ctaPrimary: "웹 도구 바로 열기",
     ctaSecondary: "MCP 설정",
-    releaseLabel: "APPLE UNIVERSAL 출시 준비",
-    releaseText: "iOS 17+ · iPadOS 17+ · macOS 14+ 네이티브 앱 출시를 준비 중입니다. 3종 브라우저 웹 도구는 로그인 없이 지금 즉시 사용할 수 있습니다.",
+    releaseText: "iOS 17+, iPadOS 17+, macOS 14+ 네이티브 앱은 TestFlight 테스트와 출시 준비 중이에요. 브라우저 웹 도구 3종은 로그인 없이 지금 바로 쓸 수 있어요.",
+    navShowcase: "앱 화면",
     navTools: "웹 도구",
-    navPillars: "핵심 기능",
     navMcp: "MCP",
-    navSupport: "지원",
-    secToolsNum: "01",
-    secToolsTitle: "브라우저 라이브 웹 도구 3종",
-    secToolsSub: "3채널 차트 탐색, App Store 39개국 교차 색인 표, 양대 스토어 메타데이터 린터를 브라우저에서 즉시 실행하세요.",
-    launchTool: "도구 열기",
-    secPillarsNum: "02",
-    secPillarsTitle: "핵심 기능 4축",
-    secPillarsSub: "스위스 마켓 티커 정밀도로 매일의 순위·키워드·런치를 한눈에 스캔합니다.",
-    pillars: [
+    navSupport: "고객지원",
+    themeDark: "다크",
+    themeLight: "라이트",
+    macAlt: "Rankrail macOS 3단 화면 — 내 앱 목록과 키워드 표",
+    heroPhoneAlt: "Rankrail iOS 내 앱 목록 화면",
+    secShowcaseTitle: "iPhone은 3개 탭, Mac은 3단 구성",
+    secShowcaseSub: "복잡한 용어와 꾸밈을 덜어내고 앱, 차트, 설정에 꼭 필요한 정보만 담았어요.",
+    showcaseCards: [
       {
-        title: "3채널 글로벌 차트 레이더",
-        body: "스토어 콘솔 비밀번호나 로그인 없이 App Store 175개국, Google Play, Product Hunt 순위를 나란히 추적합니다.",
+        pill: "앱 & 순위",
+        title: "국가별 순위와 추이 그래프",
+        body: "내 앱을 등록해 두면 매일의 순위 변화와 국가별 차트 현황을 한눈에 볼 수 있어요. 스토어 계정 로그인은 필요 없어요.",
+        img: "/rankrail/assets/screens/detail-ranks-ko.webp",
+        alt: "Rankrail 순위 상세 화면 — 국가별 순위와 추이 그래프",
       },
       {
-        title: "2x2 키워드 기회 사분면",
-        body: "키워드 관심도와 객관적 난이도를 시각화하고, 상위 10개 경쟁 앱과 App Store 100자 한도를 즉시 점검합니다.",
+        pill: "키워드 표 & 문구 검사",
+        title: "인기, 난이도 비교부터 문구 검사까지",
+        body: "키워드를 순위순, 인기순, 쉬운순으로 정렬하고 키워드 지도에서 골라 바로 문구 검사에 담을 수 있어요.",
+        img: "/rankrail/assets/screens/detail-keywords-ko.webp",
+        alt: "Rankrail 키워드 표 화면 — 순위, 인기, 난이도 막대",
       },
       {
-        title: "온디바이스 리뷰 & 마일스톤 카드",
-        body: "Apple Translation으로 다국가 리뷰를 기기 내에서 번역하고 16:9 · 1:1 런치 마일스톤 카드를 생성합니다.",
-      },
-      {
-        title: "내장 MCP & 라이브 웹 도구 3종",
-        body: "rankrail-mcp로 Claude Desktop·Cursor·Antigravity에 바로 연결하고, 브라우저에서 차트·교차 색인·린터를 즉시 실행합니다.",
+        pill: "차트 & 리뷰",
+        title: "3채널 차트와 기기 내 리뷰 번역",
+        body: "App Store, Google Play, Product Hunt 차트를 나란히 둘러보고 해외 리뷰도 기기 안에서 바로 번역해 읽어요.",
+        img: "/rankrail/assets/screens/charts-ph-en.webp",
+        alt: "Rankrail 차트 화면 — Product Hunt 오늘의 런치 목록",
       },
     ],
-    secMcpNum: "03",
-    mcpHeading: "AI 에이전트를 위한 내장 MCP 서버",
-    mcpBody: "macOS에서 설정 JSON을 한 번만 복사하면 3채널 차트, 키워드 난이도, 순위 히스토리, 글로벌 리뷰, Product Hunt 런치, 로컬 메타데이터 린터를 AI 어시스턴트에서 직접 호출할 수 있습니다.",
-    mcpCopy: "JSON 복사",
-    mcpCopied: "복사됨",
-    mcpToolsNote: "6종 stdio 도구 제공: get_charts · analyze_keyword · get_rank_history · get_global_reviews · get_ph_launches · lint_store_metadata",
-    secPrivNum: "04",
-    secPrivTitle: "프라이버시 & 지원",
-    privacySummary: "Rankrail 1.0.0은 계정 가입, 광고 네트워크, 추적 SDK를 포함하지 않습니다. 워치리스트는 기기 로컬에 저장되며, 알림 Opt-In 시에만 앱 기능 제공(순위 알림 발송) 목적으로 익명 기기 UUID와 APNs 토큰을 처리합니다. 선택적 Apple Ads 자격증명은 로컬 Keychain에만 보관됩니다.",
-    supportSummary: "워치리스트 그룹화, APNs 순위 알림, macOS MCP 연결, JSON 백업 복원 관련 문의는 devluce.studio@gmail.com으로 보내 주세요.",
-    footerTagline: "App Store·Google Play·Product Hunt 3채널 순위 레이더 및 ASO 웹 도구.",
-    terminalTitle: "3채널 라이브 티커 프리뷰",
-    terminalCols: ["앱 / 런치", "채널", "순위", "24H"],
-    terminalFoot: "175개국 APP STORE · PLAY TOP 50 · PH 4H 스텔스 대응",
+    secToolsTitle: "지금 바로 쓰는 브라우저 웹 도구 3종",
+    secToolsSub: "앱 설치나 로그인 없이도 3채널 차트, 39개국 교차 색인, 스토어 문구 검사를 브라우저에서 바로 실행할 수 있어요.",
+    launchTool: "도구 열기",
+    mcpHeading: "AI 어시스턴트와 MCP로 연결해요",
+    mcpBody: "macOS에서 설정을 한 번만 복사해 붙여 넣으면 Claude Desktop, Cursor, Antigravity에서 차트, 키워드 인기와 난이도, 순위 기록, 리뷰, 문구 검사를 바로 불러올 수 있어요.",
+    mcpCopy: "설정 복사",
+    mcpCopied: "복사했어요",
+    secPrivTitle: "개인정보와 고객지원",
+    privacySummary: "Rankrail은 계정 가입과 사용자 추적 없이 동작해요. 앱 목록과 키워드는 기기 안에 저장되고, 푸시 알림을 켠 경우에만 알림 전달을 위해 익명 기기 ID와 토큰을 사용해요.",
+    supportSummary: "앱 추적, 순위 알림, macOS MCP 연결이나 백업 복원이 궁금하다면 devluce.studio@gmail.com으로 편하게 보내 주세요.",
+    geo: "Rankrail은 App Store(175개국), Google Play(Top 50), Product Hunt 일간 런치 순위를 함께 확인하는 iOS, iPadOS, macOS 네이티브 앱과 브라우저 웹 도구 3종, 그리고 stdio MCP 서버(rankrail-mcp)로 이루어져 있어요.",
+    footerTagline: "App Store, Google Play, Product Hunt 순위 추적 앱과 브라우저 웹 도구.",
   },
   ja: {
-    title: "Rankrail — App Store・Google Play・Product Hunt 順位レーダー",
-    desc: "App Storeチャート、Google Play順位、ASOキーワード、Product Huntローンチを単一のネイティブアプリ・ウェブツール・MCPで追跡。",
-    eyebrow: "3チャネル・インディー成長ターミナル",
-    h1: "App Store・Google Play・Product Huntを一本のレールに",
-    sub: "175か国のチャート監視、2x2キーワード機会マトリクス、端末内レビュー翻訳、AIエージェント向けMCP連携をアカウント不要で利用できます。",
-    geoLabel: "製品概要",
-    geo: "RankrailはApple App Store、Google Play、Product HuntのランキングとASO指標を共有キャッシュ基盤で一元管理するiOS・iPadOS・macOSネイティブアプリ、ブラウザツール3種、stdio MCPサーバー（rankrail-mcp）です。アカウント登録・広告SDK・トラッキングSDKを含みません。",
-    ctaPrimary: "3種のウェブツールを開く",
+    title: "Rankrail — App Store・Google Play・Product Hunt 順位アプリ",
+    desc: "アプリ順位、3チャネルチャート、キーワード表、文言チェックをシンプルなAppleアプリと3種のブラウザツール、MCPで。",
+    h1: "アプリの順位を、毎日シンプルに記録する。",
+    sub: "App Store、Google Play、Product Huntを「アプリ・チャート・設定」の3タブに整理。キーワード表や文言チェック、ブラウザツール3種もログイン不要ですぐ使えます。",
+    ctaPrimary: "ウェブツールを開く",
     ctaSecondary: "MCP設定",
-    releaseLabel: "APPLE UNIVERSAL リリース準備中",
-    releaseText: "iOS 17+・iPadOS 17+・macOS 14+ ネイティブアプリを準備中です。3種のブラウザツールはログイン不要で今すぐ利用できます。",
+    releaseText: "iOS 17+・iPadOS 17+・macOS 14+ ネイティブアプリはTestFlightおよびリリース準備中です。3種のブラウザツールはログイン不要で今すぐ利用できます。",
+    navShowcase: "アプリ",
     navTools: "ウェブツール",
-    navPillars: "主な機能",
     navMcp: "MCP",
     navSupport: "サポート",
-    secToolsNum: "01",
-    secToolsTitle: "3種のライブ・ウェブツール",
-    secToolsSub: "3チャネル世界チャート、App Store 39か国交差インデックス表、両ストア対応メタデータリンターをブラウザで実行できます。",
-    launchTool: "ツールを開く",
-    secPillarsNum: "02",
-    secPillarsTitle: "4つのコア機能",
-    secPillarsSub: "スイスのマーケットティッカー精度で日々の順位変化を把握します。",
-    pillars: [
+    themeDark: "ダーク",
+    themeLight: "ライト",
+    macAlt: "Rankrail macOS 3カラム画面 — アプリ一覧とキーワード表",
+    heroPhoneAlt: "Rankrail iOS キーワード表 — 人気と難易度バー",
+    secShowcaseTitle: "iPhoneは3タブ、Macは3カラムで迷わない",
+    secShowcaseSub: "毎日の順位確認に必要な「アプリ」「チャート」「設定」だけをすっきりと収めました。",
+    showcaseCards: [
       {
-        title: "3チャネル統合レーダー",
-        body: "ログイン不要でApp Store 175か国・Google Play・Product Huntの順位推移を一覧で把握できます。",
+        pill: "アプリ・順位",
+        title: "国ごとの順位と推移グラフ",
+        body: "登録したアプリの順位変動と国別チャートをひと目で確認。ストアアカウントのログインは不要です。",
+        img: "/rankrail/assets/screens/detail-ranks-ko.webp",
+        alt: "Rankrail 順位詳細画面",
       },
       {
-        title: "2x2キーワード機会マトリクス",
-        body: "関心度と難易度を可視化し、上位10競合アプリやApp Store 100文字上限を即座に検証します。",
+        pill: "キーワード表・文言チェック",
+        title: "人気と難易度を比べ、そのまま文言チェックへ",
+        body: "順位・人気・簡単な順で並べ替え、キーワードマップや100文字の文言チェックへすぐ送れます。",
+        img: "/rankrail/assets/screens/detail-keywords-en.webp",
+        alt: "Rankrail キーワード表画面",
       },
       {
-        title: "端末内レビュー翻訳・成果カード",
-        body: "Apple Translationで端末内翻訳し、16:9・1:1のマイルストーンカードを書き出せます。",
-      },
-      {
-        title: "内蔵MCP・ブラウザツール3種",
-        body: "rankrail-mcpでClaude Desktop・Cursor・Antigravityへ接続し、ウェブ上でも主要ツールを利用できます。",
+        pill: "チャート・レビュー",
+        title: "3チャネルのチャートと端末内レビュー翻訳",
+        body: "App Store、Google Play、Product Huntを並べて確認し、海外レビューも端末内で翻訳できます。",
+        img: "/rankrail/assets/screens/charts-ph-en.webp",
+        alt: "Rankrail チャート画面",
       },
     ],
-    secMcpNum: "03",
-    mcpHeading: "AIワークフロー向け内蔵MCPサーバー",
-    mcpBody: "macOSからJSON設定をワンタップコピーするだけで、3チャネルチャート・キーワード分析・履歴・レビュー・ローカルリンターをAIエージェントから直接呼び出せます。",
-    mcpCopy: "JSONをコピー",
+    secToolsTitle: "今すぐ使える3種のブラウザツール",
+    secToolsSub: "3チャネルチャート、39か国交差インデックス表、両ストア対応の文言チェックをブラウザから直接実行できます。",
+    launchTool: "ツールを開く",
+    mcpHeading: "AIアシスタントにMCPで接続",
+    mcpBody: "macOSで設定をコピーするだけで、チャート、キーワードの人気と難易度、順位履歴、レビュー、文言チェックをAIから直接呼び出せます。",
+    mcpCopy: "設定をコピー",
     mcpCopied: "コピー完了",
-    mcpToolsNote: "6種のstdioツール搭載：get_charts・analyze_keyword・get_rank_history・get_global_reviews・get_ph_launches・lint_store_metadata",
-    secPrivNum: "04",
-    secPrivTitle: "プライバシー・サポート",
-    privacySummary: "Rankrail 1.0.0はアカウント・広告SDK・トラッキングSDKを使用しません。任意で通知を有効にした場合のみ通知配信用に匿名デバイスIDとトークンを扱い、Apple Ads認証情報は端末Keychain内のみに保持されます。",
-    supportSummary: "通知設定、MCP連携、JSONバックアップ復元に関するご質問は devluce.studio@gmail.com までご連絡ください。",
-    footerTagline: "App Store・Google Play・Product Hunt 3チャネル順位レーダーとASOウェブツール。",
-    terminalTitle: "3チャネル・ティッカープレビュー",
-    terminalCols: ["アプリ / ローンチ", "CH", "順位", "24H"],
-    terminalFoot: "APP STORE 175か国・PLAY TOP 50・PH 4Hステルス対応",
+    secPrivTitle: "プライバシーとサポート",
+    privacySummary: "Rankrailはアカウント不要・トラッキングSDK不使用です。登録アプリとキーワードは端末内に保存され、通知をオンにした場合のみ通知配信用の匿名トークンを扱います。",
+    supportSummary: "通知設定、macOS MCP連携、バックアップ復元についてのご質問は devluce.studio@gmail.com までご連絡ください。",
+    geo: "RankrailはApp Store（175か国）、Google Play（Top 50）、Product Huntの日次ローンチをまとめて確認できるiOS・iPadOS・macOSアプリ、3種のブラウザツール、stdio MCPサーバー（rankrail-mcp）です。",
+    footerTagline: "App Store・Google Play・Product Hunt 順位トラッカーとウェブツール。",
   },
   es: {
-    title: "Rankrail — Radar de App Store, Google Play y Product Hunt",
-    desc: "Supervisa listas de App Store, rankings de Google Play, palabras clave ASO y lanzamientos de Product Hunt en una app nativa, herramientas web y MCP.",
-    eyebrow: "TERMINAL DE CRECIMIENTO MULTICANAL",
-    h1: "App Store, Google Play y Product Hunt en un solo carril",
-    sub: "Sigue listas en 175 países, descubre oportunidades ASO en un cuadrante 2x2, traduce reseñas en el dispositivo y conecta tus datos por MCP sin crear cuenta.",
-    geoLabel: "RESUMEN DEL PRODUCTO",
-    geo: "Rankrail combina una app nativa para iOS, iPadOS y macOS, tres herramientas web y un servidor MCP stdio (rankrail-mcp) para rastrear App Store, Google Play y Product Hunt sobre una caché compartida sin cuentas ni redes publicitarias.",
-    ctaPrimary: "Abrir 3 herramientas web",
+    title: "Rankrail — Posiciones en App Store, Play y Product Hunt",
+    desc: "Sigue tus apps en App Store, Google Play y Product Hunt con una app nativa de Apple, 3 herramientas web y servidor MCP.",
+    h1: "Sigue el puesto de tus apps sin ruido.",
+    sub: "Consulta App Store, Google Play y Product Hunt en un espacio claro de tres pestañas: Apps, Listas y Ajustes. Incluye tabla de palabras clave, revisión de textos y 3 herramientas web.",
+    ctaPrimary: "Abrir herramientas web",
     ctaSecondary: "Configurar MCP",
-    releaseLabel: "PREPARACIÓN APPLE UNIVERSAL",
-    releaseText: "La app nativa para iOS 17+, iPadOS 17+ y macOS 14+ está en preparación. Usa las 3 utilidades web de inmediato sin iniciar sesión.",
+    releaseText: "Las apps nativas para iOS 17+, iPadOS 17+ y macOS 14+ están en preparación y TestFlight. Las 3 herramientas web ya funcionan sin cuenta.",
+    navShowcase: "App",
     navTools: "Herramientas",
-    navPillars: "Funciones",
     navMcp: "MCP",
     navSupport: "Soporte",
-    secToolsNum: "01",
-    secToolsTitle: "3 herramientas web en vivo",
-    secToolsSub: "Explora listas globales de 3 canales, matriz de 39 países y validador de metadatos directamente en el navegador.",
-    launchTool: "Abrir herramienta",
-    secPillarsNum: "02",
-    secPillarsTitle: "Capacidades clave",
-    secPillarsSub: "Precisión editorial de ticker para revisar el mercado en segundos.",
-    pillars: [
+    themeDark: "Oscuro",
+    themeLight: "Claro",
+    macAlt: "Rankrail en macOS con diseño de 3 columnas y tabla de palabras clave",
+    heroPhoneAlt: "Tabla de palabras clave de Rankrail en iOS con Demanda y Dificultad",
+    secShowcaseTitle: "Tres pestañas en iPhone, tres columnas en Mac",
+    secShowcaseSub: "Solo lo esencial para tu revisión diaria: Apps, Listas y Ajustes, rápidos y legibles.",
+    showcaseCards: [
       {
-        title: "Radar global de 3 canales",
-        body: "Controla App Store (175 países), Google Play y Product Hunt juntos sin credenciales de consola.",
+        pill: "Apps y Puestos",
+        title: "Posiciones diarias por país",
+        body: "Consulta tus apps, cambios diarios y evolución por país sin ingresar contraseñas de consola.",
+        img: "/rankrail/assets/screens/detail-ranks-ko.webp",
+        alt: "Pantalla de puestos por país en Rankrail",
       },
       {
-        title: "Cuadrante ASO 2x2",
-        body: "Compara interés frente a dificultad, inspecciona competidores y valida límites de 100 caracteres.",
+        pill: "Palabras y Textos",
+        title: "Demanda, Dificultad y Revisión de textos",
+        body: "Ordena por Puesto, Demanda o Más fáciles, abre el Mapa de palabras y revisa el límite de 100 caracteres.",
+        img: "/rankrail/assets/screens/detail-keywords-en.webp",
+        alt: "Tabla de palabras clave de Rankrail",
       },
       {
-        title: "Reseñas locales y tarjetas",
-        body: "Traduce reseñas con Apple Translation en el dispositivo y exporta tarjetas de hitos 16:9 o 1:1.",
-      },
-      {
-        title: "MCP integrado y utilidades web",
-        body: "Conecta Claude Desktop, Cursor o Antigravity mediante rankrail-mcp y usa 3 herramientas directamente en el navegador.",
+        pill: "Listas y Reseñas",
+        title: "Listas en 3 canales y reseñas en el dispositivo",
+        body: "Explora App Store, Google Play y Product Hunt juntos, y traduce reseñas globales localmente.",
+        img: "/rankrail/assets/screens/charts-ph-en.webp",
+        alt: "Pantalla de listas de Product Hunt en Rankrail",
       },
     ],
-    secMcpNum: "03",
-    mcpHeading: "Servidor MCP nativo para agentes de IA",
-    mcpBody: "Copia un bloque JSON en macOS para consultar listas multicanal, dificultad de palabras clave, historial, reseñas y validación de metadatos desde tu asistente.",
-    mcpCopy: "Copiar JSON",
+    secToolsTitle: "Tres herramientas web listas ahora",
+    secToolsSub: "Explora listas en vivo, comprueba la matriz de 39 países de App Store y revisa límites de texto desde el navegador.",
+    launchTool: "Abrir herramienta",
+    mcpHeading: "Conecta Rankrail con tu asistente de IA",
+    mcpBody: "Copia la configuración en macOS para consultar listas, Demanda y Dificultad de palabras clave, historial, reseñas y revisión de textos vía MCP.",
+    mcpCopy: "Copiar ajuste",
     mcpCopied: "Copiado",
-    mcpToolsNote: "Incluye 6 herramientas stdio: get_charts · analyze_keyword · get_rank_history · get_global_reviews · get_ph_launches · lint_store_metadata",
-    secPrivNum: "04",
     secPrivTitle: "Privacidad y soporte",
-    privacySummary: "Rankrail 1.0.0 no exige cuenta ni incluye SDK publicitarios ni de seguimiento. El token APNs solo se registra si activas alertas opcionales, y las credenciales opcionales de Apple Ads permanecen solo en el llavero Keychain local.",
-    supportSummary: "Para ayuda con alertas APNs, MCP en macOS o copias JSON, escribe a devluce.studio@gmail.com.",
-    footerTagline: "Radar de 3 canales para App Store, Google Play y Product Hunt con utilidades web ASO.",
-    terminalTitle: "VISTA PREVIA DE TICKER MULTICANAL",
-    terminalCols: ["APP / LANZAMIENTO", "CH", "PUESTO", "24H"],
-    terminalFoot: "175 PAÍSES APP STORE · PLAY TOP 50 · VENTANA PH 4H",
+    privacySummary: "Rankrail no pide cuenta ni incluye rastreo. Tus apps y palabras se guardan en tu dispositivo; las alertas opcionales usan solo un identificador anónimo para entregar avisos.",
+    supportSummary: "¿Necesitas ayuda con alertas, MCP en macOS o copias de seguridad? Escribe a devluce.studio@gmail.com.",
+    geo: "Rankrail reúne una app nativa para iOS, iPadOS y macOS, tres herramientas web y un servidor MCP stdio (rankrail-mcp) para seguir App Store (175 países), Google Play Top 50 y Product Hunt.",
+    footerTagline: "Seguimiento de puestos en App Store, Google Play y Product Hunt.",
   },
   de: {
-    title: "Rankrail — App Store, Google Play & Product Hunt Radar",
-    desc: "Verfolge App-Store-Charts, Google-Play-Rankings, ASO-Keywords und Product-Hunt-Launches mit nativer Apple-App, 3 Web-Tools und MCP-Server.",
-    eyebrow: "3-KANAL-WACHSTUMSTERMINAL",
-    h1: "App Store, Google Play & Product Hunt auf einer Schiene",
-    sub: "Überwache 175 Ländercharts, finde Chancen im 2x2-Keyword-Quadranten, übersetze Rezensionen lokal und binde Live-Daten per MCP ohne Konto ein.",
-    geoLabel: "PRODUKTÜBERBLICK",
-    geo: "Rankrail vereint eine native App für iOS, iPadOS und macOS, drei Browser-Tools und den stdio-MCP-Server rankrail-mcp zur gemeinsamen Analyse von App Store, Google Play und Product Hunt ohne Benutzerkonto oder Werbe-SDKs.",
-    ctaPrimary: "3 Web-Tools öffnen",
+    title: "Rankrail — App Store, Google Play & Product Hunt Ränge",
+    desc: "Verfolge App-Store-, Google-Play- und Product-Hunt-Ränge in einer klaren Apple-App, drei Browser-Tools und MCP-Server.",
+    h1: "App-Rankings im Blick, ganz ohne Ballast.",
+    sub: "Verfolge App Store, Google Play und Product Hunt in drei klaren Tabs: Apps, Charts und Einstellungen. Mit Keyword-Tabelle, Textprüfung und drei sofort nutzbaren Browser-Tools.",
+    ctaPrimary: "Web-Tools öffnen",
     ctaSecondary: "MCP-Setup",
-    releaseLabel: "APPLE UNIVERSAL IN VORBEREITUNG",
-    releaseText: "Die native App für iOS 17+, iPadOS 17+ und macOS 14+ befindet sich in der Veröffentlichungsvorbereitung. Alle 3 Browser-Tools laufen sofort ohne Konto.",
+    releaseText: "Die nativen Apps für iOS 17+, iPadOS 17+ und macOS 14+ befinden sich in TestFlight und Veröffentlichungsvorbereitung. Alle 3 Web-Tools laufen sofort ohne Konto.",
+    navShowcase: "App",
     navTools: "Web-Tools",
-    navPillars: "Funktionen",
     navMcp: "MCP",
     navSupport: "Support",
-    secToolsNum: "01",
-    secToolsTitle: "3 Live-Browser-Tools",
-    secToolsSub: "Nutze globale 3-Kanal-Charts, die 39-Länder-Cross-Indexing-Matrix und den Dual-Store-Metadaten-Linter direkt im Browser.",
-    launchTool: "Tool öffnen",
-    secPillarsNum: "02",
-    secPillarsTitle: "Kernfunktionen",
-    secPillarsSub: "Schweizer Ticker-Präzision für schnelle Markt-Briefings.",
-    pillars: [
+    themeDark: "Dunkel",
+    themeLight: "Hell",
+    macAlt: "Rankrail macOS 3-Spalten-Ansicht mit Apps und Keyword-Tabelle",
+    heroPhoneAlt: "Rankrail iOS Keyword-Tabelle mit Nachfrage und Konkurrenz",
+    secShowcaseTitle: "Drei Tabs auf dem iPhone, drei Spalten am Mac",
+    secShowcaseSub: "Alles für den täglichen Überblick – Apps, Charts und Einstellungen – klar gegliedert ohne Überladung.",
+    showcaseCards: [
       {
-        title: "Globales 3-Kanal-Radar",
-        body: "Beobachte App Store (175 Länder), Google Play und Product Hunt nebeneinander ohne Store-Login.",
+        pill: "Apps & Ränge",
+        title: "Tägliche Platzierungen nach Land",
+        body: "Sieh deine Apps, Bewegungen und Länderverläufe auf einen Blick – ganz ohne Store-Anmeldung.",
+        img: "/rankrail/assets/screens/detail-ranks-ko.webp",
+        alt: "Rankrail Detailansicht für Länderränge",
       },
       {
-        title: "2x2-Keyword-Quadrant",
-        body: "Bewerte Interesse gegen Schwierigkeit, analysiere Konkurrenz-Apps und prüfe 100-Zeichen-Grenzen.",
+        pill: "Keywords & Textprüfung",
+        title: "Nachfrage, Konkurrenz und Textprüfung",
+        body: "Sortiere nach Platz, Nachfrage oder Am leichtesten, öffne die Keyword-Karte und prüfe 100-Zeichen-Limits.",
+        img: "/rankrail/assets/screens/detail-keywords-en.webp",
+        alt: "Rankrail Keyword-Tabelle mit Balken für Nachfrage und Konkurrenz",
       },
       {
-        title: "Lokale Übersetzung & Karten",
-        body: "Übersetze weltweite Bewertungen lokal per Apple Translation und exportiere 16:9- oder 1:1-Karten.",
-      },
-      {
-        title: "Integrierter MCP & Web-Tools",
-        body: "Verbinde Claude Desktop, Cursor oder Antigravity über rankrail-mcp und nutze drei Werkzeuge direkt im Browser.",
+        pill: "Charts & Bewertungen",
+        title: "3-Kanal-Charts und lokale Übersetzung",
+        body: "Durchsuche App Store, Google Play und Product Hunt nebeneinander und übersetze Bewertungen lokal auf dem Gerät.",
+        img: "/rankrail/assets/screens/charts-ph-en.webp",
+        alt: "Rankrail Charts-Ansicht für Product Hunt",
       },
     ],
-    secMcpNum: "03",
-    mcpHeading: "Integrierter MCP-Server für KI-Agenten",
-    mcpBody: "Kopiere unter macOS eine JSON-Konfiguration, um 3-Kanal-Charts, Keyword-Scores, Verlauf, Bewertungen und lokalen Metadaten-Check direkt abzurufen.",
-    mcpCopy: "JSON kopieren",
+    secToolsTitle: "Drei Browser-Tools sofort nutzbar",
+    secToolsSub: "Nutze Live-Charts, die 39-Länder-Cross-Indexing-Matrix und die Dual-Store-Textprüfung direkt im Browser.",
+    launchTool: "Tool öffnen",
+    mcpHeading: "Rankrail mit KI-Assistenten verbinden",
+    mcpBody: "Kopiere die Konfiguration unter macOS, um Charts, Keyword-Nachfrage und Konkurrenz, Verlauf, Bewertungen und Textprüfung direkt per MCP abzufragen.",
+    mcpCopy: "Setup kopieren",
     mcpCopied: "Kopiert",
-    mcpToolsNote: "6 stdio-Tools enthalten: get_charts · analyze_keyword · get_rank_history · get_global_reviews · get_ph_launches · lint_store_metadata",
-    secPrivNum: "04",
     secPrivTitle: "Datenschutz & Support",
-    privacySummary: "Rankrail 1.0.0 benötigt kein Konto und verzichtet auf Werbe- sowie Tracking-SDKs. Ein APNs-Gerätetoken wird ausschließlich bei optional aktivierten Push-Alarmen verarbeitet; Apple-Ads-Daten bleiben lokal im Keychain.",
-    supportSummary: "Fragen zu APNs-Alarmen, macOS-MCP oder JSON-Backups beantworten wir unter devluce.studio@gmail.com.",
-    footerTagline: "3-Kanal-Radar für App Store, Google Play & Product Hunt sowie ASO-Web-Tools.",
-    terminalTitle: "LIVE 3-KANAL-TICKER-VORSCHAU",
-    terminalCols: ["APP / LAUNCH", "CH", "RANG", "24H"],
-    terminalFoot: "175 LÄNDER APP STORE · PLAY TOP 50 · PH 4H STEALTH",
+    privacySummary: "Rankrail benötigt kein Konto und verzichtet auf Tracking-SDKs. Deine Apps und Keywords bleiben lokal auf dem Gerät; optionale Push-Alarme nutzen nur eine anonyme Geräte-ID.",
+    supportSummary: "Fragen zu Push-Alarmen, macOS-MCP oder Backups beantworten wir unter devluce.studio@gmail.com.",
+    geo: "Rankrail kombiniert eine native Apple-App für iOS, iPadOS und macOS, drei Browser-Tools und den stdio-MCP-Server rankrail-mcp für App Store (175 Länder), Google Play Top 50 und Product Hunt.",
+    footerTagline: "App Store, Google Play & Product Hunt Rank-Tracker und ASO-Web-Tools.",
   },
   "zh-hant": {
-    title: "Rankrail — App Store、Google Play 與 Product Hunt 排名雷達",
-    desc: "以原生 Apple 應用、三款線上工具與 MCP 伺服器同步追蹤 App Store 榜單、Google Play 排名、ASO 關鍵字與 Product Hunt 發佈。",
-    eyebrow: "三通道獨立開發成長終端",
-    h1: "App Store、Google Play 與 Product Hunt 匯聚於單一軌道",
-    sub: "免登入即可追蹤 175 國榜單、使用 2x2 關鍵字機會象限、裝置端翻譯評論，並透過 MCP 串接 AI 工作流。",
-    geoLabel: "產品簡介",
-    geo: "Rankrail 整合 iOS、iPadOS、macOS 原生應用、三款瀏覽器工具與 stdio MCP 伺服器（rankrail-mcp），以共享快取架構追蹤 App Store、Google Play 與 Product Hunt 排名，零帳號、零廣告 SDK、零追蹤 SDK。",
-    ctaPrimary: "開啟三款線上工具",
+    title: "Rankrail — App Store、Google Play 與 Product Hunt 排名",
+    desc: "以簡潔的 Apple 原生應用、三款線上工具與 MCP 伺服器追蹤 App Store、Google Play 與 Product Hunt 排名與關鍵字。",
+    h1: "每天安靜掌握你的 App 商店排名。",
+    sub: "將 App Store、Google Play 與 Product Hunt 整理為 App、榜單、設定三個分頁。內建關鍵字表、文案檢查，以及免登入即可使用的三款線上工具。",
+    ctaPrimary: "開啟線上工具",
     ctaSecondary: "MCP 設定",
-    releaseLabel: "APPLE UNIVERSAL 上架準備中",
-    releaseText: "iOS 17+、iPadOS 17+ 與 macOS 14+ 原生應用正在準備發佈。三款瀏覽器線上工具免登入即可立即體驗。",
+    releaseText: "iOS 17+、iPadOS 17+ 與 macOS 14+ 原生應用正進行 TestFlight 測試與上架準備。三款瀏覽器工具無須登入，現在就能使用。",
+    navShowcase: "應用畫面",
     navTools: "線上工具",
-    navPillars: "核心功能",
     navMcp: "MCP",
     navSupport: "支援",
-    secToolsNum: "01",
-    secToolsTitle: "三款即時瀏覽器工具",
-    secToolsSub: "直接在瀏覽器開啟三通道全球榜單、App Store 39 國跨區索引表與雙商店中繼資料檢查器。",
-    launchTool: "開啟工具",
-    secPillarsNum: "02",
-    secPillarsTitle: "四大核心能力",
-    secPillarsSub: "以瑞士行情表般的精準版面掌握每日排名與關鍵字動向。",
-    pillars: [
+    themeDark: "深色",
+    themeLight: "淺色",
+    macAlt: "Rankrail macOS 三欄介面與關鍵字表",
+    heroPhoneAlt: "Rankrail iOS 關鍵字表 — 人氣與難度長條",
+    secShowcaseTitle: "iPhone 三個分頁，Mac 三欄版面",
+    secShowcaseSub: "去掉干擾，只保留每天查排名真正需要的 App、榜單與設定。",
+    showcaseCards: [
       {
-        title: "三通道全球榜單雷達",
-        body: "無須商店帳號密碼，同步監控 App Store 175 國、Google Play 與 Product Hunt 排名。",
+        pill: "App 與排名",
+        title: "各國每日排名與走勢",
+        body: "一眼掌握追蹤中的 App、每日變化與各國榜單走勢，不需要輸入商店帳號密碼。",
+        img: "/rankrail/assets/screens/detail-ranks-ko.webp",
+        alt: "Rankrail 各國排名詳情畫面",
       },
       {
-        title: "2x2 關鍵字機會象限",
-        body: "視覺化關注度與難度分數、檢視前 10 競品並檢查 App Store 100 字元上限。",
+        pill: "關鍵字表與文案檢查",
+        title: "比較人氣與難度，直接檢查文案",
+        body: "依排名、人氣或最容易排序，開啟關鍵字地圖並將字詞送進 100 字元文案檢查。",
+        img: "/rankrail/assets/screens/detail-keywords-en.webp",
+        alt: "Rankrail 關鍵字表畫面",
       },
       {
-        title: "裝置端評論翻譯與卡片",
-        body: "使用 Apple Translation 本機翻譯各國評論，匯出 16:9 與 1:1 里程碑卡片。",
-      },
-      {
-        title: "內建 MCP 與三款線上工具",
-        body: "透過 rankrail-mcp 連接 Claude Desktop、Cursor、Antigravity，並直接在瀏覽器使用線上工具。",
+        pill: "榜單與評論",
+        title: "三通道榜單與裝置端評論翻譯",
+        body: "並排瀏覽 App Store、Google Play 與 Product Hunt 榜單，並在裝置本機翻譯各國評論。",
+        img: "/rankrail/assets/screens/charts-ph-en.webp",
+        alt: "Rankrail Product Hunt 每日榜單畫面",
       },
     ],
-    secMcpNum: "03",
-    mcpHeading: "專為 AI 代理打造的內建 MCP 伺服器",
-    mcpBody: "在 macOS 一鍵複製設定 JSON，即可在 AI 助理中查詢三通道榜單、關鍵字分數、歷史排名、多國評論與本機中繼資料檢查。",
-    mcpCopy: "複製 JSON",
+    secToolsTitle: "現在就能使用的三款線上工具",
+    secToolsSub: "直接在瀏覽器查看三通道即時榜單、App Store 39 國跨區索引與雙商店文案字數檢查。",
+    launchTool: "開啟工具",
+    mcpHeading: "透過 MCP 連接你的 AI 助理",
+    mcpBody: "在 macOS 複製設定即可讓 Claude Desktop、Cursor 或 Antigravity 查詢榜單、關鍵字人氣與難度、歷史排名、多國評論與文案檢查。",
+    mcpCopy: "複製設定",
     mcpCopied: "已複製",
-    mcpToolsNote: "內建 6 項 stdio 工具：get_charts · analyze_keyword · get_rank_history · get_global_reviews · get_ph_launches · lint_store_metadata",
-    secPrivNum: "04",
     secPrivTitle: "隱私與技術支援",
-    privacySummary: "Rankrail 1.0.0 不要求註冊帳號，亦不含廣告聯播網或追蹤 SDK。僅在您主動開啟推播提醒時，才使用匿名裝置識別碼與 APNs 權杖提供通知功能；選用 Apple Ads 憑證僅保存於本機 Keychain。",
-    supportSummary: "如需推播設定、macOS MCP 串接或 JSON 備份還原協助，請聯繫 devluce.studio@gmail.com。",
-    footerTagline: "App Store、Google Play 與 Product Hunt 三通道排名雷達與 ASO 線上工具。",
-    terminalTitle: "三通道即時行情預覽",
-    terminalCols: ["應用 / 新品", "通道", "排名", "24H"],
-    terminalFoot: "175 國 APP STORE · PLAY TOP 50 · PH 4H 隱匿時段",
+    privacySummary: "Rankrail 免帳號且不含任何追蹤 SDK。清單與關鍵字均保存在本機，僅在主動開啟通知時使用匿名裝置識別碼傳送提醒。",
+    supportSummary: "關於排名通知、macOS MCP 設定或備份還原問題，歡迎來信 devluce.studio@gmail.com。",
+    geo: "Rankrail 結合 iOS、iPadOS、macOS 原生應用、三款瀏覽器工具與 stdio MCP 伺服器（rankrail-mcp），同步追蹤 App Store（175 國）、Google Play 前 50 名與 Product Hunt 每日榜單。",
+    footerTagline: "App Store、Google Play 與 Product Hunt 排名追蹤與線上工具。",
   },
 };
 
 const TOOL_META = {
   charts: {
-    badge: "LIVE RSS + API",
+    badge: "Live RSS + API",
     appName: "Rankrail 3-Channel Chart Explorer",
     shortLabel: {
       en: "3-Channel Charts",
@@ -432,45 +456,45 @@ const TOOL_META = {
     },
     locales: {
       en: {
-        seoTitle: "3-Channel App Store, Play & PH Chart Explorer | Rankrail",
-        metaDesc: "Inspect live App Store charts across major markets, Google Play Top 50 rankings, and daily Product Hunt leaderboards from one browser dashboard.",
-        uiTitle: "3-Channel Global Chart & Launch Explorer",
-        uiDesc: "Browse live App Store (Top 50 / Genre), Google Play, and daily Product Hunt rankings with country filters, instant search, and custom Rankrail API endpoint support.",
+        seoTitle: "3-Channel App Store, Play & PH Charts | Rankrail",
+        metaDesc: "Inspect live App Store charts across major markets, Google Play Top 50 rankings, and daily Product Hunt leaderboards from one browser view.",
+        uiTitle: "3-Channel Chart Explorer",
+        uiDesc: "Browse live App Store charts, Google Play Top 50 rankings, and daily Product Hunt launches with country filters, search, and custom API support.",
       },
       ko: {
-        seoTitle: "3채널 글로벌 차트·런치 탐색기 | Rankrail",
-        metaDesc: "국가별 App Store 차트, Google Play Top 50 순위, Product Hunt 일간 런치 보드를 브라우저에서 로그인 없이 바로 조회하세요.",
-        uiTitle: "3채널 글로벌 차트 & 런치 탐색기",
-        uiDesc: "로그인 없이 App Store 실시간 공개 RSS 차트, Google Play Top 50, Product Hunt 일간 런치 순위를 국가·카테고리별로 탐색하고 커스텀 Rankrail API 엔드포인트를 연결할 수 있습니다.",
+        seoTitle: "3채널 글로벌 차트 탐색기 | Rankrail",
+        metaDesc: "국가별 App Store 차트, Google Play Top 50, Product Hunt 오늘의 런치를 로그인 없이 브라우저에서 바로 확인해요.",
+        uiTitle: "3채널 차트 탐색기",
+        uiDesc: "로그인 없이 App Store 실시간 차트, Google Play Top 50, Product Hunt 오늘의 런치를 국가와 카테고리별로 바로 찾아볼 수 있어요.",
       },
       ja: {
-        seoTitle: "3チャネル世界チャート・ローンチ探索 | Rankrail",
-        metaDesc: "世界各国のApp Storeチャート、Google Play Top 50、Product Huntの最新順位をブラウザから即座に確認できます。",
-        uiTitle: "3チャネル世界チャート・ローンチ探索ツール",
-        uiDesc: "ログイン不要でApp Store公開RSSチャート、Google Play、Product Huntの日次ランキングを国・カテゴリ別に閲覧できます。",
+        seoTitle: "3チャネル世界チャート探索 | Rankrail",
+        metaDesc: "世界各国のApp Storeチャート、Google Play Top 50、Product Huntの最新順位をブラウザから確認できます。",
+        uiTitle: "3チャネル世界チャート探索",
+        uiDesc: "ログイン不要でApp Store公開RSSチャート、Google Play、Product Huntの日次ランキングを国やカテゴリ別に閲覧できます。",
       },
       es: {
         seoTitle: "Explorador de Listas en 3 Canales | Rankrail",
-        metaDesc: "Revisa rankings actualizados de App Store, Google Play y Product Hunt por país y categoría directamente desde el navegador.",
-        uiTitle: "Explorador Global de Listas en 3 Canales",
+        metaDesc: "Revisa rankings actualizados de App Store, Google Play y Product Hunt por país y categoría desde el navegador.",
+        uiTitle: "Explorador de Listas en 3 Canales",
         uiDesc: "Consulta listas en vivo de App Store, Google Play y el tablero diario de Product Hunt por país y categoría sin iniciar sesión.",
       },
       de: {
-        seoTitle: "3-Kanal-Chart- & Launch-Explorer | Rankrail",
+        seoTitle: "3-Kanal-Chart-Explorer | Rankrail",
         metaDesc: "Prüfe internationale App-Store-Charts, Google-Play-Rankings und tägliche Product-Hunt-Launches direkt im Browser.",
-        uiTitle: "3-Kanal-Chart- & Launch-Explorer",
-        uiDesc: "Durchsuche aktuelle App-Store-Charts, Google-Play-Listen und Product-Hunt-Tagesranglisten ohne Anmeldung.",
+        uiTitle: "3-Kanal-Chart-Explorer",
+        uiDesc: "Durchsuche aktuelle App-Store-Charts, Google-Play-Listen und Product-Hunt-Tagesranglisten direkt im Browser.",
       },
       "zh-hant": {
-        seoTitle: "三通道全球榜單與新品探索器 | Rankrail",
+        seoTitle: "三通道全球榜單探索器 | Rankrail",
         metaDesc: "在瀏覽器即時查詢全球 App Store 榜單、Google Play 前 50 名與 Product Hunt 每日排行。",
-        uiTitle: "三通道全球榜單與新品探索器",
-        uiDesc: "免登入瀏覽各國 App Store 即時榜單、Google Play 與 Product Hunt 每日新品排行，並支援自訂 Rankrail API 端點。",
+        uiTitle: "三通道全球榜單探索器",
+        uiDesc: "免登入瀏覽各國 App Store 即時榜單、Google Play 與 Product Hunt 每日新品排行，並支援自訂 API 端點。",
       },
     },
   },
   localizations: {
-    badge: "0B STATIC JS",
+    badge: "39 Storefronts",
     appName: "Rankrail App Store Cross-Localization Matrix",
     shortLabel: {
       en: "39-Country Matrix",
@@ -482,115 +506,102 @@ const TOOL_META = {
     },
     locales: {
       en: {
-        seoTitle: "App Store 39-Country Cross-Indexing Matrix | Rankrail",
-        metaDesc: "Check primary and secondary App Store search index locales across 39 storefronts and calculate total indexable ASO keyword slots.",
-        uiTitle: "App Store 39-Country Cross-Indexing Matrix",
-        uiDesc: "Select any of 39 App Store countries or run a reverse locale lookup to see every primary and secondary locale indexed for search and total keyword character slots.",
+        seoTitle: "App Store 39-Country Indexing Matrix | Rankrail",
+        metaDesc: "Check primary and secondary App Store search index locales across 39 storefronts and calculate total indexable keyword slots.",
+        uiTitle: "39-Country Localization Matrix",
+        uiDesc: "Pick any of 39 App Store countries or run a reverse locale lookup to see every primary and secondary locale indexed for search.",
       },
       ko: {
-        seoTitle: "App Store 39개국 로컬라이제이션 교차 색인 표 | Rankrail",
-        metaDesc: "39개국 App Store 검색 색인 언어(1차·2차 로캘) 조합과 총 키워드 슬롯 수를 인터랙티브 매트릭스로 즉시 확인하세요.",
-        uiTitle: "App Store 39개국 교차 색인 매트릭스 체커",
-        uiDesc: "39개국 중 원하는 국가를 선택하거나 로캘 역방향 조회를 실행하면 App Store가 함께 색인하는 추가 로캘과 총 키워드 글자 슬롯(예: 미국 최대 1,000자)을 즉시 계산합니다.",
+        seoTitle: "App Store 39개국 교차 색인 표 | Rankrail",
+        metaDesc: "39개국 App Store 검색에 함께 색인되는 언어 조합과 총 키워드 글자 슬롯을 브라우저에서 바로 계산해요.",
+        uiTitle: "39개국 교차 색인 매트릭스",
+        uiDesc: "39개국 중 원하는 국가를 고르거나 로캘을 역방향으로 조회하면 함께 색인되는 언어와 총 키워드 글자 슬롯을 바로 계산해 줘요.",
       },
       ja: {
         seoTitle: "App Store 39か国交差インデックス表 | Rankrail",
-        metaDesc: "39か国のApp Store検索で参照される一次・二次ロケールと総キーワード枠をブラウザ内で即座に確認できます。",
-        uiTitle: "App Store 39か国 交差インデックス表",
-        uiDesc: "国を選ぶだけでApp Store検索に同時インデックスされる主要・副次ロケールの組み合わせと合計キーワード文字枠を即座に確認できます。",
+        metaDesc: "39か国のApp Store検索で参照される一次・二次ロケールと総キーワード枠をブラウザ内で確認できます。",
+        uiTitle: "39か国 交差インデックス表",
+        uiDesc: "国を選ぶだけでApp Store検索に同時インデックスされる主要・副次ロケールの組み合わせと合計キーワード文字枠を確認できます。",
       },
       es: {
-        seoTitle: "Matriz de Localización Cruzada App Store | Rankrail",
-        metaDesc: "Consulta qué idiomas secundarios indexa cada país en App Store entre 39 mercados y calcula tus ranuras totales de palabras clave ASO.",
-        uiTitle: "Matriz de Localización Cruzada (39 Países)",
-        uiDesc: "Elige cualquiera de 39 países o busca por idioma para ver todos los locales primarios y secundarios indexados por App Store y el total de caracteres disponibles.",
+        seoTitle: "Matriz de 39 Países App Store | Rankrail",
+        metaDesc: "Consulta qué idiomas secundarios indexa cada país en App Store entre 39 mercados y calcula tus ranuras totales.",
+        uiTitle: "Matriz de Localización (39 Países)",
+        uiDesc: "Elige cualquiera de 39 países o busca por idioma para ver los locales primarios y secundarios indexados por App Store.",
       },
       de: {
-        seoTitle: "App Store 39-Länder Cross-Indexing Matrix | Rankrail",
-        metaDesc: "Prüfe primäre und sekundäre App-Store-Suchsprachen in 39 Ländern und berechne deine gesamte ASO-Keyword-Kapazität lokal.",
-        uiTitle: "App-Store-Cross-Indexing-Matrix (39 Länder)",
-        uiDesc: "Wähle ein Land aus oder nutze die umgekehrte Sprachsuche, um alle mitindexierten App-Store-Sprachen und die gesamten Keyword-Zeichenslots zu berechnen.",
+        seoTitle: "App Store 39-Länder-Matrix | Rankrail",
+        metaDesc: "Prüfe primäre und sekundäre App-Store-Suchsprachen in 39 Ländern und berechne deine gesamte Keyword-Kapazität lokal.",
+        uiTitle: "39-Länder Cross-Indexing-Matrix",
+        uiDesc: "Wähle ein Land oder nutze die Rückwärtssuche, um alle mitindexierten App-Store-Sprachen und Keyword-Zeichenslots zu berechnen.",
       },
       "zh-hant": {
-        seoTitle: "App Store 39 國跨區本地化索引檢查器 | Rankrail",
-        metaDesc: "即時查詢 39 國 App Store 搜尋索引的主次語系對應表與總關鍵字字元槽位，最佳化全球 ASO 配置。",
-        uiTitle: "App Store 39 國跨區索引對照表",
+        seoTitle: "App Store 39 國跨區索引表 | Rankrail",
+        metaDesc: "即時查詢 39 國 App Store 搜尋索引的主次語系對應表與總關鍵字字元槽位。",
+        uiTitle: "39 國跨區索引對照表",
         uiDesc: "選擇 39 個國家或反向查詢語系，立即查看 App Store 同時收錄的主要與次要語系及總關鍵字字元上限。",
       },
     },
   },
   "metadata-linter": {
-    badge: "0B STATIC JS",
-    appName: "Rankrail Dual-Store Metadata Linter",
+    badge: "Local Check",
+    appName: "Rankrail Dual-Store Text Check",
     shortLabel: {
-      en: "Metadata Linter",
-      ko: "메타데이터 린터",
-      ja: "メタデータリンター",
-      es: "Validador ASO",
-      de: "Metadaten-Linter",
-      "zh-hant": "中繼資料檢查器",
+      en: "Text Check",
+      ko: "문구 검사",
+      ja: "文言チェック",
+      es: "Revisar textos",
+      de: "Textprüfung",
+      "zh-hant": "文案檢查",
     },
     locales: {
       en: {
-        seoTitle: "App Store & Google Play Metadata Linter | Rankrail",
-        metaDesc: "Check App Store 30/30/170/100-char/4000 and Google Play 30/80/4000 limits, highlight duplicate keywords, and catch policy warnings locally.",
-        uiTitle: "App Store & Google Play 6-Locale Metadata Linter",
-        uiDesc: "Validate App Store (Title 30, Subtitle 30, Promo 170, Keywords 100 characters, Description 4000) and Google Play (30/80/4000) limits, highlight cross-field duplicates, and clean keyword strings in one click.",
+        seoTitle: "App Store & Google Play Text Check | Rankrail",
+        metaDesc: "Check App Store (30/30/170/100/4000) and Google Play (30/80/4000) character limits, highlight duplicate words, and spot review warnings locally.",
+        uiTitle: "Dual-Store Text Check",
+        uiDesc: "Validate App Store and Google Play character limits across 6 locales, spot duplicate words, and clean keyword strings locally in your browser.",
       },
       ko: {
-        seoTitle: "App Store·Google Play 메타데이터 린터 | Rankrail",
-        metaDesc: "App Store(30/30/170/100자/4000)와 Google Play(30/80/4000) 글자 수 검증, 중복 키워드 하이라이트, 정책 주의어 점검을 로컬에서 즉시 실행하세요.",
-        uiTitle: "양대 스토어 6개 로캘 메타데이터 린터",
-        uiDesc: "App Store(제목 30·부제 30·프로모션 170·키워드 100자·설명 4,000자)와 Google Play(30·80·4,000자) 글자 수를 실시간 점검하고, 중복 단어 하이라이트·금지어 탐지·1클릭 키워드 정리를 브라우저 로컬에서 수행합니다.",
+        seoTitle: "App Store, Google Play 문구 검사 | Rankrail",
+        metaDesc: "App Store와 Google Play 글자 수 한도, 중복 단어, 심사에 걸릴 수 있는 표현을 브라우저 안에서 바로 점검해요.",
+        uiTitle: "양대 스토어 문구 검사",
+        uiDesc: "App Store(30, 30, 170, 100자, 4000자)와 Google Play(30, 80, 4000자) 글자 수를 확인하고 중복 단어와 주의할 표현을 한 번에 정리해요.",
       },
       ja: {
-        seoTitle: "App Store・Google Play メタデータリンター | Rankrail",
-        metaDesc: "App Store（30/30/170/100文字/4000）とGoogle Playの文字数上限チェック、重複語ハイライト、ポリシー確認をブラウザ内で即実行。",
-        uiTitle: "App Store・Google Play 6ロケール・メタデータリンター",
-        uiDesc: "App Store（タイトル30・サブタイトル30・プロモ170・キーワード100文字・説明4000）とGoogle Play（30/80/4000）の文字数検証、重複ハイライト、1クリック整理に対応します。",
+        seoTitle: "App Store・Google Play 文言チェック | Rankrail",
+        metaDesc: "App StoreとGoogle Playの文字数上限チェック、重複語ハイライト、審査時の注意語確認をブラウザ内で実行。",
+        uiTitle: "両ストア対応 文言チェック",
+        uiDesc: "App StoreとGoogle Playの文字数検証、重複語の検出、1クリックでのキーワード整理をブラウザ内だけで実行します。",
       },
       es: {
-        seoTitle: "Validador de Metadatos App Store y Play | Rankrail",
-        metaDesc: "Valida límites de App Store (30/30/170/100 caracteres/4000) y Google Play (30/80/4000), detecta duplicados y revisa alertas locales.",
-        uiTitle: "Validador de Metadatos en 6 Idiomas",
-        uiDesc: "Comprueba límites de App Store (30/30/170/100 caracteres/4000) y Google Play (30/80/4000), resalta palabras repetidas y optimiza tus palabras clave en un clic.",
+        seoTitle: "Revisor de Textos App Store y Play | Rankrail",
+        metaDesc: "Valida límites de App Store y Google Play, detecta palabras duplicadas y revisa alertas localmente en tu navegador.",
+        uiTitle: "Revisor de Textos en 6 Idiomas",
+        uiDesc: "Comprueba límites de App Store y Google Play, resalta palabras repetidas y optimiza tus palabras clave en un clic.",
       },
       de: {
-        seoTitle: "App Store & Google Play Metadaten-Linter | Rankrail",
-        metaDesc: "Prüfe App-Store- (30/30/170/100 Zeichen/4000) und Google-Play-Limits (30/80/4000), markiere Duplikate und erkenne Richtlinienhinweise lokal.",
-        uiTitle: "App Store & Google Play 6-Sprachen Metadaten-Linter",
-        uiDesc: "Kontrolliere App-Store- (30/30/170/100 Zeichen/4000) und Google-Play-Zeichenlimits (30/80/4000), markiere doppelte Wörter und bereinige Keywords per Klick.",
+        seoTitle: "App Store & Google Play Textprüfung | Rankrail",
+        metaDesc: "Prüfe App-Store- und Google-Play-Zeichenlimits, markiere Duplikate und erkenne Review-Hinweise lokal im Browser.",
+        uiTitle: "Dual-Store Textprüfung (6 Sprachen)",
+        uiDesc: "Kontrolliere App-Store- und Google-Play-Zeichenlimits, markiere doppelte Wörter und bereinige Keywords per Klick.",
       },
       "zh-hant": {
-        seoTitle: "App Store 與 Google Play 中繼資料檢查器 | Rankrail",
-        metaDesc: "在瀏覽器即時檢查 App Store（30/30/170/100字/4000）與 Google Play（30/80/4000）字數上限、重複詞彙標記與審核風險詞。",
-        uiTitle: "雙商店 6 語系中繼資料檢查器",
-        uiDesc: "即時驗證 App Store（標題 30、副標題 30、宣傳 170、關鍵字 100 字元、說明 4000）與 Google Play（30/80/4000）上限，標示重複字詞並一鍵最佳化。",
+        seoTitle: "App Store 與 Google Play 文案檢查 | Rankrail",
+        metaDesc: "在瀏覽器即時檢查 App Store 與 Google Play 字數上限、重複詞彙標記與審核風險詞。",
+        uiTitle: "雙商店 6 語系文案檢查",
+        uiDesc: "即時驗證 App Store 與 Google Play 各欄位字數上限，標示重複字詞並一鍵整理關鍵字。",
       },
     },
   },
 };
 
-function renderTickerBar() {
-  return `  <div class="rr-ticker" aria-label="3-Channel Telemetry Strip">
-    <div class="rr-ticker__inner">
-      <div class="rr-ticker__track">
-        <span class="rr-ticker__item"><span class="rr-dot rr-dot--apple" aria-hidden="true"></span><span>APP STORE</span><span class="rr-ticker__muted">175 COUNTRIES</span><span class="rr-ticker__up">TOP 100 / GENRE 99</span></span>
-        <span class="rr-ticker__item"><span class="rr-dot rr-dot--play" aria-hidden="true"></span><span>GOOGLE PLAY</span><span class="rr-ticker__muted">REGIONAL CHARTS</span><span class="rr-ticker__up">TOP 50</span></span>
-        <span class="rr-ticker__item"><span class="rr-dot rr-dot--ph" aria-hidden="true"></span><span>PRODUCT HUNT</span><span class="rr-ticker__muted">DAILY LAUNCHES</span><span class="rr-ticker__hot">STEALTH 00–04 PT</span></span>
-      </div>
-      <span class="rr-ticker__muted">ZERO LOGIN · LOCAL BACKUP · MCP STDIO</span>
-    </div>
-  </div>`;
-}
-
 function renderFontsHead() {
   return `  <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Geist+Mono:wght@500;600;700&family=Manrope:wght@500;600;700&display=swap" />`;
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" />`;
 }
 
-function renderHeader(langKey, activeCtx) {
+function renderHeader(langKey, activeCtx, policySection = "") {
   const L = LANDING_DATA[langKey] || LANDING_DATA.en;
   const U = UI_COMMON[langKey] || UI_COMMON.en;
   const mainHref = pagePath("rankrail", langKey);
@@ -602,39 +613,42 @@ function renderHeader(langKey, activeCtx) {
 
   let navHtml = "";
   if (activeCtx === "landing") {
-    navHtml = `        <a class="rr-nav__link" href="#workbench-tool">${escHtml(L.navTools)}</a>
-        <a class="rr-nav__link rr-nav__link--desktop" href="#pillars">${escHtml(L.navPillars)}</a>
-        <a class="rr-nav__link rr-nav__link--desktop" href="#mcp">${escHtml(L.navMcp)}</a>
-        <a class="rr-nav__link rr-nav__link--desktop" href="${suppHref}">${escHtml(L.navSupport)}</a>`;
+    navHtml = `          <a class="rr-nav__link" href="#app-showcase">${escHtml(L.navShowcase)}</a>
+          <a class="rr-nav__link" href="#workbench-tool">${escHtml(L.navTools)}</a>
+          <a class="rr-nav__link" href="#mcp">${escHtml(L.navMcp)}</a>
+          <a class="rr-nav__link" href="${suppHref}">${escHtml(L.navSupport)}</a>`;
   } else if (activeCtx === "policy") {
-    navHtml = `        <a class="rr-nav__link" href="${mainHref}">Rankrail</a>
-        <a class="rr-nav__link rr-nav__link--desktop" href="${chartsHref}">${escHtml(L.navTools)}</a>
-        <a class="rr-nav__link" href="${privHref}">${escHtml(U.privacy)}</a>
-        <a class="rr-nav__link" href="${suppHref}">${escHtml(U.support)}</a>`;
+    navHtml = `          <a class="rr-nav__link" href="${mainHref}">Rankrail</a>
+          <a class="rr-nav__link" href="${chartsHref}">${escHtml(L.navTools)}</a>
+          <a class="rr-nav__link" href="${privHref}"${policySection === "privacy" ? ' aria-current="page"' : ""}>${escHtml(U.privacy)}</a>
+          <a class="rr-nav__link" href="${suppHref}"${policySection === "support" ? ' aria-current="page"' : ""}>${escHtml(U.support)}</a>`;
   } else {
-    navHtml = `        <a class="rr-nav__link rr-nav__link--desktop" href="${mainHref}">Rankrail</a>
-        <a class="rr-nav__link" href="${chartsHref}"${activeCtx === "charts" ? ' aria-current="page"' : ""}>${escHtml(TOOL_META.charts.shortLabel[langKey])}</a>
-        <a class="rr-nav__link" href="${locHref}"${activeCtx === "localizations" ? ' aria-current="page"' : ""}>${escHtml(TOOL_META.localizations.shortLabel[langKey])}</a>
-        <a class="rr-nav__link" href="${lintHref}"${activeCtx === "metadata-linter" ? ' aria-current="page"' : ""}>${escHtml(TOOL_META["metadata-linter"].shortLabel[langKey])}</a>`;
+    navHtml = `          <a class="rr-nav__link" href="${mainHref}">Rankrail</a>
+          <a class="rr-nav__link" href="${chartsHref}"${activeCtx === "charts" ? ' aria-current="page"' : ""}>${escHtml(TOOL_META.charts.shortLabel[langKey])}</a>
+          <a class="rr-nav__link" href="${locHref}"${activeCtx === "localizations" ? ' aria-current="page"' : ""}>${escHtml(TOOL_META.localizations.shortLabel[langKey])}</a>
+          <a class="rr-nav__link" href="${lintHref}"${activeCtx === "metadata-linter" ? ' aria-current="page"' : ""}>${escHtml(TOOL_META["metadata-linter"].shortLabel[langKey])}</a>`;
   }
 
   return `  <header class="rr-header">
     <div class="rr-wrap rr-header__inner">
-      <div class="rr-crumb">
+      <div class="rr-brand-group">
         <a class="rr-crumb__hub" href="${hubPath(langKey)}">
-          ${renderBrandMarkSvg(20, "v3-brand__svg")}
+          ${renderBrandMarkSvg(18, "v3-brand__svg")}
           <span>DevLuce</span>
         </a>
         <span class="rr-crumb__sep" aria-hidden="true">/</span>
-        <a class="rr-crumb__app" href="${mainHref}">
-          <img class="rr-crumb__icon" src="/assets/icons/rankrail-192.png" alt="Rankrail icon" width="192" height="192" />
-          <span>Rankrail</span>
+        <a class="rr-brand" href="${mainHref}">
+          <img class="rr-brand__icon" src="/assets/icons/rankrail-192.png" alt="Rankrail icon" width="192" height="192" />
+          <span class="rr-brand__name">Rankrail</span>
         </a>
       </div>
-      <nav class="rr-nav" aria-label="Rankrail navigation">
+      <div class="rr-header__right">
+        <nav class="rr-nav" aria-label="Rankrail navigation">
 ${navHtml}
-        <button type="button" class="rr-theme-btn" data-rr-theme-toggle aria-pressed="false" aria-label="Toggle Blueprint Terminal dark theme">TERMINAL</button>
-      </nav>
+        </nav>
+${renderHeaderLangNav(langKey, activeCtx, policySection)}
+        <button type="button" class="rr-theme-btn" data-rr-theme-toggle data-label-dark="${escHtml(L.themeDark)}" data-label-light="${escHtml(L.themeLight)}" aria-pressed="false" aria-label="Toggle color theme">${escHtml(L.themeDark)}</button>
+      </div>
     </div>
   </header>`;
 }
@@ -673,7 +687,7 @@ function renderCommonHead({ langKey, title, desc, canonical, hreflangBlock, json
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>${escHtml(title)}</title>
   <meta name="description" content="${escHtml(desc)}" />
-  <meta name="theme-color" content="#F6F7F9" />
+  <meta name="theme-color" content="#F5F5F7" />
   <link rel="canonical" href="${canonical}" />
 ${hreflangBlock}
 ${renderStudioLangScript()}
@@ -705,6 +719,7 @@ export function renderRankrail(langKey) {
   const U = UI_COMMON[langKey];
   const langObj = LANG_MAP[langKey];
   const canonical = fullUrl("rankrail", langKey);
+  const heroPhoneSrc = langKey === "ko" ? "/rankrail/assets/screens/apps-ko.webp" : "/rankrail/assets/screens/detail-keywords-en.webp";
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -750,35 +765,47 @@ export function renderRankrail(langKey) {
     ],
   };
 
-  const toolsCardsHtml = RANKRAIL_TOOLS.map((toolId, idx) => {
+  const showcaseHtml = L.showcaseCards
+    .map(
+      (c) => `          <article class="rr-showcase-card">
+            <div class="rr-showcase-card__copy">
+              <span class="rr-showcase-card__pill">${escHtml(c.pill)}</span>
+              <h3>${escHtml(c.title)}</h3>
+              <p>${escHtml(c.body)}</p>
+            </div>
+            <div class="rr-showcase-card__frame">
+              <img src="${c.img}" alt="${escHtml(c.alt)}" width="540" height="1169" loading="lazy" decoding="async" />
+            </div>
+          </article>`
+    )
+    .join("\n");
+
+  const toolsCardsHtml = RANKRAIL_TOOLS.map((toolId) => {
     const meta = TOOL_META[toolId];
     const loc = meta.locales[langKey];
     const href = rankrailToolPath(toolId, langKey);
     return `          <article class="rr-tool-card">
             <div>
-              <div class="rr-tool-card__top">
-                <span class="rr-tool-card__idx">TOOL 0${idx + 1}</span>
-                <span class="rr-badge">${escHtml(meta.badge)}</span>
-              </div>
+              <div class="rr-tool-card__icon">${TOOL_ICONS[toolId]}</div>
               <h3>${escHtml(loc.uiTitle)}</h3>
               <p>${escHtml(loc.uiDesc)}</p>
             </div>
             <div class="rr-tool-card__foot">
-              <span class="rr-mono" style="font-size:11.5px;color:var(--rr-muted);">${escHtml(rankrailToolPath(toolId, langKey))}</span>
+              <span class="rr-badge">${escHtml(meta.badge)}</span>
               <a class="rr-btn rr-btn--primary rr-btn--sm" href="${href}">${escHtml(L.launchTool)}</a>
             </div>
           </article>`;
   }).join("\n");
 
-  const pillarsHtml = L.pillars
-    .map(
-      (p, idx) => `          <article class="rr-pillar">
-            <div class="rr-pillar__k">0${idx + 1}</div>
-            <h3>${escHtml(p.title)}</h3>
-            <p>${escHtml(p.body)}</p>
-          </article>`
-    )
-    .join("\n");
+  const mcpToolNames = [
+    "get_charts",
+    "analyze_keyword",
+    "get_rank_history",
+    "get_global_reviews",
+    "get_ph_launches",
+    "lint_store_metadata",
+  ];
+  const mcpChipsHtml = mcpToolNames.map((t) => `<span class="rr-mcp__tool-chip">${t}</span>`).join("");
 
   const langBar = renderFooterLangBar("rankrail", langKey);
 
@@ -796,97 +823,56 @@ ${renderCommonHead({
 </head>
 <body class="rr-page" data-app-skin="rankrail">
   <a class="skip-link" href="#main">${escHtml(U.skip)}</a>
-${renderTickerBar()}
 ${renderHeader(langKey, "landing")}
 
   <main id="main">
     <section class="rr-hero" aria-labelledby="rr-h1">
       <div class="rr-wrap rr-hero__grid">
         <div>
-          <div class="rr-eyebrow">
-            <span class="rr-dot rr-dot--apple" aria-hidden="true"></span>
-            <span class="rr-dot rr-dot--play" aria-hidden="true"></span>
-            <span class="rr-dot rr-dot--ph" aria-hidden="true"></span>
-            <span>${escHtml(L.eyebrow)}</span>
-          </div>
           <h1 id="rr-h1">${escHtml(L.h1)}</h1>
           <p class="rr-hero__sub">${escHtml(L.sub)}</p>
           <div class="rr-cta-row">
             <a class="rr-btn rr-btn--primary" href="#workbench-tool">${escHtml(L.ctaPrimary)}</a>
-            <a class="rr-btn" href="${rankrailToolPath("charts", langKey)}">${escHtml(TOOL_META.charts.shortLabel[langKey])}</a>
             <a class="rr-btn" href="#mcp">${escHtml(L.ctaSecondary)}</a>
           </div>
-          <div class="rr-release-strip" role="note">
-            <strong>${escHtml(L.releaseLabel)}</strong>
+          <div class="rr-channel-pills" aria-label="Supported channels">
+            <span class="rr-channel-pill rr-channel-pill--apple"><span class="rr-dot rr-dot--apple" aria-hidden="true"></span>App Store</span>
+            <span class="rr-channel-pill rr-channel-pill--play"><span class="rr-dot rr-dot--play" aria-hidden="true"></span>Google Play</span>
+            <span class="rr-channel-pill rr-channel-pill--ph"><span class="rr-dot rr-dot--ph" aria-hidden="true"></span>Product Hunt</span>
+          </div>
+          <div class="rr-release-note" role="note">
+            <span class="rr-release-note__dot" aria-hidden="true"></span>
             <span>${escHtml(L.releaseText)}</span>
           </div>
         </div>
 
-        <aside class="rr-terminal" aria-label="${escHtml(L.terminalTitle)}">
-          <div class="rr-terminal__bar">
-            <span class="rr-terminal__brand">
-              <img src="/rankrail/assets/splash-mark-512.png" alt="Rankrail rail mark" width="512" height="512" />
-              <span>${escHtml(L.terminalTitle)}</span>
-            </span>
-            <span class="rr-ticker__up">LIVE RAIL</span>
+        <div class="rr-stage">
+          <div class="rr-stage__mac">
+            <img src="/rankrail/assets/screens/macos-3col.webp" alt="${escHtml(L.macAlt)}" width="1220" height="780" decoding="async" />
           </div>
-          <table class="rr-terminal__table">
-            <thead>
-              <tr>
-                <th>${escHtml(L.terminalCols[0])}</th>
-                <th>${escHtml(L.terminalCols[1])}</th>
-                <th class="rr-terminal__num">${escHtml(L.terminalCols[2])}</th>
-                <th class="rr-terminal__num">${escHtml(L.terminalCols[3])}</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Productivity · US</strong><div class="rr-app-cell__dev">App Store Top 100</div></td>
-                <td><span class="rr-dot rr-dot--apple" title="App Store"></span></td>
-                <td class="rr-terminal__num">#14</td>
-                <td class="rr-terminal__num"><span class="rr-delta rr-delta--up">+18▲</span></td>
-              </tr>
-              <tr>
-                <td><strong>Utilities · KR</strong><div class="rr-app-cell__dev">Google Play Top 50</div></td>
-                <td><span class="rr-dot rr-dot--play" title="Google Play"></span></td>
-                <td class="rr-terminal__num">#09</td>
-                <td class="rr-terminal__num"><span class="rr-delta rr-delta--up">+11▲</span></td>
-              </tr>
-              <tr>
-                <td><strong>Daily Launch · Global</strong><div class="rr-app-cell__dev">Product Hunt Board</div></td>
-                <td><span class="rr-dot rr-dot--ph" title="Product Hunt"></span></td>
-                <td class="rr-terminal__num">#02</td>
-                <td class="rr-terminal__num"><span class="rr-delta rr-delta--new">418▲</span></td>
-              </tr>
-              <tr>
-                <td><strong>Keyword Quadrant · JP</strong><div class="rr-app-cell__dev">INT 74 · DIF 28</div></td>
-                <td><span class="rr-dot rr-dot--apple" title="App Store"></span></td>
-                <td class="rr-terminal__num">SW</td>
-                <td class="rr-terminal__num"><span class="rr-delta rr-delta--up">OPP 82</span></td>
-              </tr>
-            </tbody>
-          </table>
-          <div class="rr-terminal__foot">
-            <span>${escHtml(L.terminalFoot)}</span>
-            <span>com.devluce.rankrail</span>
+          <div class="rr-stage__phone">
+            <img src="${heroPhoneSrc}" alt="${escHtml(L.heroPhoneAlt)}" width="540" height="1169" decoding="async" />
           </div>
-        </aside>
-      </div>
-    </section>
-
-    <section class="rr-band" aria-label="${escHtml(L.geoLabel)}">
-      <div class="rr-wrap">
-        <div class="rr-geo">
-          <span class="rr-geo__label">${escHtml(L.geoLabel)}</span>
-          ${escHtml(L.geo)}
         </div>
       </div>
     </section>
 
-    <section class="rr-band rr-band--surface" id="workbench-tool" aria-labelledby="rr-tools-heading">
+    <section class="rr-band rr-band--surface" id="app-showcase" aria-labelledby="rr-showcase-heading">
       <div class="rr-wrap">
         <div class="rr-sec-head">
-          <h2 id="rr-tools-heading"><span class="rr-sec-head__num">${escHtml(L.secToolsNum)}</span>${escHtml(L.secToolsTitle)}</h2>
+          <h2 id="rr-showcase-heading">${escHtml(L.secShowcaseTitle)}</h2>
+          <p>${escHtml(L.secShowcaseSub)}</p>
+        </div>
+        <div class="rr-showcase-grid">
+${showcaseHtml}
+        </div>
+      </div>
+    </section>
+
+    <section class="rr-band" id="workbench-tool" aria-labelledby="rr-tools-heading">
+      <div class="rr-wrap">
+        <div class="rr-sec-head">
+          <h2 id="rr-tools-heading">${escHtml(L.secToolsTitle)}</h2>
           <p>${escHtml(L.secToolsSub)}</p>
         </div>
         <div class="rr-tools-grid">
@@ -895,28 +881,18 @@ ${toolsCardsHtml}
       </div>
     </section>
 
-    <section class="rr-band" id="pillars" aria-labelledby="rr-pillars-heading">
-      <div class="rr-wrap">
-        <div class="rr-sec-head">
-          <h2 id="rr-pillars-heading"><span class="rr-sec-head__num">${escHtml(L.secPillarsNum)}</span>${escHtml(L.secPillarsTitle)}</h2>
-          <p>${escHtml(L.secPillarsSub)}</p>
-        </div>
-        <div class="rr-pillars">
-${pillarsHtml}
-        </div>
-      </div>
-    </section>
-
     <section class="rr-band rr-band--surface" id="mcp" aria-labelledby="rr-mcp-heading">
       <div class="rr-wrap">
-        <div class="rr-sec-head">
-          <h2 id="rr-mcp-heading"><span class="rr-sec-head__num">${escHtml(L.secMcpNum)}</span>${escHtml(L.mcpHeading)}</h2>
+        <div class="rr-sec-head rr-sec-head--row">
+          <div>
+            <h2 id="rr-mcp-heading">${escHtml(L.mcpHeading)}</h2>
+          </div>
           <span class="rr-badge rr-badge--accent">rankrail-mcp · Node 22 stdio</span>
         </div>
         <div class="rr-mcp" data-rr-mcp>
           <div>
-            <p style="margin:0 0 12px;color:var(--rr-secondary);">${escHtml(L.mcpBody)}</p>
-            <p class="rr-mono" style="margin:0;font-size:12px;color:var(--rr-muted);">${escHtml(L.mcpToolsNote)}</p>
+            <p class="rr-mcp__desc">${escHtml(L.mcpBody)}</p>
+            <div class="rr-mcp__tools" aria-label="Included MCP tools">${mcpChipsHtml}</div>
           </div>
           <div class="rr-mcp__code-box">
             <div class="rr-mcp__tabs">
@@ -935,22 +911,31 @@ ${pillarsHtml}
 
     <section class="rr-band" aria-labelledby="rr-priv-heading">
       <div class="rr-wrap">
-        <div class="rr-sec-head">
-          <h2 id="rr-priv-heading"><span class="rr-sec-head__num">${escHtml(L.secPrivNum)}</span>${escHtml(L.secPrivTitle)}</h2>
-          <a class="rr-mono" style="font-size:13px;color:var(--rr-accent);" href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a>
+        <div class="rr-sec-head rr-sec-head--row">
+          <h2 id="rr-priv-heading">${escHtml(L.secPrivTitle)}</h2>
+          <a class="rr-mono" style="font-size:13.5px;font-weight:600;color:var(--rr-accent);" href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a>
         </div>
-        <div class="rr-pillars">
-          <article class="rr-pillar">
-            <h3>${escHtml(U.privacyPolicy)}</h3>
-            <p style="margin-bottom:12px;">${escHtml(L.privacySummary)}</p>
-            <a class="rr-btn rr-btn--sm" href="${privacyPath("rankrail", langKey)}">${escHtml(U.privacyPolicy)}</a>
+        <div class="rr-two-col">
+          <article class="rr-card">
+            <div>
+              <h3>${escHtml(U.privacyPolicy)}</h3>
+              <p>${escHtml(L.privacySummary)}</p>
+            </div>
+            <div>
+              <a class="rr-btn rr-btn--sm" href="${privacyPath("rankrail", langKey)}">${escHtml(U.privacyPolicy)}</a>
+            </div>
           </article>
-          <article class="rr-pillar">
-            <h3>${escHtml(U.support)}</h3>
-            <p style="margin-bottom:12px;">${escHtml(L.supportSummary)}</p>
-            <a class="rr-btn rr-btn--sm" href="${supportPath("rankrail", langKey)}">${escHtml(U.support)}</a>
+          <article class="rr-card">
+            <div>
+              <h3>${escHtml(U.support)}</h3>
+              <p>${escHtml(L.supportSummary)}</p>
+            </div>
+            <div>
+              <a class="rr-btn rr-btn--sm" href="${supportPath("rankrail", langKey)}">${escHtml(U.support)}</a>
+            </div>
           </article>
         </div>
+        <div class="rr-geo">${escHtml(L.geo)}</div>
       </div>
     </section>
   </main>
@@ -981,11 +966,11 @@ export function renderRankrailPolicy(section, langKey) {
 
   const desc = isPrivacy
     ? isKo
-      ? "Rankrail 개인정보처리방침: 무로그인·로컬 저장, 알림 Opt-In 시 기기 토큰 App Functionality 처리 및 Apple Ads 로컬 Keychain 보관 원칙."
-      : "Rankrail Privacy Policy: no accounts, local storage, optional APNs token solely for App Functionality alerts, and local Apple Ads Keychain."
+      ? "Rankrail 개인정보처리방침: 계정 없는 로컬 저장과 선택적 알림 Opt-In 처리 범위를 안내해요."
+      : "Rankrail Privacy Policy: no accounts, local storage, and optional APNs push alerts strictly for App Functionality."
     : isKo
-      ? "Rankrail 고객지원: 3채널 워치리스트, APNs 순위 알림, macOS MCP 설정, JSON 백업 복원 및 웹 도구 3종 사용 안내."
-      : "Rankrail Support: 3-channel watchlists, APNs rank alerts, macOS MCP setup, local JSON backup restore, and 3 browser ASO tools.";
+      ? "Rankrail 고객지원: 앱 순위 추적, 알림 설정, macOS MCP 연결, 백업 복원과 웹 도구 3종 안내."
+      : "Rankrail Support: app rank tracking, APNs alerts, macOS MCP setup, local backup restore, and 3 browser tools.";
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -1005,170 +990,172 @@ export function renderRankrailPolicy(section, langKey) {
   let bodyHtml = "";
   if (isPrivacy && !isKo) {
     bodyHtml = `      <div class="rr-doc-head">
-        <span class="rr-badge">EFFECTIVE ${EFFECTIVE_DATE_EN} · VERSION 1.0.0</span>
+        <span class="rr-badge">Effective ${EFFECTIVE_DATE_EN} · Version 1.0.0</span>
         <h1>Rankrail Privacy Policy</h1>
-        <p style="margin:0;color:var(--rr-secondary);">Built without user accounts, ad networks, or tracking SDKs. This policy separates local-only data from optional alert delivery.</p>
+        <p style="margin:0;color:var(--rr-secondary);">Built without user accounts or tracking frameworks. This policy clearly separates local-only data from optional alert delivery.</p>
       </div>
 
       <section class="rr-doc-section">
-        <h2>1. No Accounts, Zero Ad Networks &amp; Zero Tracking</h2>
-        <p>Rankrail (<code>com.devluce.rankrail</code>) does not require registration, login, or store console passwords. The app and web tools contain zero third-party advertising networks, zero IDFA or App Tracking Transparency (ATT) tracking, and zero cross-app profiling.</p>
+        <h2>1. No Accounts and Zero Tracking</h2>
+        <p>Rankrail (<code>com.devluce.rankrail</code>) does not require registration, login, or store console passwords. The app and web tools include zero IDFA or App Tracking Transparency (ATT) tracking and zero cross-app profiling.</p>
       </section>
 
       <section class="rr-doc-section">
-        <h2>2. Data Stored Strictly Locally on Your Device</h2>
+        <h2>2. Data Stored Locally on Your Device</h2>
         <ul>
-          <li><strong>Watchlists, keyword sets, and cached history</strong> are stored locally on your device using SwiftData and can be exported or restored anytime as local JSON files.</li>
-          <li><strong>Optional Apple Ads credentials</strong> (if you choose to connect your own account for official popularity scores) are stored strictly in your device's local Apple Keychain and are never transmitted to Rankrail servers.</li>
-          <li><strong>On-device review translation</strong> uses Apple's native Translation framework (iOS 18+ / macOS 15+). Review text is not sent to third-party translation APIs.</li>
-          <li><strong>Web Tools 2 &amp; 3</strong> (39-Country Cross-Indexing Matrix and Metadata Linter) execute 100% locally in your browser with zero bytes uploaded.</li>
+          <li><strong>Tracked apps, keywords, and cached history</strong> stay locally on your device using SwiftData and can be exported or restored anytime as a backup file.</li>
+          <li><strong>On-device review translation</strong> uses Apple's native Translation framework (iOS 18+ / macOS 15+). Review text is not sent to external translation services.</li>
+          <li><strong>39-Country Matrix &amp; Text Check web tools</strong> run 100% locally in your browser with zero bytes uploaded.</li>
         </ul>
       </section>
 
       <section class="rr-doc-section">
-        <h2>3. Public Cache Queries &amp; Optional APNs Push Alerts (App Functionality)</h2>
-        <p>To protect your device from rate limits, chart and keyword lookups query a shared public cache API. For users who explicitly opt into rank push notifications, Rankrail separates notification data strictly for <strong>App Functionality</strong>:</p>
-        <table class="rr-doc-table">
-          <thead>
-            <tr>
-              <th>Data Element</th>
-              <th>When Transmitted</th>
-              <th>Purpose &amp; Retention</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Public chart / keyword query parameters</td>
-              <td>When browsing charts or analyzing a keyword</td>
-              <td>Returns shared public store rankings; not linked to personal identity.</td>
-            </tr>
-            <tr>
-              <td>Anonymous device UUID &amp; APNs push token</td>
-              <td><strong>Opt-In only</strong> (when you enable push alerts)</td>
-              <td><strong>App Functionality only</strong>: delivers your chosen rank alerts (new country, Top 10, +10 jump, Product Hunt milestones) with quiet hours. Deleted immediately when alerts are turned off or removed.</td>
-            </tr>
-          </tbody>
-        </table>
+        <h2>3. Public Cache Queries &amp; Optional Push Alerts</h2>
+        <p>Public chart and keyword lookups use a shared cache API. Only if you explicitly opt into push alerts does Rankrail handle device notification tokens strictly for <strong>App Functionality</strong>:</p>
+        <div class="rr-doc-table-wrap">
+          <table class="rr-doc-table">
+            <thead>
+              <tr>
+                <th>Data Element</th>
+                <th>When Sent</th>
+                <th>Purpose &amp; Retention</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Public chart / keyword query parameters</td>
+                <td>When browsing charts or checking a keyword</td>
+                <td>Returns shared public store rankings; not linked to personal identity.</td>
+              </tr>
+              <tr>
+                <td>Anonymous device UUID &amp; APNs push token</td>
+                <td><strong>Opt-In only</strong> (when you enable push alerts)</td>
+                <td><strong>App Functionality only</strong>: delivers your chosen rank alerts with quiet hours. Deleted immediately when alerts are turned off.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </section>
 
       <section class="rr-doc-section">
         <h2>4. Your Controls &amp; Contact</h2>
-        <p>You can delete local watchlists, remove optional Apple Ads Keychain credentials, or disable push alerts directly inside Rankrail Settings at any time. For privacy questions or deletion requests, email <a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a>.</p>
+        <p>You can clear local data or disable push alerts anytime inside Rankrail Settings. For privacy questions or deletion requests, email <a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a>.</p>
       </section>`;
   } else if (isPrivacy && isKo) {
     bodyHtml = `      <div class="rr-doc-head">
         <span class="rr-badge">시행일 ${EFFECTIVE_DATE_KO} · 버전 1.0.0</span>
         <h1>Rankrail 개인정보처리방침</h1>
-        <p style="margin:0;color:var(--rr-secondary);">계정 가입, 광고 네트워크, 추적 SDK 없이 설계되었습니다. 로컬 전용 데이터와 선택적 알림 Opt-In 처리 범위를 정직하게 분리해 안내합니다.</p>
+        <p style="margin:0;color:var(--rr-secondary);">계정 가입과 사용자 추적 없이 설계했어요. 기기 안 데이터와 선택적 알림 처리 범위를 투명하게 안내해요.</p>
       </div>
 
       <section class="rr-doc-section">
-        <h2>1. 무로그인·무광고·무추적 원칙</h2>
-        <p>Rankrail(<code>com.devluce.rankrail</code>)은 회원가입, 로그인, 스토어 콘솔 비밀번호를 요구하지 않습니다. 앱과 웹 도구 모두 서드파티 광고 SDK, IDFA/ATT 추적, 타 앱 간 행태 프로파일링을 포함하지 않습니다.</p>
+        <h2>1. 로그인 없는 사용과 추적 방지 원칙</h2>
+        <p>Rankrail(<code>com.devluce.rankrail</code>)은 회원가입, 로그인, 스토어 콘솔 비밀번호를 요구하지 않아요. IDFA/ATT 추적이나 타 앱 간 행태 분석도 포함하지 않아요.</p>
       </section>
 
       <section class="rr-doc-section">
-        <h2>2. 기기 로컬에만 보관되는 데이터</h2>
+        <h2>2. 기기 안에만 보관하는 데이터</h2>
         <ul>
-          <li><strong>워치리스트, 키워드 목록, 오프라인 캐시</strong>는 사용자 기기 내 SwiftData에 저장되며 언제든 로컬 JSON 파일로 내보내거나 복원할 수 있습니다.</li>
-          <li><strong>선택적 Apple Ads 자격증명</strong>(공식 검색 인기도 확인을 위해 사용자가 직접 연결한 경우)은 기기 로컬 Apple Keychain에만 저장되며 Rankrail 백엔드 서버로 전송되지 않습니다.</li>
-          <li><strong>글로벌 리뷰 번역</strong>은 iOS 18+ / macOS 15+의 Apple 기본 온디바이스 Translation 프레임워크를 사용하며 외부 번역 서버로 텍스트를 전송하지 않습니다.</li>
-          <li><strong>웹 도구 2·3종</strong>(39개국 교차 색인 매트릭스, 메타데이터 린터)은 100% 브라우저 내부 정적 JS로 동작하며 서버로 0바이트를 전송합니다.</li>
+          <li><strong>내 앱 목록, 키워드, 오프라인 기록</strong>은 기기 안 SwiftData에 저장되며 언제든 백업 파일로 내보내거나 복원할 수 있어요.</li>
+          <li><strong>해외 리뷰 번역</strong>은 iOS 18+ / macOS 15+의 Apple 기본 온디바이스 Translation 프레임워크를 쓰며 외부 번역 서버로 보내지 않아요.</li>
+          <li><strong>39개국 교차 색인과 문구 검사 웹 도구</strong>는 100% 브라우저 안에서만 동작하며 서버로 아무것도 전송하지 않아요.</li>
         </ul>
       </section>
 
       <section class="rr-doc-section">
-        <h2>3. 공유 캐시 조회 및 선택적 APNs 알림 Opt-In (App Functionality)</h2>
-        <p>공개 스토어 차트 및 키워드 조회는 공유 캐시 API를 통해 처리됩니다. 사용자가 <strong>직접 푸시 알림(Opt-In)을 켠 경우에만</strong> 아래 기기 토큰 정보가 오직 앱 기능 제공(App Functionality) 목적으로만 사용됩니다.</p>
-        <table class="rr-doc-table">
-          <thead>
-            <tr>
-              <th>항목</th>
-              <th>전송 시점</th>
-              <th>처리 목적 및 보유 원칙</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>공개 차트·키워드 조회 요청</td>
-              <td>차트 탐색 또는 키워드 분석 실행 시</td>
-              <td>공유 캐시에서 공개 스토어 순위 응답 반환 (개인 식별 정보 미연결).</td>
-            </tr>
-            <tr>
-              <td>익명 기기 UUID 및 APNs 푸시 토큰</td>
-              <td><strong>알림 Opt-In 시에만</strong></td>
-              <td><strong>App Functionality(앱 기능 제공) 전용</strong>: 사용자가 설정한 신규 국가 진입, Top 10, +10 급등, Product Hunt 마일스톤 알림 및 방해금지 시간 적용 목적. 알림 해제·추적 삭제 시 즉시 제거됩니다.</td>
-            </tr>
-          </tbody>
-        </table>
+        <h2>3. 공개 차트 조회와 선택적 푸시 알림</h2>
+        <p>공개 스토어 차트와 키워드 조회는 공유 캐시 API를 통해 처리해요. 사용자가 <strong>직접 푸시 알림(Opt-In)을 켠 경우에만</strong> 아래 정보가 오직 앱 기능 제공(App Functionality) 목적으로만 쓰여요.</p>
+        <div class="rr-doc-table-wrap">
+          <table class="rr-doc-table">
+            <thead>
+              <tr>
+                <th>항목</th>
+                <th>전송 시점</th>
+                <th>처리 목적과 보유 원칙</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>공개 차트, 키워드 조회 요청</td>
+                <td>차트 탐색 또는 키워드 분석 실행 시</td>
+                <td>공유 캐시에서 공개 스토어 순위를 반환하며 개인 식별 정보와 연결하지 않아요.</td>
+              </tr>
+              <tr>
+                <td>익명 기기 UUID와 APNs 푸시 토큰</td>
+                <td><strong>알림을 직접 켠 경우에만</strong></td>
+                <td><strong>앱 기능 제공(App Functionality) 전용</strong>: 설정한 순위 알림과 방해금지 시간 적용에만 쓰며 알림을 끄면 바로 삭제해요.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </section>
 
       <section class="rr-doc-section">
-        <h2>4. 이용자 통제 및 문의처</h2>
-        <p>Rankrail 설정 화면에서 로컬 데이터 초기화, Keychain 자격증명 삭제, 푸시 알림 해제를 언제든 직접 수행할 수 있습니다. 개인정보 관련 문의는 <a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a>로 연락해 주세요.</p>
+        <h2>4. 이용자 통제와 문의처</h2>
+        <p>Rankrail 설정 화면에서 로컬 데이터 초기화와 푸시 알림 해제를 언제든 직접 할 수 있어요. 개인정보 관련 문의는 <a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a>로 보내 주세요.</p>
       </section>`;
   } else if (!isPrivacy && !isKo) {
     bodyHtml = `      <div class="rr-doc-head">
-        <span class="rr-badge">SUPPORT · COM.DEVLUCE.RANKRAIL</span>
+        <span class="rr-badge">Support · com.devluce.rankrail</span>
         <h1>Rankrail Support &amp; Setup Guide</h1>
-        <p style="margin:0;color:var(--rr-secondary);">Help for 3-channel watchlists, macOS MCP configuration, APNs alerts, local JSON backups, and our 3 browser ASO utilities.</p>
+        <p style="margin:0;color:var(--rr-secondary);">Help for tracking apps, macOS MCP setup, push alerts, backup restore, and our three browser tools.</p>
       </div>
 
       <section class="rr-doc-section">
         <h2>Direct Support Contact</h2>
-        <p>Email DevLuce Studio at <a href="mailto:${SUPPORT_EMAIL}"><strong>${SUPPORT_EMAIL}</strong></a>. Please include your OS version (iOS / iPadOS / macOS / Browser) and which channel or web tool you are using.</p>
-        <p><strong>Release Status:</strong> The native iOS 17+, iPadOS 17+, and macOS 14+ Universal app is currently in release preparation. All three browser tools (<a href="/rankrail/tools/charts/">Charts</a>, <a href="/rankrail/tools/localizations/">39-Country Matrix</a>, <a href="/rankrail/tools/metadata-linter/">Metadata Linter</a>) are live today.</p>
+        <p>Email DevLuce Studio at <a href="mailto:${SUPPORT_EMAIL}"><strong>${SUPPORT_EMAIL}</strong></a>. Include your OS version (iOS, iPadOS, macOS, or Browser) and which feature or web tool you are using.</p>
+        <p><strong>Release Status:</strong> The native iOS 17+, iPadOS 17+, and macOS 14+ app is currently in TestFlight and release preparation. All three browser tools (<a href="/rankrail/tools/charts/">Charts</a>, <a href="/rankrail/tools/localizations/">39-Country Matrix</a>, <a href="/rankrail/tools/metadata-linter/">Text Check</a>) are live today.</p>
       </section>
 
       <section class="rr-doc-section">
         <h2>Common Questions</h2>
         <details class="rr-faq-item" open>
           <summary>How do I connect a custom Rankrail API endpoint in the Charts Web Tool?</summary>
-          <div class="rr-faq-item__body">Pass <code>?api=https://your-endpoint</code> in the URL or open the API Endpoint bar inside <a href="/rankrail/tools/charts/">/rankrail/tools/charts/</a>. Without a custom endpoint, App Store charts fetch directly from official public Apple iTunes RSS feeds with an offline snapshot fallback.</div>
+          <div class="rr-faq-item__body">Pass <code>?api=https://your-endpoint</code> in the URL or open the API Endpoint drawer inside <a href="/rankrail/tools/charts/">/rankrail/tools/charts/</a>. Without a custom endpoint, App Store charts fetch from public Apple iTunes RSS feeds with a snapshot fallback.</div>
         </details>
         <details class="rr-faq-item">
           <summary>How does macOS MCP integration work with Claude Desktop, Cursor, or Antigravity?</summary>
-          <div class="rr-faq-item__body">Rankrail ships with <code>rankrail-mcp</code> (Node 22 stdio). Copy the JSON snippet on the <a href="/rankrail/#mcp">Rankrail home page</a> into your MCP client config to query live charts, keyword scores, rank history, reviews, Product Hunt launches, and local metadata linting.</div>
+          <div class="rr-faq-item__body">Rankrail includes <code>rankrail-mcp</code> (Node 22 stdio). Copy the setup snippet on the <a href="/rankrail/#mcp">Rankrail page</a> into your MCP client config to query charts, keyword Popularity and Difficulty, rank history, reviews, and text checks.</div>
         </details>
         <details class="rr-faq-item">
           <summary>Does App Store count Keywords by characters or UTF-8 bytes?</summary>
-          <div class="rr-faq-item__body">Apple App Store Connect enforces a <strong>100-character</strong> limit for the Keywords field across all languages (including Korean, Japanese, and Chinese). Our <a href="/rankrail/tools/metadata-linter/">Metadata Linter</a> checks exact Unicode character counts while showing UTF-8 byte length as reference telemetry.</div>
+          <div class="rr-faq-item__body">Apple App Store Connect enforces a <strong>100-character</strong> limit for the Keywords field across all languages (including Korean, Japanese, and Chinese). Our <a href="/rankrail/tools/metadata-linter/">Text Check</a> validates exact character counts and shows UTF-8 byte length for reference.</div>
         </details>
         <details class="rr-faq-item">
-          <summary>How do I back up or restore my watchlist?</summary>
-          <div class="rr-faq-item__body">In Rankrail Settings, use JSON Export to save your watchlist groups, keywords, and alert rules locally, and JSON Import to restore them on any device without creating an account.</div>
+          <summary>How do I back up or restore my tracked apps and keywords?</summary>
+          <div class="rr-faq-item__body">In Rankrail Settings, use Export Backup to save your apps, keywords, and alert rules locally, and Restore Backup on another device without creating an account.</div>
         </details>
       </section>`;
   } else {
     bodyHtml = `      <div class="rr-doc-head">
-        <span class="rr-badge">고객지원 · COM.DEVLUCE.RANKRAIL</span>
+        <span class="rr-badge">고객지원 · com.devluce.rankrail</span>
         <h1>Rankrail 고객지원 및 설정 가이드</h1>
-        <p style="margin:0;color:var(--rr-secondary);">3채널 워치리스트, macOS MCP 연동, APNs 순위 알림, 로컬 JSON 백업 및 브라우저 웹 도구 3종 안내입니다.</p>
+        <p style="margin:0;color:var(--rr-secondary);">내 앱 추적, macOS MCP 연결, 순위 알림, 백업 복원과 브라우저 웹 도구 3종 사용법을 안내해요.</p>
       </div>
 
       <section class="rr-doc-section">
         <h2>공식 지원 이메일</h2>
-        <p>문의는 <a href="mailto:${SUPPORT_EMAIL}"><strong>${SUPPORT_EMAIL}</strong></a>로 보내 주세요. 사용 중인 환경(iOS / iPadOS / macOS / 브라우저)과 관련 채널 또는 웹 도구 이름을 함께 적어 주시면 빠르게 확인해 드립니다.</p>
-        <p><strong>출시 준비 안내:</strong> iOS 17+ · iPadOS 17+ · macOS 14+ 네이티브 앱은 출시 준비 중이며, 3종 웹 도구(<a href="/rankrail/ko/tools/charts/">3채널 차트</a>, <a href="/rankrail/ko/tools/localizations/">39개국 교차 색인</a>, <a href="/rankrail/ko/tools/metadata-linter/">메타데이터 린터</a>)는 지금 바로 사용할 수 있습니다.</p>
+        <p>문의는 <a href="mailto:${SUPPORT_EMAIL}"><strong>${SUPPORT_EMAIL}</strong></a>로 보내 주세요. 사용 중인 환경(iOS, iPadOS, macOS 또는 브라우저)과 관련 기능을 함께 적어 주시면 더 빠르게 도와드릴 수 있어요.</p>
+        <p><strong>출시 준비 안내:</strong> iOS 17+, iPadOS 17+, macOS 14+ 네이티브 앱은 TestFlight 테스트와 출시를 준비하고 있어요. 브라우저 웹 도구 3종(<a href="/rankrail/ko/tools/charts/">3채널 차트</a>, <a href="/rankrail/ko/tools/localizations/">39개국 교차 색인</a>, <a href="/rankrail/ko/tools/metadata-linter/">문구 검사</a>)은 지금 바로 쓸 수 있어요.</p>
       </section>
 
       <section class="rr-doc-section">
         <h2>자주 묻는 질문</h2>
         <details class="rr-faq-item" open>
-          <summary>3채널 차트 웹 도구에 내 Rankrail 백엔드 API를 어떻게 연결하나요?</summary>
-          <div class="rr-faq-item__body">URL 뒤에 <code>?api=https://your-endpoint</code>를 붙이거나 <a href="/rankrail/ko/tools/charts/">차트 탐색기</a> 상단의 API 엔드포인트 입력 바에 주소를 저장하면 즉시 연동됩니다. 별도 API를 지정하지 않아도 App Store 차트는 Apple 공개 iTunes RSS와 내장 스냅샷으로 바로 동작합니다.</div>
+          <summary>3채널 차트 웹 도구에 커스텀 Rankrail API를 어떻게 연결하나요?</summary>
+          <div class="rr-faq-item__body">주소 뒤에 <code>?api=https://your-endpoint</code>를 붙이거나 <a href="/rankrail/ko/tools/charts/">3채널 차트</a> 상단의 API 연결 버튼에 주소를 저장하면 바로 연동돼요. 별도 주소를 넣지 않아도 기본 API와 Apple 공개 RSS로 바로 볼 수 있어요.</div>
         </details>
         <details class="rr-faq-item">
-          <summary>macOS에서 Claude Desktop·Cursor·Antigravity와 MCP를 연결하는 방법은?</summary>
-          <div class="rr-faq-item__body"><a href="/rankrail/ko/#mcp">Rankrail 메인 페이지의 MCP 섹션</a>에서 클라이언트별 설정 JSON을 1클릭으로 복사해 설정 파일에 붙여 넣으면 6종 <code>rankrail-mcp</code> 도구를 바로 호출할 수 있습니다.</div>
+          <summary>macOS에서 Claude Desktop, Cursor, Antigravity와 MCP를 어떻게 연결하나요?</summary>
+          <div class="rr-faq-item__body"><a href="/rankrail/ko/#mcp">Rankrail 메인 페이지의 MCP 섹션</a>에서 클라이언트별 설정을 복사해 붙여 넣으면 6종 <code>rankrail-mcp</code> 도구를 바로 호출할 수 있어요.</div>
         </details>
         <details class="rr-faq-item">
           <summary>App Store 키워드 100 한도는 바이트인가요, 글자 수인가요?</summary>
-          <div class="rr-faq-item__body">Apple App Store Connect의 키워드 입력란 한도는 한국어·일본어·중국어를 포함해 전 언어 공통 <strong>100자(characters)</strong>입니다. <a href="/rankrail/ko/tools/metadata-linter/">메타데이터 린터</a>는 정확한 100자 기준을 적용하며 참고용 UTF-8 바이트 수도 함께 표시합니다.</div>
+          <div class="rr-faq-item__body">Apple App Store Connect의 키워드 입력란은 한국어, 일본어, 중국어를 포함해 전 언어 공통 <strong>100자(characters)</strong> 기준이에요. <a href="/rankrail/ko/tools/metadata-linter/">문구 검사</a>는 정확한 100자 기준을 점검하고 참고용 UTF-8 바이트 수도 함께 보여 줘요.</div>
         </details>
         <details class="rr-faq-item">
-          <summary>워치리스트와 키워드는 어떻게 백업·복원하나요?</summary>
-          <div class="rr-faq-item__body">Rankrail 설정에서 로컬 JSON 내보내기/가져오기를 이용하면 계정 없이도 워치리스트 그룹, 키워드, 알림 규칙을 기기 간에 안전하게 옮길 수 있습니다.</div>
+          <summary>등록한 앱과 키워드는 어떻게 백업하고 복원하나요?</summary>
+          <div class="rr-faq-item__body">Rankrail 설정에서 백업 내보내기/복원을 이용하면 계정 없이도 내 앱, 키워드, 알림 설정을 다른 기기로 옮길 수 있어요.</div>
         </details>
       </section>`;
   }
@@ -1189,11 +1176,10 @@ ${renderCommonHead({
 </head>
 <body class="rr-page" data-app-skin="rankrail">
   <a class="skip-link" href="#main">${escHtml(U.skip)}</a>
-${renderTickerBar()}
-${renderHeader(langKey, "policy")}
+${renderHeader(langKey, "policy", section)}
 
   <main id="main">
-    <div class="rr-wrap rr-wrap--prose" style="padding-bottom:48px;">
+    <div class="rr-wrap rr-wrap--prose" style="padding-bottom:56px;">
 ${bodyHtml}
     </div>
   </main>
@@ -1254,12 +1240,6 @@ export function renderRankrailTool(toolId, langKey) {
     return `        <a class="rr-tool-tab" href="${href}"${active}>${escHtml(TOOL_META[tid].shortLabel[langKey])}</a>`;
   }).join("\n");
 
-  const langPillsHtml = LANGS.map((l) => {
-    const href = rankrailToolPath(toolId, l.key);
-    const active = l.key === langKey ? ' aria-current="page"' : "";
-    return `        <a class="rr-lang-pill" href="${href}" hreflang="${l.hreflang}" lang="${l.htmlLang}" data-lang-choice="${l.key}"${active}>${escHtml(l.label)}</a>`;
-  }).join("\n");
-
   const scriptMap = {
     charts: "/rankrail/tools/charts/charts.js",
     localizations: "/rankrail/tools/localizations/localizations.js",
@@ -1282,7 +1262,6 @@ ${renderCommonHead({
 </head>
 <body class="rr-page" data-app-skin="rankrail">
   <a class="skip-link" href="#main">${escHtml(U.skip)}</a>
-${renderTickerBar()}
 ${renderHeader(langKey, toolId)}
 
   <div class="rr-tool-subnav">
@@ -1290,16 +1269,12 @@ ${renderHeader(langKey, toolId)}
       <div class="rr-tool-tabs" role="navigation" aria-label="Rankrail Web Tools">
 ${toolTabsHtml}
       </div>
-      <div class="rr-lang-pills" data-lang-switcher aria-label="${escHtml(U.langAria)}">
-${langPillsHtml}
-      </div>
     </div>
   </div>
 
   <main id="main">
     <section class="rr-tool-hero">
       <div class="rr-wrap">
-        <span class="rr-badge rr-badge--accent">${escHtml(meta.badge)}</span>
         <h1>${escHtml(loc.uiTitle)}</h1>
         <p>${escHtml(loc.uiDesc)}</p>
       </div>

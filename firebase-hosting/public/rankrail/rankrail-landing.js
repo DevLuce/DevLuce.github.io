@@ -13,8 +13,10 @@
     }
     var btns = document.querySelectorAll("[data-rr-theme-toggle]");
     for (var i = 0; i < btns.length; i++) {
+      var darkLbl = btns[i].getAttribute("data-label-dark") || "Dark";
+      var lightLbl = btns[i].getAttribute("data-label-light") || "Light";
       btns[i].setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
-      btns[i].textContent = theme === "dark" ? "ALABASTER" : "TERMINAL";
+      btns[i].textContent = theme === "dark" ? lightLbl : darkLbl;
     }
   }
 

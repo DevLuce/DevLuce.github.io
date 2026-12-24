@@ -41,8 +41,8 @@
       empty: "No entries match your filter.",
       stealthBanner: "Product Hunt Stealth Window (00:00–04:00 PT) is active right now: order is shuffled and vote totals are hidden while comment velocity stays visible.",
       stealthInactive: "Product Hunt PT Clock: {time} PT — Public leaderboard active (Stealth Window runs 00:00–04:00 PT).",
-      inspectorTitle: "Channel Telemetry Inspector",
-      inspectorEmpty: "Select any row to inspect 7-day momentum, external link, and quick Rankrail track input.",
+      inspectorTitle: "App Details",
+      inspectorEmpty: "Select any row to view its 7-day trend, store link, and Rankrail track ID.",
       openStore: "Open Store Page",
       copyTrack: "Copy Track Input",
       copied: "Copied to clipboard",
@@ -84,23 +84,23 @@
       colCat: "카테고리",
       colDelta: "24시간 변동",
       colTrend: "7일 추이",
-      srcLiveRss: "LIVE · Apple iTunes 공식 RSS",
-      srcLiveApi: "LIVE · Rankrail 백엔드 API",
-      srcSnapshot: "내장 스냅샷 · 라이브 갱신은 API 연결",
-      srcFallback: "스냅샷 폴백 · 라이브 호출 제한 시 자동 전환",
-      loading: "실시간 차트 데이터를 불러오는 중...",
-      empty: "검색 조건에 일치하는 항목이 없습니다.",
-      stealthBanner: "현재 Product Hunt 스텔스 윈도우(00:00–04:00 PT) 구간입니다. 순위 셔플 및 추천 수 숨김 동안 댓글 속도를 중심으로 표시합니다.",
-      stealthInactive: "Product Hunt 태평양 시각: {time} PT — 공개 리더보드 활성 (스텔스 윈도우 00:00–04:00 PT).",
-      inspectorTitle: "채널 텔레메트리 인스펙터",
-      inspectorEmpty: "행 항목을 선택하면 7일 스파크라인, 스토어 링크, Rankrail 추적 입력값을 확인할 수 있습니다.",
-      openStore: "스토어 페이지 열기",
+      srcLiveRss: "LIVE · Apple iTunes RSS",
+      srcLiveApi: "LIVE · Rankrail API",
+      srcSnapshot: "예시 스냅샷 · API를 연결하면 실시간으로 불러와요",
+      srcFallback: "스냅샷 표시 중 · 실시간 호출이 제한됐어요",
+      loading: "실시간 차트를 불러오고 있어요…",
+      empty: "조건에 맞는 앱이 없어요.",
+      stealthBanner: "지금은 Product Hunt 스텔스 시간(00:00–04:00 PT)이에요. 순위와 추천 수가 숨겨진 동안 댓글 흐름을 보여 드려요.",
+      stealthInactive: "Product Hunt 태평양 시각: {time} PT — 공개 보드가 열려 있어요 (스텔스 시간 00:00–04:00 PT).",
+      inspectorTitle: "선택한 앱 정보",
+      inspectorEmpty: "항목을 누르면 7일 추이와 스토어 링크, 추적 ID를 확인할 수 있어요.",
+      openStore: "스토어에서 보기",
       copyTrack: "추적 ID 복사",
-      copied: "클립보드에 복사되었습니다",
+      copied: "복사했어요",
       kpiShown: "표시 항목",
       kpiChannel: "선택 채널",
       kpiMarket: "국가",
-      kpiSource: "피드 모드",
+      kpiSource: "데이터",
       listPopular: "인기 차트",
       listGrossing: "매출 상위",
       listDaily: "오늘의 런치",
@@ -112,8 +112,8 @@
       catGames: "게임",
       metricVotes: "추천",
       metricComments: "댓글",
-      noteAppleLimit: "Apple 장르 차트는 최대 Top 99, 종합 차트는 Top 100 기준입니다.",
-      notePlayLimit: "Google Play 국가별 차트는 Rankrail 백엔드 연결 시 최대 Top 50을 실시간 조회합니다.",
+      noteAppleLimit: "App Store 장르 차트는 최대 99위, 종합 차트는 최대 100위까지 보여줘요.",
+      notePlayLimit: "Google Play 국가별 차트는 Rankrail API 연결 시 최대 50위까지 실시간으로 불러와요.",
     },
     ja: {
       chApple: "App Store",
@@ -704,9 +704,9 @@
   }
 
   function channelColor() {
-    if (state.channel === "play") return "#0F766E";
-    if (state.channel === "producthunt") return "#C2410C";
-    return "#1D4ED8";
+    if (state.channel === "play") return "#15803D";
+    if (state.channel === "producthunt") return "#EA580C";
+    return "#007AFF";
   }
 
   function channelName() {
@@ -842,8 +842,7 @@
 
     controlsChildren.push(
       el("div", { class: "rr-field" }, [
-        el("span", { class: "rr-label", text: "ACTION" }),
-        el("div", { style: "display:flex;gap:6px;" }, [
+        el("div", { style: "display:flex;gap:8px;padding-top:2px;" }, [
           el("button", { type: "button", class: "rr-btn rr-btn--primary rr-btn--sm", text: T.refresh, onclick: loadData }),
           el("button", {
             type: "button",

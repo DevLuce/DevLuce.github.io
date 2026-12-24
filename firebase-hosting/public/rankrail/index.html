@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Rankrail — App Store, Google Play &amp; Product Hunt Radar</title>
-  <meta name="description" content="Monitor App Store charts, Google Play rankings, ASO keywords, and Product Hunt launches in one native Apple app, live web tools, and MCP server." />
-  <meta name="theme-color" content="#F6F7F9" />
+  <title>Rankrail — App Store, Google Play &amp; Product Hunt Ranks</title>
+  <meta name="description" content="Track your apps across App Store, Google Play, and Product Hunt in a calm Apple app, three browser tools, and an MCP server." />
+  <meta name="theme-color" content="#F5F5F7" />
   <link rel="canonical" href="https://devluce-studio.web.app/rankrail/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/rankrail/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/rankrail/ko/" />
@@ -20,8 +20,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="DevLuce Studio" />
-  <meta property="og:title" content="Rankrail — App Store, Google Play &amp; Product Hunt Radar" />
-  <meta property="og:description" content="Monitor App Store charts, Google Play rankings, ASO keywords, and Product Hunt launches in one native Apple app, live web tools, and MCP server." />
+  <meta property="og:title" content="Rankrail — App Store, Google Play &amp; Product Hunt Ranks" />
+  <meta property="og:description" content="Track your apps across App Store, Google Play, and Product Hunt in a calm Apple app, three browser tools, and an MCP server." />
   <meta property="og:url" content="https://devluce-studio.web.app/rankrail/" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="ko_KR" />
@@ -34,12 +34,12 @@
   <meta property="og:image:height" content="630" />
   <meta property="og:image:type" content="image/png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Rankrail — App Store, Google Play &amp; Product Hunt Radar" />
-  <meta name="twitter:description" content="Monitor App Store charts, Google Play rankings, ASO keywords, and Product Hunt launches in one native Apple app, live web tools, and MCP server." />
+  <meta name="twitter:title" content="Rankrail — App Store, Google Play &amp; Product Hunt Ranks" />
+  <meta name="twitter:description" content="Track your apps across App Store, Google Play, and Product Hunt in a calm Apple app, three browser tools, and an MCP server." />
   <meta name="twitter:image" content="https://devluce-studio.web.app/rankrail/og/web-og-1200x630.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Geist+Mono:wght@500;600;700&family=Manrope:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" />
   <link rel="stylesheet" href="/studio-shared.css" />
   <link rel="stylesheet" href="/rankrail/styles.css" />
   <script type="application/ld+json">
@@ -84,7 +84,7 @@
       "publisher": {
         "@id": "https://devluce-studio.web.app/#organization"
       },
-      "description": "Rankrail is a native iOS, iPadOS, and macOS rank tracking and ASO intelligence workspace with three browser-based tools and a stdio MCP server (rankrail-mcp). It combines Apple App Store charts (Top 100 overall, Top 99 genre), Google Play Top 50 rankings, and daily Product Hunt launch velocity via a rate-limited shared cache backend with zero user accounts, zero ad networks, and local JSON backup."
+      "description": "Rankrail is a native iOS, iPadOS, and macOS app rank and keyword tracker paired with three browser tools and a stdio MCP server (rankrail-mcp). It brings together App Store charts across 175 countries, Google Play Top 50 rankings, and daily Product Hunt launches with local backup and on-device review translation."
     },
     {
       "@type": "BreadcrumbList",
@@ -109,36 +109,36 @@
 </head>
 <body class="rr-page" data-app-skin="rankrail">
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="rr-ticker" aria-label="3-Channel Telemetry Strip">
-    <div class="rr-ticker__inner">
-      <div class="rr-ticker__track">
-        <span class="rr-ticker__item"><span class="rr-dot rr-dot--apple" aria-hidden="true"></span><span>APP STORE</span><span class="rr-ticker__muted">175 COUNTRIES</span><span class="rr-ticker__up">TOP 100 / GENRE 99</span></span>
-        <span class="rr-ticker__item"><span class="rr-dot rr-dot--play" aria-hidden="true"></span><span>GOOGLE PLAY</span><span class="rr-ticker__muted">REGIONAL CHARTS</span><span class="rr-ticker__up">TOP 50</span></span>
-        <span class="rr-ticker__item"><span class="rr-dot rr-dot--ph" aria-hidden="true"></span><span>PRODUCT HUNT</span><span class="rr-ticker__muted">DAILY LAUNCHES</span><span class="rr-ticker__hot">STEALTH 00–04 PT</span></span>
-      </div>
-      <span class="rr-ticker__muted">ZERO LOGIN · LOCAL BACKUP · MCP STDIO</span>
-    </div>
-  </div>
   <header class="rr-header">
     <div class="rr-wrap rr-header__inner">
-      <div class="rr-crumb">
+      <div class="rr-brand-group">
         <a class="rr-crumb__hub" href="/">
-          <svg class="v3-brand__svg" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <svg class="v3-brand__svg" width="18" height="18" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
           <span>DevLuce</span>
         </a>
         <span class="rr-crumb__sep" aria-hidden="true">/</span>
-        <a class="rr-crumb__app" href="/rankrail/">
-          <img class="rr-crumb__icon" src="/assets/icons/rankrail-192.png" alt="Rankrail icon" width="192" height="192" />
-          <span>Rankrail</span>
+        <a class="rr-brand" href="/rankrail/">
+          <img class="rr-brand__icon" src="/assets/icons/rankrail-192.png" alt="Rankrail icon" width="192" height="192" />
+          <span class="rr-brand__name">Rankrail</span>
         </a>
       </div>
-      <nav class="rr-nav" aria-label="Rankrail navigation">
-        <a class="rr-nav__link" href="#workbench-tool">Web Tools</a>
-        <a class="rr-nav__link rr-nav__link--desktop" href="#pillars">Features</a>
-        <a class="rr-nav__link rr-nav__link--desktop" href="#mcp">MCP</a>
-        <a class="rr-nav__link rr-nav__link--desktop" href="/rankrail/support/">Support</a>
-        <button type="button" class="rr-theme-btn" data-rr-theme-toggle aria-pressed="false" aria-label="Toggle Blueprint Terminal dark theme">TERMINAL</button>
-      </nav>
+      <div class="rr-header__right">
+        <nav class="rr-nav" aria-label="Rankrail navigation">
+          <a class="rr-nav__link" href="#app-showcase">App</a>
+          <a class="rr-nav__link" href="#workbench-tool">Web Tools</a>
+          <a class="rr-nav__link" href="#mcp">MCP</a>
+          <a class="rr-nav__link" href="/rankrail/support/">Support</a>
+        </nav>
+        <div class="rr-lang-nav" data-lang-switcher aria-label="Language switcher">
+          <span class="rr-lang-nav__item" aria-current="page">EN</span>
+          <a class="rr-lang-nav__item" href="/rankrail/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">KO</a>
+          <a class="rr-lang-nav__item" href="/rankrail/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">JA</a>
+          <a class="rr-lang-nav__item" href="/rankrail/es/" hreflang="es" lang="es" data-lang-choice="es">ES</a>
+          <a class="rr-lang-nav__item" href="/rankrail/de/" hreflang="de" lang="de" data-lang-choice="de">DE</a>
+          <a class="rr-lang-nav__item" href="/rankrail/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁</a>
+        </div>
+        <button type="button" class="rr-theme-btn" data-rr-theme-toggle data-label-dark="Dark" data-label-light="Light" aria-pressed="false" aria-label="Toggle color theme">Dark</button>
+      </div>
     </div>
   </header>
 
@@ -146,132 +146,112 @@
     <section class="rr-hero" aria-labelledby="rr-h1">
       <div class="rr-wrap rr-hero__grid">
         <div>
-          <div class="rr-eyebrow">
-            <span class="rr-dot rr-dot--apple" aria-hidden="true"></span>
-            <span class="rr-dot rr-dot--play" aria-hidden="true"></span>
-            <span class="rr-dot rr-dot--ph" aria-hidden="true"></span>
-            <span>3-CHANNEL INDIE GROWTH TERMINAL</span>
-          </div>
-          <h1 id="rr-h1">App Store, Google Play &amp; Product Hunt on One Rail</h1>
-          <p class="rr-hero__sub">Track global charts across 175 countries, map keyword opportunities on a 2x2 radar, translate reviews on device, and wire live ranking data straight into your AI agents via MCP.</p>
+          <h1 id="rr-h1">Track your app ranks without the noise.</h1>
+          <p class="rr-hero__sub">Check App Store, Google Play, and Product Hunt in one calm Apple workspace. Three tabs—Apps, Charts, Settings—plus a clear Keyword Table, Text Check, and browser tools ready right now.</p>
           <div class="rr-cta-row">
-            <a class="rr-btn rr-btn--primary" href="#workbench-tool">Open 3 Live Web Tools</a>
-            <a class="rr-btn" href="/rankrail/tools/charts/">3-Channel Charts</a>
+            <a class="rr-btn rr-btn--primary" href="#workbench-tool">Open Browser Tools</a>
             <a class="rr-btn" href="#mcp">MCP Setup</a>
           </div>
-          <div class="rr-release-strip" role="note">
-            <strong>APPLE UNIVERSAL STATUS</strong>
-            <span>iOS 17+ · iPadOS 17+ · macOS 14+ Universal app is in release preparation. Use all 3 browser tools immediately with zero login.</span>
+          <div class="rr-channel-pills" aria-label="Supported channels">
+            <span class="rr-channel-pill rr-channel-pill--apple"><span class="rr-dot rr-dot--apple" aria-hidden="true"></span>App Store</span>
+            <span class="rr-channel-pill rr-channel-pill--play"><span class="rr-dot rr-dot--play" aria-hidden="true"></span>Google Play</span>
+            <span class="rr-channel-pill rr-channel-pill--ph"><span class="rr-dot rr-dot--ph" aria-hidden="true"></span>Product Hunt</span>
+          </div>
+          <div class="rr-release-note" role="note">
+            <span class="rr-release-note__dot" aria-hidden="true"></span>
+            <span>iOS 17+, iPadOS 17+, and macOS 14+ native apps are currently in TestFlight and release preparation. All three browser tools are live right now without signing in.</span>
           </div>
         </div>
 
-        <aside class="rr-terminal" aria-label="LIVE 3-CHANNEL TICKER PREVIEW">
-          <div class="rr-terminal__bar">
-            <span class="rr-terminal__brand">
-              <img src="/rankrail/assets/splash-mark-512.png" alt="Rankrail rail mark" width="512" height="512" />
-              <span>LIVE 3-CHANNEL TICKER PREVIEW</span>
-            </span>
-            <span class="rr-ticker__up">LIVE RAIL</span>
+        <div class="rr-stage">
+          <div class="rr-stage__mac">
+            <img src="/rankrail/assets/screens/macos-3col.webp" alt="Rankrail macOS 3-column workspace showing Apps list and Keywords table" width="1220" height="780" decoding="async" />
           </div>
-          <table class="rr-terminal__table">
-            <thead>
-              <tr>
-                <th>APP / LAUNCH</th>
-                <th>CH</th>
-                <th class="rr-terminal__num">RANK</th>
-                <th class="rr-terminal__num">24H</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Productivity · US</strong><div class="rr-app-cell__dev">App Store Top 100</div></td>
-                <td><span class="rr-dot rr-dot--apple" title="App Store"></span></td>
-                <td class="rr-terminal__num">#14</td>
-                <td class="rr-terminal__num"><span class="rr-delta rr-delta--up">+18▲</span></td>
-              </tr>
-              <tr>
-                <td><strong>Utilities · KR</strong><div class="rr-app-cell__dev">Google Play Top 50</div></td>
-                <td><span class="rr-dot rr-dot--play" title="Google Play"></span></td>
-                <td class="rr-terminal__num">#09</td>
-                <td class="rr-terminal__num"><span class="rr-delta rr-delta--up">+11▲</span></td>
-              </tr>
-              <tr>
-                <td><strong>Daily Launch · Global</strong><div class="rr-app-cell__dev">Product Hunt Board</div></td>
-                <td><span class="rr-dot rr-dot--ph" title="Product Hunt"></span></td>
-                <td class="rr-terminal__num">#02</td>
-                <td class="rr-terminal__num"><span class="rr-delta rr-delta--new">418▲</span></td>
-              </tr>
-              <tr>
-                <td><strong>Keyword Quadrant · JP</strong><div class="rr-app-cell__dev">INT 74 · DIF 28</div></td>
-                <td><span class="rr-dot rr-dot--apple" title="App Store"></span></td>
-                <td class="rr-terminal__num">SW</td>
-                <td class="rr-terminal__num"><span class="rr-delta rr-delta--up">OPP 82</span></td>
-              </tr>
-            </tbody>
-          </table>
-          <div class="rr-terminal__foot">
-            <span>175 APP STORE · PLAY TOP 50 · PH STEALTH 4H READY</span>
-            <span>com.devluce.rankrail</span>
+          <div class="rr-stage__phone">
+            <img src="/rankrail/assets/screens/detail-keywords-en.webp" alt="Rankrail iOS Keywords table with Popularity and Difficulty columns" width="540" height="1169" decoding="async" />
           </div>
-        </aside>
-      </div>
-    </section>
-
-    <section class="rr-band" aria-label="PRODUCT OVERVIEW">
-      <div class="rr-wrap">
-        <div class="rr-geo">
-          <span class="rr-geo__label">PRODUCT OVERVIEW</span>
-          Rankrail is a native iOS, iPadOS, and macOS rank tracking and ASO intelligence workspace with three browser-based tools and a stdio MCP server (rankrail-mcp). It combines Apple App Store charts (Top 100 overall, Top 99 genre), Google Play Top 50 rankings, and daily Product Hunt launch velocity via a rate-limited shared cache backend with zero user accounts, zero ad networks, and local JSON backup.
         </div>
       </div>
     </section>
 
-    <section class="rr-band rr-band--surface" id="workbench-tool" aria-labelledby="rr-tools-heading">
+    <section class="rr-band rr-band--surface" id="app-showcase" aria-labelledby="rr-showcase-heading">
       <div class="rr-wrap">
         <div class="rr-sec-head">
-          <h2 id="rr-tools-heading"><span class="rr-sec-head__num">01</span>3 Live Browser Tools</h2>
-          <p>Run global chart lookups, 39-country cross-indexing matrices, and dual-store metadata checks directly in your browser.</p>
+          <h2 id="rr-showcase-heading">Three tabs on iPhone, three columns on Mac</h2>
+          <p>Everything you need for a daily rank check—Apps, Charts, and Settings—kept clear and fast without clutter.</p>
+        </div>
+        <div class="rr-showcase-grid">
+          <article class="rr-showcase-card">
+            <div class="rr-showcase-card__copy">
+              <span class="rr-showcase-card__pill">Apps &amp; Ranks</span>
+              <h3>Daily ranks by country</h3>
+              <p>See your tracked apps, daily movement, and country-by-country trend charts at a glance. No store console login required.</p>
+            </div>
+            <div class="rr-showcase-card__frame">
+              <img src="/rankrail/assets/screens/detail-ranks-ko.webp" alt="Rankrail Ranks detail screen showing country breakdown and trend chart" width="540" height="1169" loading="lazy" decoding="async" />
+            </div>
+          </article>
+          <article class="rr-showcase-card">
+            <div class="rr-showcase-card__copy">
+              <span class="rr-showcase-card__pill">Keywords &amp; Text Check</span>
+              <h3>Popularity, Difficulty, and Text Check</h3>
+              <p>Sort keywords by Rank, Popularity, or Easiest. Open the Keyword Map or send words straight into the 100-character Text Check.</p>
+            </div>
+            <div class="rr-showcase-card__frame">
+              <img src="/rankrail/assets/screens/detail-keywords-en.webp" alt="Rankrail Keywords table screen showing Rank, Popularity, and Difficulty bars" width="540" height="1169" loading="lazy" decoding="async" />
+            </div>
+          </article>
+          <article class="rr-showcase-card">
+            <div class="rr-showcase-card__copy">
+              <span class="rr-showcase-card__pill">Charts &amp; Reviews</span>
+              <h3>3-channel charts and on-device reviews</h3>
+              <p>Browse App Store, Google Play, and Product Hunt launches side by side, and translate global user reviews locally on device.</p>
+            </div>
+            <div class="rr-showcase-card__frame">
+              <img src="/rankrail/assets/screens/charts-ph-en.webp" alt="Rankrail Charts screen showing daily Product Hunt launches" width="540" height="1169" loading="lazy" decoding="async" />
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="rr-band" id="workbench-tool" aria-labelledby="rr-tools-heading">
+      <div class="rr-wrap">
+        <div class="rr-sec-head">
+          <h2 id="rr-tools-heading">Three browser tools ready right now</h2>
+          <p>Explore live charts, check 39-country App Store search indexing, and check store text limits straight from your browser.</p>
         </div>
         <div class="rr-tools-grid">
           <article class="rr-tool-card">
             <div>
-              <div class="rr-tool-card__top">
-                <span class="rr-tool-card__idx">TOOL 01</span>
-                <span class="rr-badge">LIVE RSS + API</span>
-              </div>
-              <h3>3-Channel Global Chart &amp; Launch Explorer</h3>
-              <p>Browse live App Store (Top 50 / Genre), Google Play, and daily Product Hunt rankings with country filters, instant search, and custom Rankrail API endpoint support.</p>
+              <div class="rr-tool-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></div>
+              <h3>3-Channel Chart Explorer</h3>
+              <p>Browse live App Store charts, Google Play Top 50 rankings, and daily Product Hunt launches with country filters, search, and custom API support.</p>
             </div>
             <div class="rr-tool-card__foot">
-              <span class="rr-mono" style="font-size:11.5px;color:var(--rr-muted);">/rankrail/tools/charts/</span>
+              <span class="rr-badge">Live RSS + API</span>
               <a class="rr-btn rr-btn--primary rr-btn--sm" href="/rankrail/tools/charts/">Open Tool</a>
             </div>
           </article>
           <article class="rr-tool-card">
             <div>
-              <div class="rr-tool-card__top">
-                <span class="rr-tool-card__idx">TOOL 02</span>
-                <span class="rr-badge">0B STATIC JS</span>
-              </div>
-              <h3>App Store 39-Country Cross-Indexing Matrix</h3>
-              <p>Select any of 39 App Store countries or run a reverse locale lookup to see every primary and secondary locale indexed for search and total keyword character slots.</p>
+              <div class="rr-tool-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+              <h3>39-Country Localization Matrix</h3>
+              <p>Pick any of 39 App Store countries or run a reverse locale lookup to see every primary and secondary locale indexed for search.</p>
             </div>
             <div class="rr-tool-card__foot">
-              <span class="rr-mono" style="font-size:11.5px;color:var(--rr-muted);">/rankrail/tools/localizations/</span>
+              <span class="rr-badge">39 Storefronts</span>
               <a class="rr-btn rr-btn--primary rr-btn--sm" href="/rankrail/tools/localizations/">Open Tool</a>
             </div>
           </article>
           <article class="rr-tool-card">
             <div>
-              <div class="rr-tool-card__top">
-                <span class="rr-tool-card__idx">TOOL 03</span>
-                <span class="rr-badge">0B STATIC JS</span>
-              </div>
-              <h3>App Store &amp; Google Play 6-Locale Metadata Linter</h3>
-              <p>Validate App Store (Title 30, Subtitle 30, Promo 170, Keywords 100 characters, Description 4000) and Google Play (30/80/4000) limits, highlight cross-field duplicates, and clean keyword strings in one click.</p>
+              <div class="rr-tool-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+              <h3>Dual-Store Text Check</h3>
+              <p>Validate App Store and Google Play character limits across 6 locales, spot duplicate words, and clean keyword strings locally in your browser.</p>
             </div>
             <div class="rr-tool-card__foot">
-              <span class="rr-mono" style="font-size:11.5px;color:var(--rr-muted);">/rankrail/tools/metadata-linter/</span>
+              <span class="rr-badge">Local Check</span>
               <a class="rr-btn rr-btn--primary rr-btn--sm" href="/rankrail/tools/metadata-linter/">Open Tool</a>
             </div>
           </article>
@@ -279,47 +259,18 @@
       </div>
     </section>
 
-    <section class="rr-band" id="pillars" aria-labelledby="rr-pillars-heading">
-      <div class="rr-wrap">
-        <div class="rr-sec-head">
-          <h2 id="rr-pillars-heading"><span class="rr-sec-head__num">02</span>Core Capabilities</h2>
-          <p>Designed around Swiss ticker precision for daily market scans.</p>
-        </div>
-        <div class="rr-pillars">
-          <article class="rr-pillar">
-            <div class="rr-pillar__k">01</div>
-            <h3>3-Channel Global Radar</h3>
-            <p>Follow App Store (175 storefronts), Google Play, and Product Hunt launches side by side without console passwords or login walls.</p>
-          </article>
-          <article class="rr-pillar">
-            <div class="rr-pillar__k">02</div>
-            <h3>2x2 Keyword Opportunity Lab</h3>
-            <p>Score keyword interest and objective difficulty, inspect competing titles, and lint App Store 100-character limits in seconds.</p>
-          </article>
-          <article class="rr-pillar">
-            <div class="rr-pillar__k">03</div>
-            <h3>On-Device Reviews &amp; Milestone Cards</h3>
-            <p>Translate international user reviews locally with Apple Translation and export 16:9 or 1:1 Launch Milestone Ticker Cards.</p>
-          </article>
-          <article class="rr-pillar">
-            <div class="rr-pillar__k">04</div>
-            <h3>Built-In MCP &amp; Live Web Tools</h3>
-            <p>Connect Claude Desktop, Cursor, or Antigravity via rankrail-mcp, or open three browser utilities directly on desktop and mobile.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <section class="rr-band rr-band--surface" id="mcp" aria-labelledby="rr-mcp-heading">
       <div class="rr-wrap">
-        <div class="rr-sec-head">
-          <h2 id="rr-mcp-heading"><span class="rr-sec-head__num">03</span>Native MCP Server for AI Workflows</h2>
+        <div class="rr-sec-head rr-sec-head--row">
+          <div>
+            <h2 id="rr-mcp-heading">Connect Rankrail to your AI assistant</h2>
+          </div>
           <span class="rr-badge rr-badge--accent">rankrail-mcp · Node 22 stdio</span>
         </div>
         <div class="rr-mcp" data-rr-mcp>
           <div>
-            <p style="margin:0 0 12px;color:var(--rr-secondary);">Copy a single JSON snippet on macOS to query live 3-channel charts, keyword difficulty, rank history, global reviews, Product Hunt launches, and local metadata linting from any MCP-compatible assistant.</p>
-            <p class="rr-mono" style="margin:0;font-size:12px;color:var(--rr-muted);">Includes 6 stdio tools: get_charts · analyze_keyword · get_rank_history · get_global_reviews · get_ph_launches · lint_store_metadata</p>
+            <p class="rr-mcp__desc">Paste one setup snippet on macOS to query charts, keyword Popularity and Difficulty, rank history, global reviews, Product Hunt launches, and store text checks via stdio MCP.</p>
+            <div class="rr-mcp__tools" aria-label="Included MCP tools"><span class="rr-mcp__tool-chip">get_charts</span><span class="rr-mcp__tool-chip">analyze_keyword</span><span class="rr-mcp__tool-chip">get_rank_history</span><span class="rr-mcp__tool-chip">get_global_reviews</span><span class="rr-mcp__tool-chip">get_ph_launches</span><span class="rr-mcp__tool-chip">lint_store_metadata</span></div>
           </div>
           <div class="rr-mcp__code-box">
             <div class="rr-mcp__tabs">
@@ -328,7 +279,7 @@
                 <button type="button" class="rr-seg__btn" data-rr-mcp-client="cursor" aria-pressed="false">Cursor</button>
                 <button type="button" class="rr-seg__btn" data-rr-mcp-client="antigravity" aria-pressed="false">Antigravity</button>
               </div>
-              <button type="button" class="rr-btn rr-btn--primary rr-btn--sm" data-rr-mcp-copy data-copied-label="Copied">Copy JSON</button>
+              <button type="button" class="rr-btn rr-btn--primary rr-btn--sm" data-rr-mcp-copy data-copied-label="Copied">Copy Setup</button>
             </div>
             <pre class="rr-code" data-rr-mcp-code></pre>
           </div>
@@ -338,22 +289,31 @@
 
     <section class="rr-band" aria-labelledby="rr-priv-heading">
       <div class="rr-wrap">
-        <div class="rr-sec-head">
-          <h2 id="rr-priv-heading"><span class="rr-sec-head__num">04</span>Privacy &amp; Support</h2>
-          <a class="rr-mono" style="font-size:13px;color:var(--rr-accent);" href="mailto:devluce.studio@gmail.com">devluce.studio@gmail.com</a>
+        <div class="rr-sec-head rr-sec-head--row">
+          <h2 id="rr-priv-heading">Privacy &amp; Support</h2>
+          <a class="rr-mono" style="font-size:13.5px;font-weight:600;color:var(--rr-accent);" href="mailto:devluce.studio@gmail.com">devluce.studio@gmail.com</a>
         </div>
-        <div class="rr-pillars">
-          <article class="rr-pillar">
-            <h3>Privacy Policy</h3>
-            <p style="margin-bottom:12px;">Rankrail 1.0.0 requires no account and includes no ad SDKs or user-tracking frameworks. Watchlists stay local on device; optional APNs push alerts use only an anonymous device ID and push token strictly for alert delivery. Optional Apple Ads credentials stay exclusively in your local Keychain.</p>
-            <a class="rr-btn rr-btn--sm" href="/rankrail/privacy/">Privacy Policy</a>
+        <div class="rr-two-col">
+          <article class="rr-card">
+            <div>
+              <h3>Privacy Policy</h3>
+              <p>Rankrail requires no account and includes zero tracking frameworks. Your apps and keywords stay locally on device; optional push alerts use only an anonymous device ID and push token strictly to deliver alerts.</p>
+            </div>
+            <div>
+              <a class="rr-btn rr-btn--sm" href="/rankrail/privacy/">Privacy Policy</a>
+            </div>
           </article>
-          <article class="rr-pillar">
-            <h3>Support</h3>
-            <p style="margin-bottom:12px;">Need help with watchlist grouping, APNs alerts, macOS MCP setup, or JSON backup restore? Contact DevLuce Studio at devluce.studio@gmail.com.</p>
-            <a class="rr-btn rr-btn--sm" href="/rankrail/support/">Support</a>
+          <article class="rr-card">
+            <div>
+              <h3>Support</h3>
+              <p>Questions about tracking apps, push alerts, macOS MCP setup, or backup files? Email DevLuce Studio at devluce.studio@gmail.com.</p>
+            </div>
+            <div>
+              <a class="rr-btn rr-btn--sm" href="/rankrail/support/">Support</a>
+            </div>
           </article>
         </div>
+        <div class="rr-geo">Rankrail is a native iOS, iPadOS, and macOS app rank and keyword tracker paired with three browser tools and a stdio MCP server (rankrail-mcp). It brings together App Store charts across 175 countries, Google Play Top 50 rankings, and daily Product Hunt launches with local backup and on-device review translation.</div>
       </div>
     </section>
   </main>
@@ -363,14 +323,14 @@
       <div class="v3-footer__grid v3-footer__grid--app">
         <div>
           <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Rankrail · DevLuce Studio</span></div>
-          <p class="v3-footer__tagline">3-channel App Store, Google Play &amp; Product Hunt rank radar and ASO web tools.</p>
+          <p class="v3-footer__tagline">App Store, Google Play, and Product Hunt rank tracker with browser ASO tools.</p>
         </div>
         <div class="v3-footer__inline-links">
           <a href="/">Studio Hub</a>
           <a href="/rankrail/">Rankrail</a>
           <a href="/rankrail/tools/charts/">3-Channel Charts</a>
           <a href="/rankrail/tools/localizations/">39-Country Matrix</a>
-          <a href="/rankrail/tools/metadata-linter/">Metadata Linter</a>
+          <a href="/rankrail/tools/metadata-linter/">Text Check</a>
           <a href="/rankrail/privacy/">Privacy Policy</a>
           <a href="/rankrail/support/">Support</a>
           <a href="mailto:devluce.studio@gmail.com">devluce.studio@gmail.com</a>

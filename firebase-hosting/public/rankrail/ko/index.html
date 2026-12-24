@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Rankrail — App Store·Google Play·Product Hunt 통합 레이더</title>
-  <meta name="description" content="App Store 차트, Google Play 순위, ASO 키워드 사분면, Product Hunt 런치를 네이티브 앱·웹 도구 3종·MCP 서버로 한 번에 추적하세요." />
-  <meta name="theme-color" content="#F6F7F9" />
+  <title>Rankrail — App Store, Google Play, Product Hunt 순위 앱</title>
+  <meta name="description" content="내 앱 순위, 3채널 차트, 키워드 표와 문구 검사까지. iOS, iPadOS, macOS 네이티브 앱과 바로 쓰는 웹 도구 3종을 만나 보세요." />
+  <meta name="theme-color" content="#F5F5F7" />
   <link rel="canonical" href="https://devluce-studio.web.app/rankrail/ko/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/rankrail/" />
   <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/rankrail/ko/" />
@@ -20,8 +20,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="DevLuce Studio" />
-  <meta property="og:title" content="Rankrail — App Store·Google Play·Product Hunt 통합 레이더" />
-  <meta property="og:description" content="App Store 차트, Google Play 순위, ASO 키워드 사분면, Product Hunt 런치를 네이티브 앱·웹 도구 3종·MCP 서버로 한 번에 추적하세요." />
+  <meta property="og:title" content="Rankrail — App Store, Google Play, Product Hunt 순위 앱" />
+  <meta property="og:description" content="내 앱 순위, 3채널 차트, 키워드 표와 문구 검사까지. iOS, iPadOS, macOS 네이티브 앱과 바로 쓰는 웹 도구 3종을 만나 보세요." />
   <meta property="og:url" content="https://devluce-studio.web.app/rankrail/ko/" />
   <meta property="og:locale" content="ko_KR" />
   <meta property="og:locale:alternate" content="en_US" />
@@ -34,12 +34,12 @@
   <meta property="og:image:height" content="630" />
   <meta property="og:image:type" content="image/png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Rankrail — App Store·Google Play·Product Hunt 통합 레이더" />
-  <meta name="twitter:description" content="App Store 차트, Google Play 순위, ASO 키워드 사분면, Product Hunt 런치를 네이티브 앱·웹 도구 3종·MCP 서버로 한 번에 추적하세요." />
+  <meta name="twitter:title" content="Rankrail — App Store, Google Play, Product Hunt 순위 앱" />
+  <meta name="twitter:description" content="내 앱 순위, 3채널 차트, 키워드 표와 문구 검사까지. iOS, iPadOS, macOS 네이티브 앱과 바로 쓰는 웹 도구 3종을 만나 보세요." />
   <meta name="twitter:image" content="https://devluce-studio.web.app/rankrail/og/web-og-1200x630.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Geist+Mono:wght@500;600;700&family=Manrope:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" />
   <link rel="stylesheet" href="/studio-shared.css" />
   <link rel="stylesheet" href="/rankrail/styles.css" />
   <script type="application/ld+json">
@@ -84,7 +84,7 @@
       "publisher": {
         "@id": "https://devluce-studio.web.app/#organization"
       },
-      "description": "Rankrail은 Apple App Store(종합 Top 100·장르 Top 99), Google Play(Top 50), Product Hunt 일간 런치 순위를 단일 공유 캐시 백엔드로 통합 추적하는 iOS·iPadOS·macOS 네이티브 앱, 브라우저 웹 도구 3종 및 stdio MCP 서버(rankrail-mcp) 제품군입니다. 계정 가입, 광고 SDK, 추적 SDK 없이 로컬 JSON 백업과 온디바이스 번역을 제공합니다."
+      "description": "Rankrail은 App Store(175개국), Google Play(Top 50), Product Hunt 일간 런치 순위를 함께 확인하는 iOS, iPadOS, macOS 네이티브 앱과 브라우저 웹 도구 3종, 그리고 stdio MCP 서버(rankrail-mcp)로 이루어져 있어요."
     },
     {
       "@type": "BreadcrumbList",
@@ -109,36 +109,36 @@
 </head>
 <body class="rr-page" data-app-skin="rankrail">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
-  <div class="rr-ticker" aria-label="3-Channel Telemetry Strip">
-    <div class="rr-ticker__inner">
-      <div class="rr-ticker__track">
-        <span class="rr-ticker__item"><span class="rr-dot rr-dot--apple" aria-hidden="true"></span><span>APP STORE</span><span class="rr-ticker__muted">175 COUNTRIES</span><span class="rr-ticker__up">TOP 100 / GENRE 99</span></span>
-        <span class="rr-ticker__item"><span class="rr-dot rr-dot--play" aria-hidden="true"></span><span>GOOGLE PLAY</span><span class="rr-ticker__muted">REGIONAL CHARTS</span><span class="rr-ticker__up">TOP 50</span></span>
-        <span class="rr-ticker__item"><span class="rr-dot rr-dot--ph" aria-hidden="true"></span><span>PRODUCT HUNT</span><span class="rr-ticker__muted">DAILY LAUNCHES</span><span class="rr-ticker__hot">STEALTH 00–04 PT</span></span>
-      </div>
-      <span class="rr-ticker__muted">ZERO LOGIN · LOCAL BACKUP · MCP STDIO</span>
-    </div>
-  </div>
   <header class="rr-header">
     <div class="rr-wrap rr-header__inner">
-      <div class="rr-crumb">
+      <div class="rr-brand-group">
         <a class="rr-crumb__hub" href="/ko/">
-          <svg class="v3-brand__svg" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
+          <svg class="v3-brand__svg" width="18" height="18" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>
           <span>DevLuce</span>
         </a>
         <span class="rr-crumb__sep" aria-hidden="true">/</span>
-        <a class="rr-crumb__app" href="/rankrail/ko/">
-          <img class="rr-crumb__icon" src="/assets/icons/rankrail-192.png" alt="Rankrail icon" width="192" height="192" />
-          <span>Rankrail</span>
+        <a class="rr-brand" href="/rankrail/ko/">
+          <img class="rr-brand__icon" src="/assets/icons/rankrail-192.png" alt="Rankrail icon" width="192" height="192" />
+          <span class="rr-brand__name">Rankrail</span>
         </a>
       </div>
-      <nav class="rr-nav" aria-label="Rankrail navigation">
-        <a class="rr-nav__link" href="#workbench-tool">웹 도구</a>
-        <a class="rr-nav__link rr-nav__link--desktop" href="#pillars">핵심 기능</a>
-        <a class="rr-nav__link rr-nav__link--desktop" href="#mcp">MCP</a>
-        <a class="rr-nav__link rr-nav__link--desktop" href="/rankrail/ko/support/">지원</a>
-        <button type="button" class="rr-theme-btn" data-rr-theme-toggle aria-pressed="false" aria-label="Toggle Blueprint Terminal dark theme">TERMINAL</button>
-      </nav>
+      <div class="rr-header__right">
+        <nav class="rr-nav" aria-label="Rankrail navigation">
+          <a class="rr-nav__link" href="#app-showcase">앱 화면</a>
+          <a class="rr-nav__link" href="#workbench-tool">웹 도구</a>
+          <a class="rr-nav__link" href="#mcp">MCP</a>
+          <a class="rr-nav__link" href="/rankrail/ko/support/">고객지원</a>
+        </nav>
+        <div class="rr-lang-nav" data-lang-switcher aria-label="언어 전환">
+          <a class="rr-lang-nav__item" href="/rankrail/" hreflang="en" lang="en" data-lang-choice="en">EN</a>
+          <span class="rr-lang-nav__item" aria-current="page">KO</span>
+          <a class="rr-lang-nav__item" href="/rankrail/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">JA</a>
+          <a class="rr-lang-nav__item" href="/rankrail/es/" hreflang="es" lang="es" data-lang-choice="es">ES</a>
+          <a class="rr-lang-nav__item" href="/rankrail/de/" hreflang="de" lang="de" data-lang-choice="de">DE</a>
+          <a class="rr-lang-nav__item" href="/rankrail/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁</a>
+        </div>
+        <button type="button" class="rr-theme-btn" data-rr-theme-toggle data-label-dark="다크" data-label-light="라이트" aria-pressed="false" aria-label="Toggle color theme">다크</button>
+      </div>
     </div>
   </header>
 
@@ -146,132 +146,112 @@
     <section class="rr-hero" aria-labelledby="rr-h1">
       <div class="rr-wrap rr-hero__grid">
         <div>
-          <div class="rr-eyebrow">
-            <span class="rr-dot rr-dot--apple" aria-hidden="true"></span>
-            <span class="rr-dot rr-dot--play" aria-hidden="true"></span>
-            <span class="rr-dot rr-dot--ph" aria-hidden="true"></span>
-            <span>3채널 인디 그로스 터미널</span>
-          </div>
-          <h1 id="rr-h1">App Store·Google Play·Product Hunt를 하나의 레일에</h1>
-          <p class="rr-hero__sub">175개국 글로벌 차트, 2x2 키워드 기회 사분면, 온디바이스 리뷰 번역, 그리고 AI 에이전트용 내장 MCP 서버까지 계정 없이 바로 시작하세요.</p>
+          <h1 id="rr-h1">내 앱의 스토어 순위를 매일 차분하게 확인해요.</h1>
+          <p class="rr-hero__sub">App Store, Google Play, Product Hunt를 앱, 차트, 설정 3개 탭으로 정리했어요. 키워드 표, 문구 검사, 다국가 리뷰 번역과 브라우저 웹 도구 3종을 로그인 없이 바로 쓸 수 있어요.</p>
           <div class="rr-cta-row">
-            <a class="rr-btn rr-btn--primary" href="#workbench-tool">웹 도구 3종 바로 열기</a>
-            <a class="rr-btn" href="/rankrail/ko/tools/charts/">3채널 차트</a>
+            <a class="rr-btn rr-btn--primary" href="#workbench-tool">웹 도구 바로 열기</a>
             <a class="rr-btn" href="#mcp">MCP 설정</a>
           </div>
-          <div class="rr-release-strip" role="note">
-            <strong>APPLE UNIVERSAL 출시 준비</strong>
-            <span>iOS 17+ · iPadOS 17+ · macOS 14+ 네이티브 앱 출시를 준비 중입니다. 3종 브라우저 웹 도구는 로그인 없이 지금 즉시 사용할 수 있습니다.</span>
+          <div class="rr-channel-pills" aria-label="Supported channels">
+            <span class="rr-channel-pill rr-channel-pill--apple"><span class="rr-dot rr-dot--apple" aria-hidden="true"></span>App Store</span>
+            <span class="rr-channel-pill rr-channel-pill--play"><span class="rr-dot rr-dot--play" aria-hidden="true"></span>Google Play</span>
+            <span class="rr-channel-pill rr-channel-pill--ph"><span class="rr-dot rr-dot--ph" aria-hidden="true"></span>Product Hunt</span>
+          </div>
+          <div class="rr-release-note" role="note">
+            <span class="rr-release-note__dot" aria-hidden="true"></span>
+            <span>iOS 17+, iPadOS 17+, macOS 14+ 네이티브 앱은 TestFlight 테스트와 출시 준비 중이에요. 브라우저 웹 도구 3종은 로그인 없이 지금 바로 쓸 수 있어요.</span>
           </div>
         </div>
 
-        <aside class="rr-terminal" aria-label="3채널 라이브 티커 프리뷰">
-          <div class="rr-terminal__bar">
-            <span class="rr-terminal__brand">
-              <img src="/rankrail/assets/splash-mark-512.png" alt="Rankrail rail mark" width="512" height="512" />
-              <span>3채널 라이브 티커 프리뷰</span>
-            </span>
-            <span class="rr-ticker__up">LIVE RAIL</span>
+        <div class="rr-stage">
+          <div class="rr-stage__mac">
+            <img src="/rankrail/assets/screens/macos-3col.webp" alt="Rankrail macOS 3단 화면 — 내 앱 목록과 키워드 표" width="1220" height="780" decoding="async" />
           </div>
-          <table class="rr-terminal__table">
-            <thead>
-              <tr>
-                <th>앱 / 런치</th>
-                <th>채널</th>
-                <th class="rr-terminal__num">순위</th>
-                <th class="rr-terminal__num">24H</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Productivity · US</strong><div class="rr-app-cell__dev">App Store Top 100</div></td>
-                <td><span class="rr-dot rr-dot--apple" title="App Store"></span></td>
-                <td class="rr-terminal__num">#14</td>
-                <td class="rr-terminal__num"><span class="rr-delta rr-delta--up">+18▲</span></td>
-              </tr>
-              <tr>
-                <td><strong>Utilities · KR</strong><div class="rr-app-cell__dev">Google Play Top 50</div></td>
-                <td><span class="rr-dot rr-dot--play" title="Google Play"></span></td>
-                <td class="rr-terminal__num">#09</td>
-                <td class="rr-terminal__num"><span class="rr-delta rr-delta--up">+11▲</span></td>
-              </tr>
-              <tr>
-                <td><strong>Daily Launch · Global</strong><div class="rr-app-cell__dev">Product Hunt Board</div></td>
-                <td><span class="rr-dot rr-dot--ph" title="Product Hunt"></span></td>
-                <td class="rr-terminal__num">#02</td>
-                <td class="rr-terminal__num"><span class="rr-delta rr-delta--new">418▲</span></td>
-              </tr>
-              <tr>
-                <td><strong>Keyword Quadrant · JP</strong><div class="rr-app-cell__dev">INT 74 · DIF 28</div></td>
-                <td><span class="rr-dot rr-dot--apple" title="App Store"></span></td>
-                <td class="rr-terminal__num">SW</td>
-                <td class="rr-terminal__num"><span class="rr-delta rr-delta--up">OPP 82</span></td>
-              </tr>
-            </tbody>
-          </table>
-          <div class="rr-terminal__foot">
-            <span>175개국 APP STORE · PLAY TOP 50 · PH 4H 스텔스 대응</span>
-            <span>com.devluce.rankrail</span>
+          <div class="rr-stage__phone">
+            <img src="/rankrail/assets/screens/apps-ko.webp" alt="Rankrail iOS 내 앱 목록 화면" width="540" height="1169" decoding="async" />
           </div>
-        </aside>
-      </div>
-    </section>
-
-    <section class="rr-band" aria-label="제품 개요">
-      <div class="rr-wrap">
-        <div class="rr-geo">
-          <span class="rr-geo__label">제품 개요</span>
-          Rankrail은 Apple App Store(종합 Top 100·장르 Top 99), Google Play(Top 50), Product Hunt 일간 런치 순위를 단일 공유 캐시 백엔드로 통합 추적하는 iOS·iPadOS·macOS 네이티브 앱, 브라우저 웹 도구 3종 및 stdio MCP 서버(rankrail-mcp) 제품군입니다. 계정 가입, 광고 SDK, 추적 SDK 없이 로컬 JSON 백업과 온디바이스 번역을 제공합니다.
         </div>
       </div>
     </section>
 
-    <section class="rr-band rr-band--surface" id="workbench-tool" aria-labelledby="rr-tools-heading">
+    <section class="rr-band rr-band--surface" id="app-showcase" aria-labelledby="rr-showcase-heading">
       <div class="rr-wrap">
         <div class="rr-sec-head">
-          <h2 id="rr-tools-heading"><span class="rr-sec-head__num">01</span>브라우저 라이브 웹 도구 3종</h2>
-          <p>3채널 차트 탐색, App Store 39개국 교차 색인 표, 양대 스토어 메타데이터 린터를 브라우저에서 즉시 실행하세요.</p>
+          <h2 id="rr-showcase-heading">iPhone은 3개 탭, Mac은 3단 구성</h2>
+          <p>복잡한 용어와 꾸밈을 덜어내고 앱, 차트, 설정에 꼭 필요한 정보만 담았어요.</p>
+        </div>
+        <div class="rr-showcase-grid">
+          <article class="rr-showcase-card">
+            <div class="rr-showcase-card__copy">
+              <span class="rr-showcase-card__pill">앱 &amp; 순위</span>
+              <h3>국가별 순위와 추이 그래프</h3>
+              <p>내 앱을 등록해 두면 매일의 순위 변화와 국가별 차트 현황을 한눈에 볼 수 있어요. 스토어 계정 로그인은 필요 없어요.</p>
+            </div>
+            <div class="rr-showcase-card__frame">
+              <img src="/rankrail/assets/screens/detail-ranks-ko.webp" alt="Rankrail 순위 상세 화면 — 국가별 순위와 추이 그래프" width="540" height="1169" loading="lazy" decoding="async" />
+            </div>
+          </article>
+          <article class="rr-showcase-card">
+            <div class="rr-showcase-card__copy">
+              <span class="rr-showcase-card__pill">키워드 표 &amp; 문구 검사</span>
+              <h3>인기, 난이도 비교부터 문구 검사까지</h3>
+              <p>키워드를 순위순, 인기순, 쉬운순으로 정렬하고 키워드 지도에서 골라 바로 문구 검사에 담을 수 있어요.</p>
+            </div>
+            <div class="rr-showcase-card__frame">
+              <img src="/rankrail/assets/screens/detail-keywords-ko.webp" alt="Rankrail 키워드 표 화면 — 순위, 인기, 난이도 막대" width="540" height="1169" loading="lazy" decoding="async" />
+            </div>
+          </article>
+          <article class="rr-showcase-card">
+            <div class="rr-showcase-card__copy">
+              <span class="rr-showcase-card__pill">차트 &amp; 리뷰</span>
+              <h3>3채널 차트와 기기 내 리뷰 번역</h3>
+              <p>App Store, Google Play, Product Hunt 차트를 나란히 둘러보고 해외 리뷰도 기기 안에서 바로 번역해 읽어요.</p>
+            </div>
+            <div class="rr-showcase-card__frame">
+              <img src="/rankrail/assets/screens/charts-ph-en.webp" alt="Rankrail 차트 화면 — Product Hunt 오늘의 런치 목록" width="540" height="1169" loading="lazy" decoding="async" />
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="rr-band" id="workbench-tool" aria-labelledby="rr-tools-heading">
+      <div class="rr-wrap">
+        <div class="rr-sec-head">
+          <h2 id="rr-tools-heading">지금 바로 쓰는 브라우저 웹 도구 3종</h2>
+          <p>앱 설치나 로그인 없이도 3채널 차트, 39개국 교차 색인, 스토어 문구 검사를 브라우저에서 바로 실행할 수 있어요.</p>
         </div>
         <div class="rr-tools-grid">
           <article class="rr-tool-card">
             <div>
-              <div class="rr-tool-card__top">
-                <span class="rr-tool-card__idx">TOOL 01</span>
-                <span class="rr-badge">LIVE RSS + API</span>
-              </div>
-              <h3>3채널 글로벌 차트 &amp; 런치 탐색기</h3>
-              <p>로그인 없이 App Store 실시간 공개 RSS 차트, Google Play Top 50, Product Hunt 일간 런치 순위를 국가·카테고리별로 탐색하고 커스텀 Rankrail API 엔드포인트를 연결할 수 있습니다.</p>
+              <div class="rr-tool-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></div>
+              <h3>3채널 차트 탐색기</h3>
+              <p>로그인 없이 App Store 실시간 차트, Google Play Top 50, Product Hunt 오늘의 런치를 국가와 카테고리별로 바로 찾아볼 수 있어요.</p>
             </div>
             <div class="rr-tool-card__foot">
-              <span class="rr-mono" style="font-size:11.5px;color:var(--rr-muted);">/rankrail/ko/tools/charts/</span>
+              <span class="rr-badge">Live RSS + API</span>
               <a class="rr-btn rr-btn--primary rr-btn--sm" href="/rankrail/ko/tools/charts/">도구 열기</a>
             </div>
           </article>
           <article class="rr-tool-card">
             <div>
-              <div class="rr-tool-card__top">
-                <span class="rr-tool-card__idx">TOOL 02</span>
-                <span class="rr-badge">0B STATIC JS</span>
-              </div>
-              <h3>App Store 39개국 교차 색인 매트릭스 체커</h3>
-              <p>39개국 중 원하는 국가를 선택하거나 로캘 역방향 조회를 실행하면 App Store가 함께 색인하는 추가 로캘과 총 키워드 글자 슬롯(예: 미국 최대 1,000자)을 즉시 계산합니다.</p>
+              <div class="rr-tool-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+              <h3>39개국 교차 색인 매트릭스</h3>
+              <p>39개국 중 원하는 국가를 고르거나 로캘을 역방향으로 조회하면 함께 색인되는 언어와 총 키워드 글자 슬롯을 바로 계산해 줘요.</p>
             </div>
             <div class="rr-tool-card__foot">
-              <span class="rr-mono" style="font-size:11.5px;color:var(--rr-muted);">/rankrail/ko/tools/localizations/</span>
+              <span class="rr-badge">39 Storefronts</span>
               <a class="rr-btn rr-btn--primary rr-btn--sm" href="/rankrail/ko/tools/localizations/">도구 열기</a>
             </div>
           </article>
           <article class="rr-tool-card">
             <div>
-              <div class="rr-tool-card__top">
-                <span class="rr-tool-card__idx">TOOL 03</span>
-                <span class="rr-badge">0B STATIC JS</span>
-              </div>
-              <h3>양대 스토어 6개 로캘 메타데이터 린터</h3>
-              <p>App Store(제목 30·부제 30·프로모션 170·키워드 100자·설명 4,000자)와 Google Play(30·80·4,000자) 글자 수를 실시간 점검하고, 중복 단어 하이라이트·금지어 탐지·1클릭 키워드 정리를 브라우저 로컬에서 수행합니다.</p>
+              <div class="rr-tool-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+              <h3>양대 스토어 문구 검사</h3>
+              <p>App Store(30, 30, 170, 100자, 4000자)와 Google Play(30, 80, 4000자) 글자 수를 확인하고 중복 단어와 주의할 표현을 한 번에 정리해요.</p>
             </div>
             <div class="rr-tool-card__foot">
-              <span class="rr-mono" style="font-size:11.5px;color:var(--rr-muted);">/rankrail/ko/tools/metadata-linter/</span>
+              <span class="rr-badge">Local Check</span>
               <a class="rr-btn rr-btn--primary rr-btn--sm" href="/rankrail/ko/tools/metadata-linter/">도구 열기</a>
             </div>
           </article>
@@ -279,47 +259,18 @@
       </div>
     </section>
 
-    <section class="rr-band" id="pillars" aria-labelledby="rr-pillars-heading">
-      <div class="rr-wrap">
-        <div class="rr-sec-head">
-          <h2 id="rr-pillars-heading"><span class="rr-sec-head__num">02</span>핵심 기능 4축</h2>
-          <p>스위스 마켓 티커 정밀도로 매일의 순위·키워드·런치를 한눈에 스캔합니다.</p>
-        </div>
-        <div class="rr-pillars">
-          <article class="rr-pillar">
-            <div class="rr-pillar__k">01</div>
-            <h3>3채널 글로벌 차트 레이더</h3>
-            <p>스토어 콘솔 비밀번호나 로그인 없이 App Store 175개국, Google Play, Product Hunt 순위를 나란히 추적합니다.</p>
-          </article>
-          <article class="rr-pillar">
-            <div class="rr-pillar__k">02</div>
-            <h3>2x2 키워드 기회 사분면</h3>
-            <p>키워드 관심도와 객관적 난이도를 시각화하고, 상위 10개 경쟁 앱과 App Store 100자 한도를 즉시 점검합니다.</p>
-          </article>
-          <article class="rr-pillar">
-            <div class="rr-pillar__k">03</div>
-            <h3>온디바이스 리뷰 &amp; 마일스톤 카드</h3>
-            <p>Apple Translation으로 다국가 리뷰를 기기 내에서 번역하고 16:9 · 1:1 런치 마일스톤 카드를 생성합니다.</p>
-          </article>
-          <article class="rr-pillar">
-            <div class="rr-pillar__k">04</div>
-            <h3>내장 MCP &amp; 라이브 웹 도구 3종</h3>
-            <p>rankrail-mcp로 Claude Desktop·Cursor·Antigravity에 바로 연결하고, 브라우저에서 차트·교차 색인·린터를 즉시 실행합니다.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <section class="rr-band rr-band--surface" id="mcp" aria-labelledby="rr-mcp-heading">
       <div class="rr-wrap">
-        <div class="rr-sec-head">
-          <h2 id="rr-mcp-heading"><span class="rr-sec-head__num">03</span>AI 에이전트를 위한 내장 MCP 서버</h2>
+        <div class="rr-sec-head rr-sec-head--row">
+          <div>
+            <h2 id="rr-mcp-heading">AI 어시스턴트와 MCP로 연결해요</h2>
+          </div>
           <span class="rr-badge rr-badge--accent">rankrail-mcp · Node 22 stdio</span>
         </div>
         <div class="rr-mcp" data-rr-mcp>
           <div>
-            <p style="margin:0 0 12px;color:var(--rr-secondary);">macOS에서 설정 JSON을 한 번만 복사하면 3채널 차트, 키워드 난이도, 순위 히스토리, 글로벌 리뷰, Product Hunt 런치, 로컬 메타데이터 린터를 AI 어시스턴트에서 직접 호출할 수 있습니다.</p>
-            <p class="rr-mono" style="margin:0;font-size:12px;color:var(--rr-muted);">6종 stdio 도구 제공: get_charts · analyze_keyword · get_rank_history · get_global_reviews · get_ph_launches · lint_store_metadata</p>
+            <p class="rr-mcp__desc">macOS에서 설정을 한 번만 복사해 붙여 넣으면 Claude Desktop, Cursor, Antigravity에서 차트, 키워드 인기와 난이도, 순위 기록, 리뷰, 문구 검사를 바로 불러올 수 있어요.</p>
+            <div class="rr-mcp__tools" aria-label="Included MCP tools"><span class="rr-mcp__tool-chip">get_charts</span><span class="rr-mcp__tool-chip">analyze_keyword</span><span class="rr-mcp__tool-chip">get_rank_history</span><span class="rr-mcp__tool-chip">get_global_reviews</span><span class="rr-mcp__tool-chip">get_ph_launches</span><span class="rr-mcp__tool-chip">lint_store_metadata</span></div>
           </div>
           <div class="rr-mcp__code-box">
             <div class="rr-mcp__tabs">
@@ -328,7 +279,7 @@
                 <button type="button" class="rr-seg__btn" data-rr-mcp-client="cursor" aria-pressed="false">Cursor</button>
                 <button type="button" class="rr-seg__btn" data-rr-mcp-client="antigravity" aria-pressed="false">Antigravity</button>
               </div>
-              <button type="button" class="rr-btn rr-btn--primary rr-btn--sm" data-rr-mcp-copy data-copied-label="복사됨">JSON 복사</button>
+              <button type="button" class="rr-btn rr-btn--primary rr-btn--sm" data-rr-mcp-copy data-copied-label="복사했어요">설정 복사</button>
             </div>
             <pre class="rr-code" data-rr-mcp-code></pre>
           </div>
@@ -338,22 +289,31 @@
 
     <section class="rr-band" aria-labelledby="rr-priv-heading">
       <div class="rr-wrap">
-        <div class="rr-sec-head">
-          <h2 id="rr-priv-heading"><span class="rr-sec-head__num">04</span>프라이버시 &amp; 지원</h2>
-          <a class="rr-mono" style="font-size:13px;color:var(--rr-accent);" href="mailto:devluce.studio@gmail.com">devluce.studio@gmail.com</a>
+        <div class="rr-sec-head rr-sec-head--row">
+          <h2 id="rr-priv-heading">개인정보와 고객지원</h2>
+          <a class="rr-mono" style="font-size:13.5px;font-weight:600;color:var(--rr-accent);" href="mailto:devluce.studio@gmail.com">devluce.studio@gmail.com</a>
         </div>
-        <div class="rr-pillars">
-          <article class="rr-pillar">
-            <h3>개인정보처리방침</h3>
-            <p style="margin-bottom:12px;">Rankrail 1.0.0은 계정 가입, 광고 네트워크, 추적 SDK를 포함하지 않습니다. 워치리스트는 기기 로컬에 저장되며, 알림 Opt-In 시에만 앱 기능 제공(순위 알림 발송) 목적으로 익명 기기 UUID와 APNs 토큰을 처리합니다. 선택적 Apple Ads 자격증명은 로컬 Keychain에만 보관됩니다.</p>
-            <a class="rr-btn rr-btn--sm" href="/rankrail/ko/privacy/">개인정보처리방침</a>
+        <div class="rr-two-col">
+          <article class="rr-card">
+            <div>
+              <h3>개인정보처리방침</h3>
+              <p>Rankrail은 계정 가입과 사용자 추적 없이 동작해요. 앱 목록과 키워드는 기기 안에 저장되고, 푸시 알림을 켠 경우에만 알림 전달을 위해 익명 기기 ID와 토큰을 사용해요.</p>
+            </div>
+            <div>
+              <a class="rr-btn rr-btn--sm" href="/rankrail/ko/privacy/">개인정보처리방침</a>
+            </div>
           </article>
-          <article class="rr-pillar">
-            <h3>고객지원</h3>
-            <p style="margin-bottom:12px;">워치리스트 그룹화, APNs 순위 알림, macOS MCP 연결, JSON 백업 복원 관련 문의는 devluce.studio@gmail.com으로 보내 주세요.</p>
-            <a class="rr-btn rr-btn--sm" href="/rankrail/ko/support/">고객지원</a>
+          <article class="rr-card">
+            <div>
+              <h3>고객지원</h3>
+              <p>앱 추적, 순위 알림, macOS MCP 연결이나 백업 복원이 궁금하다면 devluce.studio@gmail.com으로 편하게 보내 주세요.</p>
+            </div>
+            <div>
+              <a class="rr-btn rr-btn--sm" href="/rankrail/ko/support/">고객지원</a>
+            </div>
           </article>
         </div>
+        <div class="rr-geo">Rankrail은 App Store(175개국), Google Play(Top 50), Product Hunt 일간 런치 순위를 함께 확인하는 iOS, iPadOS, macOS 네이티브 앱과 브라우저 웹 도구 3종, 그리고 stdio MCP 서버(rankrail-mcp)로 이루어져 있어요.</div>
       </div>
     </section>
   </main>
@@ -363,14 +323,14 @@
       <div class="v3-footer__grid v3-footer__grid--app">
         <div>
           <div class="v3-footer__brand"><svg class="v3-footer__mark" width="20" height="20" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg><span>Rankrail · DevLuce Studio</span></div>
-          <p class="v3-footer__tagline">App Store·Google Play·Product Hunt 3채널 순위 레이더 및 ASO 웹 도구.</p>
+          <p class="v3-footer__tagline">App Store, Google Play, Product Hunt 순위 추적 앱과 브라우저 웹 도구.</p>
         </div>
         <div class="v3-footer__inline-links">
           <a href="/ko/">스튜디오 허브</a>
           <a href="/rankrail/ko/">Rankrail</a>
           <a href="/rankrail/ko/tools/charts/">3채널 차트</a>
           <a href="/rankrail/ko/tools/localizations/">39개국 교차 색인</a>
-          <a href="/rankrail/ko/tools/metadata-linter/">메타데이터 린터</a>
+          <a href="/rankrail/ko/tools/metadata-linter/">문구 검사</a>
           <a href="/rankrail/ko/privacy/">개인정보처리방침</a>
           <a href="/rankrail/ko/support/">고객지원</a>
           <a href="mailto:devluce.studio@gmail.com">devluce.studio@gmail.com</a>
