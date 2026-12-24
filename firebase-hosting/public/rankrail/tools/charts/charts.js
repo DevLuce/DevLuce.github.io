@@ -21,7 +21,7 @@
       category: "Category",
       listType: "Chart List",
       search: "Filter apps or developers",
-      searchPh: "Search title, developer, or ID...",
+      searchPh: "Search app or developer",
       refresh: "Refresh",
       apiToggle: "API Endpoint",
       apiLabel: "Custom Rankrail Backend URL (optional)",
@@ -72,7 +72,7 @@
       category: "카테고리",
       listType: "차트 유형",
       search: "앱 또는 개발사 검색",
-      searchPh: "앱 이름, 개발사, ID 검색...",
+      searchPh: "앱, 개발사, ID 검색",
       refresh: "새로고침",
       apiToggle: "API 연결",
       apiLabel: "Rankrail 백엔드 API 주소 (선택)",
@@ -123,7 +123,7 @@
       category: "カテゴリ",
       listType: "チャート種別",
       search: "アプリ・開発者を絞り込み",
-      searchPh: "アプリ名・開発者・IDを検索...",
+      searchPh: "アプリ・開発者を検索",
       refresh: "更新",
       apiToggle: "API設定",
       apiLabel: "カスタムRankrail API URL（任意）",
@@ -174,7 +174,7 @@
       category: "Categoría",
       listType: "Lista",
       search: "Filtrar apps o desarrolladores",
-      searchPh: "Buscar nombre, desarrollador o ID...",
+      searchPh: "Buscar app o desarrollador",
       refresh: "Actualizar",
       apiToggle: "Endpoint API",
       apiLabel: "URL de backend Rankrail (opcional)",
@@ -225,7 +225,7 @@
       category: "Kategorie",
       listType: "Chart-Liste",
       search: "Apps oder Entwickler filtern",
-      searchPh: "Titel, Entwickler oder ID suchen...",
+      searchPh: "App oder Entwickler suchen",
       refresh: "Neu laden",
       apiToggle: "API-Endpunkt",
       apiLabel: "Eigene Rankrail-Backend-URL (optional)",
@@ -276,7 +276,7 @@
       category: "分類",
       listType: "榜單類型",
       search: "篩選應用或開發者",
-      searchPh: "搜尋名稱、開發者或 ID...",
+      searchPh: "搜尋應用或開發者",
       refresh: "重新整理",
       apiToggle: "API 端點",
       apiLabel: "自訂 Rankrail 後端網址（選填）",
@@ -423,10 +423,12 @@
     return node;
   }
 
-  function createSparkSvg(points, color, invertRank) {
+  function createSparkSvg(points, color, invertRank, wide) {
     var ns = "http://www.w3.org/2000/svg";
-    var w = 68;
-    var h = 24;
+    var w = wide ? 240 : 68;
+    var h = wide ? 56 : 24;
+    var padX = wide ? 6 : 2;
+    var padY = wide ? 8 : 3;
     var svg = document.createElementNS(ns, "svg");
     svg.setAttribute("width", String(w));
     svg.setAttribute("height", String(h));
@@ -438,20 +440,32 @@
     var max = Math.max.apply(null, points);
     var span = max - min || 1;
     var coords = [];
+    var lastX = padX;
+    var lastY = h / 2;
     for (var i = 0; i < points.length; i++) {
-      var x = 2 + (i / (points.length - 1)) * (w - 4);
+      var x = padX + (i / (points.length - 1)) * (w - padX * 2);
       var norm = (points[i] - min) / span;
-      var y = invertRank ? 3 + norm * (h - 6) : h - 3 - norm * (h - 6);
+      var y = invertRank ? padY + norm * (h - padY * 2) : h - padY - norm * (h - padY * 2);
       coords.push(x.toFixed(1) + "," + y.toFixed(1));
+      lastX = x;
+      lastY = y;
     }
     var poly = document.createElementNS(ns, "polyline");
     poly.setAttribute("fill", "none");
     poly.setAttribute("stroke", color);
-    poly.setAttribute("stroke-width", "1.75");
+    poly.setAttribute("stroke-width", wide ? "2.25" : "1.75");
     poly.setAttribute("stroke-linecap", "round");
     poly.setAttribute("stroke-linejoin", "round");
     poly.setAttribute("points", coords.join(" "));
     svg.appendChild(poly);
+    if (wide) {
+      var dot = document.createElementNS(ns, "circle");
+      dot.setAttribute("cx", lastX.toFixed(1));
+      dot.setAttribute("cy", lastY.toFixed(1));
+      dot.setAttribute("r", "3.5");
+      dot.setAttribute("fill", color);
+      svg.appendChild(dot);
+    }
     return svg;
   }
 
@@ -1051,9 +1065,9 @@
       inspectorBody.push(el("h3", { style: "margin:0 0 4px;font-family:var(--rr-font-display);font-size:19px;", text: selected.name }));
       inspectorBody.push(el("p", { style: "margin:0 0 14px;color:var(--rr-secondary);font-size:13.5px;", text: selected.dev }));
       inspectorBody.push(
-        el("div", { style: "padding:12px;border:1px solid var(--rr-grid);background:var(--rr-bg);margin-bottom:14px;" }, [
+        el("div", { class: "rr-inspector-trend" }, [
           el("div", { class: "rr-label", style: "margin-bottom:8px;", text: T.colTrend }),
-          createSparkSvg(selected.spark, channelColor(), state.channel !== "producthunt"),
+          createSparkSvg(selected.spark, channelColor(), state.channel !== "producthunt", true),
         ])
       );
 
