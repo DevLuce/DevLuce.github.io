@@ -89,14 +89,14 @@
   <main id="main">
     <div class="rr-wrap rr-wrap--prose" style="padding-bottom:56px;">
       <div class="rr-doc-head">
-        <span class="rr-badge">Effective December 24, 2026 · Version 1.0.0</span>
+        <span class="rr-badge">Effective December 26, 2026 · Version 1.0.0</span>
         <h1>Rankrail Privacy Policy</h1>
         <p style="margin:0;color:var(--rr-secondary);">Built without user accounts or tracking frameworks. This policy clearly separates local-only data from optional alert delivery.</p>
       </div>
 
       <section class="rr-doc-section">
-        <h2>1. No Accounts and Zero Tracking</h2>
-        <p>Rankrail (<code>com.devluce.rankrail</code>) does not require registration, login, or store console passwords. The app and web tools include zero IDFA or App Tracking Transparency (ATT) tracking and zero cross-app profiling.</p>
+        <h2>1. No Accounts, Zero Ads, and Zero Tracking</h2>
+        <p>Rankrail (<code>com.devluce.rankrail</code>) does not require registration, login, or store console passwords. The app and web tools include zero third-party advertising SDKs, zero IDFA or App Tracking Transparency (ATT) cross-app tracking, and zero cross-app profiling.</p>
       </section>
 
       <section class="rr-doc-section">
@@ -109,8 +109,8 @@
       </section>
 
       <section class="rr-doc-section">
-        <h2>3. Public Cache Queries &amp; Optional Push Alerts</h2>
-        <p>Public chart and keyword lookups use a shared cache API. Only if you explicitly opt into push alerts does Rankrail handle device notification tokens strictly for <strong>App Functionality</strong>:</p>
+        <h2>3. Anonymous Cloudflare Workers Cache API &amp; Optional Push Alerts</h2>
+        <p>Public chart and keyword lookups use an anonymous Cloudflare Workers cache API (<code>rankrail-api.aevobrain.workers.dev</code>) with no account or personal profile attached. Only if you explicitly opt into push alerts does Rankrail handle device notification tokens strictly for <strong>App Functionality</strong>:</p>
         <div class="rr-doc-table-wrap">
           <table class="rr-doc-table">
             <thead>
@@ -124,7 +124,7 @@
               <tr>
                 <td>Public chart / keyword query parameters</td>
                 <td>When browsing charts or checking a keyword</td>
-                <td>Returns shared public store rankings; not linked to personal identity.</td>
+                <td>Returns shared public store rankings via anonymous Cloudflare Workers cache; not linked to personal identity.</td>
               </tr>
               <tr>
                 <td>Anonymous device UUID &amp; APNs push token</td>
@@ -137,7 +137,12 @@
       </section>
 
       <section class="rr-doc-section">
-        <h2>4. Your Controls &amp; Contact</h2>
+        <h2>4. In-App Purchases via Apple StoreKit 2</h2>
+        <p>Optional Rankrail upgrades and subscriptions are processed directly by Apple via <strong>StoreKit 2</strong>. DevLuce Studio never receives your payment card, billing address, or Apple Account credentials. Purchase verification and restoration run directly through Apple on-device APIs with zero third-party billing or advertising SDKs.</p>
+      </section>
+
+      <section class="rr-doc-section">
+        <h2>5. Your Controls &amp; Contact</h2>
         <p>You can clear local data or disable push alerts anytime inside Rankrail Settings. For privacy questions or deletion requests, email <a href="mailto:devluce.studio@gmail.com">devluce.studio@gmail.com</a>.</p>
       </section>
     </div>

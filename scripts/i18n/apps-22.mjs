@@ -31,8 +31,8 @@ import {
 const SUPPORT_EMAIL = "devluce.studio@gmail.com";
 const OG_IMAGE = `${SITE_ORIGIN}/rankrail/og/web-og-1200x630.png`;
 const RANKRAIL_API_BASE = "https://rankrail-api.aevobrain.workers.dev";
-const EFFECTIVE_DATE_EN = "December 24, 2026";
-const EFFECTIVE_DATE_KO = "2026년 12월 24일";
+const EFFECTIVE_DATE_EN = "December 26, 2026";
+const EFFECTIVE_DATE_KO = "2026년 12월 26일";
 
 export const RANKRAIL_TOOLS = ["charts", "localizations", "metadata-linter"];
 
@@ -996,8 +996,8 @@ export function renderRankrailPolicy(section, langKey) {
       </div>
 
       <section class="rr-doc-section">
-        <h2>1. No Accounts and Zero Tracking</h2>
-        <p>Rankrail (<code>com.devluce.rankrail</code>) does not require registration, login, or store console passwords. The app and web tools include zero IDFA or App Tracking Transparency (ATT) tracking and zero cross-app profiling.</p>
+        <h2>1. No Accounts, Zero Ads, and Zero Tracking</h2>
+        <p>Rankrail (<code>com.devluce.rankrail</code>) does not require registration, login, or store console passwords. The app and web tools include zero third-party advertising SDKs, zero IDFA or App Tracking Transparency (ATT) cross-app tracking, and zero cross-app profiling.</p>
       </section>
 
       <section class="rr-doc-section">
@@ -1010,8 +1010,8 @@ export function renderRankrailPolicy(section, langKey) {
       </section>
 
       <section class="rr-doc-section">
-        <h2>3. Public Cache Queries &amp; Optional Push Alerts</h2>
-        <p>Public chart and keyword lookups use a shared cache API. Only if you explicitly opt into push alerts does Rankrail handle device notification tokens strictly for <strong>App Functionality</strong>:</p>
+        <h2>3. Anonymous Cloudflare Workers Cache API &amp; Optional Push Alerts</h2>
+        <p>Public chart and keyword lookups use an anonymous Cloudflare Workers cache API (<code>rankrail-api.aevobrain.workers.dev</code>) with no account or personal profile attached. Only if you explicitly opt into push alerts does Rankrail handle device notification tokens strictly for <strong>App Functionality</strong>:</p>
         <div class="rr-doc-table-wrap">
           <table class="rr-doc-table">
             <thead>
@@ -1025,7 +1025,7 @@ export function renderRankrailPolicy(section, langKey) {
               <tr>
                 <td>Public chart / keyword query parameters</td>
                 <td>When browsing charts or checking a keyword</td>
-                <td>Returns shared public store rankings; not linked to personal identity.</td>
+                <td>Returns shared public store rankings via anonymous Cloudflare Workers cache; not linked to personal identity.</td>
               </tr>
               <tr>
                 <td>Anonymous device UUID &amp; APNs push token</td>
@@ -1038,7 +1038,12 @@ export function renderRankrailPolicy(section, langKey) {
       </section>
 
       <section class="rr-doc-section">
-        <h2>4. Your Controls &amp; Contact</h2>
+        <h2>4. In-App Purchases via Apple StoreKit 2</h2>
+        <p>Optional Rankrail upgrades and subscriptions are processed directly by Apple via <strong>StoreKit 2</strong>. DevLuce Studio never receives your payment card, billing address, or Apple Account credentials. Purchase verification and restoration run directly through Apple on-device APIs with zero third-party billing or advertising SDKs.</p>
+      </section>
+
+      <section class="rr-doc-section">
+        <h2>5. Your Controls &amp; Contact</h2>
         <p>You can clear local data or disable push alerts anytime inside Rankrail Settings. For privacy questions or deletion requests, email <a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a>.</p>
       </section>`;
   } else if (isPrivacy && isKo) {
@@ -1049,8 +1054,8 @@ export function renderRankrailPolicy(section, langKey) {
       </div>
 
       <section class="rr-doc-section">
-        <h2>1. 로그인 없는 사용과 추적 방지 원칙</h2>
-        <p>Rankrail(<code>com.devluce.rankrail</code>)은 회원가입, 로그인, 스토어 콘솔 비밀번호를 요구하지 않아요. IDFA/ATT 추적이나 타 앱 간 행태 분석도 포함하지 않아요.</p>
+        <h2>1. 로그인 없는 사용, 무광고 및 추적 방지 원칙</h2>
+        <p>Rankrail(<code>com.devluce.rankrail</code>)은 회원가입, 로그인, 스토어 콘솔 비밀번호를 요구하지 않아요. 제3자 광고 SDK, IDFA/ATT 교차 앱 추적, 타 앱 간 행태 분석을 전혀 포함하지 않아요.</p>
       </section>
 
       <section class="rr-doc-section">
@@ -1063,8 +1068,8 @@ export function renderRankrailPolicy(section, langKey) {
       </section>
 
       <section class="rr-doc-section">
-        <h2>3. 공개 차트 조회와 선택적 푸시 알림</h2>
-        <p>공개 스토어 차트와 키워드 조회는 공유 캐시 API를 통해 처리해요. 사용자가 <strong>직접 푸시 알림(Opt-In)을 켠 경우에만</strong> 아래 정보가 오직 앱 기능 제공(App Functionality) 목적으로만 쓰여요.</p>
+        <h2>3. 익명 Cloudflare Workers 차트·검색 API와 선택적 푸시 알림</h2>
+        <p>공개 스토어 차트와 키워드 조회는 익명 Cloudflare Workers 공유 캐시 API(<code>rankrail-api.aevobrain.workers.dev</code>)를 통해 처리하며 계정이나 개인 프로필과 연결되지 않아요. 사용자가 <strong>직접 푸시 알림(Opt-In)을 켠 경우에만</strong> 아래 정보가 오직 앱 기능 제공(App Functionality) 목적으로만 쓰여요.</p>
         <div class="rr-doc-table-wrap">
           <table class="rr-doc-table">
             <thead>
@@ -1078,7 +1083,7 @@ export function renderRankrailPolicy(section, langKey) {
               <tr>
                 <td>공개 차트, 키워드 조회 요청</td>
                 <td>차트 탐색 또는 키워드 분석 실행 시</td>
-                <td>공유 캐시에서 공개 스토어 순위를 반환하며 개인 식별 정보와 연결하지 않아요.</td>
+                <td>익명 Cloudflare Workers 캐시에서 공개 스토어 순위를 반환하며 개인 식별 정보와 연결하지 않아요.</td>
               </tr>
               <tr>
                 <td>익명 기기 UUID와 APNs 푸시 토큰</td>
@@ -1091,7 +1096,12 @@ export function renderRankrailPolicy(section, langKey) {
       </section>
 
       <section class="rr-doc-section">
-        <h2>4. 이용자 통제와 문의처</h2>
+        <h2>4. Apple StoreKit 2 인앱 결제 안내</h2>
+        <p>선택적 Rankrail 인앱 결제 및 구독은 Apple <strong>StoreKit 2</strong>를 통해 Apple이 직접 처리해요. DevLuce Studio는 사용자의 카드 번호, 청구지 주소, Apple 계정 정보에 접근하지 않으며, 구매 확인과 복원 역시 제3자 광고·결제 SDK 없이 Apple 온디바이스 API로 직접 처리돼요.</p>
+      </section>
+
+      <section class="rr-doc-section">
+        <h2>5. 이용자 통제와 문의처</h2>
         <p>Rankrail 설정 화면에서 로컬 데이터 초기화와 푸시 알림 해제를 언제든 직접 할 수 있어요. 개인정보 관련 문의는 <a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a>로 보내 주세요.</p>
       </section>`;
   } else if (!isPrivacy && !isKo) {
@@ -1125,6 +1135,10 @@ export function renderRankrailPolicy(section, langKey) {
           <summary>How do I back up or restore my tracked apps and keywords?</summary>
           <div class="rr-faq-item__body">In Rankrail Settings, use Export Backup to save your apps, keywords, and alert rules locally, and Restore Backup on another device without creating an account.</div>
         </details>
+        <details class="rr-faq-item">
+          <summary>How do I restore purchases or manage a subscription?</summary>
+          <div class="rr-faq-item__body">Open Rankrail Settings and tap <strong>Restore Purchases</strong> to sync directly through Apple StoreKit 2 under your signed-in Apple Account. You can manage or cancel any subscription anytime in Apple Settings &gt; Apple Account &gt; Subscriptions.</div>
+        </details>
       </section>`;
   } else {
     bodyHtml = `      <div class="rr-doc-head">
@@ -1156,6 +1170,10 @@ export function renderRankrailPolicy(section, langKey) {
         <details class="rr-faq-item">
           <summary>등록한 앱과 키워드는 어떻게 백업하고 복원하나요?</summary>
           <div class="rr-faq-item__body">Rankrail 설정에서 백업 내보내기/복원을 이용하면 계정 없이도 내 앱, 키워드, 알림 설정을 다른 기기로 옮길 수 있어요.</div>
+        </details>
+        <details class="rr-faq-item">
+          <summary>구매 복원과 구독 관리는 어떻게 하나요?</summary>
+          <div class="rr-faq-item__body">Rankrail 설정에서 <strong>구매 복원</strong>을 누르면 로그인된 Apple 계정의 권한이 Apple StoreKit 2를 통해 바로 동기화돼요. 구독 관리와 해지는 기기의 설정 &gt; Apple 계정 &gt; 구독에서 언제든 변경할 수 있어요.</div>
         </details>
       </section>`;
   }

@@ -89,14 +89,14 @@
   <main id="main">
     <div class="rr-wrap rr-wrap--prose" style="padding-bottom:56px;">
       <div class="rr-doc-head">
-        <span class="rr-badge">시행일 2026년 12월 24일 · 버전 1.0.0</span>
+        <span class="rr-badge">시행일 2026년 12월 26일 · 버전 1.0.0</span>
         <h1>Rankrail 개인정보처리방침</h1>
         <p style="margin:0;color:var(--rr-secondary);">계정 가입과 사용자 추적 없이 설계했어요. 기기 안 데이터와 선택적 알림 처리 범위를 투명하게 안내해요.</p>
       </div>
 
       <section class="rr-doc-section">
-        <h2>1. 로그인 없는 사용과 추적 방지 원칙</h2>
-        <p>Rankrail(<code>com.devluce.rankrail</code>)은 회원가입, 로그인, 스토어 콘솔 비밀번호를 요구하지 않아요. IDFA/ATT 추적이나 타 앱 간 행태 분석도 포함하지 않아요.</p>
+        <h2>1. 로그인 없는 사용, 무광고 및 추적 방지 원칙</h2>
+        <p>Rankrail(<code>com.devluce.rankrail</code>)은 회원가입, 로그인, 스토어 콘솔 비밀번호를 요구하지 않아요. 제3자 광고 SDK, IDFA/ATT 교차 앱 추적, 타 앱 간 행태 분석을 전혀 포함하지 않아요.</p>
       </section>
 
       <section class="rr-doc-section">
@@ -109,8 +109,8 @@
       </section>
 
       <section class="rr-doc-section">
-        <h2>3. 공개 차트 조회와 선택적 푸시 알림</h2>
-        <p>공개 스토어 차트와 키워드 조회는 공유 캐시 API를 통해 처리해요. 사용자가 <strong>직접 푸시 알림(Opt-In)을 켠 경우에만</strong> 아래 정보가 오직 앱 기능 제공(App Functionality) 목적으로만 쓰여요.</p>
+        <h2>3. 익명 Cloudflare Workers 차트·검색 API와 선택적 푸시 알림</h2>
+        <p>공개 스토어 차트와 키워드 조회는 익명 Cloudflare Workers 공유 캐시 API(<code>rankrail-api.aevobrain.workers.dev</code>)를 통해 처리하며 계정이나 개인 프로필과 연결되지 않아요. 사용자가 <strong>직접 푸시 알림(Opt-In)을 켠 경우에만</strong> 아래 정보가 오직 앱 기능 제공(App Functionality) 목적으로만 쓰여요.</p>
         <div class="rr-doc-table-wrap">
           <table class="rr-doc-table">
             <thead>
@@ -124,7 +124,7 @@
               <tr>
                 <td>공개 차트, 키워드 조회 요청</td>
                 <td>차트 탐색 또는 키워드 분석 실행 시</td>
-                <td>공유 캐시에서 공개 스토어 순위를 반환하며 개인 식별 정보와 연결하지 않아요.</td>
+                <td>익명 Cloudflare Workers 캐시에서 공개 스토어 순위를 반환하며 개인 식별 정보와 연결하지 않아요.</td>
               </tr>
               <tr>
                 <td>익명 기기 UUID와 APNs 푸시 토큰</td>
@@ -137,7 +137,12 @@
       </section>
 
       <section class="rr-doc-section">
-        <h2>4. 이용자 통제와 문의처</h2>
+        <h2>4. Apple StoreKit 2 인앱 결제 안내</h2>
+        <p>선택적 Rankrail 인앱 결제 및 구독은 Apple <strong>StoreKit 2</strong>를 통해 Apple이 직접 처리해요. DevLuce Studio는 사용자의 카드 번호, 청구지 주소, Apple 계정 정보에 접근하지 않으며, 구매 확인과 복원 역시 제3자 광고·결제 SDK 없이 Apple 온디바이스 API로 직접 처리돼요.</p>
+      </section>
+
+      <section class="rr-doc-section">
+        <h2>5. 이용자 통제와 문의처</h2>
         <p>Rankrail 설정 화면에서 로컬 데이터 초기화와 푸시 알림 해제를 언제든 직접 할 수 있어요. 개인정보 관련 문의는 <a href="mailto:devluce.studio@gmail.com">devluce.studio@gmail.com</a>로 보내 주세요.</p>
       </section>
     </div>

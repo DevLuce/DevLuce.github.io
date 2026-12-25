@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Privacy Policy — InvoPDF (Offline PDF Invoice)</title>
-  <meta name="description" content="InvoPDF collects zero personal data (Apple Privacy: Data Not Collected; Play: No Data Collected). All invoices, e-signatures, and backups stay 100% local." />
+  <meta name="description" content="InvoPDF stores invoices, e-signatures, and backups 100% locally on-device with zero ads, zero ATT tracking, and anonymous RevenueCat purchase sync." />
   <meta name="theme-color" content="#F7F7F5" />
   <link rel="canonical" href="https://devluce-studio.web.app/invopdf/privacy/" />
   <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/invopdf/privacy/" />
@@ -49,33 +49,34 @@
       <article class="section">
         <h1>InvoPDF Privacy Policy</h1>
         <p class="lead">
-          InvoPDF (<code>com.devluce.invopdf</code>) is built strictly under Apple App Privacy <strong>Data Not Collected</strong> and Google Play Data Safety <strong>No Data Collected</strong>. All invoices, estimates, receipts, client records, time logs, vector e-signatures, and JSON backups remain 100% offline on your device.
+          InvoPDF (<code>com.devluce.invopdf</code>) stores all invoices, estimates, receipts, client records, time logs, vector e-signatures, and JSON backups <strong>100% offline on your device</strong>, with zero accounts, zero advertising SDKs, and zero cross-app tracking.
         </p>
         <div class="meta-line">
-          <span>Effective Date: December 13, 2026</span>
+          <span>Effective Date: December 26, 2026</span>
           <span>&middot;</span>
           <span>Developer: DevLuce Studio</span>
           <span>&middot;</span>
-          <span>Data Not Collected · Zero Ads · 0B Server Transfer</span>
+          <span>Offline Local SQLite · Zero Ads · Zero ATT</span>
         </div>
 
         <div class="callout callout--seal">
-          <strong>Core Privacy Commitment:</strong> Zero user accounts, zero backend servers, zero third-party advertising SDKs, zero cross-app tracking, and zero bytes uploaded when using either the mobile app or the browser PDF generator.
+          <strong>Core Privacy Commitment:</strong> Zero user accounts, zero document uploads, zero third-party advertising SDKs, and zero App Tracking Transparency (ATT) cross-app tracking. Both mobile document processing and the browser PDF generator keep your business records strictly local (<strong>0 bytes</strong> of document data uploaded).
         </div>
 
         <div class="prose">
-          <h2>1. Information We Collect</h2>
-          <p><strong>None.</strong> DevLuce Studio does not collect, transmit, store, sell, or share any personal data, financial amounts, tax registration numbers, client names, or usage telemetry from InvoPDF on iOS, Android, or the web.</p>
-
-          <h2>2. Local On-Device Storage &amp; Browser Generator</h2>
+          <h2>1. Local-First Document Storage &amp; Minimal Permissions</h2>
           <ul>
-            <li><strong>Mobile App (iOS &amp; Android):</strong> All documents, clients, saved items, stopwatch logs, and vector signatures are stored exclusively inside your device&apos;s local SQLite database. PDF rendering runs offline in airplane mode.</li>
+            <li><strong>Mobile App (iOS &amp; Android):</strong> All invoices, estimates, receipts, clients, saved items, stopwatch logs, tax numbers, and vector signatures are stored exclusively inside your device&apos;s local SQLite database. PDF rendering runs offline in airplane mode and never transmits document contents to any server.</li>
             <li><strong>Logo Picker Privacy:</strong> Business logos are selected solely through the native iOS and Android System Photo Picker with zero broad media library permissions (<code>READ_MEDIA_IMAGES</code> is never requested).</li>
             <li><strong>Browser PDF Invoice Generator:</strong> Every field entered on <code>https://devluce-studio.web.app/invopdf/</code> is calculated strictly in browser memory with <strong>0 bytes</strong> sent to any server.</li>
           </ul>
 
-          <h2>3. In-App Purchases (StoreKit 2 &amp; Google Play Billing)</h2>
-          <p>Optional InvoPDF Pro plans (Monthly, Annual, or One-Time Lifetime) are processed solely by Apple (StoreKit 2) or Google (Google Play Billing). DevLuce Studio never receives your payment card details, billing address, or personal identity from either store.</p>
+          <h2>2. Zero Advertising &amp; Zero Cross-App Tracking</h2>
+          <p>InvoPDF embeds <strong>zero third-party advertising SDKs</strong> and performs zero App Tracking Transparency (ATT) cross-app tracking or ad profiling.</p>
+
+          <h2>3. In-App Purchases &amp; Entitlement Verification (RevenueCat, Apple App Store &amp; Google Play Billing)</h2>
+          <p>Optional InvoPDF Pro plans (Monthly, Annual, or One-Time Lifetime) are billed directly by Apple (App Store) or Google (Google Play Billing). DevLuce Studio never receives your payment card details, billing address, or personal store credentials.</p>
+          <p>To verify purchase receipts and sync/restore Pro entitlements reliably across iOS and Android, InvoPDF uses <strong>RevenueCat</strong> (<a href="https://www.revenuecat.com/privacy" rel="noopener noreferrer">https://www.revenuecat.com/privacy</a>). RevenueCat processes only an anonymous app user ID (<code>$RCAnonymousID</code>) and store transaction receipt metadata strictly for <strong>App Functionality</strong> (entitlement verification and purchase restoration). This anonymous identifier is never linked to your name, email, invoices, or advertising profiles.</p>
 
           <h2>4. Data Ownership &amp; Deletion</h2>
           <p>You retain permanent ownership of your records. You can export or import a complete local JSON archive at any time, or delete all app data permanently by clearing records inside the app or uninstalling InvoPDF from your device.</p>

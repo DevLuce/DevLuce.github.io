@@ -39,7 +39,7 @@ const STANCH_DATA = JSON.parse(fs.readFileSync(path.join(__dirname, "stanch-data
 const SUPPORT_EMAIL = "whchoi000@gmail.com";
 const APPLE_ID = "6850015667";
 const APP_STORE_URL = STANCH_DATA.appStore;
-const EFFECTIVE_DATE = "2026-12-21";
+const EFFECTIVE_DATE = "2026-12-26";
 
 const APPLE_SVG = `<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg>`;
 
@@ -138,7 +138,7 @@ const CHROME = {
     colHours: "Hours",
     colNumber: "Number",
     ymylAuthor: "Author: DevLuce",
-    ymylUpdated: "Last checked: 2026-12-21",
+    ymylUpdated: "Last checked: 2026-12-26",
     ymylSources: "References",
     srcApple: "Apple iPhone Screen Time Guide",
     srcNcpg: "NCPG National Helpline",
@@ -150,10 +150,10 @@ const CHROME = {
       "60-second Panic Reset and direct helpline access",
     ],
     privacyTitle: "Privacy Policy | Stanch",
-    privacyDesc: "How Stanch handles data: Screen Time blocking and recovery logs stay on your iPhone; Recovery and Settings show non-personalized Google AdMob banners.",
+    privacyDesc: "How Stanch handles data: Screen Time blocking and recovery logs stay on your iPhone with zero ad SDKs and Apple StoreKit 2 purchases.",
     supportTitle: "Stanch Support | Help & Official Helplines",
-    supportDesc: "Stanch iPhone support: Safari and private tab blocking, app selection, 24-hour wait, 4-digit code, reporting ads, and official helplines.",
-    effectiveLabel: "Effective date: December 21, 2026",
+    supportDesc: "Stanch iPhone support: Safari and private tab blocking, app selection, 24-hour wait, 4-digit code, restoring purchases, and official helplines.",
+    effectiveLabel: "Effective date: December 26, 2026",
     supportContactHeading: "Contact DevLuce",
     supportPrivacyNote: "You do not need to include betting amounts or personal records in your email.",
     supportVersion: "App version: 1.0.0 · iOS 17.0+",
@@ -195,7 +195,7 @@ const CHROME = {
     colHours: "운영 시간",
     colNumber: "전화번호",
     ymylAuthor: "작성: DevLuce",
-    ymylUpdated: "최종 확인: 2026-12-21",
+    ymylUpdated: "최종 확인: 2026-12-26",
     ymylSources: "출처",
     srcApple: "Apple iPhone 스크린 타임 설명서",
     srcNcpg: "NCPG 공식 헬프라인",
@@ -207,10 +207,10 @@ const CHROME = {
       "60초 멈춤 호흡과 6개국 공식 상담 전화 연결",
     ],
     privacyTitle: "개인정보 처리방침 | Stanch",
-    privacyDesc: "Stanch 개인정보 처리방침: 스크린 타임 차단과 회복 기록은 내 iPhone에만 저장되고, 회복·설정 탭에 비맞춤형 Google AdMob 배너가 표시돼요.",
+    privacyDesc: "Stanch 개인정보 처리방침: 스크린 타임 차단과 회복 기록은 내 iPhone에만 저장되며 광고 SDK 없이 Apple StoreKit 2로 결제를 처리해요.",
     supportTitle: "Stanch 고객 지원 | 도움말 및 공식 상담 전화",
-    supportDesc: "Stanch iPhone 지원: Safari 비공개 탭 차단, 앱 선택, 24시간 대기, 4자리 암호, 광고 신고, 6개국 공식 상담 전화 안내.",
-    effectiveLabel: "시행일: 2026년 12월 21일",
+    supportDesc: "Stanch iPhone 지원: Safari 비공개 탭 차단, 앱 선택, 24시간 대기, 4자리 암호, 구매 복원, 6개국 공식 상담 전화 안내.",
+    effectiveLabel: "시행일: 2026년 12월 26일",
     supportContactHeading: "DevLuce 문의",
     supportPrivacyNote: "메일 본문에 베팅 금액이나 개인 기록을 적지 않아도 돼요.",
     supportVersion: "앱 버전: 1.0.0 · iOS 17.0 이상",
@@ -252,7 +252,7 @@ const CHROME = {
     colHours: "受付時間",
     colNumber: "電話番号",
     ymylAuthor: "作成：DevLuce",
-    ymylUpdated: "最終確認：2026-12-21",
+    ymylUpdated: "最終確認：2026-12-26",
     ymylSources: "出典",
     srcApple: "Apple iPhoneスクリーンタイムガイド",
     srcNcpg: "NCPG公式ヘルプライン",
@@ -264,10 +264,10 @@ const CHROME = {
       "60秒ストップの呼吸ガイドと公式相談窓口",
     ],
     privacyTitle: "プライバシーポリシー | Stanch",
-    privacyDesc: "Stanchのプライバシーポリシー：スクリーンタイムのブロックや記録はiPhone内のみに保存され、記録・設定タブに非パーソナライズ広告が表示されます。",
+    privacyDesc: "Stanchのプライバシーポリシー：スクリーンタイムのブロックや記録はiPhone内のみに保存され、広告SDKはなくApple StoreKit 2で購入を処理します。",
     supportTitle: "Stanch サポート | ヘルプと公式相談窓口",
-    supportDesc: "Stanchサポート：Safari・プライベートタブ確認、アプリ選択、24時間の待ち時間、広告の報告、公式相談窓口のご案内。",
-    effectiveLabel: "施行日：2026年12月21日",
+    supportDesc: "Stanchサポート：Safari・プライベートタブ確認、アプリ選択、24時間の待ち時間、購入の復元、公式相談窓口のご案内。",
+    effectiveLabel: "施行日：2026年12月26日",
     supportContactHeading: "DevLuceへのお問い合わせ",
     supportPrivacyNote: "メール本文に賭けの金額や個人の記録を書く必要はありません。",
     supportVersion: "アプリバージョン：1.0.0・iOS 17.0以降",
@@ -309,7 +309,7 @@ const CHROME = {
     colHours: "Horario",
     colNumber: "Teléfono",
     ymylAuthor: "Autor: DevLuce",
-    ymylUpdated: "Última revisión: 2026-12-21",
+    ymylUpdated: "Última revisión: 2026-12-26",
     ymylSources: "Fuentes",
     srcApple: "Guía de Tiempo de uso de Apple",
     srcNcpg: "Línea nacional NCPG",
@@ -321,10 +321,10 @@ const CHROME = {
       "Pausa de 60 segundos y acceso directo a líneas de ayuda",
     ],
     privacyTitle: "Política de privacidad | Stanch",
-    privacyDesc: "Política de privacidad de Stanch: bloqueos y registros locales en tu iPhone; banners no personalizados de Google AdMob en Progreso y Ajustes.",
+    privacyDesc: "Política de privacidad de Stanch: bloqueos y registros locales en tu iPhone, sin SDKs de anuncios y compras mediante Apple StoreKit 2.",
     supportTitle: "Ayuda de Stanch | Soporte y líneas oficiales",
-    supportDesc: "Ayuda de Stanch para iPhone: Safari y pestañas privadas, selección de apps, espera de 24 horas, denuncia de anuncios y líneas oficiales.",
-    effectiveLabel: "Fecha de vigencia: 21 de diciembre de 2026",
+    supportDesc: "Ayuda de Stanch para iPhone: Safari y pestañas privadas, selección de apps, espera de 24 horas, restaurar compras y líneas oficiales.",
+    effectiveLabel: "Fecha de vigencia: 26 de diciembre de 2026",
     supportContactHeading: "Contactar con DevLuce",
     supportPrivacyNote: "No hace falta incluir cantidades apostadas ni registros personales en tu correo.",
     supportVersion: "Versión de la app: 1.0.0 · iOS 17.0+",
@@ -366,7 +366,7 @@ const CHROME = {
     colHours: "Zeiten",
     colNumber: "Nummer",
     ymylAuthor: "Autor: DevLuce",
-    ymylUpdated: "Zuletzt geprüft: 2026-12-21",
+    ymylUpdated: "Zuletzt geprüft: 2026-12-26",
     ymylSources: "Quellen",
     srcApple: "Apple iPhone-Handbuch Bildschirmzeit",
     srcNcpg: "NCPG National Helpline",
@@ -378,10 +378,10 @@ const CHROME = {
       "60-Sekunden-Pause und direkter Zugriff auf Hilfe-Nummern",
     ],
     privacyTitle: "Datenschutzerklärung | Stanch",
-    privacyDesc: "Datenschutz bei Stanch: Sperren und Einträge bleiben auf deinem iPhone; Verlauf und Optionen zeigen nicht personalisierte Google-AdMob-Banner.",
+    privacyDesc: "Datenschutz bei Stanch: Sperren und Einträge bleiben auf deinem iPhone, ohne Werbe-SDKs und mit Kaufabwicklung über Apple StoreKit 2.",
     supportTitle: "Stanch Hilfe | Support & offizielle Hilfe-Nummern",
-    supportDesc: "Stanch Hilfe für iPhone: Safari und private Tabs, App-Auswahl, 24-Stunden-Wartezeit, Anzeigen melden und offizielle Hilfe-Nummern.",
-    effectiveLabel: "Stand: 21. Dezember 2026",
+    supportDesc: "Stanch Hilfe für iPhone: Safari und private Tabs, App-Auswahl, 24-Stunden-Wartezeit, Käufe wiederherstellen und offizielle Hilfe-Nummern.",
+    effectiveLabel: "Stand: 26. Dezember 2026",
     supportContactHeading: "Kontakt zu DevLuce",
     supportPrivacyNote: "Du musst in deiner E-Mail keine Wettbeträge oder Einträge angeben.",
     supportVersion: "App-Version: 1.0.0 · iOS 17.0+",
@@ -423,7 +423,7 @@ const CHROME = {
     colHours: "服務時間",
     colNumber: "電話",
     ymylAuthor: "撰寫：DevLuce",
-    ymylUpdated: "最後確認：2026-12-21",
+    ymylUpdated: "最後確認：2026-12-26",
     ymylSources: "參考來源",
     srcApple: "Apple iPhone 螢幕使用時間使用手冊",
     srcNcpg: "NCPG 官方求助專線",
@@ -435,10 +435,10 @@ const CHROME = {
       "60 秒暫停呼吸引導與官方求助專線",
     ],
     privacyTitle: "隱私權政策 | Stanch",
-    privacyDesc: "Stanch 隱私權政策：螢幕使用時間封鎖與紀錄留在 iPhone 本機，復原與設定分頁顯示非個人化 Google AdMob 橫幅廣告。",
+    privacyDesc: "Stanch 隱私權政策：螢幕使用時間封鎖與紀錄留在 iPhone 本機，無任何廣告 SDK，應用程式內購買由 Apple StoreKit 2 處理。",
     supportTitle: "Stanch 支援 | 常見問題與官方求助專線",
-    supportDesc: "Stanch iPhone 支援：Safari 私密分頁封鎖、App 選擇、24 小時等待、廣告檢舉與 6 地區官方求助專線。",
-    effectiveLabel: "生效日期：2026 年 12 月 21 日",
+    supportDesc: "Stanch iPhone 支援：Safari 私密分頁封鎖、App 選擇、24 小時等待、回復購買與 6 地區官方求助專線。",
+    effectiveLabel: "生效日期：2026 年 12 月 26 日",
     supportContactHeading: "聯絡 DevLuce",
     supportPrivacyNote: "來信不需要附上你的下注金額或個人紀錄。",
     supportVersion: "App 版本：1.0.0 · iOS 17.0+",
@@ -469,53 +469,15 @@ function formatInlineMarkdown(text) {
   const escaped = escHtml(text);
   return escaped
     .replace(/`([^`]+)`/g, "<code>$1</code>")
-    .replace(
-      /(https:\/\/policies\.google\.com\/(?:privacy|technologies\/partner-sites))/g,
-      `<a href="$1" rel="noopener noreferrer">$1</a>`
-    )
     .replace(/\bwhchoi000@gmail\.com\b/g, `<a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a>`)
     .replace(/\bncpgambling\.org\/chat\b/g, `<a href="https://www.ncpgambling.org/chat" rel="noopener noreferrer">ncpgambling.org/chat</a>`);
 }
 
-function renderAdDataTable(jKey) {
-  const tbl = STANCH_DATA.adData.tables[jKey];
-  const thead = tbl.cols.map((col) => `                  <th>${escHtml(col)}</th>`).join("\n");
-  const tbody = tbl.rows
-    .map(
-      (row) => `                <tr>
-                  <td>${escHtml(row[0])}</td>
-                  <td>${escHtml(row[1])}</td>
-                  <td>${escHtml(row[2])}</td>
-                </tr>`
-    )
-    .join("\n");
-  return `          <div class="st-table-wrap">
-            <table class="st-ad-table">
-              <thead>
-                <tr>
-${thead}
-                </tr>
-              </thead>
-              <tbody>
-${tbody}
-              </tbody>
-            </table>
-            <p class="st-table-source">${escHtml(STANCH_DATA.adData.source)}</p>
-          </div>`;
-}
-
-function renderPrivacyBlock(raw, jKey) {
+function renderPrivacyBlock(raw) {
   const parts = String(raw).split(/\n\n+/);
   const headingRaw = (parts[0] || "").replace(/^##\s*/, "").trim();
   const bodyParts = parts.slice(1);
-  const marker = STANCH_DATA.adData.marker;
-  const rendered = bodyParts.map((p) => {
-    const trimmed = p.trim();
-    if (trimmed === marker) {
-      return renderAdDataTable(jKey);
-    }
-    return `          <p>${formatInlineMarkdown(trimmed)}</p>`;
-  });
+  const rendered = bodyParts.map((p) => `          <p>${formatInlineMarkdown(p.trim())}</p>`);
   return `        <section class="st-doc-section">
           <h2>${escHtml(headingRaw)}</h2>
 ${rendered.join("\n")}
@@ -929,9 +891,8 @@ export function renderStanchPolicy(section, langKey) {
       "screen",
       "local",
       "none",
-      "ads",
-      "adsdata",
-      "adschoice",
+      "noads",
+      "purchases",
       "keep",
       "contact",
       "site",
@@ -940,7 +901,7 @@ export function renderStanchPolicy(section, langKey) {
       "med",
       "mail",
     ];
-    const sectionsHtml = sectionKeys.map((k) => renderPrivacyBlock(P[k], jKey)).join("\n");
+    const sectionsHtml = sectionKeys.map((k) => renderPrivacyBlock(P[k])).join("\n");
 
     return `<!DOCTYPE html>
 <html lang="${langObj.htmlLang}">

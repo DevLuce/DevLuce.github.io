@@ -149,7 +149,9 @@ function scrubPromoCopy(str) {
 function extractBodyScripts(html) {
   const bodyMatch = html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i);
   if (!bodyMatch) return "";
-  const scripts = bodyMatch[1].match(/<script\b[^>]*src="[^"]+"[^>]*><\/script>/gi) || [];
+  const scripts = (bodyMatch[1].match(/<script\b[^>]*src="[^"]+"[^>]*><\/script>/gi) || []).filter(
+    (tag) => !/src="\/studio-analytics\.js"/i.test(tag)
+  );
   return scripts.join("\n  ");
 }
 

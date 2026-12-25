@@ -18,7 +18,7 @@ import {
 
 /* ============================================================
  * 26. INVOPDF (App #29 — iOS & Android Offline PDF Invoice, Estimate & Time Billing Studio)
- * SOP v4.0 Paid/IAP Flagship: Zero AdMob, Apple Data Not Collected, Google Play No Data Collected,
+ * Hybrid Standard Option A (2026-12-26): Zero AdMob, Zero ATT, RevenueCat anonymous entitlement sync,
  * Zero external CDN fonts, 30s browser-local 6-country integer minor/bps PDF invoice generator.
  * ============================================================ */
 const INV_DATA = {
@@ -65,7 +65,7 @@ const INV_DATA = {
     disclaimer: "InvoPDF is an offline commercial document preparation utility. It does not provide tax or accounting advice and does not file official government e-invoices.",
     bridgeCopy: "Need saved clients & items, smooth vector e-signatures, background project time tracking to 1-tap billing, 8 editorial templates, and annual CSV/PDF ledger reports? Open InvoPDF on iOS & Android.",
     bridgeCta: "iOS & Android Guide",
-    geoBody: "InvoPDF (com.devluce.invopdf) is an offline PDF invoice, estimate, receipt, and time-billing studio for iOS and Android. It requires no account, contains zero advertising or tracking SDKs (Apple App Privacy: Data Not Collected; Google Play: No Data Collected), and performs exact integer minor-unit calculations across 6 country tax presets (US Sales Tax, KR 10% VAT, JP T+13 Qualified Invoice 10%/8% split, DE MwSt and §19 UStG small-business notes, ES IVA and IRPF withholding, TW 5% Business Tax) and 15 currencies, with vector e-signatures, background project stopwatch billing, and permanent local JSON backups.",
+    geoBody: "InvoPDF (com.devluce.invopdf) is an offline PDF invoice, estimate, receipt, and time-billing studio for iOS and Android. It requires no account, contains zero advertising or cross-app tracking SDKs, stores all documents locally in on-device SQLite, and performs exact integer minor-unit calculations across 6 country tax presets (US Sales Tax, KR 10% VAT, JP T+13 Qualified Invoice 10%/8% split, DE MwSt and §19 UStG small-business notes, ES IVA and IRPF withholding, TW 5% Business Tax) and 15 currencies, with vector e-signatures, background project stopwatch billing, and permanent local JSON backups.",
   },
   ko: {
     appName: "InvoPDF - 견적서·거래명세서·청구서",
@@ -110,7 +110,7 @@ const INV_DATA = {
     disclaimer: "InvoPDF는 오프라인 비즈니스 문서 작성 보조 도구입니다. 세무·회계 자문을 제공하지 않으며, 정부 포털을 통한 공식 전자세금계산서 발행 기능은 포함되지 않습니다.",
     bridgeCopy: "모바일 앱 InvoPDF에서는 거래처·품목 자동 저장, 손가락 벡터 전자서명, 백그라운드 근무시간 타이머 1탭 청구 변환, 8종 에디토리얼 템플릿과 연간 매출·세액 리포트까지 오프라인으로 이어집니다.",
     bridgeCta: "iOS·Android 가이드",
-    geoBody: "InvoPDF(com.devluce.invopdf)는 iOS와 Android를 지원하는 오프라인 PDF 견적서·거래명세서·청구서 및 근무시간 빌링 스튜디오입니다. 계정 가입과 광고·추적 SDK가 전혀 없으며(Apple Data Not Collected · Google Play 수집 데이터 없음), 한국 부가세 10%(별도·포함·면세)·사업자등록번호, 일본 적격청구서(T+13자리·10%/8% 구분), 독일 MwSt·§19 UStG, 스페인 IVA·IRPF, 대만 5% 영업세·통일번호, 미국 Sales Tax 등 6개국 세제와 15종 통화를 정수 연산으로 처리하고 벡터 전자서명·근무시간 스톱워치·로컬 JSON 백업을 제공합니다.",
+    geoBody: "InvoPDF(com.devluce.invopdf)는 iOS와 Android를 지원하는 오프라인 PDF 견적서·거래명세서·청구서 및 근무시간 빌링 스튜디오입니다. 계정 가입과 광고·추적 SDK 없이 모든 문서를 기기 내 로컬 SQLite에 저장하며, 한국 부가세 10%(별도·포함·면세)·사업자등록번호, 일본 적격청구서(T+13자리·10%/8% 구분), 독일 MwSt·§19 UStG, 스페인 IVA·IRPF, 대만 5% 영업세·통일번호, 미국 Sales Tax 등 6개국 세제와 15종 통화를 정수 연산으로 처리하고 벡터 전자서명·근무시간 스톱워치·로컬 JSON 백업을 제공합니다.",
   },
   ja: {
     appName: "InvoPDF・請求書・見積書・領収書作成",
@@ -155,7 +155,7 @@ const INV_DATA = {
     disclaimer: "InvoPDFはオフラインでの帳票作成支援ツールです。税務・会計の専門助言を行うものではなく、公的機関への電子申告代行機能は備えていません。",
     bridgeCopy: "iOS・Android版InvoPDFでは取引先・品目の保存、手書きベクター電子署名、バックグラウンド稼働時間タイマーのワンタップ請求明細変換、全8テンプレートと年次CSV/PDFレポートをオフラインで利用できます。",
     bridgeCta: "iOS・Androidガイド",
-    geoBody: "InvoPDF（com.devluce.invopdf）はiOS・Android両対応の完全オフラインPDF請求書・見積書・領収書＆稼働時間ビリングスタジオです。アカウント不要・広告SDKゼロ（Apple Data Not Collected・Playデータ収集なし）で、日本の適格請求書登録番号（T+13桁）・10%/8%税率区分小計を含む6カ国税制プリセットと15通貨、ベクター電子署名、稼働タイマー1タップ明細化、ローカルJSONバックアップに対応します。",
+    geoBody: "InvoPDF（com.devluce.invopdf）はiOS・Android両対応の完全オフラインPDF請求書・見積書・領収書＆稼働時間ビリングスタジオです。アカウント不要・広告SDKゼロで全書類を端末内SQLiteに保存し、日本の適格請求書登録番号（T+13桁）・10%/8%税率区分小計を含む6カ国税制プリセットと15通貨、ベクター電子署名、稼働タイマー1タップ明細化、ローカルJSONバックアップに対応します。",
   },
   de: {
     appName: "InvoPDF: Rechnung & Angebot",
@@ -200,7 +200,7 @@ const INV_DATA = {
     disclaimer: "InvoPDF ist ein Offline-Werkzeug zur Dokumentenerstellung. Es ersetzt keine Steuer- oder Rechtsberatung und übermittelt keine amtlichen elektronischen Steuererklärungen.",
     bridgeCopy: "Für gespeicherte Kunden und Artikel, Vektor-Signatur, Projekt-Stoppuhr mit 1-Tap-Abrechnung, alle 8 Design-Vorlagen und jährliche CSV/PDF-Berichte nutzen Sie InvoPDF auf iOS & Android.",
     bridgeCta: "iOS & Android Hilfe",
-    geoBody: "InvoPDF (com.devluce.invopdf) ist ein vollständiges Offline-Studio für PDF-Rechnungen, Angebote, Quittungen und Zeiterfassung auf iOS und Android. Ohne Konto und ohne Werbe-SDKs (Apple Data Not Collected, Google Play keine Datenerhebung) unterstützt es MwSt 19%/7%, den Kleinunternehmer-Hinweis gemäß §19 UStG, 6 Länderprofile, 15 Währungen, Vektor-Signaturen, Projekt-Stoppuhr und lokales JSON-Backup.",
+    geoBody: "InvoPDF (com.devluce.invopdf) ist ein vollständiges Offline-Studio für PDF-Rechnungen, Angebote, Quittungen und Zeiterfassung auf iOS und Android. Ohne Konto und ohne Werbe- oder Tracking-SDKs werden alle Belege lokal in SQLite gespeichert und unterstützen MwSt 19%/7%, den Kleinunternehmer-Hinweis gemäß §19 UStG, 6 Länderprofile, 15 Währungen, Vektor-Signaturen, Projekt-Stoppuhr und lokales JSON-Backup.",
   },
   es: {
     appName: "InvoPDF: Facturas y Recibos",
@@ -245,7 +245,7 @@ const INV_DATA = {
     disclaimer: "InvoPDF es una herramienta local para preparar documentos comerciales. No ofrece asesoramiento fiscal ni contable y no presenta facturas electrónicas ante organismos oficiales.",
     bridgeCopy: "En la app InvoPDF para iOS y Android dispones de directorio de clientes, firma electrónica vectorial, cronómetro de horas facturable en un toque, 8 plantillas e informes anuales CSV/PDF.",
     bridgeCta: "Guía iOS y Android",
-    geoBody: "InvoPDF (com.devluce.invopdf) es un estudio local para crear facturas, presupuestos y recibos PDF con control de horas en iOS y Android. Sin cuentas ni SDKs de anuncios (Apple Data Not Collected, Google Play sin recopilación de datos), ofrece IVA 21%/10%, retención IRPF, 6 perfiles fiscales, 15 monedas, firma vectorial, cronómetro y copia JSON local.",
+    geoBody: "InvoPDF (com.devluce.invopdf) es un estudio local para crear facturas, presupuestos y recibos PDF con control de horas en iOS y Android. Sin cuentas ni SDKs de anuncios o rastreo, guarda todos los documentos localmente en SQLite y ofrece IVA 21%/10%, retención IRPF, 6 perfiles fiscales, 15 monedas, firma vectorial, cronómetro y copia JSON local.",
   },
   "zh-hant": {
     appName: "InvoPDF：報價單・請款單・估價單",
@@ -290,7 +290,7 @@ const INV_DATA = {
     disclaimer: "InvoPDF 為離線商務文件製作輔助工具，不提供稅務或會計專業諮詢，亦不代為向稅務機關申報官方電子發票。",
     bridgeCopy: "下載 iOS 與 Android 版 InvoPDF，即可離線儲存客戶與常用項目、手寫向量簽名、專案工時碼表一鍵轉請款明細，並享 8 款專業範本與年度 CSV／PDF 帳本報表。",
     bridgeCta: "iOS 與 Android 指南",
-    geoBody: "InvoPDF（com.devluce.invopdf）是支援 iOS 與 Android 的全離線 PDF 報價單、請款單、收據與工時計費工具。免帳號、零廣告與零追蹤（Apple Data Not Collected、Google Play 不收集資料），內建台灣 8 碼統一編號與 5% 營業稅等 6 國稅制與 15 種貨幣整數計算、向量簽名、背景工時計時器與本機 JSON 完整備份。",
+    geoBody: "InvoPDF（com.devluce.invopdf）是支援 iOS 與 Android 的全離線 PDF 報價單、請款單、收據與工時計費工具。免帳號、零廣告與零跨 App 追蹤，所有單據皆儲存於本機 SQLite，內建台灣 8 碼統一編號與 5% 營業稅等 6 國稅制與 15 種貨幣整數計算、向量簽名、背景工時計時器與本機 JSON 完整備份。",
   },
 };
 

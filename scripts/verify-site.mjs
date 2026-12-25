@@ -64,6 +64,18 @@ const APP_SLUGS = [
 const TERMS_SLUGS = ["floor2d", "invopdf"];
 const SIX_LANG_POLICY_SLUGS = ["stanch"];
 const RANKRAIL_TOOL_SLUGS = ["charts", "localizations", "metadata-linter"];
+const TIER1_IAP_SLUGS = [
+  "floor2d",
+  "krimpo",
+  "stanch",
+  "rankrail",
+  "invopdf",
+  "retrohue",
+  "skuro",
+  "celrik",
+  "cutlo",
+];
+const TIER1_NO_ADS_RE = /(\bAdMob\b|GoogleMobileAds|UserMessagingPlatform|MaxAdContentRating|rewarded\s+ad|보상형\s*광고|banner\s+ad|배너\s*광고|Google\s+banner\s+ads|Google\s+배너\s*광고|パーソナライズされないGoogleのバナー広告|banners\s+de\s+Google|Banner\s+von\s+Google|Google\s+的非個人化橫幅廣告|\bexpo-iap\b|\[\[AD_DATA_TABLE\]\])/i;
 
 const LANG_SEGS = [
   { seg: "", htmlLang: "en", hreflang: "en" },
@@ -103,8 +115,8 @@ const STANCH_521_RE = /\b(?:Gamban|BetBlocker|GamBlock|Bet\s+Breaker|Cashed\s+Ou
 const STANCH_OVERCLAIM_RE = /(unbypass|can.?t be bypassed|impossible to bypass|100%\s+block|절대\s*우회\s*불가|완벽\s*차단|完全に防|unmöglich|imposible|萬無一失)/i;
 const STANCH_ANDROID_RE = /(\bAndroid\b|Google\s+Play|안드로이드)/i;
 const STANCH_ANALYTICS_RE = /studio-analytics\.js/i;
-const STANCH_PAID_RE = /(9\.99|49\.99|99\.99|\bStoreKit\b|7-day\s+trial|7일\s*체험|7日間|7\s+días|7\s+Tagen|7\s*天試用|サブスクリプション|suscripci[oó]n|Abonnements?|\bAbo\b|訂閱|購読)/i;
-const STANCH_STALE_NO_ADS_RE = /(Data\s+Not\s+Collected|zero\s+advertising|\bno\s+advertising\b(?!\s+or\s+analytics\s+cookies)|collects?\s+no\s+data|광고\s*없음|모으는\s*정보가\s*없|수집\s*0건|데이터\s*수집\s*제로|Keine\s+Datenerhebung|零蒐集|\[\[AD_DATA_TABLE\]\])/i;
+const STANCH_PAID_RE = /(9\.99|49\.99|99\.99|7-day\s+trial|7일\s*체험|7日間|7\s+días|7\s+Tagen|7\s*天試用)/i;
+const STANCH_STALE_AD_RE = /(\bAdMob\b|GoogleMobileAds|UserMessagingPlatform|Ad\s+privacy\s+choices|광고\s*개인정보\s*설정|広告のプライバシー設定|Privacidad\s+de\s+los\s+anuncios|Datenschutz\s+bei\s+Werbung|廣告隱私設定|reporting\s+ads|광고\s*신고|広告の報告|denuncia\s+de\s+anuncios|Anzeigen\s+melden|廣告檢舉|\[\[AD_DATA_TABLE\]\])/i;
 const RANKRAIL_521_RE = /\b(?:Toplify|Astro|Sensor\s+Tower|AppTweak|Appfigures|DeepL|data\.ai|AppMagic|MobileAction|AppRadar)\b/i;
 const RANKRAIL_PROMO_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|免費|\$0|0원)/i;
 const RANKRAIL_OLD_EMAIL_RE = /whchoi000@gmail\.com/i;
@@ -262,10 +274,14 @@ for (const f of textFiles) {
     errors.push(`Forbidden external CDN font reference on Stanch page ${rel}`);
   }
   if (rel.startsWith("stanch/") && STANCH_PAID_RE.test(content)) {
-    errors.push(`Forbidden paid/subscription/trial copy found on open Stanch v1.0 page ${rel}`);
+    errors.push(`Forbidden hardcoded price/trial promo copy found on Stanch page ${rel}`);
   }
-  if (rel.startsWith("stanch/") && STANCH_STALE_NO_ADS_RE.test(content)) {
-    errors.push(`Stale zero-ads / Data Not Collected / unrendered marker found on Stanch page ${rel}`);
+  if (rel.startsWith("stanch/") && STANCH_STALE_AD_RE.test(content)) {
+    errors.push(`Stale AdMob / UMP / ad-reporting marker found on Stanch page ${rel}`);
+  }
+  const isTier1Iap = TIER1_IAP_SLUGS.some((s) => rel.startsWith(`${s}/`));
+  if (isTier1Iap && TIER1_NO_ADS_RE.test(content)) {
+    errors.push(`Stale AdMob / rewarded-ad / banner-ad / expo-iap reference found on Tier 1 IAP page ${rel}`);
   }
   if ((rel.startsWith("rankrail/") || HUB_PAGES.includes(rel)) && RANKRAIL_521_RE.test(content)) {
     errors.push(`Forbidden Rankrail third-party trademark found in firebase-hosting/public/${rel}`);
@@ -282,9 +298,9 @@ for (const f of textFiles) {
   if (SIX_LANG_PAGE_SET.has(rel) && STUDIO_PROMO_COPY_RE.test(content)) {
     errors.push(`Forbidden promo/principles copy found in firebase-hosting/public/${rel}`);
   }
-  // Free-tier apps (25 apps including Stanch v1.0) and Studio Hub keep strict zero-IAP/Pro policy;
-  // Floor2D & InvoPDF are SOP v4.0 paid/IAP flagships (Data Not Collected + /terms/).
-  if (!rel.startsWith("floor2d/") && !rel.startsWith("invopdf/")) {
+  // Free-tier (non-Tier-1) apps and Studio Hub keep strict zero-IAP/Pro policy;
+  // The 9 Tier 1 Subscription/IAP apps (Hybrid Standard Option A, 2026-12-26) use StoreKit 2 or RevenueCat with 0 AdMob.
+  if (!isTier1Iap) {
     if (GLOBAL_IAP_RE.test(content)) {
       errors.push(`Forbidden IAP/subscription/paid/premium phrase found in firebase-hosting/public/${rel}`);
     }

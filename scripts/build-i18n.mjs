@@ -64,6 +64,19 @@ import {
 const REPO_ROOT = process.cwd();
 const PUBLIC_ROOT = path.join(REPO_ROOT, "firebase-hosting", "public");
 
+// Hybrid Standard Option A (2026-12-26): 9 Tier 1 Subscription/IAP apps (0 AdMob, 0 ATT)
+const TIER1_IAP_SLUGS = new Set([
+  "floor2d",
+  "krimpo",
+  "stanch",
+  "rankrail",
+  "invopdf",
+  "retrohue",
+  "skuro",
+  "celrik",
+  "cutlo",
+]);
+
 const APP_RENDERERS = {
   swipeclean: renderSwipeClean,
   crowngrid: renderCrownGrid,
@@ -336,8 +349,8 @@ for (const slug of APP_SLUGS) {
         html = html.replace(/<li><a href="\/">홈<\/a><\/li>/g, '<li><a href="/ko/">홈</a></li>');
       }
 
-      // Scrub legacy IAP/subscription phrases on free-tier apps (SOP v3.1/v3.2)
-      if (slug !== "floor2d" && slug !== "invopdf") {
+      // Scrub legacy IAP/subscription phrases on free-tier (non-Tier-1) apps only
+      if (!TIER1_IAP_SLUGS.has(slug)) {
         for (const [re, rep] of POLICY_REPLACEMENTS) {
           html = html.replace(re, rep);
         }
