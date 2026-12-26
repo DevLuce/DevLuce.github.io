@@ -158,7 +158,7 @@ const LANDING_DATA = {
       ["Basketball", "5v5, 3pt 6.75 m / 7.24 m", "/playslate/assets/sports/basketball.svg", "#CFA168", false],
       ["Handball", "7v7, 6m solid & 9m dashed", "/playslate/assets/sports/handball.svg", "#1D649C", false],
       ["Volleyball", "6v6, 3m line & 1-tap rotate", "/playslate/assets/sports/volleyball.svg", "#D68042", false],
-      ["Ice Hockey", "6v6 rink, creases & faceoffs", "/playslate/assets/sports/ice-hockey.svg", "#E8F3FA", true],
+      ["Ice Hockey", "6v6 rink, creases & faceoffs", "/playslate/assets/sports/ice-hockey.svg", "#1C4E78", false],
       ["Field Hockey", "11v11 turf, 23m & D-circle", "/playslate/assets/sports/field-hockey.svg", "#1A6FA8", false],
       ["Water Polo", "7v7 pool, 2m, 5m & 6m lines", "/playslate/assets/sports/water-polo.svg", "#0E6E9E", false],
     ],
@@ -206,7 +206,7 @@ const LANDING_DATA = {
       ["농구", "5대5, 3점 6.75 m / 7.24 m", "/playslate/assets/sports/basketball.svg", "#CFA168", false],
       ["핸드볼", "7인제, 6m 실선과 9m 점선", "/playslate/assets/sports/handball.svg", "#1D649C", false],
       ["배구", "6인제, 3m 라인과 1탭 로테이션", "/playslate/assets/sports/volleyball.svg", "#D68042", false],
-      ["아이스하키", "6인제 빙판, 크리즈와 페이스오프", "/playslate/assets/sports/ice-hockey.svg", "#E8F3FA", true],
+      ["아이스하키", "6인제 빙판, 크리즈와 페이스오프", "/playslate/assets/sports/ice-hockey.svg", "#1C4E78", false],
       ["필드하키", "11인제 블루 터프, 23m와 D서클", "/playslate/assets/sports/field-hockey.svg", "#1A6FA8", false],
       ["수구", "7인제 풀, 2m, 5m, 6m 라인", "/playslate/assets/sports/water-polo.svg", "#0E6E9E", false],
     ],
@@ -254,7 +254,7 @@ const LANDING_DATA = {
       ["バスケットボール", "5対5・3P 6.75 m / 7.24 m", "/playslate/assets/sports/basketball.svg", "#CFA168", false],
       ["ハンドボール", "7人制・6m実線＆9m破線", "/playslate/assets/sports/handball.svg", "#1D649C", false],
       ["バレーボール", "6人制・3m線＆1タップローテ", "/playslate/assets/sports/volleyball.svg", "#D68042", false],
-      ["アイスホッケー", "6人制リンク・クリース", "/playslate/assets/sports/ice-hockey.svg", "#E8F3FA", true],
+      ["アイスホッケー", "6人制リンク・クリース", "/playslate/assets/sports/ice-hockey.svg", "#1C4E78", false],
       ["ホッケー", "11人制ターフ・23m＆サークル", "/playslate/assets/sports/field-hockey.svg", "#1A6FA8", false],
       ["水球", "7人制プール・2m・5m・6m線", "/playslate/assets/sports/water-polo.svg", "#0E6E9E", false],
     ],
@@ -302,7 +302,7 @@ const LANDING_DATA = {
       ["Baloncesto", "5x5, triple 6,75 m / 7,24 m", "/playslate/assets/sports/basketball.svg", "#CFA168", false],
       ["Balonmano", "7x7, 6 m continua y 9 m", "/playslate/assets/sports/handball.svg", "#1D649C", false],
       ["Voleibol", "6x6, línea 3 m y rotación", "/playslate/assets/sports/volleyball.svg", "#D68042", false],
-      ["Hockey hielo", "6x6, pista y zonas", "/playslate/assets/sports/ice-hockey.svg", "#E8F3FA", true],
+      ["Hockey hielo", "6x6, pista y zonas", "/playslate/assets/sports/ice-hockey.svg", "#1C4E78", false],
       ["Hockey hierba", "11x11, 23 m y semicírculo", "/playslate/assets/sports/field-hockey.svg", "#1A6FA8", false],
       ["Waterpolo", "7x7, líneas 2 m, 5 m y 6 m", "/playslate/assets/sports/water-polo.svg", "#0E6E9E", false],
     ],
@@ -350,7 +350,7 @@ const LANDING_DATA = {
       ["Basketball", "5v5, 3er 6,75 m / 7,24 m", "/playslate/assets/sports/basketball.svg", "#CFA168", false],
       ["Handball", "7v7, 6m durchgezogen & 9m", "/playslate/assets/sports/handball.svg", "#1D649C", false],
       ["Volleyball", "6v6, 3m-Linie & Rotation", "/playslate/assets/sports/volleyball.svg", "#D68042", false],
-      ["Eishockey", "6v6 Eisfläche & Bullykreise", "/playslate/assets/sports/ice-hockey.svg", "#E8F3FA", true],
+      ["Eishockey", "6v6 Eisfläche & Bullykreise", "/playslate/assets/sports/ice-hockey.svg", "#1C4E78", false],
       ["Feldhockey", "11v11 Kunstrasen & Schusskreis", "/playslate/assets/sports/field-hockey.svg", "#1A6FA8", false],
       ["Wasserball", "7v7 Becken, 2m, 5m & 6m", "/playslate/assets/sports/water-polo.svg", "#0E6E9E", false],
     ],
@@ -398,7 +398,7 @@ const LANDING_DATA = {
       ["籃球", "5對5、三分 6.75 m / 7.24 m", "/playslate/assets/sports/basketball.svg", "#CFA168", false],
       ["手球", "7人制、6m 實線與 9m 虛線", "/playslate/assets/sports/handball.svg", "#1D649C", false],
       ["排球", "6人制、3m 線與單鍵輪轉", "/playslate/assets/sports/volleyball.svg", "#D68042", false],
-      ["冰球", "6人制冰場與爭球圈", "/playslate/assets/sports/ice-hockey.svg", "#E8F3FA", true],
+      ["冰球", "6人制冰場與爭球圈", "/playslate/assets/sports/ice-hockey.svg", "#1C4E78", false],
       ["曲棍球", "11人制藍球場與射門圈", "/playslate/assets/sports/field-hockey.svg", "#1A6FA8", false],
       ["水球", "7人制泳池 2m、5m、6m 線", "/playslate/assets/sports/water-polo.svg", "#0E6E9E", false],
     ],
@@ -1172,7 +1172,7 @@ export function renderPlayslatePolicy(section, langKey) {
 
       <section class="ps-doc-section">
         <h2>1. Data Not Collected, Zero Ads, Zero Tracking</h2>
-        <p>Playslate (<code>com.devluce.playslate</code>) does not require account sign-up or login. We do not collect personal identifiers, location data, usage analytics, or advertising IDs. Playslate includes zero third-party ad networks, zero cross-app tracking (no ATT prompt required), and zero third-party analytics SDKs.</p>
+        <p>Playslate (<code>com.devluce.playslate</code>) does not require account sign-up or login. We do not collect personal identifiers, location data, or usage analytics. Playslate includes no advertising identifiers or cross-app tracking SDKs, and zero third-party ad or analytics frameworks.</p>
       </section>
 
       <section class="ps-doc-section">
@@ -1209,7 +1209,7 @@ export function renderPlayslatePolicy(section, langKey) {
               </tr>
               <tr>
                 <td>Ads &amp; Analytics SDKs</td>
-                <td>None installed (0 ad SDKs, 0 ATT)</td>
+                <td>None installed (no ad or tracking frameworks)</td>
                 <td>None (Data Not Collected)</td>
               </tr>
               <tr>
@@ -1235,7 +1235,7 @@ export function renderPlayslatePolicy(section, langKey) {
 
       <section class="ps-doc-section">
         <h2>1. 데이터 미수집, 무광고, 추적 없음 원칙</h2>
-        <p>Playslate(<code>com.devluce.playslate</code>)는 회원가입이나 로그인을 요구하지 않아요. 이름, 이메일, 위치, 기기 광고 식별자(IDFA), 사용 행태 분석 데이터를 수집하거나 제3자에게 전송하지 않아요. 외부 광고 SDK, 교차 앱 추적(ATT), 제3자 분석 SDK를 전혀 포함하지 않아요.</p>
+        <p>Playslate(<code>com.devluce.playslate</code>)는 회원가입이나 로그인을 요구하지 않아요. 이름, 이메일, 위치, 사용 행태 분석 데이터를 수집하거나 제3자에게 전송하지 않아요. 광고 식별자나 외부 광고, 추적 SDK를 전혀 포함하지 않아요.</p>
       </section>
 
       <section class="ps-doc-section">
@@ -1272,7 +1272,7 @@ export function renderPlayslatePolicy(section, langKey) {
               </tr>
               <tr>
                 <td>광고 및 외부 분석 SDK</td>
-                <td>미탑재 (광고 SDK 0건, ATT 0건)</td>
+                <td>미탑재 (광고 및 추적 기능 없음)</td>
                 <td>없음 (Data Not Collected)</td>
               </tr>
               <tr>
@@ -1287,7 +1287,7 @@ export function renderPlayslatePolicy(section, langKey) {
 
       <section class="ps-doc-section">
         <h2>4. 이용자 통제와 문의처</h2>
-        <p>Playslate 설정에서 로컬 백업 파일 저장, iCloud 동기화 끄기, 기기 내 전술 삭제를 언제든 직접 할 수 있어요. 개인정보 관련 문의는 <a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a>로 보내 주세요.</p>
+        <p>Playslate 설정에서 로컬 백업 파일 저장, iCloud 동기화 끄기, 기기 내 전술 삭제를 언제든 직접 할 수 있어요. 개인정보 관련 문의는 <a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a>으로 보내 주세요.</p>
       </section>`;
   } else if (!isPrivacy && !isKo) {
     bodyHtml = `      <div class="ps-doc-head">
@@ -1330,7 +1330,7 @@ export function renderPlayslatePolicy(section, langKey) {
 
       <section class="ps-doc-section">
         <h2>공식 지원 이메일</h2>
-        <p>문의는 <a href="mailto:${SUPPORT_EMAIL}"><strong>${SUPPORT_EMAIL}</strong></a>로 보내 주세요. 사용 중인 기기(iPhone, iPad, Mac 또는 브라우저)와 종목을 함께 적어 주시면 더 빠르게 도와드릴 수 있어요.</p>
+        <p>문의는 <a href="mailto:${SUPPORT_EMAIL}"><strong>${SUPPORT_EMAIL}</strong></a>으로 보내 주세요. 사용 중인 기기(iPhone, iPad, Mac 또는 브라우저)와 종목을 함께 적어 주시면 더 빠르게 도와드릴 수 있어요.</p>
         <p><strong>출시 일정 안내:</strong> iOS 17+, iPadOS 17+, macOS 14+ 네이티브 앱은 2027년 2월 출시를 준비하고 있어요. 7종 브라우저 작전판(<a href="/playslate/ko/tools/soccer/">축구</a>, <a href="/playslate/ko/tools/futsal/">풋살</a>, <a href="/playslate/ko/tools/basketball/">농구</a>, <a href="/playslate/ko/tools/handball/">핸드볼</a>, <a href="/playslate/ko/tools/volleyball/">배구</a>, <a href="/playslate/ko/tools/hockey/">하키</a>, <a href="/playslate/ko/tools/water-polo/">수구</a>)은 지금 바로 쓸 수 있어요.</p>
       </section>
 

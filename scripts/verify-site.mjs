@@ -331,6 +331,9 @@ for (const f of textFiles) {
   if (rel.startsWith("playslate/") && /apps\.apple\.com/i.test(content)) {
     errors.push(`Forbidden fake/unreleased App Store link found in firebase-hosting/public/${rel}`);
   }
+  if (rel.startsWith("playslate/") && /\b(?:ATT|IDFA)\b/.test(content)) {
+    errors.push(`Forbidden literal ATT/IDFA string found in firebase-hosting/public/${rel}`);
+  }
   if (SIX_LANG_PAGE_SET.has(rel) && STUDIO_PROMO_COPY_RE.test(content)) {
     errors.push(`Forbidden promo/principles copy found in firebase-hosting/public/${rel}`);
   }

@@ -2,15 +2,15 @@
 (()=>{
 "use strict";const PI=Math.PI;
 const WATERMARK="Made with Playslate — devluce-studio.web.app/playslate";
-const UK=["full","half","move","run","cut","pass","screen","dribble","erase","undo","clear","play","pause","reset","png","stepOf","rotate","powerPlay","ice","field","arc675","arc724","tPre","tPng","tRot","tClr","tRst","tPP1","tPP0"];
+const UK=["full","half","fullP","halfP","move","run","cut","pass","screen","dribble","erase","undo","clear","play","pause","reset","png","stepOf","rotate","pPl","ice","field","arc675","arc724","tPre","tPng","tRot","tClr","tRst","tPP1","tPP0"];
 const PK=["s433","s442","s352","f121","f22","f31","b5out","bhorns","b23","h60","h51","h321","v51","v42","vw","i122","iumb","ibox","fh433","fh3331","fhpc","w33","w42","w65"];
 const L={
-en:{u:["Full Court","Half Court","Move","Run","Cut","Pass","Screen","Dribble","Eraser","Undo","Clear Lines","Play","Pause","Reset","Save as PNG","Step {c}/{t}","Rotate","Power Play","Ice 6v6","Field 11v11","3-pt 6.75 m","3-pt 7.24 m","Switched to {f}","Saved PNG board","Rotated one spot","Cleared drawn lines","Reset play to Step 1","Flying GK active","Standard 5v5 active"],p:["4-3-3 Attack","4-4-2 Balanced","3-5-2 Back Three","1-2-1 Diamond","2-2 Box","3-1 Pivot","5-Out Motion","Horns","2-3 Zone","6-0 Defense","5-1 Defense","3-2-1 Defense","5-1 Rotation","4-2 Two Setters","W Serve Receive","1-2-2 Forecheck","Umbrella PP","Box PK","4-3-3 Standard","3-3-3-1 Press","Penalty Corner","3-3 Arc","4-2 Two Centers","6-on-5 Man-Up"]},
-ko:{u:["풀코트","반코트","이동","달리기","컷","패스","스크린","드리블","지우개","되돌리기","선 지우기","재생","일시정지","초기화","PNG로 저장","단계 {c}/{t}","로테이션","파워플레이","아이스 6대6","필드 11대11","3점 6.75 m","3점 7.24 m","배치를 바꿨어요: {f}","PNG 작전판을 저장했어요","선수들을 한 칸씩 돌렸어요","그린 선을 모두 지웠어요","1단계로 되돌렸어요","파워플레이 배치를 켰어요","기본 5인제 배치로 돌아갔어요"],p:["4-3-3 공격형","4-4-2 균형형","3-5-2 스리백","1-2-1 다이아몬드","2-2 박스","3-1 피보","5아웃 모션","혼즈","2-3 지역방어","6-0 수비","5-1 수비","3-2-1 수비","5-1 로테이션","4-2 투세터","W 리시브","1-2-2 포체크","엄브렐러 PP","박스 PK","4-3-3 기본","3-3-3-1 압박","페널티 코너","3-3 아크","4-2 더블 센터","6대5 수적 우위"]},
-ja:{u:["フルコート","ハーフ","移動","ラン","カット","パス","スクリーン","ドリブル","消しゴム","元に戻す","線を消す","再生","一時停止","戻す","PNGで保存","ステップ {c}/{t}","ローテ","パワープレー","アイス 6人制","フィールド 11人制","3P 6.75 m","3P 7.24 m","{f}に変更しました","PNG画像を保存しました","1つずつローテーションしました","描画ラインを消去しました","ステップ1に戻しました","パワープレー配置にしました","基本5人制に戻しました"],p:["4-3-3 攻撃型","4-4-2 バランス型","3-5-2 3バック","1-2-1 ダイヤモンド","2-2 ボックス","3-1 ピヴォ","5アウト","ホーンズ","2-3 ゾーン","6-0 ディフェンス","5-1 ディフェンス","3-2-1 ディフェンス","5-1 ローテ","4-2 ツーセッター","Wレシーブ","1-2-2 フォアチェック","アンブレラ PP","ボックス PK","4-3-3 ベーシック","3-3-3-1 プレス","ペナルティコーナー","3-3 アーク","4-2 ダブルセンター","6対5 マンアップ"]},
-es:{u:["Completo","Mitad","Mover","Carrera","Corte","Pase","Bloqueo","Regate","Borrar","Deshacer","Limpiar","Reproducir","Pausa","Reiniciar","Guardar PNG","Paso {c}/{t}","Rotar","Juego de 5","Hielo 6x6","Hierba 11x11","Línea 6,75 m","Línea 7,24 m","Formación cambiada: {f}","Imagen PNG guardada","Todos rotaron un puesto","Líneas borradas","Reiniciado al paso 1","Portero jugador activo","Formación 5x5 estándar"],p:["4-3-3 ofensivo","4-4-2 clásico","3-5-2 línea de 3","1-2-1 rombo","2-2 cuadrado","3-1 con pívot","5 abiertos","Horns","Zona 2-3","Defensa 6-0","Defensa 5-1","Defensa 3-2-1","Sistema 5-1","Sistema 4-2","Recepción en W","1-2-2 presión","Paraguas (PP)","Caja (PK)","4-3-3 básico","3-3-3-1 presión","Penalti córner","3-3 en arco","4-2 doble boya","6x5 superioridad"]},
-de:{u:["Ganzfeld","Halbfeld","Bewegen","Laufweg","Cut","Pass","Block","Dribbeln","Löschen","Zurück","Linien weg","Abspielen","Pause","Reset","PNG speichern","Schritt {c}/{t}","Rotieren","Powerplay","Eis 6v6","Feld 11v11","3er 6,75 m","3er 7,24 m","Formation gewechselt: {f}","PNG-Tafel gespeichert","Um eine Position rotiert","Gezeichnete Linien gelöscht","Auf Schritt 1 zurückgesetzt","Flying Goalkeeper aktiv","Standard 5 gegen 5 aktiv"],p:["4-3-3 offensiv","4-4-2 ausgewogen","3-5-2 3er-Kette","1-2-1 Raute","2-2 Quadrat","3-1 mit Pivot","5-Out","Horns","2-3-Zone","6:0-Abwehr","5:1-Abwehr","3:2:1-Abwehr","5-1-System","4-2-System","W-Annahme","1-2-2-Forecheck","Umbrella (PP)","Box (PK)","4-3-3 Standard","3-3-3-1 Pressing","Kurze Ecke","3-3-Bogen","4-2 Doppelcenter","6:5-Überzahl"]},
-"zh-hant":{u:["全場","半場","移動","跑位","切入","傳球","掩護","運球","橡皮擦","復原","清除線條","播放","暫停","重設","存成 PNG","第 {c}/{t} 步","輪轉","飛行門將","冰球 6人制","曲棍球 11人制","三分 6.75 m","三分 7.24 m","已套用 {f}","已儲存 PNG 戰術板","已輪轉一個位置","已清除所有線條","已重設回第 1 步","已切換飛行門將站位","已回到標準五人制"],p:["4-3-3 進攻型","4-4-2 平衡型","3-5-2 三中衛","1-2-1 菱形","2-2 方塊","3-1 中鋒","五外線","牛角戰術","2-3 區域聯防","6-0 防守","5-1 防守","3-2-1 防守","5-1 輪轉","4-2 雙舉球","W 型接發","1-2-2 前場壓迫","傘型以多打少","方塊以少防多","4-3-3 基本","3-3-3-1 壓迫","短角球","3-3 弧形","4-2 雙中鋒","6 打 5"]}
+en:{u:["Full Court","Half Court","Full Pitch","Half Pitch","Move","Run","Cut","Pass","Screen","Dribble","Eraser","Undo","Clear Lines","Play","Pause","Reset","Save as PNG","Step {c}/{t}","Rotate","Power Play","Ice 6v6","Field 11v11","3-pt 6.75 m","3-pt 7.24 m","Switched to {f}","Saved PNG board","Rotated one spot","Cleared drawn lines","Reset play to Step 1","Flying GK active","Standard 5v5 active"],p:["4-3-3 Attack","4-4-2 Balanced","3-5-2 Back Three","1-2-1 Diamond","2-2 Box","3-1 Pivot","5-Out Motion","Horns","2-3 Zone","6-0 Defense","5-1 Defense","3-2-1 Defense","5-1 Rotation","4-2 Two Setters","W Serve Receive","1-2-2 Forecheck","Umbrella PP","Box PK","4-3-3 Standard","3-3-3-1 Press","Penalty Corner","3-3 Arc","4-2 Two Centers","6-on-5 Man-Up"]},
+ko:{u:["풀코트","반코트","풀피치","반피치","이동","달리기","컷","패스","스크린","드리블","지우개","되돌리기","선 지우기","재생","일시정지","초기화","PNG로 저장","단계 {c}/{t}","로테이션","파워플레이","아이스 6대6","필드 11대11","3점 6.75 m","3점 7.24 m","배치를 바꿨어요: {f}","PNG 작전판을 저장했어요","선수들을 한 칸씩 돌렸어요","그린 선을 모두 지웠어요","1단계로 되돌렸어요","파워플레이 배치를 켰어요","기본 5인제 배치로 돌아갔어요"],p:["4-3-3 공격형","4-4-2 균형형","3-5-2 스리백","1-2-1 다이아몬드","2-2 박스","3-1 피보","5아웃 모션","혼즈","2-3 지역방어","6-0 수비","5-1 수비","3-2-1 수비","5-1 로테이션","4-2 투세터","W 리시브","1-2-2 포체크","엄브렐러 PP","박스 PK","4-3-3 기본","3-3-3-1 압박","페널티 코너","3-3 아크","4-2 더블 센터","6대5 수적 우위"]},
+ja:{u:["フルコート","ハーフ","フルピッチ","ハーフピッチ","移動","ラン","カット","パス","スクリーン","ドリブル","消しゴム","元に戻す","線を消す","再生","一時停止","戻す","PNGで保存","ステップ {c}/{t}","ローテ","パワープレー","アイス 6人制","フィールド 11人制","3P 6.75 m","3P 7.24 m","{f}に変更しました","PNG画像を保存しました","1つずつローテーションしました","描画ラインを消去しました","ステップ1に戻しました","パワープレー配置にしました","基本5人制に戻しました"],p:["4-3-3 攻撃型","4-4-2 バランス型","3-5-2 3バック","1-2-1 ダイヤモンド","2-2 ボックス","3-1 ピヴォ","5アウト","ホーンズ","2-3 ゾーン","6-0 ディフェンス","5-1 ディフェンス","3-2-1 ディフェンス","5-1 ローテ","4-2 ツーセッター","Wレシーブ","1-2-2 フォアチェック","アンブレラ PP","ボックス PK","4-3-3 ベーシック","3-3-3-1 プレス","ペナルティコーナー","3-3 アーク","4-2 ダブルセンター","6対5 マンアップ"]},
+es:{u:["Completo","Mitad","Campo entero","Medio campo","Mover","Carrera","Corte","Pase","Bloqueo","Regate","Borrar","Deshacer","Limpiar","Reproducir","Pausa","Reiniciar","Guardar PNG","Paso {c}/{t}","Rotar","Juego de 5","Hielo 6x6","Hierba 11x11","Línea 6,75 m","Línea 7,24 m","Formación cambiada: {f}","Imagen PNG guardada","Todos rotaron un puesto","Líneas borradas","Reiniciado al paso 1","Portero jugador activo","Formación 5x5 estándar"],p:["4-3-3 ofensivo","4-4-2 clásico","3-5-2 línea de 3","1-2-1 rombo","2-2 cuadrado","3-1 con pívot","5 abiertos","Horns","Zona 2-3","Defensa 6-0","Defensa 5-1","Defensa 3-2-1","Sistema 5-1","Sistema 4-2","Recepción en W","1-2-2 presión","Paraguas (PP)","Caja (PK)","4-3-3 básico","3-3-3-1 presión","Penalti córner","3-3 en arco","4-2 doble boya","6x5 superioridad"]},
+de:{u:["Ganzfeld","Halbfeld","Ganzfeld","Halbfeld","Bewegen","Laufweg","Cut","Pass","Block","Dribbeln","Löschen","Zurück","Linien weg","Abspielen","Pause","Reset","PNG speichern","Schritt {c}/{t}","Rotieren","Powerplay","Eis 6v6","Feld 11v11","3er 6,75 m","3er 7,24 m","Formation gewechselt: {f}","PNG-Tafel gespeichert","Um eine Position rotiert","Gezeichnete Linien gelöscht","Auf Schritt 1 zurückgesetzt","Flying Goalkeeper aktiv","Standard 5 gegen 5 aktiv"],p:["4-3-3 offensiv","4-4-2 ausgewogen","3-5-2 3er-Kette","1-2-1 Raute","2-2 Quadrat","3-1 mit Pivot","5-Out","Horns","2-3-Zone","6:0-Abwehr","5:1-Abwehr","3:2:1-Abwehr","5-1-System","4-2-System","W-Annahme","1-2-2-Forecheck","Umbrella (PP)","Box (PK)","4-3-3 Standard","3-3-3-1 Pressing","Kurze Ecke","3-3-Bogen","4-2 Doppelcenter","6:5-Überzahl"]},
+"zh-hant":{u:["全場","半場","全場","半場","移動","跑位","切入","傳球","掩護","運球","橡皮擦","復原","清除線條","播放","暫停","重設","存成 PNG","第 {c}/{t} 步","輪轉","飛行門將","冰球 6人制","曲棍球 11人制","三分 6.75 m","三分 7.24 m","已套用 {f}","已儲存 PNG 戰術板","已輪轉一個位置","已清除所有線條","已重設回第 1 步","已切換飛行門將站位","已回到標準五人制"],p:["4-3-3 進攻型","4-4-2 平衡型","3-5-2 三中衛","1-2-1 菱形","2-2 方塊","3-1 中鋒","五外線","牛角戰術","2-3 區域聯防","6-0 防守","5-1 防守","3-2-1 防守","5-1 輪轉","4-2 雙舉球","W 型接發","1-2-2 前場壓迫","傘型以多打少","方塊以少防多","4-3-3 基本","3-3-3-1 壓迫","短角球","3-3 弧形","4-2 雙中鋒","6 打 5"]}
 };
 const LANGS=[["en","EN"],["ko","한국어"],["ja","日本語"],["es","Español"],["de","Deutsch"],["zh-hant","繁體中文"]];
 const PRESETS={soccer:["s433","s442","s352"],futsal:["f121","f22","f31"],basketball:["b5out","bhorns","b23"],handball:["h60","h51","h321"],volleyball:["v51","v42","vw"],hockey_ice:["i122","iumb","ibox"],hockey_field:["fh433","fh3331","fhpc"],"water-polo":["w33","w42","w65"]};
@@ -31,25 +31,25 @@ return fs;
 }
 function getSetup(sp,pid,o){
 if(sp==="soccer"){
-const h=o.soccerSize==="5v5"?"8,50,1 24,28,4 24,72,5 42,36,8 45,64,9"
-:o.soccerSize==="7v7"?"8,50,1 22,25,2 20,50,4 22,75,3 39,34,8 39,66,10 48,50,9"
+const h=o.sSz==="5v5"?"8,50,1 24,28,4 24,72,5 42,36,8 45,64,9"
+:o.sSz==="7v7"?"8,50,1 22,25,2 20,50,4 22,75,3 39,34,8 39,66,10 48,50,9"
 :pid==="s442"?"7,50,1 21,16,2 19,38,4 19,62,5 21,84,3 37,18,7 35,40,6 35,60,8 37,82,11 48,38,9 48,62,10"
 :pid==="s352"?"7,50,1 20,25,4 18,50,5 20,75,6 34,12,2 34,35,8 31,50,14 34,65,10 34,88,3 48,38,9 48,62,11"
 :"7,50,1 21,16,2 19,38,4 19,62,5 21,84,3 33,50,6 38,31,8 38,69,10 48,19,7 51,50,9 48,81,11";
-const a=o.soccerSize==="5v5"?"92,50,1 76,30,4 76,70,5 60,35,7 60,65,10"
-:o.soccerSize==="7v7"?"92,50,1 78,25,2 80,50,4 78,75,3 63,34,6 63,66,8 55,50,9"
+const a=o.sSz==="5v5"?"92,50,1 76,30,4 76,70,5 60,35,7 60,65,10"
+:o.sSz==="7v7"?"92,50,1 78,25,2 80,50,4 78,75,3 63,34,6 63,66,8 55,50,9"
 :"93,50,1 79,18,2 81,40,4 81,60,5 79,82,3 66,22,7 68,43,6 68,57,8 66,78,11 58,40,9 58,60,10";
 return{frames:mkF(mkP(h,a,"#E03A3E","#1D4ED8","#FFF","#FFF","#FACC15"),{x:.42,y:.5},{h7:[.12,-.02],h9:[.11,.04],h2:[.16,-.02],h8:[.1,-.04]},{h7:[.15,.07],h9:[.16,-.04],h2:[.18,.01],h11:[.18,-.08]},{x:.56,y:.22},{x:.77,y:.45}),arrows:[[{type:"pass",x1:.41,y1:.48,x2:.56,y2:.22},{type:"run",x1:.49,y1:.2,x2:.69,y2:.21}],[{type:"run",x1:.62,y1:.54,x2:.77,y2:.46}],[]]};
 }
 if(sp==="futsal"){
-const h=(o.powerPlay?"54,22,GK ":"9,50,1 ")+(pid==="f22"?"27,28,4 27,72,5 47,28,10 47,72,9":pid==="f31"?"26,50,4 38,18,7 38,82,11 55,50,9":"24,50,4 39,20,7 39,80,10 52,50,9");
+const h=(o.pPl?"54,22,GK ":"9,50,1 ")+(pid==="f22"?"27,28,4 27,72,5 47,28,10 47,72,9":pid==="f31"?"26,50,4 38,18,7 38,82,11 55,50,9":"24,50,4 39,20,7 39,80,10 52,50,9");
 return{frames:mkF(mkP(h,"91,50,1 76,34,4 76,66,5 64,24,8 64,76,10","#F05A28","#1E293B","#FFF","#FFF","#FACC15"),{x:.3,y:.5},{h3:[.16,.02],h5:[.12,-.1],h4:[.14,-.04]},{h3:[.18,.12],h5:[.12,.14],h4:[.14,-.12]},{x:.53,y:.23},{x:.73,y:.42}),arrows:[[{type:"pass",x1:.29,y1:.49,x2:.53,y2:.23},{type:"run",x1:.52,y1:.5,x2:.68,y2:.42}],[{type:"pass",x1:.55,y1:.24,x2:.72,y2:.42}],[]]};
 }
 if(sp==="basketball"){
-const[h,a]=pid==="bhorns"?["56,50,1 70,32,4 70,68,5 86,11,2 86,89,3","64,50,1 75,35,4 75,65,5 84,20,2 84,80,3"]
-:pid==="b23"?["56,50,1 64,21,2 64,79,3 78,36,4 84,62,5","72,36,1 72,64,2 84,22,3 86,50,5 84,78,4"]
-:["56,50,1 66,16,2 66,84,3 86,10,4 86,90,5","64,50,1 73,25,2 73,75,3 83,23,4 83,77,5"];
-return{frames:mkF(mkP(h,a,"#C8282D","#1B365D"),{x:.59,y:.5},{h1:[.11,-.14],h2:[.06,.16],h4:[-.04,.1]},{h1:[.12,.04],h2:[.16,-.05],h5:[.02,-.14]},{x:.68,y:.36},{x:.82,y:.44}),arrows:[[{type:"screen",x1:.7,y1:.34,x2:.64,y2:.44},{type:"dribble",x1:.58,y1:.48,x2:.72,y2:.32}],[{type:"pass",x1:.72,y1:.34,x2:.83,y2:.45}],[]]};
+const[h,a]=pid==="bhorns"?["54,52,1 70,32,4 70,68,5 86,11,2 86,89,3","66,47,1 75,35,4 75,65,5 84,20,2 84,80,3"]
+:pid==="b23"?["54,52,1 64,21,2 64,79,3 78,36,4 84,62,5","72,36,1 72,64,2 84,22,3 86,50,5 84,78,4"]
+:["54,52,1 66,16,2 66,84,3 86,10,4 86,90,5","66,47,1 74,25,2 74,75,3 83,23,4 83,77,5"];
+return{frames:mkF(mkP(h,a,"#C8282D","#1B365D"),{x:.59,y:.57},{h1:[.12,-.16],h2:[.06,.16],h4:[-.04,.1]},{h1:[.12,.04],h2:[.16,-.05],h5:[.02,-.14]},{x:.69,y:.36},{x:.82,y:.44}),arrows:[[{type:"screen",x1:.71,y1:.31,x2:.65,y2:.41},{type:"dribble",x1:.57,y1:.44,x2:.72,y2:.28}],[{type:"pass",x1:.72,y1:.34,x2:.83,y2:.45}],[]]};
 }
 if(sp==="handball"){
 const a=pid==="h51"?"92,50,1 79,20,2 77,38,3 77,62,4 79,80,5 67,50,6 83,30,7"
@@ -66,7 +66,7 @@ p[5].fill="#F05A28";p[5].text="#FFF";
 return{frames:mkF(p,{x:.19,y:.52},{h1:[.22,-.26],h2:[.06,.04],h3:[.07,-.02]},{h2:[.03,-.06],h4:[.06,-.04]},{x:.43,y:.52},{x:.45,y:.22}),arrows:[[{type:"pass",x1:.2,y1:.52,x2:.43,y2:.52},{type:"run",x1:.21,y1:.76,x2:.42,y2:.52}],[{type:"pass",x1:.43,y1:.52,x2:.45,y2:.22}],[]]};
 }
 if(sp==="hockey"){
-if(o.hockeyMode==="field"){
+if(o.hMd==="field"){
 const h=pid==="fh3331"?"7,50,1 22,26,2 20,50,4 22,74,3 36,22,6 34,50,8 36,78,7 49,20,10 48,50,11 49,80,12 58,50,9"
 :pid==="fhpc"?"7,50,1 58,35,4 58,65,5 68,24,7 68,42,8 68,58,10 68,76,11 76,36,9 76,64,12 91,22,2 73,50,6"
 :"7,50,1 21,18,2 19,39,4 19,61,5 21,82,3 36,26,6 34,50,8 36,74,10 50,22,7 52,50,9 50,78,11";
@@ -89,14 +89,14 @@ const sport=root.getAttribute("data-sport")||"soccer";
 let lang=root.getAttribute("data-lang")||"en";
 if(!L[lang])lang="en";
 const st={
-sport,lang,half:sport==="basketball"||sport==="handball",hockeyMode:"ice",soccerSize:"11v11",
-arc3pt:"6.75",powerPlay:false,preset:sport==="hockey"?PRESETS.hockey_ice[0]:PRESETS[sport][0],
+sport,lang,half:sport==="basketball"||sport==="handball",hMd:"ice",sSz:"11v11",
+arc3pt:"6.75",pPl:false,preset:sport==="hockey"?PRESETS.hockey_ice[0]:PRESETS[sport][0],
 step:0,tool:"move",playing:false,speed:1,prog:0,frames:[],arrows:[[],[],[]],undo:[],
 drag:null,dragType:"mouse",draft:null
 };
 const t=(k)=>{const i=UK.indexOf(k);return(L[st.lang]||L.en).u[i]||L.en.u[i]||k;};
 const pLbl=(pid)=>{const i=PK.indexOf(pid);return(L[st.lang]||L.en).p[i]||L.en.p[i]||pid;};
-const pList=()=>st.sport==="hockey"?(st.hockeyMode==="field"?PRESETS.hockey_field:PRESETS.hockey_ice):PRESETS[st.sport];
+const pList=()=>st.sport==="hockey"?(st.hMd==="field"?PRESETS.hockey_field:PRESETS.hockey_ice):PRESETS[st.sport];
 const shell=el("div","ps-board-shell"),top=el("div","ps-board-topbar"),lGrp=el("div","ps-board-group"),rGrp=el("div","ps-board-group");
 const preSeg=el("div","ps-seg"),spWrap=el("div","ps-board-group"),viewSeg=el("div","ps-seg");
 preSeg.setAttribute("role","group");
@@ -124,62 +124,62 @@ const bUndo=el("button","ps-action-btn"),bClr=el("button","ps-action-btn");bUndo
 editGrp.append(bUndo,bClr);row2.append(tDock,editGrp);dock.append(row1,row2);
 shell.append(top,stage,dock);root.appendChild(shell);
 let tTimer=null,rafId=null,lastTs=0;
-const showToast=(m)=>{toast.textContent=m;toast.classList.add("is-visible");clearTimeout(tTimer);tTimer=setTimeout(()=>toast.classList.remove("is-visible"),2100);};
-const pushUndo=()=>{st.undo.push({step:st.step,f:clone(st.frames[st.step]),a:clone(st.arrows[st.step])});if(st.undo.length>24)st.undo.shift();};
+const shT=(m)=>{toast.textContent=m;toast.classList.add("is-visible");clearTimeout(tTimer);tTimer=setTimeout(()=>toast.classList.remove("is-visible"),2100);};
+const pUn=()=>{st.undo.push({step:st.step,f:clone(st.frames[st.step]),a:clone(st.arrows[st.step])});if(st.undo.length>24)st.undo.shift();};
 const stopPlay=()=>{st.playing=false;if(rafId)cancelAnimationFrame(rafId);rafId=null;updateUi();};
-function loadPreset(pid,silent){
+function ldP(pid,silent){
 st.preset=pid;stopPlay();
 const s=getSetup(st.sport,pid,st);
 st.frames=s.frames;st.arrows=s.arrows;st.step=0;st.undo=[];
 updateUi();draw();
-if(!silent)showToast(t("tPre").replace("{f}",pLbl(pid)));
+if(!silent)shT(t("tPre").replace("{f}",pLbl(pid)));
 }
-function rebuildSpecials(){
+function mkSp(){
 while(preSeg.firstChild)preSeg.removeChild(preSeg.firstChild);
 pList().forEach((pid)=>{
 const b=el("button","ps-seg-btn",pLbl(pid));b.type="button";
 ap(b,st.preset===pid);
-on(b,"click",()=>loadPreset(pid,false));
+on(b,"click",()=>ldP(pid,false));
 preSeg.appendChild(b);
 });
 while(spWrap.firstChild)spWrap.removeChild(spWrap.firstChild);
 if(st.sport==="soccer"){
 const sg=el("div","ps-seg");
 ["11v11","7v7","5v5"].forEach((sz)=>{
-const b=el("button","ps-seg-btn tabular",sz);b.type="button";ap(b,st.soccerSize===sz);
-on(b,"click",()=>{st.soccerSize=sz;loadPreset(st.preset,true);showToast(sz);});
+const b=el("button","ps-seg-btn tabular",sz);b.type="button";ap(b,st.sSz===sz);
+on(b,"click",()=>{st.sSz=sz;ldP(st.preset,true);shT(sz);});
 sg.appendChild(b);
 });
 spWrap.appendChild(sg);
 }else if(st.sport==="futsal"){
-const b=el("button","ps-action-btn ps-action-btn--special",t("powerPlay"));b.type="button";ap(b,st.powerPlay);
-on(b,"click",()=>{st.powerPlay=!st.powerPlay;loadPreset(st.preset,true);showToast(t(st.powerPlay?"tPP1":"tPP0"));});
+const b=el("button","ps-action-btn ps-action-btn--special",t("pPl"));b.type="button";ap(b,st.pPl);
+on(b,"click",()=>{st.pPl=!st.pPl;ldP(st.preset,true);shT(t(st.pPl?"tPP1":"tPP0"));});
 spWrap.appendChild(b);
 }else if(st.sport==="basketball"){
 const b=el("button","ps-action-btn ps-action-btn--special tabular",t(st.arc3pt==="6.75"?"arc675":"arc724"));b.type="button";ap(b,st.arc3pt==="7.24");
-on(b,"click",()=>{st.arc3pt=st.arc3pt==="6.75"?"7.24":"6.75";updateUi();draw();showToast(t(st.arc3pt==="6.75"?"arc675":"arc724"));});
+on(b,"click",()=>{st.arc3pt=st.arc3pt==="6.75"?"7.24":"6.75";updateUi();draw();shT(t(st.arc3pt==="6.75"?"arc675":"arc724"));});
 spWrap.appendChild(b);
 }else if(st.sport==="volleyball"){
 const b=el("button","ps-action-btn ps-action-btn--special","↻ "+t("rotate"));b.type="button";
 on(b,"click",()=>{
-stopPlay();pushUndo();
+stopPlay();pUn();
 const hm=st.frames[st.step].players.filter((p)=>p.team==="home");
 if(hm.length===6){const co=hm.map((p)=>[p.x,p.y]);hm.forEach((p,i)=>{p.x=co[(i+1)%6][0];p.y=co[(i+1)%6][1];});}
-draw();showToast(t("tRot"));
+draw();shT(t("tRot"));
 });
 spWrap.appendChild(b);
 }else if(st.sport==="hockey"){
 const sg=el("div","ps-seg");
 [["ice","ice",PRESETS.hockey_ice[0]],["field","field",PRESETS.hockey_field[0]]].forEach(([m,key,defP])=>{
-const b=el("button","ps-seg-btn",t(key));b.type="button";ap(b,st.hockeyMode===m);
-on(b,"click",()=>{if(st.hockeyMode!==m){st.hockeyMode=m;loadPreset(defP,false);}});
+const b=el("button","ps-seg-btn",t(key));b.type="button";ap(b,st.hMd===m);
+on(b,"click",()=>{if(st.hMd!==m){st.hMd=m;ldP(defP,false);}});
 sg.appendChild(b);
 });
 spWrap.appendChild(sg);
 }
 }
 function updateUi(){
-bFull.textContent=t("full");bHalf.textContent=t("half");
+bFull.textContent=t(st.sport==="soccer"?"fullP":"full");bHalf.textContent=t(st.sport==="soccer"?"halfP":"half");
 bFull.setAttribute("aria-pressed",st.half?"false":"true");ap(bHalf,st.half);
 wrap.classList.toggle("is-half",st.half);
 bPng.textContent="↓ "+t("png");bPlay.textContent=st.playing?"❚❚ "+t("pause"):"▶ "+t("play");
@@ -188,15 +188,15 @@ stepBtns.forEach((b,i)=>ap(b,!st.playing&&st.step===i));
 stepMeta.textContent=t("stepOf").replace("{c}",String(st.playing?Math.min(3,Math.floor(st.prog)+1):st.step+1)).replace("{t}","3");
 Object.keys(tBtns).forEach((k)=>{tBtns[k].lbl.textContent=t(tBtns[k].key);ap(tBtns[k].btn,st.tool===k);});
 canvas.classList.toggle("is-drawing",st.tool!=="move");
-rebuildSpecials();
+mkSp();
 }
-const bounds=()=>st.half?[.48,1.02]:[0,1];
+const bounds=()=>st.half?[.40,1.02]:[0,1];
 const toC=(nx,ny,w,h)=>{const px=w*.045,py=h*.065,[x0,x1]=bounds();return{x:px+((nx-x0)/(x1-x0))*(w-px*2),y:py+ny*(h-py*2)};};
 const toN=(cx,cy,w,h)=>{const px=w*.045,py=h*.065,[x0,x1]=bounds();return{x:Math.max(.02,Math.min(.98,x0+((cx-px)/(w-px*2))*(x1-x0))),y:Math.max(.03,Math.min(.97,(cy-py)/(h-py*2)))};};
 function drawCourt(ctx,w,h){
 const p0=toC(0,0,w,h),p1=toC(1,1,w,h),rx=p0.x,ry=p0.y,rw=p1.x-rx,rh=p1.y-ry;
 const X=(u)=>rx+rw*u,Y=(v)=>ry+rh*v,cy=Y(.5);
-const sf=st.sport==="hockey"?(st.hockeyMode==="field"?"field-hockey":"ice-hockey"):st.sport;
+const sf=st.sport==="hockey"?(st.hMd==="field"?"field-hockey":"ice-hockey"):st.sport;
 ctx.save();
 if(sf==="soccer"){
 ctx.fillStyle="#14472B";ctx.fillRect(0,0,w,h);
@@ -275,9 +275,16 @@ ctx.restore();
 function drawHead(c,x,y,a,s){
 c.beginPath();c.moveTo(x,y);c.lineTo(x-s*Math.cos(a-.45),y-s*Math.sin(a-.45));c.lineTo(x-s*Math.cos(a+.45),y-s*Math.sin(a+.45));c.closePath();c.fill();
 }
-function drawArrow(ctx,a,w,h,ice){
-const p1=toC(a.x1,a.y1,w,h),p2=toC(a.x2,a.y2,w,h),dx=p2.x-p1.x,dy=p2.y-p1.y,len=Math.hypot(dx,dy);
+function drawArrow(ctx,a,w,h,ice,pts,r){
+let p1=toC(a.x1,a.y1,w,h),p2=toC(a.x2,a.y2,w,h),dx=p2.x-p1.x,dy=p2.y-p1.y,len=Math.hypot(dx,dy);
 if(len<6)return;
+const ux=dx/len,uy=dy/len,pad=(r||14)+4;
+if(pts){
+if(pts.some(p=>Math.hypot(p.x-p1.x,p.y-p1.y)<pad+8)){p1={x:p1.x+ux*pad,y:p1.y+uy*pad};}
+if(pts.some(p=>Math.hypot(p.x-p2.x,p.y-p2.y)<pad+8)){p2={x:p2.x-ux*pad,y:p2.y-uy*pad};}
+dx=p2.x-p1.x;dy=p2.y-p1.y;len=Math.hypot(dx,dy);
+if(len<10)return;
+}
 const ang=Math.atan2(dy,dx),lw=Math.max(2.6,w*.0038);
 ctx.save();ctx.lineCap="round";ctx.lineJoin="round";ctx.lineWidth=lw;
 if(a.type==="run"){ctx.strokeStyle=ctx.fillStyle="#F05A28";ln(ctx,p1.x,p1.y,p2.x,p2.y);drawHead(ctx,p2.x,p2.y,ang,lw*3.4);}
@@ -302,7 +309,7 @@ const a=st.frames[i0],b=st.frames[i1];
 return{players:a.players.map((pa,i)=>{const pb=b.players[i]||pa;return{...pa,x:pa.x+(pb.x-pa.x)*e,y:pa.y+(pb.y-pa.y)*e};}),ball:{x:a.ball.x+(b.ball.x-a.ball.x)*e,y:a.ball.y+(b.ball.y-a.ball.y)*e}};
 }
 function renderScene(ctx,w,h,exp){
-const ice=st.sport==="hockey"&&st.hockeyMode==="ice";
+const ice=st.sport==="hockey"&&st.hMd==="ice";
 drawCourt(ctx,w,h);
 if(!st.playing&&st.step>0){
 const pr=st.frames[st.step-1],cu=st.frames[st.step];
@@ -310,12 +317,10 @@ ctx.save();ctx.strokeStyle=ice?"rgba(15,41,74,.22)":"rgba(255,255,255,.25)";ctx.
 cu.players.forEach((p,i)=>{const pp=pr.players[i];if(Math.hypot(p.x-pp.x,p.y-pp.y)>.015){const g1=toC(pp.x,pp.y,w,h),g2=toC(p.x,p.y,w,h);ln(ctx,g1.x,g1.y,g2.x,g2.y);}});
 ctx.restore();
 }
-const as=st.playing?Math.min(2,Math.floor(st.prog)):st.step;
-(st.arrows[as]||[]).forEach((a)=>drawArrow(ctx,a,w,h,ice));
-if(st.draft)drawArrow(ctx,st.draft,w,h,ice);
 const f=curFrame(),r=Math.max(12,Math.min(20,w*(st.half?.023:.019)));
-f.players.forEach((pl)=>{
-const pos=toC(pl.x,pl.y,w,h),lift=!exp&&st.drag===pl.id&&st.dragType==="touch"?-28:0;
+const pts=f.players.map(pl=>toC(pl.x,pl.y,w,h));
+f.players.forEach((pl,idx)=>{
+const pos=pts[idx],lift=!exp&&st.drag===pl.id&&st.dragType==="touch"?-28:0;
 if(lift){ctx.save();ctx.strokeStyle="#F05A28";ctx.lineWidth=2;ar(ctx,pos.x,pos.y,7,0,PI*2);ln(ctx,pos.x-11,pos.y,pos.x+11,pos.y);ln(ctx,pos.x,pos.y-11,pos.x,pos.y+11);ctx.restore();}
 ctx.save();ctx.shadowColor="rgba(0,0,0,.36)";ctx.shadowBlur=6;ctx.shadowOffsetY=2;
 ctx.fillStyle=pl.fill;ar(ctx,pos.x,pos.y+lift,r,0,PI*2,true);
@@ -323,6 +328,9 @@ ctx.shadowColor="transparent";ctx.strokeStyle="#FFF";ctx.lineWidth=2.2;ctx.strok
 ctx.fillStyle=pl.text;ctx.font="800 "+Math.round(r*(pl.num.length>2?.72:.96))+'px "Barlow Condensed","DM Sans",sans-serif';
 ctx.textAlign="center";ctx.textBaseline="middle";ctx.fillText(pl.num,pos.x,pos.y+lift+.5);ctx.restore();
 });
+const as=st.playing?Math.min(2,Math.floor(st.prog)):st.step;
+(st.arrows[as]||[]).forEach((a)=>drawArrow(ctx,a,w,h,ice,pts,r));
+if(st.draft)drawArrow(ctx,st.draft,w,h,ice,pts,r);
 const bp=toC(f.ball.x,f.ball.y,w,h),br=Math.max(7.5,r*.54),bl=!exp&&st.drag==="ball"&&st.dragType==="touch"?-24:0;
 ctx.save();ctx.shadowColor="rgba(0,0,0,.42)";ctx.shadowBlur=5;ctx.shadowOffsetY=2;
 ctx.fillStyle=st.sport==="basketball"?"#F05A28":st.sport==="water-polo"?"#FACC15":ice?"#0B1218":"#FFF";
@@ -342,14 +350,14 @@ if(st.playing)stopPlay();
 const pt=ptPos(e);canvas.setPointerCapture(e.pointerId);
 if(st.tool==="erase"){
 const arr=st.arrows[st.step];
-for(let i=arr.length-1;i>=0;i--){const a1=toC(arr[i].x1,arr[i].y1,pt.w,pt.h),a2=toC(arr[i].x2,arr[i].y2,pt.w,pt.h);if(distSeg(pt.x,pt.y,a1.x,a1.y,a2.x,a2.y)<=16){pushUndo();arr.splice(i,1);draw();break;}}
+for(let i=arr.length-1;i>=0;i--){const a1=toC(arr[i].x1,arr[i].y1,pt.w,pt.h),a2=toC(arr[i].x2,arr[i].y2,pt.w,pt.h);if(distSeg(pt.x,pt.y,a1.x,a1.y,a2.x,a2.y)<=16){pUn();arr.splice(i,1);draw();break;}}
 return;
 }
 if(st.tool==="move"){
 const f=st.frames[st.step],bp=toC(f.ball.x,f.ball.y,pt.w,pt.h);
 let hit=Math.hypot(pt.x-bp.x,pt.y-bp.y)<=19?"ball":null,bd=26;
 if(!hit)for(let i=f.players.length-1;i>=0;i--){const pos=toC(f.players[i].x,f.players[i].y,pt.w,pt.h),d=Math.hypot(pt.x-pos.x,pt.y-pos.y);if(d<bd){bd=d;hit=f.players[i].id;}}
-if(hit){pushUndo();st.drag=hit;st.dragType=e.pointerType||"mouse";canvas.classList.add("is-dragging");draw();}
+if(hit){pUn();st.drag=hit;st.dragType=e.pointerType||"mouse";canvas.classList.add("is-dragging");draw();}
 return;
 }
 const c=toN(pt.x,pt.y,pt.w,pt.h);st.draft={type:st.tool,x1:c.x,y1:c.y,x2:c.x,y2:c.y};draw();
@@ -366,7 +374,7 @@ draw();
 });
 const endPtr=()=>{
 if(st.drag){st.drag=null;canvas.classList.remove("is-dragging");draw();}
-if(st.draft){if(Math.hypot(st.draft.x2-st.draft.x1,st.draft.y2-st.draft.y1)>.018){pushUndo();st.arrows[st.step].push(st.draft);}st.draft=null;draw();}
+if(st.draft){if(Math.hypot(st.draft.x2-st.draft.x1,st.draft.y2-st.draft.y1)>.018){pUn();st.arrows[st.step].push(st.draft);}st.draft=null;draw();}
 };
 canvas.addEventListener("pointerup",endPtr);canvas.addEventListener("pointercancel",endPtr);
 function tick(ts){
@@ -383,10 +391,10 @@ langSel.addEventListener("change",()=>{st.lang=langSel.value;updateUi();draw();}
 stepBtns.forEach((b,i)=>on(b,"click",()=>{stopPlay();st.step=i;updateUi();draw();}));
 on(bPlay,"click",()=>{if(st.playing)return stopPlay();st.playing=true;st.prog=0;lastTs=0;updateUi();rafId=requestAnimationFrame(tick);});
 on(bSpd,"click",()=>{st.speed=st.speed===1?1.5:(st.speed===1.5?.5:1);updateUi();});
-on(bRst,"click",()=>{loadPreset(st.preset,true);showToast(t("tRst"));});
+on(bRst,"click",()=>{ldP(st.preset,true);shT(t("tRst"));});
 Object.keys(tBtns).forEach((id)=>on(tBtns[id].btn,"click",()=>{st.tool=id;updateUi();}));
 on(bUndo,"click",()=>{if(!st.undo.length)return;stopPlay();const s=st.undo.pop();st.step=s.step;st.frames[s.step]=s.f;st.arrows[s.step]=s.a;updateUi();draw();});
-on(bClr,"click",()=>{stopPlay();pushUndo();st.arrows[st.step]=[];draw();showToast(t("tClr"));});
+on(bClr,"click",()=>{stopPlay();pUn();st.arrows[st.step]=[];draw();shT(t("tClr"));});
 on(bPng,"click",()=>{
 const ow=1600,bh=st.half?1140:980,bar=58,off=document.createElement("canvas");
 off.width=ow;off.height=bh+bar;
@@ -397,10 +405,10 @@ oc.fillText(WATERMARK,ow-28,bh+bar*.5+1);
 oc.textAlign="left";oc.fillStyle="#9EB0BF";oc.font='700 22px "Barlow Condensed","DM Sans",sans-serif';
 oc.fillText(pLbl(st.preset)+"  |  "+t("stepOf").replace("{c}",String(st.step+1)).replace("{t}","3"),28,bh+bar*.5+1);
 const a=document.createElement("a");a.download="playslate-"+st.sport+"-board.png";a.href=off.toDataURL("image/png");
-document.body.appendChild(a);a.click();document.body.removeChild(a);showToast(t("tPng"));
+document.body.appendChild(a);a.click();document.body.removeChild(a);shT(t("tPng"));
 });
 if(typeof ResizeObserver!=="undefined")new ResizeObserver(draw).observe(wrap);else window.addEventListener("resize",draw);
-loadPreset(st.preset,true);
+ldP(st.preset,true);
 }
 document.addEventListener("DOMContentLoaded",()=>{document.querySelectorAll("[data-playslate-board]").forEach(initBoard);});
 })();
