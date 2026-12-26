@@ -43,6 +43,15 @@
   --app-ink-muted: #4B5563;
   --app-border: rgba(15, 23, 42, 0.08);
 }
+[data-app-skin="playslate"] {
+  --app-bg: #0B1218;
+  --app-surface: #15222C;
+  --app-accent: #F05A28;
+  --app-accent-ink: #10161D;
+  --app-ink: #F5F7F2;
+  --app-ink-muted: #9EB0BF;
+  --app-border: rgba(245, 247, 242, 0.14);
+}
 [data-app-skin="stanch"] {
   --app-bg: #0B0F14;
   --app-surface: #141A22;

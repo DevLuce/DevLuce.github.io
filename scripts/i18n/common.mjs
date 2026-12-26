@@ -32,6 +32,7 @@ export const APP_SLUGS = [
   "invopdf",
   "stanch",
   "rankrail",
+  "playslate",
 ];
 
 export const TERMS_SLUGS = ["floor2d", "invopdf"];

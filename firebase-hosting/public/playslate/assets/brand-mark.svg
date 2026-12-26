@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="psOrange" x1="68" y1="168" x2="212" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E44B1A"/>
+      <stop offset="55%" stop-color="#F05A28"/>
+      <stop offset="100%" stop-color="#FF7A45"/>
+    </linearGradient>
+    <linearGradient id="psToken" x1="44" y1="168" x2="94" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D7E0DC"/>
+    </linearGradient>
+  </defs>
+  <!-- Subtle court center-circle arc & half-line anchor (balanced for both Light & Dark surfaces) -->
+  <path d="M52 52L204 204" stroke="#6E867B" stroke-opacity="0.45" stroke-width="5" stroke-linecap="round"/>
+  <path d="M77 153A58 58 0 1 1 178 106" stroke="#6E867B" stroke-opacity="0.55" stroke-width="6" stroke-linecap="round"/>
+  <!-- 4 crisp tactical pass-arc dashes -->
+  <path d="M105 186C136 184 166 164 185 117" stroke="#7B9388" stroke-width="9" stroke-linecap="round" stroke-dasharray="14 20"/>
+  <!-- Tactile chalk-white player token node with crisp stadium-slate rim -->
+  <circle cx="68" cy="190" r="24" fill="url(#psToken)" stroke="#2F4A3E" stroke-opacity="0.55" stroke-width="3.5"/>
+  <!-- Bold Coach Signal Orange curved tactical vector arrow -->
+  <path d="M84 154C108 112 142 86 196 64" stroke="url(#psOrange)" stroke-width="24" stroke-linecap="round"/>
+  <path d="M167 48L204 60L190 97" stroke="url(#psOrange)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

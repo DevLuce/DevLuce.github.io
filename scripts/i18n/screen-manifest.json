@@ -15,6 +15,22 @@
       "bytes": 6330
     }
   },
+  "playslate": {
+    "screens": [
+      {
+        "src": "/assets/screens/playslate-s1.webp",
+        "width": 1000,
+        "height": 525,
+        "bytes": 20542
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/playslate-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 8632
+    }
+  },
   "stanch": {
     "screens": [
       {

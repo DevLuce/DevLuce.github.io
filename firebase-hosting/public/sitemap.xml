@@ -2264,6 +2264,84 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://devluce-studio.web.app/playslate/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/ko/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/zh-hant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://devluce-studio.web.app/swipeclean/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/swipeclean/privacy/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/swipeclean/ko/privacy/" />
@@ -3428,6 +3506,42 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://devluce-studio.web.app/playslate/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/privacy/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/ko/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/privacy/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/support/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/ko/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/support/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/support/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://devluce-studio.web.app/rankrail/tools/charts/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/rankrail/tools/charts/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/rankrail/ko/tools/charts/" />
@@ -3657,6 +3771,552 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/rankrail/de/tools/metadata-linter/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/rankrail/zh-hant/tools/metadata-linter/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/rankrail/tools/metadata-linter/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/tools/soccer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/soccer/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/ko/tools/soccer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/soccer/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/ja/tools/soccer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/soccer/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/es/tools/soccer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/soccer/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/de/tools/soccer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/soccer/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/zh-hant/tools/soccer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/soccer/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/soccer/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/tools/futsal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/futsal/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/ko/tools/futsal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/futsal/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/ja/tools/futsal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/futsal/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/es/tools/futsal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/futsal/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/de/tools/futsal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/futsal/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/zh-hant/tools/futsal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/futsal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/futsal/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/tools/basketball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/basketball/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/ko/tools/basketball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/basketball/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/ja/tools/basketball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/basketball/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/es/tools/basketball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/basketball/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/de/tools/basketball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/basketball/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/zh-hant/tools/basketball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/basketball/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/basketball/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/tools/handball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/handball/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/ko/tools/handball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/handball/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/ja/tools/handball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/handball/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/es/tools/handball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/handball/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/de/tools/handball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/handball/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/zh-hant/tools/handball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/handball/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/handball/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/tools/volleyball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/volleyball/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/ko/tools/volleyball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/volleyball/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/ja/tools/volleyball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/volleyball/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/es/tools/volleyball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/volleyball/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/de/tools/volleyball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/volleyball/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/zh-hant/tools/volleyball/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/volleyball/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/volleyball/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/tools/hockey/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/hockey/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/ko/tools/hockey/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/hockey/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/ja/tools/hockey/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/hockey/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/es/tools/hockey/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/hockey/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/de/tools/hockey/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/hockey/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/zh-hant/tools/hockey/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/hockey/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/hockey/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/tools/water-polo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/water-polo/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/ko/tools/water-polo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/water-polo/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/ja/tools/water-polo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/water-polo/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/es/tools/water-polo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/water-polo/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/de/tools/water-polo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/water-polo/" />
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://devluce-studio.web.app/playslate/zh-hant/tools/water-polo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/playslate/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/playslate/ko/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/playslate/ja/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/playslate/es/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/playslate/de/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/playslate/zh-hant/tools/water-polo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/playslate/tools/water-polo/" />
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>

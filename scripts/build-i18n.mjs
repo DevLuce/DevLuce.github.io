@@ -60,6 +60,13 @@ import {
   renderRankrailPolicy,
   renderRankrailTool,
 } from "./i18n/apps-22.mjs";
+import {
+  PLAYSLATE_TOOLS,
+  playslateToolPath,
+  renderPlayslate,
+  renderPlayslatePolicy,
+  renderPlayslateTool,
+} from "./i18n/apps-23.mjs";
 
 const REPO_ROOT = process.cwd();
 const PUBLIC_ROOT = path.join(REPO_ROOT, "firebase-hosting", "public");
@@ -70,6 +77,7 @@ const TIER1_IAP_SLUGS = new Set([
   "krimpo",
   "stanch",
   "rankrail",
+  "playslate",
   "invopdf",
   "retrohue",
   "skuro",
@@ -169,6 +177,20 @@ for (const lang of LANGS) {
 for (const section of ["privacy", "support"]) {
   writeHtml(`rankrail/${section}/index.html`, renderRankrailPolicy(section, "en"));
   writeHtml(`rankrail/ko/${section}/index.html`, renderRankrailPolicy(section, "ko"));
+}
+
+// 2e. Playslate (#32) — standalone 6-language landing + EN/KO privacy & support + 7×6 interactive web boards (52 pages)
+for (const lang of LANGS) {
+  writeHtml(htmlRelPath("playslate", lang.key), renderPlayslate(lang.key));
+  appCount++;
+  for (const toolId of PLAYSLATE_TOOLS) {
+    const toolRel = `${playslateToolPath(toolId, lang.key).slice(1)}index.html`;
+    writeHtml(toolRel, renderPlayslateTool(toolId, lang.key));
+  }
+}
+for (const section of ["privacy", "support"]) {
+  writeHtml(`playslate/${section}/index.html`, renderPlayslatePolicy(section, "en"));
+  writeHtml(`playslate/ko/${section}/index.html`, renderPlayslatePolicy(section, "ko"));
 }
 
 // Helper: idempotently ensure /studio-lang.js (after hreflang), /studio-shared.css (after page CSS),
@@ -325,7 +347,7 @@ const POLICY_REPLACEMENTS = [
 
 let psCount = 0;
 for (const slug of APP_SLUGS) {
-  if (slug === "lodara" || slug === "stanch" || slug === "rankrail") continue; // generated above by standalone renderers
+  if (slug === "lodara" || slug === "stanch" || slug === "rankrail" || slug === "playslate") continue; // generated above by standalone renderers
   const sections = TERMS_SLUGS.includes(slug) ? ["privacy", "terms", "support"] : ["privacy", "support"];
   for (const section of sections) {
     for (const isKo of [false, true]) {
@@ -456,6 +478,24 @@ for (const toolId of RANKRAIL_TOOLS) {
     urlBlocks.push(
       buildSitemapUrlBlock(
         `${SITE_ORIGIN}${rankrailToolPath(toolId, l.key)}`,
+        toolAlts,
+        l.key === "en" ? "0.9" : "0.85",
+        "weekly"
+      )
+    );
+  }
+}
+
+// 4e. Playslate 7 Interactive Web Boards × 6 languages (42 URLs)
+for (const toolId of PLAYSLATE_TOOLS) {
+  const toolAlts = [
+    ...LANGS.map((l) => ({ hreflang: l.hreflang, href: `${SITE_ORIGIN}${playslateToolPath(toolId, l.key)}` })),
+    { hreflang: "x-default", href: `${SITE_ORIGIN}${playslateToolPath(toolId, "en")}` },
+  ];
+  for (const l of LANGS) {
+    urlBlocks.push(
+      buildSitemapUrlBlock(
+        `${SITE_ORIGIN}${playslateToolPath(toolId, l.key)}`,
         toolAlts,
         l.key === "en" ? "0.9" : "0.85",
         "weekly"

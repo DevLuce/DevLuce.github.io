@@ -59,16 +59,19 @@ const APP_SLUGS = [
   "invopdf",
   "stanch",
   "rankrail",
+  "playslate",
 ];
 
 const TERMS_SLUGS = ["floor2d", "invopdf"];
 const SIX_LANG_POLICY_SLUGS = ["stanch"];
 const RANKRAIL_TOOL_SLUGS = ["charts", "localizations", "metadata-linter"];
+const PLAYSLATE_TOOL_SLUGS = ["soccer", "futsal", "basketball", "handball", "volleyball", "hockey", "water-polo"];
 const TIER1_IAP_SLUGS = [
   "floor2d",
   "krimpo",
   "stanch",
   "rankrail",
+  "playslate",
   "invopdf",
   "retrohue",
   "skuro",
@@ -120,6 +123,9 @@ const STANCH_STALE_AD_RE = /(\bAdMob\b|GoogleMobileAds|UserMessagingPlatform|Ad\
 const RANKRAIL_521_RE = /\b(?:Toplify|Astro|Sensor\s+Tower|AppTweak|Appfigures|DeepL|data\.ai|AppMagic|MobileAction|AppRadar)\b/i;
 const RANKRAIL_PROMO_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|免費|\$0|0원)/i;
 const RANKRAIL_OLD_EMAIL_RE = /whchoi000@gmail\.com/i;
+const PLAYSLATE_521_RE = /\b(?:TacticalPad|Coach\s+Tactic\s+Board|The\s+Hoops\s+Geek|Keynote|FIFA|NBA|FIBA|IHF|FIVB|IIHF|FIH|NHL|KakaoTalk|WhatsApp|Reels|Shorts)\b/i;
+const PLAYSLATE_PROMO_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|免費|할인|\bdiscount\b|\$)/i;
+const PLAYSLATE_OLD_EMAIL_RE = /whchoi000@gmail\.com/i;
 const STUDIO_PROMO_COPY_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|免費|구독\s*없음|엔지니어링\s*원칙|공예|정직한|만듦새|#principles)/i;
 const XSS_RE = /innerHTML|outerHTML|insertAdjacentHTML|document\.write/i;
 
@@ -167,8 +173,26 @@ const RANKRAIL_TOOL_PAGES = RANKRAIL_TOOL_SLUGS.flatMap((tool) =>
   )
 );
 
-const REQUIRED_PAGES = [...HUB_PAGES, ...APP_LANDING_PAGES, ...PRIVACY_SUPPORT_PAGES, ...RANKRAIL_TOOL_PAGES];
-const SIX_LANG_PAGE_SET = new Set([...HUB_PAGES, ...APP_LANDING_PAGES, ...SIX_LANG_POLICY_PAGES, ...RANKRAIL_TOOL_PAGES]);
+const PLAYSLATE_TOOL_PAGES = PLAYSLATE_TOOL_SLUGS.flatMap((tool) =>
+  LANG_SEGS.map((l) =>
+    l.seg ? `playslate/${l.seg}/tools/${tool}/index.html` : `playslate/tools/${tool}/index.html`
+  )
+);
+
+const REQUIRED_PAGES = [
+  ...HUB_PAGES,
+  ...APP_LANDING_PAGES,
+  ...PRIVACY_SUPPORT_PAGES,
+  ...RANKRAIL_TOOL_PAGES,
+  ...PLAYSLATE_TOOL_PAGES,
+];
+const SIX_LANG_PAGE_SET = new Set([
+  ...HUB_PAGES,
+  ...APP_LANDING_PAGES,
+  ...SIX_LANG_POLICY_PAGES,
+  ...RANKRAIL_TOOL_PAGES,
+  ...PLAYSLATE_TOOL_PAGES,
+]);
 
 function walk(dir, out = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -294,6 +318,18 @@ for (const f of textFiles) {
   }
   if (rel.startsWith("rankrail/") && /&amp;(?:amp|middot|lt|gt|quot|nbsp);/i.test(content)) {
     errors.push(`Double-escaped HTML entity found in firebase-hosting/public/${rel}`);
+  }
+  if ((rel.startsWith("playslate/") || HUB_PAGES.includes(rel)) && PLAYSLATE_521_RE.test(content)) {
+    errors.push(`Forbidden Playslate competitor/league trademark found in firebase-hosting/public/${rel}`);
+  }
+  if (rel.startsWith("playslate/") && PLAYSLATE_PROMO_RE.test(content)) {
+    errors.push(`Forbidden price/free/discount wording found in firebase-hosting/public/${rel}`);
+  }
+  if (rel.startsWith("playslate/") && PLAYSLATE_OLD_EMAIL_RE.test(content)) {
+    errors.push(`Forbidden legacy email whchoi000@gmail.com found in firebase-hosting/public/${rel}`);
+  }
+  if (rel.startsWith("playslate/") && /apps\.apple\.com/i.test(content)) {
+    errors.push(`Forbidden fake/unreleased App Store link found in firebase-hosting/public/${rel}`);
   }
   if (SIX_LANG_PAGE_SET.has(rel) && STUDIO_PROMO_COPY_RE.test(content)) {
     errors.push(`Forbidden promo/principles copy found in firebase-hosting/public/${rel}`);
@@ -672,6 +708,7 @@ for (const file of htmlFiles) {
       val.startsWith("invopdf://") ||
       val.startsWith("stanch://") ||
       val.startsWith("rankrail://") ||
+      val.startsWith("playslate://") ||
       val.startsWith("#")
     ) {
       continue;
@@ -851,6 +888,7 @@ for (const relJs of [
   "rankrail/tools/charts/charts.js",
   "rankrail/tools/localizations/localizations.js",
   "rankrail/tools/metadata-linter/metadata-linter.js",
+  "playslate/playslate-board.js",
 ]) {
   const jsPath = path.join(ROOT, relJs);
   if (!fs.existsSync(jsPath)) {
