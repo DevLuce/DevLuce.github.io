@@ -165,6 +165,28 @@
             "value": "public, max-age=3600"
           }
         ]
+      },
+      {
+        "source": "/kasom-compare/assets/*.js",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=300, must-revalidate"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'"
+          }
+        ]
+      },
+      {
+        "source": "/kasom-compare/assets/vendor/**/*.mjs",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "text/javascript; charset=utf-8"
+          }
+        ]
       }
     ]
   }

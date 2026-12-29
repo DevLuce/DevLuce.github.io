@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://firestore.googleapis.com; base-uri 'none'; form-action 'none'" />
+  <title>Kasom Compare — 瀏覽器本機 PDF 與文件比對工具</title>
+  <meta name="description" content="免上傳檔案，直接在瀏覽器本機端比對 PDF、DOCX 或純文字差異。自動忽略邊界、字型與頁首雜訊，快速找出真正修改的內容。" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#161719" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://devluce-studio.web.app/kasom-compare/zh-hant/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/kasom-compare/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/kasom-compare/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/kasom-compare/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/kasom-compare/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/kasom-compare/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/kasom-compare/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/kasom-compare/" />
+  <script src="/kasom-compare/assets/referrer.js"></script>
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Kasom Compare — 瀏覽器本機 PDF 與文件比對工具" />
+  <meta property="og:description" content="免上傳檔案，直接在瀏覽器本機端比對 PDF、DOCX 或純文字差異。自動忽略邊界、字型與頁首雜訊，快速找出真正修改的內容。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/kasom-compare/zh-hant/" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/og/og-studio-en-v3.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kasom Compare — 瀏覽器本機 PDF 與文件比對工具" />
+  <meta name="twitter:description" content="免上傳檔案，直接在瀏覽器本機端比對 PDF、DOCX 或純文字差異。自動忽略邊界、字型與頁首雜訊，快速找出真正修改的內容。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/og/og-studio-en-v3.png" />
+  <link rel="stylesheet" href="/studio-shared.css" />
+  <link rel="stylesheet" href="/kasom-compare/assets/kasom-compare.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://devluce-studio.web.app/#organization","name":"DevLuce Studio","url":"https://devluce-studio.web.app/","logo":"https://devluce-studio.web.app/icon-512.png"},{"@type":"WebApplication","@id":"https://devluce-studio.web.app/kasom-compare/#webtool","name":"Kasom Compare","url":"https://devluce-studio.web.app/kasom-compare/zh-hant/","description":"免上傳檔案，直接在瀏覽器本機端比對 PDF、DOCX 或純文字差異。自動忽略邊界、字型與頁首雜訊，快速找出真正修改的內容。","applicationCategory":"BusinessApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript and Web Workers","inLanguage":["en","ko","ja","es","de","zh-Hant"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://devluce-studio.web.app/#organization"}}]}</script>
+</head>
+<body class="kc">
+  <a class="kc-skip" href="#tool">跳至比對工具</a>
+  <header class="kc-top">
+    <div class="kc-wrap kc-top__row">
+      <a class="kc-word" href="/kasom-compare/zh-hant/">Kasom <b>Compare</b></a>
+      <p class="kc-badge"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.5 13.5 4v4c0 3.2-2.3 5.6-5.5 6.5C4.8 13.6 2.5 11.2 2.5 8V4z"/><path d="m5.6 8 1.7 1.7 3.2-3.4"/></svg><span>瀏覽器本機處理 · 檔案上傳 0 位元組</span></p>
+      <details class="kc-lang">
+        <summary aria-label="語言: 繁體中文">繁體中文</summary>
+        <nav aria-label="語言">
+          <a href="/kasom-compare/?lang=en" hreflang="en" lang="en">English</a>
+          <a href="/kasom-compare/ko/" hreflang="ko" lang="ko">한국어</a>
+          <a href="/kasom-compare/ja/" hreflang="ja" lang="ja">日本語</a>
+          <a href="/kasom-compare/es/" hreflang="es" lang="es">Español</a>
+          <a href="/kasom-compare/de/" hreflang="de" lang="de">Deutsch</a>
+          <span aria-current="page">繁體中文</span>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main class="kc-wrap" id="main">
+    <div class="kc-intro">
+      <h1>只看兩份文件真正改動的地方</h1>
+      <p>放入修改前後的檔案，自動略過邊界、字型與頁碼差異，只標示實際改動的文字。</p>
+    </div>
+    <noscript><p class="kc-note">所有處理都在瀏覽器內進行，因此需要 JavaScript。</p></noscript>
+
+    <div class="kc-tool" id="tool" tabindex="-1">
+      <div class="kc-tabs" role="tablist" aria-label="輸入方式">
+        <button type="button" role="tab" id="tab-file" aria-controls="panel-file" aria-selected="true">比對檔案</button>
+        <button type="button" role="tab" id="tab-paste" aria-controls="panel-paste" aria-selected="false" tabindex="-1">貼上文字</button>
+      </div>
+
+      <div role="tabpanel" id="panel-file" aria-labelledby="tab-file">
+        <div class="kc-wells">
+          <section class="kc-well" data-side="a" aria-labelledby="well-a">
+            <h2 class="kc-well__title" id="well-a">原始文件 A</h2>
+            <div class="kc-well__empty">
+              <span class="kc-well__icon"><svg viewBox="0 0 32 40" width="32" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h17l9 9v27H3z"/><path d="M20 2v9h9"/></svg></span>
+              <p class="kc-well__drop">將檔案拖放到這裡</p>
+              <button class="kc-btn" type="button" data-choose="a" aria-describedby="formats limits" aria-label="選擇檔案: 原始文件 A">選擇檔案</button>
+            </div>
+            <div class="kc-well__file" hidden>
+              <span class="kc-well__icon"><svg viewBox="0 0 32 40" width="32" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h17l9 9v27H3z"/><path d="M20 2v9h9"/></svg></span>
+              <p class="kc-well__name" data-name="a"></p>
+              <p class="kc-well__meta" data-meta="a"></p>
+              <div class="kc-well__actions">
+                <button class="kc-btn kc-btn--small" type="button" data-choose="a" aria-label="更換: 原始文件 A">更換</button>
+                <button class="kc-btn kc-btn--small" type="button" data-remove="a">×</button>
+              </div>
+            </div>
+            <p class="kc-error" data-error="a" role="alert"></p>
+            <input type="file" data-input="a" accept=".pdf,.docx,.txt,.md,.markdown,.text" hidden multiple />
+          </section>
+          <section class="kc-well" data-side="b" aria-labelledby="well-b">
+            <h2 class="kc-well__title" id="well-b">修改後文件 B</h2>
+            <div class="kc-well__empty">
+              <span class="kc-well__icon"><svg viewBox="0 0 32 40" width="32" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h17l9 9v27H3z"/><path d="M20 2v9h9"/></svg></span>
+              <p class="kc-well__drop">將檔案拖放到這裡</p>
+              <button class="kc-btn" type="button" data-choose="b" aria-describedby="formats limits" aria-label="選擇檔案: 修改後文件 B">選擇檔案</button>
+            </div>
+            <div class="kc-well__file" hidden>
+              <span class="kc-well__icon"><svg viewBox="0 0 32 40" width="32" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h17l9 9v27H3z"/><path d="M20 2v9h9"/></svg></span>
+              <p class="kc-well__name" data-name="b"></p>
+              <p class="kc-well__meta" data-meta="b"></p>
+              <div class="kc-well__actions">
+                <button class="kc-btn kc-btn--small" type="button" data-choose="b" aria-label="更換: 修改後文件 B">更換</button>
+                <button class="kc-btn kc-btn--small" type="button" data-remove="b">×</button>
+              </div>
+            </div>
+            <p class="kc-error" data-error="b" role="alert"></p>
+            <input type="file" data-input="b" accept=".pdf,.docx,.txt,.md,.markdown,.text" hidden multiple />
+          </section>
+        </div>
+        <p class="kc-formats" id="formats">支援：文字 PDF · DOCX · TXT · MD / 不支援：韓文 HWP · 影像掃描 PDF</p>
+        <p class="kc-limits" id="limits">每個檔案上限 25 MB、150 頁</p>
+      </div>
+
+      <div role="tabpanel" id="panel-paste" aria-labelledby="tab-paste" hidden>
+        <div class="kc-wells">
+          <div class="kc-paste">
+            <label for="text-a">原始文件 A</label>
+            <textarea id="text-a" rows="9" placeholder="在此貼上文字" spellcheck="false" autocomplete="off"></textarea>
+            <p class="kc-error" data-error="paste-a" role="alert"></p>
+          </div>
+          <div class="kc-paste">
+            <label for="text-b">修改後文件 B</label>
+            <textarea id="text-b" rows="9" placeholder="在此貼上文字" spellcheck="false" autocomplete="off"></textarea>
+            <p class="kc-error" data-error="paste-b" role="alert"></p>
+          </div>
+        </div>
+        <div class="kc-center"><button class="kc-btn kc-btn--main" type="button" id="compare-text">開始比對</button></div>
+      </div>
+
+      <div class="kc-center"><button class="kc-btn kc-btn--sample" type="button" id="sample">體驗範例合約</button></div>
+      <div class="kc-status">
+        <p id="status" role="status"></p>
+        <button class="kc-btn kc-btn--small" type="button" id="cancel" hidden>取消</button>
+        <p class="kc-error" id="general-error" role="alert"></p>
+      </div>
+    </div>
+
+    <section class="kc-result" id="result" aria-label="比對結果" tabindex="-1" hidden>
+      <div class="kc-bar">
+        <div class="kc-sum">
+          <p class="kc-sum__total" id="total"></p>
+          <ul class="kc-sum__kinds">
+            <li class="is-mod"><i aria-hidden="true">~</i>修改 <b id="n-mod"></b></li>
+            <li class="is-ins"><i aria-hidden="true">+</i>新增 <b id="n-ins"></b></li>
+            <li class="is-del"><i aria-hidden="true">−</i>刪除 <b id="n-del"></b></li>
+          </ul>
+          <div class="kc-nav" id="nav">
+            <button class="kc-btn kc-btn--icon" type="button" id="prev" aria-label="上一項變更" title="上一項變更 (↑)"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg></button>
+            <span id="position" aria-hidden="true"></span>
+            <button class="kc-btn kc-btn--icon" type="button" id="next" aria-label="下一項變更" title="下一項變更 (↓)"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5"/></svg></button>
+          </div>
+          <button class="kc-btn kc-btn--small" type="button" id="copy">複製變更摘要</button>
+        </div>
+        <div class="kc-opts">
+          <fieldset class="kc-checks">
+            <legend class="kc-sr">要忽略的差異</legend>
+            <label class="kc-check"><input type="checkbox" data-option="ignoreHeaders" checked /><span>忽略頁首與頁碼</span></label>
+            <label class="kc-check"><input type="checkbox" data-option="ignoreWhitespace" checked /><span>忽略空白與換行</span></label>
+            <label class="kc-check"><input type="checkbox" data-option="ignorePunctuationCase" /><span>忽略標點與大小寫</span></label>
+          </fieldset>
+          <fieldset class="kc-seg">
+            <legend class="kc-sr">檢視</legend>
+            <label><input type="radio" name="view" value="side" checked /><span>並排檢視</span></label>
+            <label><input type="radio" name="view" value="unified" /><span>合併檢視</span></label>
+            <label><input type="radio" name="view" value="only" /><span>只看變更</span></label>
+          </fieldset>
+        </div>
+      </div>
+      <p class="kc-sr" id="announce" role="status"></p>
+      <div class="kc-zero" id="zero" hidden>
+        <p><span aria-hidden="true">✓ </span><strong>內文完全相同（0 項差異）</strong></p>
+        <p>此結果套用目前開啟的忽略設定。圖片與格式不在比對範圍內。</p>
+      </div>
+      <ul class="kc-notes" id="notes"></ul>
+      <div class="kc-sheet">
+        <div class="kc-sheet__head"><p id="head-a"></p><p id="head-b"></p></div>
+        <div class="kc-doc" id="doc" role="region" aria-labelledby="head-a head-b" tabindex="0"></div>
+      </div>
+
+      <aside class="kc-cta" aria-labelledby="cta-title">
+        <div>
+          <h2 id="cta-title">您對 Mac 專用離線 App「Kasom Compare」有興趣嗎？</h2>
+          <p>我們正在評估推出 Mac App，提供掃描 PDF 的 OCR 比對、匯出變更摘要 PDF 報告，以及大型文件的快速比對。</p>
+        </div>
+        <div class="kc-cta__act">
+          <button class="kc-btn kc-btn--main" type="button" id="interest">我對 Mac App 有興趣</button>
+          <p id="interest-status" role="status"></p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="kc-scope" aria-labelledby="scope">
+      <h2 id="scope">會比對與不會比對的內容</h2>
+      <div>
+        <ul class="is-yes"><li>PDF、DOCX、TXT、MD 的內文文字（包含表格內文字）</li><li>DOCX 的註腳與章節附註、PDF 表單中填寫的值</li><li>移動過的文字（顯示為一項刪除與一項新增）</li></ul>
+        <ul class="is-no"><li>圖片、簽名、印章、顏色與版面</li><li>註解、自動編號、追蹤修訂中已刪除的文字</li><li>無法選取文字的掃描頁面</li></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="kc-foot site-footer">
+    <div class="kc-wrap">
+      <p class="kc-foot__privacy">所有文件僅在您的瀏覽器本機端進行比對，絕不上傳至外部伺服器。為改善服務，僅以零 Cookie、零個人資料方式統計匿名每日使用次數。</p>
+      <div class="kc-foot__series">
+        <h2>Kasom Mac 工具</h2>
+        <ul>
+          <li><b>Kasom Redact</b> <span>PDF 個資遮蔽・OCR</span> <em>尚未推出</em></li>
+          <li><a href="/kasom-compress/zh-hant/"><b>Kasom Compress</b></a> <span>檔案暫存架・批次壓縮</span></li>
+        </ul>
+      </div>
+      <nav class="lang-switch lang-switch--footer" aria-label="語言">
+        <a href="/kasom-compare/?lang=en" hreflang="en" lang="en" data-lang-choice="en">English</a>
+        <a href="/kasom-compare/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+        <a href="/kasom-compare/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+        <a href="/kasom-compare/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+        <a href="/kasom-compare/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+        <span class="is-active" aria-current="page">繁體中文</span>
+      </nav>
+      <p class="kc-foot__copy">© 2026 DevLuce Studio · <a href="/zh-hant/">工作室首頁</a></p>
+    </div>
+  </footer>
+  <script type="application/json" id="kc-data">{"lang":"zh-Hant","count":"zh","ui":{"tabFile":"比對檔案","tabPaste":"貼上文字","tabs":"輸入方式","wellA":"原始文件 A","wellB":"修改後文件 B","drop":"將檔案拖放到這裡","choose":"選擇檔案","replace":"更換","remove":"移除 {name}","formats":"支援：文字 PDF · DOCX · TXT · MD / 不支援：韓文 HWP · 影像掃描 PDF","limits":"每個檔案上限 25 MB、150 頁","sample":"體驗範例合約","sampleA":"服務合約 v1（範例）","sampleB":"服務合約 v2（範例）","placeholder":"在此貼上文字","compare":"開始比對","cancel":"取消","canceled":"已取消比對。","reading":"正在讀取文件 {side}","readingPages":"正在讀取文件 {side}：第 {page} 頁，共 {pages} 頁","comparing":"比對中…","total":"共 {n} 項變更","mod":"修改","ins":"新增","del":"刪除","ignoreHeaders":"忽略頁首與頁碼","ignoreWhitespace":"忽略空白與換行","ignorePunct":"忽略標點與大小寫","ignoreGroup":"要忽略的差異","prev":"上一項變更","next":"下一項變更","position":"{i} / {n}","copy":"複製變更摘要","copied":"已複製摘要","copyFailed":"瀏覽器封鎖了剪貼簿存取，無法複製。","view":"檢視","side":"並排檢視","unified":"合併檢視","only":"只看變更","result":"比對結果","zero":"內文完全相同（0 項差異）","zeroNote":"此結果套用目前開啟的忽略設定。圖片與格式不在比對範圍內。","before":"修改前","after":"修改後","showing":"第 {i} 項變更，共 {n} 項。{what}","nHeaders":"視為頁首、頁尾或頁碼而排除：A {a} 行，B {b} 行","nLow":"文件 {side} 第 {pages} 頁幾乎沒有文字，可能是圖片，因此未比對。","nApprox":"兩份文件差異極多，部分標示範圍可能比實際變更更寬。","nTruncated":"以下僅顯示前 {n} 項變更，總數則計入全部變更。","sampleTag":"範例","ctaDone":"已記錄您的意願","ctaFail":"目前無法記錄。","errors":{"scanned_pdf":"此 PDF 是以影像掃描的文件。網頁工具只能比對含有文字的 PDF。","encrypted_pdf":"無法開啟受密碼保護的 PDF。","protected_docx":"此檔案受密碼保護，或以舊版 DOC 格式儲存。請另存為一般 DOCX 後再試一次。","unsupported":"不支援此格式。請使用文字 PDF、DOCX、TXT 或 MD 檔案。","too_large":"檔案超過 25 MB 或 150 頁的上限。","too_long":"文字量過大，無法在瀏覽器中安全比對。請分割文件後再試一次。","timeout":"比對時間過長，已停止。請改用較短的文件。","parse":"無法讀取此檔案，檔案可能已損毀。","empty":"沒有可比對的文字。","encoding":"無法辨識文字編碼。請以 UTF-8 儲存後再試一次。"}},"sample":{"a":"服務合約\n\n楓港工作室（以下稱「甲方」）與北風印刷廠（以下稱「乙方」）訂立本合約如下。\n\n第一條（費用）甲方應於請款日起10個工作日內，向乙方支付總額新臺幣120,000元。\n\n第二條（交期）乙方應於簽約日起30日內交付完成之印刷品。\n\n第三條（違約金）如有遲延，乙方每日應支付總費用0.1%之違約金。\n\n第四條（修改）費用包含兩次修改。額外修改依時薪另行計費。\n\n第五條（保密）雙方於合約終止後三年內，不得對外揭露因業務知悉之資訊。\n\n雙方確認上述內容後簽署。","b":"服務合約\n\n楓港工作室（以下稱「甲方」）與北風印刷廠（以下稱「乙方」）訂立本合約如下。\n\n第一條（費用）甲方應於請款日起10個工作日內，向乙方支付總額新臺幣150,000元。\n\n第二條（交期）乙方應於簽約日起45日內交付完成之印刷品。\n\n第三條（違約金）如有遲延，乙方每日應支付總費用0.3%之違約金。\n\n第四條（修改）費用包含兩次修改。\n\n第五條（保密）雙方於合約終止後三年內，不得對外揭露因業務知悉之資訊。\n\n第六條（特別約定）未經甲方書面同意，乙方不得將成品用於宣傳。\n\n雙方確認上述內容後簽署。"}}</script>
+  <script type="module" src="/kasom-compare/assets/app.js"></script>
+</body>
+</html>

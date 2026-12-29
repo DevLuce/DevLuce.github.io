@@ -504,6 +504,18 @@ for (const toolId of PLAYSLATE_TOOLS) {
   }
 }
 
+// 4f. Kasom Compare web tool × 6 languages (pages come from scripts/build-kasom-compare.mjs)
+const compareAlts = [
+  ...LANGS.map((l) => ({ hreflang: l.hreflang, href: fullUrl("kasom-compare", l.key) })),
+  { hreflang: "x-default", href: fullUrl("kasom-compare", "en") },
+];
+for (const l of LANGS) {
+  urlBlocks.push(
+    buildSitemapUrlBlock(fullUrl("kasom-compare", l.key), compareAlts, l.key === "en" ? "0.9" : "0.85", "weekly")
+      .replace(/<lastmod>[^<]*</, "<lastmod>2026-12-29<")
+  );
+}
+
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">

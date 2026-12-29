@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://firestore.googleapis.com; base-uri 'none'; form-action 'none'" />
+  <title>Kasom Compare — 브라우저 로컬 PDF·문서 비교 도구</title>
+  <meta name="description" content="파일 업로드 없이 브라우저 안에서 PDF·DOCX·텍스트 문서의 바뀐 문장만 정확히 비교하세요. 여백·글꼴·머리글 오탐을 줄이고 변경점만 한눈에 확인합니다." />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#161719" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://devluce-studio.web.app/kasom-compare/ko/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/kasom-compare/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/kasom-compare/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/kasom-compare/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/kasom-compare/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/kasom-compare/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/kasom-compare/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/kasom-compare/" />
+  <script src="/kasom-compare/assets/referrer.js"></script>
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Kasom Compare — 브라우저 로컬 PDF·문서 비교 도구" />
+  <meta property="og:description" content="파일 업로드 없이 브라우저 안에서 PDF·DOCX·텍스트 문서의 바뀐 문장만 정확히 비교하세요. 여백·글꼴·머리글 오탐을 줄이고 변경점만 한눈에 확인합니다." />
+  <meta property="og:url" content="https://devluce-studio.web.app/kasom-compare/ko/" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/og/og-studio-ko-v3.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kasom Compare — 브라우저 로컬 PDF·문서 비교 도구" />
+  <meta name="twitter:description" content="파일 업로드 없이 브라우저 안에서 PDF·DOCX·텍스트 문서의 바뀐 문장만 정확히 비교하세요. 여백·글꼴·머리글 오탐을 줄이고 변경점만 한눈에 확인합니다." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/og/og-studio-ko-v3.png" />
+  <link rel="stylesheet" href="/studio-shared.css" />
+  <link rel="stylesheet" href="/kasom-compare/assets/kasom-compare.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://devluce-studio.web.app/#organization","name":"DevLuce Studio","url":"https://devluce-studio.web.app/","logo":"https://devluce-studio.web.app/icon-512.png"},{"@type":"WebApplication","@id":"https://devluce-studio.web.app/kasom-compare/#webtool","name":"Kasom Compare","url":"https://devluce-studio.web.app/kasom-compare/ko/","description":"파일 업로드 없이 브라우저 안에서 PDF·DOCX·텍스트 문서의 바뀐 문장만 정확히 비교하세요. 여백·글꼴·머리글 오탐을 줄이고 변경점만 한눈에 확인합니다.","applicationCategory":"BusinessApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript and Web Workers","inLanguage":["en","ko","ja","es","de","zh-Hant"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://devluce-studio.web.app/#organization"}}]}</script>
+</head>
+<body class="kc">
+  <a class="kc-skip" href="#tool">비교 도구로 건너뛰기</a>
+  <header class="kc-top">
+    <div class="kc-wrap kc-top__row">
+      <a class="kc-word" href="/kasom-compare/ko/">Kasom <b>Compare</b></a>
+      <p class="kc-badge"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.5 13.5 4v4c0 3.2-2.3 5.6-5.5 6.5C4.8 13.6 2.5 11.2 2.5 8V4z"/><path d="m5.6 8 1.7 1.7 3.2-3.4"/></svg><span>브라우저 로컬 처리 · 파일 업로드 0바이트</span></p>
+      <details class="kc-lang">
+        <summary aria-label="언어: 한국어">한국어</summary>
+        <nav aria-label="언어">
+          <a href="/kasom-compare/?lang=en" hreflang="en" lang="en">English</a>
+          <span aria-current="page">한국어</span>
+          <a href="/kasom-compare/ja/" hreflang="ja" lang="ja">日本語</a>
+          <a href="/kasom-compare/es/" hreflang="es" lang="es">Español</a>
+          <a href="/kasom-compare/de/" hreflang="de" lang="de">Deutsch</a>
+          <a href="/kasom-compare/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main class="kc-wrap" id="main">
+    <div class="kc-intro">
+      <h1>두 문서에서 바뀐 곳만 보세요</h1>
+      <p>수정 전과 후의 파일을 넣으면 여백, 글꼴, 쪽번호 차이는 빼고 실제로 바뀐 문구만 표시합니다.</p>
+    </div>
+    <noscript><p class="kc-note">모든 처리를 브라우저 안에서 하므로 JavaScript가 필요합니다.</p></noscript>
+
+    <div class="kc-tool" id="tool" tabindex="-1">
+      <div class="kc-tabs" role="tablist" aria-label="입력 방법">
+        <button type="button" role="tab" id="tab-file" aria-controls="panel-file" aria-selected="true">파일 비교</button>
+        <button type="button" role="tab" id="tab-paste" aria-controls="panel-paste" aria-selected="false" tabindex="-1">텍스트 붙여넣기</button>
+      </div>
+
+      <div role="tabpanel" id="panel-file" aria-labelledby="tab-file">
+        <div class="kc-wells">
+          <section class="kc-well" data-side="a" aria-labelledby="well-a">
+            <h2 class="kc-well__title" id="well-a">원본 문서 A</h2>
+            <div class="kc-well__empty">
+              <span class="kc-well__icon"><svg viewBox="0 0 32 40" width="32" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h17l9 9v27H3z"/><path d="M20 2v9h9"/></svg></span>
+              <p class="kc-well__drop">여기에 파일을 놓으세요</p>
+              <button class="kc-btn" type="button" data-choose="a" aria-describedby="formats limits" aria-label="파일 선택: 원본 문서 A">파일 선택</button>
+            </div>
+            <div class="kc-well__file" hidden>
+              <span class="kc-well__icon"><svg viewBox="0 0 32 40" width="32" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h17l9 9v27H3z"/><path d="M20 2v9h9"/></svg></span>
+              <p class="kc-well__name" data-name="a"></p>
+              <p class="kc-well__meta" data-meta="a"></p>
+              <div class="kc-well__actions">
+                <button class="kc-btn kc-btn--small" type="button" data-choose="a" aria-label="바꾸기: 원본 문서 A">바꾸기</button>
+                <button class="kc-btn kc-btn--small" type="button" data-remove="a">×</button>
+              </div>
+            </div>
+            <p class="kc-error" data-error="a" role="alert"></p>
+            <input type="file" data-input="a" accept=".pdf,.docx,.txt,.md,.markdown,.text" hidden multiple />
+          </section>
+          <section class="kc-well" data-side="b" aria-labelledby="well-b">
+            <h2 class="kc-well__title" id="well-b">수정 문서 B</h2>
+            <div class="kc-well__empty">
+              <span class="kc-well__icon"><svg viewBox="0 0 32 40" width="32" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h17l9 9v27H3z"/><path d="M20 2v9h9"/></svg></span>
+              <p class="kc-well__drop">여기에 파일을 놓으세요</p>
+              <button class="kc-btn" type="button" data-choose="b" aria-describedby="formats limits" aria-label="파일 선택: 수정 문서 B">파일 선택</button>
+            </div>
+            <div class="kc-well__file" hidden>
+              <span class="kc-well__icon"><svg viewBox="0 0 32 40" width="32" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h17l9 9v27H3z"/><path d="M20 2v9h9"/></svg></span>
+              <p class="kc-well__name" data-name="b"></p>
+              <p class="kc-well__meta" data-meta="b"></p>
+              <div class="kc-well__actions">
+                <button class="kc-btn kc-btn--small" type="button" data-choose="b" aria-label="바꾸기: 수정 문서 B">바꾸기</button>
+                <button class="kc-btn kc-btn--small" type="button" data-remove="b">×</button>
+              </div>
+            </div>
+            <p class="kc-error" data-error="b" role="alert"></p>
+            <input type="file" data-input="b" accept=".pdf,.docx,.txt,.md,.markdown,.text" hidden multiple />
+          </section>
+        </div>
+        <p class="kc-formats" id="formats">지원: 텍스트 PDF · DOCX · TXT · MD / 미지원: 한글(HWP) · 이미지 스캔 PDF</p>
+        <p class="kc-limits" id="limits">파일당 최대 25 MB, 150쪽</p>
+      </div>
+
+      <div role="tabpanel" id="panel-paste" aria-labelledby="tab-paste" hidden>
+        <div class="kc-wells">
+          <div class="kc-paste">
+            <label for="text-a">원본 문서 A</label>
+            <textarea id="text-a" rows="9" placeholder="여기에 텍스트를 붙여넣으세요" spellcheck="false" autocomplete="off"></textarea>
+            <p class="kc-error" data-error="paste-a" role="alert"></p>
+          </div>
+          <div class="kc-paste">
+            <label for="text-b">수정 문서 B</label>
+            <textarea id="text-b" rows="9" placeholder="여기에 텍스트를 붙여넣으세요" spellcheck="false" autocomplete="off"></textarea>
+            <p class="kc-error" data-error="paste-b" role="alert"></p>
+          </div>
+        </div>
+        <div class="kc-center"><button class="kc-btn kc-btn--main" type="button" id="compare-text">비교하기</button></div>
+      </div>
+
+      <div class="kc-center"><button class="kc-btn kc-btn--sample" type="button" id="sample">샘플 계약서로 5초 체험</button></div>
+      <div class="kc-status">
+        <p id="status" role="status"></p>
+        <button class="kc-btn kc-btn--small" type="button" id="cancel" hidden>취소</button>
+        <p class="kc-error" id="general-error" role="alert"></p>
+      </div>
+    </div>
+
+    <section class="kc-result" id="result" aria-label="비교 결과" tabindex="-1" hidden>
+      <div class="kc-bar">
+        <div class="kc-sum">
+          <p class="kc-sum__total" id="total"></p>
+          <ul class="kc-sum__kinds">
+            <li class="is-mod"><i aria-hidden="true">~</i>수정 <b id="n-mod"></b></li>
+            <li class="is-ins"><i aria-hidden="true">+</i>추가 <b id="n-ins"></b></li>
+            <li class="is-del"><i aria-hidden="true">−</i>삭제 <b id="n-del"></b></li>
+          </ul>
+          <div class="kc-nav" id="nav">
+            <button class="kc-btn kc-btn--icon" type="button" id="prev" aria-label="이전 변경" title="이전 변경 (↑)"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg></button>
+            <span id="position" aria-hidden="true"></span>
+            <button class="kc-btn kc-btn--icon" type="button" id="next" aria-label="다음 변경" title="다음 변경 (↓)"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5"/></svg></button>
+          </div>
+          <button class="kc-btn kc-btn--small" type="button" id="copy">변경 요약 복사</button>
+        </div>
+        <div class="kc-opts">
+          <fieldset class="kc-checks">
+            <legend class="kc-sr">무시할 차이</legend>
+            <label class="kc-check"><input type="checkbox" data-option="ignoreHeaders" checked /><span>머리글·쪽번호 무시</span></label>
+            <label class="kc-check"><input type="checkbox" data-option="ignoreWhitespace" checked /><span>공백·줄바꿈 무시</span></label>
+            <label class="kc-check"><input type="checkbox" data-option="ignorePunctuationCase" /><span>문장부호·대소문자 무시</span></label>
+          </fieldset>
+          <fieldset class="kc-seg">
+            <legend class="kc-sr">보기</legend>
+            <label><input type="radio" name="view" value="side" checked /><span>나란히 보기</span></label>
+            <label><input type="radio" name="view" value="unified" /><span>통합 보기</span></label>
+            <label><input type="radio" name="view" value="only" /><span>바뀐 곳만 보기</span></label>
+          </fieldset>
+        </div>
+      </div>
+      <p class="kc-sr" id="announce" role="status"></p>
+      <div class="kc-zero" id="zero" hidden>
+        <p><span aria-hidden="true">✓ </span><strong>본문 내용이 같습니다 (차이 0건)</strong></p>
+        <p>지금 켜 둔 무시 설정을 적용한 결과입니다. 이미지와 서식은 비교하지 않습니다.</p>
+      </div>
+      <ul class="kc-notes" id="notes"></ul>
+      <div class="kc-sheet">
+        <div class="kc-sheet__head"><p id="head-a"></p><p id="head-b"></p></div>
+        <div class="kc-doc" id="doc" role="region" aria-labelledby="head-a head-b" tabindex="0"></div>
+      </div>
+
+      <aside class="kc-cta" aria-labelledby="cta-title">
+        <div>
+          <h2 id="cta-title">Mac 전용 오프라인 앱 Kasom Compare에 관심이 있으신가요?</h2>
+          <p>스캔 PDF OCR 비교, 변경 요약 PDF 리포트 내보내기, 대용량 문서 고속 비교 기능을 담은 Mac 앱 출시를 검토 중입니다.</p>
+        </div>
+        <div class="kc-cta__act">
+          <button class="kc-btn kc-btn--main" type="button" id="interest">Mac 앱에 관심 있어요</button>
+          <p id="interest-status" role="status"></p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="kc-scope" aria-labelledby="scope">
+      <h2 id="scope">비교하는 것과 비교하지 않는 것</h2>
+      <div>
+        <ul class="is-yes"><li>PDF, DOCX, TXT, MD의 본문 글자(표 안의 글자 포함)</li><li>DOCX의 각주와 미주, PDF 양식에 입력한 값</li><li>자리를 옮긴 글(삭제 1건과 추가 1건으로 표시)</li></ul>
+        <ul class="is-no"><li>이미지, 서명, 도장, 색상, 배치</li><li>메모, 자동 번호, 변경 추적에서 삭제된 글</li><li>글자를 선택할 수 없는 스캔 쪽</li></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="kc-foot site-footer">
+    <div class="kc-wrap">
+      <p class="kc-foot__privacy">모든 문서는 이 브라우저 안에서만 비교되며 외부로 전송되지 않습니다. 서비스 개선을 위해 쿠키·개인정보 없이 익명 일별 이용 횟수만 집계합니다.</p>
+      <div class="kc-foot__series">
+        <h2>Kasom Mac 도구</h2>
+        <ul>
+          <li><b>Kasom Redact</b> <span>PDF 개인정보 가림·OCR</span> <em>미출시</em></li>
+          <li><a href="/kasom-compress/ko/"><b>Kasom Compress</b></a> <span>파일 선반·일괄 압축</span></li>
+        </ul>
+      </div>
+      <nav class="lang-switch lang-switch--footer" aria-label="언어">
+        <a href="/kasom-compare/?lang=en" hreflang="en" lang="en" data-lang-choice="en">English</a>
+        <span class="is-active" aria-current="page">한국어</span>
+        <a href="/kasom-compare/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+        <a href="/kasom-compare/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+        <a href="/kasom-compare/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+        <a href="/kasom-compare/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+      </nav>
+      <p class="kc-foot__copy">© 2026 DevLuce Studio · <a href="/ko/">스튜디오 허브</a></p>
+    </div>
+  </footer>
+  <script type="application/json" id="kc-data">{"lang":"ko","count":"ko","ui":{"tabFile":"파일 비교","tabPaste":"텍스트 붙여넣기","tabs":"입력 방법","wellA":"원본 문서 A","wellB":"수정 문서 B","drop":"여기에 파일을 놓으세요","choose":"파일 선택","replace":"바꾸기","remove":"{name} 빼기","formats":"지원: 텍스트 PDF · DOCX · TXT · MD / 미지원: 한글(HWP) · 이미지 스캔 PDF","limits":"파일당 최대 25 MB, 150쪽","sample":"샘플 계약서로 5초 체험","sampleA":"용역 계약서 v1 (샘플)","sampleB":"용역 계약서 v2 (샘플)","placeholder":"여기에 텍스트를 붙여넣으세요","compare":"비교하기","cancel":"취소","canceled":"비교를 취소했습니다.","reading":"문서 {side} 읽는 중","readingPages":"문서 {side} 읽는 중: {pages}쪽 중 {page}쪽","comparing":"비교하는 중…","total":"총 {n}건 변경","mod":"수정","ins":"추가","del":"삭제","ignoreHeaders":"머리글·쪽번호 무시","ignoreWhitespace":"공백·줄바꿈 무시","ignorePunct":"문장부호·대소문자 무시","ignoreGroup":"무시할 차이","prev":"이전 변경","next":"다음 변경","position":"{i} / {n}","copy":"변경 요약 복사","copied":"요약을 복사했습니다","copyFailed":"브라우저가 클립보드 접근을 막아 복사하지 못했습니다.","view":"보기","side":"나란히 보기","unified":"통합 보기","only":"바뀐 곳만 보기","result":"비교 결과","zero":"본문 내용이 같습니다 (차이 0건)","zeroNote":"지금 켜 둔 무시 설정을 적용한 결과입니다. 이미지와 서식은 비교하지 않습니다.","before":"이전","after":"이후","showing":"변경 {n}건 중 {i}번째. {what}","nHeaders":"머리글, 바닥글, 쪽번호로 보고 뺀 줄: A {a}줄, B {b}줄","nLow":"문서 {side}의 {pages}쪽에는 글자가 거의 없습니다. 이미지일 수 있으며 비교하지 못했습니다.","nApprox":"두 문서의 차이가 매우 많아 일부 구간은 실제보다 넓게 표시될 수 있습니다.","nTruncated":"아래에는 앞의 {n}건만 표시합니다. 건수는 전체를 센 값입니다.","sampleTag":"샘플","ctaDone":"의견이 기록되었습니다","ctaFail":"지금은 의견을 기록하지 못했습니다.","errors":{"scanned_pdf":"이 PDF는 이미지로 스캔된 문서입니다. 웹 도구에서는 텍스트가 포함된 PDF만 비교할 수 있습니다.","encrypted_pdf":"암호로 보호된 PDF는 열 수 없습니다.","protected_docx":"암호로 보호됐거나 옛 DOC 형식으로 저장된 파일입니다. 일반 DOCX로 저장한 뒤 다시 시도하세요.","unsupported":"지원하지 않는 형식입니다. 텍스트 PDF, DOCX, TXT, MD 파일을 사용하세요. 한글(HWP) 파일은 비교할 수 없습니다.","too_large":"파일이 25 MB 또는 150쪽을 넘어 비교할 수 없습니다.","too_long":"글자가 너무 많아 브라우저에서 안전하게 비교할 수 없습니다. 문서를 나눠서 다시 시도하세요.","timeout":"비교가 너무 오래 걸려 중단했습니다. 더 짧은 문서로 시도하세요.","parse":"파일을 읽지 못했습니다. 손상된 파일일 수 있습니다.","empty":"비교할 텍스트가 없습니다.","encoding":"글자 인코딩을 알 수 없습니다. UTF-8로 저장한 뒤 다시 시도하세요."}},"sample":{"a":"용역 계약서\n\n단풍항 스튜디오(이하 \"갑\")와 북녘바람 인쇄소(이하 \"을\")는 다음과 같이 계약을 체결한다.\n\n제1조 (대금) 갑은 을에게 총 12,000,000원을 청구일로부터 영업일 기준 10일 이내에 지급한다.\n\n제2조 (납기) 을은 계약 체결일로부터 30일 이내에 완성된 인쇄물을 납품한다.\n\n제3조 (위약금) 납품이 늦어지면 을은 지연 1일마다 총 대금의 0.1%를 위약금으로 지급한다.\n\n제4조 (수정) 대금에는 두 차례의 수정 작업이 포함된다. 추가 수정은 시간당 요율로 별도 청구한다.\n\n제5조 (비밀유지) 양 당사자는 계약이 끝난 뒤에도 3년간 업무상 알게 된 정보를 외부에 공개하지 않는다.\n\n위 내용을 확인하고 양 당사자가 서명한다.","b":"용역 계약서\n\n단풍항 스튜디오(이하 \"갑\")와 북녘바람 인쇄소(이하 \"을\")는 다음과 같이 계약을 체결한다.\n\n제1조 (대금) 갑은 을에게 총 15,000,000원을 청구일로부터 영업일 기준 10일 이내에 지급한다.\n\n제2조 (납기) 을은 계약 체결일로부터 45일 이내에 완성된 인쇄물을 납품한다.\n\n제3조 (위약금) 납품이 늦어지면 을은 지연 1일마다 총 대금의 0.3%를 위약금으로 지급한다.\n\n제4조 (수정) 대금에는 두 차례의 수정 작업이 포함된다.\n\n제5조 (비밀유지) 양 당사자는 계약이 끝난 뒤에도 3년간 업무상 알게 된 정보를 외부에 공개하지 않는다.\n\n제6조 (특약) 을은 갑의 서면 동의 없이 결과물을 홍보 자료로 사용할 수 없다.\n\n위 내용을 확인하고 양 당사자가 서명한다."}}</script>
+  <script type="module" src="/kasom-compare/assets/app.js"></script>
+</body>
+</html>

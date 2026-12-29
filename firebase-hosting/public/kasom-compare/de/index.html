@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://firestore.googleapis.com; base-uri 'none'; form-action 'none'" />
+  <title>Kasom Compare — PDF &amp; Dokumente lokal im Browser vergleichen</title>
+  <meta name="description" content="Vergleichen Sie PDF-, DOCX- oder Textdateien ohne Upload im Browser. Ränder, Schriften und Kopfzeilen werden ignoriert, echte Änderungen markiert." />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#161719" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://devluce-studio.web.app/kasom-compare/de/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/kasom-compare/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/kasom-compare/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/kasom-compare/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/kasom-compare/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/kasom-compare/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/kasom-compare/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/kasom-compare/" />
+  <script src="/kasom-compare/assets/referrer.js"></script>
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Kasom Compare — PDF &amp; Dokumente lokal im Browser vergleichen" />
+  <meta property="og:description" content="Vergleichen Sie PDF-, DOCX- oder Textdateien ohne Upload im Browser. Ränder, Schriften und Kopfzeilen werden ignoriert, echte Änderungen markiert." />
+  <meta property="og:url" content="https://devluce-studio.web.app/kasom-compare/de/" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/og/og-studio-en-v3.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kasom Compare — PDF &amp; Dokumente lokal im Browser vergleichen" />
+  <meta name="twitter:description" content="Vergleichen Sie PDF-, DOCX- oder Textdateien ohne Upload im Browser. Ränder, Schriften und Kopfzeilen werden ignoriert, echte Änderungen markiert." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/og/og-studio-en-v3.png" />
+  <link rel="stylesheet" href="/studio-shared.css" />
+  <link rel="stylesheet" href="/kasom-compare/assets/kasom-compare.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://devluce-studio.web.app/#organization","name":"DevLuce Studio","url":"https://devluce-studio.web.app/","logo":"https://devluce-studio.web.app/icon-512.png"},{"@type":"WebApplication","@id":"https://devluce-studio.web.app/kasom-compare/#webtool","name":"Kasom Compare","url":"https://devluce-studio.web.app/kasom-compare/de/","description":"Vergleichen Sie PDF-, DOCX- oder Textdateien ohne Upload im Browser. Ränder, Schriften und Kopfzeilen werden ignoriert, echte Änderungen markiert.","applicationCategory":"BusinessApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript and Web Workers","inLanguage":["en","ko","ja","es","de","zh-Hant"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://devluce-studio.web.app/#organization"}}]}</script>
+</head>
+<body class="kc">
+  <a class="kc-skip" href="#tool">Zum Werkzeug springen</a>
+  <header class="kc-top">
+    <div class="kc-wrap kc-top__row">
+      <a class="kc-word" href="/kasom-compare/de/">Kasom <b>Compare</b></a>
+      <p class="kc-badge"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.5 13.5 4v4c0 3.2-2.3 5.6-5.5 6.5C4.8 13.6 2.5 11.2 2.5 8V4z"/><path d="m5.6 8 1.7 1.7 3.2-3.4"/></svg><span>Verarbeitung im Browser · 0 Byte Datei-Upload</span></p>
+      <details class="kc-lang">
+        <summary aria-label="Sprache: Deutsch">Deutsch</summary>
+        <nav aria-label="Sprache">
+          <a href="/kasom-compare/?lang=en" hreflang="en" lang="en">English</a>
+          <a href="/kasom-compare/ko/" hreflang="ko" lang="ko">한국어</a>
+          <a href="/kasom-compare/ja/" hreflang="ja" lang="ja">日本語</a>
+          <a href="/kasom-compare/es/" hreflang="es" lang="es">Español</a>
+          <span aria-current="page">Deutsch</span>
+          <a href="/kasom-compare/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main class="kc-wrap" id="main">
+    <div class="kc-intro">
+      <h1>Nur sehen, was sich zwischen zwei Dokumenten geändert hat</h1>
+      <p>Fügen Sie beide Fassungen hinzu. Ränder, Schriften und Seitenzahlen werden ignoriert, markiert wird nur geänderter Text.</p>
+    </div>
+    <noscript><p class="kc-note">Dieses Werkzeug benötigt JavaScript, weil alles in Ihrem Browser verarbeitet wird.</p></noscript>
+
+    <div class="kc-tool" id="tool" tabindex="-1">
+      <div class="kc-tabs" role="tablist" aria-label="Eingabeart">
+        <button type="button" role="tab" id="tab-file" aria-controls="panel-file" aria-selected="true">Dateien vergleichen</button>
+        <button type="button" role="tab" id="tab-paste" aria-controls="panel-paste" aria-selected="false" tabindex="-1">Text einfügen</button>
+      </div>
+
+      <div role="tabpanel" id="panel-file" aria-labelledby="tab-file">
+        <div class="kc-wells">
+          <section class="kc-well" data-side="a" aria-labelledby="well-a">
+            <h2 class="kc-well__title" id="well-a">Originaldokument A</h2>
+            <div class="kc-well__empty">
+              <span class="kc-well__icon"><svg viewBox="0 0 32 40" width="32" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h17l9 9v27H3z"/><path d="M20 2v9h9"/></svg></span>
+              <p class="kc-well__drop">Datei hier ablegen</p>
+              <button class="kc-btn" type="button" data-choose="a" aria-describedby="formats limits" aria-label="Datei auswählen: Originaldokument A">Datei auswählen</button>
+            </div>
+            <div class="kc-well__file" hidden>
+              <span class="kc-well__icon"><svg viewBox="0 0 32 40" width="32" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h17l9 9v27H3z"/><path d="M20 2v9h9"/></svg></span>
+              <p class="kc-well__name" data-name="a"></p>
+              <p class="kc-well__meta" data-meta="a"></p>
+              <div class="kc-well__actions">
+                <button class="kc-btn kc-btn--small" type="button" data-choose="a" aria-label="Ersetzen: Originaldokument A">Ersetzen</button>
+                <button class="kc-btn kc-btn--small" type="button" data-remove="a">×</button>
+              </div>
+            </div>
+            <p class="kc-error" data-error="a" role="alert"></p>
+            <input type="file" data-input="a" accept=".pdf,.docx,.txt,.md,.markdown,.text" hidden multiple />
+          </section>
+          <section class="kc-well" data-side="b" aria-labelledby="well-b">
+            <h2 class="kc-well__title" id="well-b">Geändertes Dokument B</h2>
+            <div class="kc-well__empty">
+              <span class="kc-well__icon"><svg viewBox="0 0 32 40" width="32" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h17l9 9v27H3z"/><path d="M20 2v9h9"/></svg></span>
+              <p class="kc-well__drop">Datei hier ablegen</p>
+              <button class="kc-btn" type="button" data-choose="b" aria-describedby="formats limits" aria-label="Datei auswählen: Geändertes Dokument B">Datei auswählen</button>
+            </div>
+            <div class="kc-well__file" hidden>
+              <span class="kc-well__icon"><svg viewBox="0 0 32 40" width="32" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h17l9 9v27H3z"/><path d="M20 2v9h9"/></svg></span>
+              <p class="kc-well__name" data-name="b"></p>
+              <p class="kc-well__meta" data-meta="b"></p>
+              <div class="kc-well__actions">
+                <button class="kc-btn kc-btn--small" type="button" data-choose="b" aria-label="Ersetzen: Geändertes Dokument B">Ersetzen</button>
+                <button class="kc-btn kc-btn--small" type="button" data-remove="b">×</button>
+              </div>
+            </div>
+            <p class="kc-error" data-error="b" role="alert"></p>
+            <input type="file" data-input="b" accept=".pdf,.docx,.txt,.md,.markdown,.text" hidden multiple />
+          </section>
+        </div>
+        <p class="kc-formats" id="formats">Unterstützt: Text-PDF · DOCX · TXT · MD / Nicht unterstützt: Hangul (HWP) · gescannte Bild-PDF</p>
+        <p class="kc-limits" id="limits">Bis 25 MB und 150 Seiten pro Datei</p>
+      </div>
+
+      <div role="tabpanel" id="panel-paste" aria-labelledby="tab-paste" hidden>
+        <div class="kc-wells">
+          <div class="kc-paste">
+            <label for="text-a">Originaldokument A</label>
+            <textarea id="text-a" rows="9" placeholder="Text hier einfügen" spellcheck="false" autocomplete="off"></textarea>
+            <p class="kc-error" data-error="paste-a" role="alert"></p>
+          </div>
+          <div class="kc-paste">
+            <label for="text-b">Geändertes Dokument B</label>
+            <textarea id="text-b" rows="9" placeholder="Text hier einfügen" spellcheck="false" autocomplete="off"></textarea>
+            <p class="kc-error" data-error="paste-b" role="alert"></p>
+          </div>
+        </div>
+        <div class="kc-center"><button class="kc-btn kc-btn--main" type="button" id="compare-text">Vergleichen</button></div>
+      </div>
+
+      <div class="kc-center"><button class="kc-btn kc-btn--sample" type="button" id="sample">Beispielvertrag testen</button></div>
+      <div class="kc-status">
+        <p id="status" role="status"></p>
+        <button class="kc-btn kc-btn--small" type="button" id="cancel" hidden>Abbrechen</button>
+        <p class="kc-error" id="general-error" role="alert"></p>
+      </div>
+    </div>
+
+    <section class="kc-result" id="result" aria-label="Vergleichsergebnis" tabindex="-1" hidden>
+      <div class="kc-bar">
+        <div class="kc-sum">
+          <p class="kc-sum__total" id="total"></p>
+          <ul class="kc-sum__kinds">
+            <li class="is-mod"><i aria-hidden="true">~</i>Geändert <b id="n-mod"></b></li>
+            <li class="is-ins"><i aria-hidden="true">+</i>Ergänzt <b id="n-ins"></b></li>
+            <li class="is-del"><i aria-hidden="true">−</i>Gelöscht <b id="n-del"></b></li>
+          </ul>
+          <div class="kc-nav" id="nav">
+            <button class="kc-btn kc-btn--icon" type="button" id="prev" aria-label="Vorherige Änderung" title="Vorherige Änderung (↑)"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg></button>
+            <span id="position" aria-hidden="true"></span>
+            <button class="kc-btn kc-btn--icon" type="button" id="next" aria-label="Nächste Änderung" title="Nächste Änderung (↓)"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5"/></svg></button>
+          </div>
+          <button class="kc-btn kc-btn--small" type="button" id="copy">Zusammenfassung kopieren</button>
+        </div>
+        <div class="kc-opts">
+          <fieldset class="kc-checks">
+            <legend class="kc-sr">Was ignoriert wird</legend>
+            <label class="kc-check"><input type="checkbox" data-option="ignoreHeaders" checked /><span>Kopfzeilen &amp; Seitenzahlen ignorieren</span></label>
+            <label class="kc-check"><input type="checkbox" data-option="ignoreWhitespace" checked /><span>Leerzeichen &amp; Umbrüche ignorieren</span></label>
+            <label class="kc-check"><input type="checkbox" data-option="ignorePunctuationCase" /><span>Zeichensetzung &amp; Groß/Klein ignorieren</span></label>
+          </fieldset>
+          <fieldset class="kc-seg">
+            <legend class="kc-sr">Ansicht</legend>
+            <label><input type="radio" name="view" value="side" checked /><span>Nebeneinander</span></label>
+            <label><input type="radio" name="view" value="unified" /><span>Zusammengeführt</span></label>
+            <label><input type="radio" name="view" value="only" /><span>Nur Änderungen</span></label>
+          </fieldset>
+        </div>
+      </div>
+      <p class="kc-sr" id="announce" role="status"></p>
+      <div class="kc-zero" id="zero" hidden>
+        <p><span aria-hidden="true">✓ </span><strong>Text identisch — 0 Unterschiede</strong></p>
+        <p>Gilt für die aktuell aktiven Ignorieren-Optionen. Bilder und Formatierung werden nicht verglichen.</p>
+      </div>
+      <ul class="kc-notes" id="notes"></ul>
+      <div class="kc-sheet">
+        <div class="kc-sheet__head"><p id="head-a"></p><p id="head-b"></p></div>
+        <div class="kc-doc" id="doc" role="region" aria-labelledby="head-a head-b" tabindex="0"></div>
+      </div>
+
+      <aside class="kc-cta" aria-labelledby="cta-title">
+        <div>
+          <h2 id="cta-title">Interesse an Kasom Compare als Offline-App für den Mac?</h2>
+          <p>Wir prüfen eine Mac-App, die gescannte PDFs per OCR vergleicht, Änderungen als PDF-Bericht exportiert und große Dokumente schnell verarbeitet.</p>
+        </div>
+        <div class="kc-cta__act">
+          <button class="kc-btn kc-btn--main" type="button" id="interest">Interesse an der Mac-App</button>
+          <p id="interest-status" role="status"></p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="kc-scope" aria-labelledby="scope">
+      <h2 id="scope">Was verglichen wird und was nicht</h2>
+      <div>
+        <ul class="is-yes"><li>Text aus PDF-, DOCX-, TXT- und MD-Dateien, auch in Tabellen</li><li>Fuß- und Endnoten in DOCX, ausgefüllte Formularfelder in PDF</li><li>Verschobener Text, angezeigt als Löschung und Ergänzung</li></ul>
+        <ul class="is-no"><li>Bilder, Unterschriften, Stempel, Farben und Layout</li><li>Kommentare, automatische Nummerierung und nachverfolgte Löschungen</li><li>Gescannte Seiten ohne auswählbaren Text</li></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="kc-foot site-footer">
+    <div class="kc-wrap">
+      <p class="kc-foot__privacy">Alle Dokumente werden ausschließlich lokal in Ihrem Browser verglichen und niemals hochgeladen. Wir zählen nur anonyme Tageswerte ohne Cookies und ohne personenbezogene Daten.</p>
+      <div class="kc-foot__series">
+        <h2>Kasom Mac-Werkzeuge</h2>
+        <ul>
+          <li><b>Kasom Redact</b> <span>PDF-Schwärzung · OCR</span> <em>Nicht veröffentlicht</em></li>
+          <li><a href="/kasom-compress/de/"><b>Kasom Compress</b></a> <span>Dateiablage · Stapelkomprimierung</span></li>
+        </ul>
+      </div>
+      <nav class="lang-switch lang-switch--footer" aria-label="Sprache">
+        <a href="/kasom-compare/?lang=en" hreflang="en" lang="en" data-lang-choice="en">English</a>
+        <a href="/kasom-compare/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+        <a href="/kasom-compare/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+        <a href="/kasom-compare/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+        <span class="is-active" aria-current="page">Deutsch</span>
+        <a href="/kasom-compare/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+      </nav>
+      <p class="kc-foot__copy">© 2026 DevLuce Studio · <a href="/de/">Studio-Startseite</a></p>
+    </div>
+  </footer>
+  <script type="application/json" id="kc-data">{"lang":"de","count":"de","ui":{"tabFile":"Dateien vergleichen","tabPaste":"Text einfügen","tabs":"Eingabeart","wellA":"Originaldokument A","wellB":"Geändertes Dokument B","drop":"Datei hier ablegen","choose":"Datei auswählen","replace":"Ersetzen","remove":"{name} entfernen","formats":"Unterstützt: Text-PDF · DOCX · TXT · MD / Nicht unterstützt: Hangul (HWP) · gescannte Bild-PDF","limits":"Bis 25 MB und 150 Seiten pro Datei","sample":"Beispielvertrag testen","sampleA":"Dienstleistungsvertrag v1 (Beispiel)","sampleB":"Dienstleistungsvertrag v2 (Beispiel)","placeholder":"Text hier einfügen","compare":"Vergleichen","cancel":"Abbrechen","canceled":"Vergleich abgebrochen.","reading":"Dokument {side} wird gelesen","readingPages":"Dokument {side} wird gelesen: Seite {page} von {pages}","comparing":"Vergleich läuft…","total":"Änderungen: {n}","mod":"Geändert","ins":"Ergänzt","del":"Gelöscht","ignoreHeaders":"Kopfzeilen & Seitenzahlen ignorieren","ignoreWhitespace":"Leerzeichen & Umbrüche ignorieren","ignorePunct":"Zeichensetzung & Groß/Klein ignorieren","ignoreGroup":"Was ignoriert wird","prev":"Vorherige Änderung","next":"Nächste Änderung","position":"{i} / {n}","copy":"Zusammenfassung kopieren","copied":"Zusammenfassung kopiert","copyFailed":"Kopieren nicht möglich. Der Browser hat den Zugriff auf die Zwischenablage blockiert.","view":"Ansicht","side":"Nebeneinander","unified":"Zusammengeführt","only":"Nur Änderungen","result":"Vergleichsergebnis","zero":"Text identisch — 0 Unterschiede","zeroNote":"Gilt für die aktuell aktiven Ignorieren-Optionen. Bilder und Formatierung werden nicht verglichen.","before":"vorher","after":"nachher","showing":"Änderung {i} von {n}. {what}","nHeaders":"Als Kopfzeile, Fußzeile oder Seitenzahl ausgelassen: {a} Zeilen in A, {b} Zeilen in B.","nLow":"Dokument {side}: Auf Seite {pages} steht fast kein Text. Möglicherweise sind es Bilder, sie wurden nicht verglichen.","nApprox":"Die Dokumente unterscheiden sich so stark, dass manche Markierungen größer sein können als die tatsächliche Änderung.","nTruncated":"Unten stehen nur die ersten {n} Änderungen. Die Summen zählen alle.","sampleTag":"Beispiel","ctaDone":"Interesse vermerkt — danke","ctaFail":"Das konnte gerade nicht vermerkt werden.","errors":{"scanned_pdf":"Dieses PDF ist ein als Bild gescanntes Dokument. Das Web-Werkzeug kann nur PDFs mit Text vergleichen.","encrypted_pdf":"Passwortgeschützte PDFs können nicht geöffnet werden.","protected_docx":"Die Datei ist passwortgeschützt oder im älteren DOC-Format gespeichert. Speichern Sie sie als normale DOCX-Datei.","unsupported":"Dieses Format wird nicht unterstützt. Verwenden Sie Text-PDF, DOCX, TXT oder MD.","too_large":"Die Datei überschreitet die Grenze von 25 MB oder 150 Seiten.","too_long":"Das Dokument enthält zu viel Text für einen sicheren Vergleich im Browser. Teilen Sie es auf und versuchen Sie es erneut.","timeout":"Der Vergleich dauerte zu lange und wurde gestoppt. Versuchen Sie es mit kürzeren Dokumenten.","parse":"Die Datei konnte nicht gelesen werden. Sie ist möglicherweise beschädigt.","empty":"Es gibt keinen Text zum Vergleichen.","encoding":"Die Zeichenkodierung wurde nicht erkannt. Speichern Sie die Datei als UTF-8."}},"sample":{"a":"Dienstleistungsvertrag\n\nDieser Vertrag wird zwischen dem Studio Ahornhafen (der „Auftraggeber“) und der Druckerei Nordwind (der „Auftragnehmer“) geschlossen.\n\n1. Vergütung. Der Auftraggeber zahlt dem Auftragnehmer insgesamt 12.000 € innerhalb von zehn Werktagen nach Rechnungsdatum.\n\n2. Lieferung. Der Auftragnehmer liefert die fertigen Drucksachen innerhalb von 30 Tagen nach Unterzeichnung.\n\n3. Vertragsstrafe. Für jeden Tag der Verspätung zahlt der Auftragnehmer 0,1 % der Gesamtvergütung.\n\n4. Korrekturen. Die Vergütung umfasst zwei Korrekturrunden. Weitere Runden werden gesondert nach Stundensatz berechnet.\n\n5. Vertraulichkeit. Beide Parteien behandeln alle Projektinformationen bis drei Jahre nach Vertragsende vertraulich.\n\nVon beiden Parteien am unten genannten Datum unterzeichnet.","b":"Dienstleistungsvertrag\n\nDieser Vertrag wird zwischen dem Studio Ahornhafen (der „Auftraggeber“) und der Druckerei Nordwind (der „Auftragnehmer“) geschlossen.\n\n1. Vergütung. Der Auftraggeber zahlt dem Auftragnehmer insgesamt 15.000 € innerhalb von zehn Werktagen nach Rechnungsdatum.\n\n2. Lieferung. Der Auftragnehmer liefert die fertigen Drucksachen innerhalb von 45 Tagen nach Unterzeichnung.\n\n3. Vertragsstrafe. Für jeden Tag der Verspätung zahlt der Auftragnehmer 0,3 % der Gesamtvergütung.\n\n4. Korrekturen. Die Vergütung umfasst zwei Korrekturrunden.\n\n5. Vertraulichkeit. Beide Parteien behandeln alle Projektinformationen bis drei Jahre nach Vertragsende vertraulich.\n\n6. Sondervereinbarung. Der Auftragnehmer darf die Drucksachen nur mit schriftlicher Zustimmung als Referenz verwenden.\n\nVon beiden Parteien am unten genannten Datum unterzeichnet."}}</script>
+  <script type="module" src="/kasom-compare/assets/app.js"></script>
+</body>
+</html>

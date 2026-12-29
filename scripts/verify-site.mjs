@@ -192,12 +192,16 @@ const PLAYSLATE_TOOL_PAGES = PLAYSLATE_TOOL_SLUGS.flatMap((tool) =>
   )
 );
 
+// Web tool without a released app: six pages, no privacy/support/screenshots of its own.
+const KASOM_COMPARE_PAGES = LANG_SEGS.map((l) => (l.seg ? `kasom-compare/${l.seg}/index.html` : "kasom-compare/index.html"));
+
 const REQUIRED_PAGES = [
   ...HUB_PAGES,
   ...APP_LANDING_PAGES,
   ...PRIVACY_SUPPORT_PAGES,
   ...RANKRAIL_TOOL_PAGES,
   ...PLAYSLATE_TOOL_PAGES,
+  ...KASOM_COMPARE_PAGES,
 ];
 const SIX_LANG_PAGE_SET = new Set([
   ...HUB_PAGES,
@@ -205,6 +209,7 @@ const SIX_LANG_PAGE_SET = new Set([
   ...SIX_LANG_POLICY_PAGES,
   ...RANKRAIL_TOOL_PAGES,
   ...PLAYSLATE_TOOL_PAGES,
+  ...KASOM_COMPARE_PAGES,
 ]);
 
 function walk(dir, out = []) {
@@ -220,7 +225,9 @@ function walk(dir, out = []) {
 const allFiles = walk(ROOT);
 const htmlFiles = allFiles.filter((f) => f.endsWith(".html")).sort();
 const jsFiles = allFiles.filter((f) => f.endsWith(".js")).sort();
-const textFiles = allFiles.filter((f) => /\.(html|css|xml|txt|md|mjs|js|json)$/i.test(f));
+// Vendored libraries are checked by hash (section 9), not by the copywriting rules.
+const KASOM_COMPARE_VENDOR = path.join(ROOT, "kasom-compare", "assets", "vendor");
+const textFiles = allFiles.filter((f) => !f.startsWith(KASOM_COMPARE_VENDOR) && /\.(html|css|xml|txt|md|mjs|js|json)$/i.test(f));
 
 // 1. Global SOP policy audit across Firebase Hosting public/
 for (const f of textFiles) {
@@ -1192,6 +1199,41 @@ if (!fs.existsSync(firebaseJsonPath)) {
   } catch (e) {
     errors.push(`firebase.json invalid JSON: ${e.message}`);
   }
+}
+
+// 9. Kasom Compare: self-hosted only, no stored identifiers, unmodified vendor files
+for (const page of KASOM_COMPARE_PAGES) {
+  const fp = path.join(ROOT, page);
+  if (!fs.existsSync(fp)) continue;
+  const html = fs.readFileSync(fp, "utf8");
+  for (const [, tag] of html.matchAll(/(<(?:script|img|iframe|source)\b[^>]*\bsrc="(?:https?:)?\/\/[^>]*>)/gi)) {
+    errors.push(`${page}: external resource not allowed: ${tag}`);
+  }
+  for (const [tag] of html.matchAll(/<link\b[^>]*\brel="(?:stylesheet|preconnect|preload|modulepreload|dns-prefetch)"[^>]*>/gi)) {
+    if (/href="(?:https?:)?\/\//i.test(tag)) errors.push(`${page}: external resource not allowed: ${tag}`);
+  }
+  if (!/<meta http-equiv="Content-Security-Policy" content="default-src 'none';/.test(html)) errors.push(`${page}: missing Content-Security-Policy`);
+  if (/studio-analytics\.js|gtag|data-lang-switcher/.test(html)) errors.push(`${page}: must not load shared analytics or store the language choice`);
+  if (/href="[^"]*\/kasom-redact\//.test(html)) errors.push(`${page}: links to a page that does not exist yet (/kasom-redact/)`);
+}
+for (const f of allFiles.filter((x) => x.startsWith(path.join(ROOT, "kasom-compare", "assets") + path.sep) && x.endsWith(".js"))) {
+  if (/localStorage|document\.cookie|indexedDB/.test(fs.readFileSync(f, "utf8"))) {
+    errors.push(`${path.relative(ROOT, f)}: must not use cookies, localStorage or IndexedDB`);
+  }
+}
+const vendorSums = path.join(KASOM_COMPARE_VENDOR, "SHA256SUMS");
+if (!fs.existsSync(vendorSums)) {
+  errors.push("Missing kasom-compare/assets/vendor/SHA256SUMS");
+} else {
+  const listed = new Map(
+    fs.readFileSync(vendorSums, "utf8").trim().split("\n").map((line) => [path.join(KASOM_COMPARE_VENDOR, line.slice(66)), line.slice(0, 64)])
+  );
+  for (const f of allFiles.filter((x) => x.startsWith(KASOM_COMPARE_VENDOR + path.sep) && !/SHA256SUMS$|VENDOR\.md$/.test(x))) {
+    const sum = crypto.createHash("sha256").update(fs.readFileSync(f)).digest("hex");
+    if (listed.get(f) !== sum) errors.push(`Vendor file changed or not listed in SHA256SUMS: ${path.relative(ROOT, f)}`);
+    listed.delete(f);
+  }
+  for (const f of listed.keys()) errors.push(`Vendor file listed in SHA256SUMS is missing: ${path.relative(ROOT, f)}`);
 }
 
 console.log(

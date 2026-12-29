@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://firestore.googleapis.com; base-uri 'none'; form-action 'none'" />
+  <title>Kasom Compare — ブラウザ完結のローカルPDF・文書比較</title>
+  <meta name="description" content="ファイルをサーバーに送信せず、ブラウザ内でPDF・DOCX・テキストの変更点だけを比較。余白やフォント変更の誤検出を抑え、差分を素早く確認できます。" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#161719" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://devluce-studio.web.app/kasom-compare/ja/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/kasom-compare/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/kasom-compare/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/kasom-compare/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/kasom-compare/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/kasom-compare/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/kasom-compare/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/kasom-compare/" />
+  <script src="/kasom-compare/assets/referrer.js"></script>
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Kasom Compare — ブラウザ完結のローカルPDF・文書比較" />
+  <meta property="og:description" content="ファイルをサーバーに送信せず、ブラウザ内でPDF・DOCX・テキストの変更点だけを比較。余白やフォント変更の誤検出を抑え、差分を素早く確認できます。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/kasom-compare/ja/" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/og/og-studio-en-v3.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kasom Compare — ブラウザ完結のローカルPDF・文書比較" />
+  <meta name="twitter:description" content="ファイルをサーバーに送信せず、ブラウザ内でPDF・DOCX・テキストの変更点だけを比較。余白やフォント変更の誤検出を抑え、差分を素早く確認できます。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/og/og-studio-en-v3.png" />
+  <link rel="stylesheet" href="/studio-shared.css" />
+  <link rel="stylesheet" href="/kasom-compare/assets/kasom-compare.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://devluce-studio.web.app/#organization","name":"DevLuce Studio","url":"https://devluce-studio.web.app/","logo":"https://devluce-studio.web.app/icon-512.png"},{"@type":"WebApplication","@id":"https://devluce-studio.web.app/kasom-compare/#webtool","name":"Kasom Compare","url":"https://devluce-studio.web.app/kasom-compare/ja/","description":"ファイルをサーバーに送信せず、ブラウザ内でPDF・DOCX・テキストの変更点だけを比較。余白やフォント変更の誤検出を抑え、差分を素早く確認できます。","applicationCategory":"BusinessApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript and Web Workers","inLanguage":["en","ko","ja","es","de","zh-Hant"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://devluce-studio.web.app/#organization"}}]}</script>
+</head>
+<body class="kc">
+  <a class="kc-skip" href="#tool">比較ツールへ移動</a>
+  <header class="kc-top">
+    <div class="kc-wrap kc-top__row">
+      <a class="kc-word" href="/kasom-compare/ja/">Kasom <b>Compare</b></a>
+      <p class="kc-badge"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.5 13.5 4v4c0 3.2-2.3 5.6-5.5 6.5C4.8 13.6 2.5 11.2 2.5 8V4z"/><path d="m5.6 8 1.7 1.7 3.2-3.4"/></svg><span>ブラウザ内で処理 · ファイル送信 0バイト</span></p>
+      <details class="kc-lang">
+        <summary aria-label="言語: 日本語">日本語</summary>
+        <nav aria-label="言語">
+          <a href="/kasom-compare/?lang=en" hreflang="en" lang="en">English</a>
+          <a href="/kasom-compare/ko/" hreflang="ko" lang="ko">한국어</a>
+          <span aria-current="page">日本語</span>
+          <a href="/kasom-compare/es/" hreflang="es" lang="es">Español</a>
+          <a href="/kasom-compare/de/" hreflang="de" lang="de">Deutsch</a>
+          <a href="/kasom-compare/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main class="kc-wrap" id="main">
+    <div class="kc-intro">
+      <h1>2つの文書の変更点だけを確認</h1>
+      <p>修正前と修正後のファイルを入れると、余白やフォント、ページ番号の違いを除き、実際に変わった文言だけを表示します。</p>
+    </div>
+    <noscript><p class="kc-note">すべての処理をブラウザ内で行うため、JavaScriptが必要です。</p></noscript>
+
+    <div class="kc-tool" id="tool" tabindex="-1">
+      <div class="kc-tabs" role="tablist" aria-label="入力方法">
+        <button type="button" role="tab" id="tab-file" aria-controls="panel-file" aria-selected="true">ファイルを比較</button>
+        <button type="button" role="tab" id="tab-paste" aria-controls="panel-paste" aria-selected="false" tabindex="-1">テキストを貼り付け</button>
+      </div>
+
+      <div role="tabpanel" id="panel-file" aria-labelledby="tab-file">
+        <div class="kc-wells">
+          <section class="kc-well" data-side="a" aria-labelledby="well-a">
+            <h2 class="kc-well__title" id="well-a">元の文書 A</h2>
+            <div class="kc-well__empty">
+              <span class="kc-well__icon"><svg viewBox="0 0 32 40" width="32" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h17l9 9v27H3z"/><path d="M20 2v9h9"/></svg></span>
+              <p class="kc-well__drop">ここにファイルをドロップ</p>
+              <button class="kc-btn" type="button" data-choose="a" aria-describedby="formats limits" aria-label="ファイルを選択: 元の文書 A">ファイルを選択</button>
+            </div>
+            <div class="kc-well__file" hidden>
+              <span class="kc-well__icon"><svg viewBox="0 0 32 40" width="32" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h17l9 9v27H3z"/><path d="M20 2v9h9"/></svg></span>
+              <p class="kc-well__name" data-name="a"></p>
+              <p class="kc-well__meta" data-meta="a"></p>
+              <div class="kc-well__actions">
+                <button class="kc-btn kc-btn--small" type="button" data-choose="a" aria-label="変更: 元の文書 A">変更</button>
+                <button class="kc-btn kc-btn--small" type="button" data-remove="a">×</button>
+              </div>
+            </div>
+            <p class="kc-error" data-error="a" role="alert"></p>
+            <input type="file" data-input="a" accept=".pdf,.docx,.txt,.md,.markdown,.text" hidden multiple />
+          </section>
+          <section class="kc-well" data-side="b" aria-labelledby="well-b">
+            <h2 class="kc-well__title" id="well-b">修正後の文書 B</h2>
+            <div class="kc-well__empty">
+              <span class="kc-well__icon"><svg viewBox="0 0 32 40" width="32" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h17l9 9v27H3z"/><path d="M20 2v9h9"/></svg></span>
+              <p class="kc-well__drop">ここにファイルをドロップ</p>
+              <button class="kc-btn" type="button" data-choose="b" aria-describedby="formats limits" aria-label="ファイルを選択: 修正後の文書 B">ファイルを選択</button>
+            </div>
+            <div class="kc-well__file" hidden>
+              <span class="kc-well__icon"><svg viewBox="0 0 32 40" width="32" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h17l9 9v27H3z"/><path d="M20 2v9h9"/></svg></span>
+              <p class="kc-well__name" data-name="b"></p>
+              <p class="kc-well__meta" data-meta="b"></p>
+              <div class="kc-well__actions">
+                <button class="kc-btn kc-btn--small" type="button" data-choose="b" aria-label="変更: 修正後の文書 B">変更</button>
+                <button class="kc-btn kc-btn--small" type="button" data-remove="b">×</button>
+              </div>
+            </div>
+            <p class="kc-error" data-error="b" role="alert"></p>
+            <input type="file" data-input="b" accept=".pdf,.docx,.txt,.md,.markdown,.text" hidden multiple />
+          </section>
+        </div>
+        <p class="kc-formats" id="formats">対応: テキストPDF · DOCX · TXT · MD / 非対応: ハングル(HWP) · 画像スキャンPDF</p>
+        <p class="kc-limits" id="limits">1ファイル 25 MB・150ページまで</p>
+      </div>
+
+      <div role="tabpanel" id="panel-paste" aria-labelledby="tab-paste" hidden>
+        <div class="kc-wells">
+          <div class="kc-paste">
+            <label for="text-a">元の文書 A</label>
+            <textarea id="text-a" rows="9" placeholder="ここにテキストを貼り付け" spellcheck="false" autocomplete="off"></textarea>
+            <p class="kc-error" data-error="paste-a" role="alert"></p>
+          </div>
+          <div class="kc-paste">
+            <label for="text-b">修正後の文書 B</label>
+            <textarea id="text-b" rows="9" placeholder="ここにテキストを貼り付け" spellcheck="false" autocomplete="off"></textarea>
+            <p class="kc-error" data-error="paste-b" role="alert"></p>
+          </div>
+        </div>
+        <div class="kc-center"><button class="kc-btn kc-btn--main" type="button" id="compare-text">比較する</button></div>
+      </div>
+
+      <div class="kc-center"><button class="kc-btn kc-btn--sample" type="button" id="sample">サンプル契約書で試す</button></div>
+      <div class="kc-status">
+        <p id="status" role="status"></p>
+        <button class="kc-btn kc-btn--small" type="button" id="cancel" hidden>キャンセル</button>
+        <p class="kc-error" id="general-error" role="alert"></p>
+      </div>
+    </div>
+
+    <section class="kc-result" id="result" aria-label="比較結果" tabindex="-1" hidden>
+      <div class="kc-bar">
+        <div class="kc-sum">
+          <p class="kc-sum__total" id="total"></p>
+          <ul class="kc-sum__kinds">
+            <li class="is-mod"><i aria-hidden="true">~</i>修正 <b id="n-mod"></b></li>
+            <li class="is-ins"><i aria-hidden="true">+</i>追加 <b id="n-ins"></b></li>
+            <li class="is-del"><i aria-hidden="true">−</i>削除 <b id="n-del"></b></li>
+          </ul>
+          <div class="kc-nav" id="nav">
+            <button class="kc-btn kc-btn--icon" type="button" id="prev" aria-label="前の変更" title="前の変更 (↑)"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg></button>
+            <span id="position" aria-hidden="true"></span>
+            <button class="kc-btn kc-btn--icon" type="button" id="next" aria-label="次の変更" title="次の変更 (↓)"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5"/></svg></button>
+          </div>
+          <button class="kc-btn kc-btn--small" type="button" id="copy">変更点の要約をコピー</button>
+        </div>
+        <div class="kc-opts">
+          <fieldset class="kc-checks">
+            <legend class="kc-sr">無視する違い</legend>
+            <label class="kc-check"><input type="checkbox" data-option="ignoreHeaders" checked /><span>ヘッダー・頁番号を無視</span></label>
+            <label class="kc-check"><input type="checkbox" data-option="ignoreWhitespace" checked /><span>空白・改行を無視</span></label>
+            <label class="kc-check"><input type="checkbox" data-option="ignorePunctuationCase" /><span>句読点・大文字小文字を無視</span></label>
+          </fieldset>
+          <fieldset class="kc-seg">
+            <legend class="kc-sr">表示</legend>
+            <label><input type="radio" name="view" value="side" checked /><span>並べて表示</span></label>
+            <label><input type="radio" name="view" value="unified" /><span>統合表示</span></label>
+            <label><input type="radio" name="view" value="only" /><span>変更箇所のみ</span></label>
+          </fieldset>
+        </div>
+      </div>
+      <p class="kc-sr" id="announce" role="status"></p>
+      <div class="kc-zero" id="zero" hidden>
+        <p><span aria-hidden="true">✓ </span><strong>本文は同一です（差分 0件）</strong></p>
+        <p>現在オンにしている無視設定での結果です。画像と書式は比較しません。</p>
+      </div>
+      <ul class="kc-notes" id="notes"></ul>
+      <div class="kc-sheet">
+        <div class="kc-sheet__head"><p id="head-a"></p><p id="head-b"></p></div>
+        <div class="kc-doc" id="doc" role="region" aria-labelledby="head-a head-b" tabindex="0"></div>
+      </div>
+
+      <aside class="kc-cta" aria-labelledby="cta-title">
+        <div>
+          <h2 id="cta-title">Mac専用オフラインアプリ「Kasom Compare」に関心はありますか?</h2>
+          <p>スキャンPDFのOCR比較、変更点のPDFレポート出力、大容量文書の高速比較に対応するMacアプリのリリースを検討しています。</p>
+        </div>
+        <div class="kc-cta__act">
+          <button class="kc-btn kc-btn--main" type="button" id="interest">Macアプリに関心があります</button>
+          <p id="interest-status" role="status"></p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="kc-scope" aria-labelledby="scope">
+      <h2 id="scope">比較するもの、比較しないもの</h2>
+      <div>
+        <ul class="is-yes"><li>PDF・DOCX・TXT・MDの本文(表の中の文字を含む)</li><li>DOCXの脚注と文末脚注、PDFフォームの入力値</li><li>移動した文章(削除1件と追加1件として表示)</li></ul>
+        <ul class="is-no"><li>画像、署名、印影、色、レイアウト</li><li>コメント、自動番号、変更履歴で削除された文字</li><li>文字を選択できないスキャンページ</li></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="kc-foot site-footer">
+    <div class="kc-wrap">
+      <p class="kc-foot__privacy">文書はすべてお使いのブラウザ内のみで比較され、外部には一切送信されません。改善のため、Cookieや個人情報を使わない匿名の利用回数のみを集計しています。</p>
+      <div class="kc-foot__series">
+        <h2>Kasom Macツール</h2>
+        <ul>
+          <li><b>Kasom Redact</b> <span>PDFの個人情報マスキング・OCR</span> <em>未リリース</em></li>
+          <li><a href="/kasom-compress/ja/"><b>Kasom Compress</b></a> <span>ファイルシェルフ・一括圧縮</span></li>
+        </ul>
+      </div>
+      <nav class="lang-switch lang-switch--footer" aria-label="言語">
+        <a href="/kasom-compare/?lang=en" hreflang="en" lang="en" data-lang-choice="en">English</a>
+        <a href="/kasom-compare/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+        <span class="is-active" aria-current="page">日本語</span>
+        <a href="/kasom-compare/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+        <a href="/kasom-compare/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+        <a href="/kasom-compare/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+      </nav>
+      <p class="kc-foot__copy">© 2026 DevLuce Studio · <a href="/ja/">スタジオトップ</a></p>
+    </div>
+  </footer>
+  <script type="application/json" id="kc-data">{"lang":"ja","count":"ja","ui":{"tabFile":"ファイルを比較","tabPaste":"テキストを貼り付け","tabs":"入力方法","wellA":"元の文書 A","wellB":"修正後の文書 B","drop":"ここにファイルをドロップ","choose":"ファイルを選択","replace":"変更","remove":"{name}を外す","formats":"対応: テキストPDF · DOCX · TXT · MD / 非対応: ハングル(HWP) · 画像スキャンPDF","limits":"1ファイル 25 MB・150ページまで","sample":"サンプル契約書で試す","sampleA":"業務委託契約書 v1(サンプル)","sampleB":"業務委託契約書 v2(サンプル)","placeholder":"ここにテキストを貼り付け","compare":"比較する","cancel":"キャンセル","canceled":"比較をキャンセルしました。","reading":"文書{side}を読み込み中","readingPages":"文書{side}を読み込み中: {pages}ページ中{page}ページ","comparing":"比較中…","total":"変更 {n}件","mod":"修正","ins":"追加","del":"削除","ignoreHeaders":"ヘッダー・頁番号を無視","ignoreWhitespace":"空白・改行を無視","ignorePunct":"句読点・大文字小文字を無視","ignoreGroup":"無視する違い","prev":"前の変更","next":"次の変更","position":"{i} / {n}","copy":"変更点の要約をコピー","copied":"要約をコピーしました","copyFailed":"ブラウザがクリップボードへのアクセスを拒否したため、コピーできませんでした。","view":"表示","side":"並べて表示","unified":"統合表示","only":"変更箇所のみ","result":"比較結果","zero":"本文は同一です（差分 0件）","zeroNote":"現在オンにしている無視設定での結果です。画像と書式は比較しません。","before":"変更前","after":"変更後","showing":"変更 {n}件中 {i}件目。{what}","nHeaders":"ヘッダー、フッター、ページ番号として除いた行: A {a}行、B {b}行","nLow":"文書{side}の{pages}ページには文字がほとんどありません。画像の可能性があり、比較できませんでした。","nApprox":"違いが非常に多いため、一部の範囲は実際の変更より広く表示されることがあります。","nTruncated":"以下には最初の{n}件のみ表示します。件数はすべてを数えた値です。","sampleTag":"サンプル","ctaDone":"ご関心を記録しました","ctaFail":"現在、記録できませんでした。","errors":{"scanned_pdf":"このPDFは画像としてスキャンされた文書です。Webツールで比較できるのは、テキストを含むPDFのみです。","encrypted_pdf":"パスワードで保護されたPDFは開けません。","protected_docx":"パスワードで保護されているか、旧DOC形式で保存されたファイルです。通常のDOCXで保存し直してください。","unsupported":"対応していない形式です。テキストPDF、DOCX、TXT、MDのファイルをお使いください。","too_large":"ファイルが25 MBまたは150ページの上限を超えています。","too_long":"文字数が多すぎるため、ブラウザで安全に比較できません。文書を分割してお試しください。","timeout":"比較に時間がかかりすぎたため停止しました。より短い文書でお試しください。","parse":"ファイルを読み取れませんでした。破損している可能性があります。","empty":"比較できるテキストがありません。","encoding":"文字コードを認識できません。UTF-8で保存し直してください。"}},"sample":{"a":"業務委託契約書\n\nかえで港スタジオ(以下「甲」)と北風印刷所(以下「乙」)は、次のとおり契約を締結する。\n\n第1条(報酬)甲は乙に対し、総額1,200,000円を請求日から10営業日以内に支払う。\n\n第2条(納期)乙は契約締結日から30日以内に完成した印刷物を納品する。\n\n第3条(遅延損害金)納品が遅れた場合、乙は遅延1日につき報酬総額の0.1%を支払う。\n\n第4条(修正)報酬には2回までの修正作業を含む。追加の修正は時間単価で別途請求する。\n\n第5条(秘密保持)両当事者は、契約終了後3年間、業務上知り得た情報を第三者に開示しない。\n\n上記の内容を確認し、両当事者が署名する。","b":"業務委託契約書\n\nかえで港スタジオ(以下「甲」)と北風印刷所(以下「乙」)は、次のとおり契約を締結する。\n\n第1条(報酬)甲は乙に対し、総額1,500,000円を請求日から10営業日以内に支払う。\n\n第2条(納期)乙は契約締結日から45日以内に完成した印刷物を納品する。\n\n第3条(遅延損害金)納品が遅れた場合、乙は遅延1日につき報酬総額の0.3%を支払う。\n\n第4条(修正)報酬には2回までの修正作業を含む。\n\n第5条(秘密保持)両当事者は、契約終了後3年間、業務上知り得た情報を第三者に開示しない。\n\n第6条(特約)乙は甲の書面による同意なく、成果物を宣伝資料に使用してはならない。\n\n上記の内容を確認し、両当事者が署名する。"}}</script>
+  <script type="module" src="/kasom-compare/assets/app.js"></script>
+</body>
+</html>

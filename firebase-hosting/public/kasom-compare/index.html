@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://firestore.googleapis.com; base-uri 'none'; form-action 'none'" />
+  <title>Kasom Compare — Local PDF &amp; Document Diff in Your Browser</title>
+  <meta name="description" content="Compare two PDF, DOCX, or text files locally in your browser with zero uploads. Ignore margin, font, and header noise to spot real text changes fast." />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#161719" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://devluce-studio.web.app/kasom-compare/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/kasom-compare/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/kasom-compare/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/kasom-compare/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/kasom-compare/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/kasom-compare/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/kasom-compare/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/kasom-compare/" />
+  <script src="/kasom-compare/assets/referrer.js"></script>
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Kasom Compare — Local PDF &amp; Document Diff in Your Browser" />
+  <meta property="og:description" content="Compare two PDF, DOCX, or text files locally in your browser with zero uploads. Ignore margin, font, and header noise to spot real text changes fast." />
+  <meta property="og:url" content="https://devluce-studio.web.app/kasom-compare/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/og/og-studio-en-v3.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kasom Compare — Local PDF &amp; Document Diff in Your Browser" />
+  <meta name="twitter:description" content="Compare two PDF, DOCX, or text files locally in your browser with zero uploads. Ignore margin, font, and header noise to spot real text changes fast." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/og/og-studio-en-v3.png" />
+  <link rel="stylesheet" href="/studio-shared.css" />
+  <link rel="stylesheet" href="/kasom-compare/assets/kasom-compare.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://devluce-studio.web.app/#organization","name":"DevLuce Studio","url":"https://devluce-studio.web.app/","logo":"https://devluce-studio.web.app/icon-512.png"},{"@type":"WebApplication","@id":"https://devluce-studio.web.app/kasom-compare/#webtool","name":"Kasom Compare","url":"https://devluce-studio.web.app/kasom-compare/","description":"Compare two PDF, DOCX, or text files locally in your browser with zero uploads. Ignore margin, font, and header noise to spot real text changes fast.","applicationCategory":"BusinessApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript and Web Workers","inLanguage":["en","ko","ja","es","de","zh-Hant"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://devluce-studio.web.app/#organization"}}]}</script>
+</head>
+<body class="kc">
+  <a class="kc-skip" href="#tool">Skip to the tool</a>
+  <header class="kc-top">
+    <div class="kc-wrap kc-top__row">
+      <a class="kc-word" href="/kasom-compare/?lang=en">Kasom <b>Compare</b></a>
+      <p class="kc-badge"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.5 13.5 4v4c0 3.2-2.3 5.6-5.5 6.5C4.8 13.6 2.5 11.2 2.5 8V4z"/><path d="m5.6 8 1.7 1.7 3.2-3.4"/></svg><span>Runs in your browser · 0 bytes of files uploaded</span></p>
+      <details class="kc-lang">
+        <summary aria-label="Language: English">English</summary>
+        <nav aria-label="Language">
+          <span aria-current="page">English</span>
+          <a href="/kasom-compare/ko/" hreflang="ko" lang="ko">한국어</a>
+          <a href="/kasom-compare/ja/" hreflang="ja" lang="ja">日本語</a>
+          <a href="/kasom-compare/es/" hreflang="es" lang="es">Español</a>
+          <a href="/kasom-compare/de/" hreflang="de" lang="de">Deutsch</a>
+          <a href="/kasom-compare/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main class="kc-wrap" id="main">
+    <div class="kc-intro">
+      <h1>See only what changed between two documents</h1>
+      <p>Drop in two versions. Margins, fonts and page numbers are ignored, so only real wording changes light up.</p>
+    </div>
+    <noscript><p class="kc-note">This tool needs JavaScript because everything runs inside your browser.</p></noscript>
+
+    <div class="kc-tool" id="tool" tabindex="-1">
+      <div class="kc-tabs" role="tablist" aria-label="Input method">
+        <button type="button" role="tab" id="tab-file" aria-controls="panel-file" aria-selected="true">Compare files</button>
+        <button type="button" role="tab" id="tab-paste" aria-controls="panel-paste" aria-selected="false" tabindex="-1">Paste text</button>
+      </div>
+
+      <div role="tabpanel" id="panel-file" aria-labelledby="tab-file">
+        <div class="kc-wells">
+          <section class="kc-well" data-side="a" aria-labelledby="well-a">
+            <h2 class="kc-well__title" id="well-a">Original document A</h2>
+            <div class="kc-well__empty">
+              <span class="kc-well__icon"><svg viewBox="0 0 32 40" width="32" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h17l9 9v27H3z"/><path d="M20 2v9h9"/></svg></span>
+              <p class="kc-well__drop">Drop a file here</p>
+              <button class="kc-btn" type="button" data-choose="a" aria-describedby="formats limits" aria-label="Choose file: Original document A">Choose file</button>
+            </div>
+            <div class="kc-well__file" hidden>
+              <span class="kc-well__icon"><svg viewBox="0 0 32 40" width="32" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h17l9 9v27H3z"/><path d="M20 2v9h9"/></svg></span>
+              <p class="kc-well__name" data-name="a"></p>
+              <p class="kc-well__meta" data-meta="a"></p>
+              <div class="kc-well__actions">
+                <button class="kc-btn kc-btn--small" type="button" data-choose="a" aria-label="Replace: Original document A">Replace</button>
+                <button class="kc-btn kc-btn--small" type="button" data-remove="a">×</button>
+              </div>
+            </div>
+            <p class="kc-error" data-error="a" role="alert"></p>
+            <input type="file" data-input="a" accept=".pdf,.docx,.txt,.md,.markdown,.text" hidden multiple />
+          </section>
+          <section class="kc-well" data-side="b" aria-labelledby="well-b">
+            <h2 class="kc-well__title" id="well-b">Revised document B</h2>
+            <div class="kc-well__empty">
+              <span class="kc-well__icon"><svg viewBox="0 0 32 40" width="32" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h17l9 9v27H3z"/><path d="M20 2v9h9"/></svg></span>
+              <p class="kc-well__drop">Drop a file here</p>
+              <button class="kc-btn" type="button" data-choose="b" aria-describedby="formats limits" aria-label="Choose file: Revised document B">Choose file</button>
+            </div>
+            <div class="kc-well__file" hidden>
+              <span class="kc-well__icon"><svg viewBox="0 0 32 40" width="32" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 2h17l9 9v27H3z"/><path d="M20 2v9h9"/></svg></span>
+              <p class="kc-well__name" data-name="b"></p>
+              <p class="kc-well__meta" data-meta="b"></p>
+              <div class="kc-well__actions">
+                <button class="kc-btn kc-btn--small" type="button" data-choose="b" aria-label="Replace: Revised document B">Replace</button>
+                <button class="kc-btn kc-btn--small" type="button" data-remove="b">×</button>
+              </div>
+            </div>
+            <p class="kc-error" data-error="b" role="alert"></p>
+            <input type="file" data-input="b" accept=".pdf,.docx,.txt,.md,.markdown,.text" hidden multiple />
+          </section>
+        </div>
+        <p class="kc-formats" id="formats">Supported: text PDF · DOCX · TXT · MD / Not supported: Hangul (HWP) · scanned image PDF</p>
+        <p class="kc-limits" id="limits">Up to 25 MB and 150 pages per file</p>
+      </div>
+
+      <div role="tabpanel" id="panel-paste" aria-labelledby="tab-paste" hidden>
+        <div class="kc-wells">
+          <div class="kc-paste">
+            <label for="text-a">Original document A</label>
+            <textarea id="text-a" rows="9" placeholder="Paste text here" spellcheck="false" autocomplete="off"></textarea>
+            <p class="kc-error" data-error="paste-a" role="alert"></p>
+          </div>
+          <div class="kc-paste">
+            <label for="text-b">Revised document B</label>
+            <textarea id="text-b" rows="9" placeholder="Paste text here" spellcheck="false" autocomplete="off"></textarea>
+            <p class="kc-error" data-error="paste-b" role="alert"></p>
+          </div>
+        </div>
+        <div class="kc-center"><button class="kc-btn kc-btn--main" type="button" id="compare-text">Compare</button></div>
+      </div>
+
+      <div class="kc-center"><button class="kc-btn kc-btn--sample" type="button" id="sample">Try Sample Contract</button></div>
+      <div class="kc-status">
+        <p id="status" role="status"></p>
+        <button class="kc-btn kc-btn--small" type="button" id="cancel" hidden>Cancel</button>
+        <p class="kc-error" id="general-error" role="alert"></p>
+      </div>
+    </div>
+
+    <section class="kc-result" id="result" aria-label="Comparison result" tabindex="-1" hidden>
+      <div class="kc-bar">
+        <div class="kc-sum">
+          <p class="kc-sum__total" id="total"></p>
+          <ul class="kc-sum__kinds">
+            <li class="is-mod"><i aria-hidden="true">~</i>Edited <b id="n-mod"></b></li>
+            <li class="is-ins"><i aria-hidden="true">+</i>Added <b id="n-ins"></b></li>
+            <li class="is-del"><i aria-hidden="true">−</i>Deleted <b id="n-del"></b></li>
+          </ul>
+          <div class="kc-nav" id="nav">
+            <button class="kc-btn kc-btn--icon" type="button" id="prev" aria-label="Previous change" title="Previous change (↑)"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg></button>
+            <span id="position" aria-hidden="true"></span>
+            <button class="kc-btn kc-btn--icon" type="button" id="next" aria-label="Next change" title="Next change (↓)"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5"/></svg></button>
+          </div>
+          <button class="kc-btn kc-btn--small" type="button" id="copy">Copy change summary</button>
+        </div>
+        <div class="kc-opts">
+          <fieldset class="kc-checks">
+            <legend class="kc-sr">What to ignore</legend>
+            <label class="kc-check"><input type="checkbox" data-option="ignoreHeaders" checked /><span>Ignore headers &amp; page numbers</span></label>
+            <label class="kc-check"><input type="checkbox" data-option="ignoreWhitespace" checked /><span>Ignore spaces &amp; line breaks</span></label>
+            <label class="kc-check"><input type="checkbox" data-option="ignorePunctuationCase" /><span>Ignore punctuation &amp; case</span></label>
+          </fieldset>
+          <fieldset class="kc-seg">
+            <legend class="kc-sr">View</legend>
+            <label><input type="radio" name="view" value="side" checked /><span>Side by side</span></label>
+            <label><input type="radio" name="view" value="unified" /><span>Unified</span></label>
+            <label><input type="radio" name="view" value="only" /><span>Changes only</span></label>
+          </fieldset>
+        </div>
+      </div>
+      <p class="kc-sr" id="announce" role="status"></p>
+      <div class="kc-zero" id="zero" hidden>
+        <p><span aria-hidden="true">✓ </span><strong>Identical text — 0 differences found</strong></p>
+        <p>Based on the ignore options that are on now. Images and formatting are not compared.</p>
+      </div>
+      <ul class="kc-notes" id="notes"></ul>
+      <div class="kc-sheet">
+        <div class="kc-sheet__head"><p id="head-a"></p><p id="head-b"></p></div>
+        <div class="kc-doc" id="doc" role="region" aria-labelledby="head-a head-b" tabindex="0"></div>
+      </div>
+
+      <aside class="kc-cta" aria-labelledby="cta-title">
+        <div>
+          <h2 id="cta-title">Interested in Kasom Compare, an offline app for Mac?</h2>
+          <p>We are considering a Mac app that compares scanned PDFs with OCR, exports change summaries as PDF reports, and handles large documents quickly.</p>
+        </div>
+        <div class="kc-cta__act">
+          <button class="kc-btn kc-btn--main" type="button" id="interest">I'm interested in the Mac app</button>
+          <p id="interest-status" role="status"></p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="kc-scope" aria-labelledby="scope">
+      <h2 id="scope">What is compared, and what is not</h2>
+      <div>
+        <ul class="is-yes"><li>Body text of PDF, DOCX, TXT and MD files, including tables</li><li>Footnotes and endnotes in DOCX, typed form values in PDF</li><li>Moved text, shown as one deletion and one addition</li></ul>
+        <ul class="is-no"><li>Images, signatures, stamps, colors and layout</li><li>Comments, automatic list numbers and tracked deletions</li><li>Scanned pages without selectable text</li></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="kc-foot site-footer">
+    <div class="kc-wrap">
+      <p class="kc-foot__privacy">All documents are compared locally in your browser and never uploaded. We count anonymous daily feature totals with zero cookies and zero personal data.</p>
+      <div class="kc-foot__series">
+        <h2>Kasom Mac tools</h2>
+        <ul>
+          <li><b>Kasom Redact</b> <span>PDF redaction · OCR</span> <em>Not released</em></li>
+          <li><a href="/kasom-compress/?lang=en"><b>Kasom Compress</b></a> <span>File shelf · batch compression</span></li>
+        </ul>
+      </div>
+      <nav class="lang-switch lang-switch--footer" aria-label="Language">
+        <span class="is-active" aria-current="page">English</span>
+        <a href="/kasom-compare/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+        <a href="/kasom-compare/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+        <a href="/kasom-compare/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+        <a href="/kasom-compare/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+        <a href="/kasom-compare/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+      </nav>
+      <p class="kc-foot__copy">© 2026 DevLuce Studio · <a href="/?lang=en">Studio hub</a></p>
+    </div>
+  </footer>
+  <script type="application/json" id="kc-data">{"lang":"en","count":"en","ui":{"tabFile":"Compare files","tabPaste":"Paste text","tabs":"Input method","wellA":"Original document A","wellB":"Revised document B","drop":"Drop a file here","choose":"Choose file","replace":"Replace","remove":"Remove {name}","formats":"Supported: text PDF · DOCX · TXT · MD / Not supported: Hangul (HWP) · scanned image PDF","limits":"Up to 25 MB and 150 pages per file","sample":"Try Sample Contract","sampleA":"Service agreement v1 (sample)","sampleB":"Service agreement v2 (sample)","placeholder":"Paste text here","compare":"Compare","cancel":"Cancel","canceled":"Comparison canceled.","reading":"Reading document {side}","readingPages":"Reading document {side}: page {page} of {pages}","comparing":"Comparing…","total":"Changes: {n}","mod":"Edited","ins":"Added","del":"Deleted","ignoreHeaders":"Ignore headers & page numbers","ignoreWhitespace":"Ignore spaces & line breaks","ignorePunct":"Ignore punctuation & case","ignoreGroup":"What to ignore","prev":"Previous change","next":"Next change","position":"{i} / {n}","copy":"Copy change summary","copied":"Summary copied","copyFailed":"Could not copy. Your browser blocked clipboard access.","view":"View","side":"Side by side","unified":"Unified","only":"Changes only","result":"Comparison result","zero":"Identical text — 0 differences found","zeroNote":"Based on the ignore options that are on now. Images and formatting are not compared.","before":"before","after":"after","showing":"Change {i} of {n}. {what}","nHeaders":"Left out as headers, footers or page numbers: {a} lines in A, {b} lines in B.","nLow":"Document {side}: almost no text on page {pages}. These pages may be images and were not compared.","nApprox":"The documents differ so much that some marked areas may be wider than the actual change.","nTruncated":"Only the first {n} changes are shown below. The totals count all of them.","sampleTag":"Sample","ctaDone":"Interest recorded — thank you","ctaFail":"This could not be recorded right now.","errors":{"scanned_pdf":"This PDF is a scanned image. The web tool can only compare PDFs that contain text.","encrypted_pdf":"Password-protected PDFs cannot be opened.","protected_docx":"This file is password-protected or saved in the older DOC format. Save it as a regular DOCX and try again.","unsupported":"This format is not supported. Use a text PDF, DOCX, TXT or MD file.","too_large":"This file is over the limit of 25 MB or 150 pages.","too_long":"This document has too much text to compare safely in a browser. Split it and try again.","timeout":"The comparison took too long and was stopped. Try shorter documents.","parse":"This file could not be read. It may be damaged.","empty":"There is no text to compare.","encoding":"The text encoding could not be recognized. Save the file as UTF-8 and try again."}},"sample":{"a":"Service Agreement\n\nThis agreement is made between Maple Harbor Studio (the \"Client\") and Northwind Print Works (the \"Contractor\").\n\n1. Fee. The Client shall pay the Contractor a total of $12,000 within ten business days of the invoice date.\n\n2. Delivery. The Contractor shall deliver the finished materials within 30 days of signing.\n\n3. Late delivery. For each day of delay, the Contractor shall pay a penalty of 0.1% of the total fee.\n\n4. Revisions. The fee covers two rounds of revisions. Further rounds are billed separately at the hourly rate.\n\n5. Confidentiality. Both parties shall keep all project information confidential for three years after the agreement ends.\n\nSigned by both parties on the date below.","b":"Service Agreement\n\nThis agreement is made between Maple Harbor Studio (the \"Client\") and Northwind Print Works (the \"Contractor\").\n\n1. Fee. The Client shall pay the Contractor a total of $15,000 within ten business days of the invoice date.\n\n2. Delivery. The Contractor shall deliver the finished materials within 45 days of signing.\n\n3. Late delivery. For each day of delay, the Contractor shall pay a penalty of 0.3% of the total fee.\n\n4. Revisions. The fee covers two rounds of revisions.\n\n5. Confidentiality. Both parties shall keep all project information confidential for three years after the agreement ends.\n\n6. Special terms. The Contractor may not use the finished materials in its portfolio without written consent.\n\nSigned by both parties on the date below."}}</script>
+  <script type="module" src="/kasom-compare/assets/app.js"></script>
+</body>
+</html>
