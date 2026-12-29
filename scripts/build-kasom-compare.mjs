@@ -256,7 +256,7 @@ ${["side", "unified", "only"]
       <div class="kc-foot__series">
         <h2>${esc(p.series)}</h2>
         <ul>
-          <li><b>Kasom Redact</b> <span>${esc(p.redact)}</span> <em>${esc(p.unreleased)}</em></li>
+          <li><a href="/kasom-redact/${p.seg ? `${p.seg}/` : "?lang=en"}"><b>Kasom Redact</b></a> <span>${esc(p.redact)}</span> <em>${esc(p.unreleased)}</em></li>
           <li><a href="/kasom-compress/${p.seg ? `${p.seg}/` : "?lang=en"}"><b>Kasom Compress</b></a> <span>${esc(p.compress)}</span> <em>${esc(p.unreleased)}</em></li>
         </ul>
       </div>

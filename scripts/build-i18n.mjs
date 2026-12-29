@@ -348,6 +348,7 @@ const POLICY_REPLACEMENTS = [
 let psCount = 0;
 for (const slug of APP_SLUGS) {
   if (slug === "lodara" || slug === "stanch" || slug === "rankrail" || slug === "playslate") continue; // generated above by standalone renderers
+  if (slug === "kasom-redact") continue; // scripts/build-kasom-redact.mjs
   const sections = TERMS_SLUGS.includes(slug) ? ["privacy", "terms", "support"] : ["privacy", "support"];
   for (const section of sections) {
     for (const isKo of [false, true]) {

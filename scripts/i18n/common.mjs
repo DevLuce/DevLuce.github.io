@@ -25,6 +25,7 @@ export const APP_SLUGS = [
   "celrik",
   "lodara",
   "kasom-compress",
+  "kasom-redact",
   "kogvel",
   "cutlo",
   "pokbi",
@@ -36,7 +37,7 @@ export const APP_SLUGS = [
 ];
 
 export const TERMS_SLUGS = ["floor2d", "invopdf"];
-export const APP_FAVICON_SLUGS = ["kasom-compress"];
+export const APP_FAVICON_SLUGS = ["kasom-compress", "kasom-redact"];
 export const SIX_LANG_POLICY_SLUGS = ["stanch"];
 
 export const LANGS = [
