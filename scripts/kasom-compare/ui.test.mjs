@@ -113,6 +113,27 @@ test("copy summary lists every change", { skip: isWebkit && "clipboard permissio
   assert.equal(text.match(/^\d\. /gm).length, 5);
 });
 
+test("the notice is shown whole at 390 px and both unreleased apps say so, in all languages", async () => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  for (const p of Object.values(PAGES)) {
+    await openTool(page, servers.local, p.seg, "?lang=x");
+    const s = await page.evaluate(() => {
+      const e = document.querySelector(".kc-foot__privacy");
+      const badge = document.querySelector(".kc-badge");
+      const range = document.createRange();
+      range.selectNodeContents(e);
+      const [text, box] = [range.getBoundingClientRect(), e.getBoundingClientRect()];
+      const css = getComputedStyle(e);
+      return {
+        text: e.textContent, whole: text.left >= 0 && text.right <= innerWidth && text.bottom <= box.bottom + 1 && e.scrollWidth <= e.clientWidth && e.scrollHeight <= e.clientHeight && css.textOverflow === "clip" && css.webkitLineClamp === "none",
+        badge: badge.scrollWidth <= badge.clientWidth && badge.getBoundingClientRect().right <= innerWidth, page: document.documentElement.scrollWidth <= innerWidth,
+        apps: [...document.querySelectorAll(".kc-foot__series li")].map((li) => [li.querySelector("b").textContent, li.querySelector("em")?.textContent, li.querySelector("a")?.getAttribute("href") ?? null]),
+      };
+    });
+    assert.deepEqual(s, { text: p.privacy, whole: true, badge: true, page: true, apps: [["Kasom Redact", p.unreleased, null], ["Kasom Compress", p.unreleased, `/kasom-compress/${p.seg ? `${p.seg}/` : "?lang=en"}`]] }, p.lang);
+  }
+});
+
 test("axe finds no accessibility violations in any language or color scheme", { skip: !process.env.KC_AXE && "set KC_AXE to a copy of axe.min.js" }, async () => {
   const axe = fs.readFileSync(process.env.KC_AXE, "utf8");
   for (const colorScheme of ["light", "dark"]) {

@@ -22,9 +22,25 @@ after(async () => {
   servers.close();
 });
 
+const NOTHING = { cookies: [], cookie: "", local: 0, session: 0, dbs: 0, caches: 0, workers: 0, files: 0, usage: 0 };
+/** Everything this site keeps on the device, in one object. */
+async function stored(page) {
+  const { cookies } = await page.context().storageState();
+  const rest = await page.evaluate(async () => {
+    const files = [];
+    for await (const name of (await navigator.storage.getDirectory()).keys()) files.push(name);
+    return {
+      cookie: document.cookie, local: localStorage.length, session: sessionStorage.length, dbs: (await indexedDB.databases()).length, caches: (await caches.keys()).length,
+      workers: (await navigator.serviceWorker.getRegistrations()).length, files: files.length, usage: (await navigator.storage.estimate()).usage,
+    };
+  });
+  return { cookies, ...rest };
+}
+
 /** Fresh visitor. foreign collects anything addressed to a host other than ours or Firestore. */
-async function visit(run, { human = true, base = SITE, seg = "ko", query = "", context: extra = {}, mode } = {}) {
+async function visit(run, { human = true, base = SITE, seg = "ko", query = "", context: extra = {}, mode, slow = null } = {}) {
   servers.log.length = 0;
+  servers.setSlow(slow);
   servers.setFirestore(mode || (EMULATOR ? "forward" : "accept"));
   const context = await browser.newContext({ ignoreHTTPSErrors: true, locale: "ko-KR", userAgent: human ? HUMAN_UA : undefined, viewport: { width: 1280, height: 900 }, ...extra });
   if (human) await asHuman(context);
@@ -37,12 +53,11 @@ async function visit(run, { human = true, base = SITE, seg = "ko", query = "", c
   await openTool(page, base, seg, query);
   const value = await run(page, context);
   await page.waitForTimeout(250);
-  const state = await context.storageState();
-  const stores = await page.evaluate(async () => ({ local: localStorage.length, session: Object.entries(sessionStorage), dbs: (await indexedDB.databases()).length, caches: (await caches.keys()).length, cookie: document.cookie }));
+  const stores = await stored(page);
   await context.close();
   const allowed = new Set([new URL(base).host, "firestore.googleapis.com"]);
   return {
-    value, state, stores, problems,
+    value, stores, problems,
     foreign: seen.filter((u) => /^https?:/.test(u) && !allowed.has(new URL(u).host)),
     site: servers.log.filter((r) => r.host !== "firestore"),
     counters: servers.log.filter((r) => r.host === "firestore"),
@@ -53,7 +68,7 @@ const settle = (page) => page.evaluate(() => window.dispatchEvent(new Event("pag
 const fieldOf = (r) => JSON.parse(r.body).writes[0].transform.fieldTransforms[0].fieldPath;
 const fields = (v) => v.counters.map(fieldOf);
 
-test("comparing real files: 0 bytes of document data sent, 0 outside requests, no cookies or localStorage", async (t) => {
+test("comparing real files: 0 bytes of document data sent, 0 outside requests, nothing stored", async (t) => {
   const secret = "가나다비밀문구";
   const own = (n, s) => ({ name: `기밀-${n}.txt`, mimeType: "text/plain", buffer: Buffer.from(`${secret} ${s}`) });
   const v = await visit(async (page) => {
@@ -89,21 +104,16 @@ test("comparing real files: 0 bytes of document data sent, 0 outside requests, n
   // Every counter request: fixed endpoint, fixed shape, one allow-listed name, nothing else.
   assert.ok(v.counters.length > 0);
   for (const r of v.counters) {
-    assert.equal(r.url, "/v1/projects/devluce-studio/databases/(default)/documents:commit");
+    assert.equal(r.url, "/v1/projects/devluce-compare-metrics/databases/(default)/documents:commit");
     const field = fieldOf(r);
     assert.ok(FIELDS.includes(field));
-    assert.equal(r.body, `{"writes":[{"transform":{"document":"projects/devluce-studio/databases/(default)/documents/public_daily_counters/${documentId()}","fieldTransforms":[{"fieldPath":"${field}","increment":{"integerValue":"1"}}]}}]}`);
+    assert.equal(r.body, `{"writes":[{"transform":{"document":"projects/devluce-compare-metrics/databases/(default)/documents/public_daily_counters/${documentId()}","fieldTransforms":[{"fieldPath":"${field}","increment":{"integerValue":"1"}}]}}]}`);
     assert.equal(r.headers.referer, undefined);
     assert.equal(r.headers.cookie, undefined);
   }
   const everything = JSON.stringify(servers.log.map((r) => [r.url, r.body, r.headers])) + JSON.stringify(v.value);
   for (const word of [secret, "기밀", encodeURIComponent("기밀"), "head-v1", "word-a"]) assert.equal(everything.includes(word), false, word);
-  assert.deepEqual(v.state.cookies, []);
-  assert.equal(v.stores.local, 0);
-  assert.equal(v.stores.dbs, 0);
-  assert.equal(v.stores.caches, 0);
-  assert.equal(v.stores.cookie, "");
-  assert.deepEqual(v.stores.session.sort(), [["kc_dedupe_multi_compare_session", "1"], ["kc_dedupe_page_view", "1"]]);
+  assert.deepEqual(v.stores, NOTHING);
   t.diagnostic(`site requests ${v.site.length} (all GET, 0 body bytes), counter requests ${v.counters.length}: ${fields(v).join(", ")}`);
   assert.deepEqual(fields(v), ["pv_ko", "pv_direct", "interact_real_pdf", "complete_real_1_10", "complete_real_1_10", "multi_compare_session", "interact_real_docx", "complete_real_1_10", "interact_real_txt", "complete_real_1_10", "err_parse", "interact_real_paste", "complete_real_1_10"]);
 });
@@ -128,7 +138,7 @@ test("localhost, automation, crawlers and ?dev=1 send nothing", async () => {
     const v = await visit(use, options);
     assert.deepEqual(v.counters, [], label);
     assert.equal(v.value, PAGES.ko.ui.ctaFail, `${label}: must not claim that anything was recorded`);
-    assert.deepEqual(v.stores.session, [], label);
+    assert.deepEqual(v.stores, NOTHING, label);
   }
 });
 
@@ -141,7 +151,7 @@ test("only the exact public host counts", async () => {
   }
 });
 
-test("dedupe: reload, language switch and repeated options do not count twice", async () => {
+test("dedupe on one page: repeated options and the same pair do not count twice; a reload or language change counts a new page view", async () => {
   const v = await visit(async (page) => {
     await pick(page, f("word-a.docx"), f("word-b.docx"));
     await outcome(page);
@@ -163,8 +173,47 @@ test("dedupe: reload, language switch and repeated options do not count twice", 
     await page.waitForTimeout(100);
     assert.equal(await page.evaluate(() => document.documentElement.lang), "en");
   });
-  assert.equal(v.stores.local, 0);
-  assert.deepEqual(fields(v), ["pv_ko", "pv_direct", "interact_real_docx", "complete_real_1_10", "mac_click_real_ko"]);
+  assert.deepEqual(v.stores, NOTHING);
+  // The reload repeats pv_ko and pv_direct. The language change adds pv_en, not a direct visit.
+  assert.deepEqual(fields(v), ["pv_ko", "pv_direct", "interact_real_docx", "complete_real_1_10", "mac_click_real_ko", "pv_ko", "pv_direct", "pv_en"]);
+});
+
+test("nothing is stored after a sample, a real comparison, an interest click, a reload and a language change", async () => {
+  const v = await visit(async (page) => {
+    const steps = {};
+    const check = async (label) => (steps[label] = await stored(page));
+    const interest = async () => {
+      await page.click("#interest");
+      await page.waitForSelector("#interest", { state: "hidden" });
+    };
+    await check("open");
+    await page.click("#sample");
+    await outcome(page);
+    await check("sample");
+    await pick(page, f("word-a.docx"), f("word-b.docx"));
+    await outcome(page);
+    await settle(page);
+    await check("real");
+    await interest();
+    await check("interest");
+    await page.reload();
+    await pick(page, f("mac-a.docx"), f("mac-b.docx"));
+    await outcome(page);
+    await settle(page);
+    await interest();
+    await check("reload, second pair, interest");
+    for (const [seg, lang] of [["en", "en"], ["ja", "ja"], ["es", "es"], ["de", "de"], ["zh-hant", "zh-Hant"]]) {
+      await page.click(`.kc-foot a[data-lang-choice="${seg}"]`);
+      await page.waitForFunction((l) => document.documentElement.lang === l && document.readyState === "complete", lang);
+      await check(`language ${seg}`);
+    }
+    return steps;
+  });
+  assert.equal(Object.keys(v.value).length, 10);
+  for (const [label, s] of Object.entries(v.value)) assert.deepEqual(s, NOTHING, label);
+  const sent = fields(v);
+  assert.equal(sent.filter((x) => x === "mac_click_real_ko").length, 2); // counts again after a reload
+  assert.equal(sent.includes("multi_compare_session"), false); // two pairs, but on two page loads
 });
 
 test("replacing both files counts one more comparison, not two; an untouched result counts after three seconds", async () => {
@@ -199,12 +248,16 @@ test("a direct visit stays direct after the automatic language redirect; a refer
   assert.deepEqual(fields(direct), ["pv_ko", "pv_direct"]);
   const referred = await visit(async (page) => {
     servers.log.length = 0;
-    await page.evaluate(() => sessionStorage.clear());
     await page.goto(`${SITE}/kasom-compare/`, { referer: "https://www.example.com/" });
     await page.waitForURL(/\/kasom-compare\/ko\/$/);
     await page.waitForTimeout(200);
   });
   assert.deepEqual(fields(referred), ["pv_ko"]);
+});
+
+test("a slow automatic language redirect counts the page the visitor ends up on, not both", async () => {
+  const v = await visit(async (page) => page.waitForURL(/\/kasom-compare\/ko\/$/), { seg: "", slow: { path: "/kasom-compare/ko/", ms: 1500 } });
+  assert.deepEqual(fields(v), ["pv_ko", "pv_direct"]);
 });
 
 for (const mode of ["error", "drop", "hang"]) {
@@ -217,8 +270,9 @@ for (const mode of ["error", "drop", "hang"]) {
       await page.waitForTimeout(400);
       const text = await page.textContent("#interest-status");
       assert.equal(text, mode === "hang" ? "" : PAGES.ko.ui.ctaFail);
-      await page.reload();
-      await page.waitForTimeout(200);
+      await page.click('[data-option="ignorePunctuationCase"]');
+      await outcome(page);
+      await settle(page);
     }, { mode });
     const sent = fields(v);
     assert.equal(sent.length, new Set(sent).size, sent.join(", "));
@@ -229,7 +283,7 @@ for (const mode of ["error", "drop", "hang"]) {
 if (EMULATOR)
   test("requests from the page were accepted by the real rules", async () => {
     const base = `http://${EMULATOR}`;
-    const db = "projects/devluce-studio/databases/(default)/documents";
+    const db = "projects/devluce-compare-metrics/databases/(default)/documents";
     await fetch(`${base}/emulator/v1/${db}`, { method: "DELETE" });
     await visit(async (page) => {
       await page.click("#sample");

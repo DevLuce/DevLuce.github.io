@@ -22,8 +22,10 @@ const glob = (source) =>
   new RegExp(`^${source.replace(/[.+^${}()|[\]\\]/g, "\\$&").replace(/\*\*\/|\*\*|\*/g, (m) => (m === "**/" ? "(?:.*/)?" : m === "**" ? ".*" : "[^/]*"))}$`);
 const RULES = JSON.parse(fs.readFileSync(path.join(REPO, "firebase.json"), "utf8")).hosting.headers.map((h) => [glob(h.source), h.headers]);
 
-function serve(req, res) {
+let slow = null; // { path, ms }: answers one address late
+async function serve(req, res) {
   const url = new URL(req.url, "http://x");
+  if (slow && url.pathname === slow.path) await new Promise((ok) => setTimeout(ok, slow.ms));
   let file = path.join(ROOT, path.normalize(decodeURIComponent(url.pathname)));
   if (file.startsWith(ROOT) && fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, "index.html");
   if (!file.startsWith(ROOT) || !fs.existsSync(file)) return res.writeHead(404).end();
@@ -72,6 +74,7 @@ export async function startServers({ emulator = null } = {}) {
   return {
     log,
     local: `http://127.0.0.1:${local}`,
+    setSlow: (s) => (slow = s),
     setFirestore: (m) => (firestoreMode = m),
     chromiumArgs: [
       `--host-resolver-rules=MAP devluce-studio.web.app:443 127.0.0.1:${site},MAP firestore.googleapis.com:443 127.0.0.1:${store},MAP * ~NOTFOUND,EXCLUDE 127.0.0.1`,

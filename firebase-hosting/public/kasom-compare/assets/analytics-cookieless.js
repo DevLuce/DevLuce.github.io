@@ -1,8 +1,11 @@
 /* Kasom Compare — anonymous daily counters. Sends one allow-listed field name and "+1", nothing else.
  * No SDK, no cookies, no identifiers, no retries (a lost count is better than a double count).
+ * Nothing is stored on the device. What was already counted is known only to the open page, so a reload or a
+ * language change starts over: page views and interest clicks count again, and comparisons made before and
+ * after it do not add up to a multi_compare_session.
  */
 const HOST = "devluce-studio.web.app";
-const DATABASE = "projects/devluce-studio/databases/(default)";
+const DATABASE = "projects/devluce-compare-metrics/databases/(default)";
 const ENDPOINT = `https://firestore.googleapis.com/v1/${DATABASE}/documents:commit`;
 const BOTS = /bot|crawl|spider|lighthouse|headless/i;
 const MAX_PER_PAGE = 60;
@@ -51,27 +54,20 @@ export function isCountable(win) {
 }
 
 let sent = 0;
-const memory = new Set();
+const counted = new Set();
 
-/** True the first time in this tab. Marked before sending, so a failed request is never repeated. */
-function firstInTab(key) {
-  if (memory.has(key)) return false;
-  memory.add(key);
-  try {
-    const name = `kc_dedupe_${key}`;
-    if (sessionStorage.getItem(name)) return false;
-    sessionStorage.setItem(name, "1"); // the same constant for everyone, gone when the tab closes
-  } catch {
-    // Storage blocked: the in-memory set above still covers this page.
-  }
+/** True the first time on this page. Marked before sending, so a failed request is never repeated. */
+function firstOnPage(key) {
+  if (counted.has(key)) return false;
+  counted.add(key);
   return true;
 }
 
 /** Resolves true only when the counter was accepted. Never throws. */
-export async function count(field, { oncePerTab } = {}) {
+export async function count(field, { oncePerPage } = {}) {
   try {
     if (!FIELDS.includes(field) || !isCountable(window) || sent >= MAX_PER_PAGE) return false;
-    if (oncePerTab && !firstInTab(oncePerTab)) return false;
+    if (oncePerPage && !firstOnPage(oncePerPage)) return false;
     sent++;
     const response = await fetch(ENDPOINT, {
       method: "POST",
@@ -91,7 +87,7 @@ export async function count(field, { oncePerTab } = {}) {
 export function countPageView(langKey) {
   const run = () => {
     if (!isCountable(window)) return;
-    if (!firstInTab("page_view")) return;
+    if (!firstOnPage("page_view")) return;
     count(`pv_${langKey}`);
     if (document.referrer === "") count("pv_direct");
   };

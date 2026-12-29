@@ -1217,8 +1217,8 @@ for (const page of KASOM_COMPARE_PAGES) {
   if (/href="[^"]*\/kasom-redact\//.test(html)) errors.push(`${page}: links to a page that does not exist yet (/kasom-redact/)`);
 }
 for (const f of allFiles.filter((x) => x.startsWith(path.join(ROOT, "kasom-compare", "assets") + path.sep) && x.endsWith(".js"))) {
-  if (/localStorage|document\.cookie|indexedDB/.test(fs.readFileSync(f, "utf8"))) {
-    errors.push(`${path.relative(ROOT, f)}: must not use cookies, localStorage or IndexedDB`);
+  if (/localStorage|sessionStorage|document\.cookie|cookieStore|indexedDB|\bcaches\b|storage\.getDirectory/.test(fs.readFileSync(f, "utf8"))) {
+    errors.push(`${path.relative(ROOT, f)}: must not store anything on the device`);
   }
 }
 const vendorSums = path.join(KASOM_COMPARE_VENDOR, "SHA256SUMS");

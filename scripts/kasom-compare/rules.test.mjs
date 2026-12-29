@@ -9,7 +9,7 @@ import { commitBody, documentId, FIELDS } from "../../firebase-hosting/public/ka
 const HOST = process.env.FIRESTORE_EMULATOR_HOST || "";
 assert.match(HOST, /^(127\.0\.0\.1|localhost):\d+$/, "run through the Firestore emulator only");
 const BASE = `http://${HOST}`;
-const DB = "projects/devluce-studio/databases/(default)";
+const DB = "projects/devluce-compare-metrics/databases/(default)";
 const DOCS = `${BASE}/v1/${DB}/documents`;
 const OWNER = { Authorization: "Bearer owner" }; // emulator admin, skips rules
 const DAY = 86_400_000;

@@ -17,7 +17,7 @@ function el(tag, className, text) {
   return node;
 }
 
-/* ---------- State (memory only, gone when the tab closes) ---------- */
+/* ---------- State (memory only, gone when the page closes) ---------- */
 
 const files = { a: null, b: null }; // { file, kind, key }
 let nextKey = 1;
@@ -85,7 +85,7 @@ function countComplete(pair, total, usedMode) {
   count(total === 0 ? "complete_real_0" : total <= 10 ? "complete_real_1_10" : "complete_real_11p");
   if (usedMode === "file") {
     filePairs.add(pair);
-    if (filePairs.size === 2) count("multi_compare_session", { oncePerTab: "multi_compare_session" });
+    if (filePairs.size === 2) count("multi_compare_session", { oncePerPage: "multi_compare_session" });
   }
 }
 
@@ -506,7 +506,7 @@ $("interest").addEventListener("click", async () => {
   const button = $("interest");
   button.disabled = true;
   flushCount();
-  const ok = await count(realDone ? `mac_click_real_${data.count}` : "mac_click_sample", { oncePerTab: "mac_interest_click" });
+  const ok = await count(realDone ? `mac_click_real_${data.count}` : "mac_click_sample", { oncePerPage: "mac_interest_click" });
   // Says "recorded" only when it was. No second try: a lost reply could otherwise count twice.
   $("interest-status").textContent = ok ? `✓ ${ui.ctaDone}` : ui.ctaFail;
   button.hidden = ok;
