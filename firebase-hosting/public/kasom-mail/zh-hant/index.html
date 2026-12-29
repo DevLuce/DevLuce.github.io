@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://firestore.googleapis.com; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="x-dns-prefetch-control" content="off" />
+  <title>Kasom Mail — 瀏覽器本機 MSG、winmail.dat 與 EML 檢視器</title>
+  <meta name="description" content="免上傳檔案，直接在瀏覽器中開啟 .msg、winmail.dat 與 .eml 郵件。不載入外部圖片，附件可打包成 ZIP 下載，郵件可存成 PDF。" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#161719" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://devluce-studio.web.app/kasom-mail/zh-hant/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/kasom-mail/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/kasom-mail/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/kasom-mail/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/kasom-mail/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/kasom-mail/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/kasom-mail/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/kasom-mail/" />
+  <script src="/kasom-mail/assets/referrer.js"></script>
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Kasom Mail — 瀏覽器本機 MSG、winmail.dat 與 EML 檢視器" />
+  <meta property="og:description" content="免上傳檔案，直接在瀏覽器中開啟 .msg、winmail.dat 與 .eml 郵件。不載入外部圖片，附件可打包成 ZIP 下載，郵件可存成 PDF。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/kasom-mail/zh-hant/" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/og/og-studio-en-v3.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kasom Mail — 瀏覽器本機 MSG、winmail.dat 與 EML 檢視器" />
+  <meta name="twitter:description" content="免上傳檔案，直接在瀏覽器中開啟 .msg、winmail.dat 與 .eml 郵件。不載入外部圖片，附件可打包成 ZIP 下載，郵件可存成 PDF。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/og/og-studio-en-v3.png" />
+  <link rel="stylesheet" href="/studio-shared.css" />
+  <link rel="stylesheet" href="/kasom-mail/assets/kasom-mail.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://devluce-studio.web.app/#organization","name":"DevLuce Studio","url":"https://devluce-studio.web.app/","logo":"https://devluce-studio.web.app/icon-512.png"},{"@type":"WebApplication","@id":"https://devluce-studio.web.app/kasom-mail/#webtool","name":"Kasom Mail","url":"https://devluce-studio.web.app/kasom-mail/zh-hant/","description":"免上傳檔案，直接在瀏覽器中開啟 .msg、winmail.dat 與 .eml 郵件。不載入外部圖片，附件可打包成 ZIP 下載，郵件可存成 PDF。","applicationCategory":"BusinessApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript and Web Workers","inLanguage":["en","ko","ja","es","de","zh-Hant"],"publisher":{"@id":"https://devluce-studio.web.app/#organization"}}]}</script>
+</head>
+<body class="km">
+  <a class="km-skip" href="#tool">跳至檢視器</a>
+  <header class="km-top">
+    <div class="km-wrap km-top__row">
+      <a class="km-word" href="/kasom-mail/zh-hant/">Kasom <b>Mail</b></a>
+      <p class="km-badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.3-7 10-4-1.7-7-5.4-7-10V6z"/><path d="M9 12l2.2 2.2L15.3 10"/></svg><span>瀏覽器本機處理 · 檔案上傳 0 位元組</span></p>
+      <details class="km-lang">
+        <summary aria-label="語言: 繁體中文">繁體中文</summary>
+        <nav aria-label="語言">
+          <a href="/kasom-mail/?lang=en" hreflang="en" lang="en">English</a>
+          <a href="/kasom-mail/ko/" hreflang="ko" lang="ko">한국어</a>
+          <a href="/kasom-mail/ja/" hreflang="ja" lang="ja">日本語</a>
+          <a href="/kasom-mail/es/" hreflang="es" lang="es">Español</a>
+          <a href="/kasom-mail/de/" hreflang="de" lang="de">Deutsch</a>
+          <span aria-current="page">繁體中文</span>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main class="km-wrap" id="main">
+    <div class="km-intro">
+      <h1>直接在瀏覽器中開啟儲存的郵件檔</h1>
+      <p>檢視 .msg、winmail.dat 與 .eml 檔案中的內文和附件。檔案只在這個分頁中讀取，不會上傳。</p>
+    </div>
+    <noscript><p class="km-note">郵件在瀏覽器內讀取，因此需要 JavaScript。</p></noscript>
+
+    <div id="workbench-tool"></div>
+    <div class="km-tool" id="tool" tabindex="-1">
+      <div class="km-drop">
+        <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.2"/><path d="M3.6 7l8.4 6 8.4-6"/></svg>
+        <h2>將郵件檔拖放到這裡</h2>
+        <div class="km-row">
+          <button class="km-btn km-btn--main" type="button" id="choose" data-choose aria-describedby="formats">選擇檔案</button>
+          <button class="km-btn km-btn--plain" type="button" data-sample>用範例郵件體驗 5 秒</button>
+        </div>
+        <p class="km-small" id="formats">支援：.msg · winmail.dat · .eml（最大 25 MB） / 不支援：加密郵件（S/MIME、RMS）</p>
+      </div>
+      <input type="file" id="file" accept=".msg,.eml,.dat,.tnef,message/rfc822,application/vnd.ms-outlook,application/ms-tnef" hidden multiple />
+      <div class="km-queue" id="queue-box" hidden>
+        <h2 id="queue-title" tabindex="-1"></h2>
+        <p class="km-small" id="queue-note"></p>
+        <ul id="queue"></ul>
+      </div>
+      <div class="km-status">
+        <p id="status" role="status"></p>
+        <button class="km-btn km-btn--small" type="button" id="cancel" hidden>取消</button>
+      </div>
+      <p class="km-error" id="error" role="alert"></p>
+    </div>
+
+    <article class="km-mail" id="mail" aria-labelledby="subject" tabindex="-1" hidden>
+      <header class="km-head">
+        <div class="km-head__title">
+          <p class="km-tag" id="sample-tag" hidden>範例</p>
+          <h2 id="subject" dir="auto"></h2>
+        </div>
+        <div class="km-actions">
+          <fieldset class="km-seg" id="view">
+            <legend class="km-sr">檢視方式</legend>
+            <label><input type="radio" name="view" value="html" checked /><span>HTML</span></label>
+            <label><input type="radio" name="view" value="text" /><span>純文字</span></label>
+          </fieldset>
+          <button class="km-btn km-btn--small" type="button" id="print">列印 / 存成 PDF</button>
+          <button class="km-btn km-btn--small" type="button" data-choose>開啟其他檔案</button>
+        </div>
+        <dl id="fields"></dl>
+      </header>
+      <div class="km-blocked" id="blocked" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></svg><div><p id="blocked-images"></p><p id="blocked-other"></p></div></div>
+      <ul class="km-notes" id="notes"></ul>
+      <section class="km-files" id="files-box" aria-labelledby="files-title" hidden>
+        <div class="km-files__bar">
+          <h3 id="files-title"></h3>
+          <button class="km-btn km-btn--small" type="button" id="zip">全部下載為 ZIP</button>
+        </div>
+        <ul id="files"></ul>
+        <p class="km-small" id="files-status" role="status"></p>
+      </section>
+      <details class="km-links" id="links-box" hidden>
+        <summary id="links-title"></summary>
+        <p class="km-small">連結不會在這裡開啟。請確認真實網址，信任時再複製使用。</p>
+        <ul id="links"></ul>
+        <p class="km-small" id="links-status" role="status"></p>
+      </details>
+      <div class="km-body">
+        <div id="frame-box"></div>
+        <pre id="text" dir="auto" tabindex="0" role="region" aria-label="郵件內文" hidden></pre>
+      </div>
+    </article>
+
+    <section class="km-more" id="more" aria-labelledby="next" hidden>
+      <h2 id="next">看完這封郵件了嗎？</h2>
+      <ul class="km-next">
+        <li><a id="redact" href="/kasom-redact/zh-hant/"><b>Kasom Redact</b><span>存下的郵件 PDF 含有個人資料嗎？可在瀏覽器中遮蔽並另存新檔，最多 5 頁。</span></a></li>
+        <li><a href="/kasom-compress/zh-hant/"><b>Kasom Compress</b><span>附件照片太大？免上傳，直接在瀏覽器中壓縮。</span></a></li>
+        <li><a href="/kasom-compare/zh-hant/"><b>Kasom Compare</b><span>附件中有兩個版本的合約？只看修改過的句子。</span></a></li>
+      </ul>
+      <aside class="km-cta" aria-labelledby="cta-title">
+        <div>
+          <h2 id="cta-title">您對能按兩下開啟 .msg 與 winmail.dat 的 Mac 離線 App 有興趣嗎？</h2>
+          <p>我們正在評估推出 Mac App，支援整個資料夾批次轉成 PDF，並自動擷取附件。</p>
+        </div>
+        <div class="km-cta__act">
+          <button class="km-btn km-btn--main" type="button" id="interest">我對 Mac App 有興趣</button>
+          <p id="interest-status" role="status"></p>
+        </div>
+      </aside>
+    </section>
+
+    <div class="km-about">
+      <section aria-labelledby="kinds">
+        <h2 id="kinds">可開啟的檔案</h2>
+        <dl>
+          <div><dt>.msg</dt><dd>從 Outlook 儲存的單封郵件</dd></div>
+          <div><dt>winmail.dat</dt><dd>Outlook 將格式與附件包在一起的檔案。其他郵件 App 常以這個名稱顯示附件。</dd></div>
+          <div><dt>.eml</dt><dd>許多郵件 App 通用的標準郵件檔</dd></div>
+        </dl>
+      </section>
+      <section aria-labelledby="safe">
+        <h2 id="safe">如何隔離郵件內容</h2>
+        <ul>
+          <li>不載入外部圖片、字型與樣式。在這裡開啟郵件，不會觸發寄件者的追蹤圖片。</li>
+          <li>移除指令碼與輸入表單，並在獨立且鎖定的框架中顯示內文。</li>
+          <li>連結不會開啟。您會看到以文字顯示的真實網址，並可複製。</li>
+          <li>不會執行附件，也不會掃描病毒。請勿開啟來路不明的附件。</li>
+          <li>會顯示已簽章的郵件，但不會驗證簽章。</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="km-foot site-footer">
+    <div class="km-wrap">
+      <p class="km-foot__privacy">郵件內容不會傳送到伺服器。我們僅以匿名方式統計頁面瀏覽、功能使用和錯誤的次數。</p>
+      <div class="km-foot__series">
+        <h2>其他 Kasom 瀏覽器工具</h2>
+        <ul>
+          <li><a href="/kasom-redact/zh-hant/">Kasom Redact</a></li>
+          <li><a href="/kasom-compress/zh-hant/">Kasom Compress</a></li>
+          <li><a href="/kasom-compare/zh-hant/">Kasom Compare</a></li>
+        </ul>
+      </div>
+      <nav class="lang-switch lang-switch--footer" aria-label="語言">
+        <a href="/kasom-mail/?lang=en" hreflang="en" lang="en" data-lang-choice="en">English</a>
+        <a href="/kasom-mail/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+        <a href="/kasom-mail/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+        <a href="/kasom-mail/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+        <a href="/kasom-mail/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+        <span class="is-active" aria-current="page">繁體中文</span>
+      </nav>
+      <p class="km-foot__copy">© 2026 DevLuce Studio · <a href="/zh-hant/">工作室首頁</a></p>
+    </div>
+  </footer>
+  <div id="print-sheet"></div>
+  <template id="warn-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l9 16H3z"/><path d="M12 10v4.5M12 17.2v.1"/></svg></template>
+  <script type="application/json" id="km-data">{"lang":"zh-Hant","count":"zh","ui":{"queueTitle":"已加入 {n} 個檔案，請選擇要開啟的檔案。","tooMany":"一次最多加入 20 個檔案，因此只列出前 20 個。","opening":"開啟中…","canceled":"已取消。","noSubject":"（無主旨）","from":"寄件者","to":"收件者","cc":"副本","date":"日期","text":"純文字","frameTitle":"郵件內文","noBody":"這封郵件沒有內文。","blocked":"已封鎖 {n} 張外部圖片（防止追蹤）","blockedOther":"另移除 {n} 個字型、樣式等其他外部檔案","files":"附件 {n} 個","download":"下載 {name}","zipping":"正在建立 ZIP…","zipFailed":"無法建立 ZIP，請逐一下載檔案。","inBody":"顯示於內文","missing":"未包含在此檔案中","risky":"可能會執行程式","links":"內文連結 {n} 個","copy":"複製","copied":"已複製網址。","copyFailed":"瀏覽器封鎖了複製功能。網址已選取，請自行複製。","signed":"這封郵件已簽章，但尚未驗證簽章。","special":{"calendar":"這是行事曆項目，只顯示標題、人員與備註。","contact":"這是聯絡人項目，只顯示姓名與備註。","item":"這是工作或便箋項目，只顯示標題與內文。"},"damaged":"檔案的一部分可能已損壞，請確認內容是否有缺漏。","guessed":"檔案標示的文字編碼與實際不符，已改用較相符的編碼讀取。部分文字仍可能有誤。","simplified":"這封郵件的格式過於複雜，因此只顯示文字。","cut":"這封郵件內文很長，只顯示前面的部分。","picturesSkipped":"部分圖片太大，無法顯示在內文中，可從附件下載。","errors":{"encrypted":"這封郵件已加密（S/MIME 或 RMS），無法在這裡開啟。請使用有金鑰的郵件 App 開啟。","unsupported":"不支援這種檔案格式。請使用 .msg、winmail.dat 或 .eml 檔案。","too_large":"檔案超過 25 MB，無法開啟。","parse":"無法讀取檔案，檔案可能已損壞。","big":"這個檔案解開後超過 50 MB 或包含太多部分，為保護瀏覽器已停止開啟。","timeout":"讀取檔案的時間過長，已停止。","empty":"這是沒有內容的空檔案。","load":"無法載入檢視器的部分內容。請檢查網路連線後再試一次。"},"ctaDone":"已記錄您的意願","ctaFail":"目前無法記錄。"},"sample":"/kasom-mail/assets/samples/zh-hant.eml"}</script>
+  <script type="module" src="/kasom-mail/assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://firestore.googleapis.com; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="x-dns-prefetch-control" content="off" />
+  <title>Kasom Mail — Lokaler MSG-, winmail.dat- &amp; EML-Viewer</title>
+  <meta name="description" content="Öffnen Sie .msg-, winmail.dat- und .eml-Dateien ohne Upload im Browser. Externe Bilder bleiben blockiert. Anhänge als ZIP laden, E-Mails als PDF sichern." />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#161719" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://devluce-studio.web.app/kasom-mail/de/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/kasom-mail/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/kasom-mail/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/kasom-mail/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/kasom-mail/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/kasom-mail/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/kasom-mail/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/kasom-mail/" />
+  <script src="/kasom-mail/assets/referrer.js"></script>
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="Kasom Mail — Lokaler MSG-, winmail.dat- &amp; EML-Viewer" />
+  <meta property="og:description" content="Öffnen Sie .msg-, winmail.dat- und .eml-Dateien ohne Upload im Browser. Externe Bilder bleiben blockiert. Anhänge als ZIP laden, E-Mails als PDF sichern." />
+  <meta property="og:url" content="https://devluce-studio.web.app/kasom-mail/de/" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/og/og-studio-en-v3.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kasom Mail — Lokaler MSG-, winmail.dat- &amp; EML-Viewer" />
+  <meta name="twitter:description" content="Öffnen Sie .msg-, winmail.dat- und .eml-Dateien ohne Upload im Browser. Externe Bilder bleiben blockiert. Anhänge als ZIP laden, E-Mails als PDF sichern." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/og/og-studio-en-v3.png" />
+  <link rel="stylesheet" href="/studio-shared.css" />
+  <link rel="stylesheet" href="/kasom-mail/assets/kasom-mail.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://devluce-studio.web.app/#organization","name":"DevLuce Studio","url":"https://devluce-studio.web.app/","logo":"https://devluce-studio.web.app/icon-512.png"},{"@type":"WebApplication","@id":"https://devluce-studio.web.app/kasom-mail/#webtool","name":"Kasom Mail","url":"https://devluce-studio.web.app/kasom-mail/de/","description":"Öffnen Sie .msg-, winmail.dat- und .eml-Dateien ohne Upload im Browser. Externe Bilder bleiben blockiert. Anhänge als ZIP laden, E-Mails als PDF sichern.","applicationCategory":"BusinessApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript and Web Workers","inLanguage":["en","ko","ja","es","de","zh-Hant"],"publisher":{"@id":"https://devluce-studio.web.app/#organization"}}]}</script>
+</head>
+<body class="km">
+  <a class="km-skip" href="#tool">Zum Viewer springen</a>
+  <header class="km-top">
+    <div class="km-wrap km-top__row">
+      <a class="km-word" href="/kasom-mail/de/">Kasom <b>Mail</b></a>
+      <p class="km-badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.3-7 10-4-1.7-7-5.4-7-10V6z"/><path d="M9 12l2.2 2.2L15.3 10"/></svg><span>Verarbeitung im Browser · 0 Byte Datei-Upload</span></p>
+      <details class="km-lang">
+        <summary aria-label="Sprache: Deutsch">Deutsch</summary>
+        <nav aria-label="Sprache">
+          <a href="/kasom-mail/?lang=en" hreflang="en" lang="en">English</a>
+          <a href="/kasom-mail/ko/" hreflang="ko" lang="ko">한국어</a>
+          <a href="/kasom-mail/ja/" hreflang="ja" lang="ja">日本語</a>
+          <a href="/kasom-mail/es/" hreflang="es" lang="es">Español</a>
+          <span aria-current="page">Deutsch</span>
+          <a href="/kasom-mail/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main class="km-wrap" id="main">
+    <div class="km-intro">
+      <h1>Gespeicherte E-Mails direkt im Browser öffnen</h1>
+      <p>Sehen Sie Nachricht und Anhänge aus .msg-, winmail.dat- und .eml-Dateien. Die Datei wird nur in diesem Tab gelesen und nicht hochgeladen.</p>
+    </div>
+    <noscript><p class="km-note">Dieser Viewer benötigt JavaScript, weil die E-Mail in Ihrem Browser gelesen wird.</p></noscript>
+
+    <div id="workbench-tool"></div>
+    <div class="km-tool" id="tool" tabindex="-1">
+      <div class="km-drop">
+        <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.2"/><path d="M3.6 7l8.4 6 8.4-6"/></svg>
+        <h2>E-Mail-Datei hier ablegen</h2>
+        <div class="km-row">
+          <button class="km-btn km-btn--main" type="button" id="choose" data-choose aria-describedby="formats">Datei auswählen</button>
+          <button class="km-btn km-btn--plain" type="button" data-sample>Beispiel-E-Mail testen (5 Sekunden)</button>
+        </div>
+        <p class="km-small" id="formats">Unterstützt: .msg · winmail.dat · .eml (bis 25 MB) / Nicht unterstützt: verschlüsselte E-Mails (S/MIME, RMS)</p>
+      </div>
+      <input type="file" id="file" accept=".msg,.eml,.dat,.tnef,message/rfc822,application/vnd.ms-outlook,application/ms-tnef" hidden multiple />
+      <div class="km-queue" id="queue-box" hidden>
+        <h2 id="queue-title" tabindex="-1"></h2>
+        <p class="km-small" id="queue-note"></p>
+        <ul id="queue"></ul>
+      </div>
+      <div class="km-status">
+        <p id="status" role="status"></p>
+        <button class="km-btn km-btn--small" type="button" id="cancel" hidden>Abbrechen</button>
+      </div>
+      <p class="km-error" id="error" role="alert"></p>
+    </div>
+
+    <article class="km-mail" id="mail" aria-labelledby="subject" tabindex="-1" hidden>
+      <header class="km-head">
+        <div class="km-head__title">
+          <p class="km-tag" id="sample-tag" hidden>Beispiel</p>
+          <h2 id="subject" dir="auto"></h2>
+        </div>
+        <div class="km-actions">
+          <fieldset class="km-seg" id="view">
+            <legend class="km-sr">Ansicht</legend>
+            <label><input type="radio" name="view" value="html" checked /><span>HTML</span></label>
+            <label><input type="radio" name="view" value="text" /><span>Text</span></label>
+          </fieldset>
+          <button class="km-btn km-btn--small" type="button" id="print">Drucken / Als PDF sichern</button>
+          <button class="km-btn km-btn--small" type="button" data-choose>Andere Datei öffnen</button>
+        </div>
+        <dl id="fields"></dl>
+      </header>
+      <div class="km-blocked" id="blocked" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></svg><div><p id="blocked-images"></p><p id="blocked-other"></p></div></div>
+      <ul class="km-notes" id="notes"></ul>
+      <section class="km-files" id="files-box" aria-labelledby="files-title" hidden>
+        <div class="km-files__bar">
+          <h3 id="files-title"></h3>
+          <button class="km-btn km-btn--small" type="button" id="zip">Alle als ZIP herunterladen</button>
+        </div>
+        <ul id="files"></ul>
+        <p class="km-small" id="files-status" role="status"></p>
+      </section>
+      <details class="km-links" id="links-box" hidden>
+        <summary id="links-title"></summary>
+        <p class="km-small">Links öffnen sich hier nicht. Prüfen Sie die echte Adresse und kopieren Sie sie nur, wenn Sie ihr vertrauen.</p>
+        <ul id="links"></ul>
+        <p class="km-small" id="links-status" role="status"></p>
+      </details>
+      <div class="km-body">
+        <div id="frame-box"></div>
+        <pre id="text" dir="auto" tabindex="0" role="region" aria-label="Nachricht" hidden></pre>
+      </div>
+    </article>
+
+    <section class="km-more" id="more" aria-labelledby="next" hidden>
+      <h2 id="next">Fertig mit dieser E-Mail?</h2>
+      <ul class="km-next">
+        <li><a id="redact" href="/kasom-redact/de/"><b>Kasom Redact</b><span>Persönliche Daten in der gespeicherten E-Mail? Im Browser schwärzen und als neue PDF sichern, bis zu 5 Seiten.</span></a></li>
+        <li><a href="/kasom-compress/de/"><b>Kasom Compress</b><span>Große Fotos im Anhang? Ohne Upload direkt im Browser verkleinern.</span></a></li>
+        <li><a href="/kasom-compare/de/"><b>Kasom Compare</b><span>Zwei Vertragsversionen im Anhang? Nur die Änderungen ansehen.</span></a></li>
+      </ul>
+      <aside class="km-cta" aria-labelledby="cta-title">
+        <div>
+          <h2 id="cta-title">Interesse an einer Offline-App für den Mac, die .msg und winmail.dat per Doppelklick öffnet?</h2>
+          <p>Wir prüfen eine Mac-App, die ganze Ordner in PDF umwandelt und Anhänge automatisch extrahiert.</p>
+        </div>
+        <div class="km-cta__act">
+          <button class="km-btn km-btn--main" type="button" id="interest">Interesse an der Mac-App</button>
+          <p id="interest-status" role="status"></p>
+        </div>
+      </aside>
+    </section>
+
+    <div class="km-about">
+      <section aria-labelledby="kinds">
+        <h2 id="kinds">Diese Dateien lassen sich öffnen</h2>
+        <dl>
+          <div><dt>.msg</dt><dd>Eine einzelne, aus Outlook gespeicherte Nachricht</dd></div>
+          <div><dt>winmail.dat</dt><dd>Formatierung und Anhänge, von Outlook zusammengepackt. Andere Mail-Apps zeigen sie oft unter diesem Namen an.</dd></div>
+          <div><dt>.eml</dt><dd>Die Standarddatei für Nachrichten, die viele Mail-Apps verwenden</dd></div>
+        </dl>
+      </section>
+      <section aria-labelledby="safe">
+        <h2 id="safe">So bleibt die E-Mail abgeschottet</h2>
+        <ul>
+          <li>Externe Bilder, Schriften und Stile werden nie geladen. Beim Öffnen hier lösen Sie keine Tracking-Bilder des Absenders aus.</li>
+          <li>Skripte und Formulare werden entfernt, und die Nachricht erscheint in einem getrennten, gesperrten Rahmen.</li>
+          <li>Links öffnen sich nicht. Sie sehen die echte Adresse als Text und können sie kopieren.</li>
+          <li>Anhänge werden weder ausgeführt noch auf Viren geprüft. Öffnen Sie keine, die Sie nicht erwartet haben.</li>
+          <li>Signierte Nachrichten werden angezeigt, die Signatur wird aber nicht geprüft.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="km-foot site-footer">
+    <div class="km-wrap">
+      <p class="km-foot__privacy">Der Inhalt Ihrer E-Mails wird nicht an einen Server gesendet. Wir zählen nur anonym, wie oft die Seite besucht wird, Funktionen genutzt werden und Fehler auftreten.</p>
+      <div class="km-foot__series">
+        <h2>Weitere Kasom-Werkzeuge im Browser</h2>
+        <ul>
+          <li><a href="/kasom-redact/de/">Kasom Redact</a></li>
+          <li><a href="/kasom-compress/de/">Kasom Compress</a></li>
+          <li><a href="/kasom-compare/de/">Kasom Compare</a></li>
+        </ul>
+      </div>
+      <nav class="lang-switch lang-switch--footer" aria-label="Sprache">
+        <a href="/kasom-mail/?lang=en" hreflang="en" lang="en" data-lang-choice="en">English</a>
+        <a href="/kasom-mail/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+        <a href="/kasom-mail/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+        <a href="/kasom-mail/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+        <span class="is-active" aria-current="page">Deutsch</span>
+        <a href="/kasom-mail/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+      </nav>
+      <p class="km-foot__copy">© 2026 DevLuce Studio · <a href="/de/">Studio-Startseite</a></p>
+    </div>
+  </footer>
+  <div id="print-sheet"></div>
+  <template id="warn-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l9 16H3z"/><path d="M12 10v4.5M12 17.2v.1"/></svg></template>
+  <script type="application/json" id="km-data">{"lang":"de","count":"de","ui":{"queueTitle":"{n} Dateien hinzugefügt. Wählen Sie eine zum Öffnen.","tooMany":"Sie können bis zu 20 Dateien auf einmal hinzufügen. Aufgeführt sind nur die ersten 20.","opening":"Wird geöffnet…","canceled":"Abgebrochen.","noSubject":"(Kein Betreff)","from":"Von","to":"An","cc":"Cc","date":"Datum","text":"Text","frameTitle":"Nachricht","noBody":"Diese Nachricht enthält keinen Text.","blocked":"Externe Bilder blockiert: {n} (Schutz vor Tracking)","blockedOther":"Weitere externe Dateien wie Schriften und Stile entfernt: {n}","files":"Anhänge: {n}","download":"{name} herunterladen","zipping":"ZIP wird erstellt…","zipFailed":"Das ZIP konnte nicht erstellt werden. Laden Sie die Dateien einzeln herunter.","inBody":"in der Nachricht sichtbar","missing":"nicht in dieser Datei enthalten","risky":"Kann ein Programm ausführen","links":"Links in der Nachricht: {n}","copy":"Kopieren","copied":"Adresse kopiert.","copyFailed":"Der Browser hat das Kopieren blockiert. Die Adresse ist markiert, Sie können sie selbst kopieren.","signed":"Diese Nachricht ist signiert. Die Signatur wurde nicht geprüft.","special":{"calendar":"Das ist ein Kalendereintrag. Angezeigt werden nur Titel, Personen und Notizen.","contact":"Das ist ein Kontakt. Angezeigt werden nur Name und Notizen.","item":"Das ist eine Aufgabe oder Notiz. Angezeigt werden nur Titel und Text."},"damaged":"Ein Teil dieser Datei ist möglicherweise beschädigt. Prüfen Sie, ob etwas fehlt.","guessed":"Die Datei nennt eine falsche Textkodierung und wurde mit einer passenderen gelesen. Einzelne Zeichen können falsch sein.","simplified":"Die Formatierung dieser Nachricht ist zu komplex, daher wird nur der Text angezeigt.","cut":"Diese Nachricht ist sehr lang. Nur der erste Teil wird angezeigt.","picturesSkipped":"Einige Bilder waren zu groß für die Anzeige in der Nachricht. Sie können sie als Anhang herunterladen.","errors":{"encrypted":"Diese Nachricht ist verschlüsselt (S/MIME oder RMS) und lässt sich hier nicht öffnen. Öffnen Sie sie in der Mail-App mit Ihrem Schlüssel.","unsupported":"Dieser Dateityp wird nicht unterstützt. Verwenden Sie eine .msg-, winmail.dat- oder .eml-Datei.","too_large":"Diese Datei ist größer als 25 MB und lässt sich hier nicht öffnen.","parse":"Die Datei konnte nicht gelesen werden. Möglicherweise ist sie beschädigt.","big":"Diese Datei ist entpackt größer als 50 MB oder hat zu viele Teile. Der Vorgang wurde zum Schutz Ihres Browsers gestoppt.","timeout":"Das Lesen der Datei hat zu lange gedauert und wurde gestoppt.","empty":"Diese Datei ist leer.","load":"Ein Teil des Viewers konnte nicht geladen werden. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut."},"ctaDone":"Interesse vermerkt — danke","ctaFail":"Das konnte gerade nicht vermerkt werden."},"sample":"/kasom-mail/assets/samples/de.eml"}</script>
+  <script type="module" src="/kasom-mail/assets/app.js"></script>
+</body>
+</html>
