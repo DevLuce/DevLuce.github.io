@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'" />
   <title>Support — Kasom Redact</title>
-  <meta name="description" content="How to redact a PDF or image in your browser, what is suggested automatically, what is checked after saving, and answers about the Mac app." />
+  <meta name="description" content="How to redact a PDF or image in your browser, what is suggested automatically, what is checked when you save, and answers about the Mac app." />
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#161719" media="(prefers-color-scheme: dark)" />
@@ -19,7 +19,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="DevLuce Studio" />
   <meta property="og:title" content="Support — Kasom Redact" />
-  <meta property="og:description" content="How to redact a PDF or image in your browser, what is suggested automatically, what is checked after saving, and answers about the Mac app." />
+  <meta property="og:description" content="How to redact a PDF or image in your browser, what is suggested automatically, what is checked when you save, and answers about the Mac app." />
   <meta property="og:url" content="https://devluce-studio.web.app/kasom-redact/support/" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="ko_KR" />
@@ -28,7 +28,7 @@
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Support — Kasom Redact" />
-  <meta name="twitter:description" content="How to redact a PDF or image in your browser, what is suggested automatically, what is checked after saving, and answers about the Mac app." />
+  <meta name="twitter:description" content="How to redact a PDF or image in your browser, what is suggested automatically, what is checked when you save, and answers about the Mac app." />
   <meta name="twitter:image" content="https://devluce-studio.web.app/assets/og/og-studio-en-v3.png" />
   <link rel="stylesheet" href="/studio-shared.css" />
   <link rel="stylesheet" href="/kasom-redact/assets/kasom-redact.css" />
@@ -64,7 +64,7 @@
 <p>The browser tool suggests email addresses and phone numbers. It does not find names, postal addresses, ID numbers, card numbers, signatures, or faces. It can also miss emails and phone numbers, so check each page yourself.</p>
 <h3>Scans and photos</h3>
 <p>Text in a scan or photo is not searched until you choose Read this page. Pick the document's main language first. The Korean reader can't read Latin letters, so read the page again in English to find email addresses.</p>
-<h3>What is checked after saving</h3>
+<h3>What is checked when you save</h3>
 <p>Every page of a new PDF is a picture. Before it is saved, the tool opens the new PDF again and checks that it holds no text that can be copied, no notes, no form fields, no attachments, and no file info. If something is left, the file is not saved. The check can't tell whether you missed something: whatever you didn't cover is still visible.</p>
 <h3>Notes, links, and form fields</h3>
 <p>Notes, links, and text typed into form fields are not carried into the new file. If a form's answers must stay visible, print the form to a PDF first and open that copy.</p>
@@ -72,9 +72,12 @@
 <p>Open the PDF with its password in your PDF app, save a copy without a password, and use that copy.</p>
 <h3>Why is the new file larger?</h3>
 <p>Pages are saved as pictures without quality loss, so that the edges of covered areas stay exact. Pages with photos or color scans can become much larger. <a href="/kasom-compress/?lang=en">Kasom Compress</a> can make files smaller.</p>
+<p>The browser tool saves every image as PNG. The Mac app saves WebP images as PNG.</p>
 <h2>The Mac app (in the works)</h2>
 <h3>What it finds, and what it doesn't</h3>
-<p>The app suggests emails, phone numbers, card numbers, IBANs, passport numbers, Korean and Japanese ID numbers, US Social Security numbers, API keys, and faces. Korean, Japanese, and Chinese names are not found automatically, and German and Spanish street addresses may be missed. Type in a name once to hide it everywhere.</p>
+<p>The app suggests emails, phone numbers, card numbers, IBANs, passport numbers, Korean and Japanese ID numbers, US Social Security numbers, API keys, and faces. Korean, Japanese, and Chinese names are not found automatically, and German and Spanish street addresses may be missed. Type in a name once to find and hide it in the text of all open files. Text inside pictures on pages that aren't scans isn't searched.</p>
+<h3>Some pages couldn't be read</h3>
+<p>Text reading can stop when your Mac is almost out of storage. Make some room, quit Kasom Redact, and open the file again.</p>
 <h3>To Remove and To Check</h3>
 <p>To Remove lists items that will be removed when you save. To Check lists items the app is less sure about, such as bank accounts, addresses, and names. They stay in the file unless you select them.</p>
 <h3>What is checked after saving</h3>

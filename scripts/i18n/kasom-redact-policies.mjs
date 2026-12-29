@@ -35,7 +35,7 @@ export const POLICIES = {
 <ul>
 <li>The app collects no data. It has no network access, no accounts, no advertising, and no analytics.</li>
 <li>Your documents, the words you choose to hide, and your settings stay on your Mac.</li>
-<li>Copies of saved results can stay in the app's own folder for up to 24 hours. This includes files you send to Kasom Compress. The app deletes those older than 24 hours when it opens.</li>
+<li>Copies of saved results stay in the app's own folder. This includes files you send to Kasom Compress. Copies older than 24 hours are deleted the next time you open the app.</li>
 </ul>
 <h2>3. If you email us</h2>
 <p>We receive your address and whatever you write or attach, and use it only to answer you. Please do not attach documents that contain personal information.</p>
@@ -44,7 +44,7 @@ export const POLICIES = {
     },
     support: {
       short: "Support", title: "Support — Kasom Redact",
-      description: "How to redact a PDF or image in your browser, what is suggested automatically, what is checked after saving, and answers about the Mac app.",
+      description: "How to redact a PDF or image in your browser, what is suggested automatically, what is checked when you save, and answers about the Mac app.",
       html: `
 <h1>Kasom Redact Support</h1>
 <p>Questions or problems? Write to ${MAIL}. Please don't attach documents that contain personal information.</p>
@@ -58,7 +58,7 @@ export const POLICIES = {
 <p>The browser tool suggests email addresses and phone numbers. It does not find names, postal addresses, ID numbers, card numbers, signatures, or faces. It can also miss emails and phone numbers, so check each page yourself.</p>
 <h3>Scans and photos</h3>
 <p>Text in a scan or photo is not searched until you choose Read this page. Pick the document's main language first. The Korean reader can't read Latin letters, so read the page again in English to find email addresses.</p>
-<h3>What is checked after saving</h3>
+<h3>What is checked when you save</h3>
 <p>Every page of a new PDF is a picture. Before it is saved, the tool opens the new PDF again and checks that it holds no text that can be copied, no notes, no form fields, no attachments, and no file info. If something is left, the file is not saved. The check can't tell whether you missed something: whatever you didn't cover is still visible.</p>
 <h3>Notes, links, and form fields</h3>
 <p>Notes, links, and text typed into form fields are not carried into the new file. If a form's answers must stay visible, print the form to a PDF first and open that copy.</p>
@@ -66,9 +66,12 @@ export const POLICIES = {
 <p>Open the PDF with its password in your PDF app, save a copy without a password, and use that copy.</p>
 <h3>Why is the new file larger?</h3>
 <p>Pages are saved as pictures without quality loss, so that the edges of covered areas stay exact. Pages with photos or color scans can become much larger. <a href="/kasom-compress/?lang=en">Kasom Compress</a> can make files smaller.</p>
+<p>The browser tool saves every image as PNG. The Mac app saves WebP images as PNG.</p>
 <h2>The Mac app (in the works)</h2>
 <h3>What it finds, and what it doesn't</h3>
-<p>The app suggests emails, phone numbers, card numbers, IBANs, passport numbers, Korean and Japanese ID numbers, US Social Security numbers, API keys, and faces. Korean, Japanese, and Chinese names are not found automatically, and German and Spanish street addresses may be missed. Type in a name once to hide it everywhere.</p>
+<p>The app suggests emails, phone numbers, card numbers, IBANs, passport numbers, Korean and Japanese ID numbers, US Social Security numbers, API keys, and faces. Korean, Japanese, and Chinese names are not found automatically, and German and Spanish street addresses may be missed. Type in a name once to find and hide it in the text of all open files. Text inside pictures on pages that aren't scans isn't searched.</p>
+<h3>Some pages couldn't be read</h3>
+<p>Text reading can stop when your Mac is almost out of storage. Make some room, quit Kasom Redact, and open the file again.</p>
 <h3>To Remove and To Check</h3>
 <p>To Remove lists items that will be removed when you save. To Check lists items the app is less sure about, such as bank accounts, addresses, and names. They stay in the file unless you select them.</p>
 <h3>What is checked after saving</h3>
@@ -107,7 +110,7 @@ export const POLICIES = {
 <ul>
 <li>앱은 데이터를 수집하지 않습니다. 네트워크 권한, 계정, 광고, 분석 기능이 없습니다.</li>
 <li>문서, 가릴 단어, 설정은 사용자의 Mac에만 있습니다.</li>
-<li>저장한 결과의 사본이 앱 전용 폴더에 최대 24시간 남을 수 있습니다. Kasom Compress로 보낸 파일도 여기에 포함됩니다. 24시간이 지난 사본은 앱을 열 때 지웁니다.</li>
+<li>저장한 결과의 사본이 앱 전용 폴더에 남습니다. Kasom Compress로 보낸 파일도 여기에 포함됩니다. 24시간이 지난 사본은 다음에 앱을 열 때 지웁니다.</li>
 </ul>
 <h2>3. 이메일로 문의할 때</h2>
 <p>보낸 사람의 주소와 적거나 첨부한 내용을 받게 되며, 답변하는 데에만 씁니다. 개인정보가 든 문서는 첨부하지 마세요.</p>
@@ -138,9 +141,12 @@ export const POLICIES = {
 <p>쓰시는 PDF 앱에서 암호를 넣어 연 뒤, 암호 없이 새로 저장한 파일을 쓰세요.</p>
 <h3>새 파일이 더 큰 이유</h3>
 <p>가린 자리의 경계가 흐려지지 않도록 화질 손실 없이 그림으로 저장합니다. 사진이나 컬러 스캔이 있는 쪽은 용량이 많이 늘 수 있습니다. <a href="/kasom-compress/ko/">Kasom Compress</a>로 용량을 줄일 수 있습니다.</p>
+<p>브라우저 도구는 모든 이미지를 PNG로 저장합니다. Mac 앱은 WebP 이미지를 PNG로 저장합니다.</p>
 <h2>Mac 앱 (준비 중)</h2>
 <h3>자동으로 찾는 항목과 찾지 못하는 항목</h3>
-<p>이메일, 전화번호, 주민번호, 사업자번호, 카드번호, 여권번호, IBAN, 일본 마이넘버, 미국 SSN, API 키, 얼굴을 찾아 제안합니다. 한국어, 일본어, 중국어 이름은 자동으로 찾지 못하고, 독일과 스페인의 주소는 빠질 수 있습니다. 이름을 한 번 넣으면 모두 가립니다.</p>
+<p>이메일, 전화번호, 주민번호, 사업자번호, 카드번호, 여권번호, IBAN, 일본 마이넘버, 미국 SSN, API 키, 얼굴을 찾아 제안합니다. 한국어, 일본어, 중국어 이름은 자동으로 찾지 못하고, 독일과 스페인의 주소는 빠질 수 있습니다. 이름을 한 번 넣으면 열어 둔 모든 파일의 글자에서 찾아 가립니다. 스캔이 아닌 쪽의 그림 속 글자는 찾지 않습니다.</p>
+<h3>읽지 못한 쪽이 있다고 나올 때</h3>
+<p>Mac의 저장 공간이 거의 없으면 글자 읽기가 멈출 수 있습니다. 공간을 비우고 Kasom Redact를 종료한 뒤 파일을 다시 열어 주세요.</p>
 <h3>‘지울 항목’과 ‘확인 필요’</h3>
 <p>‘지울 항목’은 저장할 때 지워집니다. ‘확인 필요’에는 계좌번호, 주소, 이름처럼 사람이 봐야 하는 항목이 있습니다. 직접 고르지 않으면 파일에 그대로 남습니다.</p>
 <h3>저장한 뒤 검사하는 범위</h3>
