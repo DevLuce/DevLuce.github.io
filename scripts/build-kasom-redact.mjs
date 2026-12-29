@@ -286,7 +286,7 @@ function toolPage(p) {
       <h2 id="gallery">${esc(p.galleryTitle)}</h2>
       <p class="kr-small">${esc(p.galleryNote)}</p>
       <ul class="kr-shots">
-${p.shots.map((s, i) => `        <li><img src="/assets/screens/kasom-redact${shots}-s${i + 1}.webp" alt="${esc(s)}" width="1600" height="1000" loading="lazy" decoding="async" /><p>${esc(s)}</p></li>`).join("\n")}
+${p.shots.map((s, i) => `        <li><img src="/assets/screens/kasom-redact${shots}-s${i + 1}.webp" alt="${esc(`${p.galleryTitle} ${i + 1}`)}" width="1600" height="1000" loading="lazy" decoding="async" /><p>${esc(s)}</p></li>`).join("\n")}
       </ul>
     </section>
   </main>`;
