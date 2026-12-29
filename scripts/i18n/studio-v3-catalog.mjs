@@ -1753,13 +1753,13 @@ export const APP_V3_COPY = {
       captions: [
         "Menu bar file shelf with instant savings receipts and Drag All grip",
         "Dark frost shelf alongside 4 quick presets and image options",
-        "Exact 8/25/50 MB video targeting and text-preserving PDF split",
+        "Video compression for 8/25/50 MB limits and text-preserving PDF split",
         "Zero-permission drop zone with built-in 4.2 MB sample and EXIF shield",
         "Monthly GB savings chart, clipboard safety, and local JSON backup",
       ],
       features: [
         ["Zero-Permission Drop Shelf", "Drag files onto the menu bar icon or screen-edge magnetic tab without stealing window focus or requesting Accessibility prompts."],
-        ["Images, Video & PDF Offline", "Batch convert HEIC, WebP, AVIF, MP4, GIF, and PDF locally on Mac with exact 8/25/50 MB video targeting, PDF merge/split, and EXIF/GPS removal."],
+        ["Images, Video & PDF Offline", "Batch convert HEIC, WebP, AVIF, MP4, GIF, and PDF locally on Mac with video size targets for 8/25/50 MB limits, PDF merge/split, and EXIF/GPS removal."],
         ["Instant Drag-Out & Guardrails", "Drag individual cards or the whole batch straight into chat, mail, or browsers, with Quick Look preview and Already-Optimal size protection."],
       ],
     },
@@ -1770,13 +1770,13 @@ export const APP_V3_COPY = {
       captions: [
         "메뉴바 파일 선반과 실시간 절감 영수증, 모두 끌어오기 그립",
         "다크 프로스트 선반과 4종 퀵 프리셋·이미지 세부 옵션",
-        "8·25·50 MB 동영상 목표 압축과 텍스트 보존 PDF 분할",
+        "8·25·50 MB 제한에 맞춘 동영상 압축과 텍스트 보존 PDF 분할",
         "권한 팝업 없는 드롭존, 4.2 MB 샘플 체험과 EXIF 방패",
         "월간 절약 GB 차트, 클립보드 안전 감지 및 로컬 JSON 백업",
       ],
       features: [
         ["권한 팝업 없는 드롭 선반", "손쉬운 사용 권한 요청 없이 메뉴바 아이콘이나 화면 좌·우 가장자리 자석 탭에 파일을 올려 즉시 압축을 시작합니다."],
-        ["이미지·동영상·PDF 올인원 오프라인", "HEIC·WebP·AVIF 변환, EXIF/GPS 삭제, 8/25/50 MB 동영상·GIF 압축, 텍스트 보존 PDF 병합·분할을 Mac 내부에서 완결합니다."],
+        ["이미지·동영상·PDF 올인원 오프라인", "HEIC·WebP·AVIF 변환, EXIF/GPS 삭제, 8/25/50 MB 제한에 맞춘 동영상 압축, GIF 변환, 텍스트 보존 PDF 병합·분할을 Mac 내부에서 완결합니다."],
         ["즉시 드래그 아웃 & 용량 방어", "완료 카드를 메신저·메일·브라우저로 바로 끌어다 놓으며, 용량이 커지지 않도록 원본을 지키는 이미 최적 방어를 제공합니다."],
       ],
     },
@@ -1787,13 +1787,13 @@ export const APP_V3_COPY = {
       captions: [
         "削減レシートと［すべてドラッグ］を備えたメニューバー棚",
         "ダークフロスト棚と4種プリセット・画像詳細オプション",
-        "8・25・50 MB目標動画圧縮とテキスト保持PDF分割",
+        "8・25・50 MBの上限に合わせた動画圧縮とテキスト保持PDF分割",
         "権限ポップアップ不要のドロップゾーンとEXIF削除シールド",
         "月間節約GBグラフ、安全なクリップボード検出とJSONバックアップ",
       ],
       features: [
         ["権限不要の4+1ドロップ棚", "アクセシビリティ権限なしでメニューバーや画面端タブへドロップ。作業中アプリのフォーカスを奪わず処理を開始します。"],
-        ["画像・動画・PDFを完全オフライン処理", "HEIC・WebP・AVIF変換、EXIF/GPS削除、8/25/50 MB動画・GIF圧縮、テキスト保持PDF結合・分割をすべてMac内で完結。"],
+        ["画像・動画・PDFを完全オフライン処理", "HEIC・WebP・AVIF変換、EXIF/GPS削除、8/25/50 MBの上限に合わせた動画圧縮、GIF変換、テキスト保持PDF結合・分割をすべてMac内で完結。"],
         ["即ドラッグ出力＆サイズ逆増加ガード", "完了カードをチャットやブラウザへそのまま移動。再圧縮で大きくなるファイルは元データを自動保持します。"],
       ],
     },
@@ -1804,13 +1804,13 @@ export const APP_V3_COPY = {
       captions: [
         "Bandeja en barra de menús con recibo de ahorro y arrastre en lote",
         "Panel oscuro translúcido con 4 ajustes rápidos y control de imagen",
-        "Video exacto a 8/25/50 MB y compresión/división de PDF con texto",
+        "Video para límites de 8/25/50 MB y compresión/división de PDF con texto",
         "Zona de soltado sin permisos extra, muestra de 4,2 MB y escudo EXIF",
         "Gráfico mensual de GB ahorrados y respaldo JSON local",
       ],
       features: [
         ["Bandeja flotante sin permisos extra", "Arrastra archivos a la barra de menús o al borde magnético de la pantalla sin robar el foco ni pedir Accesibilidad."],
-        ["Imágenes, video y PDF offline", "Convierte HEIC, WebP, AVIF, MP4, GIF y PDF en tu Mac con metas de 8/25/50 MB, unión/división PDF y borrado EXIF/GPS."],
+        ["Imágenes, video y PDF offline", "Convierte HEIC, WebP, AVIF, MP4, GIF y PDF en tu Mac, con videos ajustados a límites de 8/25/50 MB, unión/división PDF y borrado EXIF/GPS."],
         ["Arrastre directo y protección de tamaño", "Arrastra cada tarjeta o todo el lote hacia correo o mensajería; si un archivo no encoge, conserva el original intacto."],
       ],
     },
@@ -1821,13 +1821,13 @@ export const APP_V3_COPY = {
       captions: [
         "Menüleistenablage mit Sparbeleg und Stapel-Herausziehen",
         "Dunkle Glas-Ablage neben 4 Presets und Bildoptionen",
-        "Präzises 8/25/50-MB-Video und text-erhaltendes PDF-Teilen",
+        "Videos für 8/25/50-MB-Limits und text-erhaltendes PDF-Teilen",
         "Dropzone ohne Bedienungshilfen-Dialog, 4,2-MB-Beispiel & EXIF-Schutz",
         "Monatliche GB-Sparstatistik und lokales JSON-Backup",
       ],
       features: [
         ["Dateiablage ohne Zusatzrechte", "Dateien auf die Menüleiste oder den magnetischen Bildschirmrand ziehen — ohne Fokusverlust und ohne Bedienungshilfen."],
-        ["Bilder, Video & PDF lokal offline", "HEIC, WebP, AVIF, MP4, GIF und PDF direkt auf dem Mac mit 8/25/50-MB-Zielgröße, PDF-Verbinden/Teilen und EXIF-Entfernung."],
+        ["Bilder, Video & PDF lokal offline", "HEIC, WebP, AVIF, MP4, GIF und PDF direkt auf dem Mac mit Videos für 8/25/50-MB-Limits, PDF-Verbinden/Teilen und EXIF-Entfernung."],
         ["Direktes Herausziehen & Größenschutz", "Einzelkarten oder den gesamten Stapel direkt in Mail oder Browser ziehen; wird nichts kleiner, bleibt das Original erhalten."],
       ],
     },
@@ -1844,7 +1844,7 @@ export const APP_V3_COPY = {
       ],
       features: [
         ["無額外權限的 4+1 拖放架", "無須輔助使用權限，拖到選單列圖示或螢幕邊緣磁吸標籤即可展開面板，不搶走工作視窗焦點。"],
-        ["圖片、影片與 PDF 全離線處理", "於 Mac 本機批次轉換 HEIC、WebP、AVIF、MP4、GIF 與 PDF，支援 8/25/50 MB 目標壓縮、PDF 合併分割與 EXIF 清除。"],
+        ["圖片、影片與 PDF 全離線處理", "於 Mac 本機批次轉換 HEIC、WebP、AVIF、MP4、GIF 與 PDF，影片可配合 8/25/50 MB 上限壓縮、PDF 合併分割與 EXIF 清除。"],
         ["即時拖出與容量變大防護", "單卡或整批直接拖進通訊軟體與瀏覽器；若重新壓縮無法縮小體積，將完整保留原檔不膨脹。"],
       ],
     },
