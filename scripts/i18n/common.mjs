@@ -21,7 +21,6 @@ export const APP_SLUGS = [
   "notegrand",
   "reelyn",
   "skuro",
-  "clovri",
   "celrik",
   "lodara",
   "kasom-compress",

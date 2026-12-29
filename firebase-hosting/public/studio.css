@@ -183,10 +183,6 @@ html[lang="zh-Hant"] .hub-hero__copy h1 {
   --stage-glow: rgba(217, 59, 48, 0.30);
   --stage-tint: #1E242B;
 }
-.hardware-stage[data-active-app="clovri"] {
-  --stage-glow: rgba(74, 181, 214, 0.34);
-  --stage-tint: #184E68;
-}
 .hardware-stage[data-active-app="skuro"] {
   --stage-glow: rgba(46, 230, 166, 0.28);
   --stage-tint: #0E1114;

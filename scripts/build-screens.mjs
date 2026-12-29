@@ -106,16 +106,6 @@ const SOURCES = {
       "projects/202612-app-21-flipbook/captures/store-raw/ios-69-en-s5.png",
     ],
   },
-  clovri: {
-    hasTool: true,
-    thumbCropRatio: 0.24,
-    screens: [
-      "projects/202612-app-20-island/captures/store-raw/en-s1.png",
-      "projects/202612-app-20-island/captures/store-raw/en-s2.png",
-      "projects/202612-app-20-island/captures/store-raw/en-s3.png",
-      "projects/202612-app-20-island/captures/store-raw/en-s4.png",
-    ],
-  },
   skuro: {
     hasTool: true,
     thumbCropRatio: 0.22,

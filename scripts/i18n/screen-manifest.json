@@ -351,40 +351,6 @@
       "bytes": 2826
     }
   },
-  "clovri": {
-    "screens": [
-      {
-        "src": "/assets/screens/clovri-s1.webp",
-        "width": 460,
-        "height": 1000,
-        "bytes": 41390
-      },
-      {
-        "src": "/assets/screens/clovri-s2.webp",
-        "width": 460,
-        "height": 1000,
-        "bytes": 29120
-      },
-      {
-        "src": "/assets/screens/clovri-s3.webp",
-        "width": 460,
-        "height": 1000,
-        "bytes": 23010
-      },
-      {
-        "src": "/assets/screens/clovri-s4.webp",
-        "width": 460,
-        "height": 1000,
-        "bytes": 22182
-      }
-    ],
-    "thumb": {
-      "src": "/assets/screens/clovri-thumb.webp",
-      "width": 480,
-      "height": 300,
-      "bytes": 16182
-    }
-  },
   "skuro": {
     "screens": [
       {

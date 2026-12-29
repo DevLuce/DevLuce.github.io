@@ -133,15 +133,6 @@
   --app-ink-muted: #59626D;
   --app-border: rgba(30, 36, 43, 0.14);
 }
-[data-app-skin="clovri"] {
-  --app-bg: #F6EEDB;
-  --app-surface: #FFF9EC;
-  --app-accent: #B84E28;
-  --app-accent-ink: #FFFFFF;
-  --app-ink: #2A1E14;
-  --app-ink-muted: #5E4937;
-  --app-border: rgba(90, 59, 34, 0.16);
-}
 [data-app-skin="skuro"] {
   --app-bg: #0E1114;
   --app-surface: #171C21;

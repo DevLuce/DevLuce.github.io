@@ -81,8 +81,6 @@ function extractToolMarkup(slug, html) {
       return extractBalancedElement(html, /<div\s+id="kasom-compress-tool"[^>]*>/i);
     case "celrik":
       return extractBalancedElement(html, /<div\s+id="celrik-tool"[^>]*>/i);
-    case "clovri":
-      return extractBalancedElement(html, /<div\s+id="clovri-demo"[^>]*>/i);
     case "skuro":
       return extractBalancedElement(html, /<div\s+id="skuro-tool"[^>]*>/i);
     case "reelyn":
