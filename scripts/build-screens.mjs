@@ -13,6 +13,7 @@ import path from "node:path";
 const REPO_ROOT = process.cwd();
 const OUT_DIR = path.join(REPO_ROOT, "firebase-hosting", "public", "assets", "screens");
 const MANIFEST_PATH = path.join(REPO_ROOT, "scripts", "i18n", "screen-manifest.json");
+// Screen sources are relative to FACTORY; an absolute path (e.g. release artifacts) is used as is.
 const FACTORY = "/Users/devluce/.orca/bots/ceo/factory";
 
 const SOURCES = {
@@ -87,11 +88,11 @@ const SOURCES = {
     resizeWidth: 960,
     isLandscape16x10: true,
     screens: [
-      "projects/202612-app-23-mac/captures/store-raw/mas-en-01.png",
-      "projects/202612-app-23-mac/captures/store-raw/mas-en-02.png",
-      "projects/202612-app-23-mac/captures/store-raw/mas-en-03.png",
-      "projects/202612-app-23-mac/captures/store-raw/mas-en-04.png",
-      "projects/202612-app-23-mac/captures/store-raw/mas-en-05.png",
+      "/Volumes/DevCache/factory-release-artifacts/kasom-compress-1.0.0-3/final-4f47b4e/store-raw/mas-en-01.png",
+      "/Volumes/DevCache/factory-release-artifacts/kasom-compress-1.0.0-3/final-4f47b4e/store-raw/mas-en-02.png",
+      "/Volumes/DevCache/factory-release-artifacts/kasom-compress-1.0.0-3/final-4f47b4e/store-raw/mas-en-03.png",
+      "/Volumes/DevCache/factory-release-artifacts/kasom-compress-1.0.0-3/final-4f47b4e/store-raw/mas-en-04.png",
+      "/Volumes/DevCache/factory-release-artifacts/kasom-compress-1.0.0-3/final-4f47b4e/store-raw/mas-en-05.png",
     ],
   },
   celrik: {
@@ -344,7 +345,7 @@ for (const [slug, cfg] of entries) {
   manifest[slug] = { screens: [], thumb: null };
 
   for (let i = 0; i < cfg.screens.length; i++) {
-    const src = path.join(FACTORY, cfg.screens[i]);
+    const src = path.resolve(FACTORY, cfg.screens[i]);
     if (!fs.existsSync(src)) {
       throw new Error(`Missing source screenshot for ${slug}: ${src}`);
     }
@@ -369,7 +370,7 @@ for (const [slug, cfg] of entries) {
   }
 
   if (cfg.hasTool) {
-    const src = path.join(FACTORY, cfg.screens[0]);
+    const src = path.resolve(FACTORY, cfg.screens[0]);
     const fileName = `${slug}-thumb.webp`;
     const outPath = path.join(OUT_DIR, fileName);
     let thumbArgs;

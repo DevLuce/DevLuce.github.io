@@ -972,3 +972,15 @@ body {
     font-size: 0;
   }
 }
+
+/* The shared phone strip sizes cards to the 960px captures and crops them; keep the wide-screenshot grid instead. */
+@media (max-width: 960px) {
+  body[data-app-skin="kasom-compress"] .v3-filmstrip--macos {
+    display: grid;
+    overflow-x: visible;
+    padding-bottom: 0;
+  }
+  body[data-app-skin="kasom-compress"] .v3-filmstrip--macos .v3-screen-card {
+    min-width: 0;
+  }
+}
