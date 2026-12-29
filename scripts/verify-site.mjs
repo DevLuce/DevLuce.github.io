@@ -195,6 +195,7 @@ const PLAYSLATE_TOOL_PAGES = PLAYSLATE_TOOL_SLUGS.flatMap((tool) =>
 
 // Web tool without a released app: six pages, no privacy/support/screenshots of its own.
 const KASOM_COMPARE_PAGES = LANG_SEGS.map((l) => (l.seg ? `kasom-compare/${l.seg}/index.html` : "kasom-compare/index.html"));
+const KASOM_MAIL_PAGES = LANG_SEGS.map((l) => (l.seg ? `kasom-mail/${l.seg}/index.html` : "kasom-mail/index.html"));
 
 const REQUIRED_PAGES = [
   ...HUB_PAGES,
@@ -203,6 +204,7 @@ const REQUIRED_PAGES = [
   ...RANKRAIL_TOOL_PAGES,
   ...PLAYSLATE_TOOL_PAGES,
   ...KASOM_COMPARE_PAGES,
+  ...KASOM_MAIL_PAGES,
 ];
 const SIX_LANG_PAGE_SET = new Set([
   ...HUB_PAGES,
@@ -211,6 +213,7 @@ const SIX_LANG_PAGE_SET = new Set([
   ...RANKRAIL_TOOL_PAGES,
   ...PLAYSLATE_TOOL_PAGES,
   ...KASOM_COMPARE_PAGES,
+  ...KASOM_MAIL_PAGES,
 ]);
 
 function walk(dir, out = []) {
@@ -226,7 +229,7 @@ function walk(dir, out = []) {
 const allFiles = walk(ROOT);
 const htmlFiles = allFiles.filter((f) => f.endsWith(".html")).sort();
 // Vendored libraries are checked by hash (section 9), not by the copywriting and code rules.
-const VENDOR_DIRS = ["kasom-compare", "kasom-redact"].map((slug) => path.join(ROOT, slug, "assets", "vendor"));
+const VENDOR_DIRS = ["kasom-compare", "kasom-redact", "kasom-mail"].map((slug) => path.join(ROOT, slug, "assets", "vendor"));
 const isVendor = (f) => VENDOR_DIRS.some((dir) => f.startsWith(dir + path.sep));
 const jsFiles = allFiles.filter((f) => f.endsWith(".js") && !isVendor(f)).sort();
 const textFiles = allFiles.filter((f) => !isVendor(f) && /\.(html|css|xml|txt|md|mjs|js|json)$/i.test(f));
@@ -1169,6 +1172,7 @@ if (!fs.existsSync(firebaseJsonPath)) {
         ["/stanch/en/support/", "/stanch/support/"],
         ...KRIMPO_REDIRECTS,
         ["/kasom-redact/en{,/}", "/kasom-redact/"],
+        ["/kasom-mail/en{,/}", "/kasom-mail/"],
       ]);
       for (const rd of fbCfg.hosting.redirects) {
         if (
@@ -1189,6 +1193,7 @@ if (!fs.existsSync(firebaseJsonPath)) {
         errors.push("firebase.json missing required /stanch/en/ -> /stanch/ 301 redirect");
       }
       if (!fbCfg.hosting.redirects.some((r) => r?.source === "/kasom-redact/en{,/}")) errors.push("firebase.json missing required /kasom-redact/en -> /kasom-redact/ 301 redirect");
+      if (!fbCfg.hosting.redirects.some((r) => r?.source === "/kasom-mail/en{,/}")) errors.push("firebase.json missing required /kasom-mail/en -> /kasom-mail/ 301 redirect");
     } else {
       errors.push("firebase.json missing required /stanch/en/ -> /stanch/ 301 redirect");
     }
@@ -1205,9 +1210,9 @@ if (!fs.existsSync(firebaseJsonPath)) {
   }
 }
 
-// 9. Kasom Compare and Kasom Redact: self-hosted only, nothing stored, unmodified vendor files
+// 9. Kasom Compare, Kasom Redact and Kasom Mail: self-hosted only, nothing stored, unmodified vendor files
 const KASOM_REDACT_PAGES = [...APP_LANDING_PAGES, ...PRIVACY_SUPPORT_PAGES].filter((p) => p.startsWith("kasom-redact/"));
-for (const page of [...KASOM_COMPARE_PAGES, ...KASOM_REDACT_PAGES]) {
+for (const page of [...KASOM_COMPARE_PAGES, ...KASOM_REDACT_PAGES, ...KASOM_MAIL_PAGES]) {
   const fp = path.join(ROOT, page);
   if (!fs.existsSync(fp)) continue;
   const html = fs.readFileSync(fp, "utf8");
@@ -1257,6 +1262,29 @@ for (const page of KASOM_REDACT_PAGES) {
 }
 for (const f of jsFiles.filter((x) => x.startsWith(path.join(ROOT, "kasom-redact") + path.sep))) {
   if (/sendBeacon|XMLHttpRequest|WebSocket|EventSource|https?:\/\/|console\./.test(fs.readFileSync(f, "utf8"))) errors.push(`${path.relative(ROOT, f)}: must not send, log, or name another origin`);
+}
+
+// 11. Kasom Mail: the mail frame's policy, no outside sources, wording rules
+const KASOM_MAIL_CSP =
+  "default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://firestore.googleapis.com; base-uri 'none'; form-action 'none'";
+for (const page of KASOM_MAIL_PAGES) {
+  const fp = path.join(ROOT, page);
+  if (!fs.existsSync(fp)) continue;
+  const html = fs.readFileSync(fp, "utf8");
+  if (!html.includes(`content="${KASOM_MAIL_CSP}"`)) errors.push(`${page}: Content-Security-Policy differs from the reviewed one`);
+  if (/<script(?![^>]*\b(?:src=|type="application\/(?:ld\+)?json"))|\son\w+=/i.test(html)) errors.push(`${page}: inline script`);
+  if ([...html.matchAll(/hreflang="[^"]+" href="https:/g)].length !== 7) errors.push(`${page}: needs 7 hreflang links`);
+  const [what, re] = KASOM_REDACT_WORDS.find(([, r]) => r.test(html.replace(/https:\/\/schema\.org/g, ""))) || [];
+  if (what) errors.push(`${page}: contains ${what}: "${html.match(re)[0]}"`);
+  // The mail program may be named where file formats are explained, not where the page names itself.
+  const names = [/<title>[^<]*/, /<h1>[^<]*/, /<meta name="description"[^>]*/, /<header class="km-top">[\s\S]*?<\/header>/, /<script type="application\/ld\+json">[^<]*/];
+  if (names.some((n) => /outlook/i.test(html.match(n)?.[0] || ""))) errors.push(`${page}: a third-party product name in the title, description, heading or structured data`);
+}
+const mailFrame = path.join(ROOT, "kasom-mail", "assets", "sanitize.js");
+if (fs.existsSync(mailFrame) && !fs.readFileSync(mailFrame, "utf8").includes("\"default-src 'none'; img-src data:; style-src 'unsafe-inline';\"")) errors.push("kasom-mail: the frame policy differs from the reviewed one");
+if (!/setAttribute\("sandbox", ""\)/.test(fs.readFileSync(path.join(ROOT, "kasom-mail", "assets", "app.js"), "utf8"))) errors.push("kasom-mail: the mail frame must keep an empty sandbox attribute");
+for (const f of jsFiles.filter((x) => x.startsWith(path.join(ROOT, "kasom-mail") + path.sep) && !x.endsWith("analytics-cookieless.js"))) {
+  if (/sendBeacon|XMLHttpRequest|WebSocket|EventSource|console\.|\beval\b|new Function|\.innerHTML|insertAdjacentHTML|document\.write/.test(fs.readFileSync(f, "utf8"))) errors.push(`${path.relative(ROOT, f)}: must not send, log or insert HTML`);
 }
 
 console.log(

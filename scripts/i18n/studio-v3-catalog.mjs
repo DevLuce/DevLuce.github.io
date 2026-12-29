@@ -33,6 +33,7 @@ export const WORKBENCH_TOOL_SLUGS = [
   "kogvel",
   "kasom-compress",
   "kasom-redact",
+  "kasom-mail",
   "lodara",
   "celrik",
   "clovri",
@@ -266,6 +267,12 @@ export const APP_V3_META = {
     bentoSpan: "5",
     status: "soon",
     noOffers: true,
+  },
+  // Web tool only: listed in WORKBENCH_TOOL_SLUGS, not in the app lists.
+  "kasom-mail": {
+    name: "Kasom Mail",
+    hasTool: true,
+    accent: "#0A5FD0",
   },
   lodara: {
     name: "Lodara",
@@ -1877,6 +1884,14 @@ export const APP_V3_COPY = {
     es: { short: "Sugiere datos personales en PDF, escaneos e imágenes y elimina lo que confirmas.", toolLine: "Censurar PDF y OCR en el navegador" },
     de: { short: "Schlägt persönliche Daten in PDFs, Scans und Bildern vor und entfernt, was du bestätigst.", toolLine: "PDF schwärzen & OCR im Browser" },
     "zh-hant": { short: "在 PDF、掃描檔和圖片中找出可能的個人資料，只清除你確認的項目。", toolLine: "瀏覽器 PDF 遮蔽與 OCR" },
+  },
+  "kasom-mail": {
+    en: { short: "Opens .msg, winmail.dat, and .eml files in the browser without uploading them.", toolLine: "MSG, winmail.dat & EML Viewer" },
+    ko: { short: ".msg, winmail.dat, .eml 메일 파일을 업로드 없이 브라우저에서 엽니다.", toolLine: "MSG·winmail.dat·EML 뷰어" },
+    ja: { short: ".msg、winmail.dat、.emlのメールファイルを送信せずブラウザで開きます。", toolLine: "MSG・winmail.dat・EMLビューア" },
+    es: { short: "Abre archivos .msg, winmail.dat y .eml en el navegador sin subirlos.", toolLine: "Visor de MSG, winmail.dat y EML" },
+    de: { short: "Öffnet .msg-, winmail.dat- und .eml-Dateien ohne Upload im Browser.", toolLine: "Viewer für MSG, winmail.dat & EML" },
+    "zh-hant": { short: "免上傳，在瀏覽器中開啟 .msg、winmail.dat 與 .eml 郵件檔。", toolLine: "MSG、winmail.dat 與 EML 檢視器" },
   },
   lodara: {
     en: {

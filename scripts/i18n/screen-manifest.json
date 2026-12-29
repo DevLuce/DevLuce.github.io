@@ -933,5 +933,13 @@
       "height": 300,
       "bytes": 10560
     }
+  },
+  "kasom-mail": {
+    "thumb": {
+      "src": "/assets/screens/kasom-mail-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 9722
+    }
   }
 }

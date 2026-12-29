@@ -517,6 +517,18 @@ for (const l of LANGS) {
   );
 }
 
+// 4g. Kasom Mail web tool × 6 languages (pages come from scripts/build-kasom-mail.mjs)
+const mailAlts = [
+  ...LANGS.map((l) => ({ hreflang: l.hreflang, href: fullUrl("kasom-mail", l.key) })),
+  { hreflang: "x-default", href: fullUrl("kasom-mail", "en") },
+];
+for (const l of LANGS) {
+  urlBlocks.push(
+    buildSitemapUrlBlock(fullUrl("kasom-mail", l.key), mailAlts, l.key === "en" ? "0.9" : "0.85", "weekly")
+      .replace(/<lastmod>[^<]*</, "<lastmod>2026-12-29<")
+  );
+}
+
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
