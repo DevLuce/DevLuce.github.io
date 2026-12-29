@@ -35,7 +35,7 @@ export const POLICIES = {
 <ul>
 <li>The app collects no data. It has no network access, no accounts, no advertising, and no analytics.</li>
 <li>Your documents, the words you choose to hide, and your settings stay on your Mac.</li>
-<li>Copies of saved results stay in the app's own folder. This includes files you send to Kasom Compress. Copies older than 24 hours are deleted the next time you open the app.</li>
+<li>Copies of the redacted files you save stay in the app's own folder. Copies of files you send to Kasom Compress go to a folder shared by the Kasom apps and are deleted once Compress receives them. Copies older than 24 hours are deleted the next time you open the app.</li>
 </ul>
 <h2>3. If you email us</h2>
 <p>We receive your address and whatever you write or attach, and use it only to answer you. Please do not attach documents that contain personal information.</p>
@@ -110,7 +110,7 @@ export const POLICIES = {
 <ul>
 <li>앱은 데이터를 수집하지 않습니다. 네트워크 권한, 계정, 광고, 분석 기능이 없습니다.</li>
 <li>문서, 가릴 단어, 설정은 사용자의 Mac에만 있습니다.</li>
-<li>저장한 결과의 사본이 앱 전용 폴더에 남습니다. Kasom Compress로 보낸 파일도 여기에 포함됩니다. 24시간이 지난 사본은 다음에 앱을 열 때 지웁니다.</li>
+<li>가려서 저장한 파일의 사본이 앱 전용 폴더에 남습니다. Kasom Compress로 보낸 파일의 사본은 Kasom 앱들이 함께 쓰는 폴더에 두고, Compress가 받으면 지웁니다. 24시간이 지난 사본은 다음에 앱을 열 때 지웁니다.</li>
 </ul>
 <h2>3. 이메일로 문의할 때</h2>
 <p>보낸 사람의 주소와 적거나 첨부한 내용을 받게 되며, 답변하는 데에만 씁니다. 개인정보가 든 문서는 첨부하지 마세요.</p>
@@ -119,7 +119,7 @@ export const POLICIES = {
     },
     support: {
       short: "지원", title: "지원 — Kasom Redact",
-      description: "브라우저에서 PDF와 이미지를 가리는 방법, 자동으로 제안하는 항목, 저장 전에 검사하는 범위, Mac 앱 안내를 확인하세요.",
+      description: "브라우저에서 PDF와 이미지를 가리는 방법, 자동으로 제안하는 항목, 저장할 때 검사하는 범위, Mac 앱 안내를 확인하세요.",
       html: `
 <h1>Kasom Redact 지원</h1>
 <p>궁금한 점이나 문제가 있으면 ${MAIL}으로 보내 주세요. 개인정보가 든 문서는 첨부하지 마세요.</p>
@@ -132,7 +132,7 @@ export const POLICIES = {
 <h3>자동으로 제안하는 항목</h3>
 <p>브라우저 도구는 이메일 주소와 전화번호를 제안합니다. 이름, 주소, 주민번호, 카드번호, 서명, 얼굴은 찾지 않습니다. 이메일과 전화번호도 빠뜨릴 수 있으니 쪽마다 직접 확인하세요.</p>
 <h3>스캔 문서와 사진</h3>
-<p>스캔이나 사진 속 글자는 ‘이 쪽 읽기’를 눌러야 찾습니다. 먼저 문서에 가장 많이 쓴 언어를 고르세요. 한국어로 읽을 때는 영문자를 읽지 못하므로, 이메일 주소를 찾으려면 English로 한 번 더 읽어 주세요.</p>
+<p>스캔이나 사진 속 글자는 ‘이 쪽 읽기’를 눌러야 찾습니다. 먼저 문서에 가장 많이 쓴 언어를 고르세요. 한국어로 읽을 때는 영문자를 읽지 못하므로, 이메일 주소를 찾으려면 ‘English’로 한 번 더 읽어 주세요.</p>
 <h3>저장할 때 검사하는 범위</h3>
 <p>새 PDF는 모든 쪽이 그림입니다. 저장하기 직전에 새 PDF를 다시 열어 복사할 수 있는 글자, 메모, 입력칸, 첨부 파일, 파일 정보가 없는지 검사하고, 남은 것이 있으면 저장하지 않습니다. 가려야 할 것을 빠뜨렸는지는 검사로 알 수 없습니다. 가리지 않은 곳은 그대로 보입니다.</p>
 <h3>메모, 링크, 입력칸</h3>
