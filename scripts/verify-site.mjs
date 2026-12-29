@@ -52,6 +52,7 @@ const APP_SLUGS = [
   "celrik",
   "lodara",
   "kasom-compress",
+  "kasom-redact",
   "kogvel",
   "cutlo",
   "pokbi",
@@ -63,7 +64,7 @@ const APP_SLUGS = [
 ];
 
 const TERMS_SLUGS = ["floor2d", "invopdf"];
-const APP_FAVICON_SLUGS = ["kasom-compress"];
+const APP_FAVICON_SLUGS = ["kasom-compress", "kasom-redact"];
 const SIX_LANG_POLICY_SLUGS = ["stanch"];
 const RANKRAIL_TOOL_SLUGS = ["charts", "localizations", "metadata-linter"];
 const PLAYSLATE_TOOL_SLUGS = ["soccer", "futsal", "basketball", "handball", "volleyball", "hockey", "water-polo"];
@@ -224,10 +225,11 @@ function walk(dir, out = []) {
 
 const allFiles = walk(ROOT);
 const htmlFiles = allFiles.filter((f) => f.endsWith(".html")).sort();
-const jsFiles = allFiles.filter((f) => f.endsWith(".js")).sort();
-// Vendored libraries are checked by hash (section 9), not by the copywriting rules.
-const KASOM_COMPARE_VENDOR = path.join(ROOT, "kasom-compare", "assets", "vendor");
-const textFiles = allFiles.filter((f) => !f.startsWith(KASOM_COMPARE_VENDOR) && /\.(html|css|xml|txt|md|mjs|js|json)$/i.test(f));
+// Vendored libraries are checked by hash (section 9), not by the copywriting and code rules.
+const VENDOR_DIRS = ["kasom-compare", "kasom-redact"].map((slug) => path.join(ROOT, slug, "assets", "vendor"));
+const isVendor = (f) => VENDOR_DIRS.some((dir) => f.startsWith(dir + path.sep));
+const jsFiles = allFiles.filter((f) => f.endsWith(".js") && !isVendor(f)).sort();
+const textFiles = allFiles.filter((f) => !isVendor(f) && /\.(html|css|xml|txt|md|mjs|js|json)$/i.test(f));
 
 // 1. Global SOP policy audit across Firebase Hosting public/
 for (const f of textFiles) {
@@ -1166,6 +1168,7 @@ if (!fs.existsSync(firebaseJsonPath)) {
         ["/stanch/en/support", "/stanch/support/"],
         ["/stanch/en/support/", "/stanch/support/"],
         ...KRIMPO_REDIRECTS,
+        ["/kasom-redact/en{,/}", "/kasom-redact/"],
       ]);
       for (const rd of fbCfg.hosting.redirects) {
         if (
@@ -1185,6 +1188,7 @@ if (!fs.existsSync(firebaseJsonPath)) {
       if (!fbCfg.hosting.redirects.some((r) => r?.source === "/stanch/en/" && r?.destination === "/stanch/" && r?.type === 301)) {
         errors.push("firebase.json missing required /stanch/en/ -> /stanch/ 301 redirect");
       }
+      if (!fbCfg.hosting.redirects.some((r) => r?.source === "/kasom-redact/en{,/}")) errors.push("firebase.json missing required /kasom-redact/en -> /kasom-redact/ 301 redirect");
     } else {
       errors.push("firebase.json missing required /stanch/en/ -> /stanch/ 301 redirect");
     }
@@ -1201,8 +1205,9 @@ if (!fs.existsSync(firebaseJsonPath)) {
   }
 }
 
-// 9. Kasom Compare: self-hosted only, no stored identifiers, unmodified vendor files
-for (const page of KASOM_COMPARE_PAGES) {
+// 9. Kasom Compare and Kasom Redact: self-hosted only, nothing stored, unmodified vendor files
+const KASOM_REDACT_PAGES = [...APP_LANDING_PAGES, ...PRIVACY_SUPPORT_PAGES].filter((p) => p.startsWith("kasom-redact/"));
+for (const page of [...KASOM_COMPARE_PAGES, ...KASOM_REDACT_PAGES]) {
   const fp = path.join(ROOT, page);
   if (!fs.existsSync(fp)) continue;
   const html = fs.readFileSync(fp, "utf8");
@@ -1214,26 +1219,44 @@ for (const page of KASOM_COMPARE_PAGES) {
   }
   if (!/<meta http-equiv="Content-Security-Policy" content="default-src 'none';/.test(html)) errors.push(`${page}: missing Content-Security-Policy`);
   if (/studio-analytics\.js|gtag|data-lang-switcher/.test(html)) errors.push(`${page}: must not load shared analytics or store the language choice`);
-  if (/href="[^"]*\/kasom-redact\//.test(html)) errors.push(`${page}: links to a page that does not exist yet (/kasom-redact/)`);
 }
-for (const f of allFiles.filter((x) => x.startsWith(path.join(ROOT, "kasom-compare", "assets") + path.sep) && x.endsWith(".js"))) {
-  if (/localStorage|sessionStorage|document\.cookie|cookieStore|indexedDB|\bcaches\b|storage\.getDirectory/.test(fs.readFileSync(f, "utf8"))) {
+for (const f of jsFiles.filter((x) => VENDOR_DIRS.some((dir) => x.startsWith(path.dirname(dir) + path.sep)))) {
+  if (/localStorage|sessionStorage|document\.cookie|cookieStore|indexedDB|\bcaches\b|storage\.getDirectory|serviceWorker/.test(fs.readFileSync(f, "utf8"))) {
     errors.push(`${path.relative(ROOT, f)}: must not store anything on the device`);
   }
 }
-const vendorSums = path.join(KASOM_COMPARE_VENDOR, "SHA256SUMS");
-if (!fs.existsSync(vendorSums)) {
-  errors.push("Missing kasom-compare/assets/vendor/SHA256SUMS");
-} else {
-  const listed = new Map(
-    fs.readFileSync(vendorSums, "utf8").trim().split("\n").map((line) => [path.join(KASOM_COMPARE_VENDOR, line.slice(66)), line.slice(0, 64)])
-  );
-  for (const f of allFiles.filter((x) => x.startsWith(KASOM_COMPARE_VENDOR + path.sep) && !/SHA256SUMS$|VENDOR\.md$/.test(x))) {
+for (const dir of VENDOR_DIRS) {
+  const sums = path.join(dir, "SHA256SUMS");
+  if (!fs.existsSync(sums)) {
+    errors.push(`Missing ${path.relative(ROOT, sums)}`);
+    continue;
+  }
+  const listed = new Map(fs.readFileSync(sums, "utf8").trim().split("\n").map((line) => [path.join(dir, line.slice(66)), line.slice(0, 64)]));
+  for (const f of allFiles.filter((x) => x.startsWith(dir + path.sep) && !/SHA256SUMS$|VENDOR\.md$/.test(x))) {
     const sum = crypto.createHash("sha256").update(fs.readFileSync(f)).digest("hex");
     if (listed.get(f) !== sum) errors.push(`Vendor file changed or not listed in SHA256SUMS: ${path.relative(ROOT, f)}`);
     listed.delete(f);
   }
   for (const f of listed.keys()) errors.push(`Vendor file listed in SHA256SUMS is missing: ${path.relative(ROOT, f)}`);
+}
+
+// 10. Kasom Redact: wording rules (PRD chapter 7), no store claims before release, no counting of any kind
+const KASOM_REDACT_WORDS = [
+  ["price or promotion wording", /\b(?:free|gratis|gratuit[oa]s?|kostenlos\w*|discount\w*|no subscription|trial|rabatt\w*|descuentos?)\b|무료|無料|免費|체험판|0원|구독\s*없음|할인|특가|割引|折扣|[$€₩¥]\s?\d|\d+[.,]\d\d\s?(?:€|USD|EUR)/i],
+  ["an exaggerated privacy claim", /100%\s*automatic|removes?\s*all\s*pii|never\s*misses|모든\s*개인정보.{0,12}자동\s*(?:제거|삭제)|완벽.{0,12}자동\s*감지/i],
+  ["an old name", /redact\s*desk|document\s*desk|krimpo/i],
+  ["a third-party product", /\b(?:Adobe|Acrobat|PDFgear|PDF\s*Expert|Smallpdf|iLovePDF|Sejda|Foxit|Nitro|Redactable|Preview\.app|CleanShot|ChatGPT|Gemini|Copilot|Tesseract)\b/i],
+  ["offers, ratings or FAQ markup", /"offers"|AggregateRating|"Review"|FAQPage|"price"/],
+  ["a store link", /apps\.apple\.com|play\.google\.com|\/vs\//],
+];
+for (const page of KASOM_REDACT_PAGES) {
+  const fp = path.join(ROOT, page);
+  if (!fs.existsSync(fp)) continue;
+  const html = fs.readFileSync(fp, "utf8");
+  for (const [what, re] of KASOM_REDACT_WORDS) if (re.test(html)) errors.push(`${page}: contains ${what}: "${html.match(re)[0]}"`);
+}
+for (const f of jsFiles.filter((x) => x.startsWith(path.join(ROOT, "kasom-redact") + path.sep))) {
+  if (/sendBeacon|XMLHttpRequest|WebSocket|EventSource|https?:\/\/|console\./.test(fs.readFileSync(f, "utf8"))) errors.push(`${path.relative(ROOT, f)}: must not send, log, or name another origin`);
 }
 
 console.log(
