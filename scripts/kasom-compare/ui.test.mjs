@@ -130,7 +130,7 @@ test("the notice is shown whole at 390 px and both unreleased apps say so, in al
         apps: [...document.querySelectorAll(".kc-foot__series li")].map((li) => [li.querySelector("b").textContent, li.querySelector("em")?.textContent, li.querySelector("a")?.getAttribute("href") ?? null]),
       };
     });
-    assert.deepEqual(s, { text: p.privacy, whole: true, badge: true, page: true, apps: [["Kasom Redact", p.unreleased, null], ["Kasom Compress", p.unreleased, `/kasom-compress/${p.seg ? `${p.seg}/` : "?lang=en"}`]] }, p.lang);
+    assert.deepEqual(s, { text: p.privacy, whole: true, badge: true, page: true, apps: [["Kasom Redact", p.unreleased, `/kasom-redact/${p.seg ? `${p.seg}/` : "?lang=en"}`], ["Kasom Compress", p.unreleased, `/kasom-compress/${p.seg ? `${p.seg}/` : "?lang=en"}`]] }, p.lang);
   }
 });
 

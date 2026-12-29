@@ -1,5 +1,6 @@
 /** Errors, keyboard, touch, names for screen readers, and layout in six languages. */
 import assert from "node:assert/strict";
+import fs from "node:fs";
 import path from "node:path";
 import { after, before, test } from "node:test";
 import { boxesOnPage, BROWSER, drag, FIX, launch, load, openTool, pictures, save, SEGS, startServer, strays } from "./lib.mjs";
@@ -239,5 +240,28 @@ for (const seg of SEGS) for (const width of [390, 1280]) test(`layout: ${seg || 
       await look(p);
     }
     assert.deepEqual(page.errors, []);
+  }
+});
+
+test("axe finds no accessibility problems in any language, light or dark", { skip: !process.env.KR_AXE && "set KR_AXE to a copy of axe.min.js" }, async (t) => {
+  const axe = fs.readFileSync(process.env.KR_AXE, "utf8");
+  for (const seg of SEGS) for (const colorScheme of ["light", "dark"]) {
+    const page = await fresh(t, { colorScheme, bypassCSP: true }, seg);
+    await page.evaluate(axe);
+    const scan = async (where) => assert.deepEqual(await page.evaluate(async () => (await window.axe.run()).violations.map((v) => `${v.id}: ${v.nodes[0].html.slice(0, 160)}`)), [], `${seg} ${colorScheme} ${where}`);
+    await scan("start");
+    await load(page);
+    await page.locator("#finds input").first().check();
+    await scan("editor");
+    await page.click("#review-button");
+    await scan("review");
+    await page.click("#review-back");
+    await save(page);
+    await scan("saved");
+    if (["", "ko"].includes(seg)) for (const p of ["privacy", "support"]) {
+      await page.goto(`${server.base}/kasom-redact/${seg ? `${seg}/` : ""}${p}/`);
+      await page.evaluate(axe);
+      await scan(p);
+    }
   }
 });
