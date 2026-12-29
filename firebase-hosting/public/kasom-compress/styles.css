@@ -966,6 +966,19 @@ body {
     display: none;
   }
 }
+/* Support and privacy pages: the wrapped links covered the text; the footer links to the same pages. */
+@media (max-width: 540px) {
+  .site-header .nav-links a {
+    display: none;
+  }
+  .site-header .brand > span {
+    white-space: nowrap;
+  }
+  .guide-item {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+}
 @media (max-width: 360px) {
   /* Logo mark stays; the text keeps the link's accessible name. */
   body[data-app-skin="kasom-compress"] .v3-crumb__hub span {
