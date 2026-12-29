@@ -1,0 +1,84 @@
+rules_version = '2';
+
+// Anonymous daily counters for https://devluce-studio.web.app/kasom-compare/ (write-only, +1 only).
+// Deploying this file replaces the rules of the whole project. Add rules for other apps here first if any exist.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /public_daily_counters/{day} {
+      // Must match FIELDS in kasom-compare/assets/analytics-cookieless.js exactly.
+      function counterFields() {
+        return [
+          'pv_en', 'pv_ko', 'pv_ja', 'pv_es', 'pv_de', 'pv_zh', 'pv_direct',
+          'interact_real_pdf', 'interact_real_docx', 'interact_real_txt', 'interact_real_md', 'interact_real_paste',
+          'interact_sample',
+          'complete_real_0', 'complete_real_1_10', 'complete_real_11p', 'complete_sample',
+          'multi_compare_session',
+          'err_scanned_pdf', 'err_encrypted_pdf', 'err_unsupported', 'err_too_large', 'err_parse',
+          'mac_click_real_en', 'mac_click_real_ko', 'mac_click_real_ja', 'mac_click_real_es', 'mac_click_real_de', 'mac_click_real_zh',
+          'mac_click_sample'
+        ];
+      }
+
+      // kc-YYYY-MM-DD, a real calendar date, within one day of today in UTC by the server clock.
+      function isCurrentDay() {
+        let part = day.split('-');
+        let date = timestamp.date(int(part[1]), int(part[2]), int(part[3]));
+        let today = request.time.date();
+        return day.matches('^kc-[0-9]{4}-[0-9]{2}-[0-9]{2}$')
+          && date.year() == int(part[1]) && date.month() == int(part[2]) && date.day() == int(part[3])
+          && date >= today - duration.value(1, 'd')
+          && date <= today + duration.value(1, 'd');
+      }
+
+      // Each field is unchanged or an integer exactly one higher. Rules cannot read "the changed key"
+      // out of a set, so every allowed key is checked.
+      function plusOne(key, changed, before) {
+        return !(key in changed)
+          || (request.resource.data[key] is int && request.resource.data[key] == before.get(key, 0) + 1);
+      }
+
+      function isSinglePlusOne(before) {
+        let changed = request.resource.data.diff(before).affectedKeys();
+        return changed.size() == 1 && changed.hasOnly(counterFields())
+          && plusOne('pv_en', changed, before)
+          && plusOne('pv_ko', changed, before)
+          && plusOne('pv_ja', changed, before)
+          && plusOne('pv_es', changed, before)
+          && plusOne('pv_de', changed, before)
+          && plusOne('pv_zh', changed, before)
+          && plusOne('pv_direct', changed, before)
+          && plusOne('interact_real_pdf', changed, before)
+          && plusOne('interact_real_docx', changed, before)
+          && plusOne('interact_real_txt', changed, before)
+          && plusOne('interact_real_md', changed, before)
+          && plusOne('interact_real_paste', changed, before)
+          && plusOne('interact_sample', changed, before)
+          && plusOne('complete_real_0', changed, before)
+          && plusOne('complete_real_1_10', changed, before)
+          && plusOne('complete_real_11p', changed, before)
+          && plusOne('complete_sample', changed, before)
+          && plusOne('multi_compare_session', changed, before)
+          && plusOne('err_scanned_pdf', changed, before)
+          && plusOne('err_encrypted_pdf', changed, before)
+          && plusOne('err_unsupported', changed, before)
+          && plusOne('err_too_large', changed, before)
+          && plusOne('err_parse', changed, before)
+          && plusOne('mac_click_real_en', changed, before)
+          && plusOne('mac_click_real_ko', changed, before)
+          && plusOne('mac_click_real_ja', changed, before)
+          && plusOne('mac_click_real_es', changed, before)
+          && plusOne('mac_click_real_de', changed, before)
+          && plusOne('mac_click_real_zh', changed, before)
+          && plusOne('mac_click_sample', changed, before);
+      }
+
+      allow create: if isCurrentDay() && isSinglePlusOne({});
+      allow update: if isCurrentDay() && isSinglePlusOne(resource.data);
+      allow read, delete: if false;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
