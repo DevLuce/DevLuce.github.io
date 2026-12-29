@@ -58,9 +58,12 @@ async function visit(run, { human = true, base = SITE, seg = "ko", query = "", m
   await page.waitForTimeout(250);
   const stores = page.url().startsWith(base) ? await stored(page) : null;
   await context.close();
+  const fields = server.log.filter((r) => r.host === "firestore").map((r) => JSON.parse(r.body).writes[0].transform.fieldTransforms[0].fieldPath);
+  // The two page-view counts leave at the same moment, so either may arrive first.
+  if (fields[0] === "pv_direct" && fields[1]?.startsWith("pv_")) [fields[0], fields[1]] = [fields[1], fields[0]];
   const ours = new Set([new URL(base).host, "firestore.googleapis.com"]);
   const counters = server.log.filter((r) => r.host === "firestore");
-  return { stores, problems, foreign: seen.filter((u) => /^https?:/.test(u) && !ours.has(new URL(u).host)), site: server.log.filter((r) => r.host !== "firestore"), counters, fields: counters.map((r) => JSON.parse(r.body).writes[0].transform.fieldTransforms[0].fieldPath) };
+  return { stores, problems, foreign: seen.filter((u) => /^https?:/.test(u) && !ours.has(new URL(u).host)), site: server.log.filter((r) => r.host !== "firestore"), counters, fields };
 }
 
 /** A file with a fixed date, so that opening it again is the same file, as it is for people. */
