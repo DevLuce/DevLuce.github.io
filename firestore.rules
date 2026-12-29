@@ -77,6 +77,75 @@ service cloud.firestore {
       allow read, delete: if false;
     }
 
+    // Kasom Mail (/kasom-mail/): its own documents km-YYYY-MM-DD, same limits as above. One write is checked against
+    // both blocks, so the document name comes first here and other documents stop at once.
+    match /public_daily_counters/{mailDay} {
+      // Must match FIELDS in kasom-mail/assets/analytics-cookieless.js exactly.
+      function mailFields() {
+        return [
+          'pv_en', 'pv_ko', 'pv_ja', 'pv_es', 'pv_de', 'pv_zh', 'pv_direct',
+          'open_real_msg', 'open_real_tnef', 'open_real_eml', 'open_sample',
+          'attach_download', 'print_pdf', 'redact_cta_click',
+          'mac_click_real_en', 'mac_click_real_ko', 'mac_click_real_ja', 'mac_click_real_es', 'mac_click_real_de', 'mac_click_real_zh',
+          'mac_click_sample',
+          'err_encrypted', 'err_unsupported', 'err_too_large', 'err_parse'
+        ];
+      }
+
+      function isMailDocument() {
+        return mailDay.matches('^km-[0-9]{4}-[0-9]{2}-[0-9]{2}$');
+      }
+
+      // A real calendar date, within one day of today in UTC by the server clock.
+      function isCurrentMailDay() {
+        let part = mailDay.split('-');
+        let date = timestamp.date(int(part[1]), int(part[2]), int(part[3]));
+        let today = request.time.date();
+        return date.year() == int(part[1]) && date.month() == int(part[2]) && date.day() == int(part[3])
+          && date >= today - duration.value(1, 'd')
+          && date <= today + duration.value(1, 'd');
+      }
+
+      function mailPlusOne(key, changed, before) {
+        return !(key in changed)
+          || (request.resource.data[key] is int && request.resource.data[key] == before.get(key, 0) + 1);
+      }
+
+      function isSingleMailPlusOne(before) {
+        let changed = request.resource.data.diff(before).affectedKeys();
+        return changed.size() == 1 && changed.hasOnly(mailFields())
+          && mailPlusOne('pv_en', changed, before)
+          && mailPlusOne('pv_ko', changed, before)
+          && mailPlusOne('pv_ja', changed, before)
+          && mailPlusOne('pv_es', changed, before)
+          && mailPlusOne('pv_de', changed, before)
+          && mailPlusOne('pv_zh', changed, before)
+          && mailPlusOne('pv_direct', changed, before)
+          && mailPlusOne('open_real_msg', changed, before)
+          && mailPlusOne('open_real_tnef', changed, before)
+          && mailPlusOne('open_real_eml', changed, before)
+          && mailPlusOne('open_sample', changed, before)
+          && mailPlusOne('attach_download', changed, before)
+          && mailPlusOne('print_pdf', changed, before)
+          && mailPlusOne('redact_cta_click', changed, before)
+          && mailPlusOne('mac_click_real_en', changed, before)
+          && mailPlusOne('mac_click_real_ko', changed, before)
+          && mailPlusOne('mac_click_real_ja', changed, before)
+          && mailPlusOne('mac_click_real_es', changed, before)
+          && mailPlusOne('mac_click_real_de', changed, before)
+          && mailPlusOne('mac_click_real_zh', changed, before)
+          && mailPlusOne('mac_click_sample', changed, before)
+          && mailPlusOne('err_encrypted', changed, before)
+          && mailPlusOne('err_unsupported', changed, before)
+          && mailPlusOne('err_too_large', changed, before)
+          && mailPlusOne('err_parse', changed, before);
+      }
+
+      allow create: if isMailDocument() && isCurrentMailDay() && isSingleMailPlusOne({});
+      allow update: if isMailDocument() && isCurrentMailDay() && isSingleMailPlusOne(resource.data);
+      allow read, delete: if false;
+    }
+
     match /{document=**} {
       allow read, write: if false;
     }
