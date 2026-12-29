@@ -283,7 +283,7 @@
         "src": "/assets/screens/kasom-compress-s2.webp",
         "width": 960,
         "height": 600,
-        "bytes": 26348
+        "bytes": 28098
       },
       {
         "src": "/assets/screens/kasom-compress-s3.webp",
@@ -301,7 +301,7 @@
         "src": "/assets/screens/kasom-compress-s5.webp",
         "width": 960,
         "height": 600,
-        "bytes": 23850
+        "bytes": 26084
       }
     ],
     "thumb": {
