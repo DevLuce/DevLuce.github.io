@@ -1,11 +1,11 @@
-/* Krimpo Browser Local Image Compressor UI Controller
+/* Kasom Compress Browser Local Image Compressor UI Controller
  * 6-language UI (en, ko, ja, es, de, zh-hant), Light/Dark Frost theme toggle,
  * Zero-XSS DOM construction (createElement + textContent only).
  */
 (function () {
   "use strict";
 
-  var THEME_KEY = "krimpo-theme";
+  var THEME_KEY = "krimpo-theme"; // kept after the rename so saved theme choices survive
   var MAX_BATCH = 5;
 
   var I18N = {
@@ -161,10 +161,10 @@
   }
 
   function initCompressor() {
-    var root = document.getElementById("krimpo-tool");
-    if (!root || !window.KrimpoEngine) return;
+    var root = document.getElementById("kasom-compress-tool");
+    if (!root || !window.KasomCompressEngine) return;
 
-    var Engine = window.KrimpoEngine;
+    var Engine = window.KasomCompressEngine;
     var lang = root.getAttribute("data-lang") || "en";
     var T = I18N[lang] || I18N.en;
 

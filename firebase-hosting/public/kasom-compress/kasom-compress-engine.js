@@ -1,4 +1,4 @@
-/* Krimpo Browser Local Image Compressor Engine
+/* Kasom Compress Browser Local Image Compressor Engine
  * 100% client-side HTML5 Canvas compression, resizing, EXIF/GPS detection & stripping.
  * Zero server uploads, zero external dependencies, zero unsafe HTML APIs.
  */
@@ -160,8 +160,8 @@
   function buildOutputName(origName, ext) {
     var base = String(origName || "image").replace(/\.[^./\\]+$/, "");
     base = base.replace(/[^a-zA-Z0-9._\-\u3000-\u9FFF\uAC00-\uD7A3]+/g, "-").replace(/^-+|-+$/g, "");
-    if (!base) base = "krimpo-image";
-    return base + "-krimpo." + ext;
+    if (!base) base = "kasom-compress-image";
+    return base + "-kasom-compress." + ext;
   }
 
   /**
@@ -344,7 +344,7 @@
     };
   }
 
-  global.KrimpoEngine = {
+  global.KasomCompressEngine = {
     FORMAT_META: FORMAT_META,
     formatBytes: formatBytes,
     supportsMime: supportsMime,

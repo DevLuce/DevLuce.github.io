@@ -31,7 +31,7 @@ export const WORKBENCH_TOOL_SLUGS = [
   "pokbi",
   "cutlo",
   "kogvel",
-  "krimpo",
+  "kasom-compress",
   "lodara",
   "celrik",
   "clovri",
@@ -60,7 +60,7 @@ export const STUDIO_ORDER_SLUGS = [
   "pokbi",
   "cutlo",
   "kogvel",
-  "krimpo",
+  "kasom-compress",
   "lodara",
   "celrik",
   "clovri",
@@ -228,8 +228,9 @@ export const APP_V3_META = {
     bentoSpan: "5",
     status: "testflight",
   },
-  krimpo: {
-    name: "Krimpo",
+  "kasom-compress": {
+    name: "Kasom Compress",
+    iconSlug: "krimpo", // icon files keep the old name until the new artwork replaces them
     platform: "macos",
     operatingSystem: "macOS 14.0+",
     catGroup: "utilities",
@@ -1745,7 +1746,7 @@ export const APP_V3_COPY = {
       ],
     },
   },
-  krimpo: {
+  "kasom-compress": {
     en: {
       short: "macOS menu bar & edge file shelf for offline image, video, and PDF compression.",
       toolLine: "Local HTML5 Canvas JPEG, PNG & WebP compressor with automatic EXIF/GPS stripping.",
@@ -3253,6 +3254,11 @@ export const APP_V3_COPY = {
     },
   },
 };
+
+/** Base file name under /assets/icons/ (differs from the slug only after an app rename). */
+export function getIconSlug(slug) {
+  return APP_V3_META[slug].iconSlug || slug;
+}
 
 export function getNextSlug(slug) {
   const idx = STUDIO_ORDER_SLUGS.indexOf(slug);

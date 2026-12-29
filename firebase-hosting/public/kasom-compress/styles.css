@@ -1,5 +1,5 @@
-/* Krimpo — Tactile Frost Dock & Optical Shelf (Light Frost + Dark Obsidian)
- * Shared styling for /krimpo/ Browser Local Image Compressor, Privacy, and Support pages.
+/* Kasom Compress — Tactile Frost Dock & Optical Shelf (Light Frost + Dark Obsidian)
+ * Shared styling for /kasom-compress/ Browser Local Image Compressor, Privacy, and Support pages.
  */
 
 :root {
@@ -178,7 +178,7 @@ body {
 }
 
 /* ============================================================
- * BROWSER LOCAL IMAGE COMPRESSOR WORKBENCH (#krimpo-tool)
+ * BROWSER LOCAL IMAGE COMPRESSOR WORKBENCH (#kasom-compress-tool)
  * ============================================================ */
 .frost-shell {
   background: var(--kr-surface);
@@ -958,4 +958,17 @@ body {
   padding-top: 16px;
   border-top: 1px solid var(--kr-border);
   font-size: 0.82rem;
+}
+
+/* The two-word name leaves no room for header links on phones; the hero buttons cover the same targets. */
+@media (max-width: 540px) {
+  body[data-app-skin="kasom-compress"] .v3-nav__link {
+    display: none;
+  }
+}
+@media (max-width: 360px) {
+  /* Logo mark stays; the text keeps the link's accessible name. */
+  body[data-app-skin="kasom-compress"] .v3-crumb__hub span {
+    font-size: 0;
+  }
 }

@@ -22,6 +22,7 @@ import {
   APP_V3_COPY,
   APP_V3_META,
   SCREEN_MANIFEST,
+  getIconSlug,
   STUDIO_UI,
   getNextSlug,
 } from "./studio-v3-catalog.mjs";
@@ -77,8 +78,8 @@ function extractToolMarkup(slug, html) {
       return extractBalancedElement(html, /<div\s+id="cutlo-tool"[^>]*>/i);
     case "kogvel":
       return extractBalancedElement(html, /<div\s+id="kogvel-demo"[^>]*>/i);
-    case "krimpo":
-      return extractBalancedElement(html, /<div\s+id="krimpo-tool"[^>]*>/i);
+    case "kasom-compress":
+      return extractBalancedElement(html, /<div\s+id="kasom-compress-tool"[^>]*>/i);
     case "celrik":
       return extractBalancedElement(html, /<div\s+id="celrik-tool"[^>]*>/i);
     case "clovri":
@@ -365,7 +366,7 @@ ${LIVE_APP_SLUGS.filter((s) => s !== slug)
     const targetMeta = APP_V3_META[targetSlug];
     return `              <a class="v3-next-link v3-next-link--pill" href="${pagePath(targetSlug, langKey)}">
                 <span class="v3-next-link__app">
-                  <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/${targetSlug}-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+                  <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/${getIconSlug(targetSlug)}-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
                   <span>${escHtml(targetMeta.name)}</span>
                 </span>
               </a>`;
@@ -376,7 +377,7 @@ ${LIVE_APP_SLUGS.filter((s) => s !== slug)
     : `<a class="v3-next-link" href="${nextHref}">
             <span class="v3-next-link__label">${escHtml(UI.nextInStudio)}</span>
             <span class="v3-next-link__app">
-              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/${nextSlug}-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+              <img class="v3-app-icon v3-app-icon--xs" src="/assets/icons/${getIconSlug(nextSlug)}-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
               <span>${escHtml(nextMeta.name)}</span>
             </span>
           </a>`;
@@ -400,7 +401,7 @@ ${headInner.trim()}
         </a>
         <span class="v3-crumb__sep" aria-hidden="true">/</span>
         <span class="v3-crumb__app">
-          <img class="v3-crumb__icon" src="/assets/icons/${slug}-192.png" alt="" width="192" height="192" />
+          <img class="v3-crumb__icon" src="/assets/icons/${getIconSlug(slug)}-192.png" alt="" width="192" height="192" />
           <span>${escHtml(meta.name)}</span>
         </span>
       </div>
@@ -419,7 +420,7 @@ ${challengeMountHtml}    <!-- BAND A: APP-THEMED SPLIT PRODUCT HERO -->
     <section class="v3-app-hero ${toneClass}" data-app-skin="${slug}">
       <div class="v3-container v3-app-hero__grid">
         <div class="v3-app-hero__copy">
-          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/${slug}-192.png" alt="${escHtml(meta.name)} app icon" width="192" height="192" fetchpriority="high" />
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/${getIconSlug(slug)}-192.png" alt="${escHtml(meta.name)} app icon" width="192" height="192" fetchpriority="high" />
           <h1>${escHtml(meta.name)}</h1>
           <p class="v3-app-hero__lead">${escHtml(copy.heroLead)}</p>
           <div class="v3-app-hero__actions">

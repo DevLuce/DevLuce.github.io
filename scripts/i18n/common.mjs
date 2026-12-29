@@ -24,7 +24,7 @@ export const APP_SLUGS = [
   "clovri",
   "celrik",
   "lodara",
-  "krimpo",
+  "kasom-compress",
   "kogvel",
   "cutlo",
   "pokbi",

@@ -18,14 +18,14 @@ import {
 } from "./common.mjs";
 
 /* ============================================================
- * 22. KRIMPO (App #23 — macOS Menu Bar File Shelf & Offline Media/PDF Compressor)
+ * 22. KASOM COMPRESS (App #23 — macOS Menu Bar File Shelf & Offline Media/PDF Compressor)
  * ============================================================ */
 const KR_DATA = {
   en: {
-    appName: "Krimpo: File Shelf & Compress",
-    altName: "Krimpo — 파일 선반 & 일괄 압축",
-    webToolName: "Krimpo Browser Local Image Compressor",
-    title: "Krimpo — macOS File Shelf & Offline Image Compressor",
+    appName: "Kasom Compress: File Shelf",
+    altName: "Kasom Compress — 파일 선반 & 일괄 압축",
+    webToolName: "Kasom Compress Browser Local Image Compressor",
+    title: "Kasom Compress — macOS File Shelf & Offline Image Compressor",
     desc: "Drop images, videos, and PDFs onto your macOS menu bar shelf. Compress offline, strip EXIF/GPS locally in your browser or on Mac, and drag results out.",
     ogDesc: "Compress JPEG, PNG, or WebP and strip EXIF/GPS metadata directly inside your browser with 0 bytes uploaded, or run full batch media/PDF compression on macOS.",
     navTool: "Local Compressor",
@@ -45,15 +45,15 @@ const KR_DATA = {
     resizeLabel: "Max Long Edge",
     origEdge: "Original",
     exifNotice: "HTML5 Canvas re-encoding strips embedded EXIF, camera, lens, and GPS location headers automatically while preserving visual quality.",
-    bridgeCopy: "Need batch folders, HEIC & AVIF conversion, 8/25/50 MB video & GIF compression, PDF merge/split, and a menu bar drop shelf? Use Krimpo for macOS 14.0+.",
+    bridgeCopy: "Need batch folders, HEIC & AVIF conversion, 8/25/50 MB video & GIF compression, PDF merge/split, and a menu bar drop shelf? Use Kasom Compress for macOS 14.0+.",
     bridgeCta: "macOS Guide & Support",
-    geoBody: "Krimpo (com.devluce.krimpo) is a native macOS 14.0+ menu bar and screen-edge file shelf with an offline batch image, video, and PDF compression engine under 15 MB. Every conversion runs locally on Mac with zero cloud uploads, zero accounts, and zero Accessibility prompts. It supports JPEG, PNG, HEIC, HEIF, AVIF, WebP, TIFF, and GIF images with EXIF/GPS removal, hardware-accelerated HEVC/H.264 MP4 and animated GIF video with 8 MB, 25 MB, or 50 MB target sizes, text-preserving PDF compression, merge, and split, 4 quick presets, Quick Look preview, 7-day savings statistics, and local JSON backup.",
+    geoBody: "Kasom Compress (com.devluce.krimpo) is a native macOS 14.0+ menu bar and screen-edge file shelf with an offline batch image, video, and PDF compression engine under 15 MB. Every conversion runs locally on Mac with zero cloud uploads, zero accounts, and zero Accessibility prompts. It supports JPEG, PNG, HEIC, HEIF, AVIF, WebP, TIFF, and GIF images with EXIF/GPS removal, hardware-accelerated HEVC/H.264 MP4 and animated GIF video with 8 MB, 25 MB, or 50 MB target sizes, text-preserving PDF compression, merge, and split, 4 quick presets, Quick Look preview, 7-day savings statistics, and local JSON backup.",
   },
   ko: {
-    appName: "Krimpo — 파일 선반 & 일괄 압축",
-    altName: "Krimpo: File Shelf & Compress",
-    webToolName: "Krimpo 브라우저 로컬 이미지 압축기",
-    title: "Krimpo — macOS 파일 선반 & 오프라인 이미지·PDF 압축기",
+    appName: "Kasom Compress — 파일 선반 & 일괄 압축",
+    altName: "Kasom Compress: File Shelf",
+    webToolName: "Kasom Compress 브라우저 로컬 이미지 압축기",
+    title: "Kasom Compress — macOS 파일 선반 & 오프라인 이미지·PDF 압축기",
     desc: "메뉴바·가장자리 드롭 선반에서 이미지·동영상·PDF를 오프라인 일괄 압축·변환하고 EXIF/GPS 개인정보를 삭제한 뒤 바로 끌어다 쓰세요.",
     ogDesc: "서버 전송 0바이트 — 브라우저 내부 HTML5 Canvas에서 JPEG·PNG·WebP 용량을 줄이고 EXIF/GPS 메타데이터를 바로 제거하세요.",
     navTool: "로컬 이미지 압축기",
@@ -73,15 +73,15 @@ const KR_DATA = {
     resizeLabel: "최대 긴 변",
     origEdge: "원본",
     exifNotice: "HTML5 Canvas 재인코딩을 통해 위치(GPS)·카메라·렌즈 등 EXIF 메타데이터가 브라우저 내부에서 자동 제거됩니다.",
-    bridgeCopy: "폴더 일괄 처리 · HEIC/AVIF 변환 · 8/25/50 MB 동영상 및 GIF 압축 · PDF 병합/분할 · 메뉴바 파일 선반은 macOS 14.0+용 Krimpo에서 바로 사용하세요.",
+    bridgeCopy: "폴더 일괄 처리 · HEIC/AVIF 변환 · 8/25/50 MB 동영상 및 GIF 압축 · PDF 병합/분할 · 메뉴바 파일 선반은 macOS 14.0+용 Kasom Compress에서 바로 사용하세요.",
     bridgeCta: "macOS 안내 · 지원",
-    geoBody: "Krimpo(com.devluce.krimpo)는 15 MB 미만의 가벼운 순정 macOS 14.0+ 앱에 메뉴바·화면 가장자리 파일 선반과 오프라인 이미지·동영상·PDF 일괄 압축·변환 엔진을 통합한 유틸리티입니다. 외부 서버 전송, 계정, 손쉬운 사용 권한 요청 없이 Mac 내부에서만 실행되며 JPEG·PNG·HEIC·HEIF·AVIF·WebP·TIFF·GIF 변환, EXIF/GPS 자동 삭제, 8/25/50 MB 목표 용량 HEVC/H.264 MP4 및 GIF 동영상 압축, 텍스트 보존 PDF 압축·병합·분할, 4종 퀵 프리셋, Quick Look 미리보기, 7일 절약 통계 및 로컬 JSON 백업을 제공합니다.",
+    geoBody: "Kasom Compress(com.devluce.krimpo)는 15 MB 미만의 가벼운 순정 macOS 14.0+ 앱에 메뉴바·화면 가장자리 파일 선반과 오프라인 이미지·동영상·PDF 일괄 압축·변환 엔진을 통합한 유틸리티입니다. 외부 서버 전송, 계정, 손쉬운 사용 권한 요청 없이 Mac 내부에서만 실행되며 JPEG·PNG·HEIC·HEIF·AVIF·WebP·TIFF·GIF 변환, EXIF/GPS 자동 삭제, 8/25/50 MB 목표 용량 HEVC/H.264 MP4 및 GIF 동영상 압축, 텍스트 보존 PDF 압축·병합·분할, 4종 퀵 프리셋, Quick Look 미리보기, 7일 절약 통계 및 로컬 JSON 백업을 제공합니다.",
   },
   ja: {
-    appName: "Krimpo — ファイル棚＆一括圧縮",
-    altName: "Krimpo: File Shelf & Compress",
-    webToolName: "Krimpo ブラウザローカル画像圧縮ツール",
-    title: "Krimpo — macOS ファイル棚＆オフライン画像・動画・PDF圧縮",
+    appName: "Kasom Compress — ファイル棚＆一括圧縮",
+    altName: "Kasom Compress: File Shelf",
+    webToolName: "Kasom Compress ブラウザローカル画像圧縮ツール",
+    title: "Kasom Compress — macOS ファイル棚＆オフライン画像・動画・PDF圧縮",
     desc: "メニューバーと画面端のファイル棚で画像・動画・PDFをオフライン一括圧縮・変換。ブラウザ内でJPEG・PNG・WebP圧縮とEXIF削除も試せます。",
     ogDesc: "サーバー送信ゼロ — ブラウザ内だけでJPEG・PNG・WebPを圧縮し、EXIF・GPSメタデータを自動除去できます。",
     navTool: "ローカル画像圧縮",
@@ -101,15 +101,15 @@ const KR_DATA = {
     resizeLabel: "長辺リサイズ",
     origEdge: "元のサイズ",
     exifNotice: "HTML5 Canvasでの再エンコードにより、撮影位置（GPS）・カメラ・レンズなどのEXIFメタデータがローカルで自動除去されます。",
-    bridgeCopy: "一括フォルダ処理・HEIC/AVIF変換・8/25/50 MB動画＆GIF圧縮・PDF結合/分割・メニューバー棚は macOS 14.0+版 Krimpo で利用できます。",
+    bridgeCopy: "一括フォルダ処理・HEIC/AVIF変換・8/25/50 MB動画＆GIF圧縮・PDF結合/分割・メニューバー棚は macOS 14.0+版 Kasom Compress で利用できます。",
     bridgeCta: "macOS案内・サポート",
-    geoBody: "Krimpo（com.devluce.krimpo）は、メニューバー＆画面端のファイル棚と画像・動画・PDF一括圧縮変換エンジンを15 MB未満に統合したmacOS 14.0+向けネイティブユーティリティです。外部送信やログイン、アクセシビリティ権限なしでMac本体内だけで完結し、JPEG・PNG・HEIC・AVIF・WebP変換、EXIF/GPS削除、8/25/50 MB目標動画＆GIF圧縮、テキスト保持PDF圧縮・結合・分割、4種のプリセット、7日間節約統計、ローカルJSONバックアップを備えます。",
+    geoBody: "Kasom Compress（com.devluce.krimpo）は、メニューバー＆画面端のファイル棚と画像・動画・PDF一括圧縮変換エンジンを15 MB未満に統合したmacOS 14.0+向けネイティブユーティリティです。外部送信やログイン、アクセシビリティ権限なしでMac本体内だけで完結し、JPEG・PNG・HEIC・AVIF・WebP変換、EXIF/GPS削除、8/25/50 MB目標動画＆GIF圧縮、テキスト保持PDF圧縮・結合・分割、4種のプリセット、7日間節約統計、ローカルJSONバックアップを備えます。",
   },
   es: {
-    appName: "Krimpo: Bandeja y Compresor",
-    altName: "Krimpo: File Shelf & Compress",
-    webToolName: "Krimpo Compresor Local de Imágenes en Navegador",
-    title: "Krimpo — Bandeja macOS y Compresor Local de Imágenes",
+    appName: "Kasom Compress: Bandeja y Compresor",
+    altName: "Kasom Compress: File Shelf",
+    webToolName: "Kasom Compress Compresor Local de Imágenes en Navegador",
+    title: "Kasom Compress — Bandeja macOS y Compresor Local de Imágenes",
     desc: "Arrastra imágenes, videos y PDF a tu bandeja en macOS. Comprime offline a 8, 25 o 50 MB, borra metadatos EXIF en tu navegador o Mac y arrastra resultados.",
     ogDesc: "Cero envíos al servidor: comprime JPEG, PNG o WebP y elimina metadatos EXIF/GPS directamente en tu navegador.",
     navTool: "Compresor local",
@@ -129,15 +129,15 @@ const KR_DATA = {
     resizeLabel: "Lado largo máx.",
     origEdge: "Original",
     exifNotice: "La recodificación en HTML5 Canvas retira automáticamente metadatos EXIF, cámara, lente y ubicación GPS dentro de tu dispositivo.",
-    bridgeCopy: "¿Necesitas lotes de carpetas, conversión HEIC/AVIF, video a 8/25/50 MB, unión y división de PDF y bandeja en la barra de menús? Usa Krimpo para macOS 14.0+.",
+    bridgeCopy: "¿Necesitas lotes de carpetas, conversión HEIC/AVIF, video a 8/25/50 MB, unión y división de PDF y bandeja en la barra de menús? Usa Kasom Compress para macOS 14.0+.",
     bridgeCta: "Guía macOS y soporte",
-    geoBody: "Krimpo (com.devluce.krimpo) es una utilidad nativa para macOS 14.0+ de menos de 15 MB que combina una bandeja flotante en la barra de menús y el borde de la pantalla con un motor offline de compresión y conversión por lotes de imágenes, videos y PDF. Funciona localmente en el Mac sin subidas a la nube, cuentas ni permisos de Accesibilidad.",
+    geoBody: "Kasom Compress (com.devluce.krimpo) es una utilidad nativa para macOS 14.0+ de menos de 15 MB que combina una bandeja flotante en la barra de menús y el borde de la pantalla con un motor offline de compresión y conversión por lotes de imágenes, videos y PDF. Funciona localmente en el Mac sin subidas a la nube, cuentas ni permisos de Accesibilidad.",
   },
   de: {
-    appName: "Krimpo: Dateiablage & Komprim.",
-    altName: "Krimpo: File Shelf & Compress",
-    webToolName: "Krimpo Lokaler Bildkomprimierer im Browser",
-    title: "Krimpo — macOS Dateiablage & Offline-Bildkomprimierer",
+    appName: "Kasom Compress: Dateiablage & Komprim.",
+    altName: "Kasom Compress: File Shelf",
+    webToolName: "Kasom Compress Lokaler Bildkomprimierer im Browser",
+    title: "Kasom Compress: macOS Dateiablage & Offline-Bildkomprimierer",
     desc: "Dateien auf die macOS-Menüleistenablage ziehen, offline auf 8, 25 oder 50 MB verkleinern, EXIF/GPS im Browser oder auf dem Mac entfernen und herausziehen.",
     ogDesc: "Null Server-Uploads: JPEG, PNG oder WebP direkt im Browser verkleinern und EXIF-/GPS-Metadaten lokal entfernen.",
     navTool: "Bildkomprimierer",
@@ -157,15 +157,15 @@ const KR_DATA = {
     resizeLabel: "Max. Kantenlänge",
     origEdge: "Original",
     exifNotice: "Durch die lokale HTML5-Canvas-Neukodierung werden EXIF-, Kamera-, Objektiv- und GPS-Standortdaten automatisch entfernt.",
-    bridgeCopy: "Für Ordner-Stapel, HEIC/AVIF-Konvertierung, 8/25/50-MB-Video & GIF, PDF verbinden/teilen und Menüleistenablage: Krimpo für macOS 14.0+.",
+    bridgeCopy: "Für Ordner-Stapel, HEIC/AVIF-Konvertierung, 8/25/50-MB-Video & GIF, PDF verbinden/teilen und Menüleistenablage: Kasom Compress für macOS 14.0+.",
     bridgeCta: "macOS-Hilfe & Support",
-    geoBody: "Krimpo (com.devluce.krimpo) ist eine native macOS-14.0+-App unter 15 MB, die eine Menüleisten- und Bildschirmrand-Dateiablage mit einer Offline-Stapelkomprimierung für Bilder, Videos und PDFs verbindet — ohne Cloud-Upload, Konto oder Bedienungshilfen-Berechtigung.",
+    geoBody: "Kasom Compress (com.devluce.krimpo) ist eine native macOS-14.0+-App unter 15 MB, die eine Menüleisten- und Bildschirmrand-Dateiablage mit einer Offline-Stapelkomprimierung für Bilder, Videos und PDFs verbindet — ohne Cloud-Upload, Konto oder Bedienungshilfen-Berechtigung.",
   },
   "zh-hant": {
-    appName: "Krimpo — 檔案拖放架與批次壓縮",
-    altName: "Krimpo: File Shelf & Compress",
-    webToolName: "Krimpo 瀏覽器本機圖片壓縮工具",
-    title: "Krimpo — macOS 檔案暫存架與離線圖片・影片・PDF 壓縮工具",
+    appName: "Kasom Compress — 檔案拖放架與批次壓縮",
+    altName: "Kasom Compress: File Shelf",
+    webToolName: "Kasom Compress 瀏覽器本機圖片壓縮工具",
+    title: "Kasom Compress — macOS 檔案暫存架與離線圖片・影片・PDF 壓縮工具",
     desc: "將圖片、影片與 PDF 拖放至 macOS 選單列暫存架，離線批次壓縮並清除 EXIF/GPS。也可直接在瀏覽器本機壓縮 JPEG、PNG 與 WebP。",
     ogDesc: "零位元組上傳伺服器 — 直接在瀏覽器內壓縮 JPEG、PNG、WebP 並移除 EXIF 與 GPS 中繼資料。",
     navTool: "本機圖片壓縮",
@@ -185,20 +185,20 @@ const KR_DATA = {
     resizeLabel: "最大長邊尺寸",
     origEdge: "原尺寸",
     exifNotice: "透過 HTML5 Canvas 本機重新編碼，自動移除定位（GPS）、相機與鏡頭等 EXIF 隱私中繼資料。",
-    bridgeCopy: "需要批次資料夾壓縮、HEIC/AVIF 轉檔、8/25/50 MB 影片與 GIF、PDF 合併分割與選單列暫存架？使用 macOS 14.0+ 版 Krimpo。",
+    bridgeCopy: "需要批次資料夾壓縮、HEIC/AVIF 轉檔、8/25/50 MB 影片與 GIF、PDF 合併分割與選單列暫存架？使用 macOS 14.0+ 版 Kasom Compress。",
     bridgeCta: "macOS 指南與支援",
-    geoBody: "Krimpo（com.devluce.krimpo）是一款不到 15 MB 的原生 macOS 14.0+ 工具，結合選單列與螢幕邊緣浮動檔案暫存架與離線批次圖片、影片、PDF 壓縮引擎。全程於 Mac 本機執行，不上傳雲端、無須登入，也不要求輔助使用權限。",
+    geoBody: "Kasom Compress（com.devluce.krimpo）是一款不到 15 MB 的原生 macOS 14.0+ 工具，結合選單列與螢幕邊緣浮動檔案暫存架與離線批次圖片、影片、PDF 壓縮引擎。全程於 Mac 本機執行，不上傳雲端、無須登入，也不要求輔助使用權限。",
   },
 };
 
-export function renderKrimpo(langKey) {
+export function renderKasomCompress(langKey) {
   const D = KR_DATA[langKey];
   const U = UI_COMMON[langKey];
   const langObj = LANG_MAP[langKey];
-  const canonUrl = fullUrl("krimpo", langKey);
-  const appPath = pagePath("krimpo", langKey);
-  const privHref = privacyPath("krimpo", langKey);
-  const suppHref = supportPath("krimpo", langKey);
+  const canonUrl = fullUrl("kasom-compress", langKey);
+  const appPath = pagePath("kasom-compress", langKey);
+  const privHref = privacyPath("kasom-compress", langKey);
+  const suppHref = supportPath("kasom-compress", langKey);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -223,7 +223,7 @@ export function renderKrimpo(langKey) {
       },
       {
         "@type": "SoftwareApplication",
-        "@id": `${SITE_ORIGIN}/krimpo/#app`,
+        "@id": `${SITE_ORIGIN}/kasom-compress/#app`,
         name: D.appName,
         alternateName: D.altName,
         operatingSystem: "macOS 14.0+",
@@ -242,7 +242,7 @@ export function renderKrimpo(langKey) {
       },
       {
         "@type": "WebApplication",
-        "@id": `${SITE_ORIGIN}/krimpo/#webtool`,
+        "@id": `${SITE_ORIGIN}/kasom-compress/#webtool`,
         name: D.webToolName,
         url: canonUrl,
         applicationCategory: "UtilitiesApplication",
@@ -273,7 +273,7 @@ export function renderKrimpo(langKey) {
   <meta name="description" content="${escHtml(D.desc)}" />
   <meta name="theme-color" content="#EBF1F8" />
   <link rel="canonical" href="${canonUrl}" />
-${renderHreflangTags("krimpo")}
+${renderHreflangTags("kasom-compress")}
 ${renderStudioLangScript()}
   <link rel="icon" type="image/png" href="/assets/icons/krimpo-192.png" />
   <link rel="apple-touch-icon" href="/assets/icons/krimpo-192.png" />
@@ -293,7 +293,7 @@ ${renderOgLocales(langKey)}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
-${pretendardLink(langKey)}  <link rel="stylesheet" href="/krimpo/styles.css" />
+${pretendardLink(langKey)}  <link rel="stylesheet" href="/kasom-compress/styles.css" />
 ${renderStudioSharedCss()}
   <script type="application/ld+json">
 ${JSON.stringify(jsonLd, null, 2)}
@@ -305,11 +305,11 @@ ${JSON.stringify(jsonLd, null, 2)}
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="${appPath}">
-        <img class="brand__icon" src="/assets/icons/krimpo-192.png" alt="Krimpo icon" width="192" height="192" fetchpriority="high" />
-        <span>Krimpo</span>
+        <img class="brand__icon" src="/assets/icons/krimpo-192.png" alt="Kasom Compress icon" width="192" height="192" fetchpriority="high" />
+        <span>Kasom Compress</span>
         <span class="brand__tag">macOS</span>
       </a>
-      <nav class="nav-links" aria-label="Krimpo navigation">
+      <nav class="nav-links" aria-label="Kasom Compress navigation">
         <a href="${hubPath(langKey)}">${escHtml(U.studioHub)}</a>
         <a href="${appPath}" aria-current="page">${escHtml(D.navTool)}</a>
         <a href="${privHref}">${escHtml(U.privacy)}</a>
@@ -324,7 +324,7 @@ ${JSON.stringify(jsonLd, null, 2)}
   <main id="main">
     <section class="demo-section" aria-label="${escHtml(D.webToolName)}">
       <div class="container">
-        <div id="krimpo-tool" class="frost-shell" data-lang="${langKey}">
+        <div id="kasom-compress-tool" class="frost-shell" data-lang="${langKey}">
           <div class="frost-head">
             <div class="frost-head__info">
               <div class="frost-head__top">
@@ -367,10 +367,10 @@ ${JSON.stringify(jsonLd, null, 2)}
 
             <div class="ctrl-block">
               <div class="ctrl-label-row">
-                <label class="ctrl-label" for="krimpo-quality-slider">${escHtml(D.qualityLabel)}</label>
+                <label class="ctrl-label" for="kasom-compress-quality-slider">${escHtml(D.qualityLabel)}</label>
                 <span class="ctrl-val tabular" data-role="quality-value">80%</span>
               </div>
-              <input id="krimpo-quality-slider" class="kr-slider" type="range" min="40" max="95" step="5" value="80" data-role="quality-slider" />
+              <input id="kasom-compress-quality-slider" class="kr-slider" type="range" min="40" max="95" step="5" value="80" data-role="quality-slider" />
               <p class="ctrl-note" data-role="quality-note"></p>
             </div>
 
@@ -429,7 +429,7 @@ ${JSON.stringify(jsonLd, null, 2)}
     <div class="container">
       <div class="site-footer__grid">
         <div>
-          <div class="site-footer__brand">Krimpo · DevLuce Studio</div>
+          <div class="site-footer__brand">Kasom Compress · DevLuce Studio</div>
         </div>
         <div class="site-footer__links">
           <a href="${hubPath(langKey)}">DevLuce Studio</a>
@@ -437,7 +437,7 @@ ${JSON.stringify(jsonLd, null, 2)}
           <a href="${suppHref}">${escHtml(U.supportFaq)}</a>
         </div>
       </div>
-${renderFooterLangBar("krimpo", langKey)}
+${renderFooterLangBar("kasom-compress", langKey)}
       <div class="site-footer__copy">
         <span>${escHtml(U.allRights)}</span>
         <span>${escHtml(U.contact)}: <a href="mailto:whchoi000@gmail.com">whchoi000@gmail.com</a></span>
@@ -445,8 +445,8 @@ ${renderFooterLangBar("krimpo", langKey)}
     </div>
   </footer>
 
-  <script src="/krimpo/krimpo-engine.js"></script>
-  <script src="/krimpo/krimpo-ui.js"></script>
+  <script src="/kasom-compress/kasom-compress-engine.js"></script>
+  <script src="/kasom-compress/kasom-compress-ui.js"></script>
 </body>
 </html>
 `;

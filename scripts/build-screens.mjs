@@ -82,7 +82,7 @@ const SOURCES = {
       "projects/202612-app-24-defense/captures/store-raw/ios-69-en-s5.png",
     ],
   },
-  krimpo: {
+  "kasom-compress": {
     hasTool: true,
     resizeWidth: 960,
     isLandscape16x10: true,

@@ -1039,17 +1039,17 @@ html[lang="zh-Hant"] .hub-hero__copy h1 {
   border-radius: 21px;
 }
 
-.index-preview[data-app-skin="krimpo"] .v3-device-frame--preview {
+.index-preview[data-app-skin="kasom-compress"] .v3-device-frame--preview {
   max-width: 340px;
   padding: 6px;
   border-radius: 14px;
 }
 
-.index-preview[data-app-skin="krimpo"] .v3-device-frame--preview::before {
+.index-preview[data-app-skin="kasom-compress"] .v3-device-frame--preview::before {
   display: none;
 }
 
-.index-preview[data-app-skin="krimpo"] .v3-device-frame--preview img {
+.index-preview[data-app-skin="kasom-compress"] .v3-device-frame--preview img {
   border-radius: 9px;
 }
 

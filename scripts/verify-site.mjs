@@ -51,7 +51,7 @@ const APP_SLUGS = [
   "clovri",
   "celrik",
   "lodara",
-  "krimpo",
+  "kasom-compress",
   "kogvel",
   "cutlo",
   "pokbi",
@@ -68,7 +68,7 @@ const RANKRAIL_TOOL_SLUGS = ["charts", "localizations", "metadata-linter"];
 const PLAYSLATE_TOOL_SLUGS = ["soccer", "futsal", "basketball", "handball", "volleyball", "hockey", "water-polo"];
 const TIER1_IAP_SLUGS = [
   "floor2d",
-  "krimpo",
+  "kasom-compress",
   "stanch",
   "rankrail",
   "playslate",
@@ -89,7 +89,7 @@ const LANG_SEGS = [
   { seg: "zh-hant", htmlLang: "zh-Hant", hreflang: "zh-Hant" },
 ];
 
-const FORBIDDEN_RE = new RegExp("(" + APP_SLUGS.join("|") + ")\\.app", "i");
+const FORBIDDEN_RE = new RegExp("(" + [...APP_SLUGS, "krimpo"].join("|") + ")\\.app", "i");
 const LEGACY_DOMAIN_RE = /devluce\.github\.io/i;
 const FORBIDDEN_CONTENT_RE = /(FAQPage|tabletin|twinspool)/i;
 const TRADEMARK_RE = /\b(kodak|fujifilm|fuji|portra|cinestill|ilford|pentax|leica|contax|olympus|ricoh|nikon|canon|agfa|polaroid|instax|kodachrome|tri-x|superia|velvia|provia|ektar|gold\s+200|lomography|lomo|hasselblad|minolta|yashica|mamiya|tiktok|instagram|tiermaker|wavelength|ball\s+sort\s+puzzle|water\s+sort(?:\s+puzzle)?)\b/i;
@@ -105,7 +105,7 @@ const SKURO_521_RE = /\b(?:Point\s+Blur|Mosaic\s+Pixelate|Censor\s+Photo|Blur\s+
 const SKURO_IPHONE_RE = /\biPhone\b/i;
 const CLOVRI_521_RE = /\b(?:Animal\s+Crossing|Stardew\s+Valley|Harvest\s+Moon|Story\s+of\s+Seasons|Minecraft|Terraria|Forager|Hay\s+Day|Dreamdale|Pocket\s+Land|FarmVille|My\s+Dear\s+Farm|Harvest\s+Town|Mini\s+Mini\s+Farm)\b/i;
 const CELRIK_521_RE = /\b(?:FlipaClip|Procreate(?:\s+Dreams)?|Adobe(?:\s+(?:Animate|Fresco))?|RoughAnimator|Animation\s+Desk|Callipeg|ToonSquid|Folioscope|Stick\s+Nodes|Flipnote)\b/i;
-const KRIMPO_521_RE = /\b(?:Dropshelf|Dropover|Yoink|ImageOptim|TinyPNG|TinyJPG|HandBrake|Permute|Dropzone\s+4|PDFgear|Pixelmator|PDF\s+Squeezer|Squash\s+3|PDF\s+Expert|Squoosh|CleanShot|1Password|Bitwarden)\b/i;
+const KASOM_COMPRESS_521_RE = /\b(?:Dropshelf|Dropover|Yoink|ImageOptim|TinyPNG|TinyJPG|HandBrake|Permute|Dropzone\s+4|PDFgear|Pixelmator|PDF\s+Squeezer|Squash\s+3|PDF\s+Expert|Squoosh|CleanShot|1Password|Bitwarden)\b/i;
 const KOGVEL_521_RE = /\b(?:Bloons|Kingdom\s+Rush|Gear\s+Fight|Plants\s+vs\.?\s+Zombies|Clash\s+Royale|BTD6)\b/i;
 const CUTLO_521_RE = /\b(?:Photoroom|Remove\.bg|Canva|Photoshop|Picsart|Lightroom|Pixelmator|Depop|Poshmark|Mercari|eBay|Karrot|KakaoTalk|WhatsApp|Instagram|Apple\s+Vision|Google\s+ML\s+Kit)\b/i;
 const POKBI_521_RE = /(\b(?:Tamagotchi|Pixel\s+Pals|Widgetable|Neko\s+Atsume|Pou)\b|다마고치|たまごっち|ねこあつめ)/i;
@@ -128,6 +128,18 @@ const PLAYSLATE_PROMO_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|�
 const PLAYSLATE_OLD_EMAIL_RE = /whchoi000@gmail\.com/i;
 const STUDIO_PROMO_COPY_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|免費|구독\s*없음|엔지니어링\s*원칙|공예|정직한|만듦새|#principles)/i;
 const XSS_RE = /innerHTML|outerHTML|insertAdjacentHTML|document\.write/i;
+
+// App #23 rename (Krimpo -> Kasom Compress). Exact rules reach the final trailing-slash URL in one hop;
+// the catch-all covers every other old path.
+const KRIMPO_REDIRECTS = new Map([
+  ...["", "ko/", "ja/", "es/", "de/", "zh-hant/", "privacy/", "support/", "ko/privacy/", "ko/support/"].flatMap((sub) => [
+    [`/krimpo/${sub}`.slice(0, -1), `/kasom-compress/${sub}`],
+    [`/krimpo/${sub}`, `/kasom-compress/${sub}`],
+  ]),
+  ["/krimpo/:path*", "/kasom-compress/:path*"],
+]);
+// Allowed leftovers: bundle ID, image files awaiting new artwork, and the saved theme preference key.
+const KRIMPO_ALLOWED_RE = /com\.devluce\.krimpo|\/assets\/(?:icons|screens)\/krimpo(?:-[a-z0-9]+)?\.(?:png|webp)|"krimpo-theme"/g;
 
 const errors = [];
 const warnings = [];
@@ -216,6 +228,9 @@ for (const f of textFiles) {
   if (FORBIDDEN_RE.test(content)) {
     errors.push(`Forbidden unowned domain found in ${rel}`);
   }
+  if (rel.startsWith("krimpo/") || /krimpo/i.test(content.replace(KRIMPO_ALLOWED_RE, ""))) {
+    errors.push(`Old app name Krimpo found in firebase-hosting/public/${rel}`);
+  }
   if (LEGACY_DOMAIN_RE.test(content)) {
     errors.push(`Legacy devluce.github.io reference found in firebase-hosting/public/${rel}`);
   }
@@ -255,8 +270,8 @@ for (const f of textFiles) {
   if ((rel.startsWith("celrik/") || HUB_PAGES.includes(rel)) && CELRIK_521_RE.test(content)) {
     errors.push(`Forbidden Celrik Apple 5.2.1 trademark found in firebase-hosting/public/${rel}`);
   }
-  if ((rel.startsWith("krimpo/") || HUB_PAGES.includes(rel)) && KRIMPO_521_RE.test(content)) {
-    errors.push(`Forbidden Krimpo Apple 5.2.1 trademark found in firebase-hosting/public/${rel}`);
+  if ((rel.startsWith("kasom-compress/") || HUB_PAGES.includes(rel)) && KASOM_COMPRESS_521_RE.test(content)) {
+    errors.push(`Forbidden Kasom Compress Apple 5.2.1 trademark found in firebase-hosting/public/${rel}`);
   }
   if ((rel.startsWith("kogvel/") || HUB_PAGES.includes(rel)) && KOGVEL_521_RE.test(content)) {
     errors.push(`Forbidden Kogvel Apple 5.2.1 trademark found in firebase-hosting/public/${rel}`);
@@ -874,8 +889,8 @@ for (const relJs of [
   "clovri/clovri-ui.js",
   "celrik/celrik-engine.js",
   "celrik/celrik-ui.js",
-  "krimpo/krimpo-engine.js",
-  "krimpo/krimpo-ui.js",
+  "kasom-compress/kasom-compress-engine.js",
+  "kasom-compress/kasom-compress-ui.js",
   "kogvel/kogvel-engine.js",
   "kogvel/kogvel-ui.js",
   "cutlo/cutlo-engine.js",
@@ -915,7 +930,7 @@ if (!ghIndex.includes('<link rel="canonical" href="https://devluce.github.io/">'
 if (!ghIndex.includes("https://apps.apple.com/kr/app/id6799967025")) {
   errors.push("Root index.html missing Today Mound App Store URL");
 }
-if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|clovri|celrik|krimpo|kogvel|cutlo|pokbi|floor2d|invopdf|stanch|FAQPage)/i.test(ghIndex)) {
+if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|clovri|celrik|krimpo|kasom-compress|kogvel|cutlo|pokbi|floor2d|invopdf|stanch|FAQPage)/i.test(ghIndex)) {
   errors.push("Root index.html must not expose factory/legacy app slugs or FAQPage");
 }
 const ghRobots = fs.readFileSync(path.join(REPO_ROOT, "robots.txt"), "utf8").trim();
@@ -938,7 +953,7 @@ if (!fs.existsSync(ghSitemapPath)) {
   if (!ghSitemap.includes("<loc>https://devluce.github.io/</loc>")) {
     errors.push("Root sitemap.xml missing https://devluce.github.io/");
   }
-  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|clovri|celrik|krimpo|kogvel|cutlo|pokbi|floor2d|invopdf|stanch)/i.test(ghSitemap)) {
+  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|clovri|celrik|krimpo|kasom-compress|kogvel|cutlo|pokbi|floor2d|invopdf|stanch)/i.test(ghSitemap)) {
     errors.push("Root sitemap.xml must not include legacy or factory app paths");
   }
 }
@@ -1127,6 +1142,7 @@ if (!fs.existsSync(firebaseJsonPath)) {
         ["/stanch/en/privacy/", "/stanch/privacy/"],
         ["/stanch/en/support", "/stanch/support/"],
         ["/stanch/en/support/", "/stanch/support/"],
+        ...KRIMPO_REDIRECTS,
       ]);
       for (const rd of fbCfg.hosting.redirects) {
         if (
@@ -1136,6 +1152,13 @@ if (!fs.existsSync(firebaseJsonPath)) {
         ) {
           errors.push(`firebase.json unexpected redirect rule (AASA must stay redirect-free): ${JSON.stringify(rd)}`);
         }
+      }
+      // First match wins: every exact page rule must exist and precede the catch-all.
+      const krimpoSources = fbCfg.hosting.redirects
+        .map((r) => r?.source)
+        .filter((src) => typeof src === "string" && src.startsWith("/krimpo"));
+      if (JSON.stringify(krimpoSources) !== JSON.stringify([...KRIMPO_REDIRECTS.keys()])) {
+        errors.push("firebase.json /krimpo -> /kasom-compress/ redirects are incomplete or out of order");
       }
       if (!fbCfg.hosting.redirects.some((r) => r?.source === "/stanch/en/" && r?.destination === "/stanch/" && r?.type === 301)) {
         errors.push("firebase.json missing required /stanch/en/ -> /stanch/ 301 redirect");

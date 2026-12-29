@@ -46,7 +46,7 @@ import { renderSkuro } from "./i18n/apps-11.mjs";
 import { renderClovri } from "./i18n/apps-12.mjs";
 import { renderCelrik } from "./i18n/apps-13.mjs";
 import { renderLodara, renderLodaraPolicy } from "./i18n/apps-14.mjs";
-import { renderKrimpo } from "./i18n/apps-15.mjs";
+import { renderKasomCompress } from "./i18n/apps-15.mjs";
 import { renderKogvel } from "./i18n/apps-16.mjs";
 import { renderCutlo } from "./i18n/apps-17.mjs";
 import { renderPokbi } from "./i18n/apps-18.mjs";
@@ -74,7 +74,7 @@ const PUBLIC_ROOT = path.join(REPO_ROOT, "firebase-hosting", "public");
 // Hybrid Standard Option A (2026-12-26): 9 Tier 1 Subscription/IAP apps (0 AdMob, 0 ATT)
 const TIER1_IAP_SLUGS = new Set([
   "floor2d",
-  "krimpo",
+  "kasom-compress",
   "stanch",
   "rankrail",
   "playslate",
@@ -104,7 +104,7 @@ const APP_RENDERERS = {
   skuro: renderSkuro,
   clovri: renderClovri,
   celrik: renderCelrik,
-  krimpo: renderKrimpo,
+  "kasom-compress": renderKasomCompress,
   kogvel: renderKogvel,
   cutlo: renderCutlo,
   pokbi: renderPokbi,
