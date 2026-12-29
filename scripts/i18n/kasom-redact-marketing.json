@@ -1,0 +1,80 @@
+{
+  "en": {
+    "title": "Redact PDF & OCR in Your Browser — Kasom Redact",
+    "description": "Draw over private info in a PDF or image, get suggestions for emails and phone numbers, and read text from scans. Your file stays in your browser.",
+    "h1": "Remove private info before you share",
+    "lead": "Drop in a PDF or image, check the suggestions, and save a new file.",
+    "toolName": "Browser PDF Redaction & OCR",
+    "soon": "Mac app in the works",
+    "scopeWeb": "One PDF of up to 5 pages, or one image. Draw boxes, get suggestions for emails and phone numbers, and read text from a page.",
+    "scopeMac": "Longer documents and folders of up to 100 files. More kinds of personal info, scanned pages in mixed PDFs, a check for leftovers after saving, searchable PDFs, and one-click sending to Kasom Compress.",
+    "about": "Kasom Redact is a macOS app that finds possible personal information in PDFs, scans, and images, removes the items you confirm, and checks the saved file for leftover text, file info, notes, and original images. It also turns scans into searchable PDFs in 6 languages. All of this happens on your Mac.",
+    "altName": "Kasom Redact: PDF & OCR",
+    "card": "Suggests private info in PDFs, scans, and images, then removes what you confirm."
+  },
+  "ko": {
+    "title": "PDF 개인정보 가리기·텍스트 추출 — Kasom Redact",
+    "description": "PDF나 이미지에서 가릴 곳을 표시하고, 이메일과 전화번호 후보를 확인하고, 스캔 글자를 읽어 보세요. 파일은 브라우저 안에만 있습니다.",
+    "h1": "보내기 전에 개인정보를 지우세요",
+    "lead": "PDF나 이미지를 넣고, 제안을 확인한 뒤 새 파일로 저장합니다.",
+    "toolName": "브라우저 PDF 가리기·OCR",
+    "soon": "Mac 앱 준비 중",
+    "scopeWeb": "PDF 1개(최대 5쪽) 또는 이미지 1장을 다룹니다. 가릴 곳을 직접 표시하고, 이메일과 전화번호 제안을 받고, 한 쪽의 글자를 읽을 수 있습니다.",
+    "scopeMac": "긴 문서와 폴더 속 파일 100개까지 한꺼번에 처리합니다. 더 많은 종류의 개인정보와 섞여 있는 스캔 쪽까지 찾고, 저장 후 남은 내용을 검사합니다. 검색되는 PDF 저장과 Kasom Compress로 바로 보내기도 됩니다.",
+    "about": "Kasom Redact는 PDF, 스캔 문서, 이미지에서 개인정보 후보를 찾고, 확인한 항목만 지우는 macOS 앱입니다. 저장한 뒤에는 글자, 파일 정보, 메모, 원본 그림이 남았는지 검사합니다. 스캔 문서를 6개 언어로 읽어 검색되는 PDF로 바꿀 수도 있습니다. 모든 작업은 Mac 안에서 끝납니다.",
+    "altName": "Kasom Redact: PDF 가리기·OCR",
+    "card": "PDF, 스캔 문서, 이미지에서 개인정보 후보를 찾고 확인한 항목만 지웁니다."
+  },
+  "ja": {
+    "title": "PDF墨消し・OCRをブラウザで — Kasom Redact",
+    "description": "PDFや画像の隠したい所を指定し、メールと電話番号の候補を確認し、スキャンの文字を読み取れます。ファイルはブラウザの外に出ません。",
+    "h1": "送る前に、個人情報を消す",
+    "lead": "PDFや画像を入れて候補を確認し、新しいファイルとして保存します。",
+    "toolName": "ブラウザで使うPDF墨消し・OCR",
+    "soon": "Macアプリを準備中",
+    "scopeWeb": "PDF 1つ（5ページまで）または画像1枚に対応。隠す所を自分で指定し、メールと電話番号の候補を確認して、1ページの文字を読み取れます。",
+    "scopeMac": "長い書類や、フォルダ内の100ファイルまでをまとめて処理。より多くの種類の個人情報と、混在するスキャンページも探し、保存後に残りがないか検査します。検索できるPDFの保存や、Kasom Compressへのワンクリック送信にも対応します。",
+    "about": "Kasom Redactは、PDF、スキャン、画像から個人情報の候補を見つけ、確認した項目だけを消すmacOSアプリです。保存後は、文字、ファイル情報、メモ、元の画像が残っていないか検査します。スキャンを6言語で読み取り、検索できるPDFにすることもできます。作業はすべてMacの中で完了します。",
+    "altName": "Kasom Redact: PDF墨消し・OCR",
+    "card": "PDF、スキャン、画像から個人情報の候補を見つけ、確認した項目だけを消します。"
+  },
+  "es": {
+    "title": "Censurar PDF y OCR en el navegador — Kasom Redact",
+    "description": "Marca datos personales en un PDF o una imagen, revisa correos y teléfonos sugeridos y lee el texto de escaneos. Tu archivo se queda en el navegador.",
+    "h1": "Elimina datos personales antes de compartir",
+    "lead": "Añade un PDF o una imagen, revisa las sugerencias y guarda un archivo nuevo.",
+    "toolName": "Censurar PDF y OCR en el navegador",
+    "soon": "App para Mac en preparación",
+    "scopeWeb": "Un PDF de hasta 5 páginas o una imagen. Dibuja recuadros, revisa correos y teléfonos sugeridos y lee el texto de una página.",
+    "scopeMac": "Documentos largos y carpetas de hasta 100 archivos. Más tipos de datos personales, páginas escaneadas en PDF mixtos, comprobación de restos al guardar, PDF en los que se puede buscar y envío a Kasom Compress con un clic.",
+    "about": "Kasom Redact es una app para macOS que busca posibles datos personales en PDF, escaneos e imágenes, elimina lo que confirmas y comprueba que no queden texto, datos del archivo, notas ni imágenes originales. También convierte escaneos en PDF con texto buscable en 6 idiomas. Todo ocurre en tu Mac.",
+    "altName": "Kasom Redact: Censurar PDF",
+    "card": "Sugiere datos personales en PDF, escaneos e imágenes y elimina lo que confirmas."
+  },
+  "de": {
+    "title": "PDF schwärzen & OCR im Browser — Kasom Redact",
+    "description": "Markiere persönliche Daten in PDF oder Bild, prüfe Vorschläge für E-Mails und Telefonnummern und lies Text aus Scans. Die Datei bleibt im Browser.",
+    "h1": "Persönliche Daten vor dem Teilen entfernen",
+    "lead": "PDF oder Bild ablegen, Vorschläge prüfen und als neue Datei sichern.",
+    "toolName": "PDF schwärzen & OCR im Browser",
+    "soon": "Mac-App in Arbeit",
+    "scopeWeb": "Ein PDF mit bis zu 5 Seiten oder ein Bild. Felder zeichnen, Vorschläge für E-Mails und Telefonnummern prüfen und den Text einer Seite lesen.",
+    "scopeMac": "Längere Dokumente und Ordner mit bis zu 100 Dateien. Mehr Arten persönlicher Daten, gescannte Seiten in gemischten PDFs, Prüfung auf Reste nach dem Sichern, durchsuchbare PDFs und Senden an Kasom Compress mit einem Klick.",
+    "about": "Kasom Redact ist eine macOS-App, die mögliche persönliche Daten in PDFs, Scans und Bildern findet, bestätigte Einträge entfernt und die neue Datei auf übrigen Text, Dateiinfos, Notizen und Originalbilder prüft. Sie macht Scans außerdem in 6 Sprachen durchsuchbar. Alles geschieht auf deinem Mac.",
+    "altName": "Kasom Redact: PDF schwärzen",
+    "card": "Schlägt persönliche Daten in PDFs, Scans und Bildern vor und entfernt, was du bestätigst."
+  },
+  "zh-Hant": {
+    "title": "PDF 遮蔽文字與 OCR 文字辨識 — Kasom Redact",
+    "description": "在 PDF 或圖片上標出要遮蓋的地方，確認電子郵件和電話的建議，並辨識掃描文字。檔案只留在你的瀏覽器中。",
+    "h1": "分享之前，先清除個人資料",
+    "lead": "放入 PDF 或圖片，確認建議項目，再儲存為新檔案。",
+    "toolName": "瀏覽器 PDF 遮蔽與 OCR",
+    "soon": "Mac App 準備中",
+    "scopeWeb": "可處理一個 PDF（最多 5 頁）或一張圖片。手動標出要遮蓋的地方，確認電子郵件和電話的建議，並辨識一頁文字。",
+    "scopeMac": "可處理較長的文件，以及檔案夾中最多 100 個檔案。能找出更多種類的個人資料，也會檢查混在 PDF 中的掃描頁，並在儲存後檢查殘留。還可儲存可搜尋的 PDF，或一鍵傳到 Kasom Compress。",
+    "about": "Kasom Redact 是一款 macOS App，可在 PDF、掃描檔和圖片中找出可能的個人資料，只清除你確認的項目，並在儲存後檢查文字、檔案資訊、註解和原圖是否殘留。也能以 6 種語言辨識掃描檔，轉成可搜尋的 PDF。所有工作都在 Mac 上完成。",
+    "altName": "Kasom Redact：PDF 遮蔽與 OCR",
+    "card": "在 PDF、掃描檔和圖片中找出可能的個人資料，只清除你確認的項目。"
+  }
+}

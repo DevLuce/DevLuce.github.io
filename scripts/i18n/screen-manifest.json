@@ -893,5 +893,45 @@
       "height": 300,
       "bytes": 15272
     }
+  },
+  "kasom-redact": {
+    "screens": [
+      {
+        "src": "/assets/screens/kasom-redact-s1.webp",
+        "width": 1600,
+        "height": 1000,
+        "bytes": 91304
+      },
+      {
+        "src": "/assets/screens/kasom-redact-s2.webp",
+        "width": 1600,
+        "height": 1000,
+        "bytes": 59458
+      },
+      {
+        "src": "/assets/screens/kasom-redact-s3.webp",
+        "width": 1600,
+        "height": 1000,
+        "bytes": 62778
+      },
+      {
+        "src": "/assets/screens/kasom-redact-s4.webp",
+        "width": 1600,
+        "height": 1000,
+        "bytes": 58602
+      },
+      {
+        "src": "/assets/screens/kasom-redact-s5.webp",
+        "width": 1600,
+        "height": 1000,
+        "bytes": 79564
+      }
+    ],
+    "thumb": {
+      "src": "/assets/screens/kasom-redact-thumb.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 10560
+    }
   }
 }

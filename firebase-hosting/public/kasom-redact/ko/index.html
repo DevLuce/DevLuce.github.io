@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'" />
+  <title>PDF 개인정보 가리기·텍스트 추출 — Kasom Redact</title>
+  <meta name="description" content="PDF나 이미지에서 가릴 곳을 표시하고, 이메일과 전화번호 후보를 확인하고, 스캔 글자를 읽어 보세요. 파일은 브라우저 안에만 있습니다." />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#161719" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://devluce-studio.web.app/kasom-redact/ko/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/kasom-redact/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/kasom-redact/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/kasom-redact/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/kasom-redact/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/kasom-redact/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/kasom-redact/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/kasom-redact/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/kasom-redact-192.png" />
+  <link rel="apple-touch-icon" sizes="512x512" href="/assets/icons/kasom-redact.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="PDF 개인정보 가리기·텍스트 추출 — Kasom Redact" />
+  <meta property="og:description" content="PDF나 이미지에서 가릴 곳을 표시하고, 이메일과 전화번호 후보를 확인하고, 스캔 글자를 읽어 보세요. 파일은 브라우저 안에만 있습니다." />
+  <meta property="og:url" content="https://devluce-studio.web.app/kasom-redact/ko/" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/og/og-studio-ko-v3.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PDF 개인정보 가리기·텍스트 추출 — Kasom Redact" />
+  <meta name="twitter:description" content="PDF나 이미지에서 가릴 곳을 표시하고, 이메일과 전화번호 후보를 확인하고, 스캔 글자를 읽어 보세요. 파일은 브라우저 안에만 있습니다." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/og/og-studio-ko-v3.png" />
+  <link rel="stylesheet" href="/studio-shared.css" />
+  <link rel="stylesheet" href="/kasom-redact/assets/kasom-redact.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://devluce-studio.web.app/#organization","name":"DevLuce Studio","url":"https://devluce-studio.web.app/","logo":"https://devluce-studio.web.app/icon-512.png"},{"@type":"SoftwareApplication","@id":"https://devluce-studio.web.app/kasom-redact/#app","name":"Kasom Redact","alternateName":"Kasom Redact: PDF 가리기·OCR","operatingSystem":"macOS 14.0+","applicationCategory":"BusinessApplication","url":"https://devluce-studio.web.app/kasom-redact/ko/","image":"https://devluce-studio.web.app/assets/icons/kasom-redact.png","inLanguage":["en","ko","ja","es","de","zh-Hant"],"publisher":{"@id":"https://devluce-studio.web.app/#organization"},"description":"Kasom Redact는 PDF, 스캔 문서, 이미지에서 개인정보 후보를 찾고, 확인한 항목만 지우는 macOS 앱입니다. 저장한 뒤에는 글자, 파일 정보, 메모, 원본 그림이 남았는지 검사합니다. 스캔 문서를 6개 언어로 읽어 검색되는 PDF로 바꿀 수도 있습니다. 모든 작업은 Mac 안에서 끝납니다."},{"@type":"WebApplication","@id":"https://devluce-studio.web.app/kasom-redact/#webtool","name":"브라우저 PDF 가리기·OCR","url":"https://devluce-studio.web.app/kasom-redact/ko/","description":"PDF나 이미지에서 가릴 곳을 표시하고, 이메일과 전화번호 후보를 확인하고, 스캔 글자를 읽어 보세요. 파일은 브라우저 안에만 있습니다.","applicationCategory":"BusinessApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript and HTML5 Canvas","inLanguage":["en","ko","ja","es","de","zh-Hant"],"publisher":{"@id":"https://devluce-studio.web.app/#organization"},"featureList":["PDF 1개(최대 5쪽) 또는 이미지 1장을 다룹니다. 가릴 곳을 직접 표시하고, 이메일과 전화번호 제안을 받고, 한 쪽의 글자를 읽을 수 있습니다.","새 파일에 복사할 수 있는 글자가 남아 있지 않습니다.","파일은 브라우저 안에만 있습니다"]}]}</script>
+</head>
+<body class="kr">
+  <a class="kr-skip" href="#tool">도구로 건너뛰기</a>
+  <header class="kr-top">
+    <div class="kr-wrap kr-top__row">
+      <a class="kr-word" href="/kasom-redact/ko/">Kasom <b>Redact</b></a>
+      <p class="kr-badge"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.5 13.5 4v4c0 3.2-2.3 5.6-5.5 6.5C4.8 13.6 2.5 11.2 2.5 8V4z"/><path d="m5.6 8 1.7 1.7 3.2-3.4"/></svg><span>파일은 브라우저 안에만 있습니다</span></p>
+      <details class="kr-lang">
+        <summary aria-label="언어: 한국어">한국어</summary>
+        <nav aria-label="언어">
+          <a href="/kasom-redact/?lang=en" hreflang="en" lang="en">English</a>
+          <span aria-current="page">한국어</span>
+          <a href="/kasom-redact/ja/" hreflang="ja" lang="ja">日本語</a>
+          <a href="/kasom-redact/es/" hreflang="es" lang="es">Español</a>
+          <a href="/kasom-redact/de/" hreflang="de" lang="de">Deutsch</a>
+          <a href="/kasom-redact/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main class="kr-wrap" id="main">
+    <div class="kr-intro">
+      <h1>보내기 전에 개인정보를 지우세요</h1>
+      <p>PDF나 이미지를 넣고, 제안을 확인한 뒤 새 파일로 저장합니다.</p>
+    </div>
+    <noscript><p class="kr-note">파일을 브라우저 안에서 다루므로 JavaScript가 필요합니다.</p></noscript>
+
+    <div id="workbench-tool"></div>
+    <div class="kr-tool" id="tool" role="region" aria-label="브라우저 PDF 가리기·OCR" tabindex="-1">
+      <input type="file" id="file" accept=".pdf,.png,.jpg,.jpeg,.webp,application/pdf,image/png,image/jpeg,image/webp" hidden />
+      <div class="kr-start" id="start">
+        <div class="kr-drop-area">
+          <svg viewBox="0 0 48 60" width="48" height="60" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h27l13 13v41H4z"/><path d="M31 3v13h13"/><path d="M12 27h24M12 47h14"/><path d="M12 37h24" stroke-width="7"/></svg>
+          <h2>PDF나 이미지를 여기에 놓으세요</h2>
+          <div class="kr-row">
+            <button class="kr-btn kr-btn--main" type="button" data-choose aria-describedby="formats">파일 선택</button>
+            <button class="kr-btn" type="button" data-sample aria-describedby="sample-note">샘플 계약서로 해 보기</button>
+          </div>
+          <p class="kr-small" id="formats">5쪽 이하 PDF, PNG, JPG, WebP · 최대 25 MB</p>
+          <p class="kr-small" id="sample-note">샘플 계약서로 해 보기: 가짜 정보가 든 2쪽짜리 문서입니다</p>
+        </div>
+      </div>
+      <p class="kr-status" id="status" role="status"></p>
+      <p class="kr-error" id="error" role="alert"></p>
+
+      <div class="kr-editor" id="editor" role="group" aria-label="편집 화면" tabindex="-1" hidden>
+        <div class="kr-bar" role="group" aria-label="쪽 도구">
+          <div class="kr-bar__group kr-pager" id="pager"><button class="kr-btn kr-btn--icon" type="button" id="prev" aria-label="이전 쪽" title="이전 쪽"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button><span id="page-no" role="status"></span><button class="kr-btn kr-btn--icon" type="button" id="next" aria-label="다음 쪽" title="다음 쪽"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button></div>
+          <div class="kr-bar__group"><button class="kr-btn kr-btn--icon" type="button" id="undo" aria-label="실행 취소" title="실행 취소"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 3 2.5 6l3 3"/><path d="M2.5 6H10a3.5 3.5 0 0 1 0 7H6"/></svg></button><button class="kr-btn kr-btn--icon" type="button" id="redo" aria-label="실행 복귀" title="실행 복귀"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10.5 3 3 3-3 3"/><path d="M13.5 6H6a3.5 3.5 0 0 0 0 7h4"/></svg></button></div>
+          <div class="kr-bar__group"><button class="kr-btn kr-btn--icon" type="button" id="zoom-out" aria-label="축소" title="축소"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10"/></svg></button><button class="kr-btn kr-btn--icon" type="button" id="zoom-in" aria-label="확대" title="확대"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg></button></div>
+          <div class="kr-bar__group">
+            <button class="kr-btn kr-btn--small" type="button" id="add">칸 추가</button>
+            <button class="kr-btn kr-btn--small" type="button" id="delete">칸 없애기</button>
+          </div>
+          <div class="kr-bar__group kr-bar__end"><button class="kr-btn kr-btn--small" type="button" data-choose>다른 파일 열기</button></div>
+        </div>
+        <section class="kr-saved" id="saved" tabindex="-1" aria-labelledby="saved-title" hidden>
+          <h2 id="saved-title">새 파일을 저장했습니다</h2>
+          <p class="kr-saved__badge" id="badge"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.5 13.5 4v4c0 3.2-2.3 5.6-5.5 6.5C4.8 13.6 2.5 11.2 2.5 8V4z"/><path d="m5.6 8 1.7 1.7 3.2-3.4"/></svg><span id="badge-text"></span></p>
+          <p>가리지 않은 곳은 그대로 보입니다. 보내기 전에 새 파일을 열어 직접 확인하세요.</p>
+          <p class="kr-small" id="saved-file"></p>
+          <a class="kr-btn kr-btn--small" id="again">다시 내려받기</a>
+        </section>
+        <p class="kr-note" id="left-out" hidden>메모, 링크, 입력칸에 쓴 내용은 여기에 보이지 않으며 새 파일에도 들어가지 않습니다.</p>
+        <div class="kr-desk">
+          <div class="kr-view" id="view">
+            <div class="kr-sheet" id="sheet"><div id="page"></div><div class="kr-layer" id="layer"></div></div>
+            <p class="kr-hint">가릴 곳을 끌어서 표시하세요. 터치 화면에서는 두 손가락으로 화면을 움직입니다.</p>
+            <p class="kr-sr" id="box-help">화살표 키로 옮기고, Shift와 화살표 키로 크기를 바꾸고, Delete 키로 없앱니다.</p>
+            <p class="kr-sr" id="announce" role="status"></p>
+          </div>
+          <div class="kr-side">
+            <section aria-labelledby="finds-title">
+              <h2 id="finds-title">찾은 후보</h2>
+              <p class="kr-small">자동으로 찾은 것은 제안입니다. 저장하기 전에 빠진 것이 없는지 확인하세요. 가릴 항목에 체크하세요.</p>
+              <p class="kr-small" id="none" hidden>찾은 후보가 없습니다. 쪽마다 살펴보고 가릴 곳을 끌어서 표시하세요.</p>
+              <ul id="finds"></ul>
+            </section>
+            <section aria-labelledby="boxes-title">
+              <h2 id="boxes-title">가릴 칸</h2>
+              <p class="kr-small" id="box-count" role="status"></p>
+              <p class="kr-small" id="no-boxes">아직 칸이 없습니다.</p>
+              <ul id="boxes"></ul>
+              <fieldset class="kr-radios">
+                <legend>가리는 모양</legend>
+                <label class="kr-radio"><input type="radio" name="color" value="black" checked autocomplete="off" />검정</label>
+                <label class="kr-radio"><input type="radio" name="color" value="white" autocomplete="off" />흰색</label>
+              </fieldset>
+            </section>
+            <section aria-labelledby="read-heading">
+              <h2 id="read-heading">글자 읽기 (OCR)</h2>
+              <p class="kr-small">스캔 문서와 사진에 쓰세요. 지금 보는 쪽을 읽고, 이메일과 전화번호가 있으면 제안합니다. 칸으로 가린 글자는 빼고 보여 줍니다.</p>
+              <label class="kr-field">문서 언어
+                <select id="read-lang" autocomplete="off"><option value="eng" lang="en">English</option><option value="kor" lang="ko" selected>한국어</option><option value="jpn" lang="ja">日本語</option><option value="spa" lang="es">Español</option><option value="deu" lang="de">Deutsch</option><option value="chi_tra" lang="zh-Hant">繁體中文</option></select>
+              </label>
+              <p class="kr-small" id="read-size"></p>
+              <p class="kr-small" id="read-korean" hidden>한국어로 읽을 때는 영문자를 읽지 못합니다. 이메일 주소를 찾으려면 English로 한 번 더 읽어 주세요.</p>
+              <div class="kr-row">
+                <button class="kr-btn kr-btn--small" type="button" id="read">이 쪽 읽기</button>
+                <button class="kr-btn kr-btn--small" type="button" id="read-stop" hidden>멈추기</button>
+              </div>
+              <p class="kr-small" id="read-status" role="status"></p>
+              <div class="kr-field" id="read-out" hidden>
+                <label for="read-text" id="read-title"></label>
+                <textarea class="kr-read-text" id="read-text" readonly spellcheck="false" autocomplete="off" aria-describedby="read-warn"></textarea>
+                <p class="kr-small" id="read-warn">잘못 읽은 글자가 있을 수 있습니다.</p>
+                <div class="kr-row"><button class="kr-btn kr-btn--small" type="button" id="copy">텍스트 복사</button></div>
+              </div>
+            </section>
+            <section class="kr-savebar"><button class="kr-btn kr-btn--main" type="button" id="review-button">쪽 확인하고 저장</button></section>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <dialog class="kr-review" id="review" aria-labelledby="review-title">
+      <div class="kr-review__box">
+        <div class="kr-review__head">
+          <h2 id="review-title">저장하기 전에 모든 쪽을 확인하세요</h2>
+          <p class="kr-small">새 파일은 아래 모습 그대로 저장됩니다. 자동으로 찾은 것은 제안입니다. 저장하기 전에 빠진 것이 없는지 확인하세요.</p>
+          <p class="kr-warn" id="review-empty" hidden>가릴 칸이 하나도 없습니다. 이대로 저장하면 아무것도 가려지지 않습니다.</p>
+          <p class="kr-warn" id="review-open" hidden></p>
+        </div>
+        <div class="kr-review__body" id="review-body" tabindex="0" role="region" aria-labelledby="review-title"><div id="review-pages"></div></div>
+        <div class="kr-review__foot">
+          <p class="kr-status" id="review-status" role="status"></p>
+          <p class="kr-error" id="review-error" role="alert"></p>
+          <div class="kr-row">
+            <button class="kr-btn" type="button" id="review-back">계속 편집</button>
+            <button class="kr-btn kr-btn--main" type="button" id="save">새 파일 저장</button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <section class="kr-part" aria-labelledby="scope">
+      <h2 id="scope">브라우저 도구와 Mac 앱</h2>
+      <div class="kr-scope">
+        <div><h3>브라우저에서</h3><p>PDF 1개(최대 5쪽) 또는 이미지 1장을 다룹니다. 가릴 곳을 직접 표시하고, 이메일과 전화번호 제안을 받고, 한 쪽의 글자를 읽을 수 있습니다.</p></div>
+        <div><h3>Mac 앱에서</h3><p>긴 문서와 폴더 속 파일 100개까지 한꺼번에 처리합니다. 더 많은 종류의 개인정보와 섞여 있는 스캔 쪽까지 찾고, 저장 후 남은 내용을 검사합니다. 검색되는 PDF 저장과 Kasom Compress로 바로 보내기도 됩니다.</p></div>
+      </div>
+    </section>
+
+    <section class="kr-part kr-about" aria-labelledby="about">
+      <img src="/assets/icons/kasom-redact-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+      <div>
+        <h2 id="about">Mac 앱 소개</h2>
+        <p>Kasom Redact는 PDF, 스캔 문서, 이미지에서 개인정보 후보를 찾고, 확인한 항목만 지우는 macOS 앱입니다. 저장한 뒤에는 글자, 파일 정보, 메모, 원본 그림이 남았는지 검사합니다. 스캔 문서를 6개 언어로 읽어 검색되는 PDF로 바꿀 수도 있습니다. 모든 작업은 Mac 안에서 끝납니다.</p>
+        <p><span class="kr-soon">Mac 앱 준비 중</span></p>
+      </div>
+    </section>
+
+    <section class="kr-part" aria-labelledby="gallery">
+      <h2 id="gallery">Mac 앱 화면</h2>
+      <p class="kr-small">한국어로 실행한 앱 화면입니다.</p>
+      <ul class="kr-shots">
+        <li><img src="/assets/screens/kasom-redact-ko-s1.webp" alt="개인정보 제안과 선택, 저장 후 검사" width="1600" height="1000" loading="lazy" decoding="async" /><p>개인정보 제안과 선택, 저장 후 검사</p></li>
+        <li><img src="/assets/screens/kasom-redact-ko-s2.webp" alt="가리지 않은 쪽은 글자 그대로" width="1600" height="1000" loading="lazy" decoding="async" /><p>가리지 않은 쪽은 글자 그대로</p></li>
+        <li><img src="/assets/screens/kasom-redact-ko-s3.webp" alt="주민번호, 카드, API 키, 직접 넣은 단어" width="1600" height="1000" loading="lazy" decoding="async" /><p>주민번호, 카드, API 키, 직접 넣은 단어</p></li>
+        <li><img src="/assets/screens/kasom-redact-ko-s4.webp" alt="기울어진 스캔을 6개 언어로 읽기" width="1600" height="1000" loading="lazy" decoding="async" /><p>기울어진 스캔을 6개 언어로 읽기</p></li>
+        <li><img src="/assets/screens/kasom-redact-ko-s5.webp" alt="한 번에 100개 파일까지" width="1600" height="1000" loading="lazy" decoding="async" /><p>한 번에 100개 파일까지</p></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="kr-foot site-footer">
+    <div class="kr-wrap">
+      <p class="kr-foot__privacy">파일을 열고, 가리고, 저장하는 일은 모두 이 브라우저 탭 안에서 끝납니다. 파일을 올리지 않고, 방문 분석을 하지 않으며, 쿠키나 브라우저 저장소에 아무것도 남기지 않습니다.</p>
+      <div class="kr-foot__series">
+        <h2>Kasom Mac 도구</h2>
+        <ul>
+          <li><a href="/kasom-compress/ko/"><b>Kasom Compress</b></a> <span>파일 선반·일괄 압축</span></li>
+          <li><a href="/kasom-compare/ko/"><b>Kasom Compare</b></a> <span>두 문서 비교</span></li>
+        </ul>
+      </div>
+      <nav class="lang-switch lang-switch--footer" aria-label="언어">
+        <a href="/kasom-redact/?lang=en" hreflang="en" lang="en" data-lang-choice="en">English</a>
+        <span class="is-active" aria-current="page">한국어</span>
+        <a href="/kasom-redact/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+        <a href="/kasom-redact/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+        <a href="/kasom-redact/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+        <a href="/kasom-redact/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+      </nav>
+      <p class="kr-foot__copy">© 2026 DevLuce Studio · <a href="/ko/">스튜디오 허브</a> · <a href="/kasom-redact/ko/privacy/">개인정보처리방침</a> · <a href="/kasom-redact/ko/support/">지원</a></p>
+    </div>
+  </footer>
+  <script type="application/json" id="kr-data">{"ui":{"drop":"PDF나 이미지를 여기에 놓으세요","dropActive":"놓으면 바로 엽니다","choose":"파일 선택","another":"다른 파일 열기","sampleButton":"샘플 계약서로 해 보기","sampleNote":"가짜 정보가 든 2쪽짜리 문서입니다","formats":"5쪽 이하 PDF, PNG, JPG, WebP · 최대 25 MB","opening":"여는 중…","finding":"이메일과 전화번호를 찾는 중… {n}/{total}쪽","editor":"편집 화면","tools":"쪽 도구","prev":"이전 쪽","next":"다음 쪽","undo":"실행 취소","redo":"실행 복귀","zoomIn":"확대","zoomOut":"축소","add":"칸 추가","deleteBox":"칸 없애기","deleted":"칸을 없앴습니다.","drawHint":"가릴 곳을 끌어서 표시하세요. 터치 화면에서는 두 손가락으로 화면을 움직입니다.","boxHelp":"화살표 키로 옮기고, Shift와 화살표 키로 크기를 바꾸고, Delete 키로 없앱니다.","pageName":"{total}쪽 중 {n}쪽","pageShort":"{n}쪽","boxName":"{page}쪽 {i}번 칸","suggestions":"찾은 후보","honest":"자동으로 찾은 것은 제안입니다. 저장하기 전에 빠진 것이 없는지 확인하세요.","pick":"가릴 항목에 체크하세요.","none":"찾은 후보가 없습니다. 쪽마다 살펴보고 가릴 곳을 끌어서 표시하세요.","email":"이메일","phone":"전화번호","boxesTitle":"가릴 칸","boxCount":"칸 {n}개","noBoxes":"아직 칸이 없습니다.","color":"가리는 모양","black":"검정","white":"흰색","leftOut":"메모, 링크, 입력칸에 쓴 내용은 여기에 보이지 않으며 새 파일에도 들어가지 않습니다.","readTitle":"글자 읽기 (OCR)","readHint":"스캔 문서와 사진에 쓰세요. 지금 보는 쪽을 읽고, 이메일과 전화번호가 있으면 제안합니다. 칸으로 가린 글자는 빼고 보여 줍니다.","readLang":"문서 언어","read":"이 쪽 읽기","readSize":"처음 한 번 이 사이트에서 약 {mb} MB를 불러옵니다.","readKorean":"한국어로 읽을 때는 영문자를 읽지 못합니다. 이메일 주소를 찾으려면 English로 한 번 더 읽어 주세요.","readLoading":"읽기 도구를 불러오는 중…","readDownload":"언어 파일을 불러오는 중… {mb} MB","reading":"{n}쪽 읽는 중… {percent}%","readDone":"다 읽었습니다. 새 후보 {n}개","readNone":"읽을 글자를 찾지 못했습니다. 문서 언어를 바꿔 보세요.","readFailed":"글자를 읽지 못했습니다. 다시 시도하세요.","readStopped":"멈췄습니다.","stop":"멈추기","readUnsupported":"이 브라우저에서는 글자 읽기를 쓸 수 없습니다. 브라우저를 업데이트한 뒤 다시 시도하세요.","readResult":"{n}쪽에서 읽은 글자","readWarn":"잘못 읽은 글자가 있을 수 있습니다.","copy":"텍스트 복사","copied":"복사했습니다.","copyFailed":"브라우저가 복사를 막았습니다. 글자를 선택해 두었으니 직접 복사하세요.","reviewButton":"쪽 확인하고 저장","reviewTitle":"저장하기 전에 모든 쪽을 확인하세요","reviewLead":"새 파일은 아래 모습 그대로 저장됩니다.","reviewEmpty":"가릴 칸이 하나도 없습니다. 이대로 저장하면 아무것도 가려지지 않습니다.","reviewOpen":"체크하지 않은 후보가 {n}개 있습니다. 새 파일에 그대로 보입니다.","back":"계속 편집","save":"새 파일 저장","making":"새 파일 만드는 중… {n}/{total}쪽","checking":"새 파일을 검사하는 중…","savedTitle":"새 파일을 저장했습니다","badgePdf":"새 파일에 복사할 수 있는 글자가 남아 있지 않습니다.","badgePng":"새 파일에는 그림만 있고 촬영 위치와 카메라 정보는 없습니다.","badgeScope":"가리지 않은 곳은 그대로 보입니다. 보내기 전에 새 파일을 열어 직접 확인하세요.","savedFile":"{name} · {mb} MB. 원래 파일 이름에는 개인정보가 있을 수 있어 쓰지 않습니다. 모든 쪽은 그림으로 바뀌었습니다.","again":"다시 내려받기","checkText":"파일을 저장하지 않았습니다. 새 파일에 복사할 수 있는 글자가 남아 있었습니다. 원본을 다시 열어 시도하세요.","checkOther":"파일을 저장하지 않았습니다. 새 파일에 남은 내용이 없는지 보는 검사를 통과하지 못했습니다. 원본을 다시 열어 시도하세요.","saveFailed":"파일을 만들지 못했습니다. 브라우저 메모리가 부족할 수 있습니다. 다른 탭을 닫고 다시 시도하세요.","errors":{"tooManyPages":"이 PDF는 {n}쪽입니다. 브라우저 도구에서는 5쪽까지 열 수 있습니다.","locked":"암호가 걸린 PDF입니다. 암호 없이 새로 저장한 뒤 그 파일을 열어 주세요.","damaged":"파일이 손상되어 열 수 없습니다. 보낸 사람에게 다시 받아 보세요.","fileType":"쓸 수 없는 파일 형식입니다. PDF, PNG, JPG, WebP 파일을 넣어 주세요.","tooLarge":"파일이 너무 큽니다. 25 MB 이하 파일이나 6,000만 화소 이하 이미지를 넣어 주세요.","oneFile":"파일은 한 번에 하나만 열 수 있습니다.","slow":"파일을 여는 데 너무 오래 걸려 멈췄습니다. 더 단순한 파일로 시도하세요.","load":"도구의 일부를 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 시도하세요."}},"sample":"/kasom-redact/assets/samples/ko.pdf","readMb":{"eng":6,"kor":5,"jpn":5,"spa":6,"deu":5,"chi_tra":5}}</script>
+  <script type="module" src="/kasom-redact/assets/app.js"></script>
+</body>
+</html>

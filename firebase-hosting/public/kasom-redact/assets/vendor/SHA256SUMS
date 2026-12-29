@@ -1,0 +1,10 @@
+c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08  tesseract.js-core-7.0.0/LICENSE
+e48e2f02ddae3716c8dd24bf41cd290d4efa96892d689cdc4013c2545d63f469  tesseract.js-core-7.0.0/tesseract-core-simd-lstm.js
+34e8d50cac216427d86bf397d610fdd9f49492539bbcdfbfccc4eda20c810bea  tesseract.js-core-7.0.0/tesseract-core-simd-lstm.wasm
+c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08  tesseract.js-data-1.0.0/LICENSE
+11fe2610dab05d8a880d02f193ce70203f4c4bbe061b987d5529a2c038a22743  tesseract.js-data-1.0.0/chi_tra.traineddata.gz
+306c4280d0cbed46fbff727486bd43b92730181bae80f56941a091f363bdf28b  tesseract.js-data-1.0.0/deu.traineddata.gz
+45b4cb346724ac1774f1c36f42f182b887bcdb28ebe63e6fff90ac41f3fcff91  tesseract.js-data-1.0.0/eng.traineddata.gz
+2b63ebfbf1484de4a08ce53b29ef98a1c17658a93cbd38acb665d7d316d0be88  tesseract.js-data-1.0.0/jpn.traineddata.gz
+78c21276ab14c9bb734d83be1055d9fe5469a4e7e977c51ad385be5737e61126  tesseract.js-data-1.0.0/kor.traineddata.gz
+40be52f97b5d4eb7460073dc1f94cd546b27150333c0bf854ed7e7132db6bceb  tesseract.js-data-1.0.0/spa.traineddata.gz

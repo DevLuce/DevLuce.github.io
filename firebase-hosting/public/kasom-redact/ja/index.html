@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'" />
+  <title>PDF墨消し・OCRをブラウザで — Kasom Redact</title>
+  <meta name="description" content="PDFや画像の隠したい所を指定し、メールと電話番号の候補を確認し、スキャンの文字を読み取れます。ファイルはブラウザの外に出ません。" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#161719" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://devluce-studio.web.app/kasom-redact/ja/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/kasom-redact/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/kasom-redact/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/kasom-redact/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/kasom-redact/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/kasom-redact/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/kasom-redact/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/kasom-redact/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/kasom-redact-192.png" />
+  <link rel="apple-touch-icon" sizes="512x512" href="/assets/icons/kasom-redact.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="PDF墨消し・OCRをブラウザで — Kasom Redact" />
+  <meta property="og:description" content="PDFや画像の隠したい所を指定し、メールと電話番号の候補を確認し、スキャンの文字を読み取れます。ファイルはブラウザの外に出ません。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/kasom-redact/ja/" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/og/og-studio-en-v3.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PDF墨消し・OCRをブラウザで — Kasom Redact" />
+  <meta name="twitter:description" content="PDFや画像の隠したい所を指定し、メールと電話番号の候補を確認し、スキャンの文字を読み取れます。ファイルはブラウザの外に出ません。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/og/og-studio-en-v3.png" />
+  <link rel="stylesheet" href="/studio-shared.css" />
+  <link rel="stylesheet" href="/kasom-redact/assets/kasom-redact.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://devluce-studio.web.app/#organization","name":"DevLuce Studio","url":"https://devluce-studio.web.app/","logo":"https://devluce-studio.web.app/icon-512.png"},{"@type":"SoftwareApplication","@id":"https://devluce-studio.web.app/kasom-redact/#app","name":"Kasom Redact","alternateName":"Kasom Redact: PDF墨消し・OCR","operatingSystem":"macOS 14.0+","applicationCategory":"BusinessApplication","url":"https://devluce-studio.web.app/kasom-redact/ja/","image":"https://devluce-studio.web.app/assets/icons/kasom-redact.png","inLanguage":["en","ko","ja","es","de","zh-Hant"],"publisher":{"@id":"https://devluce-studio.web.app/#organization"},"description":"Kasom Redactは、PDF、スキャン、画像から個人情報の候補を見つけ、確認した項目だけを消すmacOSアプリです。保存後は、文字、ファイル情報、メモ、元の画像が残っていないか検査します。スキャンを6言語で読み取り、検索できるPDFにすることもできます。作業はすべてMacの中で完了します。"},{"@type":"WebApplication","@id":"https://devluce-studio.web.app/kasom-redact/#webtool","name":"ブラウザで使うPDF墨消し・OCR","url":"https://devluce-studio.web.app/kasom-redact/ja/","description":"PDFや画像の隠したい所を指定し、メールと電話番号の候補を確認し、スキャンの文字を読み取れます。ファイルはブラウザの外に出ません。","applicationCategory":"BusinessApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript and HTML5 Canvas","inLanguage":["en","ko","ja","es","de","zh-Hant"],"publisher":{"@id":"https://devluce-studio.web.app/#organization"},"featureList":["PDF 1つ（5ページまで）または画像1枚に対応。隠す所を自分で指定し、メールと電話番号の候補を確認して、1ページの文字を読み取れます。","新しいファイルに、コピーできる文字は残っていません。","ファイルはブラウザの外に出ません"]}]}</script>
+</head>
+<body class="kr">
+  <a class="kr-skip" href="#tool">ツールへ移動</a>
+  <header class="kr-top">
+    <div class="kr-wrap kr-top__row">
+      <a class="kr-word" href="/kasom-redact/ja/">Kasom <b>Redact</b></a>
+      <p class="kr-badge"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.5 13.5 4v4c0 3.2-2.3 5.6-5.5 6.5C4.8 13.6 2.5 11.2 2.5 8V4z"/><path d="m5.6 8 1.7 1.7 3.2-3.4"/></svg><span>ファイルはブラウザの外に出ません</span></p>
+      <details class="kr-lang">
+        <summary aria-label="言語: 日本語">日本語</summary>
+        <nav aria-label="言語">
+          <a href="/kasom-redact/?lang=en" hreflang="en" lang="en">English</a>
+          <a href="/kasom-redact/ko/" hreflang="ko" lang="ko">한국어</a>
+          <span aria-current="page">日本語</span>
+          <a href="/kasom-redact/es/" hreflang="es" lang="es">Español</a>
+          <a href="/kasom-redact/de/" hreflang="de" lang="de">Deutsch</a>
+          <a href="/kasom-redact/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main class="kr-wrap" id="main">
+    <div class="kr-intro">
+      <h1>送る前に、個人情報を消す</h1>
+      <p>PDFや画像を入れて候補を確認し、新しいファイルとして保存します。</p>
+    </div>
+    <noscript><p class="kr-note">ファイルをブラウザ内で処理するため、JavaScriptが必要です。</p></noscript>
+
+    <div id="workbench-tool"></div>
+    <div class="kr-tool" id="tool" role="region" aria-label="ブラウザで使うPDF墨消し・OCR" tabindex="-1">
+      <input type="file" id="file" accept=".pdf,.png,.jpg,.jpeg,.webp,application/pdf,image/png,image/jpeg,image/webp" hidden />
+      <div class="kr-start" id="start">
+        <div class="kr-drop-area">
+          <svg viewBox="0 0 48 60" width="48" height="60" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h27l13 13v41H4z"/><path d="M31 3v13h13"/><path d="M12 27h24M12 47h14"/><path d="M12 37h24" stroke-width="7"/></svg>
+          <h2>PDFや画像をここにドロップ</h2>
+          <div class="kr-row">
+            <button class="kr-btn kr-btn--main" type="button" data-choose aria-describedby="formats">ファイルを選択</button>
+            <button class="kr-btn" type="button" data-sample aria-describedby="sample-note">サンプル契約書で試す</button>
+          </div>
+          <p class="kr-small" id="formats">5ページまでのPDF、PNG、JPG、WebP・25 MBまで</p>
+          <p class="kr-small" id="sample-note">サンプル契約書で試す: 架空の情報が入った2ページの書類です</p>
+        </div>
+      </div>
+      <p class="kr-status" id="status" role="status"></p>
+      <p class="kr-error" id="error" role="alert"></p>
+
+      <div class="kr-editor" id="editor" role="group" aria-label="編集画面" tabindex="-1" hidden>
+        <div class="kr-bar" role="group" aria-label="ページのツール">
+          <div class="kr-bar__group kr-pager" id="pager"><button class="kr-btn kr-btn--icon" type="button" id="prev" aria-label="前のページ" title="前のページ"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button><span id="page-no" role="status"></span><button class="kr-btn kr-btn--icon" type="button" id="next" aria-label="次のページ" title="次のページ"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button></div>
+          <div class="kr-bar__group"><button class="kr-btn kr-btn--icon" type="button" id="undo" aria-label="取り消す" title="取り消す"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 3 2.5 6l3 3"/><path d="M2.5 6H10a3.5 3.5 0 0 1 0 7H6"/></svg></button><button class="kr-btn kr-btn--icon" type="button" id="redo" aria-label="やり直す" title="やり直す"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10.5 3 3 3-3 3"/><path d="M13.5 6H6a3.5 3.5 0 0 0 0 7h4"/></svg></button></div>
+          <div class="kr-bar__group"><button class="kr-btn kr-btn--icon" type="button" id="zoom-out" aria-label="縮小" title="縮小"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10"/></svg></button><button class="kr-btn kr-btn--icon" type="button" id="zoom-in" aria-label="拡大" title="拡大"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg></button></div>
+          <div class="kr-bar__group">
+            <button class="kr-btn kr-btn--small" type="button" id="add">枠を追加</button>
+            <button class="kr-btn kr-btn--small" type="button" id="delete">枠を削除</button>
+          </div>
+          <div class="kr-bar__group kr-bar__end"><button class="kr-btn kr-btn--small" type="button" data-choose>別のファイルを開く</button></div>
+        </div>
+        <section class="kr-saved" id="saved" tabindex="-1" aria-labelledby="saved-title" hidden>
+          <h2 id="saved-title">新しいファイルを保存しました</h2>
+          <p class="kr-saved__badge" id="badge"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.5 13.5 4v4c0 3.2-2.3 5.6-5.5 6.5C4.8 13.6 2.5 11.2 2.5 8V4z"/><path d="m5.6 8 1.7 1.7 3.2-3.4"/></svg><span id="badge-text"></span></p>
+          <p>隠さなかった所はそのまま見えます。送る前に新しいファイルを開き、ご自分で確認してください。</p>
+          <p class="kr-small" id="saved-file"></p>
+          <a class="kr-btn kr-btn--small" id="again">もう一度ダウンロード</a>
+        </section>
+        <p class="kr-note" id="left-out" hidden>メモ、リンク、入力欄に書いた内容はここには表示されず、新しいファイルにも入りません。</p>
+        <div class="kr-desk">
+          <div class="kr-view" id="view">
+            <div class="kr-sheet" id="sheet"><div id="page"></div><div class="kr-layer" id="layer"></div></div>
+            <p class="kr-hint">隠したい所をドラッグしてください。タッチ画面では、2本指で画面を動かせます。</p>
+            <p class="kr-sr" id="box-help">矢印キーで移動、Shiftと矢印キーでサイズ変更、Deleteキーで削除します。</p>
+            <p class="kr-sr" id="announce" role="status"></p>
+          </div>
+          <div class="kr-side">
+            <section aria-labelledby="finds-title">
+              <h2 id="finds-title">見つかった候補</h2>
+              <p class="kr-small">自動で見つけた候補です。保存する前に、漏れがないか確認してください。 隠す項目にチェックを入れてください。</p>
+              <p class="kr-small" id="none" hidden>候補は見つかりませんでした。各ページを確認し、隠したい所をドラッグしてください。</p>
+              <ul id="finds"></ul>
+            </section>
+            <section aria-labelledby="boxes-title">
+              <h2 id="boxes-title">隠す枠</h2>
+              <p class="kr-small" id="box-count" role="status"></p>
+              <p class="kr-small" id="no-boxes">まだ枠がありません。</p>
+              <ul id="boxes"></ul>
+              <fieldset class="kr-radios">
+                <legend>隠し方</legend>
+                <label class="kr-radio"><input type="radio" name="color" value="black" checked autocomplete="off" />黒</label>
+                <label class="kr-radio"><input type="radio" name="color" value="white" autocomplete="off" />白</label>
+              </fieldset>
+            </section>
+            <section aria-labelledby="read-heading">
+              <h2 id="read-heading">文字の読み取り (OCR)</h2>
+              <p class="kr-small">スキャンや写真に使えます。表示中のページを読み取り、メールと電話番号があれば候補に加えます。枠で隠した文字は除いて表示します。</p>
+              <label class="kr-field">書類の言語
+                <select id="read-lang" autocomplete="off"><option value="eng" lang="en">English</option><option value="kor" lang="ko">한국어</option><option value="jpn" lang="ja" selected>日本語</option><option value="spa" lang="es">Español</option><option value="deu" lang="de">Deutsch</option><option value="chi_tra" lang="zh-Hant">繁體中文</option></select>
+              </label>
+              <p class="kr-small" id="read-size"></p>
+              <p class="kr-small" id="read-korean" hidden>韓国語の読み取りでは英字を読み取れません。メールアドレスを探すには、Englishでもう一度読み取ってください。</p>
+              <div class="kr-row">
+                <button class="kr-btn kr-btn--small" type="button" id="read">このページを読み取る</button>
+                <button class="kr-btn kr-btn--small" type="button" id="read-stop" hidden>停止</button>
+              </div>
+              <p class="kr-small" id="read-status" role="status"></p>
+              <div class="kr-field" id="read-out" hidden>
+                <label for="read-text" id="read-title"></label>
+                <textarea class="kr-read-text" id="read-text" readonly spellcheck="false" autocomplete="off" aria-describedby="read-warn"></textarea>
+                <p class="kr-small" id="read-warn">読み違いがあるかもしれません。</p>
+                <div class="kr-row"><button class="kr-btn kr-btn--small" type="button" id="copy">テキストをコピー</button></div>
+              </div>
+            </section>
+            <section class="kr-savebar"><button class="kr-btn kr-btn--main" type="button" id="review-button">ページを確認して保存</button></section>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <dialog class="kr-review" id="review" aria-labelledby="review-title">
+      <div class="kr-review__box">
+        <div class="kr-review__head">
+          <h2 id="review-title">保存する前に、すべてのページを確認してください</h2>
+          <p class="kr-small">新しいファイルは、この見た目のまま保存されます。 自動で見つけた候補です。保存する前に、漏れがないか確認してください。</p>
+          <p class="kr-warn" id="review-empty" hidden>枠が1つもありません。このまま保存すると、何も隠れません。</p>
+          <p class="kr-warn" id="review-open" hidden></p>
+        </div>
+        <div class="kr-review__body" id="review-body" tabindex="0" role="region" aria-labelledby="review-title"><div id="review-pages"></div></div>
+        <div class="kr-review__foot">
+          <p class="kr-status" id="review-status" role="status"></p>
+          <p class="kr-error" id="review-error" role="alert"></p>
+          <div class="kr-row">
+            <button class="kr-btn" type="button" id="review-back">編集を続ける</button>
+            <button class="kr-btn kr-btn--main" type="button" id="save">新しいファイルを保存</button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <section class="kr-part" aria-labelledby="scope">
+      <h2 id="scope">ブラウザツールとMacアプリ</h2>
+      <div class="kr-scope">
+        <div><h3>ブラウザでは</h3><p>PDF 1つ（5ページまで）または画像1枚に対応。隠す所を自分で指定し、メールと電話番号の候補を確認して、1ページの文字を読み取れます。</p></div>
+        <div><h3>Macアプリでは</h3><p>長い書類や、フォルダ内の100ファイルまでをまとめて処理。より多くの種類の個人情報と、混在するスキャンページも探し、保存後に残りがないか検査します。検索できるPDFの保存や、Kasom Compressへのワンクリック送信にも対応します。</p></div>
+      </div>
+    </section>
+
+    <section class="kr-part kr-about" aria-labelledby="about">
+      <img src="/assets/icons/kasom-redact-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+      <div>
+        <h2 id="about">Macアプリについて</h2>
+        <p>Kasom Redactは、PDF、スキャン、画像から個人情報の候補を見つけ、確認した項目だけを消すmacOSアプリです。保存後は、文字、ファイル情報、メモ、元の画像が残っていないか検査します。スキャンを6言語で読み取り、検索できるPDFにすることもできます。作業はすべてMacの中で完了します。</p>
+        <p><span class="kr-soon">Macアプリを準備中</span></p>
+      </div>
+    </section>
+
+    <section class="kr-part" aria-labelledby="gallery">
+      <h2 id="gallery">Macアプリの画面</h2>
+      <p class="kr-small">日本語で表示したアプリの画面です。</p>
+      <ul class="kr-shots">
+        <li><img src="/assets/screens/kasom-redact-ja-s1.webp" alt="候補の提案と選択、保存後の検査" width="1600" height="1000" loading="lazy" decoding="async" /><p>候補の提案と選択、保存後の検査</p></li>
+        <li><img src="/assets/screens/kasom-redact-ja-s2.webp" alt="隠さないページは文字そのまま" width="1600" height="1000" loading="lazy" decoding="async" /><p>隠さないページは文字そのまま</p></li>
+        <li><img src="/assets/screens/kasom-redact-ja-s3.webp" alt="マイナンバー、カード、APIキー、自分で入れた言葉" width="1600" height="1000" loading="lazy" decoding="async" /><p>マイナンバー、カード、APIキー、自分で入れた言葉</p></li>
+        <li><img src="/assets/screens/kasom-redact-ja-s4.webp" alt="傾いたスキャンを6言語で読み取り" width="1600" height="1000" loading="lazy" decoding="async" /><p>傾いたスキャンを6言語で読み取り</p></li>
+        <li><img src="/assets/screens/kasom-redact-ja-s5.webp" alt="一度に100ファイルまで" width="1600" height="1000" loading="lazy" decoding="async" /><p>一度に100ファイルまで</p></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="kr-foot site-footer">
+    <div class="kr-wrap">
+      <p class="kr-foot__privacy">ファイルを開く、隠す、保存する作業は、すべてこのブラウザのタブの中で完了します。ファイルは送信せず、アクセス解析も行いません。Cookieやブラウザの保存領域にも何も残しません。</p>
+      <div class="kr-foot__series">
+        <h2>Kasom Macツール</h2>
+        <ul>
+          <li><a href="/kasom-compress/ja/"><b>Kasom Compress</b></a> <span>ファイルシェルフ・一括圧縮</span></li>
+          <li><a href="/kasom-compare/ja/"><b>Kasom Compare</b></a> <span>2つの文書を比較</span></li>
+        </ul>
+      </div>
+      <nav class="lang-switch lang-switch--footer" aria-label="言語">
+        <a href="/kasom-redact/?lang=en" hreflang="en" lang="en" data-lang-choice="en">English</a>
+        <a href="/kasom-redact/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+        <span class="is-active" aria-current="page">日本語</span>
+        <a href="/kasom-redact/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+        <a href="/kasom-redact/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+        <a href="/kasom-redact/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+      </nav>
+      <p class="kr-foot__copy">© 2026 DevLuce Studio · <a href="/ja/">スタジオトップ</a> · <a href="/kasom-redact/privacy/?lang=en" hreflang="en">プライバシー（英語）</a> · <a href="/kasom-redact/support/?lang=en" hreflang="en">サポート（英語）</a></p>
+    </div>
+  </footer>
+  <script type="application/json" id="kr-data">{"ui":{"drop":"PDFや画像をここにドロップ","dropActive":"ドロップして開く","choose":"ファイルを選択","another":"別のファイルを開く","sampleButton":"サンプル契約書で試す","sampleNote":"架空の情報が入った2ページの書類です","formats":"5ページまでのPDF、PNG、JPG、WebP・25 MBまで","opening":"開いています…","finding":"メールと電話番号を探しています… {n}/{total}ページ","editor":"編集画面","tools":"ページのツール","prev":"前のページ","next":"次のページ","undo":"取り消す","redo":"やり直す","zoomIn":"拡大","zoomOut":"縮小","add":"枠を追加","deleteBox":"枠を削除","deleted":"枠を削除しました。","drawHint":"隠したい所をドラッグしてください。タッチ画面では、2本指で画面を動かせます。","boxHelp":"矢印キーで移動、Shiftと矢印キーでサイズ変更、Deleteキーで削除します。","pageName":"{total}ページ中{n}ページ目","pageShort":"{n}ページ","boxName":"{page}ページの枠{i}","suggestions":"見つかった候補","honest":"自動で見つけた候補です。保存する前に、漏れがないか確認してください。","pick":"隠す項目にチェックを入れてください。","none":"候補は見つかりませんでした。各ページを確認し、隠したい所をドラッグしてください。","email":"メール","phone":"電話番号","boxesTitle":"隠す枠","boxCount":"枠 {n}個","noBoxes":"まだ枠がありません。","color":"隠し方","black":"黒","white":"白","leftOut":"メモ、リンク、入力欄に書いた内容はここには表示されず、新しいファイルにも入りません。","readTitle":"文字の読み取り (OCR)","readHint":"スキャンや写真に使えます。表示中のページを読み取り、メールと電話番号があれば候補に加えます。枠で隠した文字は除いて表示します。","readLang":"書類の言語","read":"このページを読み取る","readSize":"初回のみ、このサイトから約{mb} MBを読み込みます。","readKorean":"韓国語の読み取りでは英字を読み取れません。メールアドレスを探すには、Englishでもう一度読み取ってください。","readLoading":"読み取りツールを読み込み中…","readDownload":"言語ファイルを読み込み中… {mb} MB","reading":"{n}ページを読み取り中… {percent}%","readDone":"読み取りました。新しい候補 {n}件","readNone":"文字が見つかりませんでした。書類の言語を変えてみてください。","readFailed":"文字を読み取れませんでした。もう一度お試しください。","readStopped":"停止しました。","stop":"停止","readUnsupported":"このブラウザでは文字の読み取りを使えません。ブラウザを更新してからお試しください。","readResult":"{n}ページの文字","readWarn":"読み違いがあるかもしれません。","copy":"テキストをコピー","copied":"コピーしました。","copyFailed":"ブラウザがコピーを許可しませんでした。文字を選択してあるので、ご自分でコピーしてください。","reviewButton":"ページを確認して保存","reviewTitle":"保存する前に、すべてのページを確認してください","reviewLead":"新しいファイルは、この見た目のまま保存されます。","reviewEmpty":"枠が1つもありません。このまま保存すると、何も隠れません。","reviewOpen":"チェックしていない候補が{n}件あります。新しいファイルにそのまま表示されます。","back":"編集を続ける","save":"新しいファイルを保存","making":"新しいファイルを作成中… {n}/{total}ページ","checking":"新しいファイルを検査中…","savedTitle":"新しいファイルを保存しました","badgePdf":"新しいファイルに、コピーできる文字は残っていません。","badgePng":"新しいファイルは画像だけで、撮影場所やカメラの情報はありません。","badgeScope":"隠さなかった所はそのまま見えます。送る前に新しいファイルを開き、ご自分で確認してください。","savedFile":"{name}・{mb} MB。元のファイル名には個人情報が含まれることがあるため、使いません。すべてのページは画像になりました。","again":"もう一度ダウンロード","checkText":"ファイルを保存しませんでした。コピーできる文字が残っていました。元のファイルを開き直して、もう一度お試しください。","checkOther":"ファイルを保存しませんでした。残っている内容がないかの検査に通りませんでした。元のファイルを開き直して、もう一度お試しください。","saveFailed":"ファイルを作成できませんでした。ブラウザのメモリが足りない可能性があります。ほかのタブを閉じてお試しください。","errors":{"tooManyPages":"このPDFは{n}ページあります。ブラウザツールで開けるのは5ページまでです。","locked":"パスワード付きのPDFです。パスワードなしのコピーを保存して、そのファイルを開いてください。","damaged":"ファイルが壊れていて開けません。もう一度送ってもらってください。","fileType":"対応していない形式です。PDF、PNG、JPG、WebPのファイルを使ってください。","tooLarge":"ファイルが大きすぎます。25 MBまでのファイル、または6,000万画素までの画像を使ってください。","oneFile":"一度に開けるファイルは1つです。","slow":"開くのに時間がかかりすぎたため中止しました。もっと単純なファイルでお試しください。","load":"ツールの一部を読み込めませんでした。接続を確認して、もう一度お試しください。"}},"sample":"/kasom-redact/assets/samples/ja.pdf","readMb":{"eng":6,"kor":5,"jpn":5,"spa":6,"deu":5,"chi_tra":5}}</script>
+  <script type="module" src="/kasom-redact/assets/app.js"></script>
+</body>
+</html>

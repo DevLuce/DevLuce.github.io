@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'" />
+  <title>PDF 遮蔽文字與 OCR 文字辨識 — Kasom Redact</title>
+  <meta name="description" content="在 PDF 或圖片上標出要遮蓋的地方，確認電子郵件和電話的建議，並辨識掃描文字。檔案只留在你的瀏覽器中。" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#161719" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://devluce-studio.web.app/kasom-redact/zh-hant/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/kasom-redact/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/kasom-redact/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/kasom-redact/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/kasom-redact/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/kasom-redact/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/kasom-redact/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/kasom-redact/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/kasom-redact-192.png" />
+  <link rel="apple-touch-icon" sizes="512x512" href="/assets/icons/kasom-redact.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="PDF 遮蔽文字與 OCR 文字辨識 — Kasom Redact" />
+  <meta property="og:description" content="在 PDF 或圖片上標出要遮蓋的地方，確認電子郵件和電話的建議，並辨識掃描文字。檔案只留在你的瀏覽器中。" />
+  <meta property="og:url" content="https://devluce-studio.web.app/kasom-redact/zh-hant/" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/og/og-studio-en-v3.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PDF 遮蔽文字與 OCR 文字辨識 — Kasom Redact" />
+  <meta name="twitter:description" content="在 PDF 或圖片上標出要遮蓋的地方，確認電子郵件和電話的建議，並辨識掃描文字。檔案只留在你的瀏覽器中。" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/og/og-studio-en-v3.png" />
+  <link rel="stylesheet" href="/studio-shared.css" />
+  <link rel="stylesheet" href="/kasom-redact/assets/kasom-redact.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://devluce-studio.web.app/#organization","name":"DevLuce Studio","url":"https://devluce-studio.web.app/","logo":"https://devluce-studio.web.app/icon-512.png"},{"@type":"SoftwareApplication","@id":"https://devluce-studio.web.app/kasom-redact/#app","name":"Kasom Redact","alternateName":"Kasom Redact：PDF 遮蔽與 OCR","operatingSystem":"macOS 14.0+","applicationCategory":"BusinessApplication","url":"https://devluce-studio.web.app/kasom-redact/zh-hant/","image":"https://devluce-studio.web.app/assets/icons/kasom-redact.png","inLanguage":["en","ko","ja","es","de","zh-Hant"],"publisher":{"@id":"https://devluce-studio.web.app/#organization"},"description":"Kasom Redact 是一款 macOS App，可在 PDF、掃描檔和圖片中找出可能的個人資料，只清除你確認的項目，並在儲存後檢查文字、檔案資訊、註解和原圖是否殘留。也能以 6 種語言辨識掃描檔，轉成可搜尋的 PDF。所有工作都在 Mac 上完成。"},{"@type":"WebApplication","@id":"https://devluce-studio.web.app/kasom-redact/#webtool","name":"瀏覽器 PDF 遮蔽與 OCR","url":"https://devluce-studio.web.app/kasom-redact/zh-hant/","description":"在 PDF 或圖片上標出要遮蓋的地方，確認電子郵件和電話的建議，並辨識掃描文字。檔案只留在你的瀏覽器中。","applicationCategory":"BusinessApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript and HTML5 Canvas","inLanguage":["en","ko","ja","es","de","zh-Hant"],"publisher":{"@id":"https://devluce-studio.web.app/#organization"},"featureList":["可處理一個 PDF（最多 5 頁）或一張圖片。手動標出要遮蓋的地方，確認電子郵件和電話的建議，並辨識一頁文字。","新檔案中沒有可以拷貝的文字。","檔案只留在你的瀏覽器中"]}]}</script>
+</head>
+<body class="kr">
+  <a class="kr-skip" href="#tool">跳到工具</a>
+  <header class="kr-top">
+    <div class="kr-wrap kr-top__row">
+      <a class="kr-word" href="/kasom-redact/zh-hant/">Kasom <b>Redact</b></a>
+      <p class="kr-badge"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.5 13.5 4v4c0 3.2-2.3 5.6-5.5 6.5C4.8 13.6 2.5 11.2 2.5 8V4z"/><path d="m5.6 8 1.7 1.7 3.2-3.4"/></svg><span>檔案只留在你的瀏覽器中</span></p>
+      <details class="kr-lang">
+        <summary aria-label="語言: 繁體中文">繁體中文</summary>
+        <nav aria-label="語言">
+          <a href="/kasom-redact/?lang=en" hreflang="en" lang="en">English</a>
+          <a href="/kasom-redact/ko/" hreflang="ko" lang="ko">한국어</a>
+          <a href="/kasom-redact/ja/" hreflang="ja" lang="ja">日本語</a>
+          <a href="/kasom-redact/es/" hreflang="es" lang="es">Español</a>
+          <a href="/kasom-redact/de/" hreflang="de" lang="de">Deutsch</a>
+          <span aria-current="page">繁體中文</span>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main class="kr-wrap" id="main">
+    <div class="kr-intro">
+      <h1>分享之前，先清除個人資料</h1>
+      <p>放入 PDF 或圖片，確認建議項目，再儲存為新檔案。</p>
+    </div>
+    <noscript><p class="kr-note">檔案在瀏覽器中處理，因此需要 JavaScript。</p></noscript>
+
+    <div id="workbench-tool"></div>
+    <div class="kr-tool" id="tool" role="region" aria-label="瀏覽器 PDF 遮蔽與 OCR" tabindex="-1">
+      <input type="file" id="file" accept=".pdf,.png,.jpg,.jpeg,.webp,application/pdf,image/png,image/jpeg,image/webp" hidden />
+      <div class="kr-start" id="start">
+        <div class="kr-drop-area">
+          <svg viewBox="0 0 48 60" width="48" height="60" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h27l13 13v41H4z"/><path d="M31 3v13h13"/><path d="M12 27h24M12 47h14"/><path d="M12 37h24" stroke-width="7"/></svg>
+          <h2>將 PDF 或圖片拖到這裡</h2>
+          <div class="kr-row">
+            <button class="kr-btn kr-btn--main" type="button" data-choose aria-describedby="formats">選擇檔案</button>
+            <button class="kr-btn" type="button" data-sample aria-describedby="sample-note">用範例合約試試</button>
+          </div>
+          <p class="kr-small" id="formats">5 頁以內的 PDF、PNG、JPG、WebP・最大 25 MB</p>
+          <p class="kr-small" id="sample-note">用範例合約試試: 共 2 頁，內容都是虛構資料</p>
+        </div>
+      </div>
+      <p class="kr-status" id="status" role="status"></p>
+      <p class="kr-error" id="error" role="alert"></p>
+
+      <div class="kr-editor" id="editor" role="group" aria-label="編輯畫面" tabindex="-1" hidden>
+        <div class="kr-bar" role="group" aria-label="頁面工具">
+          <div class="kr-bar__group kr-pager" id="pager"><button class="kr-btn kr-btn--icon" type="button" id="prev" aria-label="上一頁" title="上一頁"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button><span id="page-no" role="status"></span><button class="kr-btn kr-btn--icon" type="button" id="next" aria-label="下一頁" title="下一頁"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button></div>
+          <div class="kr-bar__group"><button class="kr-btn kr-btn--icon" type="button" id="undo" aria-label="還原" title="還原"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 3 2.5 6l3 3"/><path d="M2.5 6H10a3.5 3.5 0 0 1 0 7H6"/></svg></button><button class="kr-btn kr-btn--icon" type="button" id="redo" aria-label="重做" title="重做"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10.5 3 3 3-3 3"/><path d="M13.5 6H6a3.5 3.5 0 0 0 0 7h4"/></svg></button></div>
+          <div class="kr-bar__group"><button class="kr-btn kr-btn--icon" type="button" id="zoom-out" aria-label="縮小" title="縮小"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10"/></svg></button><button class="kr-btn kr-btn--icon" type="button" id="zoom-in" aria-label="放大" title="放大"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg></button></div>
+          <div class="kr-bar__group">
+            <button class="kr-btn kr-btn--small" type="button" id="add">加入遮蓋框</button>
+            <button class="kr-btn kr-btn--small" type="button" id="delete">刪除遮蓋框</button>
+          </div>
+          <div class="kr-bar__group kr-bar__end"><button class="kr-btn kr-btn--small" type="button" data-choose>打開其他檔案</button></div>
+        </div>
+        <section class="kr-saved" id="saved" tabindex="-1" aria-labelledby="saved-title" hidden>
+          <h2 id="saved-title">已儲存新檔案</h2>
+          <p class="kr-saved__badge" id="badge"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.5 13.5 4v4c0 3.2-2.3 5.6-5.5 6.5C4.8 13.6 2.5 11.2 2.5 8V4z"/><path d="m5.6 8 1.7 1.7 3.2-3.4"/></svg><span id="badge-text"></span></p>
+          <p>沒有遮蓋的地方仍然看得到。分享前，請打開新檔案自行檢查。</p>
+          <p class="kr-small" id="saved-file"></p>
+          <a class="kr-btn kr-btn--small" id="again">重新下載</a>
+        </section>
+        <p class="kr-note" id="left-out" hidden>註解、連結和表單中填寫的內容不會顯示在這裡，也不會放進新檔案。</p>
+        <div class="kr-desk">
+          <div class="kr-view" id="view">
+            <div class="kr-sheet" id="sheet"><div id="page"></div><div class="kr-layer" id="layer"></div></div>
+            <p class="kr-hint">拖曳選取要遮蓋的地方。在觸控螢幕上，可用兩指移動頁面。</p>
+            <p class="kr-sr" id="box-help">方向鍵可移動，Shift 加方向鍵可調整大小，Delete 鍵可刪除。</p>
+            <p class="kr-sr" id="announce" role="status"></p>
+          </div>
+          <div class="kr-side">
+            <section aria-labelledby="finds-title">
+              <h2 id="finds-title">找到的項目</h2>
+              <p class="kr-small">自動找到的只是建議。儲存前請確認有沒有遺漏。 勾選要遮蓋的項目。</p>
+              <p class="kr-small" id="none" hidden>沒有找到項目。請逐頁檢查，並拖曳選取要遮蓋的地方。</p>
+              <ul id="finds"></ul>
+            </section>
+            <section aria-labelledby="boxes-title">
+              <h2 id="boxes-title">遮蓋框</h2>
+              <p class="kr-small" id="box-count" role="status"></p>
+              <p class="kr-small" id="no-boxes">還沒有遮蓋框。</p>
+              <ul id="boxes"></ul>
+              <fieldset class="kr-radios">
+                <legend>遮蓋方式</legend>
+                <label class="kr-radio"><input type="radio" name="color" value="black" checked autocomplete="off" />黑色</label>
+                <label class="kr-radio"><input type="radio" name="color" value="white" autocomplete="off" />白色</label>
+              </fieldset>
+            </section>
+            <section aria-labelledby="read-heading">
+              <h2 id="read-heading">辨識文字 (OCR)</h2>
+              <p class="kr-small">適用於掃描檔和照片。會辨識目前的頁面，並建議其中的電子郵件和電話。遮蓋框下的文字不會列出。</p>
+              <label class="kr-field">文件語言
+                <select id="read-lang" autocomplete="off"><option value="eng" lang="en">English</option><option value="kor" lang="ko">한국어</option><option value="jpn" lang="ja">日本語</option><option value="spa" lang="es">Español</option><option value="deu" lang="de">Deutsch</option><option value="chi_tra" lang="zh-Hant" selected>繁體中文</option></select>
+              </label>
+              <p class="kr-small" id="read-size"></p>
+              <p class="kr-small" id="read-korean" hidden>以韓文辨識時無法讀取英文字母。如要尋找電子郵件，請再用 English 辨識一次。</p>
+              <div class="kr-row">
+                <button class="kr-btn kr-btn--small" type="button" id="read">辨識這一頁</button>
+                <button class="kr-btn kr-btn--small" type="button" id="read-stop" hidden>停止</button>
+              </div>
+              <p class="kr-small" id="read-status" role="status"></p>
+              <div class="kr-field" id="read-out" hidden>
+                <label for="read-text" id="read-title"></label>
+                <textarea class="kr-read-text" id="read-text" readonly spellcheck="false" autocomplete="off" aria-describedby="read-warn"></textarea>
+                <p class="kr-small" id="read-warn">可能有辨識錯誤。</p>
+                <div class="kr-row"><button class="kr-btn kr-btn--small" type="button" id="copy">拷貝文字</button></div>
+              </div>
+            </section>
+            <section class="kr-savebar"><button class="kr-btn kr-btn--main" type="button" id="review-button">檢查頁面並儲存</button></section>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <dialog class="kr-review" id="review" aria-labelledby="review-title">
+      <div class="kr-review__box">
+        <div class="kr-review__head">
+          <h2 id="review-title">儲存前請檢查每一頁</h2>
+          <p class="kr-small">新檔案會以下面的樣子儲存。 自動找到的只是建議。儲存前請確認有沒有遺漏。</p>
+          <p class="kr-warn" id="review-empty" hidden>目前沒有任何遮蓋框。直接儲存的話，不會遮蓋任何內容。</p>
+          <p class="kr-warn" id="review-open" hidden></p>
+        </div>
+        <div class="kr-review__body" id="review-body" tabindex="0" role="region" aria-labelledby="review-title"><div id="review-pages"></div></div>
+        <div class="kr-review__foot">
+          <p class="kr-status" id="review-status" role="status"></p>
+          <p class="kr-error" id="review-error" role="alert"></p>
+          <div class="kr-row">
+            <button class="kr-btn" type="button" id="review-back">繼續編輯</button>
+            <button class="kr-btn kr-btn--main" type="button" id="save">儲存新檔案</button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <section class="kr-part" aria-labelledby="scope">
+      <h2 id="scope">瀏覽器工具與 Mac App</h2>
+      <div class="kr-scope">
+        <div><h3>在瀏覽器中</h3><p>可處理一個 PDF（最多 5 頁）或一張圖片。手動標出要遮蓋的地方，確認電子郵件和電話的建議，並辨識一頁文字。</p></div>
+        <div><h3>在 Mac App 中</h3><p>可處理較長的文件，以及檔案夾中最多 100 個檔案。能找出更多種類的個人資料，也會檢查混在 PDF 中的掃描頁，並在儲存後檢查殘留。還可儲存可搜尋的 PDF，或一鍵傳到 Kasom Compress。</p></div>
+      </div>
+    </section>
+
+    <section class="kr-part kr-about" aria-labelledby="about">
+      <img src="/assets/icons/kasom-redact-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+      <div>
+        <h2 id="about">關於 Mac App</h2>
+        <p>Kasom Redact 是一款 macOS App，可在 PDF、掃描檔和圖片中找出可能的個人資料，只清除你確認的項目，並在儲存後檢查文字、檔案資訊、註解和原圖是否殘留。也能以 6 種語言辨識掃描檔，轉成可搜尋的 PDF。所有工作都在 Mac 上完成。</p>
+        <p><span class="kr-soon">Mac App 準備中</span></p>
+      </div>
+    </section>
+
+    <section class="kr-part" aria-labelledby="gallery">
+      <h2 id="gallery">Mac App 畫面</h2>
+      <p class="kr-small">畫面中的 App 以英文顯示。</p>
+      <ul class="kr-shots">
+        <li><img src="/assets/screens/kasom-redact-s1.webp" alt="建議項目、你的選擇，以及儲存後的檢查" width="1600" height="1000" loading="lazy" decoding="async" /><p>建議項目、你的選擇，以及儲存後的檢查</p></li>
+        <li><img src="/assets/screens/kasom-redact-s2.webp" alt="沒有遮蓋的頁面會保留文字" width="1600" height="1000" loading="lazy" decoding="async" /><p>沒有遮蓋的頁面會保留文字</p></li>
+        <li><img src="/assets/screens/kasom-redact-s3.webp" alt="身分號碼、信用卡、API 金鑰和自訂字詞" width="1600" height="1000" loading="lazy" decoding="async" /><p>身分號碼、信用卡、API 金鑰和自訂字詞</p></li>
+        <li><img src="/assets/screens/kasom-redact-s4.webp" alt="以 6 種語言辨識歪斜的掃描檔" width="1600" height="1000" loading="lazy" decoding="async" /><p>以 6 種語言辨識歪斜的掃描檔</p></li>
+        <li><img src="/assets/screens/kasom-redact-s5.webp" alt="一次最多 100 個檔案" width="1600" height="1000" loading="lazy" decoding="async" /><p>一次最多 100 個檔案</p></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="kr-foot site-footer">
+    <div class="kr-wrap">
+      <p class="kr-foot__privacy">打開、遮蓋和儲存檔案都在這個瀏覽器分頁中完成。檔案不會上傳，這個頁面不分析造訪紀錄，也不會在 Cookie 或瀏覽器儲存空間留下任何資料。</p>
+      <div class="kr-foot__series">
+        <h2>Kasom Mac 工具</h2>
+        <ul>
+          <li><a href="/kasom-compress/zh-hant/"><b>Kasom Compress</b></a> <span>檔案暫存架・批次壓縮</span></li>
+          <li><a href="/kasom-compare/zh-hant/"><b>Kasom Compare</b></a> <span>比對兩份文件</span></li>
+        </ul>
+      </div>
+      <nav class="lang-switch lang-switch--footer" aria-label="語言">
+        <a href="/kasom-redact/?lang=en" hreflang="en" lang="en" data-lang-choice="en">English</a>
+        <a href="/kasom-redact/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+        <a href="/kasom-redact/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+        <a href="/kasom-redact/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+        <a href="/kasom-redact/de/" hreflang="de" lang="de" data-lang-choice="de">Deutsch</a>
+        <span class="is-active" aria-current="page">繁體中文</span>
+      </nav>
+      <p class="kr-foot__copy">© 2026 DevLuce Studio · <a href="/zh-hant/">工作室首頁</a> · <a href="/kasom-redact/privacy/?lang=en" hreflang="en">隱私權（英文）</a> · <a href="/kasom-redact/support/?lang=en" hreflang="en">支援（英文）</a></p>
+    </div>
+  </footer>
+  <script type="application/json" id="kr-data">{"ui":{"drop":"將 PDF 或圖片拖到這裡","dropActive":"放開即可打開","choose":"選擇檔案","another":"打開其他檔案","sampleButton":"用範例合約試試","sampleNote":"共 2 頁，內容都是虛構資料","formats":"5 頁以內的 PDF、PNG、JPG、WebP・最大 25 MB","opening":"正在打開…","finding":"正在尋找電子郵件和電話… 第 {n}/{total} 頁","editor":"編輯畫面","tools":"頁面工具","prev":"上一頁","next":"下一頁","undo":"還原","redo":"重做","zoomIn":"放大","zoomOut":"縮小","add":"加入遮蓋框","deleteBox":"刪除遮蓋框","deleted":"已刪除遮蓋框。","drawHint":"拖曳選取要遮蓋的地方。在觸控螢幕上，可用兩指移動頁面。","boxHelp":"方向鍵可移動，Shift 加方向鍵可調整大小，Delete 鍵可刪除。","pageName":"第 {n} 頁，共 {total} 頁","pageShort":"第 {n} 頁","boxName":"第 {page} 頁的遮蓋框 {i}","suggestions":"找到的項目","honest":"自動找到的只是建議。儲存前請確認有沒有遺漏。","pick":"勾選要遮蓋的項目。","none":"沒有找到項目。請逐頁檢查，並拖曳選取要遮蓋的地方。","email":"電子郵件","phone":"電話","boxesTitle":"遮蓋框","boxCount":"遮蓋框 {n} 個","noBoxes":"還沒有遮蓋框。","color":"遮蓋方式","black":"黑色","white":"白色","leftOut":"註解、連結和表單中填寫的內容不會顯示在這裡，也不會放進新檔案。","readTitle":"辨識文字 (OCR)","readHint":"適用於掃描檔和照片。會辨識目前的頁面，並建議其中的電子郵件和電話。遮蓋框下的文字不會列出。","readLang":"文件語言","read":"辨識這一頁","readSize":"第一次使用時，會從本網站載入約 {mb} MB。","readKorean":"以韓文辨識時無法讀取英文字母。如要尋找電子郵件，請再用 English 辨識一次。","readLoading":"正在載入辨識工具…","readDownload":"正在載入語言檔… {mb} MB","reading":"正在辨識第 {n} 頁… {percent}%","readDone":"辨識完成。新的建議 {n} 項","readNone":"找不到文字，請試試其他文件語言。","readFailed":"無法辨識文字，請再試一次。","readStopped":"已停止。","stop":"停止","readUnsupported":"這個瀏覽器無法辨識文字。請更新瀏覽器後再試一次。","readResult":"第 {n} 頁的文字","readWarn":"可能有辨識錯誤。","copy":"拷貝文字","copied":"已拷貝。","copyFailed":"瀏覽器不允許拷貝。文字已選取，請自行拷貝。","reviewButton":"檢查頁面並儲存","reviewTitle":"儲存前請檢查每一頁","reviewLead":"新檔案會以下面的樣子儲存。","reviewEmpty":"目前沒有任何遮蓋框。直接儲存的話，不會遮蓋任何內容。","reviewOpen":"還有 {n} 項建議沒有勾選，在新檔案中仍會看得到。","back":"繼續編輯","save":"儲存新檔案","making":"正在製作新檔案… 第 {n}/{total} 頁","checking":"正在檢查新檔案…","savedTitle":"已儲存新檔案","badgePdf":"新檔案中沒有可以拷貝的文字。","badgePng":"新檔案只有圖片，不含拍攝位置和相機資訊。","badgeScope":"沒有遮蓋的地方仍然看得到。分享前，請打開新檔案自行檢查。","savedFile":"{name}・{mb} MB。原檔名可能含有個人資料，因此不會使用。每一頁都已轉成圖片。","again":"重新下載","checkText":"檔案沒有儲存。新檔案中仍有可以拷貝的文字。請重新打開原始檔案再試一次。","checkOther":"檔案沒有儲存。新檔案沒有通過殘留內容檢查。請重新打開原始檔案再試一次。","saveFailed":"無法製作檔案，可能是瀏覽器記憶體不足。請關閉其他分頁再試一次。","errors":{"tooManyPages":"這個 PDF 有 {n} 頁。瀏覽器工具最多可打開 5 頁。","locked":"這個 PDF 有密碼。請另存一份沒有密碼的檔案，再打開那一份。","damaged":"檔案已損壞，無法打開。請對方重新傳一份。","fileType":"不支援這種檔案。請使用 PDF、PNG、JPG 或 WebP。","tooLarge":"檔案太大。請使用 25 MB 以內的檔案，或 6,000 萬像素以內的圖片。","oneFile":"一次只能打開一個檔案。","slow":"打開檔案的時間過長，已停止。請改用較簡單的檔案。","load":"工具的一部分無法載入。請檢查網路連線後再試一次。"}},"sample":"/kasom-redact/assets/samples/zh-hant.pdf","readMb":{"eng":6,"kor":5,"jpn":5,"spa":6,"deu":5,"chi_tra":5}}</script>
+  <script type="module" src="/kasom-redact/assets/app.js"></script>
+</body>
+</html>

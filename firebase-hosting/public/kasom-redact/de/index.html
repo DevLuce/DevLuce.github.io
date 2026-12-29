@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'" />
+  <title>PDF schwärzen &amp; OCR im Browser — Kasom Redact</title>
+  <meta name="description" content="Markiere persönliche Daten in PDF oder Bild, prüfe Vorschläge für E-Mails und Telefonnummern und lies Text aus Scans. Die Datei bleibt im Browser." />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#161719" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://devluce-studio.web.app/kasom-redact/de/" />
+  <link rel="alternate" hreflang="en" href="https://devluce-studio.web.app/kasom-redact/" />
+  <link rel="alternate" hreflang="ko" href="https://devluce-studio.web.app/kasom-redact/ko/" />
+  <link rel="alternate" hreflang="ja" href="https://devluce-studio.web.app/kasom-redact/ja/" />
+  <link rel="alternate" hreflang="es" href="https://devluce-studio.web.app/kasom-redact/es/" />
+  <link rel="alternate" hreflang="de" href="https://devluce-studio.web.app/kasom-redact/de/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://devluce-studio.web.app/kasom-redact/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://devluce-studio.web.app/kasom-redact/" />
+  <script src="/studio-lang.js"></script>
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/kasom-redact-192.png" />
+  <link rel="apple-touch-icon" sizes="512x512" href="/assets/icons/kasom-redact.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DevLuce Studio" />
+  <meta property="og:title" content="PDF schwärzen &amp; OCR im Browser — Kasom Redact" />
+  <meta property="og:description" content="Markiere persönliche Daten in PDF oder Bild, prüfe Vorschläge für E-Mails und Telefonnummern und lies Text aus Scans. Die Datei bleibt im Browser." />
+  <meta property="og:url" content="https://devluce-studio.web.app/kasom-redact/de/" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:locale:alternate" content="zh_TW" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/og/og-studio-en-v3.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PDF schwärzen &amp; OCR im Browser — Kasom Redact" />
+  <meta name="twitter:description" content="Markiere persönliche Daten in PDF oder Bild, prüfe Vorschläge für E-Mails und Telefonnummern und lies Text aus Scans. Die Datei bleibt im Browser." />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/og/og-studio-en-v3.png" />
+  <link rel="stylesheet" href="/studio-shared.css" />
+  <link rel="stylesheet" href="/kasom-redact/assets/kasom-redact.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://devluce-studio.web.app/#organization","name":"DevLuce Studio","url":"https://devluce-studio.web.app/","logo":"https://devluce-studio.web.app/icon-512.png"},{"@type":"SoftwareApplication","@id":"https://devluce-studio.web.app/kasom-redact/#app","name":"Kasom Redact","alternateName":"Kasom Redact: PDF schwärzen","operatingSystem":"macOS 14.0+","applicationCategory":"BusinessApplication","url":"https://devluce-studio.web.app/kasom-redact/de/","image":"https://devluce-studio.web.app/assets/icons/kasom-redact.png","inLanguage":["en","ko","ja","es","de","zh-Hant"],"publisher":{"@id":"https://devluce-studio.web.app/#organization"},"description":"Kasom Redact ist eine macOS-App, die mögliche persönliche Daten in PDFs, Scans und Bildern findet, bestätigte Einträge entfernt und die neue Datei auf übrigen Text, Dateiinfos, Notizen und Originalbilder prüft. Sie macht Scans außerdem in 6 Sprachen durchsuchbar. Alles geschieht auf deinem Mac."},{"@type":"WebApplication","@id":"https://devluce-studio.web.app/kasom-redact/#webtool","name":"PDF schwärzen & OCR im Browser","url":"https://devluce-studio.web.app/kasom-redact/de/","description":"Markiere persönliche Daten in PDF oder Bild, prüfe Vorschläge für E-Mails und Telefonnummern und lies Text aus Scans. Die Datei bleibt im Browser.","applicationCategory":"BusinessApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript and HTML5 Canvas","inLanguage":["en","ko","ja","es","de","zh-Hant"],"publisher":{"@id":"https://devluce-studio.web.app/#organization"},"featureList":["Ein PDF mit bis zu 5 Seiten oder ein Bild. Felder zeichnen, Vorschläge für E-Mails und Telefonnummern prüfen und den Text einer Seite lesen.","Die neue Datei enthält keinen Text, den man kopieren kann.","Deine Datei bleibt im Browser"]}]}</script>
+</head>
+<body class="kr">
+  <a class="kr-skip" href="#tool">Zum Werkzeug</a>
+  <header class="kr-top">
+    <div class="kr-wrap kr-top__row">
+      <a class="kr-word" href="/kasom-redact/de/">Kasom <b>Redact</b></a>
+      <p class="kr-badge"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.5 13.5 4v4c0 3.2-2.3 5.6-5.5 6.5C4.8 13.6 2.5 11.2 2.5 8V4z"/><path d="m5.6 8 1.7 1.7 3.2-3.4"/></svg><span>Deine Datei bleibt im Browser</span></p>
+      <details class="kr-lang">
+        <summary aria-label="Sprache: Deutsch">Deutsch</summary>
+        <nav aria-label="Sprache">
+          <a href="/kasom-redact/?lang=en" hreflang="en" lang="en">English</a>
+          <a href="/kasom-redact/ko/" hreflang="ko" lang="ko">한국어</a>
+          <a href="/kasom-redact/ja/" hreflang="ja" lang="ja">日本語</a>
+          <a href="/kasom-redact/es/" hreflang="es" lang="es">Español</a>
+          <span aria-current="page">Deutsch</span>
+          <a href="/kasom-redact/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main class="kr-wrap" id="main">
+    <div class="kr-intro">
+      <h1>Persönliche Daten vor dem Teilen entfernen</h1>
+      <p>PDF oder Bild ablegen, Vorschläge prüfen und als neue Datei sichern.</p>
+    </div>
+    <noscript><p class="kr-note">Dieses Werkzeug braucht JavaScript, weil deine Datei im Browser verarbeitet wird.</p></noscript>
+
+    <div id="workbench-tool"></div>
+    <div class="kr-tool" id="tool" role="region" aria-label="PDF schwärzen &amp; OCR im Browser" tabindex="-1">
+      <input type="file" id="file" accept=".pdf,.png,.jpg,.jpeg,.webp,application/pdf,image/png,image/jpeg,image/webp" hidden />
+      <div class="kr-start" id="start">
+        <div class="kr-drop-area">
+          <svg viewBox="0 0 48 60" width="48" height="60" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h27l13 13v41H4z"/><path d="M31 3v13h13"/><path d="M12 27h24M12 47h14"/><path d="M12 37h24" stroke-width="7"/></svg>
+          <h2>PDF oder Bild hier ablegen</h2>
+          <div class="kr-row">
+            <button class="kr-btn kr-btn--main" type="button" data-choose aria-describedby="formats">Datei wählen</button>
+            <button class="kr-btn" type="button" data-sample aria-describedby="sample-note">Beispielvertrag testen</button>
+          </div>
+          <p class="kr-small" id="formats">PDF bis 5 Seiten, PNG, JPG oder WebP · bis 25 MB</p>
+          <p class="kr-small" id="sample-note">Beispielvertrag testen: 2 Seiten mit erfundenen Daten</p>
+        </div>
+      </div>
+      <p class="kr-status" id="status" role="status"></p>
+      <p class="kr-error" id="error" role="alert"></p>
+
+      <div class="kr-editor" id="editor" role="group" aria-label="Editor" tabindex="-1" hidden>
+        <div class="kr-bar" role="group" aria-label="Seitenwerkzeuge">
+          <div class="kr-bar__group kr-pager" id="pager"><button class="kr-btn kr-btn--icon" type="button" id="prev" aria-label="Vorherige Seite" title="Vorherige Seite"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button><span id="page-no" role="status"></span><button class="kr-btn kr-btn--icon" type="button" id="next" aria-label="Nächste Seite" title="Nächste Seite"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button></div>
+          <div class="kr-bar__group"><button class="kr-btn kr-btn--icon" type="button" id="undo" aria-label="Widerrufen" title="Widerrufen"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 3 2.5 6l3 3"/><path d="M2.5 6H10a3.5 3.5 0 0 1 0 7H6"/></svg></button><button class="kr-btn kr-btn--icon" type="button" id="redo" aria-label="Wiederholen" title="Wiederholen"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10.5 3 3 3-3 3"/><path d="M13.5 6H6a3.5 3.5 0 0 0 0 7h4"/></svg></button></div>
+          <div class="kr-bar__group"><button class="kr-btn kr-btn--icon" type="button" id="zoom-out" aria-label="Verkleinern" title="Verkleinern"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10"/></svg></button><button class="kr-btn kr-btn--icon" type="button" id="zoom-in" aria-label="Vergrößern" title="Vergrößern"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg></button></div>
+          <div class="kr-bar__group">
+            <button class="kr-btn kr-btn--small" type="button" id="add">Feld hinzufügen</button>
+            <button class="kr-btn kr-btn--small" type="button" id="delete">Feld löschen</button>
+          </div>
+          <div class="kr-bar__group kr-bar__end"><button class="kr-btn kr-btn--small" type="button" data-choose>Andere Datei öffnen</button></div>
+        </div>
+        <section class="kr-saved" id="saved" tabindex="-1" aria-labelledby="saved-title" hidden>
+          <h2 id="saved-title">Neue Datei gesichert</h2>
+          <p class="kr-saved__badge" id="badge"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.5 13.5 4v4c0 3.2-2.3 5.6-5.5 6.5C4.8 13.6 2.5 11.2 2.5 8V4z"/><path d="m5.6 8 1.7 1.7 3.2-3.4"/></svg><span id="badge-text"></span></p>
+          <p>Was du nicht geschwärzt hast, ist weiterhin zu sehen. Öffne die neue Datei und prüfe sie selbst, bevor du sie teilst.</p>
+          <p class="kr-small" id="saved-file"></p>
+          <a class="kr-btn kr-btn--small" id="again">Noch einmal laden</a>
+        </section>
+        <p class="kr-note" id="left-out" hidden>Notizen, Links und ausgefüllte Formularfelder werden hier nicht gezeigt und kommen nicht in die neue Datei.</p>
+        <div class="kr-desk">
+          <div class="kr-view" id="view">
+            <div class="kr-sheet" id="sheet"><div id="page"></div><div class="kr-layer" id="layer"></div></div>
+            <p class="kr-hint">Ziehe über alles, was weg soll. Auf einem Touchscreen bewegst du die Seite mit zwei Fingern.</p>
+            <p class="kr-sr" id="box-help">Pfeiltasten bewegen das Feld. Umschalt und Pfeiltasten ändern die Größe. Entf löscht es.</p>
+            <p class="kr-sr" id="announce" role="status"></p>
+          </div>
+          <div class="kr-side">
+            <section aria-labelledby="finds-title">
+              <h2 id="finds-title">Vorschläge</h2>
+              <p class="kr-small">Das sind Vorschläge. Prüfe vor dem Sichern, ob etwas fehlt. Hake an, was geschwärzt werden soll.</p>
+              <p class="kr-small" id="none" hidden>Nichts gefunden. Sieh jede Seite durch und ziehe über alles, was weg soll.</p>
+              <ul id="finds"></ul>
+            </section>
+            <section aria-labelledby="boxes-title">
+              <h2 id="boxes-title">Felder</h2>
+              <p class="kr-small" id="box-count" role="status"></p>
+              <p class="kr-small" id="no-boxes">Noch keine Felder.</p>
+              <ul id="boxes"></ul>
+              <fieldset class="kr-radios">
+                <legend>Art der Schwärzung</legend>
+                <label class="kr-radio"><input type="radio" name="color" value="black" checked autocomplete="off" />Schwarz</label>
+                <label class="kr-radio"><input type="radio" name="color" value="white" autocomplete="off" />Weiß</label>
+              </fieldset>
+            </section>
+            <section aria-labelledby="read-heading">
+              <h2 id="read-heading">Text lesen (OCR)</h2>
+              <p class="kr-small">Für Scans und Fotos. Liest die angezeigte Seite und schlägt gefundene E-Mails und Telefonnummern vor. Text unter einem Feld wird ausgelassen.</p>
+              <label class="kr-field">Sprache des Dokuments
+                <select id="read-lang" autocomplete="off"><option value="eng" lang="en">English</option><option value="kor" lang="ko">한국어</option><option value="jpn" lang="ja">日本語</option><option value="spa" lang="es">Español</option><option value="deu" lang="de" selected>Deutsch</option><option value="chi_tra" lang="zh-Hant">繁體中文</option></select>
+              </label>
+              <p class="kr-small" id="read-size"></p>
+              <p class="kr-small" id="read-korean" hidden>Beim Lesen auf Koreanisch werden lateinische Buchstaben nicht erkannt. Lies die Seite für E-Mail-Adressen noch einmal auf English.</p>
+              <div class="kr-row">
+                <button class="kr-btn kr-btn--small" type="button" id="read">Diese Seite lesen</button>
+                <button class="kr-btn kr-btn--small" type="button" id="read-stop" hidden>Anhalten</button>
+              </div>
+              <p class="kr-small" id="read-status" role="status"></p>
+              <div class="kr-field" id="read-out" hidden>
+                <label for="read-text" id="read-title"></label>
+                <textarea class="kr-read-text" id="read-text" readonly spellcheck="false" autocomplete="off" aria-describedby="read-warn"></textarea>
+                <p class="kr-small" id="read-warn">Einzelne Buchstaben können falsch sein.</p>
+                <div class="kr-row"><button class="kr-btn kr-btn--small" type="button" id="copy">Text kopieren</button></div>
+              </div>
+            </section>
+            <section class="kr-savebar"><button class="kr-btn kr-btn--main" type="button" id="review-button">Seiten prüfen und sichern</button></section>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <dialog class="kr-review" id="review" aria-labelledby="review-title">
+      <div class="kr-review__box">
+        <div class="kr-review__head">
+          <h2 id="review-title">Prüfe vor dem Sichern jede Seite</h2>
+          <p class="kr-small">So sieht die neue Datei aus. Das sind Vorschläge. Prüfe vor dem Sichern, ob etwas fehlt.</p>
+          <p class="kr-warn" id="review-empty" hidden>Es gibt keine Felder. In der neuen Datei wird nichts geschwärzt.</p>
+          <p class="kr-warn" id="review-open" hidden></p>
+        </div>
+        <div class="kr-review__body" id="review-body" tabindex="0" role="region" aria-labelledby="review-title"><div id="review-pages"></div></div>
+        <div class="kr-review__foot">
+          <p class="kr-status" id="review-status" role="status"></p>
+          <p class="kr-error" id="review-error" role="alert"></p>
+          <div class="kr-row">
+            <button class="kr-btn" type="button" id="review-back">Weiter bearbeiten</button>
+            <button class="kr-btn kr-btn--main" type="button" id="save">Neue Datei sichern</button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <section class="kr-part" aria-labelledby="scope">
+      <h2 id="scope">Browser-Werkzeug und Mac-App</h2>
+      <div class="kr-scope">
+        <div><h3>Im Browser</h3><p>Ein PDF mit bis zu 5 Seiten oder ein Bild. Felder zeichnen, Vorschläge für E-Mails und Telefonnummern prüfen und den Text einer Seite lesen.</p></div>
+        <div><h3>In der Mac-App</h3><p>Längere Dokumente und Ordner mit bis zu 100 Dateien. Mehr Arten persönlicher Daten, gescannte Seiten in gemischten PDFs, Prüfung auf Reste nach dem Sichern, durchsuchbare PDFs und Senden an Kasom Compress mit einem Klick.</p></div>
+      </div>
+    </section>
+
+    <section class="kr-part kr-about" aria-labelledby="about">
+      <img src="/assets/icons/kasom-redact-192.png" alt="" width="192" height="192" loading="lazy" decoding="async" />
+      <div>
+        <h2 id="about">Die Mac-App</h2>
+        <p>Kasom Redact ist eine macOS-App, die mögliche persönliche Daten in PDFs, Scans und Bildern findet, bestätigte Einträge entfernt und die neue Datei auf übrigen Text, Dateiinfos, Notizen und Originalbilder prüft. Sie macht Scans außerdem in 6 Sprachen durchsuchbar. Alles geschieht auf deinem Mac.</p>
+        <p><span class="kr-soon">Mac-App in Arbeit</span></p>
+      </div>
+    </section>
+
+    <section class="kr-part" aria-labelledby="gallery">
+      <h2 id="gallery">Bilder der Mac-App</h2>
+      <p class="kr-small">Die App ist auf Englisch abgebildet.</p>
+      <ul class="kr-shots">
+        <li><img src="/assets/screens/kasom-redact-s1.webp" alt="Vorschläge, deine Auswahl und die Prüfung nach dem Sichern" width="1600" height="1000" loading="lazy" decoding="async" /><p>Vorschläge, deine Auswahl und die Prüfung nach dem Sichern</p></li>
+        <li><img src="/assets/screens/kasom-redact-s2.webp" alt="Seiten ohne Schwärzung behalten ihren Text" width="1600" height="1000" loading="lazy" decoding="async" /><p>Seiten ohne Schwärzung behalten ihren Text</p></li>
+        <li><img src="/assets/screens/kasom-redact-s3.webp" alt="Ausweisnummern, Karten, API-Schlüssel und eigene Wörter" width="1600" height="1000" loading="lazy" decoding="async" /><p>Ausweisnummern, Karten, API-Schlüssel und eigene Wörter</p></li>
+        <li><img src="/assets/screens/kasom-redact-s4.webp" alt="Schiefen Scan in 6 Sprachen lesen" width="1600" height="1000" loading="lazy" decoding="async" /><p>Schiefen Scan in 6 Sprachen lesen</p></li>
+        <li><img src="/assets/screens/kasom-redact-s5.webp" alt="Bis zu 100 Dateien auf einmal" width="1600" height="1000" loading="lazy" decoding="async" /><p>Bis zu 100 Dateien auf einmal</p></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="kr-foot site-footer">
+    <div class="kr-wrap">
+      <p class="kr-foot__privacy">Deine Datei wird in diesem Browser-Tab geöffnet, geschwärzt und gesichert. Sie wird nicht hochgeladen. Diese Seite wertet keine Besuche aus und legt nichts in Cookies oder im Browserspeicher ab.</p>
+      <div class="kr-foot__series">
+        <h2>Kasom Mac-Werkzeuge</h2>
+        <ul>
+          <li><a href="/kasom-compress/de/"><b>Kasom Compress</b></a> <span>Dateiablage · Stapelkomprimierung</span></li>
+          <li><a href="/kasom-compare/de/"><b>Kasom Compare</b></a> <span>Zwei Dokumente vergleichen</span></li>
+        </ul>
+      </div>
+      <nav class="lang-switch lang-switch--footer" aria-label="Sprache">
+        <a href="/kasom-redact/?lang=en" hreflang="en" lang="en" data-lang-choice="en">English</a>
+        <a href="/kasom-redact/ko/" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a>
+        <a href="/kasom-redact/ja/" hreflang="ja" lang="ja" data-lang-choice="ja">日本語</a>
+        <a href="/kasom-redact/es/" hreflang="es" lang="es" data-lang-choice="es">Español</a>
+        <span class="is-active" aria-current="page">Deutsch</span>
+        <a href="/kasom-redact/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang-choice="zh-hant">繁體中文</a>
+      </nav>
+      <p class="kr-foot__copy">© 2026 DevLuce Studio · <a href="/de/">Studio-Übersicht</a> · <a href="/kasom-redact/privacy/?lang=en" hreflang="en">Datenschutz (Englisch)</a> · <a href="/kasom-redact/support/?lang=en" hreflang="en">Hilfe (Englisch)</a></p>
+    </div>
+  </footer>
+  <script type="application/json" id="kr-data">{"ui":{"drop":"PDF oder Bild hier ablegen","dropActive":"Loslassen zum Öffnen","choose":"Datei wählen","another":"Andere Datei öffnen","sampleButton":"Beispielvertrag testen","sampleNote":"2 Seiten mit erfundenen Daten","formats":"PDF bis 5 Seiten, PNG, JPG oder WebP · bis 25 MB","opening":"Wird geöffnet…","finding":"Suche E-Mails und Telefonnummern… Seite {n} von {total}","editor":"Editor","tools":"Seitenwerkzeuge","prev":"Vorherige Seite","next":"Nächste Seite","undo":"Widerrufen","redo":"Wiederholen","zoomIn":"Vergrößern","zoomOut":"Verkleinern","add":"Feld hinzufügen","deleteBox":"Feld löschen","deleted":"Feld gelöscht.","drawHint":"Ziehe über alles, was weg soll. Auf einem Touchscreen bewegst du die Seite mit zwei Fingern.","boxHelp":"Pfeiltasten bewegen das Feld. Umschalt und Pfeiltasten ändern die Größe. Entf löscht es.","pageName":"Seite {n} von {total}","pageShort":"S. {n}","boxName":"Feld {i} auf Seite {page}","suggestions":"Vorschläge","honest":"Das sind Vorschläge. Prüfe vor dem Sichern, ob etwas fehlt.","pick":"Hake an, was geschwärzt werden soll.","none":"Nichts gefunden. Sieh jede Seite durch und ziehe über alles, was weg soll.","email":"E-Mail","phone":"Telefon","boxesTitle":"Felder","boxCount":"Felder: {n}","noBoxes":"Noch keine Felder.","color":"Art der Schwärzung","black":"Schwarz","white":"Weiß","leftOut":"Notizen, Links und ausgefüllte Formularfelder werden hier nicht gezeigt und kommen nicht in die neue Datei.","readTitle":"Text lesen (OCR)","readHint":"Für Scans und Fotos. Liest die angezeigte Seite und schlägt gefundene E-Mails und Telefonnummern vor. Text unter einem Feld wird ausgelassen.","readLang":"Sprache des Dokuments","read":"Diese Seite lesen","readSize":"Lädt beim ersten Mal etwa {mb} MB von dieser Website.","readKorean":"Beim Lesen auf Koreanisch werden lateinische Buchstaben nicht erkannt. Lies die Seite für E-Mail-Adressen noch einmal auf English.","readLoading":"Lesewerkzeug wird geladen…","readDownload":"Sprachdatei wird geladen… {mb} MB","reading":"Seite {n} wird gelesen… {percent} %","readDone":"Fertig. Neue Vorschläge: {n}","readNone":"Kein Text gefunden. Versuche eine andere Sprache.","readFailed":"Der Text konnte nicht gelesen werden. Versuche es noch einmal.","readStopped":"Angehalten.","stop":"Anhalten","readUnsupported":"Dieser Browser kann den Text nicht lesen. Aktualisiere ihn und versuche es noch einmal.","readResult":"Text auf Seite {n}","readWarn":"Einzelne Buchstaben können falsch sein.","copy":"Text kopieren","copied":"Kopiert.","copyFailed":"Der Browser hat das Kopieren blockiert. Der Text ist markiert, du kannst ihn selbst kopieren.","reviewButton":"Seiten prüfen und sichern","reviewTitle":"Prüfe vor dem Sichern jede Seite","reviewLead":"So sieht die neue Datei aus.","reviewEmpty":"Es gibt keine Felder. In der neuen Datei wird nichts geschwärzt.","reviewOpen":"Nicht angehakte Vorschläge: {n}. Sie bleiben sichtbar.","back":"Weiter bearbeiten","save":"Neue Datei sichern","making":"Neue Datei wird erstellt… Seite {n} von {total}","checking":"Neue Datei wird geprüft…","savedTitle":"Neue Datei gesichert","badgePdf":"Die neue Datei enthält keinen Text, den man kopieren kann.","badgePng":"Die neue Datei enthält nur das Bild, ohne Standort und Kameradaten.","badgeScope":"Was du nicht geschwärzt hast, ist weiterhin zu sehen. Öffne die neue Datei und prüfe sie selbst, bevor du sie teilst.","savedFile":"{name} · {mb} MB. Der ursprüngliche Dateiname wird nicht verwendet, weil er persönliche Daten enthalten kann. Jede Seite ist jetzt ein Bild.","again":"Noch einmal laden","checkText":"Die Datei wurde nicht gesichert. Sie enthielt noch Text, den man kopieren kann. Öffne das Original neu und versuche es noch einmal.","checkOther":"Die Datei wurde nicht gesichert. Sie hat die Prüfung auf Reste nicht bestanden. Öffne das Original neu und versuche es noch einmal.","saveFailed":"Die Datei konnte nicht erstellt werden. Vielleicht fehlt dem Browser Speicher. Schließe andere Tabs und versuche es noch einmal.","errors":{"tooManyPages":"Dieses PDF hat {n} Seiten. Das Browser-Werkzeug öffnet bis zu 5.","locked":"Dieses PDF hat ein Passwort. Sichere eine Kopie ohne Passwort und öffne diese.","damaged":"Die Datei ist beschädigt. Lass sie dir noch einmal schicken.","fileType":"Dateityp nicht unterstützt. Möglich sind PDF, PNG, JPG und WebP.","tooLarge":"Die Datei ist zu groß. Möglich sind Dateien bis 25 MB und Bilder bis 60 Megapixel.","oneFile":"Öffne immer nur eine Datei.","slow":"Das Öffnen hat zu lange gedauert. Versuche es mit einer einfacheren Datei.","load":"Ein Teil des Werkzeugs konnte nicht geladen werden. Prüfe die Verbindung und versuche es noch einmal."}},"sample":"/kasom-redact/assets/samples/de.pdf","readMb":{"eng":6,"kor":5,"jpn":5,"spa":6,"deu":5,"chi_tra":5}}</script>
+  <script type="module" src="/kasom-redact/assets/app.js"></script>
+</body>
+</html>
