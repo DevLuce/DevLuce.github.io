@@ -44,7 +44,7 @@ const COPY = {
       inBody: "shown in the message", missing: "not included in this file", risky: "Can run a program",
       links: "Links in this message: {n}", linksNote: "Links don't open here. Check the real address, then copy it if you trust it.", copy: "Copy", copied: "Address copied.", copyFailed: "Your browser blocked copying. The address is selected, so you can copy it yourself.",
       signed: "This message is signed. The signature was not checked.",
-      special: { calendar: "This is a calendar item. The event time isn't shown here, and the date above is not the event time.", contact: "This is a contact. Only the name and notes are shown.", item: "This is a task or note. Only the title and text are shown." },
+      special: { calendar: "This is a calendar item. The event time isn't shown here, and the date above is not the event time.", calendarNoDate: "This is a calendar item. The event time isn't shown here.", contact: "This is a contact. Only the name and notes are shown.", item: "This is a task or note. Only the title and text are shown." },
       damaged: "Part of this file may be damaged. Check that nothing is missing.", guessed: "This file describes its text incorrectly, so it was read in a way that fits better. Some letters may still be wrong.",
       simplified: "This message is too complex to show with its formatting, so only the text is shown.", cut: "This message is very long. Only the first part is shown.", picturesSkipped: "Some pictures were too large to show in the message. You can download them as attachments.",
       errors: {
@@ -99,7 +99,7 @@ const COPY = {
       inBody: "본문에 표시됨", missing: "이 파일에 들어 있지 않음", risky: "프로그램을 실행할 수 있음",
       links: "본문 링크 {n}개", linksNote: "링크는 여기서 열리지 않습니다. 실제 주소를 확인하고, 믿을 수 있을 때만 복사해 쓰세요.", copy: "복사", copied: "주소를 복사했습니다.", copyFailed: "브라우저가 복사를 막았습니다. 주소를 선택해 두었으니 직접 복사하세요.",
       signed: "서명된 메일입니다. 서명은 확인하지 않았습니다.",
-      special: { calendar: "일정 항목입니다. 일정 시간은 따로 보여 주지 않습니다. 위의 날짜는 일정 시간이 아닙니다.", contact: "연락처 항목입니다. 이름과 메모만 보여 줍니다.", item: "할 일 또는 메모 항목입니다. 제목과 본문만 보여 줍니다." },
+      special: { calendar: "일정 항목입니다. 일정 시간은 따로 보여 주지 않습니다. 위의 날짜는 일정 시간이 아닙니다.", calendarNoDate: "일정 항목입니다. 일정 시간은 따로 보여 주지 않습니다.", contact: "연락처 항목입니다. 이름과 메모만 보여 줍니다.", item: "할 일 또는 메모 항목입니다. 제목과 본문만 보여 줍니다." },
       damaged: "파일 일부가 손상됐을 수 있습니다. 빠진 내용이 없는지 확인하세요.", guessed: "파일에 적힌 글자 정보가 실제와 달라, 더 잘 맞는 방식으로 읽었습니다. 잘못 보이는 글자가 있을 수 있습니다.",
       simplified: "서식이 너무 복잡해 본문 글자만 보여 줍니다.", cut: "본문이 매우 길어 앞부분만 보여 줍니다.", picturesSkipped: "너무 커서 본문에 넣지 못한 이미지가 있습니다. 첨부파일로 내려받을 수 있습니다.",
       errors: {
@@ -154,7 +154,7 @@ const COPY = {
       inBody: "本文に表示済み", missing: "このファイルに含まれていません", risky: "プログラムが動く可能性あり",
       links: "本文のリンク {n}件", linksNote: "リンクはここでは開きません。実際のアドレスを確かめ、信頼できる場合だけコピーしてください。", copy: "コピー", copied: "アドレスをコピーしました。", copyFailed: "ブラウザがコピーを許可しませんでした。アドレスを選択してあるので、そのままコピーしてください。",
       signed: "署名付きのメールです。署名は確認していません。",
-      special: { calendar: "予定の項目です。予定の日時は表示されません。上の日時は予定の日時ではありません。", contact: "連絡先の項目です。名前とメモだけを表示します。", item: "タスクまたはメモの項目です。件名と本文だけを表示します。" },
+      special: { calendar: "予定の項目です。予定の日時は表示されません。上の日時は予定の日時ではありません。", calendarNoDate: "予定の項目です。予定の日時は表示されません。", contact: "連絡先の項目です。名前とメモだけを表示します。", item: "タスクまたはメモの項目です。件名と本文だけを表示します。" },
       damaged: "ファイルの一部が破損している可能性があります。抜けている内容がないか確認してください。", guessed: "ファイルに書かれた文字の情報が実際と異なるため、より合う方法で読み取りました。正しく表示されない文字があるかもしれません。",
       simplified: "書式が複雑すぎるため、本文の文字だけを表示します。", cut: "本文が非常に長いため、最初の部分だけを表示します。", picturesSkipped: "大きすぎて本文に表示できない画像があります。添付ファイルとしてダウンロードできます。",
       errors: {
@@ -209,7 +209,7 @@ const COPY = {
       inBody: "se ve en el mensaje", missing: "no está incluido en este archivo", risky: "Puede ejecutar un programa",
       links: "Enlaces del mensaje: {n}", linksNote: "Los enlaces no se abren aquí. Revisa la dirección real y cópiala solo si te fías.", copy: "Copiar", copied: "Dirección copiada.", copyFailed: "El navegador bloqueó la copia. La dirección está seleccionada para que la copies tú.",
       signed: "Este mensaje está firmado. No se ha comprobado la firma.",
-      special: { calendar: "Es un elemento de calendario. La hora del evento no se muestra, y la fecha de arriba no es la del evento.", contact: "Es un contacto. Solo se muestran el nombre y las notas.", item: "Es una tarea o una nota. Solo se muestran el título y el texto." },
+      special: { calendar: "Es un elemento de calendario. La hora del evento no se muestra, y la fecha de arriba no es la del evento.", calendarNoDate: "Es un elemento de calendario. La hora del evento no se muestra.", contact: "Es un contacto. Solo se muestran el nombre y las notas.", item: "Es una tarea o una nota. Solo se muestran el título y el texto." },
       damaged: "Parte de este archivo puede estar dañada. Comprueba que no falte nada.", guessed: "El archivo describe mal su propio texto y se leyó de una forma que encaja mejor. Puede haber letras incorrectas.",
       simplified: "El formato de este mensaje es demasiado complejo, así que solo se muestra el texto.", cut: "Este mensaje es muy largo. Solo se muestra la primera parte.", picturesSkipped: "Algunas imágenes eran demasiado grandes para mostrarlas en el mensaje. Puedes descargarlas como adjuntos.",
       errors: {
@@ -264,7 +264,7 @@ const COPY = {
       inBody: "in der Nachricht sichtbar", missing: "nicht in dieser Datei enthalten", risky: "Kann ein Programm ausführen",
       links: "Links in der Nachricht: {n}", linksNote: "Links öffnen sich hier nicht. Prüfen Sie die echte Adresse und kopieren Sie sie nur, wenn Sie ihr vertrauen.", copy: "Kopieren", copied: "Adresse kopiert.", copyFailed: "Der Browser hat das Kopieren blockiert. Die Adresse ist markiert, Sie können sie selbst kopieren.",
       signed: "Diese Nachricht ist signiert. Die Signatur wurde nicht geprüft.",
-      special: { calendar: "Das ist ein Kalendereintrag. Die Terminzeit wird nicht angezeigt. Das Datum oben ist nicht der Termin.", contact: "Das ist ein Kontakt. Angezeigt werden nur Name und Notizen.", item: "Das ist eine Aufgabe oder Notiz. Angezeigt werden nur Titel und Text." },
+      special: { calendar: "Das ist ein Kalendereintrag. Die Terminzeit wird nicht angezeigt. Das Datum oben ist nicht der Termin.", calendarNoDate: "Das ist ein Kalendereintrag. Die Terminzeit wird nicht angezeigt.", contact: "Das ist ein Kontakt. Angezeigt werden nur Name und Notizen.", item: "Das ist eine Aufgabe oder Notiz. Angezeigt werden nur Titel und Text." },
       damaged: "Ein Teil dieser Datei ist möglicherweise beschädigt. Prüfen Sie, ob etwas fehlt.", guessed: "Die Datei enthält falsche Angaben zu ihrem Text und wurde auf eine passendere Weise gelesen. Einzelne Zeichen können falsch sein.",
       simplified: "Die Formatierung dieser Nachricht ist zu komplex, daher wird nur der Text angezeigt.", cut: "Diese Nachricht ist sehr lang. Nur der erste Teil wird angezeigt.", picturesSkipped: "Einige Bilder waren zu groß für die Anzeige in der Nachricht. Sie können sie als Anhang herunterladen.",
       errors: {
@@ -319,7 +319,7 @@ const COPY = {
       inBody: "已顯示於內文", missing: "未包含在此檔案中", risky: "可能會執行程式",
       links: "內文連結 {n} 個", linksNote: "連結不會在這裡開啟。請確認真實網址，信任時再複製使用。", copy: "複製", copied: "已複製網址。", copyFailed: "瀏覽器封鎖了複製功能。網址已選取，請自行複製。",
       signed: "這封郵件已簽章，但這裡不會驗證簽章。",
-      special: { calendar: "這是行事曆項目，不會顯示活動時間。上方的日期不是活動時間。", contact: "這是聯絡人項目，只顯示姓名與備註。", item: "這是工作或便箋項目，只顯示標題與內文。" },
+      special: { calendar: "這是行事曆項目，不會顯示活動時間。上方的日期不是活動時間。", calendarNoDate: "這是行事曆項目，不會顯示活動時間。", contact: "這是聯絡人項目，只顯示姓名與備註。", item: "這是工作或便箋項目，只顯示標題與內文。" },
       damaged: "檔案的一部分可能已損壞，請確認內容是否有缺漏。", guessed: "檔案標示的文字資訊與實際不符，已改用較相符的方式讀取。部分文字仍可能有誤。",
       simplified: "這封郵件的格式過於複雜，因此只顯示文字。", cut: "這封郵件內文很長，只顯示前面的部分。", picturesSkipped: "部分圖片太大，無法顯示在內文中，可從附件下載。",
       errors: {

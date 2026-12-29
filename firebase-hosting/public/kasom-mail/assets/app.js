@@ -182,9 +182,10 @@ function show(m, sample) {
   $("blocked-images").textContent = page?.images ? fill(ui.blocked, { n: number.format(page.images) }) : "";
   $("blocked-other").textContent = page?.other ? fill(ui.blockedOther, { n: number.format(page.other) }) : "";
 
+  const dated = mail.fields.some(([name]) => name === ui.date); // the calendar note points at the date line only when there is one
   const notes = [
     m.signed && ui.signed,
-    m.special && ui.special[m.special],
+    m.special && ui.special[m.special === "calendar" && !dated ? "calendarNoDate" : m.special],
     m.damaged && ui.damaged,
     m.guessed && ui.guessed,
     mail.simplified && ui.simplified,

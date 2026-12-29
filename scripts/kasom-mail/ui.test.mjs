@@ -87,7 +87,7 @@ test("every message about a file fits a phone screen in six languages", { timeou
       assert.deepEqual((await shown.allTextContents()).filter(Boolean), expected(ui), `${seg} ${name}`);
       for (const box of await shown.all()) assert.ok(await box.isVisible());
       assert.deepEqual(await page.evaluate(spill), [], `${seg} ${name}`);
-      if (name.startsWith("calendar")) assert.equal((await page.locator("#fields dt").allTextContents()).includes(ui.date), name === "calendar");
+      if (name.startsWith("calendar")) assert.equal((await page.locator("#fields dt").allTextContents()).includes(ui.date), !name.includes("no-date"), `${seg} ${name}`);
     }
     assert.deepEqual(page.errors, []);
   }));

@@ -1,7 +1,7 @@
 /** One invented mail for every state that shows its own message, for the layout test and the captures.
  *  Each: [name, file, expected(ui) → texts on the page, selector they are in]. */
 import { asFile } from "./lib.mjs";
-import { GIF, makeEml, makeMsg, makeShared } from "./make.mjs";
+import { GIF, makeEml, makeMsg, makeShared, makeTnef } from "./make.mjs";
 
 const PNG = Uint8Array.from(Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==", "base64"));
 const people = { from: ["Harper Quill", "harper@example.com"], to: [["Rowan Field", "rowan@example.com"]] };
@@ -24,7 +24,9 @@ export const STATES = [
   ["in-body", asFile("a.eml", makeEml(mail("In the body", { html: '<p>Text of the message.</p><img src="cid:pic" width="40" height="40">', attachments: [{ name: "logo.png", bytes: PNG, cid: "pic", type: "image/png" }] }))), (ui) => [`${PNG.length} B · ${ui.inBody}`], ".km-chip small"],
   ["signed", asFile("a.eml", "Subject: Signed\r\nFrom: Harper Quill <harper@example.com>\r\nDate: Tue, 08 Dec 2026 01:20:00 +0000\r\nContent-Type: multipart/signed; boundary=x\r\n\r\n--x\r\nContent-Type: text/plain\r\n\r\nText of the message.\r\n--x\r\nContent-Type: application/pkcs7-signature; name=smime.p7s\r\n\r\nAA\r\n--x--\r\n"), (ui) => [ui.signed], "#notes li"],
   ["pictures-skipped", asFile("a.msg", makeMsg(mail("Large picture", { html: '<p>Text of the message.</p><img src="cid:large" alt="">', attachments: [{ name: "large.gif", bytes: large, cid: "large", type: "image/gif" }] }))), (ui) => [ui.picturesSkipped], "#notes li"],
-  ["calendar", asFile("a.msg", makeMsg(mail("Calendar item", { cls: "IPM.Appointment" }))), (ui) => [ui.special.calendar], "#notes li"],
-  // An item with no sending time has no date line; the note is the same.
-  ["calendar-no-date", asFile("a.msg", makeMsg(mail("Calendar item", { cls: "IPM.Appointment", date: undefined }))), (ui) => [ui.special.calendar], "#notes li"],
+  // The note speaks of "the date above" only when there is a date line.
+  ...[["msg", "a.msg", makeMsg], ["tnef", "winmail.dat", makeTnef]].flatMap(([format, name, make]) => [
+    [`calendar-${format}`, asFile(name, make(mail("Calendar item", { cls: "IPM.Appointment" }))), (ui) => [ui.special.calendar], "#notes li"],
+    [`calendar-no-date-${format}`, asFile(name, make(mail("Calendar item", { cls: "IPM.Appointment", date: undefined }))), (ui) => [ui.special.calendarNoDate], "#notes li"],
+  ]),
 ];
