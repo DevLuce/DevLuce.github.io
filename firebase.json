@@ -39,108 +39,53 @@
         "type": 301
       },
       {
-        "source": "/krimpo",
+        "source": "/krimpo{,/}",
         "destination": "/kasom-compress/",
         "type": 301
       },
       {
-        "source": "/krimpo/",
-        "destination": "/kasom-compress/",
-        "type": 301
-      },
-      {
-        "source": "/krimpo/ko",
+        "source": "/krimpo/ko{,/}",
         "destination": "/kasom-compress/ko/",
         "type": 301
       },
       {
-        "source": "/krimpo/ko/",
-        "destination": "/kasom-compress/ko/",
-        "type": 301
-      },
-      {
-        "source": "/krimpo/ja",
+        "source": "/krimpo/ja{,/}",
         "destination": "/kasom-compress/ja/",
         "type": 301
       },
       {
-        "source": "/krimpo/ja/",
-        "destination": "/kasom-compress/ja/",
-        "type": 301
-      },
-      {
-        "source": "/krimpo/es",
+        "source": "/krimpo/es{,/}",
         "destination": "/kasom-compress/es/",
         "type": 301
       },
       {
-        "source": "/krimpo/es/",
-        "destination": "/kasom-compress/es/",
-        "type": 301
-      },
-      {
-        "source": "/krimpo/de",
+        "source": "/krimpo/de{,/}",
         "destination": "/kasom-compress/de/",
         "type": 301
       },
       {
-        "source": "/krimpo/de/",
-        "destination": "/kasom-compress/de/",
-        "type": 301
-      },
-      {
-        "source": "/krimpo/zh-hant",
+        "source": "/krimpo/zh-hant{,/}",
         "destination": "/kasom-compress/zh-hant/",
         "type": 301
       },
       {
-        "source": "/krimpo/zh-hant/",
-        "destination": "/kasom-compress/zh-hant/",
-        "type": 301
-      },
-      {
-        "source": "/krimpo/privacy",
+        "source": "/krimpo/privacy{,/}",
         "destination": "/kasom-compress/privacy/",
         "type": 301
       },
       {
-        "source": "/krimpo/privacy/",
-        "destination": "/kasom-compress/privacy/",
-        "type": 301
-      },
-      {
-        "source": "/krimpo/support",
-        "destination": "/kasom-compress/support/",
-        "type": 301
-      },
-      {
-        "source": "/krimpo/support/",
-        "destination": "/kasom-compress/support/",
-        "type": 301
-      },
-      {
-        "source": "/krimpo/ko/privacy",
+        "source": "/krimpo/ko/privacy{,/}",
         "destination": "/kasom-compress/ko/privacy/",
         "type": 301
       },
       {
-        "source": "/krimpo/ko/privacy/",
-        "destination": "/kasom-compress/ko/privacy/",
+        "source": "/krimpo/support{,/}",
+        "destination": "/kasom-compress/support/",
         "type": 301
       },
       {
-        "source": "/krimpo/ko/support",
+        "source": "/krimpo/ko/support{,/}",
         "destination": "/kasom-compress/ko/support/",
-        "type": 301
-      },
-      {
-        "source": "/krimpo/ko/support/",
-        "destination": "/kasom-compress/ko/support/",
-        "type": 301
-      },
-      {
-        "source": "/krimpo/:path*",
-        "destination": "/kasom-compress/:path*",
         "type": 301
       }
     ],

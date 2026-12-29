@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Kasom Compress — macOS 檔案暫存架與離線圖片・影片・PDF 壓縮工具</title>
+  <title>Kasom Compress — macOS 圖片・影片・PDF 壓縮與檔案暫存架</title>
   <meta name="description" content="將圖片、影片與 PDF 拖放至 macOS 選單列暫存架，離線批次壓縮並清除 EXIF/GPS。也可直接在瀏覽器本機壓縮 JPEG、PNG 與 WebP。" />
   <meta name="theme-color" content="#EBF1F8" />
   <link rel="canonical" href="https://devluce-studio.web.app/kasom-compress/zh-hant/" />
@@ -20,7 +20,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="DevLuce Studio" />
-  <meta property="og:title" content="Kasom Compress — macOS 檔案暫存架與離線圖片・影片・PDF 壓縮工具" />
+  <meta property="og:title" content="Kasom Compress — macOS 圖片・影片・PDF 壓縮與檔案暫存架" />
   <meta property="og:description" content="零位元組上傳伺服器 — 直接在瀏覽器內壓縮 JPEG、PNG、WebP 並移除 EXIF 與 GPS 中繼資料。" />
   <meta property="og:url" content="https://devluce-studio.web.app/kasom-compress/zh-hant/" />
   <meta property="og:locale" content="zh_TW" />
@@ -29,13 +29,13 @@
   <meta property="og:locale:alternate" content="ja_JP" />
   <meta property="og:locale:alternate" content="es_ES" />
   <meta property="og:locale:alternate" content="de_DE" />
-  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/krimpo.png" />
+  <meta property="og:image" content="https://devluce-studio.web.app/assets/icons/kasom-compress.png" />
   <meta property="og:image:width" content="512" />
   <meta property="og:image:height" content="512" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Kasom Compress — macOS 檔案暫存架與離線圖片・影片・PDF 壓縮工具" />
+  <meta name="twitter:title" content="Kasom Compress — macOS 圖片・影片・PDF 壓縮與檔案暫存架" />
   <meta name="twitter:description" content="將圖片、影片與 PDF 拖放至 macOS 選單列暫存架，離線批次壓縮並清除 EXIF/GPS。也可直接在瀏覽器本機壓縮 JPEG、PNG 與 WebP。" />
-  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/krimpo.png" />
+  <meta name="twitter:image" content="https://devluce-studio.web.app/assets/icons/kasom-compress.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
@@ -73,13 +73,13 @@
     {
       "@type": "SoftwareApplication",
       "@id": "https://devluce-studio.web.app/kasom-compress/#app",
-      "name": "Kasom Compress — 檔案拖放架與批次壓縮",
-      "alternateName": "Kasom Compress: File Shelf",
+      "name": "Kasom Compress",
+      "alternateName": "Kasom Compress：圖片與 PDF 壓縮",
       "operatingSystem": "macOS 14.0+",
       "applicationCategory": "UtilitiesApplication",
       "softwareVersion": "1.0.0",
       "url": "https://devluce-studio.web.app/kasom-compress/zh-hant/",
-      "image": "https://devluce-studio.web.app/assets/icons/krimpo.png",
+      "image": "https://devluce-studio.web.app/assets/icons/kasom-compress.png",
       "inLanguage": [
         "en",
         "ko",
@@ -96,12 +96,12 @@
       "publisher": {
         "@id": "https://devluce-studio.web.app/#organization"
       },
-      "description": "Kasom Compress（com.devluce.krimpo）是一款不到 15 MB 的原生 macOS 14.0+ 工具，結合選單列與螢幕邊緣浮動檔案暫存架與離線批次圖片、影片、PDF 壓縮引擎。全程於 Mac 本機執行，不上傳雲端、無須登入，也不要求輔助使用權限。"
+      "description": "Kasom Compress是一款不到 15 MB 的原生 macOS 14.0+ 工具，結合選單列與螢幕邊緣浮動檔案暫存架與離線批次圖片、影片、PDF 壓縮引擎。全程於 Mac 本機執行，不上傳雲端、無須登入，也不要求輔助使用權限。"
     },
     {
       "@type": "WebApplication",
       "@id": "https://devluce-studio.web.app/kasom-compress/#webtool",
-      "name": "Kasom Compress 瀏覽器本機圖片壓縮工具",
+      "name": "Kasom Compress 瀏覽器圖片壓縮工具",
       "url": "https://devluce-studio.web.app/kasom-compress/zh-hant/",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "All",
@@ -142,7 +142,7 @@
         </a>
         <span class="v3-crumb__sep" aria-hidden="true">/</span>
         <span class="v3-crumb__app">
-          <img class="v3-crumb__icon" src="/assets/icons/krimpo-192.png" alt="" width="192" height="192" />
+          <img class="v3-crumb__icon" src="/assets/icons/kasom-compress-192.png" alt="" width="192" height="192" />
           <span>Kasom Compress</span>
         </span>
       </div>
@@ -163,7 +163,7 @@
     <section class="v3-app-hero v3-app-hero--light" data-app-skin="kasom-compress">
       <div class="v3-container v3-app-hero__grid">
         <div class="v3-app-hero__copy">
-          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/krimpo-192.png" alt="Kasom Compress app icon" width="192" height="192" fetchpriority="high" />
+          <img class="v3-app-icon v3-app-icon--lg" src="/assets/icons/kasom-compress-192.png" alt="Kasom Compress app icon" width="192" height="192" fetchpriority="high" />
           <h1>Kasom Compress</h1>
           <p class="v3-app-hero__lead">將圖片、影片與 PDF 拖放至不到 15 MB 的原生 macOS 選單列與螢幕邊緣暫存架，於本機離線壓縮、自動清除 EXIF/GPS 並直接拖出使用。</p>
           <div class="v3-app-hero__actions">

@@ -129,17 +129,17 @@ const PLAYSLATE_OLD_EMAIL_RE = /whchoi000@gmail\.com/i;
 const STUDIO_PROMO_COPY_RE = /(무료|\bfree\b|無料|gratis|gratuito|kostenlos|免費|구독\s*없음|엔지니어링\s*원칙|공예|정직한|만듦새|#principles)/i;
 const XSS_RE = /innerHTML|outerHTML|insertAdjacentHTML|document\.write/i;
 
-// App #23 rename (Krimpo -> Kasom Compress). Exact rules reach the final trailing-slash URL in one hop;
-// the catch-all covers every other old path.
-const KRIMPO_REDIRECTS = new Map([
-  ...["", "ko/", "ja/", "es/", "de/", "zh-hant/", "privacy/", "support/", "ko/privacy/", "ko/support/"].flatMap((sub) => [
-    [`/krimpo/${sub}`.slice(0, -1), `/kasom-compress/${sub}`],
-    [`/krimpo/${sub}`, `/kasom-compress/${sub}`],
-  ]),
-  ["/krimpo/:path*", "/kasom-compress/:path*"],
-]);
-// Allowed leftovers: bundle ID, image files awaiting new artwork, and the saved theme preference key.
-const KRIMPO_ALLOWED_RE = /com\.devluce\.krimpo|\/assets\/(?:icons|screens)\/krimpo(?:-[a-z0-9]+)?\.(?:png|webp)|"krimpo-theme"/g;
+// App #23 rename (Krimpo -> Kasom Compress): one rule per old page, each matching with and without the trailing slash.
+const KRIMPO_REDIRECTS = new Map(
+  ["", "ko/", "ja/", "es/", "de/", "zh-hant/", "privacy/", "ko/privacy/", "support/", "ko/support/"].map((sub) => [
+    `/krimpo/${sub}`.slice(0, -1) + "{,/}",
+    `/kasom-compress/${sub}`,
+  ])
+);
+// Allowed leftovers: bundle ID, screenshots awaiting new captures, and the saved theme preference key.
+const KRIMPO_ALLOWED_RE = /com\.devluce\.krimpo|\/assets\/screens\/krimpo-(?:s[1-5]|thumb)\.webp|"krimpo-theme"/g;
+// Version 1.0 ships without purchases or subscriptions.
+const KASOM_COMPRESS_PAYMENT_RE = /(StoreKit|in-app\s+purchase|restore\s+purchases|subscription|인앱\s*결제|결제|구독|구매\s*복원)/i;
 
 const errors = [];
 const warnings = [];
@@ -269,6 +269,9 @@ for (const f of textFiles) {
   }
   if ((rel.startsWith("celrik/") || HUB_PAGES.includes(rel)) && CELRIK_521_RE.test(content)) {
     errors.push(`Forbidden Celrik Apple 5.2.1 trademark found in firebase-hosting/public/${rel}`);
+  }
+  if (rel.startsWith("kasom-compress/") && KASOM_COMPRESS_PAYMENT_RE.test(content)) {
+    errors.push(`Forbidden purchase/subscription wording found in firebase-hosting/public/${rel}`);
   }
   if ((rel.startsWith("kasom-compress/") || HUB_PAGES.includes(rel)) && KASOM_COMPRESS_521_RE.test(content)) {
     errors.push(`Forbidden Kasom Compress Apple 5.2.1 trademark found in firebase-hosting/public/${rel}`);
@@ -1153,12 +1156,11 @@ if (!fs.existsSync(firebaseJsonPath)) {
           errors.push(`firebase.json unexpected redirect rule (AASA must stay redirect-free): ${JSON.stringify(rd)}`);
         }
       }
-      // First match wins: every exact page rule must exist and precede the catch-all.
       const krimpoSources = fbCfg.hosting.redirects
         .map((r) => r?.source)
         .filter((src) => typeof src === "string" && src.startsWith("/krimpo"));
       if (JSON.stringify(krimpoSources) !== JSON.stringify([...KRIMPO_REDIRECTS.keys()])) {
-        errors.push("firebase.json /krimpo -> /kasom-compress/ redirects are incomplete or out of order");
+        errors.push("firebase.json /krimpo -> /kasom-compress/ redirects are incomplete");
       }
       if (!fbCfg.hosting.redirects.some((r) => r?.source === "/stanch/en/" && r?.destination === "/stanch/" && r?.type === 301)) {
         errors.push("firebase.json missing required /stanch/en/ -> /stanch/ 301 redirect");

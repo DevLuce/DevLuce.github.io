@@ -230,7 +230,6 @@ export const APP_V3_META = {
   },
   "kasom-compress": {
     name: "Kasom Compress",
-    iconSlug: "krimpo", // icon files keep the old name until the new artwork replaces them
     platform: "macos",
     operatingSystem: "macOS 14.0+",
     catGroup: "utilities",
@@ -3254,11 +3253,6 @@ export const APP_V3_COPY = {
     },
   },
 };
-
-/** Base file name under /assets/icons/ (differs from the slug only after an app rename). */
-export function getIconSlug(slug) {
-  return APP_V3_META[slug].iconSlug || slug;
-}
 
 export function getNextSlug(slug) {
   const idx = STUDIO_ORDER_SLUGS.indexOf(slug);

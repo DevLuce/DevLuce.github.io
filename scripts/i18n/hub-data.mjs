@@ -28,7 +28,6 @@ import {
   BENTO_FLAGSHIP_SLUGS,
   HERO_FEATURED_SLUGS,
   SCREEN_MANIFEST,
-  getIconSlug,
   STUDIO_ORDER_SLUGS,
   STUDIO_UI,
   WORKBENCH_TOOL_SLUGS,
@@ -168,7 +167,7 @@ export function renderHubPage(langKey) {
     const copy = APP_V3_COPY[slug][langKey];
     const screen = SCREEN_MANIFEST[slug].screens[0];
     const isActive = idx === 0;
-    return `              <button type="button" class="stage-chip${isActive ? " is-active" : ""}" role="tab" aria-selected="${isActive ? "true" : "false"}" data-stage-pick="${slug}" data-stage-name="${escHtml(meta.name)}" data-stage-sub="${escHtml(copy.short)}" data-stage-href="${pagePath(slug, langKey)}" data-stage-icon="/assets/icons/${getIconSlug(slug)}-192.png" data-stage-src="${screen.src}" data-stage-w="${screen.width}" data-stage-h="${screen.height}">
+    return `              <button type="button" class="stage-chip${isActive ? " is-active" : ""}" role="tab" aria-selected="${isActive ? "true" : "false"}" data-stage-pick="${slug}" data-stage-name="${escHtml(meta.name)}" data-stage-sub="${escHtml(copy.short)}" data-stage-href="${pagePath(slug, langKey)}" data-stage-icon="/assets/icons/${slug}-192.png" data-stage-src="${screen.src}" data-stage-w="${screen.width}" data-stage-h="${screen.height}">
                 <span class="stage-chip__dot" style="background:${meta.accent}" aria-hidden="true"></span>
                 <span>${escHtml(meta.name)}</span>
               </button>`;
@@ -213,7 +212,7 @@ export function renderHubPage(langKey) {
     return `          <article class="bento-card bento-card--span-${meta.bentoSpan} ${toneClass}" data-app-skin="${slug}">
             <div class="bento-card__body">
               <div class="bento-card__head">
-                <img class="v3-app-icon v3-app-icon--md" src="/assets/icons/${getIconSlug(slug)}-192.png" alt="${escHtml(meta.name)} icon" width="192" height="192" loading="lazy" decoding="async" />
+                <img class="v3-app-icon v3-app-icon--md" src="/assets/icons/${slug}-192.png" alt="${escHtml(meta.name)} icon" width="192" height="192" loading="lazy" decoding="async" />
                 <div>
                   <h3 class="bento-card__title">${escHtml(meta.name)}</h3>
                   <span class="bento-card__cat">${escHtml(catText)}</span>
@@ -264,8 +263,8 @@ ${mediaHtml}
     const iosUnivBadge = meta.platform === "ios-universal" ? `<span class="index-tag index-tag--ios-univ">${escHtml(UI.tagIOSUniversal)}</span>` : "";
     const iosBadge = meta.platform === "ios" ? `<span class="index-tag index-tag--ios">${escHtml(UI.tagIOS)}</span>` : "";
     const toolBadge = meta.hasTool ? `<span class="index-tag">${escHtml(UI.tagWebTool)}</span>` : "";
-    return `            <a class="index-row${idx === 0 ? " is-previewed" : ""}" href="${href}" data-app-cat="${meta.catGroup}" data-has-tool="${meta.hasTool ? "true" : "false"}" data-preview-slug="${slug}" data-preview-name="${escHtml(meta.name)}" data-preview-sub="${escHtml(copy.short)}" data-preview-icon="/assets/icons/${getIconSlug(slug)}-192.png" data-preview-src="${s1.src}" data-preview-w="${s1.width}" data-preview-h="${s1.height}">
-              <img class="v3-app-icon v3-app-icon--sm" src="/assets/icons/${getIconSlug(slug)}-192.png" alt="${escHtml(meta.name)} icon" width="192" height="192" loading="lazy" decoding="async" />
+    return `            <a class="index-row${idx === 0 ? " is-previewed" : ""}" href="${href}" data-app-cat="${meta.catGroup}" data-has-tool="${meta.hasTool ? "true" : "false"}" data-preview-slug="${slug}" data-preview-name="${escHtml(meta.name)}" data-preview-sub="${escHtml(copy.short)}" data-preview-icon="/assets/icons/${slug}-192.png" data-preview-src="${s1.src}" data-preview-w="${s1.width}" data-preview-h="${s1.height}">
+              <img class="v3-app-icon v3-app-icon--sm" src="/assets/icons/${slug}-192.png" alt="${escHtml(meta.name)} icon" width="192" height="192" loading="lazy" decoding="async" />
               <div class="index-row__main">
                 <div class="index-row__top">
                   <span class="index-row__name">${escHtml(meta.name)}</span>
@@ -381,7 +380,7 @@ ${JSON.stringify(jsonLd, null, 2)}
 
           <div class="hardware-stage__meta">
             <div class="hardware-stage__info">
-              <img class="v3-app-icon v3-app-icon--xs" data-stage-icon-img src="/assets/icons/${getIconSlug(firstHero)}-192.png" alt="" width="192" height="192" />
+              <img class="v3-app-icon v3-app-icon--xs" data-stage-icon-img src="/assets/icons/${firstHero}-192.png" alt="" width="192" height="192" />
               <div class="hardware-stage__text">
                 <div class="hardware-stage__name" data-stage-title>${escHtml(APP_V3_META[firstHero].name)}</div>
                 <div class="hardware-stage__sub" data-stage-sub>${escHtml(APP_V3_COPY[firstHero][langKey].short)}</div>
@@ -454,7 +453,7 @@ ${indexRowsHtml}
             </div>
             <div class="index-preview__foot">
               <div class="index-preview__id">
-                <img class="v3-app-icon v3-app-icon--xs" data-preview-out-icon src="/assets/icons/${getIconSlug(defaultPrevSlug)}-192.png" alt="" width="192" height="192" />
+                <img class="v3-app-icon v3-app-icon--xs" data-preview-out-icon src="/assets/icons/${defaultPrevSlug}-192.png" alt="" width="192" height="192" />
                 <div>
                   <div class="index-preview__name" data-preview-out-name>${escHtml(defaultPrevMeta.name)}</div>
                   <div class="index-preview__sub" data-preview-out-sub>${escHtml(defaultPrevCopy.short)}</div>
