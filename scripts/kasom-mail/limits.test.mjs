@@ -8,7 +8,7 @@ import { after, before, test } from "node:test";
 import { unzipSync } from "../../firebase-hosting/public/kasom-mail/assets/vendor/fflate-0.8.4/fflate.mjs";
 import { PAGES } from "../i18n/kasom-mail.mjs";
 import { asFile, BROWSER, launch, load, mailFrame, openTool, PUBLIC_MAILS, saved, startServer, WORK } from "./lib.mjs";
-import { makeCfb, makeEml, makeMsg } from "./make.mjs";
+import { makeCfb, makeEml, makeMsg, makeShared } from "./make.mjs";
 
 const { errors, ...ui } = PAGES.ko.ui;
 const DIR = path.join(WORK, `limits-${BROWSER}-${process.pid}`);
@@ -73,21 +73,14 @@ test("explanations: bomb, damaged, encrypted, empty, wrong kind, over 25 MB", as
 });
 
 test("more than 50 MB of attachments inside a file under 25 MB is stopped before it is unpacked", async (t) => {
-  // Eleven attachments that share one stored block of 6 MB.
-  const b = makeMsg({ subject: "s", text: "t", attachments: Array.from({ length: 11 }, (_, i) => ({ name: `${i}.bin`, bytes: i ? [1, 2] : new Uint8Array(6_000_000).fill(65) })) });
-  const dv = new DataView(b.buffer, b.byteOffset);
-  const small = [];
-  let start = 0;
-  for (let o = (dv.getUint32(48, true) + 1) * 512; dv.getUint16(o + 64, true) > 0 && dv.getUint16(o + 64, true) <= 64; o += 128)
-    if (Buffer.from(b.buffer, b.byteOffset + o, 40).toString("utf16le") === "__substg1.0_37010102") dv.getUint32(o + 120, true) > 100 ? (start = dv.getUint32(o + 116, true)) : small.push(o);
-  const point = (n) => small.slice(0, n).forEach((o) => (dv.setUint32(o + 116, start, true), dv.setUint32(o + 120, 6_000_000, true)));
-  point(7);
+  const { bytes: b, share } = makeShared();
+  share(7);
   const fits = await memory(() => load(page, put("shared-48.msg", b)));
   assert.equal(fits.value, "", "8 × 6 MB = 48 MB opens");
   t.diagnostic(line("48 MB unpacked from a 6 MB file", fits));
   const zip = unzipSync(new Uint8Array((await saved(page, () => page.click("#zip"))).bytes));
   assert.equal(Object.values(zip).reduce((n, x) => n + x.length, 0), 48_000_006);
-  point(10);
+  share(10);
   const over = await memory(() => load(page, put("shared-66.msg", b)));
   assert.equal(over.value, errors.big);
   t.diagnostic(line("66 MB unpacked from a 6 MB file", over));

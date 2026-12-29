@@ -118,5 +118,15 @@ export function makeTnef(mail) {
 }
 
 export const MAKERS = { eml: ["mail.eml", makeEml], msg: ["mail.msg", makeMsg], tnef: ["winmail.dat", makeTnef] };
+/** Eleven attachments, one of 6 MB; share(n) lets n of the others point at the same stored block, so a 6 MB file unpacks to (n + 1) × 6 MB. */
+export function makeShared() {
+  const b = makeMsg({ subject: "s", text: "t", attachments: Array.from({ length: 11 }, (_, i) => ({ name: `${i}.bin`, bytes: i ? [1, 2] : new Uint8Array(6_000_000).fill(65) })) });
+  const dv = new DataView(b.buffer, b.byteOffset);
+  const small = [];
+  let start = 0;
+  for (let o = (dv.getUint32(48, true) + 1) * 512; dv.getUint16(o + 64, true) > 0 && dv.getUint16(o + 64, true) <= 64; o += 128)
+    if (Buffer.from(b.buffer, b.byteOffset + o, 40).toString("utf16le") === "__substg1.0_37010102") dv.getUint32(o + 120, true) > 100 ? (start = dv.getUint32(o + 116, true)) : small.push(o);
+  return { bytes: b, share: (n) => small.slice(0, n).forEach((o) => (dv.setUint32(o + 116, start, true), dv.setUint32(o + 120, 6_000_000, true))) };
+}
 /** A real picture of one colour, without any library. */
 export const GIF = Uint8Array.from(Buffer.from("R0lGODlhAQABAIAAAP8AAP///yH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==", "base64"));

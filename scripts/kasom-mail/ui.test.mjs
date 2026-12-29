@@ -6,6 +6,7 @@ import { after, before, test } from "node:test";
 import { PAGES } from "../i18n/kasom-mail.mjs";
 import { asFile, BROWSER, launch, load, mailFrame, openTool, PUBLIC_MAILS, ROOT, SEGS, startServer } from "./lib.mjs";
 import { makeEml } from "./make.mjs";
+import { STATES } from "./states.mjs";
 
 const AXE = process.env.KM_AXE || path.join(PUBLIC_MAILS, "../npm/src/axe-core-4.14.1/axe.min.js");
 let server, browser;
@@ -34,7 +35,7 @@ const spill = () => {
     if (r.width && (r.right > width + 1 || r.left < -1)) out.push(`${name} out of the window`);
     const s = getComputedStyle(e);
     if (e.scrollWidth > e.clientWidth + 1 && e.clientWidth && !/auto|scroll/.test(s.overflowX) && s.display !== "inline") out.push(`${name} cut ${e.scrollWidth} > ${e.clientWidth}`);
-    if (e.localName === "button" && e.scrollHeight > e.clientHeight + 1) out.push(`${name} cut below`);
+    if (e.matches("button, #error, #notes li, #blocked p, .km-chip *") && e.scrollHeight > e.clientHeight + 1) out.push(`${name} cut below`);
   }
   return out;
 };
@@ -74,6 +75,39 @@ for (const seg of SEGS)
       }
     t.diagnostic(`${BROWSER}: ${checked} states`);
   });
+
+test("every message about a file fits a phone screen in six languages", { timeout: 120_000 }, async (t) => {
+  await Promise.all(SEGS.map(async (seg) => {
+    const page = await fresh(t, { viewport: { width: 390, height: 844 } }, seg);
+    const { ui } = Object.values(PAGES).find((p) => p.seg === seg);
+    for (const [name, file, expected, where] of STATES) {
+      const error = await load(page, file);
+      assert.equal(!!error, where === "#error", `${seg} ${name}: ${error}`);
+      const shown = page.locator(where);
+      assert.deepEqual((await shown.allTextContents()).filter(Boolean), expected(ui), `${seg} ${name}`);
+      for (const box of await shown.all()) assert.ok(await box.isVisible());
+      assert.deepEqual(await page.evaluate(spill), [], `${seg} ${name}`);
+      if (name.startsWith("calendar")) assert.equal((await page.locator("#fields dt").allTextContents()).includes(ui.date), name === "calendar");
+    }
+    assert.deepEqual(page.errors, []);
+  }));
+  t.diagnostic(`${BROWSER}: ${STATES.length} states × ${SEGS.length} languages at 390 px`);
+});
+
+test("the sample button is one line on a phone in every language", async (t) => {
+  for (const seg of SEGS) {
+    const page = await fresh(t, { viewport: { width: 390, height: 844 } }, seg);
+    const m = await page.locator("[data-sample]").first().evaluate((e) => {
+      const range = document.createRange();
+      range.selectNodeContents(e);
+      const text = range.getBoundingClientRect();
+      const row = e.parentElement.getBoundingClientRect();
+      return { lines: new Set([...range.getClientRects()].map((r) => Math.round(r.top))).size, text: +text.width.toFixed(1), button: +e.getBoundingClientRect().width.toFixed(1), height: +e.getBoundingClientRect().height.toFixed(1), row: +row.width.toFixed(1) };
+    });
+    t.diagnostic(`${BROWSER} ${seg || "en"}: ${JSON.stringify(m)}`);
+    assert.equal(m.lines, 1, seg);
+  }
+});
 
 test("axe: no accessibility violations in six languages, light and dark, every state", { timeout: 120_000 }, async (t) => {
   let runs = 0;

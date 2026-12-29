@@ -1,7 +1,8 @@
-/** Screens for the report, from the built-in samples only. Usage: KM_BROWSER=webkit node scripts/kasom-mail/capture.mjs */
+/** Screens for the report, from the built-in samples and invented mails only. Usage: KM_BROWSER=webkit node scripts/kasom-mail/capture.mjs */
 import fs from "node:fs";
 import path from "node:path";
 import { asFile, BROWSER, launch, load, mailFrame, openTool, SEGS, SHOTS, startServer } from "./lib.mjs";
+import { STATES } from "./states.mjs";
 
 fs.mkdirSync(SHOTS, { recursive: true });
 const server = await startServer();
@@ -37,6 +38,13 @@ await Promise.all(
           await page.evaluate(() => document.getElementById("tool").scrollIntoView());
           await shot(page, name("6-queue"));
         }
+        if (width === 390 && colorScheme === "light")
+          for (const [state, file] of STATES) {
+            const error = await load(page, file);
+            await page.waitForTimeout(100);
+            await (error ? page.evaluate(() => document.getElementById("tool").scrollIntoView()) : toMail(page));
+            await shot(page, name(`7-${state}`));
+          }
         await page.close();
       }
     })
