@@ -137,8 +137,8 @@ const KRIMPO_REDIRECTS = new Map(
     `/kasom-compress/${sub}`,
   ])
 );
-// Allowed leftovers: screenshots awaiting new captures, and the saved theme preference key.
-const KRIMPO_ALLOWED_RE = /\/assets\/screens\/krimpo-(?:s[1-5]|thumb)\.webp|"krimpo-theme"/g;
+// Allowed leftover: the saved theme preference key.
+const KRIMPO_ALLOWED_RE = /"krimpo-theme"/g;
 // Version 1.0 ships without purchases or subscriptions.
 const KASOM_COMPRESS_PAYMENT_RE = /(StoreKit|in-app\s+purchase|restore\s+purchases|subscription|인앱\s*결제|결제|구독|구매\s*복원)/i;
 

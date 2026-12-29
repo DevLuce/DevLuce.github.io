@@ -405,7 +405,7 @@ ${JSON.stringify(jsonLd, null, 2)}
               <h4 class="preview-panel__title" data-role="preview-title"></h4>
             </div>
             <div class="preview-panel__stage">
-              <img data-role="preview-img" src="/assets/screens/krimpo-thumb.webp" alt="Compressed image preview" width="480" height="300" />
+              <img data-role="preview-img" src="/assets/screens/kasom-compress-thumb.webp" alt="Compressed image preview" width="480" height="300" />
             </div>
           </div>
 
