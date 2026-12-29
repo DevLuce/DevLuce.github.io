@@ -88,11 +88,11 @@ const SOURCES = {
     resizeWidth: 960,
     isLandscape16x10: true,
     screens: [
-      "/Volumes/DevCache/factory-release-artifacts/kasom-compress-1.0.0-3/final-4f47b4e/store-raw/mas-en-01.png",
-      "/Volumes/DevCache/factory-release-artifacts/kasom-compress-1.0.0-3/final-4f47b4e/store-raw/mas-en-02.png",
-      "/Volumes/DevCache/factory-release-artifacts/kasom-compress-1.0.0-3/final-4f47b4e/store-raw/mas-en-03.png",
-      "/Volumes/DevCache/factory-release-artifacts/kasom-compress-1.0.0-3/final-4f47b4e/store-raw/mas-en-04.png",
-      "/Volumes/DevCache/factory-release-artifacts/kasom-compress-1.0.0-3/final-4f47b4e/store-raw/mas-en-05.png",
+      "/Volumes/DevCache/factory-release-artifacts/kasom-compress-1.0.0-3/final-8a11bb6/store-raw/mas-en-01.png",
+      "/Volumes/DevCache/factory-release-artifacts/kasom-compress-1.0.0-3/final-8a11bb6/store-raw/mas-en-02.png",
+      "/Volumes/DevCache/factory-release-artifacts/kasom-compress-1.0.0-3/final-8a11bb6/store-raw/mas-en-03.png",
+      "/Volumes/DevCache/factory-release-artifacts/kasom-compress-1.0.0-3/final-8a11bb6/store-raw/mas-en-04.png",
+      "/Volumes/DevCache/factory-release-artifacts/kasom-compress-1.0.0-3/final-8a11bb6/store-raw/mas-en-05.png",
     ],
   },
   celrik: {

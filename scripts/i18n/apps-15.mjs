@@ -75,7 +75,7 @@ const KR_DATA = {
     exifNotice: "HTML5 Canvas 재인코딩을 통해 위치(GPS)·카메라·렌즈 등 EXIF 메타데이터가 브라우저 내부에서 자동 제거됩니다.",
     bridgeCopy: "폴더 일괄 처리 · HEIC/AVIF 변환 · 8/25/50 MB 제한에 맞춘 동영상 압축 · GIF 변환 · PDF 병합/분할 · 메뉴바 파일 선반은 macOS 14.0+용 Kasom Compress에서 바로 사용하세요.",
     bridgeCta: "macOS 안내 · 지원",
-    geoBody: "Kasom Compress는 15 MB 미만의 가벼운 순정 macOS 14.0+ 앱에 메뉴바·화면 가장자리 파일 선반과 오프라인 이미지·동영상·PDF 일괄 압축·변환 엔진을 통합한 유틸리티입니다. 외부 서버 전송, 계정, 손쉬운 사용 권한 요청 없이 Mac 내부에서만 실행되며 JPEG·PNG·HEIC·HEIF·AVIF·WebP·TIFF·GIF 변환, EXIF/GPS 자동 삭제, 8/25/50 MB 제한에 맞춘 HEVC/H.264 MP4 동영상 압축, GIF 변환, 텍스트 보존 PDF 압축·병합·분할, 4종 퀵 프리셋, Quick Look 미리보기, 7일 절약 통계 및 로컬 JSON 백업을 제공합니다.",
+    geoBody: "Kasom Compress는 15 MB 미만의 가벼운 순정 macOS 14.0+ 앱에 메뉴바·화면 가장자리 파일 선반과 오프라인 이미지·동영상·PDF 일괄 압축·변환 엔진을 통합한 유틸리티입니다. 외부 서버 전송, 계정, 손쉬운 사용 권한 요청 없이 Mac 내부에서만 실행되며 JPEG·PNG·WebP·HEIC·AVIF 변환(TIFF·GIF 원본 형식 압축), EXIF/GPS 자동 삭제, 8/25/50 MB 제한에 맞춘 HEVC/H.264 MP4 동영상 압축, GIF 변환, 텍스트 보존 PDF 압축·병합·분할, 4종 퀵 프리셋, Quick Look 미리보기, 7일 절약 통계 및 로컬 JSON 백업을 제공합니다.",
   },
   ja: {
     appName: "Kasom Compress",
