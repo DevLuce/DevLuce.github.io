@@ -63,6 +63,7 @@ const APP_SLUGS = [
 ];
 
 const TERMS_SLUGS = ["floor2d", "invopdf"];
+const APP_FAVICON_SLUGS = ["kasom-compress"];
 const SIX_LANG_POLICY_SLUGS = ["stanch"];
 const RANKRAIL_TOOL_SLUGS = ["charts", "localizations", "metadata-linter"];
 const PLAYSLATE_TOOL_SLUGS = ["soccer", "futsal", "basketball", "handball", "volleyball", "hockey", "water-polo"];
@@ -136,8 +137,8 @@ const KRIMPO_REDIRECTS = new Map(
     `/kasom-compress/${sub}`,
   ])
 );
-// Allowed leftovers: bundle ID, screenshots awaiting new captures, and the saved theme preference key.
-const KRIMPO_ALLOWED_RE = /com\.devluce\.krimpo|\/assets\/screens\/krimpo-(?:s[1-5]|thumb)\.webp|"krimpo-theme"/g;
+// Allowed leftovers: screenshots awaiting new captures, and the saved theme preference key.
+const KRIMPO_ALLOWED_RE = /\/assets\/screens\/krimpo-(?:s[1-5]|thumb)\.webp|"krimpo-theme"/g;
 // Version 1.0 ships without purchases or subscriptions.
 const KASOM_COMPRESS_PAYMENT_RE = /(StoreKit|in-app\s+purchase|restore\s+purchases|subscription|인앱\s*결제|결제|구독|구매\s*복원)/i;
 
@@ -612,10 +613,22 @@ for (const file of htmlFiles) {
   if (!headMatch || !headMatch[1].includes('<link rel="stylesheet" href="/studio-shared.css" />')) {
     errors.push(`${rel}: missing <link rel="stylesheet" href="/studio-shared.css" /> in <head>`);
   }
-  if (!headMatch || !headMatch[1].includes('<link rel="icon" type="image/svg+xml" href="/favicon.svg" />')) {
+  const favSlug = APP_FAVICON_SLUGS.find((s) => rel.startsWith(`${s}/`));
+  if (favSlug) {
+    for (const tag of [
+      `<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/${favSlug}-192.png" />`,
+      `<link rel="apple-touch-icon" sizes="512x512" href="/assets/icons/${favSlug}.png" />`,
+    ]) {
+      if (!headMatch || !headMatch[1].includes(tag)) errors.push(`${rel}: missing ${tag} in <head>`);
+    }
+    if (headMatch && /href="\/(?:favicon|apple-touch-icon)/.test(headMatch[1])) {
+      errors.push(`${rel}: studio favicon must not be mixed with the app favicon`);
+    }
+  }
+  if (!favSlug && !headMatch?.[1].includes('<link rel="icon" type="image/svg+xml" href="/favicon.svg" />')) {
     errors.push(`${rel}: missing Concept A <link rel="icon" type="image/svg+xml" href="/favicon.svg" /> in <head>`);
   }
-  if (!headMatch || !headMatch[1].includes('<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />')) {
+  if (!favSlug && !headMatch?.[1].includes('<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />')) {
     errors.push(`${rel}: missing Concept A <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" /> in <head>`);
   }
 

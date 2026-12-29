@@ -204,7 +204,7 @@ function syncSharedChrome(html, { baseSlug, langKey, koOnly = false, section = "
   // 2. Inject /studio-lang.js and unified DevLuce brand icons immediately after hreflang="x-default"
   html = html.replace(
     /([ \t]*<link rel="alternate" hreflang="x-default" href="[^"]*"\s*\/?>\r?\n)/,
-    `$1${renderStudioLangScript()}\n${renderStudioFaviconLinks()}\n`
+    `$1${renderStudioLangScript()}\n${renderStudioFaviconLinks(baseSlug)}\n`
   );
 
   // 3. Inject /studio-shared.css immediately after the page's primary local stylesheet

@@ -36,6 +36,7 @@ export const APP_SLUGS = [
 ];
 
 export const TERMS_SLUGS = ["floor2d", "invopdf"];
+export const APP_FAVICON_SLUGS = ["kasom-compress"];
 export const SIX_LANG_POLICY_SLUGS = ["stanch"];
 
 export const LANGS = [
@@ -227,7 +228,14 @@ export function renderBrandMarkSvg(size = 24, className = "v3-brand__svg") {
   return `<svg class="${className}" width="${size}" height="${size}" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path fill="currentColor" d="M 10 8 H 30 A 24 24 0 0 1 51.4 21.1 L 35.8 28.7 L 22 18.6 V 45.4 L 35.8 35.3 L 51.4 42.9 A 24 24 0 0 1 30 56 H 10 Z"/><polygon fill="currentColor" points="45.2,32 56,26.8 56,37.2"/></svg>`;
 }
 
-export function renderStudioFaviconLinks() {
+/** Studio brand icons by default; apps listed in APP_FAVICON_SLUGS use their own icon. */
+export function renderStudioFaviconLinks(slug = "") {
+  if (APP_FAVICON_SLUGS.includes(slug)) {
+    return [
+      `  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/${slug}-192.png" />`,
+      `  <link rel="apple-touch-icon" sizes="512x512" href="/assets/icons/${slug}.png" />`,
+    ].join("\n");
+  }
   return [
     `  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />`,
     `  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />`,

@@ -220,7 +220,7 @@ export function composeAppV3Page(slug, langKey, legacyHtml) {
   headInner = headInner.replace(/^[ \t]*<link\s+rel="(?:icon|apple-touch-icon)"[^>]*>\r?\n?/gim, "");
   headInner = headInner.replace(
     /([ \t]*<script src="\/studio-lang\.js"><\/script>\r?\n)/,
-    `$1${renderStudioFaviconLinks()}\n`
+    `$1${renderStudioFaviconLinks(slug)}\n`
   );
   // Inject iOS Smart App Banner strictly for live iOS apps (never for pending/unapproved iOS apps)
   headInner = headInner.replace(/^[ \t]*<meta\s+name="apple-itunes-app"[^>]*>\r?\n?/gim, "");
