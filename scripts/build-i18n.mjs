@@ -46,7 +46,6 @@ import { renderSkuro } from "./i18n/apps-11.mjs";
 import { renderCelrik } from "./i18n/apps-13.mjs";
 import { renderLodara, renderLodaraPolicy } from "./i18n/apps-14.mjs";
 import { renderKasomCompress } from "./i18n/apps-15.mjs";
-import { renderKogvel } from "./i18n/apps-16.mjs";
 import { renderCutlo } from "./i18n/apps-17.mjs";
 import { renderPokbi } from "./i18n/apps-18.mjs";
 import { renderFloor2D } from "./i18n/apps-19.mjs";
@@ -103,7 +102,6 @@ const APP_RENDERERS = {
   skuro: renderSkuro,
   celrik: renderCelrik,
   "kasom-compress": renderKasomCompress,
-  kogvel: renderKogvel,
   cutlo: renderCutlo,
   pokbi: renderPokbi,
   floor2d: renderFloor2D,

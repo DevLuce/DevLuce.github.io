@@ -25,7 +25,6 @@ export const APP_SLUGS = [
   "lodara",
   "kasom-compress",
   "kasom-redact",
-  "kogvel",
   "cutlo",
   "pokbi",
   "floor2d",

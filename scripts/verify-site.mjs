@@ -52,7 +52,6 @@ const APP_SLUGS = [
   "lodara",
   "kasom-compress",
   "kasom-redact",
-  "kogvel",
   "cutlo",
   "pokbi",
   "floor2d",
@@ -106,7 +105,6 @@ const SKURO_521_RE = /\b(?:Point\s+Blur|Mosaic\s+Pixelate|Censor\s+Photo|Blur\s+
 const SKURO_IPHONE_RE = /\biPhone\b/i;
 const CELRIK_521_RE = /\b(?:FlipaClip|Procreate(?:\s+Dreams)?|Adobe(?:\s+(?:Animate|Fresco))?|RoughAnimator|Animation\s+Desk|Callipeg|ToonSquid|Folioscope|Stick\s+Nodes|Flipnote)\b/i;
 const KASOM_COMPRESS_521_RE = /\b(?:Dropshelf|Dropover|Yoink|ImageOptim|TinyPNG|TinyJPG|HandBrake|Permute|Dropzone\s+4|PDFgear|Pixelmator|PDF\s+Squeezer|Squash\s+3|PDF\s+Expert|Squoosh|CleanShot|1Password|Bitwarden)\b/i;
-const KOGVEL_521_RE = /\b(?:Bloons|Kingdom\s+Rush|Gear\s+Fight|Plants\s+vs\.?\s+Zombies|Clash\s+Royale|BTD6)\b/i;
 const CUTLO_521_RE = /\b(?:Photoroom|Remove\.bg|Canva|Photoshop|Picsart|Lightroom|Pixelmator|Depop|Poshmark|Mercari|eBay|Karrot|KakaoTalk|WhatsApp|Instagram|Apple\s+Vision|Google\s+ML\s+Kit)\b/i;
 const POKBI_521_RE = /(\b(?:Tamagotchi|Pixel\s+Pals|Widgetable|Neko\s+Atsume|Pou)\b|다마고치|たまごっち|ねこあつめ)/i;
 const FLOOR2D_521_RE = /(\b(?:Planner\s*5D|magicplan|Keyplan\s*3D|RoomSketcher|Floor\s+Plan\s+Creator|Live\s+Home\s+3D|Roomle|CubiCasa|Morpholio|Polycam|AutoCAD|SketchUp|Homestyler|RoomScan|Sweet\s+Home\s+3D|IKEA)\b|間取りTouch|오늘의집)/i;
@@ -283,9 +281,6 @@ for (const f of textFiles) {
   }
   if ((rel.startsWith("kasom-compress/") || HUB_PAGES.includes(rel)) && KASOM_COMPRESS_521_RE.test(content)) {
     errors.push(`Forbidden Kasom Compress Apple 5.2.1 trademark found in firebase-hosting/public/${rel}`);
-  }
-  if ((rel.startsWith("kogvel/") || HUB_PAGES.includes(rel)) && KOGVEL_521_RE.test(content)) {
-    errors.push(`Forbidden Kogvel Apple 5.2.1 trademark found in firebase-hosting/public/${rel}`);
   }
   if ((rel.startsWith("cutlo/") || HUB_PAGES.includes(rel)) && CUTLO_521_RE.test(content)) {
     errors.push(`Forbidden Cutlo Apple 5.2.1 trademark found in firebase-hosting/public/${rel}`);
@@ -741,7 +736,6 @@ for (const file of htmlFiles) {
       val.startsWith("celrik://") ||
       val.startsWith("lodara://") ||
       val.startsWith("krimpo://") ||
-      val.startsWith("kogvel://") ||
       val.startsWith("cutlo://") ||
       val.startsWith("pokbi://") ||
       val.startsWith("floor2d://") ||
@@ -911,8 +905,6 @@ for (const relJs of [
   "celrik/celrik-ui.js",
   "kasom-compress/kasom-compress-engine.js",
   "kasom-compress/kasom-compress-ui.js",
-  "kogvel/kogvel-engine.js",
-  "kogvel/kogvel-ui.js",
   "cutlo/cutlo-engine.js",
   "cutlo/cutlo-ui.js",
   "pokbi/pokbi-engine.js",
@@ -950,7 +942,7 @@ if (!ghIndex.includes('<link rel="canonical" href="https://devluce.github.io/">'
 if (!ghIndex.includes("https://apps.apple.com/kr/app/id6799967025")) {
   errors.push("Root index.html missing Today Mound App Store URL");
 }
-if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|celrik|krimpo|kasom-compress|kogvel|cutlo|pokbi|floor2d|invopdf|stanch|FAQPage)/i.test(ghIndex)) {
+if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|celrik|krimpo|kasom-compress|cutlo|pokbi|floor2d|invopdf|stanch|FAQPage)/i.test(ghIndex)) {
   errors.push("Root index.html must not expose factory/legacy app slugs or FAQPage");
 }
 const ghRobots = fs.readFileSync(path.join(REPO_ROOT, "robots.txt"), "utf8").trim();
@@ -973,7 +965,7 @@ if (!fs.existsSync(ghSitemapPath)) {
   if (!ghSitemap.includes("<loc>https://devluce.github.io/</loc>")) {
     errors.push("Root sitemap.xml missing https://devluce.github.io/");
   }
-  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|celrik|krimpo|kasom-compress|kogvel|cutlo|pokbi|floor2d|invopdf|stanch)/i.test(ghSitemap)) {
+  if (/(swipeclean|crowngrid|zeroslip|studyblock|piprelic|ricoflux|loadrack|peakdeck|neatloop|twinspool|retrohue|blindslot|glazesort|foilclash|akefuda|numdraft|notegrand|reelyn|skuro|celrik|krimpo|kasom-compress|cutlo|pokbi|floor2d|invopdf|stanch)/i.test(ghSitemap)) {
     errors.push("Root sitemap.xml must not include legacy or factory app paths");
   }
 }

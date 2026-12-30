@@ -72,17 +72,6 @@ const SOURCES = {
       "projects/202612-app-25-utility/captures/store-raw/ios-69-en-s5.png",
     ],
   },
-  kogvel: {
-    hasTool: true,
-    thumbCropRatio: 0.48,
-    screens: [
-      "projects/202612-app-24-defense/captures/store-raw/ios-69-en-s1.png",
-      "projects/202612-app-24-defense/captures/store-raw/ios-69-en-s2.png",
-      "projects/202612-app-24-defense/captures/store-raw/ios-69-en-s3.png",
-      "projects/202612-app-24-defense/captures/store-raw/ios-69-en-s4.png",
-      "projects/202612-app-24-defense/captures/store-raw/ios-69-en-s5.png",
-    ],
-  },
   "kasom-compress": {
     hasTool: true,
     resizeWidth: 960,

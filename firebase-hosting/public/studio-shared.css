@@ -97,15 +97,6 @@
   --app-ink-muted: #5B544C;
   --app-border: rgba(30, 27, 24, 0.13);
 }
-[data-app-skin="kogvel"] {
-  --app-bg: #0B1628;
-  --app-surface: #12233E;
-  --app-accent: #E0A93E;
-  --app-accent-ink: #0B1628;
-  --app-ink: #F4EFE6;
-  --app-ink-muted: #A9BDD6;
-  --app-border: rgba(224, 169, 62, 0.24);
-}
 [data-app-skin="kasom-compress"] {
   --app-bg: #EBF1F8;
   --app-surface: #FFFFFF;
