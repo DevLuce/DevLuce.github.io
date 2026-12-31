@@ -54,6 +54,17 @@
           { "/": "/ricoflux/*" },
           { "/": "/ricoflux" }
         ]
+      },
+      {
+        "appIDs": ["79Q32HWWTW.com.devluce.numdraft"],
+        "components": [
+          { "/": "/numdraft/privacy*", "exclude": true },
+          { "/": "/numdraft/support*", "exclude": true },
+          { "/": "/numdraft/*/privacy*", "exclude": true },
+          { "/": "/numdraft/*/support*", "exclude": true },
+          { "/": "/numdraft/*" },
+          { "/": "/numdraft" }
+        ]
       }
     ]
   }

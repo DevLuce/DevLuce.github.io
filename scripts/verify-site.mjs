@@ -1009,8 +1009,9 @@ const DEEPLINK_APPS = [
   { slug: "blindslot", pkg: "com.devluce.blindslot", appId: "79Q32HWWTW.com.devluce.blindslot" },
   { slug: "glazesort", pkg: "com.devluce.glazesort", appId: "79Q32HWWTW.com.devluce.glazesort" },
   { slug: "ricoflux", pkg: "com.devluce.ricoflux", appId: "79Q32HWWTW.com.devluce.ricoflux" },
+  { slug: "numdraft", pkg: "com.devluce.numdraft", appId: "79Q32HWWTW.com.devluce.numdraft" },
 ];
-const ANDROID_ONLY_ASSETLINKS_PKGS = ["com.devluce.numdraft"];
+const ANDROID_ONLY_ASSETLINKS_PKGS = [];
 const SHA256_COLON_RE = /^([0-9A-F]{2}:){31}[0-9A-F]{2}$/;
 
 // 8-1. assetlinks.json validation
